@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gadgetquant.com/sitemap-index.xml
+Sitemap: https://gadgetquant.com/news-sitemap.xml

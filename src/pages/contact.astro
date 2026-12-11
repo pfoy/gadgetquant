@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="Contact GadgetQuant" description="Contact the GadgetQuant editorial and hardware data team.">
+  <div class="article-wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Contact GadgetQuant</h1>
+    <div class="prose">
+      <p>
+        Email <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a> for editorial questions, data corrections, press inquiries, or partnership requests.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

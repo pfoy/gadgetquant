@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="About GadgetQuant" description="About GadgetQuant's consumer technology, hardware economics, security, and battery recall platform.">
+  <div class="article-wrap">
+    <p class="eyebrow">About</p>
+    <h1>About GadgetQuant</h1>
+    <div class="prose">
+      <p>
+        GadgetQuant delivers quantitative consumer technology journalism, live CISA exploited vulnerability tracking, US CPSC electronics and lithium-ion battery recalls, audited SEC Form 10-K hardware financials, and browser-native lab calculators.
+      </p>
+      <p>
+        Rather than publishing subjective unboxing hype, every tracker and analysis on GadgetQuant anchors on verifiable public data: federal CVE catalogs, battery safety recalls, R&amp;D disclosures, and hardware physics equations.
+      </p>
+      <p>
+        Contact our hardware desk at <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

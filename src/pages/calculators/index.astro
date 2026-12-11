@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CALCULATORS } from '../../config';
+---
+
+<BaseLayout
+  title="Hardware, Battery, Display & PC Calculators"
+  description="Five interactive consumer tech calculators: Display PPI & Retina distance, USB-C Battery mAh-to-Wh & FAA limit, PC PSU Wattage & Power Bill, Device Upgrade TCO, and 4K Storage Bitrate."
+>
+  <div class="page-header">
+    <p class="eyebrow">GadgetQuant Hardware Lab Tools</p>
+    <h1>Consumer Tech &amp; Hardware Calculators</h1>
+    <p class="lead">
+      Instant browser-native tools for display sharpness, FAA power-bank compliance, PC power sizing, smartphone upgrade economics, and 4K video storage math.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {CALCULATORS.map((c) => (
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+        <div>
+          <span class="badge badge-violet" style="margin-bottom:10px;">{c.category}</span>
+          <h3><a href={`/calculators/${c.slug}/`} style="color:var(--ink);">{c.title}</a></h3>
+          <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0 0;">{c.description}</p>
+        </div>
+        <a href={`/calculators/${c.slug}/`} class="section-link">Launch Calculator &rarr;</a>
+      </div>
+    ))}
+  </div>
+</BaseLayout>

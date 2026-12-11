@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Data Methodology" description="How GadgetQuant ingests CISA KEV vulnerabilities, US CPSC electronics recalls, and SEC EDGAR 10-K hardware filings.">
+  <div class="article-wrap">
+    <p class="eyebrow">Methodology</p>
+    <h1>Hardware Data &amp; Lab Methodology</h1>
+    <div class="prose">
+      <h2>Primary Data Sources</h2>
+      <ul>
+        <li><strong>CISA Known Exploited Vulnerabilities (KEV):</strong> Pulled directly from <code>cisa.gov</code> official JSON feed with CVE IDs, affected vendors/products, remediation due dates, and ransomware flags.</li>
+        <li><strong>US CPSC Electronics Recalls:</strong> Filtered live from <code>saferproducts.gov</code> official US Consumer Product Safety Commission recall filings targeting power banks, lithium-ion batteries, chargers, and consumer electronics.</li>
+        <li><strong>SEC EDGAR Form 10-K Financials:</strong> Extracted from <code>data.sec.gov/api/xbrl/companyfacts</code> across 12 public consumer hardware, semiconductor, and retail leaders.</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>

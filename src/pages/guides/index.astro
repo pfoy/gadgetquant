@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllGuides } from '../../lib/content';
+
+const guides = getAllGuides();
+---
+
+<BaseLayout
+  title="Consumer Hardware, Display, Battery & Silicon Guides"
+  description="Evergreen quantitative hardware reference guides on Display PPI, USB-PD battery chemistry, ATX 3.1 PSU sizing, CISA KEV patching, and smartphone upgrade economics."
+>
+  <div class="page-header">
+    <p class="eyebrow">GadgetQuant Technical Reference</p>
+    <h1>Hardware Engineering &amp; Buying Guides</h1>
+    <p class="lead">
+      Clear engineering explainers behind display sharpness, lithium-ion charging limits, GPU transient power spikes, storage bitrates, and federal security advisories.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {guides.map((g) => (
+      <article class="news-card">
+        <a href={`/guides/${g.slug}/`}>
+          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-emerald">{g.category}</span>
+            <span>{g.readTime}</span>
+          </div>
+          <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+          <p class="news-excerpt">{g.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

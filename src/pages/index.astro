@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME, CALCULATORS } from '../config';
+import { getAllNews, getAllGuides, formatShortDate } from '../lib/content';
+import kevData from '../data/cisa_kev.json';
+import recallsData from '../data/cpsc_recalls.json';
+import hwData from '../data/hardware_companies.json';
+
+const news = getAllNews();
+const lead = news[0];
+const rail = news.slice(1, 5);
+const guides = getAllGuides().slice(0, 3);
+const recentKev = kevData.recent.slice(0, 6);
+const topCompanies = hwData.companies.slice(0, 6);
+---
+
+<BaseLayout title={SITE_NAME}>
+  <div class="hero-grid">
+    {lead && (
+      <article class="hero-lead">
+        <a href={`/news/${lead.slug}/`}>
+          <img src={lead.image} alt={lead.imageAlt} width="1200" height="675" />
+        </a>
+        <div class="hero-lead-body">
+          <div class="news-meta">
+            <span class="badge badge-violet">{lead.category}</span>
+            <span>{formatShortDate(lead.publishedAt)}</span>
+            <span>&middot;</span>
+            <span>{lead.readTime}</span>
+          </div>
+          <h1><a href={`/news/${lead.slug}/`}>{lead.title}</a></h1>
+          <p class="news-excerpt">{lead.excerpt}</p>
+        </div>
+      </article>
+    )}
+
+    <div class="hero-rail">
+      <div class="kpi-card" style="background:#12131a;color:#ffffff;border-color:#282a38;border-top:3px solid #8b5cf6;">
+        <div class="kpi-label" style="color:#9f9fb8;">Live Hardware &amp; Security Desk</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;">
+          <div>
+            <div style="font-size:11px;color:#9f9fb8;font-family:var(--font-mono);">CISA KEV TOTAL</div>
+            <div style="font-size:1.3rem;font-weight:700;font-family:var(--font-mono);color:#c4b5fd;">{kevData.totalCount.toLocaleString()}</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#9f9fb8;font-family:var(--font-mono);">CPSC BATTERY</div>
+            <div style="font-size:1.3rem;font-weight:700;font-family:var(--font-mono);color:#f87171;">{recallsData.batteryRecallCount} Recalls</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#9f9fb8;font-family:var(--font-mono);">12-CO 10-K REV</div>
+            <div style="font-size:1.2rem;font-weight:700;font-family:var(--font-mono);color:#34d399;">${(hwData.combinedRevenueB / 1000).toFixed(2)}T</div>
+          </div>
+          <div>
+            <div style="font-size:11px;color:#9f9fb8;font-family:var(--font-mono);">COMBINED R&amp;D</div>
+            <div style="font-size:1.2rem;font-weight:700;font-family:var(--font-mono);color:#fbbf24;">${hwData.combinedRdB}B</div>
+          </div>
+        </div>
+      </div>
+
+      {rail.map((item) => (
+        <article class="rail-item">
+          <div class="news-meta">
+            <span class="badge badge-emerald">{item.category}</span>
+            <span>{formatShortDate(item.publishedAt)}</span>
+          </div>
+          <h3><a href={`/news/${item.slug}/`}>{item.title}</a></h3>
+        </article>
+      ))}
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Latest CISA Exploited CVEs &amp; SEC Hardware Giants</h2>
+    <a href="/security/" class="section-link">Full CISA Feed &rarr;</a>
+  </div>
+  <div class="grid-2">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>CVE ID</th>
+            <th>Vendor &amp; Product</th>
+            <th>Added</th>
+          </tr>
+        </thead>
+        <tbody>
+          {recentKev.map((v) => (
+            <tr>
+              <td><span class="chip-pill">{v.cveID}</span></td>
+              <td>
+                <div style="font-weight:700;">{v.vendor} {v.product}</div>
+                <div style="font-size:12px;color:var(--ink-muted);">{v.name.slice(0, 65)}</div>
+              </td>
+              <td class="mono" style="font-size:12px;white-space:nowrap;">{v.dateAdded}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Ticker</th>
+            <th>Hardware / Silicon Giant</th>
+            <th class="num">10-K Rev</th>
+            <th class="num">Net Inc</th>
+          </tr>
+        </thead>
+        <tbody>
+          {topCompanies.map((c) => (
+            <tr>
+              <td><span class="chip-pill">{c.ticker}</span></td>
+              <td style="font-weight:600;"><a href="/companies/">{c.name}</a></td>
+              <td class="num" style="font-weight:700;">${c.revenueB.toFixed(1)}B</td>
+              <td class="num" style={c.netIncomeB < 0 ? 'color:var(--red);' : 'color:var(--emerald);'}>${c.netIncomeB.toFixed(2)}B</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Interactive Hardware &amp; Tech Lab Calculators</h2>
+    <a href="/calculators/" class="section-link">All 5 Calculators &rarr;</a>
+  </div>
+  <div class="grid-3">
+    {CALCULATORS.slice(0, 3).map((c) => (
+      <div class="card">
+        <span class="badge badge-violet" style="margin-bottom:8px;">{c.category}</span>
+        <h3><a href={`/calculators/${c.slug}/`} style="color:var(--ink);">{c.shortTitle}</a></h3>
+        <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 12px;">{c.description}</p>
+        <a href={`/calculators/${c.slug}/`} class="section-link">Open Tool &rarr;</a>
+      </div>
+    ))}
+  </div>
+
+  <div class="section-head">
+    <h2>Hardware Engineering &amp; Buying Guides</h2>
+    <a href="/guides/" class="section-link">All 6 Guides &rarr;</a>
+  </div>
+  <div class="grid-3">
+    {guides.map((g) => (
+      <article class="news-card">
+        <a href={`/guides/${g.slug}/`}>
+          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-emerald">{g.category}</span>
+            <span>{g.readTime}</span>
+          </div>
+          <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+          <p class="news-excerpt">{g.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

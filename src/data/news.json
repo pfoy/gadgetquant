@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "apple-and-nvidia-cross-252-billion-combined-net-income-as-hardware-giants-top-1-trillion-revenue",
+    "title": "Apple ($478.8B) and NVIDIA ($215.9B) Push 12 Hardware Giants Past $1.05 Trillion in Audited SEC Revenue",
+    "category": "Silicon & Hardware",
+    "publishedAt": "2026-12-11T22:45:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/silicon-wafer.jpg",
+    "imageAlt": "Precision semiconductor silicon wafer reflecting rainbow light in a cleanroom",
+    "excerpt": "Audited FY2026 SEC Form 10-K filings show Apple ($132.2B NI) and NVIDIA ($120.1B NI, 55.6% margin) powering a $1.055 trillion hardware cohort spending $102.9B on R&D.",
+    "keyTakeaways": [
+      "Twelve public consumer hardware and silicon leaders logged $1,055.4 billion ($1.06T) in combined SEC Form 10-K revenue and $102.9 billion in annual R&D.",
+      "Apple led total sales at $478.83 billion with $132.18 billion in net income (27.6% margin) and $45.77 billion in R&D (FY ended September 26, 2026).",
+      "NVIDIA achieved a 55.6% net profit margin ($120.07B net income on $215.94B revenue), while Intel posted a -$0.27B net loss despite spending $13.77B on R&D."
+    ],
+    "body": [
+      "Audited SEC EDGAR Form 10-K filings across twelve flagship consumer electronics, PC, and semiconductor giants confirm an unprecedented profit split across the hardware stack. Combined annual revenue reached $1,055.4 billion ($1.06 trillion) alongside $102.9 billion in annual engineering R&D, yet over 89% of sector net income flowed to just two ecosystems: Apple and NVIDIA.",
+      "Apple reported $478.83 billion in fiscal 2026 revenue (period ended September 26, 2026), generating $132.18 billion in net income (a 27.6% net margin) while scaling annual R&D to $45.77 billion. NVIDIA posted $215.94 billion in fiscal 2026 revenue and converted an extraordinary 55.6% directly to bottom-line profit ($120.07 billion in net income) on $18.50 billion in R&D.",
+      "Further down the silicon and PC value chain, margin structures diverge sharply. Mobile chip leader Qualcomm delivered $13.63 billion in net income on $43.12 billion in revenue (31.6% margin), and AMD earned $4.33 billion on $34.64 billion (12.5% margin). By contrast, OEM PC builders Dell ($113.54B rev, $5.94B NI, 5.2% margin) and HP Inc. ($60.53B rev, $2.42B NI, 4.0% margin) operate on single-digit assembly margins, while Intel recorded a -$0.27 billion net loss on $52.85 billion in revenue as foundry R&D consumed $13.77 billion.",
+      "Among niche consumer device brands, Garmin stood out with a 22.9% net margin ($1.66B NI on $7.25B revenue), ahead of Logitech ($0.71B NI, 14.7% margin), Sonos ($0.09B NI on $1.55B), and GoPro (-$0.09B loss on $0.65B).",
+      "Explore all 12 audited 10-K filings and R&D-to-revenue ratios on GadgetQuant's SEC Tech Giants Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "cisa-kev-catalog-reaches-1826-exploited-cves-with-fresh-windows-vite-and-fortinet-alerts",
+    "title": "CISA KEV Catalog Reaches 1,826 Exploited Vulnerabilities With Fresh Windows, Vite, and Fortinet Alerts",
+    "category": "Device Security",
+    "publishedAt": "2026-12-11T21:20:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/cyber-server.jpg",
+    "imageAlt": "Enterprise network hardware and server rack infrastructure",
+    "excerpt": "Catalog version 2026.12.11 logs 342 actively exploited CVEs added in 2026, with Microsoft (395), Cisco (105), Apple (96), and Google (77) leading cumulative entries.",
+    "keyTakeaways": [
+      "CISA's Known Exploited Vulnerabilities (KEV) catalog hit 1,826 total entries on December 11, 2026, including 342 newly added vulnerabilities in 2026.",
+      "Fresh December 9 to 11 additions target Vite (CVE-2026-140097), Microsoft Windows (CVE-2026-105519), Fortinet FortiAnalyzer/FortiManager (CVE-2026-147577), Palo Alto PAN-OS (CVE-2026-0342), and Linux Kernel BPF.",
+      "Across the full catalog, Microsoft (395), Cisco (105), Apple (96), Adobe (83), and Google (77) represent the highest concentration of actively exploited flaws."
+    ],
+    "body": [
+      "The US Cybersecurity and Infrastructure Security Agency updated its Known Exploited Vulnerabilities (KEV) catalog to version 2026.12.11 on December 11, bringing the total roster of confirmed in-the-wild software and hardware exploits to 1,826. That includes 342 fresh CVEs added during calendar year 2026 alone.",
+      "Between December 9 and December 11, CISA mandated urgent remediation deadlines across a mix of developer tooling, consumer operating systems, and network edge appliances: Vite (CVE-2026-140097), Microsoft Windows path equivalence (CVE-2026-105519), Fortinet FortiAnalyzer and FortiManager authentication bypass (CVE-2026-147577), JetBrains TeamCity (CVE-2026-136858), Palo Alto Networks PAN-OS cryptographic verification (CVE-2026-0342), and a Linux Kernel BPF race condition (CVE-2026-52910).",
+      "Looking across the entire KEV dataset highlights where consumer and enterprise patching risk concentrates most heavily. Microsoft accounts for 395 cataloged CVEs, followed by networking giant Cisco (105), Apple across iOS, macOS, and WebKit (96), Adobe (83), and Google across Chrome and Android (77).",
+      "Unlike theoretical CVSS severity scores, every entry in the KEV catalog has verified proof of active real-world exploitation. Search every vendor, product, and mandatory patch deadline on GadgetQuant's live CISA KEV Security Tracker."
+    ],
+    "sources": [
+      { "label": "CISA Known Exploited Vulnerabilities Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }
+    ]
+  },
+  {
+    "slug": "halo-power-bank-recall-tops-101k-units-as-batteries-drive-54-percent-of-2026-tech-recalls",
+    "title": "101,270 HALO Power Banks Recalled as Lithium Batteries Drive 54% of All 2026 US Tech Recalls",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-11T19:50:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/battery-pack.jpg",
+    "imageAlt": "Rechargeable lithium-ion consumer electronics battery packs",
+    "excerpt": "Live US CPSC SaferProducts data logs 170 electronics recalls in 2026, with 92 tied to lithium-ion cells, button batteries, or portable USB power banks.",
+    "keyTakeaways": [
+      "Alliance Sports Group recalled roughly 101,270 HALO Power Banks on December 10, 2026 due to serious fire and burn risks.",
+      "Across 558 total US CPSC recall actions in 2026, 170 involve consumer electronics or powered devices, and 92 of those (54%) are battery-related.",
+      "High-density portable power banks also face strict FAA 100 Wh carry-on limits for commercial aviation."
+    ],
+    "body": [
+      "Thermal runaway in lithium-ion cells remains the single dominant hardware safety failure mode in consumer electronics. Live 2026 recall records pulled from the US Consumer Product Safety Commission (CPSC) show 170 electronics and powered-device recalls year to date, with 92 of those actions (54%) directly involving lithium-ion batteries, button cells, or portable USB power banks.",
+      "The latest major electronics recall hit on December 10, 2026, when Roanoke, Texas-based Alliance Sports Group recalled approximately 101,270 HALO Power Banks due to fire and burn hazards. On the exact same day, CPSC also posted battery ingestion and fire-risk recalls covering 83,615 BRIGHTZ lighted accessories and multiple LED novelty electronics.",
+      "As USB-PD fast charging pushes portable battery packs from 18 W up to 140 W and 240 W output, cell quality control, separator integrity, and thermal management IC firmware become mission-critical. Consumers traveling by air should remember that FAA regulations ban spare lithium-ion packs from checked baggage and cap carry-on packs at 100 Watt-hours (~27,000 mAh at 3.7 V).",
+      "Search every 2026 electronics and battery recall on GadgetQuant's live CPSC Recall Tracker, and verify any power bank's Watt-hour rating and FAA compliance in our USB-C Battery Calculator."
+    ],
+    "sources": [
+      { "label": "US CPSC SaferProducts Recall API", "url": "https://www.cpsc.gov/Recalls" }
+    ]
+  },
+  {
+    "slug": "intel-spends-26-percent-of-revenue-on-rd-as-amd-and-qualcomm-outpace-on-profits",
+    "title": "Intel Spends 26.1% of Revenue ($13.8B) on R&D While Qualcomm and AMD Convert Silicon Into Profits",
+    "category": "Semiconductors",
+    "publishedAt": "2026-12-11T17:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/gpu-hardware.jpg",
+    "imageAlt": "High-performance desktop graphics card with triple-fan cooling shroud",
+    "excerpt": "SEC 10-K R&D intensity ratios reveal why fabless chip designers out-earn integrated foundries across smartphones, laptops, and desktop GPUs.",
+    "keyTakeaways": [
+      "Intel devoted $13.77 billion to R&D (26.1% of its $52.85B revenue) yet recorded a -$0.27 billion net loss.",
+      "Fabless peers Qualcomm ($10.21B R&D, 23.7% of rev) and AMD ($8.09B R&D, 23.4% of rev) converted similar R&D intensity into $13.63B and $4.33B in net income.",
+      "NVIDIA's scale pushed its R&D ratio down to just 8.6% of revenue despite spending $18.50 billion annually."
+    ],
+    "body": [
+      "Semiconductor R&D intensity tells the clearest story in consumer and AI hardware finance. Comparing audited SEC Form 10-K disclosures across Intel, AMD, Qualcomm, and NVIDIA highlights the brutal capital divergence between running bleeding-edge wafer fabs versus operating as a fabless chip architect.",
+      "Intel spent $13.77 billion on research and development against $52.85 billion in revenue (a 26.1% R&D-to-revenue ratio) as it funds multi-node process catch-up, resulting in a -$0.27 billion bottom-line net loss. Meanwhile, fabless rivals AMD (23.4% R&D intensity, $8.09B spend) and Qualcomm (23.7% R&D intensity, $10.21B spend) outsourced leading-edge lithography and posted $4.33 billion and $13.63 billion in net income respectively.",
+      "NVIDIA operates in a league of its own: its $18.50 billion R&D budget exceeds Intel's in raw dollars yet accounts for just 8.6% of its $215.94 billion top line, leaving room for a 55.6% net profit margin.",
+      "Track full R&D ratios across all 12 hardware and semiconductor giants on our SEC Companies Scoreboard, and size PSU wattage and annual electricity bills for modern high-TDP GPUs in our PC Power Calculator."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR 10-K Filings (INTC, AMD, QCOM, NVDA)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "why-holding-a-1299-flagship-phone-for-four-years-cuts-daily-cost-by-nearly-half",
+    "title": "Smartphone TCO Math: Why Holding a $1,299 Flagship 4 Years Cuts Daily Cost Nearly in Half",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-11T15:10:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/smartphone-lab.jpg",
+    "imageAlt": "Five modern smartphones laid side by side for hardware comparison",
+    "excerpt": "With Apple, Samsung, and Google promising 5 to 7 years of OS security patches, stretching device ownership from 2 to 4 years slashes net depreciation dramatically.",
+    "keyTakeaways": [
+      "A $1,299 flagship with $200 in accessories/warranty and a $350 trade-in costs $0.90/day ($27.36/month) over 3.5 years.",
+      "Replacing the same flagship every 24 months pushes effective monthly ownership above $40 even with higher early trade-in quotes.",
+      "A $99 mid-life battery swap at year three typically restores full daily endurance at a fraction of a $1,000+ upgrade."
+    ],
+    "body": [
+      "Flagship smartphone prices have climbed steadily past $1,199 to $1,499 with storage tiers, yet hardware longevity has never been stronger. Because leading chipmakers now deliver multi-year CPU overhead and 5 to 7 years of active OS security updates, the biggest lever in personal tech budgeting is upgrade cadence rather than hunting for a $50 launch coupon.",
+      "Running the exact net Total Cost of Ownership (TCO) illustrates the gap. A $1,299 flagship paired with $200 in warranty or accessories and sold for $350 after 3.5 years carries a net ownership cost of $1,149, equal to $27.36 per month or $0.90 per day. Extending that horizon to 5 years with a single $99 battery replacement drops effective cost under $0.68 per day.",
+      "Model your exact retail price, trade-in resale quote, and upgrade timeline in GadgetQuant's interactive Device TCO Calculator."
+    ],
+    "sources": [
+      { "label": "GadgetQuant Device TCO Model", "url": "https://gadgetquant.com/calculators/device-tco/" }
+    ]
+  },
+  {
+    "slug": "4k-prores-and-retina-ppi-the-real-numbers-behind-laptop-display-and-ssd-specs",
+    "title": "Retina PPI & 4K60 ProRes Bitrates: The Hard Numbers Behind Laptop Display and SSD Upgrades",
+    "category": "Display & Storage",
+    "publishedAt": "2026-12-11T12:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Lab Desk",
+    "image": "/images/laptop-desk.jpg",
+    "imageAlt": "Aluminum pro laptop open on a clean testing workbench",
+    "excerpt": "Why a 1 TB SSD delivers only 931 GiB in your OS, why 4K60 ProRes burns 630 GB per hour, and how viewing distance dictates whether 5K beats 4K.",
+    "keyTakeaways": [
+      "A 27-inch 4K monitor registers 163.2 PPI (Retina threshold at 21.1 inches), while a 27-inch 5K panel hits 217.6 PPI (Retina at 15.8 inches).",
+      "Advertised 1 TB (1,000 GB decimal) SSDs format to 931.3 GiB in binary OS reporting before system reserves.",
+      "Recording 4K60 Apple ProRes 422 HQ (~1,400 Mbps) consumes 175 MB/s (630 GB/hr), filling a 1 TB drive in roughly 90 minutes."
+    ],
+    "body": [
+      "Spec sheets on modern laptops, monitors, and creator smartphones are packed with marketing terms that obscure straightforward physics. Two of the most misunderstood purchase upgrades are display resolution density (PPI) and internal SSD storage tiers.",
+      "On desktop displays, 20/20 human visual acuity resolves roughly 1 arcminute of angular detail (~57.3 pixels per degree). A 27-inch 4K monitor (3840x2160) achieves 163.2 PPI, reaching Retina smoothness at 21.1 inches (53.5 cm). Upgrading to a 27-inch 5K display (5120x2880) jumps density to 217.6 PPI, enabling crisp 2x integer macOS scaling without non-integer fractional blur.",
+      "Meanwhile, video creators buying 256 GB or 512 GB devices quickly hit bitrate walls. Because storage vendors market decimal gigabytes (10^9 bytes) while operating systems compute binary gibibytes (2^30 bytes), every 1 TB SSD yields 931.3 GiB raw. At 4K30 H.265 (100 Mbps), 1 TB holds roughly 21 hours of footage; switch to 4K60 ProRes 422 HQ (1,400 Mbps) and the same drive fills in about 90 minutes.",
+      "Test any screen size or codec bitrate directly in our Display PPI Calculator and Storage Bitrate Calculator."
+    ],
+    "sources": [
+      { "label": "Apple ProRes Data Rate White Paper Reference", "url": "https://support.apple.com/" }
+    ]
+  }
+]

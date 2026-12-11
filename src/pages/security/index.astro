@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import kevData from '../../data/cisa_kev.json';
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'CISA Known Exploited Vulnerabilities (KEV) Hardware & Software Feed',
+  description: 'Live CISA KEV catalog tracking actively exploited CVEs across operating systems, browsers, routers, smartphones, and enterprise devices.',
+  creator: { '@type': 'Organization', name: 'Cybersecurity and Infrastructure Security Agency (CISA)' },
+  dateModified: kevData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live CISA Known Exploited Vulnerabilities (KEV) Device Security Tracker"
+  description="Real-time CISA KEV tracker covering 1,826 actively exploited CVEs across Microsoft, Apple, Google, Cisco, Fortinet, and consumer/enterprise hardware."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live CISA Federal Security Feed (Catalog {kevData.catalogVersion})</p>
+    <h1>CISA Known Exploited Vulnerabilities Tracker</h1>
+    <p class="lead">
+      Monitoring {kevData.totalCount.toLocaleString()} actively exploited vulnerabilities from the US Cybersecurity and Infrastructure Security Agency, including {kevData.added2026} newly added 2026 CVEs and {kevData.ransomwareCount} linked to ransomware campaigns.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total KEV Catalog</div>
+      <div class="kpi-value">{kevData.totalCount.toLocaleString()}</div>
+      <div class="kpi-sub">Catalog version {kevData.catalogVersion}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Added in 2026</div>
+      <div class="kpi-value" style="color:var(--red);">{kevData.added2026}</div>
+      <div class="kpi-sub">Active in-the-wild exploits</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Ransomware-Linked</div>
+      <div class="kpi-value" style="color:var(--amber);">{kevData.ransomwareCount}</div>
+      <div class="kpi-sub">Confirmed ransomware use</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Affected Vendor</div>
+      <div class="kpi-value" style="font-size:1.3rem;">{kevData.topVendors[0]?.vendor}</div>
+      <div class="kpi-sub">{kevData.topVendors[0]?.count} total KEV entries</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:22px;">
+    <h3 style="margin-bottom:10px;">Top Vendors in CISA KEV Catalog</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      {kevData.topVendors.map((v) => (
+        <span class="badge badge-violet">{v.vendor}: {v.count}</span>
+      ))}
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="kev-search" type="search" placeholder="Filter by CVE ID, vendor (Apple, Microsoft, Google, Cisco, Fortinet), or product..." />
+  </div>
+
+  <div class="table-wrap">
+    <table id="kev-table">
+      <thead>
+        <tr>
+          <th>Added</th>
+          <th>CVE ID</th>
+          <th>Vendor &amp; Product</th>
+          <th>Vulnerability &amp; Summary</th>
+          <th>Due Date</th>
+          <th>Ransomware</th>
+        </tr>
+      </thead>
+      <tbody>
+        {kevData.recent.map((v) => (
+          <tr data-text={`${v.cveID} ${v.vendor} ${v.product} ${v.name}`.toLowerCase()}>
+            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{v.dateAdded}</td>
+            <td><span class="chip-pill">{v.cveID}</span></td>
+            <td>
+              <div style="font-weight:700;">{v.vendor}</div>
+              <div style="font-size:12.5px;color:var(--ink-secondary);">{v.product}</div>
+            </td>
+            <td>
+              <div style="font-weight:600;margin-bottom:2px;">{v.name}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{v.shortDescription}</div>
+            </td>
+            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{v.dueDate}</td>
+            <td>
+              <span class:list={['badge', v.ransomware === 'Known' ? 'badge-red' : 'badge-emerald']}>
+                {v.ransomware}
+              </span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('kev-search');
+    const rows = Array.from(document.querySelectorAll('#kev-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      }
+    });
+  </script>
+</BaseLayout>

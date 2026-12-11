@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllNews, formatShortDate } from '../../lib/content';
+
+const articles = getAllNews();
+---
+
+<BaseLayout
+  title="Consumer Tech, Silicon, Security & Battery Recall News"
+  description="Data-driven consumer hardware reporting grounded in live CISA KEV advisories, US CPSC battery recalls, and audited SEC Form 10-K filings."
+>
+  <div class="page-header">
+    <p class="eyebrow">GadgetQuant Newsroom</p>
+    <h1>Consumer Tech, Silicon &amp; Hardware Security News</h1>
+    <p class="lead">
+      Quantitative hardware reporting anchored in live CISA exploited vulnerability alerts, US CPSC electronics recalls, and audited SEC Form 10-K financials.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {articles.map((a) => (
+      <article class="news-card">
+        <a href={`/news/${a.slug}/`}>
+          <img src={a.image} alt={a.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-violet">{a.category}</span>
+            <span>{formatShortDate(a.publishedAt)}</span>
+            <span>&middot;</span>
+            <span>{a.readTime}</span>
+          </div>
+          <h3><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
+          <p class="news-excerpt">{a.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

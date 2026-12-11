@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="PC Power Supply (PSU) Wattage & Gaming Electricity Cost Calculator"
+  description="Size your PC power supply with transient-spike headroom for high-TDP GPUs and calculate annual electricity costs at your local kWh utility tariff."
+>
+  <div class="page-header">
+    <p class="eyebrow">PC Hardware Calculator</p>
+    <h1>PC PSU Wattage &amp; Annual Electricity Cost</h1>
+    <p class="lead">
+      Modern flagship GPUs draw rapid millisecond transient spikes above rated TDP. Size an 80+ Gold/Platinum PSU with proper headroom and compute your annual wall-power electricity cost.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">System Load &amp; Utility Rate</h3>
+      <div class="field">
+        <label for="gpuW">GPU Rated TDP (Watts, e.g., RTX 4090/5090: 450-575W)</label>
+        <input id="gpuW" type="number" value="320" min="0" max="1000" step="10" />
+      </div>
+      <div class="field">
+        <label for="cpuW">CPU Peak Package Power (Watts)</label>
+        <input id="cpuW" type="number" value="150" min="15" max="400" step="10" />
+      </div>
+      <div class="field">
+        <label for="hrsDay">Daily Heavy Load Hours (Gaming / AI / Rendering)</label>
+        <input id="hrsDay" type="number" value="4" min="0.5" max="24" step="0.5" />
+      </div>
+      <div class="field">
+        <label for="kwhRate">Local Electricity Tariff ($ / kWh)</label>
+        <input id="kwhRate" type="number" value="0.18" min="0.05" max="0.80" step="0.01" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Recommended PSU Rating</div>
+      <div class="result-big" id="out-psu">850 W</div>
+      <div class="result-row">
+        <span>Peak DC System Draw</span>
+        <span id="out-dc">570 W (incl. 100W board/fans)</span>
+      </div>
+      <div class="result-row">
+        <span>Wall AC Draw (90% 80+ Gold)</span>
+        <span id="out-ac">633 W</span>
+      </div>
+      <div class="result-row">
+        <span>Annual Electricity Consumption</span>
+        <span id="out-kwh">925 kWh / yr</span>
+      </div>
+      <div class="result-row">
+        <span>Estimated Annual Power Bill</span>
+        <span id="out-bill">$166.44 / yr</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const gEl = document.getElementById('gpuW');
+    const cEl = document.getElementById('cpuW');
+    const hEl = document.getElementById('hrsDay');
+    const rEl = document.getElementById('kwhRate');
+
+    function calcPsu() {
+      const gpu = Math.max(0, parseFloat(gEl.value) || 0);
+      const cpu = Math.max(15, parseFloat(cEl.value) || 120);
+      const hrs = Math.max(0.5, parseFloat(hEl.value) || 4);
+      const rate = Math.max(0.01, parseFloat(rEl.value) || 0.18);
+
+      const dc = gpu + cpu + 100;
+      const ac = dc / 0.9;
+      const targetPsu = dc * 1.45;
+      const tiers = [450, 550, 650, 750, 850, 1000, 1200, 1300, 1600];
+      const rec = tiers.find((t) => t >= targetPsu) || 1600;
+
+      const annualKwh = (ac / 1000) * hrs * 365;
+      const bill = annualKwh * rate;
+
+      document.getElementById('out-psu').textContent = rec + ' W';
+      document.getElementById('out-dc').textContent = `${Math.round(dc)} W (incl. 100W board/fans)`;
+      document.getElementById('out-ac').textContent = Math.round(ac) + ' W';
+      document.getElementById('out-kwh').textContent = Math.round(annualKwh).toLocaleString() + ' kWh / yr';
+      document.getElementById('out-bill').textContent = '$' + bill.toFixed(2) + ' / yr';
+    }
+
+    [gEl, cEl, hEl, rEl].forEach((el) => el.addEventListener('input', calcPsu));
+    calcPsu();
+  </script>
+</BaseLayout>

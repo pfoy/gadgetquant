@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "display-ppi-retina-viewing-distance-and-scaling-guide",
+    "title": "Display PPI, Pixel Pitch & Retina Distance: How to Choose a Monitor or Laptop Screen",
+    "category": "Display Lab",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/laptop-desk.jpg",
+    "imageAlt": "High-resolution laptop screen displaying crisp text on a studio desk",
+    "excerpt": "The angular optics behind Retina pixel density, why 27-inch 4K vs. 5K differs on macOS and Windows, and how subpixel layouts affect text clarity.",
+    "keyFacts": [
+      { "label": "20/20 Acuity Limit", "value": "~57.3 Pixels / Deg" },
+      { "label": "27-in 4K Density", "value": "163.2 PPI" },
+      { "label": "27-in 5K Density", "value": "217.6 PPI" }
+    ],
+    "sections": [
+      {
+        "heading": "Why PPI Alone Does Not Tell the Whole Story",
+        "paragraphs": [
+          "Pixels Per Inch (PPI) measures physical dot density on the glass, calculated as the square root of (width^2 + height^2) divided by the diagonal screen size in inches. However, perceived sharpness depends equally on viewing distance: a 460 PPI smartphone held 10 inches from your eyes delivers similar angular detail to a 218 PPI studio monitor sitting 22 inches away."
+        ]
+      },
+      {
+        "heading": "Integer 2x Scaling vs. Fractional Scaling",
+        "paragraphs": [
+          "Operating systems render UI elements cleanly when the panel hits ~220 PPI (2x Retina) or ~110 PPI (1x standard). A 27-inch 5K display (218 PPI) maps 4 physical pixels cleanly to 1 logical pixel, whereas a 27-inch 4K monitor (163 PPI) requires 1.5x fractional scaling that slightly increases GPU framebuffer workload on macOS."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "usb-c-power-delivery-mah-to-wh-and-faa-airline-limits",
+    "title": "USB-C Power Delivery, mAh to Wh Conversion & FAA 100 Wh Airline Battery Rules",
+    "category": "Power & Batteries",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/battery-pack.jpg",
+    "imageAlt": "Lithium-ion rechargeable battery packs used in portable electronics",
+    "excerpt": "How to convert power bank mAh ratings into legal Watt-hours, why constant-voltage taper slows the last 20% of charging, and how to fly safely with spare batteries.",
+    "keyFacts": [
+      { "label": "Conversion Formula", "value": "Wh = (mAh x V) / 1000" },
+      { "label": "FAA Carry-On Cap", "value": "100 Wh (~27,000 mAh)" },
+      { "label": "USB-PD 3.1 Max", "value": "240 W (48V / 5A)" }
+    ],
+    "sections": [
+      {
+        "heading": "Why Watt-Hours Beat mAh for Comparisons",
+        "paragraphs": [
+          "Milliamp-hours (mAh) only measure electrical charge at a specific cell voltage (typically 3.7 V for lithium-ion packs). Without knowing voltage, mAh cannot measure stored energy. Multiplying mAh by nominal voltage and dividing by 1,000 gives true Watt-hours (Wh), the exact figure TSA and FAA inspectors check at airport security."
+        ]
+      },
+      {
+        "heading": "Why 80% to 100% Takes Almost as Long as 0% to 80%",
+        "paragraphs": [
+          "Lithium-ion cells charge in two phases: Constant Current (CC) fast charging up to roughly 75-80% state of charge, followed by Constant Voltage (CV) tapering where current steadily drops to prevent lithium plating and thermal runaway."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency",
+    "title": "PC Power Supply Sizing: ATX 3.1 GPU Transient Spikes & 80+ Efficiency Curves",
+    "category": "PC Hardware",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/gpu-hardware.jpg",
+    "imageAlt": "High-wattage graphics card hardware installed for workstation power testing",
+    "excerpt": "Why a 450 W GPU can briefly pull 800 W in sub-millisecond excursions and how to pick the quietest, most efficient power supply wattage.",
+    "keyFacts": [
+      { "label": "Peak Efficiency Band", "value": "45% to 65% Load" },
+      { "label": "ATX 3.1 Excursion", "value": "2x Rated GPU Power" },
+      { "label": "80+ Gold Target", "value": "~90% Efficiency" }
+    ],
+    "sections": [
+      {
+        "heading": "Why You Should Never Size a PSU Right at TDP",
+        "paragraphs": [
+          "Adding CPU TDP and GPU TDP gives sustained average power, not instantaneous peak demand. Modern graphics cards switch between idle and full boost clocks in microseconds, triggering transient current spikes up to 2x rated TDP that trip over-current protection on undersized PSUs.",
+          "Targeting roughly 1.45x your combined DC system draw lands your rig right in the 50-65% sweet spot of the 80+ efficiency curve while keeping PSU cooling fans whisper quiet."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cisa-kev-vs-cvss-how-to-prioritize-device-security-patches",
+    "title": "CISA KEV vs. CVSS Scores: How to Prioritize Real-World Device Security Patches",
+    "category": "Device Security",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/cyber-server.jpg",
+    "imageAlt": "Network security hardware rack running enterprise firmware",
+    "excerpt": "Why a CVSS 7.5 flaw on the CISA KEV list demands far faster patching than an unexploited CVSS 9.8 theoretical bug.",
+    "keyFacts": [
+      { "label": "Catalog Size", "value": "1,826 Exploited CVEs" },
+      { "label": "2026 Additions", "value": "342 New CVEs" },
+      { "label": "Key Signal", "value": "Active In-Wild Abuse" }
+    ],
+    "sections": [
+      {
+        "heading": "Severity vs. Active Exploitation",
+        "paragraphs": [
+          "Tens of thousands of CVEs are disclosed every year, yet fewer than 5% are ever weaponized in real attacks. The CISA Known Exploited Vulnerabilities (KEV) catalog filters out theoretical noise and flags strictly the vulnerabilities confirmed to be actively exploited by threat actors or ransomware crews right now."
+        ]
+      },
+      {
+        "heading": "Patching Consumer Routers, Phones, and Browsers",
+        "paragraphs": [
+          "For everyday users and IT teams alike, enabling automatic OS and browser updates closes the vast majority of Apple WebKit, Google Chrome, and Windows KEV entries within days of release. Home routers and NAS appliances pose higher risk because they often require manual firmware checks."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "decimal-gb-vs-binary-gib-and-4k-video-bitrate-math",
+    "title": "Decimal GB vs. Binary GiB & 4K Video Bitrates: Storage Math Explained",
+    "category": "Storage & Media",
+    "updatedAt": "2026-12-11",
+    "readTime": "4 min read",
+    "image": "/images/smartphone-lab.jpg",
+    "imageAlt": "Modern mobile devices used for 4K video capture and storage testing",
+    "excerpt": "Why your brand-new 1 TB SSD shows 931 GB in Windows and how to convert Mbps video bitrates into gigabytes per hour.",
+    "keyFacts": [
+      { "label": "1 TB Decimal in GiB", "value": "931.3 GiB (~7% less)" },
+      { "label": "Mbps to MB/s", "value": "Divide by 8" },
+      { "label": "100 Mbps Burn Rate", "value": "45 GB / Hour" }
+    ],
+    "sections": [
+      {
+        "heading": "The 7% Storage Shrink Explained",
+        "paragraphs": [
+          "Hardware manufacturers define 1 gigabyte as 1,000,000,000 bytes (base-10), while binary file systems define 1 gibibyte (GiB) as 1,073,741,824 bytes (2^30). As a result, a 1 TB drive always displays roughly 931.3 GiB before formatting overhead, and a 2 TB drive displays 1,862.6 GiB."
+        ]
+      },
+      {
+        "heading": "Bits vs. Bytes in Video Recording",
+        "paragraphs": [
+          "Video bitrates are quoted in megabits per second (Mbps), while storage cards are measured in megabytes (MB). Divide Mbps by 8 to get MB/s, then multiply by 3.6 to get gigabytes per hour: a 200 Mbps 4K60 H.265 stream writes at 25 MB/s and consumes 90 GB every hour."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-to-read-semiconductor-and-hardware-sec-10k-filings",
+    "title": "How to Analyze Semiconductor & Consumer Hardware SEC 10-K Filings",
+    "category": "Silicon & Hardware",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/silicon-wafer.jpg",
+    "imageAlt": "Semiconductor wafer illustrating silicon manufacturing economics",
+    "excerpt": "Why fabless chip designers earn 30% to 55% net margins while PC assemblers earn 4% to 5%, and how R&D intensity predicts next-cycle winners.",
+    "keyFacts": [
+      { "label": "Tracked Cohort Rev", "value": "$1.06 Trillion" },
+      { "label": "Fabless Margin Leader", "value": "NVDA 55.6% / QCOM 31.6%" },
+      { "label": "PC OEM Margins", "value": "DELL 5.2% / HPQ 4.0%" }
+    ],
+    "sections": [
+      {
+        "heading": "Ecosystem Lock-In vs. Commodity Assembly",
+        "paragraphs": [
+          "Across consumer hardware, gross and net margins track proprietary silicon and software lock-in. Apple combines custom M-series and A-series chips with high-margin recurring services to sustain a 27.6% net margin on $478.8 billion in sales. Commodity Windows PC assemblers that buy standardized CPUs, GPUs, and OS licenses capture 4% to 5% net margins."
+        ]
+      },
+      {
+        "heading": "Watching R&D Intensity",
+        "paragraphs": [
+          "Leading chipmakers routinely reinvest 15% to 25% of revenue directly into next-node R&D. Comparing R&D dollars against operating cash flow reveals which silicon vendors can self-fund multi-billion-dollar mask sets and packaging transitions without diluting shareholders."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import recallsData from '../../data/cpsc_recalls.json';
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'US CPSC Consumer Electronics & Lithium-Ion Battery Recalls (2026)',
+  description: 'Live 2026 consumer electronics, power bank, charger, e-bike, and lithium battery safety recalls from the US Consumer Product Safety Commission.',
+  creator: { '@type': 'Organization', name: 'U.S. Consumer Product Safety Commission' },
+  dateModified: recallsData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="2026 US Consumer Electronics & Lithium Battery Recalls (CPSC)"
+  description="Live US CPSC safety recall tracker for power banks, lithium-ion batteries, USB chargers, e-bikes, and smart home electronics."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live US CPSC SaferProducts API Feed</p>
+    <h1>Consumer Electronics &amp; Battery Recall Tracker</h1>
+    <p class="lead">
+      Tracking {recallsData.electronicsCount} electronics, charger, and appliance recalls in 2026 ({recallsData.batteryRecallCount} involving lithium-ion batteries or power banks) out of {recallsData.totalCpsc2026} total US CPSC actions.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">2026 Tech Recalls</div>
+      <div class="kpi-value" style="color:var(--red);">{recallsData.electronicsCount}</div>
+      <div class="kpi-sub">Electronics &amp; powered devices</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Battery / Power Bank</div>
+      <div class="kpi-value" style="color:var(--amber);">{recallsData.batteryRecallCount}</div>
+      <div class="kpi-sub">{Math.round((recallsData.batteryRecallCount / Math.max(1, recallsData.electronicsCount)) * 100)}% of tech recalls</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">All 2026 CPSC Actions</div>
+      <div class="kpi-value">{recallsData.totalCpsc2026}</div>
+      <div class="kpi-sub">Source: saferproducts.gov</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">FAA Carry-On Check</div>
+      <div class="kpi-value" style="font-size:1.15rem;"><a href="/calculators/battery-charge-time/">100 Wh Limit &rarr;</a></div>
+      <div class="kpi-sub">Check power bank mAh to Wh</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="rec-search" type="search" placeholder="Search brand, product (power bank, lithium, charger, e-bike, heater)..." />
+    <select id="rec-bat">
+      <option value="ALL">All Tech Recalls ({recallsData.recalls.length} shown)</option>
+      <option value="BAT">Battery &amp; Power Bank Only</option>
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table id="rec-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Tag</th>
+          <th>Product &amp; Recall Bulletin</th>
+          <th>Affected Units</th>
+          <th>Primary Hazard</th>
+        </tr>
+      </thead>
+      <tbody>
+        {recallsData.recalls.map((r) => (
+          <tr data-bat={r.batteryRelated ? 'BAT' : 'OTHER'} data-text={`${r.title} ${r.product} ${r.company} ${r.hazard}`.toLowerCase()}>
+            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{r.date}</td>
+            <td>
+              {r.batteryRelated ? <span class="badge badge-red">Battery</span> : <span class="badge badge-violet">Hardware</span>}
+            </td>
+            <td>
+              <div style="font-weight:700;">
+                <a href={r.url} target="_blank" rel="noopener noreferrer">{r.title}</a>
+              </div>
+              <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">{r.company}</div>
+            </td>
+            <td class="mono" style="font-size:12.5px;">{r.units}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{r.hazard}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const sEl = document.getElementById('rec-search');
+    const bEl = document.getElementById('rec-bat');
+    const rows = Array.from(document.querySelectorAll('#rec-table tbody tr'));
+    function filterRec() {
+      const q = (sEl.value || '').trim().toLowerCase();
+      const b = bEl.value;
+      for (const r of rows) {
+        const okB = b === 'ALL' || r.dataset.bat === 'BAT';
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        r.style.display = okB && okQ ? '' : 'none';
+      }
+    }
+    sEl.addEventListener('input', filterRec);
+    bEl.addEventListener('change', filterRec);
+  </script>
+</BaseLayout>

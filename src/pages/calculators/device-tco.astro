@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Smartphone & Laptop Upgrade Cost-Per-Day (TCO) Calculator"
+  description="Calculate true net monthly and daily ownership cost of flagship smartphones and laptops after trade-in resale value and extended warranties."
+>
+  <div class="page-header">
+    <p class="eyebrow">Tech Economics Calculator</p>
+    <h1>Device Upgrade Total Cost of Ownership (TCO)</h1>
+    <p class="lead">
+      Upgrading a $1,199 smartphone every 2 years vs. holding it for 4 years changes real annual depreciation sharply. Model net ownership cost per day below.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Purchase &amp; Resale Parameters</h3>
+      <div class="field">
+        <label for="price">Retail Price + Tax ($)</label>
+        <input id="price" type="number" value="1299" min="100" step="50" />
+      </div>
+      <div class="field">
+        <label for="warranty">Extended Warranty / Accessories ($)</label>
+        <input id="warranty" type="number" value="200" min="0" step="20" />
+      </div>
+      <div class="field">
+        <label for="resale">Expected Trade-In / Resale Value ($)</label>
+        <input id="resale" type="number" value="350" min="0" step="25" />
+      </div>
+      <div class="field">
+        <label for="years">Ownership Horizon (Years)</label>
+        <input id="years" type="number" value="3.5" min="0.5" max="10" step="0.5" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">True Net Cost Per Day</div>
+      <div class="result-big" id="out-day">$0.90 / day</div>
+      <div class="result-row">
+        <span>Net Ownership Cost</span>
+        <span id="out-net">$1,149</span>
+      </div>
+      <div class="result-row">
+        <span>Effective Monthly Cost</span>
+        <span id="out-mo">$27.36 / mo</span>
+      </div>
+      <div class="result-row">
+        <span>Effective Annual Cost</span>
+        <span id="out-yr">$328 / yr</span>
+      </div>
+      <div class="result-row">
+        <span>Residual Value Retained</span>
+        <span id="out-ret">26.9% of retail</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const pEl = document.getElementById('price');
+    const wEl = document.getElementById('warranty');
+    const rEl = document.getElementById('resale');
+    const yEl = document.getElementById('years');
+
+    function calcTco() {
+      const p = Math.max(1, parseFloat(pEl.value) || 1299);
+      const w = Math.max(0, parseFloat(wEl.value) || 0);
+      const r = Math.max(0, parseFloat(rEl.value) || 0);
+      const y = Math.max(0.25, parseFloat(yEl.value) || 3.5);
+
+      const net = Math.max(0, p + w - r);
+      const perYr = net / y;
+      const perMo = perYr / 12;
+      const perDay = perYr / 365;
+      const retained = (r / p) * 100;
+
+      document.getElementById('out-day').textContent = '$' + perDay.toFixed(2) + ' / day';
+      document.getElementById('out-net').textContent = '$' + Math.round(net).toLocaleString();
+      document.getElementById('out-mo').textContent = '$' + perMo.toFixed(2) + ' / mo';
+      document.getElementById('out-yr').textContent = '$' + Math.round(perYr).toLocaleString() + ' / yr';
+      document.getElementById('out-ret').textContent = retained.toFixed(1) + '% of retail';
+    }
+
+    [pEl, wEl, rEl, yEl].forEach((el) => el.addEventListener('input', calcTco));
+    calcTco();
+  </script>
+</BaseLayout>

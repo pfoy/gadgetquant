@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Display PPI, Megapixels & Retina Viewing Distance Calculator"
+  description="Calculate exact Pixels Per Inch (PPI), pixel pitch in mm, total megapixels, and Retina angular resolution distance for any smartphone, laptop, or desktop monitor."
+>
+  <div class="page-header">
+    <p class="eyebrow">Display Lab Calculator</p>
+    <h1>Display PPI &amp; Retina Viewing Distance</h1>
+    <p class="lead">
+      Enter pixel width, pixel height, and diagonal screen size in inches to compute exact pixel density (PPI), dot pitch, and the distance at which individual pixels become indistinguishable to 20/20 vision (~57 pixels per degree).
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Display Specification Inputs</h3>
+      <div class="field">
+        <label for="wPx">Horizontal Resolution (Pixels)</label>
+        <input id="wPx" type="number" value="3840" min="320" max="15360" step="10" />
+      </div>
+      <div class="field">
+        <label for="hPx">Vertical Resolution (Pixels)</label>
+        <input id="hPx" type="number" value="2160" min="240" max="8640" step="10" />
+      </div>
+      <div class="field">
+        <label for="diag">Screen Diagonal (Inches)</label>
+        <input id="diag" type="number" value="27" min="1.5" max="120" step="0.1" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Pixel Density (PPI)</div>
+      <div class="result-big" id="out-ppi">163.2 PPI</div>
+      <div class="result-row">
+        <span>Total Pixels (Megapixels)</span>
+        <span id="out-mp">8.29 MP</span>
+      </div>
+      <div class="result-row">
+        <span>Pixel Pitch</span>
+        <span id="out-pitch">0.1556 mm</span>
+      </div>
+      <div class="result-row">
+        <span>Retina Viewing Distance (20/20)</span>
+        <span id="out-ret">21.1 in (53.5 cm)</span>
+      </div>
+      <div class="result-row">
+        <span>Sharpness Tier</span>
+        <span id="out-tier">High-DPI Desktop (4K)</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const wEl = document.getElementById('wPx');
+    const hEl = document.getElementById('hPx');
+    const dEl = document.getElementById('diag');
+
+    function calcPpi() {
+      const w = Math.max(1, parseFloat(wEl.value) || 3840);
+      const h = Math.max(1, parseFloat(hEl.value) || 2160);
+      const d = Math.max(0.5, parseFloat(dEl.value) || 27);
+      const diagPx = Math.sqrt(w * w + h * h);
+      const ppi = diagPx / d;
+      const mp = (w * h) / 1e6;
+      const pitchMm = 25.4 / ppi;
+      const retinaIn = 3438 / ppi; // 1 arcminute threshold (~57.3 PPD)
+      const retinaCm = retinaIn * 2.54;
+
+      let tier = 'Standard Density';
+      if (ppi >= 400) tier = 'Ultra-Sharp Smartphone OLED';
+      else if (ppi >= 210) tier = 'Retina Laptop / 5K Studio';
+      else if (ppi >= 140) tier = 'High-DPI Desktop (4K)';
+
+      document.getElementById('out-ppi').textContent = ppi.toFixed(1) + ' PPI';
+      document.getElementById('out-mp').textContent = mp.toFixed(2) + ' MP';
+      document.getElementById('out-pitch').textContent = pitchMm.toFixed(4) + ' mm';
+      document.getElementById('out-ret').textContent = `${retinaIn.toFixed(1)} in (${retinaCm.toFixed(1)} cm)`;
+      document.getElementById('out-tier').textContent = tier;
+    }
+
+    [wEl, hEl, dEl].forEach((el) => el.addEventListener('input', calcPpi));
+    calcPpi();
+  </script>
+</BaseLayout>

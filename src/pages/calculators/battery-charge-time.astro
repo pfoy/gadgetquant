@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="USB-C Battery (mAh to Wh), FAA 100 Wh Airline Limit & Charge Time Calculator"
+  description="Convert power bank mAh to Watt-hours (Wh), check FAA 100 Wh carry-on legality, and estimate USB-PD fast-charge time accounting for Li-ion taper."
+>
+  <div class="page-header">
+    <p class="eyebrow">Power &amp; Battery Calculator</p>
+    <h1>USB-C Battery (mAh to Wh) &amp; Fast-Charge Time</h1>
+    <p class="lead">
+      FAA regulations cap carry-on lithium-ion power banks at 100 Wh (roughly 27,000 mAh at 3.7 V nominal cell voltage). Convert mAh to Wh and model real USB-PD charge duration below.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Battery &amp; Charger Inputs</h3>
+      <div class="field">
+        <label for="mah">Battery Capacity (mAh)</label>
+        <input id="mah" type="number" value="20000" min="500" max="100000" step="500" />
+      </div>
+      <div class="field">
+        <label for="volts">Nominal Cell Voltage (V, Li-ion standard: 3.7V or 3.85V)</label>
+        <input id="volts" type="number" value="3.7" min="3.0" max="24.0" step="0.05" />
+      </div>
+      <div class="field">
+        <label for="watts">USB-PD Charger Input Wattage (W)</label>
+        <input id="watts" type="number" value="65" min="5" max="240" step="5" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Battery Energy Capacity</div>
+      <div class="result-big" id="out-wh">74.0 Wh</div>
+      <div class="result-row">
+        <span>FAA / TSA Carry-On Compliance</span>
+        <span id="out-faa">Allowed in Carry-On (<= 100 Wh)</span>
+      </div>
+      <div class="result-row">
+        <span>Estimated 0% to 80% Charge</span>
+        <span id="out-80">1h 04m</span>
+      </div>
+      <div class="result-row">
+        <span>Estimated 0% to 100% (With CV Taper)</span>
+        <span id="out-100">1h 36m</span>
+      </div>
+      <div class="result-row">
+        <span>Usable Output (~85% Conversion)</span>
+        <span id="out-usable">62.9 Wh (~3.5 phone charges)</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const mEl = document.getElementById('mah');
+    const vEl = document.getElementById('volts');
+    const wEl = document.getElementById('watts');
+
+    function fmtHm(mins) {
+      const h = Math.floor(mins / 60);
+      const m = Math.round(mins % 60);
+      return h > 0 ? `${h}h ${m < 10 ? '0' : ''}${m}m` : `${m} min`;
+    }
+
+    function calcBat() {
+      const mah = Math.max(100, parseFloat(mEl.value) || 20000);
+      const v = Math.max(1, parseFloat(vEl.value) || 3.7);
+      const w = Math.max(5, parseFloat(wEl.value) || 65);
+      const wh = (mah * v) / 1000;
+      const effW = w * 0.88; // thermal/DC-DC charge loss
+      const mins80 = ((wh * 0.8) / effW) * 60;
+      const mins100 = mins80 + ((wh * 0.2) / (effW * 0.4)) * 60; // CV taper phase
+      const usableWh = wh * 0.85;
+      const phoneCharges = usableWh / 17.5;
+
+      let faa = 'Allowed in Carry-On (<= 100 Wh)';
+      if (wh > 160) faa = 'Prohibited on Passenger Aircraft (> 160 Wh)';
+      else if (wh > 100) faa = 'Airline Approval Required (100 to 160 Wh)';
+
+      document.getElementById('out-wh').textContent = wh.toFixed(1) + ' Wh';
+      document.getElementById('out-faa').textContent = faa;
+      document.getElementById('out-80').textContent = fmtHm(mins80);
+      document.getElementById('out-100').textContent = fmtHm(mins100);
+      document.getElementById('out-usable').textContent = `${usableWh.toFixed(1)} Wh (~${phoneCharges.toFixed(1)} phone charges)`;
+    }
+
+    [mEl, vEl, wEl].forEach((el) => el.addEventListener('input', calcBat));
+    calcBat();
+  </script>
+</BaseLayout>

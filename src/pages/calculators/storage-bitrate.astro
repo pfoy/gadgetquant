@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="SSD & SD Card Usable Capacity & 4K Video Bitrate Calculator"
+  description="Convert advertised decimal TB/GB drives into true binary GiB usable capacity and compute recording hours across 4K60 ProRes, 4K H.265, and RAW photography."
+>
+  <div class="page-header">
+    <p class="eyebrow">Storage &amp; Media Calculator</p>
+    <h1>SSD Usable Capacity &amp; 4K Video Recording Time</h1>
+    <p class="lead">
+      Drive makers advertise decimal gigabytes (10<sup>9</sup> bytes) while operating systems report binary gibibytes (2<sup>30</sup> bytes), reducing usable capacity by ~7%. Model real video recording limits below.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Drive &amp; Video Codec Inputs</h3>
+      <div class="field">
+        <label for="capGb">Advertised Drive / Card Capacity (GB, e.g., 1000 = 1 TB)</label>
+        <input id="capGb" type="number" value="1000" min="16" max="32000" step="64" />
+      </div>
+      <div class="field">
+        <label for="codec">Recording Codec / Bitrate Preset</label>
+        <select id="codec">
+          <option value="100" selected>4K 30fps H.265 / HEVC (~100 Mbps)</option>
+          <option value="200">4K 60fps High-Bitrate H.265 (~200 Mbps)</option>
+          <option value="1400">4K 60fps Apple ProRes 422 HQ (~1,400 Mbps)</option>
+          <option value="45">1080p 60fps H.264 (~45 Mbps)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Maximum Recording Duration</div>
+      <div class="result-big" id="out-hrs">21.1 Hours</div>
+      <div class="result-row">
+        <span>True Usable OS Capacity (GiB)</span>
+        <span id="out-gib">931.3 GiB</span>
+      </div>
+      <div class="result-row">
+        <span>Sustained Write Speed Required</span>
+        <span id="out-mbs">12.5 MB/s</span>
+      </div>
+      <div class="result-row">
+        <span>Storage Burn Per Hour</span>
+        <span id="out-gbhr">45.0 GB / hr</span>
+      </div>
+      <div class="result-row">
+        <span>Estimated 25 MB RAW Photos</span>
+        <span id="out-raw">38,000 photos</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const capEl = document.getElementById('capGb');
+    const codEl = document.getElementById('codec');
+
+    function calcStorage() {
+      const capGb = Math.max(1, parseFloat(capEl.value) || 1000);
+      const mbps = Math.max(1, parseFloat(codEl.value) || 100);
+      const bytes = capGb * 1e9;
+      const gib = bytes / Math.pow(1024, 3);
+      const usableGb = capGb * 0.95; // ~5% filesystem reserve
+      const mbs = mbps / 8;
+      const gbPerHr = (mbs * 3600) / 1000;
+      const hrs = usableGb / gbPerHr;
+      const rawPhotos = Math.floor((usableGb * 1000) / 25);
+
+      document.getElementById('out-hrs').textContent = hrs >= 2 ? hrs.toFixed(1) + ' Hours' : Math.round(hrs * 60) + ' Minutes';
+      document.getElementById('out-gib').textContent = gib.toFixed(1) + ' GiB';
+      document.getElementById('out-mbs').textContent = mbs.toFixed(1) + ' MB/s';
+      document.getElementById('out-gbhr').textContent = gbPerHr.toFixed(1) + ' GB / hr';
+      document.getElementById('out-raw').textContent = rawPhotos.toLocaleString() + ' photos';
+    }
+
+    [capEl, codEl].forEach((el) => el.addEventListener('input', calcStorage));
+    calcStorage();
+  </script>
+</BaseLayout>

@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import hwData from '../../data/hardware_companies.json';
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'SEC EDGAR 10-K Hardware, Silicon & Consumer Tech Giants Scoreboard',
+  description: 'Audited annual revenue, net income, R&D expenditure, and profit margins across Apple, NVIDIA, Dell, HP, Intel, Qualcomm, Best Buy, AMD, Garmin, Logitech, Sonos, and GoPro.',
+  creator: { '@type': 'Organization', name: 'U.S. Securities and Exchange Commission (EDGAR)' },
+  dateModified: hwData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Consumer Tech & Silicon Giants SEC 10-K Financials"
+  description="Audited SEC Form 10-K revenue, net income, R&D intensity, and cash flow across Apple, NVIDIA, Dell, HP, Intel, Qualcomm, AMD, Best Buy, Garmin, Logitech, Sonos, and GoPro."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live SEC EDGAR XBRL Form 10-K Filings</p>
+    <h1>Consumer Tech &amp; Silicon Giants Scoreboard</h1>
+    <p class="lead">
+      Audited annual financials across {hwData.companyCount} hardware, semiconductor, and electronics leaders totaling ${(hwData.combinedRevenueB / 1000).toFixed(2)} trillion in annual revenue and ${hwData.combinedRdB} billion in R&amp;D spend.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Combined 12-Co Revenue</div>
+      <div class="kpi-value">${(hwData.combinedRevenueB / 1000).toFixed(2)}T</div>
+      <div class="kpi-sub">${hwData.combinedRevenueB}B audited 10-K</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Combined Net Income</div>
+      <div class="kpi-value" style="color:var(--emerald);">${hwData.combinedNetIncomeB}B</div>
+      <div class="kpi-sub">AAPL &amp; NVDA lead global profits</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Combined Annual R&amp;D</div>
+      <div class="kpi-value" style="color:var(--violet);">${hwData.combinedRdB}B</div>
+      <div class="kpi-sub">Silicon &amp; hardware engineering</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Net Margin</div>
+      <div class="kpi-value">NVDA 55.6%</div>
+      <div class="kpi-sub">$120.07B NI on $215.94B rev</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="hw-search" type="search" placeholder="Filter by ticker (AAPL, NVDA, AMD, QCOM, DELL) or segment..." />
+  </div>
+
+  <div class="table-wrap">
+    <table id="hw-table">
+      <thead>
+        <tr>
+          <th>Ticker</th>
+          <th>Company</th>
+          <th>Segment</th>
+          <th class="num">Revenue</th>
+          <th class="num">Net Income</th>
+          <th class="num">Net Margin</th>
+          <th class="num">R&amp;D Spend</th>
+          <th class="num">FY End</th>
+        </tr>
+      </thead>
+      <tbody>
+        {hwData.companies.map((c) => (
+          <tr data-text={`${c.ticker} ${c.name} ${c.segment}`.toLowerCase()}>
+            <td><span class="chip-pill">{c.ticker}</span></td>
+            <td style="font-weight:700;">{c.name}</td>
+            <td><span class="badge badge-violet">{c.segment}</span></td>
+            <td class="num" style="font-weight:700;">${c.revenueB.toFixed(2)}B</td>
+            <td class="num" style={c.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--emerald);font-weight:700;'}>
+              {c.netIncomeB < 0 ? `-$${Math.abs(c.netIncomeB).toFixed(2)}B` : `$${c.netIncomeB.toFixed(2)}B`}
+            </td>
+            <td class="num">{c.netMarginPct !== null ? `${c.netMarginPct.toFixed(1)}%` : 'N/A'}</td>
+            <td class="num">{c.rdB ? `$${c.rdB.toFixed(2)}B (${c.rdPctRev}%)` : 'N/A'}</td>
+            <td class="num" style="color:var(--ink-muted);">{c.fiscalYearEnd}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('hw-search');
+    const rows = Array.from(document.querySelectorAll('#hw-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      }
+    });
+  </script>
+</BaseLayout>
