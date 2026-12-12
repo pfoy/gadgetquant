@@ -1,0 +1,165 @@
+{
+  "_doc": "GadgetQuant.com desk rotation (modelled on MLQ.ai and GrowthEngineer's rotation + hits architecture). Six desks across 3 groups (A: silicon/hardware, B: security/safety, C: os/earnings) plus the always-on Hits Desk (desks/hitscan.py). Every slot runs: (1) python3 scripts/fetch_data.py (CISA KEV, CPSC recalls, SEC 10-K), (2) GENERAL SWEEP + DEEP DESK CHECK via python3 desks/deskscan.py --slot auto, and (3) HITS SCAN via python3 desks/hitscan.py. Runbook: desks/SLOT.md. Offset to :27 CET so cover generation does not collide with sister newsrooms.",
+  "groups": {
+    "A": {
+      "name": "silicon & hardware",
+      "desks": [
+        "silicon",
+        "hardware"
+      ]
+    },
+    "B": {
+      "name": "security & battery safety",
+      "desks": [
+        "security",
+        "safety"
+      ]
+    },
+    "C": {
+      "name": "OS ecosystems & tech economics",
+      "desks": [
+        "os",
+        "earnings"
+      ]
+    }
+  },
+  "slots": {
+    "00": {
+      "group": "FULL",
+      "why": "18:27 ET: US tech day complete, after-close hardware earnings, late CISA KEV and CPSC postings"
+    },
+    "03": {
+      "group": "A",
+      "why": "21:27 ET: Asia silicon supply chain, TSMC/Samsung/Taiwan component leaks, GPU/CPU launches"
+    },
+    "06": {
+      "group": "B",
+      "why": "00:27 ET: overnight CVE disclosures, vendor security advisories, battery recall follow-ups"
+    },
+    "09": {
+      "group": "FULL",
+      "why": "03:27 ET: overnight catch-up across Asia + Europe morning hardware and regulatory news"
+    },
+    "12": {
+      "group": "C",
+      "why": "06:27 ET: OS beta/RC rollouts, SEC premarket filings, IDC/JPR/Canalys shipment data"
+    },
+    "15": {
+      "group": "A",
+      "why": "09:27 ET: US morning flagship launches, benchmarks, silicon announcements"
+    },
+    "18": {
+      "group": "FULL",
+      "why": "12:27 ET / 09:27 PT: West Coast launch window (Apple, NVIDIA, AMD, Intel, Qualcomm, Valve)"
+    },
+    "21": {
+      "group": "B",
+      "why": "15:27 ET: afternoon CISA KEV updates, Patch Tuesday / OOB fixes, US CPSC recall alerts"
+    }
+  },
+  "sweep": {
+    "feeds": {
+      "Techmeme": "https://www.techmeme.com/feed.xml",
+      "Hacker News 200+": "https://hnrss.org/frontpage?points=200",
+      "The Verge": "https://www.theverge.com/rss/index.xml",
+      "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
+      "Tom's Hardware": "https://www.tomshardware.com/feeds/all",
+      "The Register": "https://www.theregister.com/headlines.atom",
+      "CNBC Tech": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+      "Reuters Tech (GN)": "https://news.google.com/rss/search?q=site:reuters.com+technology+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    "queries": [
+      "(Apple OR NVIDIA OR AMD OR Intel OR Qualcomm OR Samsung OR Sony OR Valve OR Garmin) (launches OR unveils OR recalls OR delays OR bug OR price)",
+      "(CISA OR \"zero-day\" OR \"Patch Tuesday\" OR CVE) (Windows OR iOS OR macOS OR Android OR Chrome OR router OR NAS)",
+      "(CPSC OR recall) (\"power bank\" OR \"lithium-ion\" OR battery OR charger OR e-bike OR speaker)",
+      "(GPU OR DRAM OR DDR5 OR HBM OR OLED OR \"Wi-Fi 7\" OR \"USB-C\") (shipments OR shortage OR price OR benchmark OR spec)"
+    ]
+  },
+  "desks": {
+    "silicon": {
+      "section": "Silicon & Hardware",
+      "scope": "NVIDIA, AMD, Intel, Qualcomm, Apple Silicon, TSMC, Arm, desktop and mobile GPUs, CPUs, NPU benchmarks, HBM/GDDR/DDR5 memory supply and pricing, fab yields, automotive/edge AI silicon",
+      "feeds": {
+        "Tom's Hardware": "https://www.tomshardware.com/feeds/all",
+        "Wccftech": "https://wccftech.com/feed/",
+        "TechPowerUp (GN)": "https://news.google.com/rss/search?q=site:techpowerup.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "VideoCardz (GN)": "https://news.google.com/rss/search?q=site:videocardz.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "NVIDIA Newsroom": "https://nvidianews.nvidia.com/releases.xml",
+        "Chips & Silicon (GN)": "https://news.google.com/rss/search?q=(NVIDIA+OR+AMD+OR+Intel+OR+Qualcomm+OR+TSMC)+(GPU+OR+CPU+OR+chip+OR+wafer+OR+HBM)+when:2d&hl=en-US&gl=US&ceid=US:en"
+      },
+      "queries": [
+        "(NVIDIA OR AMD OR Intel OR Qualcomm) (GPU OR CPU OR Ryzen OR Core OR GeForce OR Radeon OR Snapdragon) (launch OR benchmark OR leak OR price)",
+        "(TSMC OR Samsung Foundry OR Intel Foundry OR SK Hynix OR Micron) (2nm OR 3nm OR HBM OR DDR5 OR GDDR7 OR shortage)",
+        "(\"Jon Peddie\" OR IDC OR Canalys) (GPU OR PC OR smartphone) shipments"
+      ]
+    },
+    "hardware": {
+      "section": "Gaming & Consumer Hardware",
+      "scope": "Flagship smartphones, laptops, OLED/Mini-LED monitors, USB-C PD 3.1 / Thunderbolt 5 / Wi-Fi 7, PlayStation/Valve/Nintendo gaming hardware, Garmin wearables, Sonos/Logitech peripherals, OpenAI/Meta AI hardware",
+      "feeds": {
+        "Apple Newsroom": "https://www.apple.com/newsroom/rss-feed.rss",
+        "9to5Mac": "https://9to5mac.com/feed/",
+        "MacRumors": "https://feeds.macrumors.com/MacRumors-All",
+        "9to5Google": "https://9to5google.com/feed/",
+        "Android Authority": "https://www.androidauthority.com/feed/",
+        "Engadget": "https://www.engadget.com/rss.xml"
+      },
+      "queries": [
+        "(iPhone OR MacBook OR Galaxy OR Pixel OR ThinkPad OR Surface) (launch OR spec OR OLED OR battery OR price)",
+        "(PlayStation OR \"Steam Deck\" OR \"Steam Machine\" OR Valve OR Nintendo OR Garmin OR Sonos OR Logitech) (hardware OR launch OR firmware OR deadline)",
+        "(\"OpenAI hardware\" OR \"Jony Ive\" OR \"Meta glasses\" OR \"Ray-Ban Meta\") (device OR launch OR delay OR specs)"
+      ]
+    },
+    "security": {
+      "section": "Device Security",
+      "scope": "CISA KEV actively exploited vulnerabilities, Apple iOS/macOS/WebKit zero-days, Microsoft Patch Tuesday and emergency OOB updates, Google Chrome/Android security bulletins, consumer routers, NAS appliances, WhatsApp/messaging flaws",
+      "feeds": {
+        "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
+        "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
+        "CISA Alerts (GN)": "https://news.google.com/rss/search?q=CISA+(KEV+OR+%22actively+exploited%22+OR+CVE-2026)+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "Apple/Google/MS Security (GN)": "https://news.google.com/rss/search?q=(Apple+OR+Microsoft+OR+Google+OR+Samsung)+(\"zero-day\"+OR+\"security+update\"+OR+CVE-2026)+when:2d&hl=en-US&gl=US&ceid=US:en"
+      },
+      "queries": [
+        "(\"CISA\" OR \"KEV\") (Apple OR Microsoft OR Google OR Chrome OR Android OR WhatsApp OR Fortinet OR Cisco OR router OR NAS)",
+        "(\"Patch Tuesday\" OR \"emergency update\" OR \"out-of-band\") (Windows OR iOS OR macOS OR Chrome OR Android) CVE"
+      ]
+    },
+    "safety": {
+      "section": "Battery Safety",
+      "scope": "US CPSC consumer electronics and lithium-ion battery recalls, portable USB-C power banks, e-bikes and scooters, button-cell ingestion recalls, thermal runaway investigations, FAA airline battery rules",
+      "feeds": {
+        "CPSC Electronics Recalls (GN)": "https://news.google.com/rss/search?q=CPSC+recall+(battery+OR+%22power+bank%22+OR+charger+OR+speaker+OR+laptop+OR+e-bike)+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "Battery Safety (GN)": "https://news.google.com/rss/search?q=(\"lithium-ion\"+OR+\"power+bank\"+OR+\"button+battery\")+(recall+OR+fire+OR+overheating+OR+FAA)+when:7d&hl=en-US&gl=US&ceid=US:en"
+      },
+      "queries": [
+        "CPSC recalls (\"power bank\" OR Anker OR HALO OR Belkin OR battery OR charger OR e-bike OR scooter) fire",
+        "(\"thermal runaway\" OR \"lithium-ion\" OR \"100 Wh\") (airline OR FAA OR recall OR UL) battery"
+      ]
+    },
+    "os": {
+      "section": "Silicon & OS",
+      "scope": "Apple iOS/macOS/iPadOS/watchOS releases and RCs, Windows 11/12 updates, Android feature drops and security patches, NVIDIA/AMD/Intel GPU driver releases, SteamOS and handheld firmware",
+      "feeds": {
+        "Apple Developer News": "https://developer.apple.com/news/rss/news.rss",
+        "Windows Central": "https://www.windowscentral.com/rss",
+        "Google Blog": "https://blog.google/rss/",
+        "Linux & Drivers (GN)": "https://news.google.com/rss/search?q=(Phoronix+OR+NVIDIA+driver+OR+AMD+Adrenalin+OR+SteamOS)+when:2d&hl=en-US&gl=US&ceid=US:en"
+      },
+      "queries": [
+        "(iOS OR macOS OR iPadOS OR \"Windows 11\" OR Android) (\"release candidate\" OR update OR rollout OR permissions OR privacy OR AI)",
+        "(NVIDIA OR AMD OR Intel) (driver OR DLSS OR FSR OR XeSS OR firmware) update"
+      ]
+    },
+    "earnings": {
+      "section": "Tech Economics",
+      "scope": "Audited SEC 10-K/10-Q/8-K filings, quarterly earnings, R&D spend, margins, and unit shipments for AAPL, NVDA, DELL, HPQ, INTC, AMD, QCOM, BBY, GRMN, LOGI, SONO, GPRO",
+      "feeds": {
+        "Hardware Earnings (GN)": "https://news.google.com/rss/search?q=(Apple+OR+NVIDIA+OR+Dell+OR+HPQ+OR+Intel+OR+AMD+OR+Qualcomm+OR+Best+Buy+OR+Garmin+OR+Logitech+OR+Sonos)+(earnings+OR+revenue+OR+10-K+OR+guidance+OR+shipments)+when:3d&hl=en-US&gl=US&ceid=US:en"
+      },
+      "queries": [
+        "(AAPL OR NVDA OR DELL OR HPQ OR INTC OR AMD OR QCOM OR BBY OR GRMN OR LOGI OR SONO) (earnings OR revenue OR margin OR R&D OR 10-K)",
+        "(PC OR smartphone OR GPU OR server) (shipments OR ASP OR \"price hike\" OR tariff) (IDC OR Gartner OR Canalys OR Counterpoint)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# GadgetQuant Carryover Queue
+# Format: YYYY-MM-DD HH:MM CET | event | angle
+2026-12-14 19:00 CET | Apple iOS 27.3 and macOS 27.3 public rollout | Confirm final build numbers, CVE security patch list, and AI agent permission defaults
+2026-12-14 21:00 CET | CISA KEV deadline for Vite CVE-2026-140097 | Check federal/developer remediation advisories and new KEV additions
+2027-01-05 18:00 CET | CES 2027 keynotes (NVIDIA, AMD, Intel, Qualcomm, Samsung) | Flagship GPU/CPU announcements, Wi-Fi 7, OLED monitor specs and pricing
