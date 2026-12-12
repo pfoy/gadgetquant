@@ -3,169 +3,453 @@
     "slug": "display-ppi-retina-viewing-distance-and-scaling-guide",
     "title": "Display PPI, Pixel Pitch & Retina Distance: How to Choose a Monitor or Laptop Screen",
     "category": "Display Lab",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/laptop-desk.jpg",
     "imageAlt": "High-resolution laptop screen displaying crisp text on a studio desk",
-    "excerpt": "The angular optics behind Retina pixel density, why 27-inch 4K vs. 5K differs on macOS and Windows, and how subpixel layouts affect text clarity.",
+    "excerpt": "The ISO 8596 angular optics behind Retina pixel density, why 27-inch 4K vs. 5K behaves differently on macOS and Windows, and how OLED subpixel geometry affects text clarity.",
     "keyFacts": [
-      { "label": "20/20 Acuity Limit", "value": "~57.3 Pixels / Deg" },
-      { "label": "27-in 4K Density", "value": "163.2 PPI" },
-      { "label": "27-in 5K Density", "value": "217.6 PPI" }
+      { "label": "20/20 Acuity Limit", "value": "57.3 Pixels / Deg" },
+      { "label": "27-in 4K Density", "value": "163.2 PPI (21.1 in)" },
+      { "label": "27-in 5K Density", "value": "217.6 PPI (15.8 in)" }
     ],
     "sections": [
       {
-        "heading": "Why PPI Alone Does Not Tell the Whole Story",
+        "heading": "Why PPI Alone Does Not Measure Perceived Sharpness",
         "paragraphs": [
-          "Pixels Per Inch (PPI) measures physical dot density on the glass, calculated as the square root of (width^2 + height^2) divided by the diagonal screen size in inches. However, perceived sharpness depends equally on viewing distance: a 460 PPI smartphone held 10 inches from your eyes delivers similar angular detail to a 218 PPI studio monitor sitting 22 inches away."
+          "Pixels Per Inch (PPI) quantifies physical dot density on the glass, calculated by taking the diagonal pixel count, sqrt(width^2 + height^2), and dividing by the physical diagonal screen size in inches. For example, a 27-inch 4K UHD monitor (3840 x 2160) has 4,405.8 diagonal pixels across 27 inches, giving 163.2 PPI and a pixel pitch of 0.1556 mm (25.4 mm per inch divided by 163.2).",
+          "Yet physical PPI only tells half the story. The human retina resolves detail by angular spacing rather than linear spacing. Under standard clinical 20/20 visual acuity (ISO 8596), the minimum angle of resolution is 1 arcminute (1/60 of a degree), which equals 60 cycles or roughly 57.3 pixels per degree of horizontal field of view. Converting 1 arcminute into viewing distance produces the Retina threshold formula: Retina Distance (inches) = 3,437.75 / PPI.",
+          "This angular geometry explains why a 460 PPI smartphone held 10 inches from your eyes, a 254 PPI 14-inch laptop sitting 16 inches away, and a 138 PPI 32-inch 4K monitor at 26 inches all appear razor sharp. A 65-inch 4K television sits at just 67.8 PPI, yet from an 8-foot (96-inch) couch it clears the 50.7-inch Retina distance by nearly double."
         ]
       },
       {
-        "heading": "Integer 2x Scaling vs. Fractional Scaling",
+        "heading": "Worked Examples: 27-Inch 1440p vs. 27-Inch 4K vs. 27-Inch 5K",
         "paragraphs": [
-          "Operating systems render UI elements cleanly when the panel hits ~220 PPI (2x Retina) or ~110 PPI (1x standard). A 27-inch 5K display (218 PPI) maps 4 physical pixels cleanly to 1 logical pixel, whereas a 27-inch 4K monitor (163 PPI) requires 1.5x fractional scaling that slightly increases GPU framebuffer workload on macOS."
+          "Consider three monitors that share the exact same 27-inch physical frame on a typical 26-inch deep desk. A 27-inch QHD (2560 x 1440) monitor delivers 108.8 PPI, a 0.2335 mm pixel pitch, and a Retina threshold of 31.6 inches (80.2 cm). Because your eyes sit closer than 31.6 inches, individual pixel stair-stepping remains visible on diagonal curves and small serif fonts.",
+          "Stepping up to a 27-inch 4K (3840 x 2160) panel lifts density by 50% linearly (and 125% in total pixel count, from 3.69 MP to 8.29 MP) to 163.2 PPI. The Retina distance drops to 21.1 inches (53.5 cm), putting normal 24-to-28-inch desk posture comfortably beyond the pixel-visibility threshold.",
+          "Finally, a 27-inch 5K (5120 x 2880) studio monitor packs 14.75 MP at 217.6 PPI and a 15.8-inch Retina distance. Beyond raw sharpness, 218 PPI aligns with exact 2x integer HiDPI scaling (mapping 4 physical pixels to every 1 logical pixel of a 2560 x 1440 workspace)."
+        ]
+      },
+      {
+        "heading": "Integer 2x Scaling vs. Fractional Scaling on macOS and Windows",
+        "paragraphs": [
+          "Operating systems handle high-DPI monitors differently, which is why the same 27-inch 4K monitor feels subtly different on Windows 11 than on macOS. Windows renders vector UI and DirectWrite fonts natively at fractional scale factors (125%, 150%, 175%), so a 27-inch 4K monitor at 150% scaling produces a crisp 2560 x 1440 equivalent workspace with minimal GPU overhead.",
+          "macOS Retina rendering is optimized for exact 2x integer multiples: 110 PPI for 1x non-Retina monitors and 218 to 220 PPI for 2x Retina displays. When you run a 27-inch 4K (163 PPI) monitor at the popular 'looks like 2560 x 1440' setting on macOS, the compositor first renders an internal 5K (5120 x 2880) framebuffer and then downsamples it to 3840 x 2160. Modern Apple Silicon M-series GPUs handle that downsampling effortlessly, though eagle-eyed users comparing side-by-side against a native 5K panel can still detect faint softness on 1-pixel UI hairlines."
+        ]
+      },
+      {
+        "heading": "Why Subpixel Geometry Can Undermine High PPI on OLED Panels",
+        "paragraphs": [
+          "Standard IPS and VA LCD monitors arrange red, green, and blue subpixels in neat vertical RGB stripes that match ClearType and macOS subpixel antialiasing assumptions. Modern desktop OLED monitors depart from this layout: Samsung QD-OLED panels use a triangular RGB subpixel arrangement, while LG WOLED panels add a fourth white subpixel (RWBG or RGWB).",
+          "At 109 PPI (27-inch 1440p OLED or 34-inch 3440x1440 ultrawide), non-stripe subpixels produce visible green top edges and magenta bottom edges on high-contrast black-on-white text. Moving to 4K 32-inch (138 PPI) or 4K 27-inch (163 PPI) shrinks each subpixel cluster enough that color fringing nearly disappears at normal viewing distance. Similarly, smartphone OLEDs use PenTile Diamond subpixels that share red and blue emitters, which is why flagship phones target 450+ PPI so that even the sparser color channels clear the 300 PPI handheld Retina mark."
+        ]
+      },
+      {
+        "heading": "Matching Monitor Size, Desk Depth, and Refresh Rate",
+        "paragraphs": [
+          "Before buying a display, measure your actual eye-to-screen distance with a tape measure rather than guessing. If your desk is shallow (20 to 24 inches), a 27-inch 4K or 5K panel keeps the entire screen inside a comfortable 35-to-40-degree horizontal field of view without neck strain. Deeper 30-inch studio desks pair naturally with 32-inch 4K (138 PPI) or 32-inch 6K (216 PPI) displays.",
+          "Also weigh refresh rate and dimming method alongside pixel density. A 120 Hz or 240 Hz panel makes scrolling text and cursor tracking noticeably clearer than a 60 Hz panel of identical PPI, and flicker-sensitive readers should verify whether an OLED monitor or laptop uses DC dimming or high-frequency PWM dimming."
         ]
       }
+    ],
+    "table": {
+      "heading": "Primary Display PPI, Pixel Pitch & Retina Distance Reference",
+      "headers": ["Display Class", "Resolution", "Megapixels", "PPI", "Pixel Pitch", "Retina Dist."],
+      "rows": [
+        ["24\" Full HD Office", "1920 x 1080", "2.07 MP", "91.8", "0.2767 mm", "37.4 in (95 cm)"],
+        ["27\" QHD Gaming", "2560 x 1440", "3.69 MP", "108.8", "0.2335 mm", "31.6 in (80 cm)"],
+        ["32\" 4K UHD", "3840 x 2160", "8.29 MP", "137.7", "0.1845 mm", "25.0 in (63 cm)"],
+        ["27\" 4K UHD", "3840 x 2160", "8.29 MP", "163.2", "0.1556 mm", "21.1 in (54 cm)"],
+        ["27\" 5K Studio", "5120 x 2880", "14.75 MP", "217.6", "0.1167 mm", "15.8 in (40 cm)"],
+        ["14.2\" Pro Laptop", "3024 x 1964", "5.94 MP", "254.0", "0.1000 mm", "13.5 in (34 cm)"],
+        ["6.3\" Flagship OLED", "2622 x 1206", "3.16 MP", "458.1", "0.0554 mm", "7.5 in (19 cm)"]
+      ]
+    },
+    "checklist": [
+      "Measure your exact eye-to-monitor distance and confirm it exceeds 3,437.75 / PPI for pixel-free text.",
+      "On macOS, target ~218 PPI (27-inch 5K or 32-inch 6K) for zero-overhead integer 2x Retina scaling, or use 27-inch 4K at 150% scaled workspace.",
+      "If buying an OLED desktop monitor primarily for coding or writing, choose 4K (138 to 166 PPI) over 1440p (109 PPI) to minimize subpixel text fringing.",
+      "Verify DisplayPort 1.4/2.1 or USB4/Thunderbolt cable bandwidth so 4K/5K panels run at full 10-bit RGB 4:4:4 chroma without subsampling."
+    ],
+    "sources": [
+      { "label": "ISO 8596 Visual Acuity Standard (1 arcminute threshold)", "url": "https://www.iso.org/standard/69042.html" }
+    ],
+    "relatedLinks": [
+      { "label": "Display PPI & Retina Calculator", "href": "/calculators/display-ppi/" },
+      { "label": "OLED vs. Mini-LED Spec", "href": "/glossary/oled-vs-mini-led/" },
+      { "label": "PWM Dimming Explained", "href": "/glossary/pwm-dimming/" },
+      { "label": "LTPO 120Hz Explained", "href": "/glossary/ltpo-120hz/" }
     ]
   },
   {
     "slug": "usb-c-power-delivery-mah-to-wh-and-faa-airline-limits",
     "title": "USB-C Power Delivery, mAh to Wh Conversion & FAA 100 Wh Airline Battery Rules",
     "category": "Power & Batteries",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/battery-pack.jpg",
     "imageAlt": "Lithium-ion rechargeable battery packs used in portable electronics",
-    "excerpt": "How to convert power bank mAh ratings into legal Watt-hours, why constant-voltage taper slows the last 20% of charging, and how to fly safely with spare batteries.",
+    "excerpt": "How to convert power bank mAh into legal Watt-hours under FAA 49 CFR 175.10(a)(18), why USB-PD 3.1 EPR reaches 240 W, and why CC/CV tapering slows the final 20% of charging.",
     "keyFacts": [
-      { "label": "Conversion Formula", "value": "Wh = (mAh x V) / 1000" },
-      { "label": "FAA Carry-On Cap", "value": "100 Wh (~27,000 mAh)" },
-      { "label": "USB-PD 3.1 Max", "value": "240 W (48V / 5A)" }
+      { "label": "Energy Formula", "value": "Wh = (mAh x V) / 1000" },
+      { "label": "FAA Carry-On Cap", "value": "100 Wh (49 CFR 175.10)" },
+      { "label": "USB-PD 3.1 EPR Max", "value": "240 W (48V / 5A)" }
     ],
     "sections": [
       {
-        "heading": "Why Watt-Hours Beat mAh for Comparisons",
+        "heading": "Why Watt-Hours (Wh) Beat mAh for Every Battery Comparison",
         "paragraphs": [
-          "Milliamp-hours (mAh) only measure electrical charge at a specific cell voltage (typically 3.7 V for lithium-ion packs). Without knowing voltage, mAh cannot measure stored energy. Multiplying mAh by nominal voltage and dividing by 1,000 gives true Watt-hours (Wh), the exact figure TSA and FAA inspectors check at airport security."
+          "Consumer power banks advertise capacity in milliamp-hours (mAh) because big five-digit numbers like 20,000 mAh look impressive on retail packaging. In electrical engineering, however, mAh only measures electric charge, not energy. Without knowing the nominal cell voltage (V), a mAh rating is incomplete. Two batteries both labeled 10,000 mAh can hold wildly different amounts of energy if one uses 3.7 V single-series lithium-ion cells (37.0 Wh) and the other uses a 14.8 V 4-cell laptop pack (148.0 Wh).",
+          "To convert mAh into true Watt-hours, multiply mAh by nominal cell voltage and divide by 1,000: Wh = (mAh * V) / 1,000. Standard cylindrical 18650 and 21700 power bank cells operate at 3.6 V to 3.7 V nominal, while modern smartphone pouch cells operate at 3.85 V to 3.91 V nominal. That is why a 20,000 mAh power bank (74.0 Wh at 3.7 V) stores just under four times the energy of a 5,000 mAh smartphone (19.25 Wh at 3.85 V) before conversion losses."
         ]
       },
       {
-        "heading": "Why 80% to 100% Takes Almost as Long as 0% to 80%",
+        "heading": "FAA 49 CFR 175.10(a)(18) Airline Lithium-Ion Limits Explained",
         "paragraphs": [
-          "Lithium-ion cells charge in two phases: Constant Current (CC) fast charging up to roughly 75-80% state of charge, followed by Constant Voltage (CV) tapering where current steadily drops to prevent lithium plating and thermal runaway."
+          "Under U.S. Department of Transportation hazardous materials regulations (49 CFR 175.10(a)(18)) and FAA PackSafe rules, airline security enforces strict Watt-hour limits on lithium-ion batteries. Every spare lithium-ion battery and external USB power bank rated at 100 Wh or less is permitted in carry-on baggage only, and strictly prohibited in checked luggage. At 3.7 V nominal cell voltage, 100 Wh equals 27,027 mAh, which is why flagship travel power banks are deliberately sized at 25,000 to 27,000 mAh (92.5 to 99.9 Wh).",
+          "Batteries rated between 101 Wh and 160 Wh (roughly 27,300 to 43,200 mAh at 3.7 V) require explicit airline approval before boarding and are capped at a maximum of two spare batteries per passenger, again in carry-on baggage only. Any lithium-ion battery exceeding 160 Wh is completely prohibited on passenger aircraft in both cabin and cargo holds. Spare packs must also be protected from short-circuiting using original packaging, terminal tape, or individual protective pouches."
+        ]
+      },
+      {
+        "heading": "Where 15% to 20% of Power Bank Capacity Disappears",
+        "paragraphs": [
+          "Buyers often wonder why a 20,000 mAh power bank only recharges a 5,000 mAh phone roughly 3.1 to 3.5 times instead of 4.0 times. Energy suffers two sequential DC-DC conversion penalties. First, the power bank's boost converter steps its 3.7 V internal cells up to 9 V, 15 V, or 20 V over USB-PD, losing roughly 8% to 10% as heat. Second, the smartphone's charging IC steps that USB voltage back down to ~4.2 V to charge its internal cell, losing another 6% to 8%.",
+          "Multiplying those efficiencies leaves roughly 82% to 86% net usable energy delivered to the receiving battery. On a 74.0 Wh (20,000 mAh) pack, realistic usable output is approximately 62.9 Wh. Divided by a typical 17.5 to 19.3 Wh flagship smartphone battery, you get 3.3 to 3.6 full 0-to-100% charges."
+        ]
+      },
+      {
+        "heading": "Constant Current vs. Constant Voltage (CC/CV) Fast-Charge Taper",
+        "paragraphs": [
+          "Lithium-ion cells cannot safely accept maximum wattage all the way to 100%. During the Constant Current (CC) stage from 0% to roughly 75-80%, cell voltage rises steadily while the charger delivers near-maximum negotiated power (for example, 65 W or 140 W minus ~12% thermal loss). Once the cell hits its peak voltage ceiling (~4.2 V to 4.45 V depending on chemistry), the controller switches to Constant Voltage (CV) mode.",
+          "In CV mode, voltage stays locked while current tapers downward exponentially to prevent metallic lithium plating on the anode and dangerous heat buildup. As a result, charging a 74 Wh power bank on a 65 W USB-PD adapter takes about 62 minutes to reach 80%, yet requires another ~39 minutes to trickle through the final 20%."
+        ]
+      },
+      {
+        "heading": "USB-PD 3.1 Extended Power Range (EPR) and E-Marker Cables",
+        "paragraphs": [
+          "Standard Power Range (SPR) USB-C Power Delivery topped out at 100 W (20 V at 5 A). USB-PD 3.1 Extended Power Range (EPR) keeps current capped at 5 A and introduces three higher fixed voltage rails: 28 V (140 W), 36 V (180 W), and 48 V (240 W), plus Adjustable Voltage Supply (AVS) in 100 mV increments.",
+          "To prevent connector arcing at 28 V to 48 V, USB-PD 3.1 requires an EPR-certified e-marker microchip inside the USB-C cable. If you plug a legacy 60 W or 100 W cable into a 140 W charger and laptop, the digital handshake automatically clamps power down to the cable's safe limit."
         ]
       }
+    ],
+    "table": {
+      "heading": "FAA 49 CFR 175.10(a)(18) & USB-PD 3.1 Quick Reference",
+      "headers": ["Battery / Charger Class", "Energy / Power", "Approx. mAh (3.7V)", "Airline Rule", "Typical Use Case"],
+      "rows": [
+        ["Compact Pocket Bank", "37.0 Wh", "10,000 mAh", "Carry-on only (<=100 Wh)", "1.7 to 1.8 smartphone charges"],
+        ["Laptop Travel Bank", "74.0 Wh", "20,000 mAh", "Carry-on only (<=100 Wh)", "1 laptop + 1 phone top-up"],
+        ["FAA Flight-Max Bank", "99.9 Wh", "27,000 mAh", "Carry-on only (<=100 Wh)", "Max legal TSA/FAA pack w/o approval"],
+        ["Cinema / Station Pack", "101 to 160 Wh", "27.3k to 43.2k mAh", "Airline approval (max 2)", "Field cameras, drones, backup packs"],
+        ["Large Power Station", "> 160 Wh", "> 43,243 mAh", "Prohibited on passenger flights", "Home backup / camping (ground ship)"]
+      ]
+    },
+    "checklist": [
+      "Always check the printed Wh label on your power bank before flying; TSA can confiscate unlabeled banks if Wh cannot be verified.",
+      "Pack all spare lithium-ion power banks and e-cigarettes strictly in carry-on luggage, never in checked bags.",
+      "Pair 140 W to 240 W chargers with USB-IF certified 240 W EPR e-marker cables to unlock 28 V to 48 V fast charging.",
+      "Cross-check portable battery brands against live US CPSC lithium-ion recall notices before purchasing budget packs."
+    ],
+    "sources": [
+      { "label": "FAA PackSafe Lithium-Ion Battery Rules (49 CFR 175.10)", "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries" },
+      { "label": "USB-IF USB Power Delivery 3.1 Specification", "url": "https://www.usb.org/document-library/usb-power-delivery" }
+    ],
+    "relatedLinks": [
+      { "label": "Battery mAh to Wh & FAA Calculator", "href": "/calculators/battery-charge-time/" },
+      { "label": "2026 CPSC Battery Recalls", "href": "/recalls/" },
+      { "label": "USB-PD 3.1 EPR Glossary", "href": "/glossary/usb-pd-3-1-epr/" },
+      { "label": "Si/C Silicon-Carbon Batteries", "href": "/glossary/silicon-carbon-battery/" }
     ]
   },
   {
     "slug": "pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency",
     "title": "PC Power Supply Sizing: ATX 3.1 GPU Transient Spikes & 80+ Efficiency Curves",
     "category": "PC Hardware",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/gpu-hardware.jpg",
     "imageAlt": "High-wattage graphics card hardware installed for workstation power testing",
-    "excerpt": "Why a 450 W GPU can briefly pull 800 W in sub-millisecond excursions and how to pick the quietest, most efficient power supply wattage.",
+    "excerpt": "Why a 450 W to 575 W GPU can trigger 200% microsecond excursions, how Intel ATX 3.1 and 12V-2x6 prevent connector failures, and how to calculate real annual electricity costs at US EIA tariffs.",
     "keyFacts": [
       { "label": "Peak Efficiency Band", "value": "45% to 65% Load" },
-      { "label": "ATX 3.1 Excursion", "value": "2x Rated GPU Power" },
-      { "label": "80+ Gold Target", "value": "~90% Efficiency" }
+      { "label": "ATX 3.1 Excursion", "value": "200% Rated (100 us)" },
+      { "label": "US EIA Avg Tariff", "value": "$0.1817 / kWh" }
     ],
     "sections": [
       {
-        "heading": "Why You Should Never Size a PSU Right at TDP",
+        "heading": "Why Sizing a PSU Strictly at Component TDP Fails",
         "paragraphs": [
-          "Adding CPU TDP and GPU TDP gives sustained average power, not instantaneous peak demand. Modern graphics cards switch between idle and full boost clocks in microseconds, triggering transient current spikes up to 2x rated TDP that trip over-current protection on undersized PSUs.",
-          "Targeting roughly 1.45x your combined DC system draw lands your rig right in the 50-65% sweet spot of the 80+ efficiency curve while keeping PSU cooling fans whisper quiet."
+          "Adding up CPU Thermal Design Power (TDP) and GPU board power gives sustained thermal average draw, not instantaneous electrical current demand. Modern graphics cards dynamically ramp thousands of shader cores and GDDR7 memory chips from idle to full boost clocks in less than a millisecond. Those sudden transitions create brief current surges called transient power excursions.",
+          "On legacy ATX 2.x power supplies, a 450 W GPU pulling a 900 W spike for 100 microseconds often tripped Over-Current Protection (OCP) or Over-Power Protection (OPP), causing sudden black-screen reboots during gaming or AI rendering even when average system draw looked safely under the PSU wattage sticker."
+        ]
+      },
+      {
+        "heading": "Intel ATX 3.1 Power Excursion Rules and the 12V-2x6 Connector",
+        "paragraphs": [
+          "Intel's ATX 3.0 and ATX 3.1 Power Supply Design Guides solved transient shutdowns by making excursion tolerance mandatory. Every compliant ATX 3.1 PSU must sustain 200% of its rated power for 100 microseconds, 180% for 1 millisecond, 160% for 10 milliseconds, and 120% for 100 milliseconds without tripping protection circuits or dropping 12 V rail voltage out of specification.",
+          "ATX 3.1 also replaces the original 12VHPWR GPU connector with the revised 12V-2x6 header (rated up to 600 W at 12 V / 50 A). By shortening the four sideband sense pins by 1.5 mm and lengthening the twelve main power terminals by 0.25 mm, a partially seated plug disconnects the sense circuit first, preventing the GPU from drawing high current across a loose, high-resistance contact. ATX 3.1 also adjusts minimum hold-up time from 17 ms to 12 ms."
+        ]
+      },
+      {
+        "heading": "The 1.45x Sizing Formula and 80+ Efficiency Curves",
+        "paragraphs": [
+          "A practical engineering rule for sizing a quiet, long-lived gaming or AI workstation PSU is: Peak DC Load = GPU TDP + CPU Peak Package Power + 100 W (motherboard, DDR5 RAM, NVMe drives, pump, and case fans). Multiply Peak DC Load by 1.45 and round up to the next standard PSU tier (650 W, 750 W, 850 W, 1,000 W, 1,200 W, or 1,300 W).",
+          "That 1.45x multiplier lands heavy gaming loads right near 60% to 70% of PSU capacity, which sits directly inside the flat peak of the 80+ efficiency curve. At 50% load on 115 V AC, 80+ Gold delivers 90% efficiency, 80+ Platinum delivers 92%, and 80+ Titanium delivers 94%. Running a PSU at 55% instead of 95% load also cuts internal waste heat, keeps acoustic fan curves near silent, and extends electrolytic capacitor lifespan."
+        ]
+      },
+      {
+        "heading": "Worked Electricity Cost Math Using US EIA Tariffs",
+        "paragraphs": [
+          "Wall AC power always exceeds internal DC component load because of conversion loss: Wall AC = Peak DC / Efficiency. For a high-end 4K rig drawing 350 W (GPU) + 150 W (CPU) + 100 W (platform) = 600 W DC on an 80+ Gold unit (90% efficient), wall draw equals 667 W (0.667 kW).",
+          "At 4 heavy load hours per day across 365 days, that workstation consumes 0.667 kW * 4 * 365 = 973 kWh per year. Using the U.S. Energy Information Administration (EIA) Electric Power Monthly Table 5.6.A national residential average of $0.1817/kWh, annual electricity cost is $176.86. In lower-cost hydroelectric or Midwestern markets ($0.13/kWh), the same rig costs $126.53/year; in high-tariff regions like New England or California ($0.28 to $0.40/kWh), it climbs to $272 to $389/year."
+        ]
+      },
+      {
+        "heading": "When Upgrading From 80+ Gold to Platinum or Titanium Pays Back",
+        "paragraphs": [
+          "Stepping from 80+ Gold (90% efficiency) to 80+ Titanium (94% efficiency) on a 600 W DC rig reduces wall draw from 667 W to 638 W, saving 29 W during heavy load. At 4 hours daily and $0.1817/kWh, that equals 42 kWh or ~$7.69 saved per year. If the Titanium PSU costs $120 more upfront, pure electricity payback takes over 15 years. Titanium units make strong financial sense primarily for 24/7 home servers, AI inference nodes, or users paying over $0.30/kWh."
         ]
       }
+    ],
+    "table": {
+      "heading": "Worked PSU Sizing & Annual Electricity Cost by Build Tier (4 hrs/day, US EIA $0.1817/kWh)",
+      "headers": ["PC Build Tier", "GPU + CPU TDP", "Peak DC (+100W)", "Recommended PSU", "Wall AC (90%)", "Annual kWh / Cost"],
+      "rows": [
+        ["1080p / Esports Build", "160 W + 65 W", "325 W", "550 W ATX 3.1", "361 W", "527 kWh ($95.80/yr)"],
+        ["Midrange 1440p Rig", "220 W + 95 W", "415 W", "650 W ATX 3.1", "461 W", "673 kWh ($122.32/yr)"],
+        ["High-End 4K Rig", "350 W + 150 W", "600 W", "1,000 W ATX 3.1", "667 W", "973 kWh ($176.86/yr)"],
+        ["Flagship AI / 4K Rig", "575 W + 200 W", "875 W", "1,300 W ATX 3.1", "972 W", "1,419 kWh ($257.91/yr)"]
+      ]
+    },
+    "checklist": [
+      "Choose a native ATX 3.1 power supply with a direct 12V-2x6 cable for any GPU rated above 350 W TDP.",
+      "Size your PSU at roughly 1.45x combined Peak DC load to stay near the 50% to 70% efficiency sweet spot.",
+      "Seat the 12V-2x6 plug completely flush with zero visible gap and avoid sharp cable bends within 35 mm of the GPU socket.",
+      "Check your local utility bill's $/kWh rate before comparing 80+ Gold vs. Titanium upgrades for 24/7 workloads."
+    ],
+    "sources": [
+      { "label": "US EIA Electric Power Monthly Table 5.6.A (Residential Electricity Rates)", "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" },
+      { "label": "Intel ATX 3.1 Multi-Rail Desktop Power Supply Design Guide", "url": "https://edc.intel.com/content/www/us/en/design/ipla/software-development-platforms/client/platforms/alder-lake-desktop/atx-version-3-0-multi-rail-desktop-platform-power-supply-design-guide/" }
+    ],
+    "relatedLinks": [
+      { "label": "PC PSU & Electricity Calculator", "href": "/calculators/pc-power-wattage/" },
+      { "label": "ATX 3.1 & 12V-2x6 Glossary", "href": "/glossary/atx-3-1-12v-2x6/" },
+      { "label": "HBM3E & GPU VRAM Bandwidth", "href": "/glossary/hbm3e-vram-bandwidth/" },
+      { "label": "NVIDIA (NVDA) 10-K Profile", "href": "/companies/nvda/" }
     ]
   },
   {
     "slug": "cisa-kev-vs-cvss-how-to-prioritize-device-security-patches",
     "title": "CISA KEV vs. CVSS Scores: How to Prioritize Real-World Device Security Patches",
     "category": "Device Security",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/cyber-server.jpg",
     "imageAlt": "Network security hardware rack running enterprise firmware",
-    "excerpt": "Why a CVSS 7.5 flaw on the CISA KEV list demands far faster patching than an unexploited CVSS 9.8 theoretical bug.",
+    "excerpt": "Why a CVSS 7.5 flaw on the federal CISA KEV catalog demands immediate patching ahead of an unexploited CVSS 9.8 theoretical bug, backed by live 2026 KEV telemetry.",
     "keyFacts": [
-      { "label": "Catalog Size", "value": "1,826 Exploited CVEs" },
-      { "label": "2026 Additions", "value": "342 New CVEs" },
-      { "label": "Key Signal", "value": "Active In-Wild Abuse" }
+      { "label": "CISA KEV Catalog", "value": "1,826 Exploited CVEs" },
+      { "label": "2026 KEV Additions", "value": "342 Active CVEs" },
+      { "label": "Ransomware-Linked", "value": "364 Confirmed CVEs" }
     ],
     "sections": [
       {
-        "heading": "Severity vs. Active Exploitation",
+        "heading": "Why Patching Strictly by CVSS 9.0+ Breaks Down",
         "paragraphs": [
-          "Tens of thousands of CVEs are disclosed every year, yet fewer than 5% are ever weaponized in real attacks. The CISA Known Exploited Vulnerabilities (KEV) catalog filters out theoretical noise and flags strictly the vulnerabilities confirmed to be actively exploited by threat actors or ransomware crews right now."
+          "The Common Vulnerability Scoring System (CVSS v3.1 and v4.0) assigns every disclosed software or firmware flaw a theoretical severity score from 0.0 to 10.0 based on attack vector, privileges required, user interaction, and potential impact. Because security researchers publish roughly 35,000 to 45,000 new CVEs every year, more than half of which score 7.0 (High) or higher, patching exclusively by CVSS score buries IT teams and device owners in thousands of bugs that attackers never actually weaponize.",
+          "Empirical threat data shows that fewer than 1% of all published CVEs ever appear in confirmed real-world exploitation campaigns. Relying purely on CVSS treats a theoretical 9.8 bug in an obscure debug library as more urgent than a 7.5 browser or VPN authentication bypass that ransomware crews are actively exploiting across the internet today."
         ]
       },
       {
-        "heading": "Patching Consumer Routers, Phones, and Browsers",
+        "heading": "How the CISA Known Exploited Vulnerabilities (KEV) Catalog Works",
         "paragraphs": [
-          "For everyday users and IT teams alike, enabling automatic OS and browser updates closes the vast majority of Apple WebKit, Google Chrome, and Windows KEV entries within days of release. Home routers and NAS appliances pose higher risk because they often require manual firmware checks."
+          "Under Binding Operational Directive 22-01 (BOD 22-01), the U.S. Cybersecurity and Infrastructure Security Agency (CISA) maintains the Known Exploited Vulnerabilities (KEV) catalog. A CVE only enters the KEV catalog when three strict conditions are met: it has an assigned CVE identifier, there is reliable evidence of active in-the-wild exploitation, and there is a clear remediation action (patch, update, or mitigation) available from the vendor.",
+          "As of CISA catalog version 2026.12.11, the KEV list tracks 1,826 actively exploited vulnerabilities, including 342 newly added in 2026 and 364 explicitly linked to ransomware campaigns. Federal Civilian Executive Branch (FCEB) agencies are legally required to remediate new KEV listings by CISA's assigned due date, typically 14 to 21 days for standard additions and as little as 3 days for acute edge-device zero-days."
+        ]
+      },
+      {
+        "heading": "Where Real-World Exploits Concentrate Across Vendors",
+        "paragraphs": [
+          "Live CISA KEV telemetry reveals a clear split between consumer endpoint targets and enterprise edge appliances. On consumer and workforce endpoints, Microsoft leads the entire catalog with 395 KEV entries (45 added in 2026, 118 ransomware-linked across Windows, Exchange, and Office), followed by Apple with 96 entries (primarily WebKit, iOS, and macOS kernel bugs) and Google with 77 entries (heavily concentrated in the Chromium V8 JavaScript engine and Android).",
+          "On network perimeters, Cisco (105 KEV entries across IOS XE, ASA, and FTD), Ivanti (38 entries across Connect Secure VPN and EPMM), and Fortinet (33 entries, 14 ransomware-linked across FortiOS, FortiManager, and FortiAnalyzer) represent the highest-impact breach vectors because a single unpatched internet-facing firewall or VPN appliance grants direct entry into an internal network without phishing a single user."
+        ]
+      },
+      {
+        "heading": "Building a Three-Tier Patching Playbook (KEV + EPSS + CVSS)",
+        "paragraphs": [
+          "Security teams and power users get the best risk reduction by layering three signals instead of relying on CVSS alone. Tier 1 (Emergency, 24 to 72 hours): Any CVE on the CISA KEV catalog affecting your OS, browser, phone, VPN, or router, with ransomware-flagged KEVs patched first. Tier 2 (High Priority, 7 to 14 days): Non-KEV vulnerabilities with high EPSS (Exploit Prediction Scoring System) probability above 10% and internet exposure. Tier 3 (Standard Monthly Cycle): Routine High/Medium CVSS bugs on internal-only systems.",
+          "For everyday consumers, enabling automatic updates on iOS, Android, macOS, Windows, and Chromium browsers automatically closes the vast majority of Apple, Google, and Microsoft KEV entries within days. The biggest blind spot in most homes and small offices is network hardware: Wi-Fi routers, NAS boxes, smart cameras, and printers frequently require manual firmware checks or replacement once the vendor ends security support."
         ]
       }
+    ],
+    "table": {
+      "heading": "CVSS Score vs. CISA KEV Catalog vs. EPSS Comparison",
+      "headers": ["Framework", "What It Measures", "Annual Volume", "Best Operational Use"],
+      "rows": [
+        ["CISA KEV Catalog", "Confirmed active exploitation in the wild", "~300 to 350 CVEs / yr (1,826 total)", "Immediate Tier-1 emergency patching & ransomware defense"],
+        ["EPSS (FIRST.org)", "30-day probability of exploitation (0-100%)", "Scored daily across all CVEs", "Proactive Tier-2 patching before KEV weaponization"],
+        ["CVSS v3.1 / v4.0", "Theoretical impact & exploitability (0-10)", "~35,000 to 45,000 CVEs / yr", "Baseline severity context & compliance classification"]
+      ]
+    },
+    "checklist": [
+      "Treat every CISA KEV listing affecting your operating system, browser, or edge firewall as a Tier-1 patch regardless of CVSS score.",
+      "Restart Chrome, Edge, and Safari after background security downloads; browser zero-day patches remain inactive until relaunch.",
+      "Disable internet-facing admin web panels (HTTP/HTTPS/SSH) on Cisco, Fortinet, Ivanti, and home routers.",
+      "Monitor GadgetQuant's live vendor security patch hubs for Apple, Microsoft, Google, Cisco, Fortinet, and Linux."
+    ],
+    "sources": [
+      { "label": "CISA Known Exploited Vulnerabilities (KEV) Catalog & BOD 22-01", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }
+    ],
+    "relatedLinks": [
+      { "label": "Live CISA KEV Tracker", "href": "/security/" },
+      { "label": "Apple Security Patch Hub", "href": "/security/apple/" },
+      { "label": "Microsoft Security Patch Hub", "href": "/security/microsoft/" },
+      { "label": "Fortinet Security Patch Hub", "href": "/security/fortinet/" },
+      { "label": "CVSS vs. KEV Glossary", "href": "/glossary/cvss-vs-kev/" }
     ]
   },
   {
     "slug": "decimal-gb-vs-binary-gib-and-4k-video-bitrate-math",
     "title": "Decimal GB vs. Binary GiB & 4K Video Bitrates: Storage Math Explained",
     "category": "Storage & Media",
-    "updatedAt": "2026-12-11",
-    "readTime": "4 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "6 min read",
     "image": "/images/smartphone-lab.jpg",
     "imageAlt": "Modern mobile devices used for 4K video capture and storage testing",
-    "excerpt": "Why your brand-new 1 TB SSD shows 931 GB in Windows and how to convert Mbps video bitrates into gigabytes per hour.",
+    "excerpt": "Why a brand-new 1 TB SSD shows 931 GiB in Windows under NIST/IEC 80000-13 rules, how to convert Mbps video bitrates into GB/hour, and why 4K60 ProRes 422 HQ requires 1,768 Mbps.",
     "keyFacts": [
-      { "label": "1 TB Decimal in GiB", "value": "931.3 GiB (~7% less)" },
-      { "label": "Mbps to MB/s", "value": "Divide by 8" },
-      { "label": "100 Mbps Burn Rate", "value": "45 GB / Hour" }
+      { "label": "1 TB Decimal in GiB", "value": "931.3 GiB (-6.87%)" },
+      { "label": "Mbps to GB / Hour", "value": "Multiply by 0.45" },
+      { "label": "4K60 ProRes 422 HQ", "value": "1,768 Mbps (795.6 GB/hr)" }
     ],
     "sections": [
       {
-        "heading": "The 7% Storage Shrink Explained",
+        "heading": "The 7% to 9% Storage Shrink Explained by NIST and IEC 80000-13",
         "paragraphs": [
-          "Hardware manufacturers define 1 gigabyte as 1,000,000,000 bytes (base-10), while binary file systems define 1 gibibyte (GiB) as 1,073,741,824 bytes (2^30). As a result, a 1 TB drive always displays roughly 931.3 GiB before formatting overhead, and a 2 TB drive displays 1,862.6 GiB."
+          "Every buyer who installs a brand-new 1 TB NVMe SSD in Windows notices the drive immediately reports roughly 931 GB instead of 1,000 GB. Nothing is defective or missing. Storage manufacturers follow the International System of Units (SI) decimal standard documented by NIST, where 1 gigabyte (GB) equals 10^9 = 1,000,000,000 bytes and 1 terabyte (TB) equals 10^12 = 1,000,000,000,000 bytes.",
+          "Windows Explorer, by contrast, counts storage in binary powers of two defined by IEC 80000-13 as gibibytes (1 GiB = 2^30 = 1,073,741,824 bytes) and tebibytes (1 TiB = 2^40 = 1,099,511,627,776 bytes), while still displaying the familiar 'GB' and 'TB' labels. Dividing 10^12 bytes by 2^30 bytes yields 931.32 GiB (a 6.87% apparent drop at the gigabyte tier, and 9.05% when expressed as 0.9095 TiB). macOS reports SI decimal GB directly, which is why the exact same external SSD reads 1 TB on a Mac and 931 GB on Windows."
         ]
       },
       {
-        "heading": "Bits vs. Bytes in Video Recording",
+        "heading": "Converting Camera Bitrates (Mbps) to Write Speed (MB/s) and GB/Hour",
         "paragraphs": [
-          "Video bitrates are quoted in megabits per second (Mbps), while storage cards are measured in megabytes (MB). Divide Mbps by 8 to get MB/s, then multiply by 3.6 to get gigabytes per hour: a 200 Mbps 4K60 H.265 stream writes at 25 MB/s and consumes 90 GB every hour."
+          "A second unit trap catches filmmakers and photographers: video codecs are quoted in megabits per second (Mbps, lowercase b), whereas SSDs and SD cards are rated in megabytes per second (MB/s, uppercase B). Because 1 byte equals 8 bits, divide any bitrate in Mbps by 8 to get the required sustained write speed in MB/s.",
+          "To find hourly storage consumption in decimal gigabytes per hour, multiply MB/s by 3,600 seconds and divide by 1,000, which simplifies to a single memorable constant: GB/hour = Bitrate (Mbps) * 0.45. A 100 Mbps 4K30 H.265 stream writes at 12.5 MB/s and burns 45.0 GB/hour; a 200 Mbps 4K60 10-bit H.265 stream writes at 25.0 MB/s and burns 90.0 GB/hour."
+        ]
+      },
+      {
+        "heading": "Verified Apple ProRes 422 & 422 HQ 4K60 Bandwidth Math",
+        "paragraphs": [
+          "Intra-frame editing codecs like Apple ProRes skip inter-frame temporal compression so editing timelines scrub smoothly, at the cost of massive data rates. According to the official Apple ProRes White Paper, UHD 3840x2160 at 59.94 fps ProRes 422 targets 1,178 Mbps (147.3 MB/s, or 530.1 GB/hour), while ProRes 422 HQ targets 1,768 Mbps (221.0 MB/s, or 795.6 GB/hour).",
+          "At 795.6 GB/hour, a 1 TB external SSD (allowing 5% for exFAT/APFS metadata and wear-leveling headroom, leaving ~950 GB usable) holds just 72 minutes of 4K60 ProRes 422 HQ footage. Furthermore, standard SD UHS-I V30 cards (30 MB/s minimum) and even UHS-II V90 cards (90 MB/s minimum) cannot keep up; you need CFexpress Type B media or a sustained-write USB 3.2 Gen 2 (10 Gbps) / USB4 SSD."
+        ]
+      },
+      {
+        "heading": "Why QLC Pseudo-SLC Caches Drop Frames on Long Takes",
+        "paragraphs": [
+          "Peak sequential speeds printed on SSD boxes measure bursts into a fast pseudo-SLC cache, not continuous recording across the entire drive. On QLC NAND SSDs without dedicated DRAM cache, once the SLC buffer fills after 50 to 150 GB of continuous video, direct-to-QLC write speed can plunge to 80 to 160 MB/s, causing cameras to abort 4K60 ProRes recording mid-take. For professional video capture, always choose TLC NAND drives with dedicated DRAM cache and verified sustained write speeds above 400 MB/s."
         ]
       }
+    ],
+    "table": {
+      "heading": "Decimal vs. Binary Storage Capacity & Verified 4K Recording Times",
+      "headers": ["Advertised Size", "Exact Binary (GiB)", "4K30 H.265 (100 Mbps)", "4K60 H.265 (200 Mbps)", "4K60 ProRes 422 HQ (1,768 Mbps)"],
+      "rows": [
+        ["256 GB", "238.4 GiB", "5.4 hours", "2.7 hours", "18 minutes"],
+        ["512 GB", "476.8 GiB", "10.8 hours", "5.4 hours", "37 minutes"],
+        ["1 TB (1,000 GB)", "931.3 GiB", "21.1 hours", "10.6 hours", "72 minutes"],
+        ["2 TB (2,000 GB)", "1,862.6 GiB", "42.2 hours", "21.1 hours", "2.4 hours"],
+        ["4 TB (4,000 GB)", "3,725.3 GiB", "84.4 hours", "42.2 hours", "4.8 hours"]
+      ]
+    },
+    "checklist": [
+      "Multiply advertised decimal GB by 0.9313 to preview exact Windows binary GiB capacity before buying.",
+      "Multiply camera Mbps bitrate by 0.45 to estimate decimal GB per hour, and divide by 8 for required sustained MB/s.",
+      "Match SD card Video Speed Class (V30 = 30 MB/s, V60 = 60 MB/s, V90 = 90 MB/s) strictly above your camera's MB/s write rate.",
+      "Use TLC NAND SSDs with DRAM cache (never QLC DRAM-less drives) for sustained 4K60 ProRes 422 HQ external capture."
+    ],
+    "sources": [
+      { "label": "NIST Reference on SI Decimal vs. IEC Binary Prefixes", "url": "https://physics.nist.gov/cuu/Units/binary.html" },
+      { "label": "Apple ProRes Official White Paper (Target Bitrates)", "url": "https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf" }
+    ],
+    "relatedLinks": [
+      { "label": "Storage & 4K Bitrate Calculator", "href": "/calculators/storage-bitrate/" },
+      { "label": "NVMe DRAM Cache Glossary", "href": "/glossary/nvme-dram-cache/" },
+      { "label": "PCIe 5.0 Lanes Glossary", "href": "/glossary/pcie-5-0-lanes/" },
+      { "label": "USB4 vs. Thunderbolt 5", "href": "/glossary/usb4-vs-thunderbolt-5/" }
     ]
   },
   {
     "slug": "how-to-read-semiconductor-and-hardware-sec-10k-filings",
     "title": "How to Analyze Semiconductor & Consumer Hardware SEC 10-K Filings",
     "category": "Silicon & Hardware",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/silicon-wafer.jpg",
     "imageAlt": "Semiconductor wafer illustrating silicon manufacturing economics",
-    "excerpt": "Why fabless chip designers earn 30% to 55% net margins while PC assemblers earn 4% to 5%, and how R&D intensity predicts next-cycle winners.",
+    "excerpt": "Why fabless chip designers earn 30% to 55% net margins while PC OEMs earn 4% to 5%, how R&D intensity separates foundry IDMs from integrators, and how to read audited SEC EDGAR 10-K cash conversion.",
     "keyFacts": [
-      { "label": "Tracked Cohort Rev", "value": "$1.06 Trillion" },
+      { "label": "12-Co Audited Rev", "value": "$1.06 Trillion" },
       { "label": "Fabless Margin Leader", "value": "NVDA 55.6% / QCOM 31.6%" },
       { "label": "PC OEM Margins", "value": "DELL 5.2% / HPQ 4.0%" }
     ],
     "sections": [
       {
-        "heading": "Ecosystem Lock-In vs. Commodity Assembly",
+        "heading": "Why Business Model Determines Hardware Profit Margins",
         "paragraphs": [
-          "Across consumer hardware, gross and net margins track proprietary silicon and software lock-in. Apple combines custom M-series and A-series chips with high-margin recurring services to sustain a 27.6% net margin on $478.8 billion in sales. Commodity Windows PC assemblers that buy standardized CPUs, GPUs, and OS licenses capture 4% to 5% net margins."
+          "Across the 12 hardware, semiconductor, and consumer electronics leaders tracked in GadgetQuant's live SEC EDGAR 10-K scoreboard ($1,055.4B combined annual revenue, $281.7B net income, and $102.9B annual R&D), net profit margins span an extraordinary 70-percentage-point range from -14.3% (GoPro) to +55.6% (NVIDIA). That spread is not random; it reflects where each company sits in the silicon value chain.",
+          "Fabless semiconductor leaders that own proprietary architectures and software ecosystems capture the highest margins. NVIDIA converts $215.94B of revenue into $120.07B of GAAP net income (55.6% net margin) by pairing data center AI GPUs with CUDA software lock-in. Qualcomm sustains a 31.6% net margin ($13.63B net income on $43.12B revenue) by combining Snapdragon silicon with high-margin cellular patent licensing. Apple achieves a 27.6% net margin ($132.18B net income on $478.83B revenue) by designing custom Arm silicon in-house and attaching recurring Services revenue."
         ]
       },
       {
-        "heading": "Watching R&D Intensity",
+        "heading": "Commodity System Integrators and Electronics Retailers",
         "paragraphs": [
-          "Leading chipmakers routinely reinvest 15% to 25% of revenue directly into next-node R&D. Comparing R&D dollars against operating cash flow reveals which silicon vendors can self-fund multi-billion-dollar mask sets and packaging transitions without diluting shareholders."
+          "Move downstream to PC and server integrators that purchase merchant CPUs, GPUs, DRAM, and operating systems from external suppliers, and margins compress structurally. Dell Technologies generates $113.54B in revenue yet retains a 5.2% net margin ($5.94B net income), while HP Inc. earns 4.0% ($2.42B on $60.53B). At the retail layer, Best Buy converts $41.69B of revenue into $1.07B of net income (2.6% net margin) with no standalone hardware R&D line item.",
+          "By contrast, niche vertical hardware specialists that control specialized sensors, firmware, and distribution channels avoid commodity pricing. Garmin delivers a 23.0% net margin ($1.66B net income on $7.25B revenue) across endurance GPS wearables, marine electronics, and FAA-certified aviation cockpits, while Logitech sustains a 14.7% net margin in productivity and gaming peripherals."
+        ]
+      },
+      {
+        "heading": "Reading R&D Intensity: Fabless vs. Integrated Device Manufacturer (IDM)",
+        "paragraphs": [
+          "R&D intensity (annual R&D expense divided by total revenue) reveals how capital- and engineering-heavy a company's roadmap is. Leading fabless chip designers reinvest roughly 9% to 24% of revenue into engineering: Qualcomm spends 23.7% ($10.21B), AMD spends 23.4% ($8.09B), Apple spends 9.6% ($45.77B in absolute dollars, the largest R&D budget in the cohort), and NVIDIA spends 8.6% ($18.50B, compressed as a percentage purely because revenue surged past $215B).",
+          "Intel illustrates the unique burden of an Integrated Device Manufacturer (IDM) operating internal leading-edge fabs alongside CPU design: Intel invests 26.1% of revenue ($13.77B on $52.85B sales) into R&D while reporting a -0.5% GAAP net margin (-$0.27B). When analyzing an IDM 10-K, always read R&D alongside capital expenditures (CapEx) and gross margin to gauge whether leading-edge wafer yields are improving."
+        ]
+      },
+      {
+        "heading": "Operating Cash Flow Conversion: The Quality-of-Earnings Check",
+        "paragraphs": [
+          "GAAP net income can be distorted by acquisition amortization (such as AMD's Xilinx intangibles), stock-based compensation, or deferred tax adjustments. Comparing Operating Cash Flow (OCF) against GAAP Net Income (Cash Conversion = OCF / Net Income) exposes true cash generation.",
+          "Apple generates $145.10B in OCF on $132.18B of net income (110% cash conversion). AMD converts $4.33B of GAAP net income into $7.71B of OCF (178% conversion) because non-cash acquisition amortization lowers GAAP profit without draining cash. Dell generates $11.19B of OCF on $5.94B of net income (188% conversion) thanks to negative working-capital inventory discipline. Conversely, negative operating cash flow alongside negative net income (such as GoPro at -$0.02B OCF and -$0.09B net income) signals acute balance-sheet pressure."
         ]
       }
+    ],
+    "table": {
+      "heading": "Audited SEC EDGAR 10-K Hardware Value-Chain Comparison",
+      "headers": ["Company (Ticker)", "Business Model", "Revenue", "Net Margin", "R&D % Rev", "OCF Margin"],
+      "rows": [
+        ["NVIDIA (NVDA)", "Fabless AI & GPU Silicon", "$215.94B", "55.6%", "8.6%", "47.6%"],
+        ["Qualcomm (QCOM)", "Fabless Mobile + IP Licensing", "$43.12B", "31.6%", "23.7%", "25.8%"],
+        ["Apple (AAPL)", "Vertical Silicon + Devices + Services", "$478.83B", "27.6%", "9.6%", "30.3%"],
+        ["Garmin (GRMN)", "Vertical Niche Hardware & Avionics", "$7.25B", "23.0%", "15.5%", "22.5%"],
+        ["AMD (AMD)", "Fabless CPU / GPU / AI Silicon", "$34.64B", "12.5%", "23.4%", "22.3%"],
+        ["Dell (DELL)", "PC & AI Server Integrator", "$113.54B", "5.2%", "2.8%", "9.9%"],
+        ["Intel (INTC)", "IDM (Internal Fabs + x86 CPUs)", "$52.85B", "-0.5%", "26.1%", "18.4%"]
+      ]
+    },
+    "checklist": [
+      "Always pull audited annual figures directly from SEC EDGAR XBRL Form 10-K filings rather than non-GAAP press release headlines.",
+      "Compare net margin against peers in the exact same manufacturing tier (fabless vs. IDM vs. system integrator vs. retailer).",
+      "Check Operating Cash Flow / Net Income to spot non-cash amortization effects (like AMD) or working-capital stress.",
+      "Evaluate R&D spend in both absolute dollars and percentage of revenue to see who can self-fund next-node silicon tape-outs."
+    ],
+    "sources": [
+      { "label": "U.S. SEC EDGAR CompanyFacts XBRL 10-K Database", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ],
+    "relatedLinks": [
+      { "label": "SEC 10-K Tech Giants Scoreboard", "href": "/companies/" },
+      { "label": "Apple (AAPL) 10-K Profile", "href": "/companies/aapl/" },
+      { "label": "NVIDIA (NVDA) 10-K Profile", "href": "/companies/nvda/" },
+      { "label": "Intel (INTC) 10-K Profile", "href": "/companies/intc/" },
+      { "label": "AMD (AMD) 10-K Profile", "href": "/companies/amd/" }
     ]
   }
 ]

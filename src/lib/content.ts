@@ -27,6 +27,14 @@ export interface GuideArticle {
   excerpt: string;
   keyFacts: { label: string; value: string }[];
   sections: { heading: string; paragraphs: string[] }[];
+  table?: {
+    heading: string;
+    headers: string[];
+    rows: string[][];
+  };
+  checklist?: string[];
+  sources?: { label: string; url: string }[];
+  relatedLinks?: { label: string; href: string }[];
 }
 
 export function getAllNews(): NewsArticle[] {
