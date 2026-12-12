@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { GLOSSARY_TERMS, getGlossaryTerm } from '../../data/glossary';
+import { CALCULATORS, SITE_URL } from '../../config';
+import { getAllGuides } from '../../lib/content';
+
+export function getStaticPaths() {
+  return GLOSSARY_TERMS.map((term) => ({
+    params: { slug: term.slug },
+    props: { term },
+  }));
+}
+
+const { term } = Astro.props;
+const allGuides = getAllGuides();
+const relatedTerms = term.relatedTermSlugs
+  .map((s) => getGlossaryTerm(s))
+  .filter((t): t is NonNullable<typeof t> => Boolean(t));
+const relatedCalcs = CALCULATORS.filter((c) => (term.relatedCalcSlugs || []).includes(c.slug));
+const relatedGuides = allGuides.filter((g) => (term.relatedGuideSlugs || []).includes(g.slug));
+
+const pageTitle = `${term.term}: Hardware Spec Explained & Benchmarks`;
+const pageDesc = term.summary;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Glossary', item: `${SITE_URL}/glossary/` },
+      { '@type': 'ListItem', position: 3, name: term.term, item: `${SITE_URL}/glossary/${term.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    name: term.term,
+    description: term.summary,
+    inDefinedTermSet: `${SITE_URL}/glossary/`,
+    url: `${SITE_URL}/glossary/${term.slug}/`,
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/glossary/">Hardware &amp; Spec Glossary</a> / <span>{term.shortName}</span>
+  </div>
+
+  <div class="page-header">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+      <span class="badge badge-violet">{term.category}</span>
+      <span class="chip-pill">SPEC REFERENCE</span>
+    </div>
+    <h1>{term.term}</h1>
+    <p class="lead">{term.summary}</p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:26px;">
+    {term.keySpecs.map((spec) => (
+      <div class="kpi-card">
+        <div class="kpi-label">{spec.label}</div>
+        <div class="kpi-value" style="font-size:1.12rem;line-height:1.25;">{spec.value}</div>
+      </div>
+    ))}
+  </div>
+
+  <div class="card" style="margin-bottom:26px;">
+    <p class="eyebrow">Engineering Breakdown</p>
+    <h2 style="font-size:1.28rem;margin-bottom:12px;">How {term.shortName} Works</h2>
+    <div class="prose">
+      {term.explanation.map((p) => (
+        <p>{p}</p>
+      ))}
+    </div>
+  </div>
+
+  {term.comparisonTable && (
+    <>
+      <div class="section-head">
+        <h2>Quantitative Spec Comparison</h2>
+        <span class="section-link">{term.category}</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:28px;">
+        <table>
+          <thead>
+            <tr>
+              {term.comparisonTable.headers.map((h) => (
+                <th>{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {term.comparisonTable.rows.map((row) => (
+              <tr>
+                {row.map((cell, idx) => (
+                  <td style={idx === 0 ? 'font-weight:700;' : ''}>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
+  <div class="takeaway-box" style="margin-bottom:28px;">
+    <p class="eyebrow" style="margin-bottom:6px;">Buyer &amp; Engineering Checklist</p>
+    <h3 style="margin-bottom:10px;">What to Verify Before Buying</h3>
+    <ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.7;">
+      {term.buyingTips.map((tip) => (
+        <li style="margin-bottom:6px;">{tip}</li>
+      ))}
+    </ul>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Related Tools &amp; Guides</p>
+      <h3 style="margin-bottom:10px;">Calculators &amp; Deep Dives</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14.5px;line-height:1.8;">
+        {relatedCalcs.map((c) => (
+          <li>
+            <a href={`/calculators/${c.slug}/`}><strong>{c.title}</strong></a> (Calculator)
+          </li>
+        ))}
+        {relatedGuides.map((g) => (
+          <li>
+            <a href={`/guides/${g.slug}/`}><strong>{g.title}</strong></a> (Guide)
+          </li>
+        ))}
+        <li>
+          <a href="/security/">Live CISA KEV Device Security Tracker</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Related Specs</p>
+      <h3 style="margin-bottom:10px;">Continue Reading in the Glossary</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        {relatedTerms.map((rt) => (
+          <a href={`/glossary/${rt.slug}/`} class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">
+            {rt.shortName} &rarr;
+          </a>
+        ))}
+      </div>
+      <a href="/glossary/" class="section-link">Browse All {GLOSSARY_TERMS.length} Glossary Specs &rarr;</a>
+    </div>
+  </div>
+</BaseLayout>

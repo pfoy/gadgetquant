@@ -11,6 +11,7 @@ export const NAV_LINKS = [
   { label: 'Recalls', href: '/recalls/' },
   { label: 'Tech Giants', href: '/companies/' },
   { label: 'Calculators', href: '/calculators/' },
+  { label: 'Glossary', href: '/glossary/' },
   { label: 'News', href: '/news/' },
   { label: 'Guides', href: '/guides/' },
 ];

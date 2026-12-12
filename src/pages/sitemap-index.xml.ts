@@ -3,6 +3,7 @@ import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import hwData from '../data/hardware_companies.json';
 import { SECURITY_VENDORS } from '../data/security_vendors';
+import { GLOSSARY_TERMS } from '../data/glossary';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -12,6 +13,7 @@ export const GET: APIRoute = () => {
     '/recalls/',
     '/companies/',
     '/calculators/',
+    '/glossary/',
     '/news/',
     '/guides/',
     '/about/',
@@ -27,6 +29,7 @@ export const GET: APIRoute = () => {
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
     ...hwData.companies.map((c) => ({ path: `/companies/${c.ticker.toLowerCase()}/`, lastmod: today })),
     ...SECURITY_VENDORS.map((v) => ({ path: `/security/${v.slug}/`, lastmod: today })),
+    ...GLOSSARY_TERMS.map((t) => ({ path: `/glossary/${t.slug}/`, lastmod: today })),
     ...CALCULATORS.map((c) => ({ path: `/calculators/${c.slug}/`, lastmod: today })),
     ...getAllNews().map((n) => ({ path: `/news/${n.slug}/`, lastmod: n.publishedAt.slice(0, 10) })),
     ...getAllGuides().map((g) => ({ path: `/guides/${g.slug}/`, lastmod: g.updatedAt.slice(0, 10) })),

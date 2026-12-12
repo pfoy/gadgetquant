@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { GLOSSARY_TERMS, GLOSSARY_CATEGORIES } from '../../data/glossary';
+import { SITE_URL } from '../../config';
+
+const pageTitle = 'Consumer Hardware, Silicon & Security Spec Glossary';
+const pageDesc = `Quantitative engineering glossary covering ${GLOSSARY_TERMS.length} essential hardware, display, battery, connectivity, silicon, and security specifications including OLED vs. Mini-LED, PWM dimming, LTPO 120Hz, Thunderbolt 5, USB-PD 3.1 EPR, PCIe 5.0, ATX 3.1, Wi-Fi 7 MLO, and CISA KEV.`;
+
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTermSet',
+  name: 'GadgetQuant Consumer Hardware & Spec Glossary',
+  description: pageDesc,
+  url: `${SITE_URL}/glossary/`,
+  hasDefinedTerm: GLOSSARY_TERMS.map((t) => ({
+    '@type': 'DefinedTerm',
+    name: t.term,
+    description: t.summary,
+    url: `${SITE_URL}/glossary/${t.slug}/`,
+  })),
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={collectionSchema}>
+  <div class="page-header">
+    <p class="eyebrow">Hardware Engineering Reference ({GLOSSARY_TERMS.length} Specs)</p>
+    <h1>Consumer Hardware &amp; Spec Glossary</h1>
+    <p class="lead">
+      No-fluff, quantitative definitions and benchmark tables for modern display, battery, USB-C power, PCIe/NVMe storage, Wi-Fi 7, AI silicon, and device security specifications.
+    </p>
+  </div>
+
+  <div class="filter-bar" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+    <input
+      id="glossary-search"
+      type="search"
+      placeholder="Search specs (OLED, PWM, Thunderbolt 5, USB-PD, PCIe 5.0, ATX 3.1, Wi-Fi 7, HBM3E, KEV)..."
+      style="flex:1;min-width:260px;"
+    />
+  </div>
+
+  <div id="glossary-cats" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;">
+    <button type="button" class="badge badge-emerald cat-btn" data-cat="all" style="border:none;cursor:pointer;padding:6px 11px;">
+      All ({GLOSSARY_TERMS.length})
+    </button>
+    {GLOSSARY_CATEGORIES.map((cat) => {
+      const count = GLOSSARY_TERMS.filter((t) => t.category === cat).length;
+      return count > 0 ? (
+        <button type="button" class="badge badge-violet cat-btn" data-cat={cat} style="border:none;cursor:pointer;padding:6px 11px;">
+          {cat} ({count})
+        </button>
+      ) : null;
+    })}
+  </div>
+
+  <div id="glossary-grid" class="grid-3" style="margin-bottom:30px;">
+    {GLOSSARY_TERMS.map((t) => (
+      <article
+        class="card glossary-card"
+        data-cat={t.category}
+        data-text={`${t.term} ${t.shortName} ${t.category} ${t.summary}`.toLowerCase()}
+        style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;"
+      >
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <span class="badge badge-violet">{t.category}</span>
+            <span class="mono" style="font-size:11px;color:var(--ink-muted);">{t.keySpecs[0]?.value}</span>
+          </div>
+          <h2 style="font-size:1.12rem;margin:0 0 8px;">
+            <a href={`/glossary/${t.slug}/`} style="color:var(--ink);">{t.term}</a>
+          </h2>
+          <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;line-height:1.58;">
+            {t.summary}
+          </p>
+        </div>
+        <div style="padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+          <a href={`/glossary/${t.slug}/`} class="section-link">Read Spec &amp; Benchmarks &rarr;</a>
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('glossary-search');
+    const cards = Array.from(document.querySelectorAll('.glossary-card'));
+    const btns = Array.from(document.querySelectorAll('.cat-btn'));
+    let activeCat = 'all';
+
+    function applyFilter() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const c of cards) {
+        const matchCat = activeCat === 'all' || c.dataset.cat === activeCat;
+        const matchText = !q || (c.dataset.text || '').includes(q);
+        c.style.display = matchCat && matchText ? 'flex' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', applyFilter);
+    for (const b of btns) {
+      b.addEventListener('click', () => {
+        activeCat = b.dataset.cat || 'all';
+        for (const x of btns) {
+          x.classList.remove('badge-emerald');
+          x.classList.add('badge-violet');
+        }
+        b.classList.remove('badge-violet');
+        b.classList.add('badge-emerald');
+        applyFilter();
+      });
+    }
+  </script>
+</BaseLayout>
