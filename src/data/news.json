@@ -1,5 +1,109 @@
 [
   {
+    "slug": "cisa-adds-active-whatsapp-android-flaw-cve-2026-23871-to-kev-catalog",
+    "title": "CISA Adds Active WhatsApp Android Flaw CVE-2026-23871 to KEV Catalog",
+    "category": "Device Security",
+    "publishedAt": "2026-12-12T11:45:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/whatsapp-android-security.jpg",
+    "imageAlt": "Matte black Android smartphone on a dark security testing desk showing network protection telemetry",
+    "excerpt": "Active exploitation of CVE-2026-23871 via crafted Click to WhatsApp ad replies leaks Android device IP addresses, prompting a December 23 CISA patch deadline.",
+    "keyTakeaways": [
+      "CISA added Meta Platforms WhatsApp vulnerability CVE-2026-23871 to its Known Exploited Vulnerabilities catalog on December 9, 2026 with a December 23 federal patch deadline.",
+      "The improper input validation flaw (CWE-20, CVSS 3.5) affects WhatsApp for Android and WhatsApp Business for Android versions prior to 2.26.17.4.",
+      "Attackers abuse crafted Click to WhatsApp ad-reply messages referencing external media URLs to force target Android phones to reveal their IP addresses."
+    ],
+    "body": [
+      "The US Cybersecurity and Infrastructure Security Agency (CISA) has escalated an actively exploited Meta WhatsApp for Android vulnerability, CVE-2026-23871, into its Known Exploited Vulnerabilities (KEV) catalog. Added on December 9, 2026, the advisory sets a mandatory December 23, 2026 remediation deadline for federal civilian agencies and serves as an urgent update signal for Android users worldwide.",
+      "Tracked as an improper input validation weakness (CWE-20), CVE-2026-23871 affects both consumer WhatsApp for Android and WhatsApp Business for Android builds prior to version 2.26.17.4. Despite carrying a modest CVSS 3.5 base severity score because it does not enable remote code execution or direct account takeover, CISA cataloged the bug after confirming real-world weaponization.",
+      "According to CISA and NVD technical disclosures, the flaw occurs when an attacker sends media hosted on an attacker-controlled URL inside a crafted Click to WhatsApp ad-reply message. Once rendered in a target chat thread, the unpatched Android client automatically fetches the external resource, leaking the victim device's IP address and network metadata directly to the attacker's server.",
+      "Threat analysts report that the IP-exposure vector has been paired with targeted spam and social-engineering campaigns to make fraudulent outreach appear legitimate while profiling victim networks. Android users and enterprise mobile device administrators should verify immediately via Google Play that WhatsApp and WhatsApp Business are updated to version 2.26.17.4 or newer, and monitor GadgetQuant's live CISA KEV Security Tracker for active mobile deadlines."
+    ],
+    "sources": [
+      { "label": "CISA Known Exploited Vulnerabilities Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" },
+      { "label": "NIST NVD CVE-2026-23871 Detail", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871" }
+    ]
+  },
+  {
+    "slug": "14000-ankerwork-s500-speakers-recalled-over-lithium-ion-fire-risk",
+    "title": "14,000 AnkerWork S500 Speakers Recalled Over Lithium-Ion Fire Risk",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-12T11:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/ankerwork-speaker-recall.jpg",
+    "imageAlt": "Circular black and silver portable conference speaker on a hardware battery testing workbench",
+    "excerpt": "US CPSC Recall #27116 covers 14,000 AnkerWork S500 Model A3305 conference speakers sold for $220, offering a full refund or $249.99 Anker gift card.",
+    "keyTakeaways": [
+      "Fantasia Trading LLC and the US CPSC recalled roughly 14,000 AnkerWork S500 Portable Conference Speakers (Model A3305, Recall #27116) over lithium-ion battery overheating.",
+      "Sold between December 2022 and August 2024 on Amazon, Walmart, and eBay for about $220, the units drew 14 overheating reports with no injuries reported.",
+      "Owners can claim a full cash refund via PayPal or a $249.99 gift card for Anker, Soundcore, or Eufy products at soundcore.com/recall3305."
+    ],
+    "body": [
+      "The US Consumer Product Safety Commission (CPSC) and Fantasia Trading LLC have issued Recall #27116 covering approximately 14,000 AnkerWork S500 Portable Conference Speakers due to lithium-ion battery overheating and fire hazards. The affected hardware carries model number A3305 printed on the rear housing and features a low-profile rounded black speaker grille with a metallic silver side frame and four front control buttons.",
+      "The recalled conference speakers retailed for roughly $220 online through Amazon.com, Walmart.com, eBay.com, and third-party distributors between December 2022 and August 2024. Fantasia Trading disclosed 14 separate reports of internal batteries overheating during ownership, though no consumer injuries have been reported to date.",
+      "Consumers who own an AnkerWork S500 (A3305) are instructed to unplug and stop using the speaker immediately. To process a claim through the official portal at soundcore.com/recall3305 (or via support@soundcore.com and 800-988-7973), owners must write the word Recalled across the chassis in permanent marker and upload a photo clearly displaying the model number, serial number, and marking.",
+      "Approved claimants can choose between a full purchase-price cash refund delivered via PayPal or a $249.99 store gift card redeemable across Anker, Soundcore, and Eufy gear. Because damaged or defective lithium-ion packs can trigger thermal runaway inside waste compactors, CPSC explicitly warns owners never to place recalled speakers in household trash, curbside recycling, or retail battery drop-off boxes, and instead to use a local municipal household hazardous waste (HHW) facility."
+    ],
+    "sources": [
+      { "label": "US CPSC Official Recall #27116", "url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards" },
+      { "label": "Soundcore Official Model A3305 Recall Portal", "url": "https://www.soundcore.com/recall3305" }
+    ]
+  },
+  {
+    "slug": "sony-launches-128gb-playstation-portal-player-with-firmware-8-0",
+    "title": "Sony Launches 128GB PlayStation Portal Player With Firmware 8.0",
+    "category": "Gaming Hardware",
+    "publishedAt": "2026-12-12T11:15:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/playstation-portal-midnight.jpg",
+    "imageAlt": "Midnight black handheld game streaming console with ergonomic split grips on a minimalist desk",
+    "excerpt": "Sony drops Remote from its regional Portal branding on December 10, adding 128GB storage in Midnight Black alongside global Firmware 8.0.0 cloud upgrades.",
+    "keyTakeaways": [
+      "Sony released a refreshed Midnight Black PlayStation Portal Player with 128GB internal storage in Japan (39,980 JPY) and South Korea (378,000 KRW) on December 10, 2026.",
+      "Dropping Remote from the regional name reflects standalone PlayStation Plus Premium PS5 cloud streaming, though the Qualcomm chip still does not run native offline PS5 games.",
+      "Global System Software Update 8.0.0 unlocks cloud streaming for child accounts via PlayStation Family controls, adds a streamlined Quick Menu, and refines virtual touchpad input."
+    ],
+    "body": [
+      "Sony has quietly refreshed its handheld streaming ecosystem with a new 128GB hardware revision in Asia and a global firmware upgrade that deepens standalone cloud play. Released on December 10, 2026 in Japan for 39,980 yen (tax included) and South Korea for 378,000 won, the Midnight Black revision drops the word Remote from its regional branding, shifting to PlayStation Portal Player.",
+      "The headline hardware addition is 128GB of onboard flash storage, which Sony describes as preparation for future functionality. Despite the expanded local capacity, the refreshed handheld retains a streaming-class Qualcomm system-on-chip rather than native console silicon, meaning users still cannot download and execute full PS5 titles offline. The regional models also enforce local language and regional PlayStation Network account requirements.",
+      "Globally, the standard PlayStation Portal remains priced at $249.99 MSRP with its 8-inch 1080p 60Hz LCD touchscreen, full DualSense adaptive triggers and haptic feedback, and PlayStation Link wireless audio support. Owners can stream games either over local Wi-Fi from an existing PS5 console or directly from Sony's servers with a PlayStation Plus Premium subscription.",
+      "Alongside the hardware revision, Sony rolled out System Software Update 8.0.0 worldwide in early December. The firmware unlocks PlayStation Plus Premium cloud streaming for child accounts managed through PlayStation Family parental controls, introduces a faster redesigned Quick Menu for device status checks, and improves press-and-hold responsiveness on the virtual dual touchpad."
+    ],
+    "sources": [
+      { "label": "Sony PlayStation Portal Official Hardware Page", "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/" },
+      { "label": "PlayStation Portal System Software Update Notes", "url": "https://www.playstation.com/en-us/support/hardware/psportal/system-software-info/" }
+    ]
+  },
+  {
+    "slug": "apple-macos-27-3-and-ios-27-3-rc-add-ai-agent-locks-and-siri-limits",
+    "title": "Apple macOS 27.3 and iOS 27.3 RC Add AI Agent Locks and Siri Limits",
+    "category": "Silicon & OS",
+    "publishedAt": "2026-12-12T11:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/macos-ios-27-3-privacy.jpg",
+    "imageAlt": "Silver aluminum laptop and titanium smartphone side by side displaying dark-mode privacy interfaces",
+    "excerpt": "Seeded ahead of a mid-December launch, macOS 27.3 Build 26C60 splits AI agent override permissions, adds menu bar alerts, and introduces daily Siri AI usage meters.",
+    "keyTakeaways": [
+      "Apple seeded Release Candidates for macOS 27.3 (Build 26C60), iOS 27.3, iPadOS 27.3, watchOS 27.3, and tvOS 27.3 ahead of a projected mid-December public rollout.",
+      "macOS 27.3 splits legacy Device Control into System & App Protection Override and Accessibility, adds per-folder and per-app scoping, and shows a menu bar indicator during app control.",
+      "Siri AI adds multi-step actions across Calendar, Journal, and Messages plus four new languages, while introducing daily usage caps on server-processed AI requests tied to iCloud+ tiers."
+    ],
+    "body": [
+      "Apple is finalizing its winter operating system cycle after seeding Release Candidate builds of macOS 27.3 (Build 26C60), iOS 27.3, iPadOS 27.3, watchOS 27.3, and tvOS 27.3 to developers and public testers ahead of an expected mid-December launch. The release pairs tighter security guardrails for local AI agents on Mac with new daily usage caps on cloud-processed Siri AI requests.",
+      "On macOS 27.3, Apple is overhauling how automated software and autonomous AI agents request elevated desktop privileges. The legacy Device Control and Data Access pane is now split into two distinct controls: System & App Protection Override and Accessibility. Users can restrict Full Disk Access to specific folders, limit override permissions to individual apps, or enforce an Ask Every Time prompt. Whenever an app actively controls another application via override permissions, macOS displays a persistent transparency indicator in the menu bar.",
+      "Across iOS 27.3 and macOS 27.3, Siri AI expands multi-step execution across native apps including Calendar, Journal, and Messages, while adding language support for Norwegian, Traditional Chinese, Turkish, and Vietnamese alongside Apple Intelligence availability in China. Safari also gains site-by-site Adaptive Dark Mode and vertical tab support on Mac and iPad.",
+      "Notably, the 27.3 Release Candidates introduce explicit daily usage meters for heavy server-processed Siri AI queries, complex Apple Foundation Model tasks, and image generation. Basic on-device commands such as timers and local text formatting remain unlimited, while users seeking higher daily cloud-inference ceilings are directed to expanded iCloud+ subscription tiers."
+    ],
+    "sources": [
+      { "label": "Apple Developer Releases", "url": "https://developer.apple.com/news/releases/" },
+      { "label": "Apple Security Releases", "url": "https://support.apple.com/en-us/100100" }
+    ]
+  },
+  {
     "slug": "apple-and-nvidia-cross-252-billion-combined-net-income-as-hardware-giants-top-1-trillion-revenue",
     "title": "Apple ($478.8B) and NVIDIA ($215.9B) Push 12 Hardware Giants Past $1.05 Trillion in Audited SEC Revenue",
     "category": "Silicon & Hardware",
