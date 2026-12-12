@@ -1,20 +1,38 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { STORAGE_MATH } from '../../data/facts';
+import { SITE_URL } from '../../config';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'SSD & SD Card Usable Capacity & 4K Video Bitrate Calculator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/calculators/storage-bitrate/`,
+  },
+];
 ---
 
 <BaseLayout
   title="SSD & SD Card Usable Capacity & 4K Video Bitrate Calculator"
-  description="Convert advertised decimal TB/GB drives into true binary GiB usable capacity and compute recording hours across 4K60 ProRes, 4K H.265, and RAW photography."
+  description="Convert advertised decimal TB/GB drives into NIST/IEC binary GiB usable capacity and compute recording hours across verified Apple ProRes 422 HQ (1,768 Mbps), 4K H.265, and RAW photography."
+  jsonLd={schemas}
 >
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/calculators/">Hardware Calculators</a> / <span>Storage &amp; 4K Bitrate</span>
+  </div>
+
   <div class="page-header">
     <p class="eyebrow">Storage &amp; Media Calculator</p>
     <h1>SSD Usable Capacity &amp; 4K Video Recording Time</h1>
     <p class="lead">
-      Drive makers advertise decimal gigabytes (10<sup>9</sup> bytes) while operating systems report binary gibibytes (2<sup>30</sup> bytes), reducing usable capacity by ~7%. Model real video recording limits below.
+      Drive makers advertise decimal gigabytes (10<sup>9</sup> bytes) under SI rules while operating systems like Windows report binary gibibytes (2<sup>30</sup> = 1,073,741,824 bytes), reducing displayed capacity by 6.87% per GB (9.05% per TB). Model usable capacity and verified 4K codec recording duration below.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:32px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Drive &amp; Video Codec Inputs</h3>
       <div class="field">
@@ -22,13 +40,20 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <input id="capGb" type="number" value="1000" min="16" max="32000" step="64" />
       </div>
       <div class="field">
-        <label for="codec">Recording Codec / Bitrate Preset</label>
+        <label for="codec">Recording Codec / Verified Bitrate Preset</label>
         <select id="codec">
-          <option value="100" selected>4K 30fps H.265 / HEVC (~100 Mbps)</option>
-          <option value="200">4K 60fps High-Bitrate H.265 (~200 Mbps)</option>
-          <option value="1400">4K 60fps Apple ProRes 422 HQ (~1,400 Mbps)</option>
-          <option value="45">1080p 60fps H.264 (~45 Mbps)</option>
+          <option value="100" selected>4K 30fps H.265 / HEVC (100 Mbps)</option>
+          <option value="200">4K 60fps High-Bitrate H.265 (200 Mbps)</option>
+          <option value={STORAGE_MATH.proRes422Std4k60Mbps}>4K 60fps Apple ProRes 422 (1,178 Mbps)</option>
+          <option value={STORAGE_MATH.proRes422Hq4k60Mbps}>4K 60fps Apple ProRes 422 HQ (1,768 Mbps)</option>
+          <option value="45">1080p 60fps H.264 (45 Mbps)</option>
         </select>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;">
+        <button type="button" class="badge badge-violet sto-preset" data-gb="256" style="border:none;cursor:pointer;">256 GB SD</button>
+        <button type="button" class="badge badge-violet sto-preset" data-gb="1000" style="border:none;cursor:pointer;">1 TB NVMe</button>
+        <button type="button" class="badge badge-violet sto-preset" data-gb="2000" style="border:none;cursor:pointer;">2 TB NVMe</button>
+        <button type="button" class="badge badge-violet sto-preset" data-gb="4000" style="border:none;cursor:pointer;">4 TB External</button>
       </div>
     </div>
 
@@ -54,6 +79,144 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </div>
 
+  <div class="section-head">
+    <h2>NIST Binary Storage &amp; Video Bitrate Math</h2>
+    <span class="section-link">IEC 80000-13 &amp; Apple ProRes Spec</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Core Conversion Formulas</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+        Two unit traps trip up nearly every video creator: decimal GB vs. binary GiB on SSD labels, and megabits per second (Mbps) vs. megabytes per second (MB/s) on camera spec sheets:
+      </p>
+      <div class="mono" style="background:var(--bg);padding:12px 14px;border-radius:8px;border:1px solid var(--border);font-size:13px;line-height:1.7;margin-bottom:12px;">
+        Binary GiB = (Advertised GB * 10^9) / 2^30 = GB * 0.93132<br />
+        Sustained Write (MB/s) = Bitrate (Mbps) / 8<br />
+        Hourly Storage Burn (GB/hr) = (MB/s * 3,600) / 1,000 = Mbps * 0.45<br />
+        Max Recording Hours = (Advertised GB * 0.95) / GB per Hour
+      </div>
+      <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;margin:0;">
+        Multiplying any camera bitrate in Mbps by <strong>0.45</strong> gives exact decimal gigabytes per hour (GB/hr), because <code>(3,600 seconds / 8 bits per byte) / 1,000 = 0.45</code>. We also reserve 5% for filesystem metadata (exFAT, APFS, NTFS) and safe SSD wear-leveling headroom.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Worked Recording Examples</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14.2px;color:var(--ink-secondary);line-height:1.75;">
+        <li style="margin-bottom:8px;">
+          <strong>1 TB External SSD Recording 4K60 ProRes 422 HQ (1,768 Mbps):</strong> Per the official Apple ProRes White Paper, UHD 3840x2160 at 59.94 fps ProRes 422 HQ requires <strong>221.0 MB/s</strong> sustained write speed and consumes <strong>795.6 GB/hour</strong>. A 1 TB SSD (~931.3 GiB binary, ~950 GB usable after reserve) holds only <strong>72 minutes</strong> of footage and requires a USB 3.2 Gen 2 (10 Gbps) or USB4 / Thunderbolt SSD.
+        </li>
+        <li style="margin-bottom:8px;">
+          <strong>256 GB V60 SD Card Recording 4K60 H.265 (200 Mbps):</strong> 200 Mbps / 8 = <strong>25.0 MB/s</strong> sustained write (comfortably inside a V30 30 MB/s or V60 60 MB/s SD card). At <strong>90.0 GB/hour</strong>, a 256 GB card (~238.4 GiB) records <strong>2.7 hours</strong>.
+        </li>
+        <li>
+          <strong>4 TB NVMe Archive Drive:</strong> 4,000 decimal GB equals <strong>3,725.3 GiB</strong> (3.64 TiB) in Windows Explorer, holding roughly 152,000 uncompressed 25 MB RAW photographs.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Decimal vs. Binary Capacity &amp; Verified Codec Bitrate Reference</h2>
+    <span class="section-link">NIST / Apple ProRes White Paper</span>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Video Format &amp; Codec</th>
+          <th class="num">Target Bitrate</th>
+          <th class="num">Write Speed</th>
+          <th class="num">Burn / Hour</th>
+          <th class="num">1 TB SSD Duration</th>
+          <th>Minimum Media Class</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">1080p 60fps H.264</td>
+          <td class="num">45 Mbps</td>
+          <td class="num">5.6 MB/s</td>
+          <td class="num">20.3 GB/hr</td>
+          <td class="num">46.9 hrs</td>
+          <td>SD UHS-I V10 / V30</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">4K 30fps H.265 (HEVC)</td>
+          <td class="num">100 Mbps</td>
+          <td class="num">12.5 MB/s</td>
+          <td class="num">45.0 GB/hr</td>
+          <td class="num">21.1 hrs</td>
+          <td>SD UHS-I V30 (30 MB/s min)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">4K 60fps 10-bit H.265</td>
+          <td class="num">200 Mbps</td>
+          <td class="num">25.0 MB/s</td>
+          <td class="num">90.0 GB/hr</td>
+          <td class="num">10.6 hrs</td>
+          <td>SD UHS-II V60 (60 MB/s min)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">4K 59.94p Apple ProRes 422</td>
+          <td class="num">{STORAGE_MATH.proRes422Std4k60Mbps.toLocaleString()} Mbps</td>
+          <td class="num">147.3 MB/s</td>
+          <td class="num">530.1 GB/hr</td>
+          <td class="num">1.8 hrs (108 min)</td>
+          <td>CFexpress Type B / USB 10 Gbps SSD</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">4K 59.94p Apple ProRes 422 HQ</td>
+          <td class="num">{STORAGE_MATH.proRes422Hq4k60Mbps.toLocaleString()} Mbps</td>
+          <td class="num">221.0 MB/s</td>
+          <td class="num">795.6 GB/hr</td>
+          <td class="num">1.2 hrs (72 min)</td>
+          <td>CFexpress Type B / USB 10 Gbps+ TLC SSD</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <p class="eyebrow">Storage Engineering FAQ</p>
+    <h2 style="font-size:1.25rem;margin-bottom:14px;">Why Sustained Write Speed Matters More Than Peak SSD Marketing</h2>
+    <div class="prose">
+      <p>
+        <strong>Why does a "1,050 MB/s" portable SSD sometimes drop frames during 4K60 ProRes?</strong> Many budget portable SSDs use QLC NAND flash with a pseudo-SLC write cache. Once the cache fills after 50 to 150 GB of continuous video recording, direct-to-QLC sustained write speeds can collapse to 80 to 160 MB/s, falling below ProRes 422 HQ's 221 MB/s requirement and halting camera recording. For long-form ProRes capture, always use a TLC NAND drive with dedicated DRAM cache or a verified sustained-write rating above 400 MB/s.
+      </p>
+      <p>
+        <strong>Why do macOS and Windows show different sizes for the exact same 1 TB SSD?</strong> macOS (since OS X Snow Leopard) displays storage in SI decimal gigabytes (1 TB = 1,000 GB), matching drive-box labels. Windows Explorer calculates in binary multiples (2^30 bytes) while still displaying the "GB" label, making a 1,000 GB SSD read as 931 GB (931.3 GiB).
+      </p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Primary Standards &amp; Vendor Specs</p>
+      <ul style="margin:0;padding-left:18px;font-size:13.8px;color:var(--ink-secondary);line-height:1.7;">
+        <li>
+          <strong>{STORAGE_MATH.sourceNist.authority}</strong> ({STORAGE_MATH.sourceNist.citation}, verified {STORAGE_MATH.sourceNist.verifiedDate}):
+          <a href={STORAGE_MATH.sourceNist.sourceUrl} target="_blank" rel="noopener noreferrer">NIST Binary Prefixes Reference &rarr;</a>
+        </li>
+        <li>
+          <strong>{STORAGE_MATH.sourceProRes.authority}</strong> ({STORAGE_MATH.sourceProRes.citation}):
+          <a href={STORAGE_MATH.sourceProRes.sourceUrl} target="_blank" rel="noopener noreferrer">Apple ProRes White Paper (PDF) &rarr;</a>
+        </li>
+      </ul>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Storage &amp; I/O Guides</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/guides/decimal-gb-vs-binary-gib-and-4k-video-bitrate-math/" class="badge badge-violet" style="text-decoration:none;">GB vs. GiB &amp; 4K Bitrate Guide &rarr;</a>
+        <a href="/glossary/nvme-dram-cache/" class="badge badge-violet" style="text-decoration:none;">NVMe DRAM Cache &rarr;</a>
+        <a href="/glossary/pcie-5-0-lanes/" class="badge badge-violet" style="text-decoration:none;">PCIe 5.0 Lanes &rarr;</a>
+        <a href="/glossary/usb4-vs-thunderbolt-5/" class="badge badge-violet" style="text-decoration:none;">USB4 vs. Thunderbolt 5 &rarr;</a>
+      </div>
+    </div>
+  </div>
+
   <script is:inline>
     const capEl = document.getElementById('capGb');
     const codEl = document.getElementById('codec');
@@ -63,7 +226,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const mbps = Math.max(1, parseFloat(codEl.value) || 100);
       const bytes = capGb * 1e9;
       const gib = bytes / Math.pow(1024, 3);
-      const usableGb = capGb * 0.95; // ~5% filesystem reserve
+      const usableGb = capGb * 0.95;
       const mbs = mbps / 8;
       const gbPerHr = (mbs * 3600) / 1000;
       const hrs = usableGb / gbPerHr;
@@ -75,6 +238,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-gbhr').textContent = gbPerHr.toFixed(1) + ' GB / hr';
       document.getElementById('out-raw').textContent = rawPhotos.toLocaleString() + ' photos';
     }
+
+    document.querySelectorAll('.sto-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        capEl.value = btn.dataset.gb;
+        calcStorage();
+      });
+    });
 
     [capEl, codEl].forEach((el) => el.addEventListener('input', calcStorage));
     calcStorage();

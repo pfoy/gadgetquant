@@ -1,20 +1,38 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { ATX_3_1, EIA_ELECTRICITY } from '../../data/facts';
+import { SITE_URL } from '../../config';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'PC Power Supply (PSU) Wattage & Gaming Electricity Cost Calculator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/calculators/pc-power-wattage/`,
+  },
+];
 ---
 
 <BaseLayout
   title="PC Power Supply (PSU) Wattage & Gaming Electricity Cost Calculator"
-  description="Size your PC power supply with transient-spike headroom for high-TDP GPUs and calculate annual electricity costs at your local kWh utility tariff."
+  description="Size an ATX 3.1 PC power supply with transient-spike headroom for high-TDP GPUs and calculate annual electricity costs using US EIA residential kWh tariffs."
+  jsonLd={schemas}
 >
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/calculators/">Hardware Calculators</a> / <span>PC PSU &amp; Power Bill</span>
+  </div>
+
   <div class="page-header">
     <p class="eyebrow">PC Hardware Calculator</p>
     <h1>PC PSU Wattage &amp; Annual Electricity Cost</h1>
     <p class="lead">
-      Modern flagship GPUs draw rapid millisecond transient spikes above rated TDP. Size an 80+ Gold/Platinum PSU with proper headroom and compute your annual wall-power electricity cost.
+      Modern flagship GPUs generate microsecond transient spikes up to {ATX_3_1.excursion100usPct}% of rated TDP. Size an ATX 3.1 80+ Gold/Platinum power supply with safe headroom and compute annual wall-power electricity cost benchmarked to the U.S. EIA residential average (${EIA_ELECTRICITY.usResidentialAvgUsdPerKwh.toFixed(4)}/kWh).
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:32px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">System Load &amp; Utility Rate</h3>
       <div class="field">
@@ -30,8 +48,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <input id="hrsDay" type="number" value="4" min="0.5" max="24" step="0.5" />
       </div>
       <div class="field">
-        <label for="kwhRate">Local Electricity Tariff ($ / kWh)</label>
-        <input id="kwhRate" type="number" value="0.18" min="0.05" max="0.80" step="0.01" />
+        <label for="kwhRate">Local Electricity Tariff ($ / kWh, US EIA avg: {EIA_ELECTRICITY.usResidentialAvgUsdPerKwh})</label>
+        <input id="kwhRate" type="number" value={EIA_ELECTRICITY.usResidentialAvgUsdPerKwh} min="0.05" max="0.80" step="0.01" />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;">
+        <button type="button" class="badge badge-violet psu-preset" data-g="220" data-c="95" style="border:none;cursor:pointer;">Midrange 1440p</button>
+        <button type="button" class="badge badge-violet psu-preset" data-g="350" data-c="150" style="border:none;cursor:pointer;">High-End 4K</button>
+        <button type="button" class="badge badge-violet psu-preset" data-g="575" data-c="200" style="border:none;cursor:pointer;">Flagship 575W GPU</button>
       </div>
     </div>
 
@@ -52,7 +75,122 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </div>
       <div class="result-row">
         <span>Estimated Annual Power Bill</span>
-        <span id="out-bill">$166.44 / yr</span>
+        <span id="out-bill">$168.00 / yr</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>PSU Headroom &amp; Wall-Power Cost Math</h2>
+    <span class="section-link">Intel ATX 3.1 &amp; US EIA Table 5.6.A</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Core Sizing &amp; Utility Formulas</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+        A PC power supply converts alternating current (AC) from your wall outlet into regulated direct current (DC) for the CPU, GPU, motherboard, RAM, SSDs, and cooling fans. Because conversion is not 100% efficient, wall draw always exceeds component DC draw:
+      </p>
+      <div class="mono" style="background:var(--bg);padding:12px 14px;border-radius:8px;border:1px solid var(--border);font-size:13px;line-height:1.7;margin-bottom:12px;">
+        Peak DC Load (W) = GPU TDP + CPU Peak + 100 W (Platform)<br />
+        Recommended PSU = Next standard tier &gt;= Peak DC * 1.45<br />
+        Wall AC Draw (W) = Peak DC Load / 0.90 (80+ Gold at ~50% load)<br />
+        Annual Cost ($) = (Wall AC / 1,000) * Hours/Day * 365 * $/kWh
+      </div>
+      <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;margin:0;">
+        Sizing a PSU with a 1.45x headroom multiplier places heavy gaming load right around 60% to 70% of rated capacity, keeping an 80+ Gold or Platinum unit near its peak efficiency band while minimizing fan noise and capacitor thermal stress.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Worked Build Examples (4 hrs/day at $0.1817/kWh)</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14.2px;color:var(--ink-secondary);line-height:1.75;">
+        <li style="margin-bottom:8px;">
+          <strong>Midrange 1440p Gaming PC (220 W GPU + 95 W CPU):</strong> Peak DC draw = 415 W; target PSU = 602 W, rounding to a <strong>650 W ATX 3.1</strong> unit. Wall draw is 461 W, consuming <strong>673 kWh/year</strong> or <strong>$122.32/year</strong> at the US EIA residential average.
+        </li>
+        <li style="margin-bottom:8px;">
+          <strong>High-End 4K Creator Rig (350 W GPU + 150 W CPU):</strong> Peak DC draw = 600 W; target PSU = 870 W, stepping up to a <strong>1,000 W</strong> unit. Wall draw is 667 W, using <strong>973 kWh/year</strong> or <strong>$176.86/year</strong>.
+        </li>
+        <li>
+          <strong>Flagship AI &amp; 4K Workstation (575 W GPU + 200 W CPU):</strong> Peak DC draw = 875 W; target PSU = 1,269 W, recommending a <strong>1,300 W ATX 3.1</strong> PSU with a native 600 W 12V-2x6 cable. Wall draw hits 972 W, totaling <strong>1,419 kWh/year</strong> or <strong>$257.91/year</strong> (and over $397/year in $0.28/kWh regions like New England or California).
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Intel ATX 3.1 Power Excursion &amp; Regional Electricity Reference</h2>
+    <span class="section-link">Verified Primary Benchmarks</span>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>ATX 3.1 Power Excursion Duration</th>
+          <th class="num">Mandatory PSU Tolerance</th>
+          <th>Why It Matters for Modern GPUs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">100 microseconds (0.1 ms)</td>
+          <td class="num">{ATX_3_1.excursion100usPct}% of rated PSU power</td>
+          <td>Absorbs instantaneous GPU boost-clock switching spikes without tripping over-current protection.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">1 millisecond (1 ms)</td>
+          <td class="num">{ATX_3_1.excursion1msPct}% of rated PSU power</td>
+          <td>Prevents random reboots during sudden ray-tracing or shader compilation load jumps.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">10 milliseconds (10 ms)</td>
+          <td class="num">{ATX_3_1.excursion10msPct}% of rated PSU power</td>
+          <td>Bridges short simultaneous CPU turbo + GPU power bursts before boost clocks settle.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">100 milliseconds (100 ms)</td>
+          <td class="num">{ATX_3_1.excursion100msPct}% of rated PSU power</td>
+          <td>Sustains brief thermal-headroom boost windows cleanly on single-rail 12 V designs.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <p class="eyebrow">PSU Engineering &amp; Efficiency FAQ</p>
+    <h2 style="font-size:1.25rem;margin-bottom:14px;">ATX 3.1 vs. ATX 2.x and 80+ Gold vs. Titanium Payback</h2>
+    <div class="prose">
+      <p>
+        <strong>Do I need an ATX 3.1 PSU if I already own a high-wattage ATX 2.x unit?</strong> If you run a GPU over 350 W TDP, a native ATX 3.1 unit with a direct 12V-2x6 cable is strongly recommended. ATX 3.1 specifies recessed sense pins (+1.5 mm shorter) and longer power terminals on the 12V-2x6 connector so a partially seated plug refuses to deliver full 600 W power rather than overheating, and guarantees 200% microsecond transient tolerance.
+      </p>
+      <p>
+        <strong>Is 80+ Platinum or Titanium worth the extra upfront cost over 80+ Gold?</strong> At 50% load on 115 V AC, 80+ Gold mandates 90% efficiency, Platinum mandates 92%, and Titanium mandates 94%. On a 600 W DC rig running 4 hours daily at $0.1817/kWh, stepping from Gold (90%) to Titanium (94%) saves roughly 41 kWh or ~$7.50 per year. Platinum/Titanium units pay back mainly on 24/7 home servers, AI inference rigs, or in $0.30+/kWh utility markets.
+      </p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Primary Government &amp; Spec Sources</p>
+      <ul style="margin:0;padding-left:18px;font-size:13.8px;color:var(--ink-secondary);line-height:1.7;">
+        <li>
+          <strong>{EIA_ELECTRICITY.source.authority}</strong> ({EIA_ELECTRICITY.source.citation}, verified {EIA_ELECTRICITY.source.verifiedDate}):
+          <a href={EIA_ELECTRICITY.source.sourceUrl} target="_blank" rel="noopener noreferrer">EIA Table 5.6.A Residential Rates &rarr;</a>
+        </li>
+        <li>
+          <strong>{ATX_3_1.source.authority}</strong> ({ATX_3_1.source.citation}):
+          <a href={ATX_3_1.source.sourceUrl} target="_blank" rel="noopener noreferrer">Intel ATX Power Supply Design Guide &rarr;</a>
+        </li>
+      </ul>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related PC Hardware Guides &amp; Profiles</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/guides/pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency/" class="badge badge-violet" style="text-decoration:none;">ATX 3.1 PSU Sizing Guide &rarr;</a>
+        <a href="/glossary/atx-3-1-12v-2x6/" class="badge badge-violet" style="text-decoration:none;">ATX 3.1 &amp; 12V-2x6 &rarr;</a>
+        <a href="/companies/nvda/" class="badge badge-violet" style="text-decoration:none;">NVIDIA 10-K Profile &rarr;</a>
+        <a href="/companies/amd/" class="badge badge-violet" style="text-decoration:none;">AMD 10-K Profile &rarr;</a>
       </div>
     </div>
   </div>
@@ -67,7 +205,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const gpu = Math.max(0, parseFloat(gEl.value) || 0);
       const cpu = Math.max(15, parseFloat(cEl.value) || 120);
       const hrs = Math.max(0.5, parseFloat(hEl.value) || 4);
-      const rate = Math.max(0.01, parseFloat(rEl.value) || 0.18);
+      const rate = Math.max(0.01, parseFloat(rEl.value) || 0.1817);
 
       const dc = gpu + cpu + 100;
       const ac = dc / 0.9;
@@ -84,6 +222,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-kwh').textContent = Math.round(annualKwh).toLocaleString() + ' kWh / yr';
       document.getElementById('out-bill').textContent = '$' + bill.toFixed(2) + ' / yr';
     }
+
+    document.querySelectorAll('.psu-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        gEl.value = btn.dataset.g;
+        cEl.value = btn.dataset.c;
+        calcPsu();
+      });
+    });
 
     [gEl, cEl, hEl, rEl].forEach((el) => el.addEventListener('input', calcPsu));
     calcPsu();

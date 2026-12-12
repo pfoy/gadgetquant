@@ -1,20 +1,38 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { DISPLAY_OPTICS } from '../../data/facts';
+import { SITE_URL } from '../../config';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Display PPI, Pixel Pitch & Retina Viewing Distance Calculator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/calculators/display-ppi/`,
+  },
+];
 ---
 
 <BaseLayout
   title="Display PPI, Megapixels & Retina Viewing Distance Calculator"
   description="Calculate exact Pixels Per Inch (PPI), pixel pitch in mm, total megapixels, and Retina angular resolution distance for any smartphone, laptop, or desktop monitor."
+  jsonLd={schemas}
 >
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/calculators/">Hardware Calculators</a> / <span>Display PPI &amp; Retina</span>
+  </div>
+
   <div class="page-header">
     <p class="eyebrow">Display Lab Calculator</p>
     <h1>Display PPI &amp; Retina Viewing Distance</h1>
     <p class="lead">
-      Enter pixel width, pixel height, and diagonal screen size in inches to compute exact pixel density (PPI), dot pitch, and the distance at which individual pixels become indistinguishable to 20/20 vision (~57 pixels per degree).
+      Enter pixel width, pixel height, and diagonal screen size in inches to compute exact pixel density (PPI), dot pitch in millimeters, and the minimum viewing distance where individual pixels merge for 20/20 visual acuity ({DISPLAY_OPTICS.pixelsPerDegreeThreshold} pixels per degree).
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:32px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Display Specification Inputs</h3>
       <div class="field">
@@ -28,6 +46,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="field">
         <label for="diag">Screen Diagonal (Inches)</label>
         <input id="diag" type="number" value="27" min="1.5" max="120" step="0.1" />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;">
+        <button type="button" class="badge badge-violet preset-btn" data-w="2560" data-h="1440" data-d="27" style="border:none;cursor:pointer;">27" 1440p</button>
+        <button type="button" class="badge badge-violet preset-btn" data-w="3840" data-h="2160" data-d="27" style="border:none;cursor:pointer;">27" 4K</button>
+        <button type="button" class="badge badge-violet preset-btn" data-w="5120" data-h="2880" data-d="27" style="border:none;cursor:pointer;">27" 5K</button>
+        <button type="button" class="badge badge-violet preset-btn" data-w="3840" data-h="2160" data-d="32" style="border:none;cursor:pointer;">32" 4K</button>
+        <button type="button" class="badge badge-violet preset-btn" data-w="3024" data-h="1964" data-d="14.2" style="border:none;cursor:pointer;">14" Laptop</button>
+        <button type="button" class="badge badge-violet preset-btn" data-w="2622" data-h="1206" data-d="6.3" style="border:none;cursor:pointer;">6.3" Phone</button>
       </div>
     </div>
 
@@ -53,6 +79,164 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </div>
 
+  <div class="section-head">
+    <h2>Exact Display PPI &amp; Retina Math</h2>
+    <span class="section-link">ISO 8596 Visual Acuity Standard</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Core Formulas</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+        Pixel density measures how many physical pixels fit along one linear inch of the display panel. Using the Pythagorean theorem on horizontal width (W) and vertical height (H), divided by the physical diagonal in inches (D):
+      </p>
+      <div class="mono" style="background:var(--bg);padding:12px 14px;border-radius:8px;border:1px solid var(--border);font-size:13px;line-height:1.7;margin-bottom:12px;">
+        PPI = sqrt(W^2 + H^2) / D<br />
+        Pixel Pitch (mm) = 25.4 / PPI<br />
+        Retina Distance (in) = 3,437.75 / PPI
+      </div>
+      <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;margin:0;">
+        The constant <strong>3,437.75</strong> comes directly from clinical 20/20 visual acuity (1 arcminute, or 1/60 of a degree, per ISO 8596): <code>1 / (2 * tan(0.5 / 60 deg)) = 3,437.75</code>. At this viewing distance, adjacent pixels subtend 1 arcminute of arc (~57.3 pixels per degree), the threshold where normal human vision stops resolving individual pixel edges.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Worked Numerical Examples</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14.2px;color:var(--ink-secondary);line-height:1.75;">
+        <li style="margin-bottom:8px;">
+          <strong>27-inch 4K Desktop Monitor (3840 x 2160):</strong> Diagonal pixels = sqrt(3840^2 + 2160^2) = 4,405.8 px. Divided by 27 in gives <strong>163.2 PPI</strong>, a pixel pitch of <strong>0.1556 mm</strong>, and a Retina threshold of <strong>21.1 inches (53.5 cm)</strong>. Because most desks place monitors 24 to 28 inches from the eyes, 27-inch 4K clears the Retina threshold cleanly.
+        </li>
+        <li style="margin-bottom:8px;">
+          <strong>27-inch 5K Studio Monitor (5120 x 2880):</strong> Diagonal pixels = 5,874.4 px, yielding <strong>217.6 PPI</strong> and a <strong>15.8-inch (40.1 cm)</strong> Retina threshold. This exact 218 PPI density matches integer 2x Retina scaling on macOS (2560 x 1440 logical workspace) with zero fractional resampling blur.
+        </li>
+        <li>
+          <strong>6.3-inch Flagship Smartphone (2622 x 1206):</strong> Diagonal pixels = 2,886.0 px, yielding <strong>458.1 PPI</strong> (0.0554 mm pitch) and a Retina threshold of <strong>7.5 inches (19.1 cm)</strong>. Extra density beyond ~300 PPI compensates for PenTile subpixel sharing on mobile OLED panels.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Real-World Display PPI &amp; OS Scaling Benchmark Table</h2>
+    <span class="section-link">Common Consumer Panels</span>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Display Format</th>
+          <th>Native Resolution</th>
+          <th class="num">PPI</th>
+          <th class="num">Pitch (mm)</th>
+          <th class="num">Retina Dist.</th>
+          <th>Recommended OS Scaling</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">24" Full HD Office</td>
+          <td class="mono">1920 x 1080</td>
+          <td class="num">91.8</td>
+          <td class="num">0.2767</td>
+          <td class="num">37.4 in</td>
+          <td>100% native (visible pixels at desk)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">27" QHD / 1440p</td>
+          <td class="mono">2560 x 1440</td>
+          <td class="num">108.8</td>
+          <td class="num">0.2335</td>
+          <td class="num">31.6 in</td>
+          <td>100% native (macOS 1x sweet spot)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">34" Ultrawide QHD</td>
+          <td class="mono">3440 x 1440</td>
+          <td class="num">109.7</td>
+          <td class="num">0.2316</td>
+          <td class="num">31.3 in</td>
+          <td>100% native (same height as 27" 1440p)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">32" 4K UHD</td>
+          <td class="mono">3840 x 2160</td>
+          <td class="num">137.7</td>
+          <td class="num">0.1845</td>
+          <td class="num">25.0 in</td>
+          <td>150% Windows / 2560x1440 scaled macOS</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">27" 4K UHD</td>
+          <td class="mono">3840 x 2160</td>
+          <td class="num">163.2</td>
+          <td class="num">0.1556</td>
+          <td class="num">21.1 in</td>
+          <td>150% to 200% Windows / 2x macOS (1080p)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">27" 5K Studio</td>
+          <td class="mono">5120 x 2880</td>
+          <td class="num">217.6</td>
+          <td class="num">0.1167</td>
+          <td class="num">15.8 in</td>
+          <td>200% exact integer HiDPI (1440p logical)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">32" 6K Reference</td>
+          <td class="mono">6016 x 3384</td>
+          <td class="num">215.7</td>
+          <td class="num">0.1178</td>
+          <td class="num">15.9 in</td>
+          <td>200% exact integer HiDPI (3008x1692)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">14.2" Pro Laptop</td>
+          <td class="mono">3024 x 1964</td>
+          <td class="num">254.0</td>
+          <td class="num">0.1000</td>
+          <td class="num">13.5 in</td>
+          <td>200% HiDPI (1512x982 logical)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <p class="eyebrow">Engineering &amp; Buyer FAQ</p>
+    <h2 style="font-size:1.25rem;margin-bottom:14px;">Why Subpixel Layout Matters Alongside PPI</h2>
+    <div class="prose">
+      <p>
+        <strong>Does 163 PPI look identical on IPS LCD vs. QD-OLED or WOLED?</strong> No. Standard IPS and VA desktop monitors use a vertical Red-Green-Blue (RGB) stripe subpixel grid that matches Windows ClearType and macOS font smoothing. Many 27-inch and 32-inch QD-OLED panels use a triangular RGB subpixel layout, while WOLED panels add a fourth white subpixel (RWBG). At 109 PPI (27-inch 1440p), non-standard OLED subpixels can show subtle green/magenta color fringing around sharp black-on-white text. Stepping up to 138 to 166 PPI (4K 32-inch or 4K 27-inch) shrinks the subpixel pitch enough to make text fringing largely invisible at normal desk distances.
+      </p>
+      <p>
+        <strong>Why do smartphones ship with 450+ PPI when 300 PPI already passes Retina?</strong> Smartphone OLEDs almost universally use PenTile Diamond subpixel arrangements that share red and blue subpixels across neighboring pixels, reducing effective red/blue horizontal resolution by roughly 29% compared to full RGB stripes. Pushing nominal density to 450 to 500 PPI ensures that even the sparser red and blue subpixel channels exceed the 300 PPI Retina threshold at an 11-inch reading distance.
+      </p>
+      <p>
+        <strong>What PPI is ideal for macOS vs. Windows?</strong> Windows handles fractional display scaling (125%, 150%, 175%) natively, making 27-inch 4K (163 PPI) and 32-inch 4K (138 PPI) sharp and affordable. macOS renders HiDPI workspaces at exact 2x integer multiples first, so 110 PPI (1x) and 218 PPI (2x Retina, such as 27-inch 5K or 32-inch 6K) deliver the crispest vector rendering with the lowest GPU scaling overhead.
+      </p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Primary Standard &amp; Methodology</p>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">
+        Angular resolution threshold derived from <strong>{DISPLAY_OPTICS.source.authority}</strong> ({DISPLAY_OPTICS.source.citation}, verified {DISPLAY_OPTICS.source.verifiedDate}).
+        <a href={DISPLAY_OPTICS.source.sourceUrl} target="_blank" rel="noopener noreferrer">Official ISO 8596 Reference &rarr;</a>
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Display Guides &amp; Specs</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/guides/display-ppi-retina-viewing-distance-and-scaling-guide/" class="badge badge-violet" style="text-decoration:none;">Display PPI &amp; Scaling Guide &rarr;</a>
+        <a href="/glossary/oled-vs-mini-led/" class="badge badge-violet" style="text-decoration:none;">OLED vs. Mini-LED &rarr;</a>
+        <a href="/glossary/pwm-dimming/" class="badge badge-violet" style="text-decoration:none;">PWM Dimming &rarr;</a>
+        <a href="/glossary/ltpo-120hz/" class="badge badge-violet" style="text-decoration:none;">LTPO 120Hz &rarr;</a>
+      </div>
+    </div>
+  </div>
+
   <script is:inline>
     const wEl = document.getElementById('wPx');
     const hEl = document.getElementById('hPx');
@@ -66,13 +250,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const ppi = diagPx / d;
       const mp = (w * h) / 1e6;
       const pitchMm = 25.4 / ppi;
-      const retinaIn = 3438 / ppi; // 1 arcminute threshold (~57.3 PPD)
+      const retinaIn = 3437.75 / ppi;
       const retinaCm = retinaIn * 2.54;
 
       let tier = 'Standard Density';
       if (ppi >= 400) tier = 'Ultra-Sharp Smartphone OLED';
       else if (ppi >= 210) tier = 'Retina Laptop / 5K Studio';
-      else if (ppi >= 140) tier = 'High-DPI Desktop (4K)';
+      else if (ppi >= 135) tier = 'High-DPI Desktop (4K)';
 
       document.getElementById('out-ppi').textContent = ppi.toFixed(1) + ' PPI';
       document.getElementById('out-mp').textContent = mp.toFixed(2) + ' MP';
@@ -80,6 +264,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-ret').textContent = `${retinaIn.toFixed(1)} in (${retinaCm.toFixed(1)} cm)`;
       document.getElementById('out-tier').textContent = tier;
     }
+
+    document.querySelectorAll('.preset-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        wEl.value = btn.dataset.w;
+        hEl.value = btn.dataset.h;
+        dEl.value = btn.dataset.d;
+        calcPpi();
+      });
+    });
 
     [wEl, hEl, dEl].forEach((el) => el.addEventListener('input', calcPpi));
     calcPpi();

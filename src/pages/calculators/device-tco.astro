@@ -1,20 +1,37 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Smartphone & Laptop Upgrade Cost-Per-Day (TCO) Calculator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/calculators/device-tco/`,
+  },
+];
 ---
 
 <BaseLayout
   title="Smartphone & Laptop Upgrade Cost-Per-Day (TCO) Calculator"
-  description="Calculate true net monthly and daily ownership cost of flagship smartphones and laptops after trade-in resale value and extended warranties."
+  description="Calculate true net monthly and daily ownership cost of flagship smartphones and laptops after trade-in resale value, extended warranties, and battery replacement."
+  jsonLd={schemas}
 >
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/calculators/">Hardware Calculators</a> / <span>Device Upgrade TCO</span>
+  </div>
+
   <div class="page-header">
     <p class="eyebrow">Tech Economics Calculator</p>
     <h1>Device Upgrade Total Cost of Ownership (TCO)</h1>
     <p class="lead">
-      Upgrading a $1,199 smartphone every 2 years vs. holding it for 4 years changes real annual depreciation sharply. Model net ownership cost per day below.
+      Headline retail prices hide the real economics of hardware depreciation. Upgrading a $1,299 flagship phone every 2 years vs. holding it for 4 years with a single battery swap cuts effective daily ownership cost sharply. Model your true net cost per day below.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:32px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Purchase &amp; Resale Parameters</h3>
       <div class="field">
@@ -22,7 +39,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <input id="price" type="number" value="1299" min="100" step="50" />
       </div>
       <div class="field">
-        <label for="warranty">Extended Warranty / Accessories ($)</label>
+        <label for="warranty">Extended Warranty / Battery Swap / Accessories ($)</label>
         <input id="warranty" type="number" value="200" min="0" step="20" />
       </div>
       <div class="field">
@@ -32,6 +49,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="field">
         <label for="years">Ownership Horizon (Years)</label>
         <input id="years" type="number" value="3.5" min="0.5" max="10" step="0.5" />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;">
+        <button type="button" class="badge badge-violet tco-preset" data-p="1299" data-w="200" data-r="550" data-y="2" style="border:none;cursor:pointer;">Phone 2-Yr Cycle</button>
+        <button type="button" class="badge badge-violet tco-preset" data-p="1299" data-w="150" data-r="280" data-y="4" style="border:none;cursor:pointer;">Phone 4-Yr Hold</button>
+        <button type="button" class="badge badge-violet tco-preset" data-p="2499" data-w="280" data-r="700" data-y="5" style="border:none;cursor:pointer;">Pro Laptop 5-Yr</button>
       </div>
     </div>
 
@@ -53,6 +75,140 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="result-row">
         <span>Residual Value Retained</span>
         <span id="out-ret">26.9% of retail</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Hardware Depreciation &amp; Upgrade Cycle Math</h2>
+    <span class="section-link">Consumer Tech Economics</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Core TCO Formulas</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+        Total Cost of Ownership (TCO) captures total cash outflow (purchase price plus sales tax, cases, extended warranty, and mid-life battery service) minus cash recovered when you sell or trade in the device:
+      </p>
+      <div class="mono" style="background:var(--bg);padding:12px 14px;border-radius:8px;border:1px solid var(--border);font-size:13px;line-height:1.7;margin-bottom:12px;">
+        Net Ownership Cost = (Retail + Tax + Extras) - Resale<br />
+        Annual Cost = Net Ownership Cost / Ownership Years<br />
+        Monthly Cost = Annual Cost / 12<br />
+        Daily Cost = Annual Cost / 365
+      </div>
+      <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;margin:0;">
+        Consumer electronics follow a front-loaded depreciation curve: a flagship smartphone or laptop loses 30% to 45% of its retail value in the first 12 to 18 months, then depreciates much more slowly in Years 3 through 5. Extending your hold cycle amortizes that steep Year-1 drop across far more days of utility.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Worked Upgrade Cycle Comparison ($1,299 Flagship Phone)</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14.2px;color:var(--ink-secondary);line-height:1.75;">
+        <li style="margin-bottom:8px;">
+          <strong>Annual Upgrade (1 Year):</strong> Buy at $1,299 + $50 case, sell for $750 after 12 months. Net cost = <strong>$599/year ($1.64/day)</strong>. Despite high resale value, absorbing Year-1 depreciation every 12 months is the most expensive ownership pattern.
+        </li>
+        <li style="margin-bottom:8px;">
+          <strong>2-Year Upgrade Cycle:</strong> Buy at $1,299 + $200 warranty/case, trade in for $550. Net cost = $949 over 2 years, or <strong>$475/year ($1.30/day)</strong>.
+        </li>
+        <li>
+          <strong>4-Year Hold With Year-3 Battery Swap:</strong> Buy at $1,299 + $50 case + $100 OEM battery replacement in Year 3, trade in for $250 at Year 4. Net cost = $1,199 over 4 years, or <strong>$300/year ($0.82/day)</strong>, saving <strong>$700</strong> over four years vs. two 2-year cycles.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Worked Depreciation Matrix: Smartphones vs. Pro Laptops</h2>
+    <span class="section-link">Illustrative Ownership Scenarios</span>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Device Scenario</th>
+          <th class="num">Purchase + Extras</th>
+          <th class="num">Est. Resale</th>
+          <th class="num">Hold (Yrs)</th>
+          <th class="num">Annual Cost</th>
+          <th class="num">Cost / Day</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">Flagship Phone (1-Yr Flip)</td>
+          <td class="num">$1,349</td>
+          <td class="num">$750</td>
+          <td class="num">1.0</td>
+          <td class="num">$599 / yr</td>
+          <td class="num" style="color:var(--red);font-weight:700;">$1.64 / day</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Flagship Phone (2-Yr Cycle)</td>
+          <td class="num">$1,499</td>
+          <td class="num">$550</td>
+          <td class="num">2.0</td>
+          <td class="num">$475 / yr</td>
+          <td class="num">$1.30 / day</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Flagship Phone (4-Yr + Battery)</td>
+          <td class="num">$1,449</td>
+          <td class="num">$250</td>
+          <td class="num">4.0</td>
+          <td class="num">$300 / yr</td>
+          <td class="num" style="color:var(--emerald);font-weight:700;">$0.82 / day</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">$2,499 Pro Laptop (3-Yr Cycle)</td>
+          <td class="num">$2,779</td>
+          <td class="num">$1,150</td>
+          <td class="num">3.0</td>
+          <td class="num">$543 / yr</td>
+          <td class="num">$1.49 / day</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">$2,499 Pro Laptop (5-Yr Hold)</td>
+          <td class="num">$2,779</td>
+          <td class="num">$650</td>
+          <td class="num">5.0</td>
+          <td class="num">$426 / yr</td>
+          <td class="num" style="color:var(--emerald);font-weight:700;">$1.17 / day</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <p class="eyebrow">Hardware Economics FAQ</p>
+    <h2 style="font-size:1.25rem;margin-bottom:14px;">Warranty Break-Even &amp; Security Patch Lifecycles</h2>
+    <div class="prose">
+      <p>
+        <strong>When does an extended protection plan (like AppleCare+) pay off mathematically?</strong> If a 2-year plan costs $200 plus a $99 accidental-damage deductible ($299 total) and an out-of-warranty OLED screen replacement costs $379, you save $80 only if you break the screen at least once during the coverage window. For buyers who rarely drop devices, self-insuring with a $30 case and saving $200 per device cycle lowers lifetime TCO across multiple phones.
+      </p>
+      <p>
+        <strong>How long is it safe to keep a smartphone or laptop from a security perspective?</strong> Keep hardware only while the manufacturer actively delivers OS and browser security patches. Modern Apple iPhones, Google Pixel flagships, and flagship Samsung Galaxy devices provide 5 to 7 years of security updates, while enterprise laptops from Dell, HP, and Apple receive firmware and OS security fixes for 5+ years. Once a device hits End of Life (EOL) and stops patching CISA KEV vulnerabilities, security risk outweighs any remaining depreciation savings.
+      </p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Related Hardware Economics Profiles</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/companies/aapl/" class="badge badge-violet" style="text-decoration:none;">Apple (AAPL) 10-K &rarr;</a>
+        <a href="/companies/dell/" class="badge badge-violet" style="text-decoration:none;">Dell (DELL) 10-K &rarr;</a>
+        <a href="/companies/hpq/" class="badge badge-violet" style="text-decoration:none;">HP (HPQ) 10-K &rarr;</a>
+        <a href="/companies/bby/" class="badge badge-violet" style="text-decoration:none;">Best Buy (BBY) 10-K &rarr;</a>
+      </div>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Security &amp; Battery Tools</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/security/apple/" class="badge badge-violet" style="text-decoration:none;">Apple CISA KEV Hub &rarr;</a>
+        <a href="/security/google/" class="badge badge-violet" style="text-decoration:none;">Google CISA KEV Hub &rarr;</a>
+        <a href="/glossary/silicon-carbon-battery/" class="badge badge-violet" style="text-decoration:none;">Si/C Batteries &rarr;</a>
+        <a href="/calculators/battery-charge-time/" class="badge badge-violet" style="text-decoration:none;">Battery Wh Calculator &rarr;</a>
       </div>
     </div>
   </div>
@@ -81,6 +237,16 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-yr').textContent = '$' + Math.round(perYr).toLocaleString() + ' / yr';
       document.getElementById('out-ret').textContent = retained.toFixed(1) + '% of retail';
     }
+
+    document.querySelectorAll('.tco-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        pEl.value = btn.dataset.p;
+        wEl.value = btn.dataset.w;
+        rEl.value = btn.dataset.r;
+        yEl.value = btn.dataset.y;
+        calcTco();
+      });
+    });
 
     [pEl, wEl, rEl, yEl].forEach((el) => el.addEventListener('input', calcTco));
     calcTco();
