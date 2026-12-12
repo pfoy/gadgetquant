@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import kevData from '../../data/cisa_kev.json';
+import { getSecurityVendorByKevName } from '../../data/security_vendors';
 
 const datasetSchema = {
   '@context': 'https://schema.org',
@@ -51,9 +52,16 @@ const datasetSchema = {
   <div class="card" style="margin-bottom:22px;">
     <h3 style="margin-bottom:10px;">Top Vendors in CISA KEV Catalog</h3>
     <div style="display:flex;flex-wrap:wrap;gap:8px;">
-      {kevData.topVendors.map((v) => (
-        <span class="badge badge-violet">{v.vendor}: {v.count}</span>
-      ))}
+      {kevData.topVendors.map((v) => {
+        const hub = getSecurityVendorByKevName(v.vendor);
+        return hub ? (
+          <a href={`/security/${hub.slug}/`} class="badge badge-violet" style="text-decoration:none;">
+            {v.vendor}: {v.count} &rarr;
+          </a>
+        ) : (
+          <span class="badge badge-violet">{v.vendor}: {v.count}</span>
+        );
+      })}
     </div>
   </div>
 

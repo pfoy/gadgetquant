@@ -1,0 +1,240 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import kevData from '../../data/cisa_kev.json';
+import { SECURITY_VENDORS } from '../../data/security_vendors';
+import { SITE_URL } from '../../config';
+
+export function getStaticPaths() {
+  return SECURITY_VENDORS.map((vendor) => ({
+    params: { vendor: vendor.slug },
+    props: { vendor },
+  }));
+}
+
+const { vendor } = Astro.props;
+const byVendorMap = (kevData as any).byVendor || {};
+const stats = byVendorMap[vendor.kevVendor] || {
+  totalCount: 0,
+  added2026: 0,
+  ransomwareCount: 0,
+  topProducts: [],
+  recent: [],
+};
+
+const catalogSharePct = kevData.totalCount > 0 ? (stats.totalCount / kevData.totalCount) * 100 : 0;
+const ransomSharePct = stats.totalCount > 0 ? (stats.ransomwareCount / stats.totalCount) * 100 : 0;
+const topProduct = stats.topProducts[0];
+
+const pageTitle = `${vendor.displayName} Security Patch Hub & Live CISA KEV Tracker`;
+const pageDesc = `Track ${stats.totalCount} actively exploited ${vendor.displayName} CVEs in the CISA KEV catalog (${stats.added2026} added in 2026, ${stats.ransomwareCount} ransomware-linked), affected products, and official patch remediation guidance.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Security (KEV)', item: `${SITE_URL}/security/` },
+      { '@type': 'ListItem', position: 3, name: `${vendor.displayName} Patch Hub`, item: `${SITE_URL}/security/${vendor.slug}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: `${vendor.displayName} CISA Known Exploited Vulnerabilities (KEV) Feed`,
+    description: pageDesc,
+    creator: { '@type': 'Organization', name: 'Cybersecurity and Infrastructure Security Agency (CISA)' },
+    dateModified: kevData.fetchedAt,
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/security/">CISA KEV Security Tracker</a> / <span>{vendor.displayName}</span>
+  </div>
+
+  <div class="page-header">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+      <span class="chip-pill">CISA KEV {kevData.catalogVersion}</span>
+      <span class="badge badge-violet">{catalogSharePct.toFixed(1)}% of Federal Catalog</span>
+      <a
+        href={vendor.advisoryUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        style="font-family:var(--font-mono);font-size:12px;"
+      >
+        {vendor.advisoryLabel} &rarr;
+      </a>
+    </div>
+    <h1>{vendor.displayName} Security Patch Hub (CISA KEV)</h1>
+    <p class="lead">
+      {vendor.shortDesc} Currently tracking {stats.totalCount} confirmed in-the-wild {vendor.displayName} vulnerabilities ({stats.added2026} added in 2026).
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total {vendor.displayName} KEVs</div>
+      <div class="kpi-value">{stats.totalCount}</div>
+      <div class="kpi-sub">{catalogSharePct.toFixed(1)}% of {kevData.totalCount.toLocaleString()} catalog CVEs</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Added in 2026</div>
+      <div class="kpi-value" style="color:var(--red);">{stats.added2026}</div>
+      <div class="kpi-sub">Active 2026 zero-day / n-day exploits</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Ransomware-Linked</div>
+      <div class="kpi-value" style={stats.ransomwareCount > 0 ? 'color:var(--amber);' : 'color:var(--emerald);'}>
+        {stats.ransomwareCount}
+      </div>
+      <div class="kpi-sub">{ransomSharePct.toFixed(1)}% of {vendor.displayName} KEV entries</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Most-Targeted Product</div>
+      <div class="kpi-value" style="font-size:1.15rem;line-height:1.25;">{topProduct?.product || 'Multiple Products'}</div>
+      <div class="kpi-sub">{topProduct?.count || 0} cataloged KEV entries</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <p class="eyebrow">Attack Surface Telemetry</p>
+      <h2 style="font-size:1.2rem;">Most-Affected {vendor.displayName} Products</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+        {stats.topProducts.map((p: { product: string; count: number }) => (
+          <span class="badge badge-violet">{p.product}: {p.count}</span>
+        ))}
+      </div>
+      <h3 style="font-size:0.95rem;margin-top:10px;">Primary Exploit Surfaces</h3>
+      <ul style="margin:6px 0 12px;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.7;">
+        {vendor.primarySurfaces.map((surface) => (
+          <li>{surface}</li>
+        ))}
+      </ul>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin:0;">
+        <strong>Patch Cadence:</strong> {vendor.patchCadence}
+      </p>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Patching Playbook</p>
+      <h2 style="font-size:1.2rem;">{vendor.displayName} Remediation Checklist</h2>
+      <ul style="margin:0 0 14px;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.7;">
+        {vendor.remediationSteps.map((step) => (
+          <li style="margin-bottom:6px;">{step}</li>
+        ))}
+      </ul>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <a
+          href={vendor.advisoryUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="badge badge-emerald"
+          style="text-decoration:none;padding:6px 10px;"
+        >
+          Official {vendor.advisoryLabel} &rarr;
+        </a>
+        {vendor.relatedCompanySlug && (
+          <a
+            href={`/companies/${vendor.relatedCompanySlug}/`}
+            class="badge badge-violet"
+            style="text-decoration:none;padding:6px 10px;"
+          >
+            {vendor.displayName} SEC 10-K Profile &rarr;
+          </a>
+        )}
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Latest {stats.recent.length} {vendor.displayName} CISA KEV Entries</h2>
+    <a href="/security/" class="section-link">All 1,826 KEV CVEs &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="vendor-kev-search"
+      type="search"
+      placeholder={`Filter ${vendor.displayName} CVEs by CVE ID, product, or description...`}
+    />
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="vendor-kev-table">
+      <thead>
+        <tr>
+          <th>Added</th>
+          <th>CVE ID</th>
+          <th>Product</th>
+          <th>Vulnerability &amp; Summary</th>
+          <th>Due Date</th>
+          <th>Ransomware</th>
+        </tr>
+      </thead>
+      <tbody>
+        {stats.recent.map((v: any) => (
+          <tr data-text={`${v.cveID} ${v.product} ${v.name} ${v.shortDescription}`.toLowerCase()}>
+            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{v.dateAdded}</td>
+            <td>
+              <a
+                href={`https://nvd.nist.gov/vuln/detail/${v.cveID}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                style="text-decoration:none;"
+              >
+                <span class="chip-pill">{v.cveID}</span>
+              </a>
+            </td>
+            <td style="font-weight:700;font-size:13.5px;">{v.product}</td>
+            <td>
+              <div style="font-weight:600;margin-bottom:2px;">{v.name}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{v.shortDescription}</div>
+            </td>
+            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{v.dueDate}</td>
+            <td>
+              <span class:list={['badge', v.ransomware === 'Known' ? 'badge-red' : 'badge-emerald']}>
+                {v.ransomware}
+              </span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <p class="eyebrow">Vendor Security Patch Hubs</p>
+    <h3 style="margin-bottom:10px;">Explore Other CISA KEV Vendor Hubs</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      {SECURITY_VENDORS.map((sv) => {
+        const svStats = byVendorMap[sv.kevVendor];
+        return (
+          <a
+            href={`/security/${sv.slug}/`}
+            class:list={['badge', sv.slug === vendor.slug ? 'badge-emerald' : 'badge-violet']}
+            style="text-decoration:none;padding:6px 10px;"
+          >
+            {sv.displayName}: {svStats?.totalCount ?? 0} KEVs
+          </a>
+        );
+      })}
+      <a href="/security/" class="badge badge-amber" style="text-decoration:none;padding:6px 10px;">
+        Full CISA KEV Feed ({kevData.totalCount.toLocaleString()})
+      </a>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('vendor-kev-search');
+    const rows = Array.from(document.querySelectorAll('#vendor-kev-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      }
+    });
+  </script>
+</BaseLayout>

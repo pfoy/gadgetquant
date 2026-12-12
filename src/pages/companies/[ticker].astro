@@ -1,0 +1,359 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import hwData from '../../data/hardware_companies.json';
+import { COMPANY_PROFILES } from '../../data/company_profiles';
+import { CALCULATORS, SITE_URL } from '../../config';
+
+export function getStaticPaths() {
+  return hwData.companies.map((company) => ({
+    params: { ticker: company.ticker.toLowerCase() },
+    props: { company },
+  }));
+}
+
+const { company } = Astro.props;
+const profile = COMPANY_PROFILES[company.ticker];
+const allCompanies = hwData.companies;
+
+// Compute rankings across the 12-company scoreboard
+const revSorted = [...allCompanies].sort((a, b) => b.revenueB - a.revenueB);
+const revRank = revSorted.findIndex((c) => c.ticker === company.ticker) + 1;
+
+const marginSorted = [...allCompanies].sort((a, b) => (b.netMarginPct ?? -999) - (a.netMarginPct ?? -999));
+const marginRank = marginSorted.findIndex((c) => c.ticker === company.ticker) + 1;
+
+const rdCompanies = allCompanies.filter((c) => c.rdB !== null && c.rdPctRev !== null);
+const rdIntensitySorted = [...rdCompanies].sort((a, b) => (b.rdPctRev ?? 0) - (a.rdPctRev ?? 0));
+const rdIntensityRank =
+  company.rdPctRev !== null ? rdIntensitySorted.findIndex((c) => c.ticker === company.ticker) + 1 : null;
+
+const ocfMarginPct = company.revenueB > 0 ? (company.operatingCashFlowB / company.revenueB) * 100 : null;
+const cashConversionPct =
+  company.netIncomeB > 0 ? (company.operatingCashFlowB / company.netIncomeB) * 100 : null;
+const profitPerRdDollar =
+  company.rdB && company.rdB > 0 ? company.netIncomeB / company.rdB : null;
+const revSharePct = (company.revenueB / hwData.combinedRevenueB) * 100;
+const rdSharePct = company.rdB ? (company.rdB / hwData.combinedRdB) * 100 : null;
+
+// Peer median calculations
+const median = (vals: number[]) => {
+  const s = [...vals].sort((a, b) => a - b);
+  const mid = Math.floor(s.length / 2);
+  return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
+};
+const medianNetMargin = median(allCompanies.map((c) => c.netMarginPct ?? 0));
+const medianRdPct = median(rdCompanies.map((c) => c.rdPctRev ?? 0));
+const medianOcfMargin = median(allCompanies.map((c) => (c.operatingCashFlowB / c.revenueB) * 100));
+
+const peerRows = [
+  company,
+  ...(profile?.peerTickers || [])
+    .map((t) => allCompanies.find((c) => c.ticker === t))
+    .filter((c): c is (typeof allCompanies)[number] => Boolean(c)),
+];
+
+const relatedCalcs = CALCULATORS.filter((c) => (profile?.relatedCalcSlugs || []).includes(c.slug));
+
+const fmtB = (n: number | null) => {
+  if (n === null || n === undefined) return 'N/A';
+  return n < 0 ? `-$${Math.abs(n).toFixed(2)}B` : `$${n.toFixed(2)}B`;
+};
+
+const pageTitle = `${company.name} (${company.ticker}) SEC 10-K Financials, R&D Intensity & Margins`;
+const pageDesc = `Audited SEC Form 10-K analysis for ${company.name} (${company.ticker}): ${fmtB(company.revenueB)} revenue, ${fmtB(company.netIncomeB)} net income (${company.netMarginPct?.toFixed(1)}% margin), ${company.rdB ? `${fmtB(company.rdB)} R&D (${company.rdPctRev}% of rev)` : 'operating cash flow'}, and hardware peer benchmarks.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Tech Giants', item: `${SITE_URL}/companies/` },
+      { '@type': 'ListItem', position: 3, name: `${company.name} (${company.ticker})`, item: `${SITE_URL}/companies/${company.ticker.toLowerCase()}/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: `${company.name} (${company.ticker}) Audited SEC Form 10-K Hardware Financials`,
+    description: pageDesc,
+    creator: { '@type': 'Organization', name: 'U.S. Securities and Exchange Commission (EDGAR)' },
+    dateModified: hwData.fetchedAt,
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/companies/">Tech Giants 10-K Scoreboard</a> / <span>{company.ticker}</span>
+  </div>
+
+  <div class="page-header">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+      <span class="chip-pill">{company.ticker}</span>
+      <span class="badge badge-violet">{company.segment}</span>
+      <span class="badge badge-emerald">FY End {company.fiscalYearEnd}</span>
+      <a
+        href={`https://www.sec.gov/edgar/browse/?CIK=${company.cik}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        style="font-family:var(--font-mono);font-size:12px;"
+      >
+        SEC EDGAR CIK {company.cik} &rarr;
+      </a>
+    </div>
+    <h1>{company.name} ({company.ticker}) 10-K Hardware Profile</h1>
+    <p class="lead">
+      Audited SEC Form 10-K financial telemetry for {company.name}: {fmtB(company.revenueB)} in annual revenue (Rank #{revRank} of {allCompanies.length}), {fmtB(company.netIncomeB)} net income ({company.netMarginPct?.toFixed(1)}% net margin), and {company.rdB ? `${fmtB(company.rdB)} in annual R&D (${company.rdPctRev}% of revenue)` : `${fmtB(company.operatingCashFlowB)} in operating cash flow`}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Audited Revenue</div>
+      <div class="kpi-value">{fmtB(company.revenueB)}</div>
+      <div class="kpi-sub">Rank #{revRank} of {allCompanies.length} ({revSharePct.toFixed(1)}% of pool)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Net Income &amp; Margin</div>
+      <div class="kpi-value" style={company.netIncomeB < 0 ? 'color:var(--red);' : 'color:var(--emerald);'}>
+        {fmtB(company.netIncomeB)}
+      </div>
+      <div class="kpi-sub">{company.netMarginPct?.toFixed(1)}% net margin (Rank #{marginRank})</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Annual R&amp;D Intensity</div>
+      <div class="kpi-value" style="color:var(--violet);">
+        {company.rdPctRev !== null ? `${company.rdPctRev.toFixed(1)}%` : 'N/A'}
+      </div>
+      <div class="kpi-sub">
+        {company.rdB ? `${fmtB(company.rdB)} spend (Rank #${rdIntensityRank} of ${rdCompanies.length})` : 'Not broken out on 10-K'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Operating Cash Flow</div>
+      <div class="kpi-value" style={company.operatingCashFlowB < 0 ? 'color:var(--red);' : ''}>
+        {fmtB(company.operatingCashFlowB)}
+      </div>
+      <div class="kpi-sub">
+        {ocfMarginPct !== null ? `${ocfMarginPct.toFixed(1)}% OCF margin` : 'N/A'}
+        {cashConversionPct !== null ? ` (${cashConversionPct.toFixed(0)}% of NI)` : ''}
+      </div>
+    </div>
+  </div>
+
+  {profile && (
+    <div class="grid-2" style="margin-bottom:26px;">
+      <div class="card">
+        <p class="eyebrow">Hardware &amp; Silicon Profile</p>
+        <h2 style="font-size:1.2rem;">Business Model &amp; Product Lines</h2>
+        <p style="font-size:14.5px;color:var(--ink-secondary);margin:0 0 12px;">
+          <strong>Headquarters:</strong> {profile.hq} (Founded {profile.founded})<br />
+          <strong>Manufacturing Model:</strong> {profile.manufacturingModel}
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          {profile.coreProducts.map((item) => (
+            <span class="badge badge-violet">{item}</span>
+          ))}
+        </div>
+        <h3 style="font-size:0.95rem;margin-top:12px;">R&amp;D Allocation Focus</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);margin:0;">{profile.rdFocus}</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Margin &amp; Cash Economics</p>
+        <h2 style="font-size:1.2rem;">Profitability vs. Hardware Peer Median</h2>
+        <p style="font-size:14.5px;color:var(--ink-secondary);margin:0 0 14px;">{profile.marginAnalysis}</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">Net Margin vs. Median</div>
+            <div class="mono" style="font-size:1.05rem;font-weight:700;">
+              {company.netMarginPct?.toFixed(1)}% vs. {medianNetMargin.toFixed(1)}%
+            </div>
+          </div>
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">R&amp;D % vs. Median</div>
+            <div class="mono" style="font-size:1.05rem;font-weight:700;">
+              {company.rdPctRev !== null ? `${company.rdPctRev.toFixed(1)}%` : 'N/A'} vs. {medianRdPct.toFixed(1)}%
+            </div>
+          </div>
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">OCF Margin vs. Median</div>
+            <div class="mono" style="font-size:1.05rem;font-weight:700;">
+              {ocfMarginPct !== null ? `${ocfMarginPct.toFixed(1)}%` : 'N/A'} vs. {medianOcfMargin.toFixed(1)}%
+            </div>
+          </div>
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">Net Income per $1 R&amp;D</div>
+            <div class="mono" style="font-size:1.05rem;font-weight:700;">
+              {profitPerRdDollar !== null ? `$${profitPerRdDollar.toFixed(2)}` : 'N/A'}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )}
+
+  <div class="section-head">
+    <h2>Audited SEC Form 10-K Financial Summary</h2>
+    <span class="section-link">Source: SEC EDGAR XBRL ({company.fiscalYearEnd})</span>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Financial Metric</th>
+          <th class="num">{company.ticker} Value</th>
+          <th class="num">12-Co Peer Benchmark</th>
+          <th>Quantitative Interpretation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">Annual Revenue</td>
+          <td class="num" style="font-weight:700;">{fmtB(company.revenueB)}</td>
+          <td class="num">${hwData.combinedRevenueB.toFixed(1)}B pool</td>
+          <td>Accounts for {revSharePct.toFixed(2)}% of combined 12-company hardware and silicon revenue.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">GAAP Net Income</td>
+          <td class="num" style={company.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--emerald);font-weight:700;'}>
+            {fmtB(company.netIncomeB)}
+          </td>
+          <td class="num">${hwData.combinedNetIncomeB.toFixed(1)}B pool</td>
+          <td>Rank #{marginRank} of {allCompanies.length} by net profit margin across tracked tech hardware leaders.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Net Profit Margin</td>
+          <td class="num">{company.netMarginPct !== null ? `${company.netMarginPct.toFixed(1)}%` : 'N/A'}</td>
+          <td class="num">{medianNetMargin.toFixed(1)}% median</td>
+          <td>
+            {company.netMarginPct !== null && company.netMarginPct >= medianNetMargin
+              ? `Outperforms the 12-company hardware median by ${(company.netMarginPct - medianNetMargin).toFixed(1)} percentage points.`
+              : `Trails the 12-company hardware median by ${Math.abs((company.netMarginPct ?? 0) - medianNetMargin).toFixed(1)} percentage points.`}
+          </td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">R&amp;D Expenditure</td>
+          <td class="num">{company.rdB ? fmtB(company.rdB) : 'Not separately reported'}</td>
+          <td class="num">${hwData.combinedRdB.toFixed(1)}B pool</td>
+          <td>
+            {rdSharePct !== null
+              ? `Represents ${rdSharePct.toFixed(2)}% of combined annual R&D investment across the scoreboard.`
+              : 'Retail operations do not report a separate hardware R&D line item on Form 10-K.'}
+          </td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">R&amp;D Intensity (% of Revenue)</td>
+          <td class="num">{company.rdPctRev !== null ? `${company.rdPctRev.toFixed(1)}%` : 'N/A'}</td>
+          <td class="num">{medianRdPct.toFixed(1)}% median</td>
+          <td>
+            {company.rdPctRev !== null
+              ? `Spends $${company.rdPctRev.toFixed(2)} on engineering and product development per $100 of sales.`
+              : 'Not applicable for retail distribution business model.'}
+          </td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Operating Cash Flow (OCF)</td>
+          <td class="num">{fmtB(company.operatingCashFlowB)}</td>
+          <td class="num">{medianOcfMargin.toFixed(1)}% OCF margin median</td>
+          <td>
+            {ocfMarginPct !== null
+              ? `Generates ${ocfMarginPct.toFixed(1)}% operating cash flow margin${cashConversionPct !== null ? ` (${cashConversionPct.toFixed(0)}% cash conversion of GAAP net income)` : ''}.`
+              : 'Operating cash flow audited from Form 10-K statement of cash flows.'}
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>R&amp;D Intensity &amp; Margin Peer Comparison</h2>
+    <a href="/companies/" class="section-link">Full 12-Company Scoreboard &rarr;</a>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Ticker</th>
+          <th>Company</th>
+          <th>Segment</th>
+          <th class="num">Revenue</th>
+          <th class="num">Net Margin</th>
+          <th class="num">R&amp;D Spend</th>
+          <th class="num">R&amp;D % Rev</th>
+          <th class="num">OCF Margin</th>
+        </tr>
+      </thead>
+      <tbody>
+        {peerRows.map((p) => {
+          const isCurrent = p.ticker === company.ticker;
+          const pOcfMargin = p.revenueB > 0 ? (p.operatingCashFlowB / p.revenueB) * 100 : 0;
+          return (
+            <tr style={isCurrent ? 'background:var(--violet-soft);' : ''}>
+              <td>
+                <a href={`/companies/${p.ticker.toLowerCase()}/`} style="text-decoration:none;">
+                  <span class="chip-pill">{p.ticker}</span>
+                </a>
+              </td>
+              <td style="font-weight:700;">
+                <a href={`/companies/${p.ticker.toLowerCase()}/`} style="color:var(--ink);">
+                  {p.name}
+                </a>
+                {isCurrent && <span class="badge badge-violet" style="margin-left:6px;">Current</span>}
+              </td>
+              <td>{p.segment}</td>
+              <td class="num" style="font-weight:700;">{fmtB(p.revenueB)}</td>
+              <td class="num" style={p.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--emerald);font-weight:700;'}>
+                {p.netMarginPct !== null ? `${p.netMarginPct.toFixed(1)}%` : 'N/A'}
+              </td>
+              <td class="num">{p.rdB ? fmtB(p.rdB) : 'N/A'}</td>
+              <td class="num">{p.rdPctRev !== null ? `${p.rdPctRev.toFixed(1)}%` : 'N/A'}</td>
+              <td class="num">{pOcfMargin.toFixed(1)}%</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Related Hardware Tools</p>
+      <h3 style="margin-bottom:10px;">Calculators &amp; Security Trackers</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14.5px;line-height:1.8;">
+        {profile?.relatedSecuritySlug && (
+          <li>
+            <a href={`/security/${profile.relatedSecuritySlug}/`}>
+              <strong>{company.name} CISA KEV Security Patch Hub</strong>
+            </a> (live federal CVE telemetry)
+          </li>
+        )}
+        {relatedCalcs.map((calc) => (
+          <li>
+            <a href={`/calculators/${calc.slug}/`}><strong>{calc.title}</strong></a>
+          </li>
+        ))}
+        <li><a href="/recalls/">2026 US CPSC Electronics &amp; Lithium-Ion Battery Recalls</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Explore All 12 Profiles</p>
+      <h3 style="margin-bottom:10px;">Hardware &amp; Silicon 10-K Directory</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        {allCompanies.map((c) => (
+          <a
+            href={`/companies/${c.ticker.toLowerCase()}/`}
+            class:list={['badge', c.ticker === company.ticker ? 'badge-emerald' : 'badge-violet']}
+            style="text-decoration:none;"
+          >
+            {c.ticker}: {c.name.split(' ')[0]}
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</BaseLayout>

@@ -55,6 +55,33 @@ def pull_cisa_kev():
             "shortDescription": clean(v.get("shortDescription"))[:240],
         })
 
+    top_vendors = [{"vendor": k, "count": v} for k, v in vendor_counts.most_common(10)]
+    by_vendor = {}
+    for tv in top_vendors:
+        vname = tv["vendor"]
+        v_list = [v for v in vulns if clean(v.get("vendorProject") or "Other") == vname]
+        v_2026 = sum(1 for v in v_list if (v.get("dateAdded") or "").startswith("2026-"))
+        v_ransom = sum(1 for v in v_list if (v.get("knownRansomwareCampaignUse") or "").lower() == "known")
+        prod_counts = Counter(clean(v.get("product") or "Other") for v in v_list)
+        by_vendor[vname] = {
+            "totalCount": len(v_list),
+            "added2026": v_2026,
+            "ransomwareCount": v_ransom,
+            "topProducts": [{"product": pk, "count": pv} for pk, pv in prod_counts.most_common(8)],
+            "recent": [
+                {
+                    "cveID": clean(v.get("cveID")),
+                    "product": clean(v.get("product")),
+                    "name": clean(v.get("vulnerabilityName"))[:150],
+                    "dateAdded": clean(v.get("dateAdded")),
+                    "dueDate": clean(v.get("dueDate")),
+                    "ransomware": clean(v.get("knownRansomwareCampaignUse") or "Unknown"),
+                    "shortDescription": clean(v.get("shortDescription"))[:240],
+                }
+                for v in v_list[:25]
+            ],
+        }
+
     out = {
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "CISA Known Exploited Vulnerabilities Catalog (cisa.gov)",
@@ -62,7 +89,8 @@ def pull_cisa_kev():
         "totalCount": len(vulns),
         "added2026": added_2026,
         "ransomwareCount": ransomware_count,
-        "topVendors": [{"vendor": k, "count": v} for k, v in vendor_counts.most_common(10)],
+        "topVendors": top_vendors,
+        "byVendor": by_vendor,
         "recent": recent,
     }
     with open(os.path.join(DATA_DIR, "cisa_kev.json"), "w") as fp:
