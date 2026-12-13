@@ -1,5 +1,362 @@
 [
   {
+    "slug": "nvidia-reflex-2-frame-warp-ships-in-the-finals-cutting-latency-up-to-74",
+    "title": "Nvidia Reflex 2 Frame Warp Ships in The Finals, Cutting Latency Up to 74%",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-13T17:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/nvidia-reflex-2-frame-warp-ships-in-the-finals-cutting-laten.jpg",
+    "imageAlt": "PNY GeForce RTX 5070 Ti graphics card on display at Computex 2025",
+    "excerpt": "Nvidia's Reflex 2 with Frame Warp launched December 10 in The Finals on every GeForce RTX GPU, nearly two years after CES 2025. Nvidia's 74% figure comes from one RTX 5070 test at 4K.",
+    "keyTakeaways": [
+      "Reflex 2 with Frame Warp went live in Embark Studios' The Finals on December 10, 2026, for all GeForce RTX GPUs and RTX Spark systems, not just the RTX 50 Series that Nvidia first promised.",
+      "Nvidia's \"up to 74%\" comes from one test: an RTX 5070 at 4K, max settings, DLSS Super Resolution Quality, where PC latency fell from 50 ms (Reflex off) to 26 ms (Reflex) to 13 ms (Frame Warp).",
+      "The Finals is the only Frame Warp game. Valorant, named at CES 2025, is not part of this launch. Frame Warp does not work with DLSS Frame Generation and only cuts camera-rotation latency, not click latency."
+    ],
+    "body": [
+      "Nvidia Reflex 2 with Frame Warp is finally out. Nvidia's latency guide says it \"debuted in Embark Studios' THE FINALS\" on December 10, 2026, and its GeForce news launch article (dated December 9) says \"Reflex 2 is available on all GeForce RTX GPUs and RTX Spark systems.\" That is broader than the original plan: when Nvidia announced Reflex 2 at CES on January 6, 2025, it said the feature would \"debut first on GeForce RTX 50 Series GPUs\", with other RTX cards in \"a future update.\" The launch comes almost two years after that announcement.",
+      "Frame Warp works by updating the finished frame with the latest mouse input just before it is sent to the display. Nvidia then fills in the gaps at the screen edges that this shift leaves. Nvidia's headline claim is a reduction in PC latency \"by up to 74%.\" That figure comes from a single configuration in The Finals: a GeForce RTX 5070 at 4K with maxed settings and DLSS Super Resolution in Quality mode. With Reflex off, latency was 50 ms. Standard Reflex Low Latency cut it to 26 ms. Frame Warp brought it to 13 ms, which Nvidia calls \"a total latency reduction of 74%.\" Most of that gain comes from the original Reflex. Frame Warp's own share is the step from 26 ms to 13 ms, a 50% cut.",
+      "The gain is smaller when the CPU is the bottleneck. On an RTX 5090 at 1080p, Nvidia measured 17 ms at an average of 246 fps. Standard Reflex could not help there, and Frame Warp cut latency by a further 21% to under 13 ms. Nvidia also notes a key limit: \"Reflex Frame Warp only reduces camera rotation latency, not mouse click latency.\" So aim feels faster, but shots do not register any sooner. For context, the CES 2025 demo of the same game on an RTX 5070 showed 56 ms, 27 ms and 14 ms, which Nvidia rounded to \"up to 75%.\"",
+      "How to turn it on. Update to the latest GeForce Game Ready driver through the Nvidia app, update The Finals, then enable \"NVIDIA Reflex Frame Warp\" in the game's settings. Nvidia's launch article names no specific driver version. The newest Game Ready driver on Nvidia's driver site is 621.47, released December 1, and its release notes do not mention Reflex 2, so the feature appears to depend mainly on the game update. Nvidia recommends running above 70 fps for the best image quality, with an uncapped frame rate and V-Sync off for the biggest latency savings. Reflex 2 \"isn't currently compatible with DLSS Frame Generation,\" so you have to choose between generated frames and Frame Warp. To measure the effect yourself, you need FrameView 2.0 or newer.",
+      "Game support is the catch. The Finals is the only Frame Warp title. Valorant, which Nvidia named alongside it at CES 2025, is not mentioned in the launch materials. Nvidia says it will \"soon\" release the Reflex 2 SDK publicly so other multiplayer developers can add Frame Warp, but it has given no date. New games listed for standard Reflex include Call of Duty: Modern Warfare 4, Gears of War: E-Day, Phantom Blade Zero and Star Wars: Galactic Racer. If you mainly play other competitive shooters, the original Reflex is still the setting to turn on. Nvidia's audited revenue and R&D figures are on our Nvidia company page."
+    ],
+    "sources": [
+      {
+        "label": "Nvidia GeForce News: NVIDIA Reflex 2 with Frame Warp Available Now in THE FINALS",
+        "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/"
+      },
+      {
+        "label": "Nvidia GeForce News: THE FINALS Reflex 2 PC Latency Optimization Guide",
+        "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/"
+      },
+      {
+        "label": "Nvidia GeForce News: Reflex 2 With Frame Warp announcement (Jan 6, 2025)",
+        "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-even-lower-latency-gameplay-with-frame-warp/"
+      },
+      {
+        "label": "Nvidia: GeForce Game Ready Driver 621.47",
+        "url": "https://www.nvidia.com/en-us/geforce/drivers/details/288951/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "The Finals PC latency, RTX 5070 at 4K (ms, lower is better)",
+          "categories": [
+            "Reflex off",
+            "Reflex Low Latency",
+            "Reflex 2 Frame Warp"
+          ],
+          "series": [
+            {
+              "name": "PC latency (ms)",
+              "data": [
+                50,
+                26,
+                13
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Nvidia's own test: GeForce RTX 5070, 4K, max settings, DLSS Super Resolution Quality. Source: Nvidia Reflex 2 launch article, Dec 2026."
+        }
+      },
+      {
+        "after": 3,
+        "embed": {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=N1Tn9NKzlWU",
+          "caption": "Nvidia's launch video: Reflex 2 with Frame Warp, available now in The Finals (NVIDIA GeForce channel)."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:PNY_RTX_5070_Ti_at_Computex_2025.jpg"
+    }
+  },
+  {
+    "slug": "us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case",
+    "title": "US Indicts Megaspeed-Linked Exec in $2.5B Nvidia Server Diversion Case",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-13T17:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-ser.jpg",
+    "imageAlt": "Nvidia HGX B200 GPU baseboard with eight heatsinks inside a DGX server",
+    "excerpt": "A superseding indictment unsealed December 8 charges Shuwei \"Sam\" Shao with helping divert Nvidia GPU servers to China for Megaspeed. The export control count alone carries up to 20 years.",
+    "keyTakeaways": [
+      "The Justice Department unsealed a superseding indictment on December 8, 2026 in the Southern District of New York charging Shuwei \"Sam\" Shao, 52, a Chinese citizen, alongside server-maker co-founder Yih-Shyan \"Wally\" Liaw, 71, and Ruei-Tsang \"Steven\" Chang, 53.",
+      "Prosecutors say Shao financed Nvidia GPU servers for Singapore's Megaspeed and its customers and shipped them on to China, inside a scheme in which a front company bought about $2.5 billion of servers in 2024 and 2025.",
+      "Each defendant faces three conspiracy counts carrying up to 20, 5 and 5 years in prison. Shao and Chang are fugitives; Liaw awaits trial before Judge Edgardo Ramos."
+    ],
+    "body": [
+      "The US Justice Department on Tuesday, December 8, 2026 unsealed a superseding indictment that adds Shuwei \"Sam\" Shao, 52, a citizen of China, to an export control case first filed in Manhattan federal court in March. Prosecutors allege Shao conspired with Yih-Shyan \"Wally\" Liaw, 71, a US citizen, and Ruei-Tsang \"Steven\" Chang, 53, a citizen of Taiwan, to divert high-performance servers built with Nvidia GPUs to China without the Commerce Department licenses those exports require. The case is United States v. Liaw, et al., before US District Judge Edgardo Ramos. Liaw is awaiting trial; Chang and Shao remain fugitives. Nvidia is not a defendant, and neither is Megaspeed: the three individuals are the only people charged.",
+      "The Megaspeed link is the new part. According to the DOJ, Shao owns several companies, including one that develops components for Chinese missile and radar systems, and worked with Megaspeed International Pte. Ltd., a Singapore company the department says \"purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China.\" Prosecutors say Shao financed server purchases for Megaspeed and its customers, including a technology conglomerate with ties to the Chinese military, and used his own companies as a front for the orders. Liaw allegedly met Shao around January 2025, then asked broker Ting-Wei \"Willy\" Sun to have a Japanese company order more than 1,000 Nvidia GPU servers for him, texting that the real buyer was Megaspeed. The server maker put a compliance hold on Megaspeed in late February 2025, but the indictment says orders continued through a Southeast Asian company, including another 1,000 servers that Liaw said \"should be given to Mr. Sam.\"",
+      "The dollar figure comes from the original case. The DOJ's March 19, 2026 release says that, at the defendants' direction, a Southeast Asian company (\"Company-1\") bought about $2.5 billion of servers from Liaw's employer in 2024 and 2025, and that at least about $510 million of them were diverted to China between late April and mid-May 2025 alone. Liaw is described as a co-founder and former senior vice president of a publicly traded US server manufacturer, which the DOJ does not name. Servers were often assembled in the US, shipped to the manufacturer's Taiwan facilities, delivered to Company-1, then repacked by a logistics firm into unmarked boxes for China. Neither release names a specific Nvidia GPU model.",
+      "That is where the hair dryer comes in. To fool the manufacturer's compliance team, the defendants allegedly staged thousands of \"dummy\" servers, non-working replicas, at warehouses rented by Company-1, including for an August 2025 audit. Before a later Commerce Department inspection, prosecutors say Sun and a broker unboxed the dummies and used \"a hair dryer to remove and affix labels and serial number stickers\" before repacking them in the manufacturer's boxes, all captured on surveillance cameras. Sun has since pleaded guilty to conspiring to violate export control laws, the December release says.",
+      "Each of the three men is charged with conspiring to violate the Export Control Reform Act (maximum 20 years in prison), conspiring to smuggle goods from the United States (maximum 5 years) and conspiring to defraud the United States (maximum 5 years). The DOJ notes that any sentence would be set by a judge and that the indictment is an accusation. The FBI New York Field Office and Commerce's Bureau of Industry and Security investigated. For Nvidia's side of the Megaspeed story, including Jensen Huang's $1 salary and the federal probes disclosed in its 10-Q, see our December 13 report on Nvidia's 8-K, and our Nvidia company page for its audited figures."
+    ],
+    "sources": [
+      {
+        "label": "US Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (Dec 8, 2026)",
+        "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      },
+      {
+        "label": "US Department of Justice: Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China (Mar 19, 2026)",
+        "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Defendants in United States v. Liaw, et al. (S.D.N.Y.), per DOJ releases",
+          "headers": [
+            "Defendant",
+            "Age, citizenship",
+            "Alleged role",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Shuwei \"Sam\" Shao",
+              "52, China",
+              "Financed and shipped servers for Megaspeed",
+              "Fugitive (added Dec 8, 2026)"
+            ],
+            [
+              "Yih-Shyan \"Wally\" Liaw",
+              "71, US",
+              "Server-maker co-founder, former SVP",
+              "Awaiting trial"
+            ],
+            [
+              "Ruei-Tsang \"Steven\" Chang",
+              "53, Taiwan",
+              "Former Taiwan general manager",
+              "Fugitive"
+            ],
+            [
+              "Ting-Wei \"Willy\" Sun",
+              "44, Taiwan",
+              "Broker and \"fixer\"",
+              "Pleaded guilty"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "As alleged, Shao coordinated the shipment of Nvidia GPUs to China and used his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.",
+          "attribution": "Todd Blanche",
+          "role": "Attorney General, US Department of Justice"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Charges against each defendant and statutory maximums (DOJ)",
+          "headers": [
+            "Count",
+            "Maximum prison term"
+          ],
+          "rows": [
+            [
+              "Conspiracy to violate the Export Control Reform Act",
+              "20 years"
+            ],
+            [
+              "Conspiracy to smuggle goods from the United States",
+              "5 years"
+            ],
+            [
+              "Conspiracy to defraud the United States",
+              "5 years"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Pokiiri, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
+    }
+  },
+  {
+    "slug": "tsmc-foundry-market-share-74-percent-3q26-trendforce",
+    "title": "TSMC Foundry Share Climbs to 74% in Q3 2026 on $46.7B Sales: TrendForce",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-13T17:20:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/tsmc-foundry-market-share-74-percent-3q26-trendforce.jpg",
+    "imageAlt": "TSMC Fab 18 building in Tainan Science Park, Taiwan",
+    "excerpt": "TrendForce's December 10 ranking puts TSMC at 74.0% of foundry revenue in 3Q26, up from 72.5%, on $46.7 billion in sales. Top-10 revenue hit a record $60.94 billion.",
+    "keyTakeaways": [
+      "TSMC's 3Q26 foundry revenue rose 16.2% QoQ to $46,704 million, lifting its market share from 72.5% to 74.0%, according to TrendForce's December 10, 2026 ranking.",
+      "Combined top-10 foundry revenue reached a record $60,944 million, up 13.9% from $53,488 million; TSMC supplied about $6.5 billion of the roughly $7.5 billion increase.",
+      "Samsung stayed second at $3,431 million but its share slipped from 5.9% to 5.4%; Nexchip climbed to eighth for the first time and VIS fell to ninth."
+    ],
+    "body": [
+      "TSMC took 74.0% of global foundry revenue in the third quarter of 2026, up from 72.5% in the second quarter, according to a ranking TrendForce published on December 10, 2026. The Taiwanese contract chipmaker's revenue rose 16.2% quarter on quarter to $46,704 million, from $40,198 million. TrendForce credits new iPhone launches and the continued shipment ramp-up of new AI GPU and xPU platforms, with both wafer shipments and average selling prices rising. Combined revenue of the top ten foundries reached a record $60,944 million, up 13.9% from $53,488 million, and the ten together held 96.6% of the market.",
+      "The gap to everyone else keeps widening. TSMC's quarterly revenue alone is about 3.3 times the other nine foundries combined ($14,240 million), and it accounted for roughly $6.5 billion of the $7.5 billion added across the top ten, or about 87% of the quarter's growth (GadgetQuant calculation from TrendForce figures). Samsung Foundry held second place with revenue up 5.2% to $3,431 million, helped by 4nm logic base dies for Samsung's own HBM4 memory, but its share fell from 5.9% to 5.4%. SMIC, third, grew 6.1% to $3,190 million on AI-related power chips, flash memory and memory controllers, with share easing from 5.4% to 5.1%.",
+      "Further down the table, UMC (fourth, $2,320 million, up 6.7%) and GlobalFoundries (fifth, $1,899 million, up 6.3%) both cited AI-adjacent demand: FPGAs and memory controllers at UMC, silicon germanium and silicon photonics parts for data center optical links at GlobalFoundries. The biggest movers were smaller players. Tower grew 14.4% to $526 million after optical-communications customers signed long-term supply agreements, Huahong Group rose 11.3% to $1,418 million, and Nexchip grew 11.2% to $498 million, reaching eighth place \"for the first time\" as display driver chip orders displaced from other foundries landed there. Vanguard International Semiconductor (VIS) slipped to ninth on equipment bottlenecks, and PSMC was tenth at $467 million.",
+      "Why it matters to buyers: TrendForce says wafer price increases that some foundries announced for the second half of 2026 began taking effect in the third quarter, at both advanced and mature nodes, and it expects HPC orders to keep TSMC's and Samsung's 5/4nm-and-below capacity fully utilized in the fourth quarter. It also flags persistent structural shortages of 8-inch wafer capacity and AI demand \"crowding out other applications.\" Those mature-node chips (power management, display drivers, microcontrollers) go into almost every phone, laptop and appliance, so higher foundry prices and tight supply are an input-cost pressure for device makers heading into 2027.",
+      "TrendForce expects further revenue growth for the top ten in the fourth quarter. Note the method: Samsung and PSMC figures count only foundry business, Huahong includes HHGrace, HLMC and other businesses, and TrendForce converted currencies at USD:TWD 1:32 and USD:KRW 1:1,418 for 3Q26. For the chip designers that buy TSMC's capacity, see audited results for Nvidia, Apple, AMD and Qualcomm on our company pages."
+    ],
+    "sources": [
+      {
+        "label": "TrendForce press release: Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 (Dec 10, 2026)",
+        "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html"
+      },
+      {
+        "label": "TrendForce: 3Q26 Global Top Ten Foundries by Revenue table (image)",
+        "url": "https://img.trendforce.com/EDM/2026/12/20261209_114636_foundry-1.jpg"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Foundry market share, 3Q26",
+          "categories": [
+            "TSMC",
+            "Samsung",
+            "SMIC",
+            "UMC",
+            "GlobalFoundries",
+            "Huahong Group",
+            "Tower",
+            "Nexchip",
+            "VIS",
+            "PSMC"
+          ],
+          "series": [
+            {
+              "name": "3Q26 share",
+              "data": [
+                74.0,
+                5.4,
+                5.1,
+                3.7,
+                3.0,
+                2.2,
+                0.8,
+                0.8,
+                0.8,
+                0.7
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Share of global foundry revenue, top ten companies. Source: TrendForce, Dec. 2026."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "3Q26 global top ten foundries by revenue (US$ million), TrendForce",
+          "headers": [
+            "Rank, company",
+            "3Q26 revenue",
+            "2Q26 revenue",
+            "QoQ",
+            "Share 3Q26 (2Q26)"
+          ],
+          "rows": [
+            [
+              "1. TSMC",
+              "46,704",
+              "40,198",
+              "16.2%",
+              "74.0% (72.5%)"
+            ],
+            [
+              "2. Samsung",
+              "3,431",
+              "3,260",
+              "5.2%",
+              "5.4% (5.9%)"
+            ],
+            [
+              "3. SMIC",
+              "3,190",
+              "3,006",
+              "6.1%",
+              "5.1% (5.4%)"
+            ],
+            [
+              "4. UMC",
+              "2,320",
+              "2,175",
+              "6.7%",
+              "3.7% (3.9%)"
+            ],
+            [
+              "5. GlobalFoundries",
+              "1,899",
+              "1,786",
+              "6.3%",
+              "3.0% (3.2%)"
+            ],
+            [
+              "6. Huahong Group",
+              "1,418",
+              "1,274",
+              "11.3%",
+              "2.2% (2.3%)"
+            ],
+            [
+              "7. Tower",
+              "526",
+              "460",
+              "14.4%",
+              "0.8% (0.8%)"
+            ],
+            [
+              "8. Nexchip",
+              "498",
+              "447",
+              "11.2%",
+              "0.8% (0.8%)"
+            ],
+            [
+              "9. VIS",
+              "491",
+              "451",
+              "8.9%",
+              "0.8% (0.8%)"
+            ],
+            [
+              "10. PSMC",
+              "467",
+              "432",
+              "8.0%",
+              "0.7% (0.8%)"
+            ],
+            [
+              "Top 10 total",
+              "60,944",
+              "53,488",
+              "13.9%",
+              "96.6% (96.5%)"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_18_May_2025.jpg"
+    }
+  },
+  {
     "slug": "windows-11-kb5135566-fails-with-0x800f081f-as-microsoft-ships-out-of-band-fix",
     "title": "Windows 11 KB5135566 Fails With 0x800f081f as Microsoft Ships OOB Fix",
     "category": "OS & Software",
