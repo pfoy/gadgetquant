@@ -9,9 +9,18 @@
     "imageAlt": "High-resolution laptop screen displaying crisp text on a studio desk",
     "excerpt": "The ISO 8596 angular optics behind Retina pixel density, why 27-inch 4K vs. 5K behaves differently on macOS and Windows, and how OLED subpixel geometry affects text clarity.",
     "keyFacts": [
-      { "label": "20/20 Acuity Limit", "value": "57.3 Pixels / Deg" },
-      { "label": "27-in 4K Density", "value": "163.2 PPI (21.1 in)" },
-      { "label": "27-in 5K Density", "value": "217.6 PPI (15.8 in)" }
+      {
+        "label": "20/20 Acuity Limit",
+        "value": "57.3 Pixels / Deg"
+      },
+      {
+        "label": "27-in 4K Density",
+        "value": "163.2 PPI (21.1 in)"
+      },
+      {
+        "label": "27-in 5K Density",
+        "value": "217.6 PPI (15.8 in)"
+      }
     ],
     "sections": [
       {
@@ -54,15 +63,71 @@
     ],
     "table": {
       "heading": "Primary Display PPI, Pixel Pitch & Retina Distance Reference",
-      "headers": ["Display Class", "Resolution", "Megapixels", "PPI", "Pixel Pitch", "Retina Dist."],
+      "headers": [
+        "Display Class",
+        "Resolution",
+        "Megapixels",
+        "PPI",
+        "Pixel Pitch",
+        "Retina Dist."
+      ],
       "rows": [
-        ["24\" Full HD Office", "1920 x 1080", "2.07 MP", "91.8", "0.2767 mm", "37.4 in (95 cm)"],
-        ["27\" QHD Gaming", "2560 x 1440", "3.69 MP", "108.8", "0.2335 mm", "31.6 in (80 cm)"],
-        ["32\" 4K UHD", "3840 x 2160", "8.29 MP", "137.7", "0.1845 mm", "25.0 in (63 cm)"],
-        ["27\" 4K UHD", "3840 x 2160", "8.29 MP", "163.2", "0.1556 mm", "21.1 in (54 cm)"],
-        ["27\" 5K Studio", "5120 x 2880", "14.75 MP", "217.6", "0.1167 mm", "15.8 in (40 cm)"],
-        ["14.2\" Pro Laptop", "3024 x 1964", "5.94 MP", "254.0", "0.1000 mm", "13.5 in (34 cm)"],
-        ["6.3\" Flagship OLED", "2622 x 1206", "3.16 MP", "458.1", "0.0554 mm", "7.5 in (19 cm)"]
+        [
+          "24\" Full HD Office",
+          "1920 x 1080",
+          "2.07 MP",
+          "91.8",
+          "0.2767 mm",
+          "37.4 in (95 cm)"
+        ],
+        [
+          "27\" QHD Gaming",
+          "2560 x 1440",
+          "3.69 MP",
+          "108.8",
+          "0.2335 mm",
+          "31.6 in (80 cm)"
+        ],
+        [
+          "32\" 4K UHD",
+          "3840 x 2160",
+          "8.29 MP",
+          "137.7",
+          "0.1845 mm",
+          "25.0 in (63 cm)"
+        ],
+        [
+          "27\" 4K UHD",
+          "3840 x 2160",
+          "8.29 MP",
+          "163.2",
+          "0.1556 mm",
+          "21.1 in (54 cm)"
+        ],
+        [
+          "27\" 5K Studio",
+          "5120 x 2880",
+          "14.75 MP",
+          "217.6",
+          "0.1167 mm",
+          "15.8 in (40 cm)"
+        ],
+        [
+          "14.2\" Pro Laptop",
+          "3024 x 1964",
+          "5.94 MP",
+          "254.0",
+          "0.1000 mm",
+          "13.5 in (34 cm)"
+        ],
+        [
+          "6.3\" Flagship OLED",
+          "2622 x 1206",
+          "3.16 MP",
+          "458.1",
+          "0.0554 mm",
+          "7.5 in (19 cm)"
+        ]
       ]
     },
     "checklist": [
@@ -72,13 +137,28 @@
       "Verify DisplayPort 1.4/2.1 or USB4/Thunderbolt cable bandwidth so 4K/5K panels run at full 10-bit RGB 4:4:4 chroma without subsampling."
     ],
     "sources": [
-      { "label": "ISO 8596 Visual Acuity Standard (1 arcminute threshold)", "url": "https://www.iso.org/standard/69042.html" }
+      {
+        "label": "ISO 8596 Visual Acuity Standard (1 arcminute threshold)",
+        "url": "https://www.iso.org/standard/69042.html"
+      }
     ],
     "relatedLinks": [
-      { "label": "Display PPI & Retina Calculator", "href": "/calculators/display-ppi/" },
-      { "label": "OLED vs. Mini-LED Spec", "href": "/glossary/oled-vs-mini-led/" },
-      { "label": "PWM Dimming Explained", "href": "/glossary/pwm-dimming/" },
-      { "label": "LTPO 120Hz Explained", "href": "/glossary/ltpo-120hz/" }
+      {
+        "label": "Display PPI & Retina Calculator",
+        "href": "/calculators/display-ppi/"
+      },
+      {
+        "label": "OLED vs. Mini-LED Spec",
+        "href": "/glossary/oled-vs-mini-led/"
+      },
+      {
+        "label": "PWM Dimming Explained",
+        "href": "/glossary/pwm-dimming/"
+      },
+      {
+        "label": "LTPO 120Hz Explained",
+        "href": "/glossary/ltpo-120hz/"
+      }
     ]
   },
   {
@@ -87,13 +167,22 @@
     "category": "Power & Batteries",
     "updatedAt": "2026-12-12",
     "readTime": "7 min read",
-    "image": "/images/battery-pack.jpg",
+    "image": "/images/guide-usb-c-power-delivery-mah-to-wh-and-faa-airline-limits.jpg",
     "imageAlt": "Lithium-ion rechargeable battery packs used in portable electronics",
     "excerpt": "How to convert power bank mAh into legal Watt-hours under FAA 49 CFR 175.10(a)(18), why USB-PD 3.1 EPR reaches 240 W, and why CC/CV tapering slows the final 20% of charging.",
     "keyFacts": [
-      { "label": "Energy Formula", "value": "Wh = (mAh x V) / 1000" },
-      { "label": "FAA Carry-On Cap", "value": "100 Wh (49 CFR 175.10)" },
-      { "label": "USB-PD 3.1 EPR Max", "value": "240 W (48V / 5A)" }
+      {
+        "label": "Energy Formula",
+        "value": "Wh = (mAh x V) / 1000"
+      },
+      {
+        "label": "FAA Carry-On Cap",
+        "value": "100 Wh (49 CFR 175.10)"
+      },
+      {
+        "label": "USB-PD 3.1 EPR Max",
+        "value": "240 W (48V / 5A)"
+      }
     ],
     "sections": [
       {
@@ -134,13 +223,49 @@
     ],
     "table": {
       "heading": "FAA 49 CFR 175.10(a)(18) & USB-PD 3.1 Quick Reference",
-      "headers": ["Battery / Charger Class", "Energy / Power", "Approx. mAh (3.7V)", "Airline Rule", "Typical Use Case"],
+      "headers": [
+        "Battery / Charger Class",
+        "Energy / Power",
+        "Approx. mAh (3.7V)",
+        "Airline Rule",
+        "Typical Use Case"
+      ],
       "rows": [
-        ["Compact Pocket Bank", "37.0 Wh", "10,000 mAh", "Carry-on only (<=100 Wh)", "1.7 to 1.8 smartphone charges"],
-        ["Laptop Travel Bank", "74.0 Wh", "20,000 mAh", "Carry-on only (<=100 Wh)", "1 laptop + 1 phone top-up"],
-        ["FAA Flight-Max Bank", "99.9 Wh", "27,000 mAh", "Carry-on only (<=100 Wh)", "Max legal TSA/FAA pack w/o approval"],
-        ["Cinema / Station Pack", "101 to 160 Wh", "27.3k to 43.2k mAh", "Airline approval (max 2)", "Field cameras, drones, backup packs"],
-        ["Large Power Station", "> 160 Wh", "> 43,243 mAh", "Prohibited on passenger flights", "Home backup / camping (ground ship)"]
+        [
+          "Compact Pocket Bank",
+          "37.0 Wh",
+          "10,000 mAh",
+          "Carry-on only (<=100 Wh)",
+          "1.7 to 1.8 smartphone charges"
+        ],
+        [
+          "Laptop Travel Bank",
+          "74.0 Wh",
+          "20,000 mAh",
+          "Carry-on only (<=100 Wh)",
+          "1 laptop + 1 phone top-up"
+        ],
+        [
+          "FAA Flight-Max Bank",
+          "99.9 Wh",
+          "27,000 mAh",
+          "Carry-on only (<=100 Wh)",
+          "Max legal TSA/FAA pack w/o approval"
+        ],
+        [
+          "Cinema / Station Pack",
+          "101 to 160 Wh",
+          "27.3k to 43.2k mAh",
+          "Airline approval (max 2)",
+          "Field cameras, drones, backup packs"
+        ],
+        [
+          "Large Power Station",
+          "> 160 Wh",
+          "> 43,243 mAh",
+          "Prohibited on passenger flights",
+          "Home backup / camping (ground ship)"
+        ]
       ]
     },
     "checklist": [
@@ -150,15 +275,37 @@
       "Cross-check portable battery brands against live US CPSC lithium-ion recall notices before purchasing budget packs."
     ],
     "sources": [
-      { "label": "FAA PackSafe Lithium-Ion Battery Rules (49 CFR 175.10)", "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries" },
-      { "label": "USB-IF USB Power Delivery 3.1 Specification", "url": "https://www.usb.org/document-library/usb-power-delivery" }
+      {
+        "label": "FAA PackSafe Lithium-Ion Battery Rules (49 CFR 175.10)",
+        "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
+      },
+      {
+        "label": "USB-IF USB Power Delivery 3.1 Specification",
+        "url": "https://www.usb.org/document-library/usb-power-delivery"
+      }
     ],
     "relatedLinks": [
-      { "label": "Battery mAh to Wh & FAA Calculator", "href": "/calculators/battery-charge-time/" },
-      { "label": "2026 CPSC Battery Recalls", "href": "/recalls/" },
-      { "label": "USB-PD 3.1 EPR Glossary", "href": "/glossary/usb-pd-3-1-epr/" },
-      { "label": "Si/C Silicon-Carbon Batteries", "href": "/glossary/silicon-carbon-battery/" }
-    ]
+      {
+        "label": "Battery mAh to Wh & FAA Calculator",
+        "href": "/calculators/battery-charge-time/"
+      },
+      {
+        "label": "2026 CPSC Battery Recalls",
+        "href": "/recalls/"
+      },
+      {
+        "label": "USB-PD 3.1 EPR Glossary",
+        "href": "/glossary/usb-pd-3-1-epr/"
+      },
+      {
+        "label": "Si/C Silicon-Carbon Batteries",
+        "href": "/glossary/silicon-carbon-battery/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:TomTom_XL_(4ET03)_-_Lithium-Ion_battery-9797.jpg"
+    }
   },
   {
     "slug": "pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency",
@@ -170,9 +317,18 @@
     "imageAlt": "High-wattage graphics card hardware installed for workstation power testing",
     "excerpt": "Why a 450 W to 575 W GPU can trigger 200% microsecond excursions, how Intel ATX 3.1 and 12V-2x6 prevent connector failures, and how to calculate real annual electricity costs at US EIA tariffs.",
     "keyFacts": [
-      { "label": "Peak Efficiency Band", "value": "45% to 65% Load" },
-      { "label": "ATX 3.1 Excursion", "value": "200% Rated (100 us)" },
-      { "label": "US EIA Avg Tariff", "value": "$0.1817 / kWh" }
+      {
+        "label": "Peak Efficiency Band",
+        "value": "45% to 65% Load"
+      },
+      {
+        "label": "ATX 3.1 Excursion",
+        "value": "200% Rated (100 us)"
+      },
+      {
+        "label": "US EIA Avg Tariff",
+        "value": "$0.1817 / kWh"
+      }
     ],
     "sections": [
       {
@@ -212,12 +368,47 @@
     ],
     "table": {
       "heading": "Worked PSU Sizing & Annual Electricity Cost by Build Tier (4 hrs/day, US EIA $0.1817/kWh)",
-      "headers": ["PC Build Tier", "GPU + CPU TDP", "Peak DC (+100W)", "Recommended PSU", "Wall AC (90%)", "Annual kWh / Cost"],
+      "headers": [
+        "PC Build Tier",
+        "GPU + CPU TDP",
+        "Peak DC (+100W)",
+        "Recommended PSU",
+        "Wall AC (90%)",
+        "Annual kWh / Cost"
+      ],
       "rows": [
-        ["1080p / Esports Build", "160 W + 65 W", "325 W", "550 W ATX 3.1", "361 W", "527 kWh ($95.80/yr)"],
-        ["Midrange 1440p Rig", "220 W + 95 W", "415 W", "650 W ATX 3.1", "461 W", "673 kWh ($122.32/yr)"],
-        ["High-End 4K Rig", "350 W + 150 W", "600 W", "1,000 W ATX 3.1", "667 W", "973 kWh ($176.86/yr)"],
-        ["Flagship AI / 4K Rig", "575 W + 200 W", "875 W", "1,300 W ATX 3.1", "972 W", "1,419 kWh ($257.91/yr)"]
+        [
+          "1080p / Esports Build",
+          "160 W + 65 W",
+          "325 W",
+          "550 W ATX 3.1",
+          "361 W",
+          "527 kWh ($95.80/yr)"
+        ],
+        [
+          "Midrange 1440p Rig",
+          "220 W + 95 W",
+          "415 W",
+          "650 W ATX 3.1",
+          "461 W",
+          "673 kWh ($122.32/yr)"
+        ],
+        [
+          "High-End 4K Rig",
+          "350 W + 150 W",
+          "600 W",
+          "1,000 W ATX 3.1",
+          "667 W",
+          "973 kWh ($176.86/yr)"
+        ],
+        [
+          "Flagship AI / 4K Rig",
+          "575 W + 200 W",
+          "875 W",
+          "1,300 W ATX 3.1",
+          "972 W",
+          "1,419 kWh ($257.91/yr)"
+        ]
       ]
     },
     "checklist": [
@@ -227,14 +418,32 @@
       "Check your local utility bill's $/kWh rate before comparing 80+ Gold vs. Titanium upgrades for 24/7 workloads."
     ],
     "sources": [
-      { "label": "US EIA Electric Power Monthly Table 5.6.A (Residential Electricity Rates)", "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" },
-      { "label": "Intel ATX 3.1 Multi-Rail Desktop Power Supply Design Guide", "url": "https://edc.intel.com/content/www/us/en/design/ipla/software-development-platforms/client/platforms/alder-lake-desktop/atx-version-3-0-multi-rail-desktop-platform-power-supply-design-guide/" }
+      {
+        "label": "US EIA Electric Power Monthly Table 5.6.A (Residential Electricity Rates)",
+        "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a"
+      },
+      {
+        "label": "Intel ATX 3.1 Multi-Rail Desktop Power Supply Design Guide",
+        "url": "https://edc.intel.com/content/www/us/en/design/ipla/software-development-platforms/client/platforms/alder-lake-desktop/atx-version-3-0-multi-rail-desktop-platform-power-supply-design-guide/"
+      }
     ],
     "relatedLinks": [
-      { "label": "PC PSU & Electricity Calculator", "href": "/calculators/pc-power-wattage/" },
-      { "label": "ATX 3.1 & 12V-2x6 Glossary", "href": "/glossary/atx-3-1-12v-2x6/" },
-      { "label": "HBM3E & GPU VRAM Bandwidth", "href": "/glossary/hbm3e-vram-bandwidth/" },
-      { "label": "NVIDIA (NVDA) 10-K Profile", "href": "/companies/nvda/" }
+      {
+        "label": "PC PSU & Electricity Calculator",
+        "href": "/calculators/pc-power-wattage/"
+      },
+      {
+        "label": "ATX 3.1 & 12V-2x6 Glossary",
+        "href": "/glossary/atx-3-1-12v-2x6/"
+      },
+      {
+        "label": "HBM3E & GPU VRAM Bandwidth",
+        "href": "/glossary/hbm3e-vram-bandwidth/"
+      },
+      {
+        "label": "NVIDIA (NVDA) 10-K Profile",
+        "href": "/companies/nvda/"
+      }
     ]
   },
   {
@@ -243,13 +452,22 @@
     "category": "Device Security",
     "updatedAt": "2026-12-12",
     "readTime": "7 min read",
-    "image": "/images/cyber-server.jpg",
+    "image": "/images/guide-cisa-kev-vs-cvss-how-to-prioritize-device-security-patches.jpg",
     "imageAlt": "Network security hardware rack running enterprise firmware",
     "excerpt": "Why a CVSS 7.5 flaw on the federal CISA KEV catalog demands immediate patching ahead of an unexploited CVSS 9.8 theoretical bug, backed by live 2026 KEV telemetry.",
     "keyFacts": [
-      { "label": "CISA KEV Catalog", "value": "1,826 Exploited CVEs" },
-      { "label": "2026 KEV Additions", "value": "342 Active CVEs" },
-      { "label": "Ransomware-Linked", "value": "364 Confirmed CVEs" }
+      {
+        "label": "CISA KEV Catalog",
+        "value": "1,826 Exploited CVEs"
+      },
+      {
+        "label": "2026 KEV Additions",
+        "value": "342 Active CVEs"
+      },
+      {
+        "label": "Ransomware-Linked",
+        "value": "364 Confirmed CVEs"
+      }
     ],
     "sections": [
       {
@@ -283,11 +501,31 @@
     ],
     "table": {
       "heading": "CVSS Score vs. CISA KEV Catalog vs. EPSS Comparison",
-      "headers": ["Framework", "What It Measures", "Annual Volume", "Best Operational Use"],
+      "headers": [
+        "Framework",
+        "What It Measures",
+        "Annual Volume",
+        "Best Operational Use"
+      ],
       "rows": [
-        ["CISA KEV Catalog", "Confirmed active exploitation in the wild", "~300 to 350 CVEs / yr (1,826 total)", "Immediate Tier-1 emergency patching & ransomware defense"],
-        ["EPSS (FIRST.org)", "30-day probability of exploitation (0-100%)", "Scored daily across all CVEs", "Proactive Tier-2 patching before KEV weaponization"],
-        ["CVSS v3.1 / v4.0", "Theoretical impact & exploitability (0-10)", "~35,000 to 45,000 CVEs / yr", "Baseline severity context & compliance classification"]
+        [
+          "CISA KEV Catalog",
+          "Confirmed active exploitation in the wild",
+          "~300 to 350 CVEs / yr (1,826 total)",
+          "Immediate Tier-1 emergency patching & ransomware defense"
+        ],
+        [
+          "EPSS (FIRST.org)",
+          "30-day probability of exploitation (0-100%)",
+          "Scored daily across all CVEs",
+          "Proactive Tier-2 patching before KEV weaponization"
+        ],
+        [
+          "CVSS v3.1 / v4.0",
+          "Theoretical impact & exploitability (0-10)",
+          "~35,000 to 45,000 CVEs / yr",
+          "Baseline severity context & compliance classification"
+        ]
       ]
     },
     "checklist": [
@@ -297,15 +535,33 @@
       "Monitor GadgetQuant's live vendor security patch hubs for Apple, Microsoft, Google, Cisco, Fortinet, and Linux."
     ],
     "sources": [
-      { "label": "CISA Known Exploited Vulnerabilities (KEV) Catalog & BOD 22-01", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }
+      {
+        "label": "CISA Known Exploited Vulnerabilities (KEV) Catalog & BOD 22-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
     ],
     "relatedLinks": [
-      { "label": "Live CISA KEV Tracker", "href": "/security/" },
-      { "label": "Apple Security Patch Hub", "href": "/security/apple/" },
-      { "label": "Microsoft Security Patch Hub", "href": "/security/microsoft/" },
-      { "label": "Fortinet Security Patch Hub", "href": "/security/fortinet/" },
-      { "label": "CVSS vs. KEV Glossary", "href": "/glossary/cvss-vs-kev/" }
-    ]
+      {
+        "label": "Live CISA KEV Tracker",
+        "href": "/security/"
+      },
+      {
+        "label": "Apple Security Patch Hub",
+        "href": "/security/apple/"
+      },
+      {
+        "label": "Microsoft Security Patch Hub",
+        "href": "/security/microsoft/"
+      },
+      {
+        "label": "Fortinet Security Patch Hub",
+        "href": "/security/fortinet/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Derrick Coetzee from Berkeley, CA, USA, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg"
+    }
   },
   {
     "slug": "decimal-gb-vs-binary-gib-and-4k-video-bitrate-math",
@@ -317,9 +573,18 @@
     "imageAlt": "Modern mobile devices used for 4K video capture and storage testing",
     "excerpt": "Why a brand-new 1 TB SSD shows 931 GiB in Windows under NIST/IEC 80000-13 rules, how to convert Mbps video bitrates into GB/hour, and why 4K60 ProRes 422 HQ requires 1,768 Mbps.",
     "keyFacts": [
-      { "label": "1 TB Decimal in GiB", "value": "931.3 GiB (-6.87%)" },
-      { "label": "Mbps to GB / Hour", "value": "Multiply by 0.45" },
-      { "label": "4K60 ProRes 422 HQ", "value": "1,768 Mbps (795.6 GB/hr)" }
+      {
+        "label": "1 TB Decimal in GiB",
+        "value": "931.3 GiB (-6.87%)"
+      },
+      {
+        "label": "Mbps to GB / Hour",
+        "value": "Multiply by 0.45"
+      },
+      {
+        "label": "4K60 ProRes 422 HQ",
+        "value": "1,768 Mbps (795.6 GB/hr)"
+      }
     ],
     "sections": [
       {
@@ -352,13 +617,49 @@
     ],
     "table": {
       "heading": "Decimal vs. Binary Storage Capacity & Verified 4K Recording Times",
-      "headers": ["Advertised Size", "Exact Binary (GiB)", "4K30 H.265 (100 Mbps)", "4K60 H.265 (200 Mbps)", "4K60 ProRes 422 HQ (1,768 Mbps)"],
+      "headers": [
+        "Advertised Size",
+        "Exact Binary (GiB)",
+        "4K30 H.265 (100 Mbps)",
+        "4K60 H.265 (200 Mbps)",
+        "4K60 ProRes 422 HQ (1,768 Mbps)"
+      ],
       "rows": [
-        ["256 GB", "238.4 GiB", "5.4 hours", "2.7 hours", "18 minutes"],
-        ["512 GB", "476.8 GiB", "10.8 hours", "5.4 hours", "37 minutes"],
-        ["1 TB (1,000 GB)", "931.3 GiB", "21.1 hours", "10.6 hours", "72 minutes"],
-        ["2 TB (2,000 GB)", "1,862.6 GiB", "42.2 hours", "21.1 hours", "2.4 hours"],
-        ["4 TB (4,000 GB)", "3,725.3 GiB", "84.4 hours", "42.2 hours", "4.8 hours"]
+        [
+          "256 GB",
+          "238.4 GiB",
+          "5.4 hours",
+          "2.7 hours",
+          "18 minutes"
+        ],
+        [
+          "512 GB",
+          "476.8 GiB",
+          "10.8 hours",
+          "5.4 hours",
+          "37 minutes"
+        ],
+        [
+          "1 TB (1,000 GB)",
+          "931.3 GiB",
+          "21.1 hours",
+          "10.6 hours",
+          "72 minutes"
+        ],
+        [
+          "2 TB (2,000 GB)",
+          "1,862.6 GiB",
+          "42.2 hours",
+          "21.1 hours",
+          "2.4 hours"
+        ],
+        [
+          "4 TB (4,000 GB)",
+          "3,725.3 GiB",
+          "84.4 hours",
+          "42.2 hours",
+          "4.8 hours"
+        ]
       ]
     },
     "checklist": [
@@ -368,14 +669,32 @@
       "Use TLC NAND SSDs with DRAM cache (never QLC DRAM-less drives) for sustained 4K60 ProRes 422 HQ external capture."
     ],
     "sources": [
-      { "label": "NIST Reference on SI Decimal vs. IEC Binary Prefixes", "url": "https://physics.nist.gov/cuu/Units/binary.html" },
-      { "label": "Apple ProRes Official White Paper (Target Bitrates)", "url": "https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf" }
+      {
+        "label": "NIST Reference on SI Decimal vs. IEC Binary Prefixes",
+        "url": "https://physics.nist.gov/cuu/Units/binary.html"
+      },
+      {
+        "label": "Apple ProRes Official White Paper (Target Bitrates)",
+        "url": "https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf"
+      }
     ],
     "relatedLinks": [
-      { "label": "Storage & 4K Bitrate Calculator", "href": "/calculators/storage-bitrate/" },
-      { "label": "NVMe DRAM Cache Glossary", "href": "/glossary/nvme-dram-cache/" },
-      { "label": "PCIe 5.0 Lanes Glossary", "href": "/glossary/pcie-5-0-lanes/" },
-      { "label": "USB4 vs. Thunderbolt 5", "href": "/glossary/usb4-vs-thunderbolt-5/" }
+      {
+        "label": "Storage & 4K Bitrate Calculator",
+        "href": "/calculators/storage-bitrate/"
+      },
+      {
+        "label": "NVMe DRAM Cache Glossary",
+        "href": "/glossary/nvme-dram-cache/"
+      },
+      {
+        "label": "PCIe 5.0 Lanes Glossary",
+        "href": "/glossary/pcie-5-0-lanes/"
+      },
+      {
+        "label": "USB4 vs. Thunderbolt 5",
+        "href": "/glossary/usb4-vs-thunderbolt-5/"
+      }
     ]
   },
   {
@@ -388,9 +707,18 @@
     "imageAlt": "Semiconductor wafer illustrating silicon manufacturing economics",
     "excerpt": "Why fabless chip designers earn 30% to 55% net margins while PC OEMs earn 4% to 5%, how R&D intensity separates foundry IDMs from integrators, and how to read audited SEC EDGAR 10-K cash conversion.",
     "keyFacts": [
-      { "label": "12-Co Audited Rev", "value": "$1.06 Trillion" },
-      { "label": "Fabless Margin Leader", "value": "NVDA 55.6% / QCOM 31.6%" },
-      { "label": "PC OEM Margins", "value": "DELL 5.2% / HPQ 4.0%" }
+      {
+        "label": "12-Co Audited Rev",
+        "value": "$1.06 Trillion"
+      },
+      {
+        "label": "Fabless Margin Leader",
+        "value": "NVDA 55.6% / QCOM 31.6%"
+      },
+      {
+        "label": "PC OEM Margins",
+        "value": "DELL 5.2% / HPQ 4.0%"
+      }
     ],
     "sections": [
       {
@@ -424,15 +752,71 @@
     ],
     "table": {
       "heading": "Audited SEC EDGAR 10-K Hardware Value-Chain Comparison",
-      "headers": ["Company (Ticker)", "Business Model", "Revenue", "Net Margin", "R&D % Rev", "OCF Margin"],
+      "headers": [
+        "Company (Ticker)",
+        "Business Model",
+        "Revenue",
+        "Net Margin",
+        "R&D % Rev",
+        "OCF Margin"
+      ],
       "rows": [
-        ["NVIDIA (NVDA)", "Fabless AI & GPU Silicon", "$215.94B", "55.6%", "8.6%", "47.6%"],
-        ["Qualcomm (QCOM)", "Fabless Mobile + IP Licensing", "$43.12B", "31.6%", "23.7%", "25.8%"],
-        ["Apple (AAPL)", "Vertical Silicon + Devices + Services", "$478.83B", "27.6%", "9.6%", "30.3%"],
-        ["Garmin (GRMN)", "Vertical Niche Hardware & Avionics", "$7.25B", "23.0%", "15.5%", "22.5%"],
-        ["AMD (AMD)", "Fabless CPU / GPU / AI Silicon", "$34.64B", "12.5%", "23.4%", "22.3%"],
-        ["Dell (DELL)", "PC & AI Server Integrator", "$113.54B", "5.2%", "2.8%", "9.9%"],
-        ["Intel (INTC)", "IDM (Internal Fabs + x86 CPUs)", "$52.85B", "-0.5%", "26.1%", "18.4%"]
+        [
+          "NVIDIA (NVDA)",
+          "Fabless AI & GPU Silicon",
+          "$215.94B",
+          "55.6%",
+          "8.6%",
+          "47.6%"
+        ],
+        [
+          "Qualcomm (QCOM)",
+          "Fabless Mobile + IP Licensing",
+          "$43.12B",
+          "31.6%",
+          "23.7%",
+          "25.8%"
+        ],
+        [
+          "Apple (AAPL)",
+          "Vertical Silicon + Devices + Services",
+          "$478.83B",
+          "27.6%",
+          "9.6%",
+          "30.3%"
+        ],
+        [
+          "Garmin (GRMN)",
+          "Vertical Niche Hardware & Avionics",
+          "$7.25B",
+          "23.0%",
+          "15.5%",
+          "22.5%"
+        ],
+        [
+          "AMD (AMD)",
+          "Fabless CPU / GPU / AI Silicon",
+          "$34.64B",
+          "12.5%",
+          "23.4%",
+          "22.3%"
+        ],
+        [
+          "Dell (DELL)",
+          "PC & AI Server Integrator",
+          "$113.54B",
+          "5.2%",
+          "2.8%",
+          "9.9%"
+        ],
+        [
+          "Intel (INTC)",
+          "IDM (Internal Fabs + x86 CPUs)",
+          "$52.85B",
+          "-0.5%",
+          "26.1%",
+          "18.4%"
+        ]
       ]
     },
     "checklist": [
@@ -442,14 +826,32 @@
       "Evaluate R&D spend in both absolute dollars and percentage of revenue to see who can self-fund next-node silicon tape-outs."
     ],
     "sources": [
-      { "label": "U.S. SEC EDGAR CompanyFacts XBRL 10-K Database", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "U.S. SEC EDGAR CompanyFacts XBRL 10-K Database",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
     ],
     "relatedLinks": [
-      { "label": "SEC 10-K Tech Giants Scoreboard", "href": "/companies/" },
-      { "label": "Apple (AAPL) 10-K Profile", "href": "/companies/aapl/" },
-      { "label": "NVIDIA (NVDA) 10-K Profile", "href": "/companies/nvda/" },
-      { "label": "Intel (INTC) 10-K Profile", "href": "/companies/intc/" },
-      { "label": "AMD (AMD) 10-K Profile", "href": "/companies/amd/" }
+      {
+        "label": "SEC 10-K Tech Giants Scoreboard",
+        "href": "/companies/"
+      },
+      {
+        "label": "Apple (AAPL) 10-K Profile",
+        "href": "/companies/aapl/"
+      },
+      {
+        "label": "NVIDIA (NVDA) 10-K Profile",
+        "href": "/companies/nvda/"
+      },
+      {
+        "label": "Intel (INTC) 10-K Profile",
+        "href": "/companies/intc/"
+      },
+      {
+        "label": "AMD (AMD) 10-K Profile",
+        "href": "/companies/amd/"
+      }
     ]
   }
 ]

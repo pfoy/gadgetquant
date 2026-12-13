@@ -14,6 +14,26 @@ export interface NewsArticle {
   keyTakeaways: string[];
   body: string[];
   sources: { label: string; url: string }[];
+  /** Credit for a licensed cover (Wikimedia Commons / US government); AI-generated covers need none. */
+  imageCredit?: ImageCredit;
+  /** In-article visuals (MLQ model), each rendered after body paragraph `after` (0-based). */
+  exhibits?: Exhibit[];
+}
+
+export interface ImageCredit {
+  text: string; // e.g. 'Photo: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons'
+  url: string; // file/source page
+}
+
+/** One visual per exhibit. Schema: src/components/StoryExhibit.astro. Brief: desks/SLOT.md "Visuals where they fit". */
+export interface Exhibit {
+  after: number;
+  figure?: { src?: string; fetch?: string; page?: number; alt?: string; caption?: string; source?: string; sourceUrl?: string; credit?: string };
+  embed?: { type: 'x' | 'youtube'; url: string; caption?: string };
+  quote?: { text: string; attribution?: string; role?: string };
+  chart?: { type?: 'bar' | 'line' | 'hbar'; title?: string; categories?: string[]; series?: { name: string; data: number[] }[]; y_axis_format?: string; footnote?: string };
+  table?: { caption?: string; headers: string[]; rows: string[][] };
+  agenda?: { title?: string; items: { date?: string; time?: string; title: string; detail?: string }[] };
 }
 
 export interface GuideArticle {
@@ -35,6 +55,7 @@ export interface GuideArticle {
   checklist?: string[];
   sources?: { label: string; url: string }[];
   relatedLinks?: { label: string; href: string }[];
+  imageCredit?: ImageCredit;
 }
 
 export function getAllNews(): NewsArticle[] {

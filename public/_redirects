@@ -1,2 +1,5 @@
 /rss /rss.xml 301
 /sitemap.xml /sitemap-index.xml 301
+# EVERGREEN MERGES (301; both slash forms). Keep the deeper page.
+/glossary/cvss-vs-kev /guides/cisa-kev-vs-cvss-how-to-prioritize-device-security-patches/ 301
+/glossary/cvss-vs-kev/ /guides/cisa-kev-vs-cvss-how-to-prioritize-device-security-patches/ 301

@@ -1,0 +1,45 @@
+---
+// Renders an evergreen deep-content entry (src/lib/deep.ts). Paras may contain <a href> and <strong> only.
+import type { DeepEntry } from '../lib/deep';
+interface Props { deep: DeepEntry }
+const { deep } = Astro.props;
+const faqSchema = deep.faqs.length ? {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: deep.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+} : null;
+---
+<div class="card deep-content" style="margin-bottom:26px;">
+  <p class="eyebrow">Last reviewed {deep.updated}</p>
+  <div class="prose">
+    {deep.sections.map((s) => (
+      <>
+        <h2 style="font-size:1.28rem;margin:18px 0 10px;">{s.h}</h2>
+        {s.paras.map((p) => <p set:html={p} />)}
+        {s.table && (
+          <div class="table-wrap" style="margin:14px 0;">
+            <table>
+              <thead><tr>{s.table.headers.map((h) => <th>{h}</th>)}</tr></thead>
+              <tbody>{s.table.rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+            </table>
+          </div>
+        )}
+      </>
+    ))}
+  </div>
+  {deep.faqs.length > 0 && (
+    <>
+      <h2 style="font-size:1.28rem;margin:22px 0 10px;">Questions people ask</h2>
+      {deep.faqs.map((f) => (
+        <div style="margin-bottom:12px;"><h3 style="font-size:1rem;margin:0 0 4px;">{f.q}</h3><p style="margin:0;">{f.a}</p></div>
+      ))}
+    </>
+  )}
+  <h2 style="font-size:1.1rem;margin:22px 0 8px;">Sources</h2>
+  <ul style="font-size:14px;padding-left:18px;margin:0;">
+    {deep.sources.map((s) => (
+      <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>{s.publisher && ` (${s.publisher})`}</li>
+    ))}
+  </ul>
+  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+</div>

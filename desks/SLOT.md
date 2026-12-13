@@ -4,9 +4,9 @@ Modelled on MLQ.ai and GrowthEngineer's desk rotation architecture, adapted for 
 
 ## Desks and Rotation (`desks/desks.json`)
 Six desks across 3 groups plus the always-on **Hits Desk**:
-- **Group A (Silicon & Hardware):** `silicon`, `hardware`
-- **Group B (Security & Battery Safety):** `security`, `safety`
-- **Group C (OS Ecosystems & Tech Economics):** `os`, `earnings`
+- **Group A (Silicon & Devices):** `silicon` (Silicon & Chips), `hardware` (Devices & Gaming)
+- **Group B (Security & Battery Safety):** `security` (Device Security), `safety` (Battery Safety)
+- **Group C (OS Ecosystems & Tech Economics):** `os` (OS & Software), `earnings` (Tech Economics)
 - **FULL slots** deep-check all 6 desks.
 
 Schedule (every 3h at **:27 CET**, offset from sister newsrooms):
@@ -47,18 +47,31 @@ python3 desks/hitscan.py "$S" --hours 8 > "$S/hits.txt"
 
 ## 3. Write & Generate Covers
 - Prepend new `NewsArticle` objects to `src/data/news.json` matching `src/lib/content.ts`.
+- **Category = desk.** `category` must be exactly one of the six desk names (homepage sections, `DESKS` in `src/lib/content.ts`, `CATEGORIES` in `desks/qa_news.py`): `Devices & Gaming` (hardware), `Silicon & Chips` (silicon), `Device Security` (security), `Battery Safety` (safety), `OS & Software` (os), `Tech Economics` (earnings). Never invent a new one.
 - **Headlines:** 55 to 75 characters, front-loading the big name + ONE concrete number or CVE/deadline.
 - **Body:** Reported-story depth (4 to 6 concise, fact-dense paragraphs), concrete specs/prices/dates/remedies, and natural mentions of relevant GadgetQuant trackers or calculators.
 - **Zero em dashes (`—`)** anywhere in `src/data/news.json`.
-- **Covers (MLQ literal news photo rule):** Generate a fresh 16:9 editorial photograph for every story and save as a `1200x675` JPG in `public/images/<slug-or-topic>.jpg` via `sips -Z 1200 -s format jpeg -s formatOptions 85`. One high-contrast focal subject, natural color, zero embedded text, zero logos, zero abstract wallpaper.
+- **Covers (MLQ literal news photo rule):** Generate a fresh 16:9 editorial photograph for every story and save as a `1200x675` JPG in `public/images/<slug-or-topic>.jpg` via `sips -Z 1200 -s format jpeg -s formatOptions 85`. One high-contrast focal subject, natural color, zero embedded text, zero logos, zero abstract wallpaper. The device must match the story: never another brand's product (a Canon camera battery on a HALO power bank recall, a Fujitsu server on a CISA story), and never reuse an existing cover. A licensed photo is fine instead: `python3 desks/news_figures.py --cover-commons "File:<name>" <slug>` (Wikimedia Commons, free licenses only, sets `imageCredit`), or a US government image (CPSC, NIST, CISA) with `imageCredit`.
+
+### 3b. Visuals where they fit (enrichment; MLQ.ai model)
+Not a quota: a routine brief with nothing visual to show needs nothing. But never skip a visual on the stories that obviously call for one. Every visual is official or primary-source, never decorative, links to its source, and sits after the paragraph it supports (`exhibits: [{"after": <paragraph index>, ...}]`, schema in `src/components/StoryExhibit.astro`, types in `src/lib/content.ts`).
+1. **CPSC recall:** the official product photo so readers can check what they own: `python3 desks/news_figures.py --cpsc <recall no., e.g. 27116> <slug> --after 0` (CPSC API `Images`, US government work, public domain).
+2. **CISA KEV / exploited CVE:** a KEV table (CVE, product, date added, federal due date, ransomware use) straight from `src/data/cisa_kev.json`: `python3 desks/news_figures.py --kev CVE-2026-1,CVE-2026-2 <slug> --after 1`. Vendor advisory screenshots are not needed.
+3. **The launch or post is the story:** when a company account or named executive announced it on X, embed the original post: `{"embed": {"type": "x", "url": "https://x.com/<handle>/status/<id>", "caption": "..."}}`. Official launch or keynote video on the company's own YouTube channel: `{"embed": {"type": "youtube", "url": "..."}}`. Never a repost, a fan upload or a screenshot.
+4. **Product photos:** only official press images whose terms allow editorial use, or Wikimedia Commons (CC0/PD/CC BY/CC BY-SA) via `--commons "File:<name>" <slug> --after N` which records author + license. No uncredited images, ever.
+5. **Spec comparisons:** a `table` (<= 5 columns, no sentences in cells): old vs. new model, chip vs. chip, affected models and fixed versions.
+6. **Numbers over time or rankings:** a `chart` (bar for magnitudes, line for change over time, hbar for rankings; <= 4 series; footnote says what was counted and the source). Earnings/R&D/margins: build it from `src/data/hardware_companies.json`; KEV counts from `src/data/cisa_kev.json`; shipment shares from the cited report.
+7. **A strong verbatim quote** from a named official or executive, from a page you actually read: `{"quote": {"text": "...", "attribution": "Name", "role": "Title, Company"}}`. Never paraphrase inside quote marks.
+
+Pending `figure.fetch` specs are downloaded by `python3 desks/news_figures.py` (no args). `desks/qa_news.py` fails broken exhibits and prints `NOTE visual:` when a recall has no product photo, a CVE headline has no KEV table, an X/YouTube source is not embedded, or an earnings story has no chart. In the slot log, say which visual each story got, or "none (why)".
 
 ## 4. QA, Build, Deploy & IndexNow
-Run the all-in-one publish script with the new slugs:
+First run `python3 desks/news_figures.py` if any story has a pending `figure.fetch`. Then run the all-in-one publish script with the new slugs:
 ```bash
 bash desks/publish.sh <slug1> <slug2> ...
 ```
 This automatically runs:
-1. `python3 desks/qa_news.py` (JSON schema, 55-75 char headlines, zero em dashes, zero `news.google.com` links, 1200px JPG check)
+1. `python3 desks/qa_news.py` (JSON schema, desk categories, exhibit schema + `NOTE visual:` advisories, 55-75 char headlines, zero em dashes, zero `news.google.com` links, 1200px JPG check)
 2. `npm run build`
 3. `python3 desks/qa_news.py --dist` (0 broken internal links/images, valid `dist/news-sitemap.xml`)
 4. `CI=true npx --yes wrangler@4 pages deploy dist --project-name gadgetquant --branch main --commit-dirty=true`
@@ -66,6 +79,6 @@ This automatically runs:
 6. IndexNow ping (`gq61e48b2d9a7c3f05e12b8a4d6c9f7e`)
 
 ## 5. Commit, Push & Log
-1. Stage ONLY newsroom files touched in this slot (`src/data/news.json`, updated data JSONs, new `public/images/*.jpg`, and `desks/log.md` — never commit unrelated untracked files from other workflows).
+1. Stage ONLY newsroom files touched in this slot (`src/data/news.json`, updated data JSONs, new `public/images/*.jpg` and `public/images/news/fig/*.jpg`, and `desks/log.md` — never commit unrelated untracked files from other workflows).
 2. Commit, `git pull --rebase --autostash origin main`, and `git push origin main`.
 3. Append one summary line to `desks/log.md`.

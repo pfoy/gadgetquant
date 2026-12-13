@@ -63,6 +63,32 @@
         "label": "SEC EDGAR Semiconductor 10-K Filings",
         "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
       }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Desktop add-in board unit share, Q3 2026",
+          "categories": [
+            "NVIDIA",
+            "AMD",
+            "Intel"
+          ],
+          "series": [
+            {
+              "name": "Unit share",
+              "data": [
+                89,
+                9,
+                2
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Rounded shares of 11.22 million desktop AIBs shipped in Q3 2026, as reported by Jon Peddie Research."
+        }
+      }
     ]
   },
   {
@@ -96,6 +122,51 @@
         "label": "CISA Known Exploited Vulnerabilities Catalog",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CISA KEV entries (catalog 2026.12.11)",
+          "headers": [
+            "CVE",
+            "Product",
+            "Added",
+            "Federal due date",
+            "Ransomware use"
+          ],
+          "rows": [
+            [
+              "CVE-2026-142748",
+              "Microsoft .NET Framework",
+              "2026-12-09",
+              "2026-12-12",
+              "Known"
+            ],
+            [
+              "CVE-2026-105519",
+              "Microsoft Windows",
+              "2026-12-10",
+              "2026-12-13",
+              "Unknown"
+            ],
+            [
+              "CVE-2026-145693",
+              "Microsoft Exchange Server",
+              "2026-12-07",
+              "2026-12-10",
+              "Unknown"
+            ],
+            [
+              "CVE-2026-139934",
+              "Microsoft Azure API Management (APIM)",
+              "2026-12-04",
+              "2026-12-07",
+              "Unknown"
+            ]
+          ]
+        }
+      }
     ]
   },
   {
@@ -114,13 +185,18 @@
       "Physical disc reorders for titles released before January 2028 remain allowed, while future retail shelf presence will shift toward code-in-box digital redemptions."
     ],
     "body": [
+      "Update (Dec 13): An earlier version of this story said Sony cited internal telemetry on digital download share; the memo as reported does not include that figure, and the line has been removed.",
       "Sony Interactive Entertainment has given game publishers a firm calendar cutoff for physical console media: December 1, 2027 is the final date to place manufacturing orders for physical discs covering new PlayStation 4 and PlayStation 5 releases. The notice marks the clearest milestone yet in console gaming's transition toward an all-digital distribution stack.",
       "Under the publisher timeline, Sony recommends submitting final master code and retail packaging artwork for approval no later than November 22, 2027 to clear production queues ahead of the December 1 ordering cutoff. New-game optical disc pressing is scheduled to wind down in January 2028.",
       "The cutoff governs manufacturing orders rather than street release dates, meaning titles ordered and approved before December 1, 2027 can still ship on physical Blu-ray discs into 2028. Importantly, the restriction applies only to newly released games; publishers will still be allowed to press reorders for catalog titles originally launched prior to January 2028.",
-      "Sony has pointed to internal platform telemetry showing digital storefront downloads accounting for the vast majority of full-game software revenue, leaving physical disc pressing as a shrinking share of unit volume. For publishers that still require brick-and-mortar retail presence after the cutoff, Sony is directing partners toward code-in-box packages carrying digital PlayStation Store voucher cards.",
+      "Sony has not published the notice itself; the dates come from a December 8, 2026 publisher memo first reported by Game File and since confirmed by several trade outlets. For publishers that still want a retail presence after the cutoff, code-in-box packaging with a PlayStation Store voucher remains the obvious fallback.",
       "For console buyers, the policy reinforces the growing importance of internal NVMe SSD capacity over optical disc drives when budgeting for PS5 Pro or next-generation hardware. Estimate real formatted SSD space and game download sizes in GadgetQuant's Storage Bitrate Calculator."
     ],
     "sources": [
+      {
+        "label": "Video Games Chronicle: Sony gives publishers final deadline for ordering new PlayStation game discs",
+        "url": "https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/"
+      },
       {
         "label": "Sony Interactive Entertainment Official Site",
         "url": "https://sonyinteractive.com/en/"
@@ -194,6 +270,30 @@
         "label": "NIST NVD CVE-2026-23871 Detail",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
       }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CISA KEV entries (catalog 2026.12.11)",
+          "headers": [
+            "CVE",
+            "Product",
+            "Added",
+            "Federal due date",
+            "Ransomware use"
+          ],
+          "rows": [
+            [
+              "CVE-2026-23871",
+              "Meta Platforms WhatsApp",
+              "2026-12-09",
+              "2026-12-23",
+              "Unknown"
+            ]
+          ]
+        }
+      }
     ]
   },
   {
@@ -225,6 +325,18 @@
       {
         "label": "Soundcore Official Model A3305 Recall Portal",
         "url": "https://www.soundcore.com/recall3305"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "figure": {
+          "alt": "Recalled AnkerWork Portable Conference Speakers",
+          "caption": "Recalled AnkerWork Portable Conference Speakers.",
+          "source": "CPSC recall 27-116",
+          "sourceUrl": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+          "src": "/images/news/fig/14000-ankerwork-s500-speakers-recalled-over-lithium-ion-fire-1.jpg"
+        }
       }
     ]
   },
@@ -319,6 +431,49 @@
         "label": "SEC EDGAR XBRL CompanyFacts Filings",
         "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
       }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Latest 10-K revenue and net income, six largest hardware filers",
+          "categories": [
+            "AAPL",
+            "NVDA",
+            "DELL",
+            "HPQ",
+            "INTC",
+            "QCOM"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                478.83,
+                215.94,
+                113.54,
+                60.53,
+                52.85,
+                43.12
+              ]
+            },
+            {
+              "name": "Net income",
+              "data": [
+                132.18,
+                120.07,
+                5.94,
+                2.42,
+                -0.27,
+                13.63
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Fiscal-year figures from each company's latest Form 10-K (SEC EDGAR XBRL CompanyFacts); fiscal years end on different dates."
+        }
+      }
     ]
   },
   {
@@ -328,7 +483,7 @@
     "publishedAt": "2026-12-11T21:20:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Security Desk",
-    "image": "/images/cyber-server.jpg",
+    "image": "/images/cisa-kev-catalog-reaches-1826-exploited-cves-with-fresh-wind.jpg",
     "imageAlt": "Enterprise network hardware and server rack infrastructure",
     "excerpt": "Catalog version 2026.12.11 logs 342 actively exploited CVEs added in 2026, with Microsoft (395), Cisco (105), Apple (96), and Google (77) leading cumulative entries.",
     "keyTakeaways": [
@@ -347,7 +502,47 @@
         "label": "CISA Known Exploited Vulnerabilities Catalog",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
-    ]
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Most-listed vendors in the CISA KEV catalog",
+          "categories": [
+            "Microsoft",
+            "Cisco",
+            "Apple",
+            "Adobe",
+            "Google",
+            "Oracle",
+            "Apache",
+            "Ivanti"
+          ],
+          "series": [
+            {
+              "name": "Exploited CVEs",
+              "data": [
+                395,
+                105,
+                96,
+                83,
+                77,
+                46,
+                43,
+                38
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Cumulative CVEs per vendor in CISA's Known Exploited Vulnerabilities catalog, version 2026.12.11 (1,826 entries). Source: cisa.gov KEV JSON feed."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Derrick Coetzee from Berkeley, CA, USA, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
+    }
   },
   {
     "slug": "halo-power-bank-recall-tops-101k-units-as-batteries-drive-54-percent-of-2026-tech-recalls",
@@ -356,8 +551,8 @@
     "publishedAt": "2026-12-11T19:50:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Safety Desk",
-    "image": "/images/battery-pack.jpg",
-    "imageAlt": "Rechargeable lithium-ion consumer electronics battery packs",
+    "image": "/images/halo-power-bank-recall-cpsc.jpg",
+    "imageAlt": "Recalled HALO Lipstick Power Bank with its retail packaging, tray, USB-C cable and manual, as pictured by the CPSC",
     "excerpt": "Live US CPSC SaferProducts data logs 170 electronics recalls in 2026, with 92 tied to lithium-ion cells, button batteries, or portable USB power banks.",
     "keyTakeaways": [
       "Alliance Sports Group recalled roughly 101,270 HALO Power Banks on December 10, 2026 due to serious fire and burn risks.",
@@ -372,10 +567,19 @@
     ],
     "sources": [
       {
+        "label": "CPSC recall 27-131: Alliance Sports Group recalls HALO power banks",
+        "url": "https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards"
+      },
+      {
         "label": "US CPSC SaferProducts Recall API",
         "url": "https://www.cpsc.gov/Recalls"
       }
-    ]
+    ],
+    "exhibits": [],
+    "imageCredit": {
+      "text": "Photo: U.S. Consumer Product Safety Commission (public domain)",
+      "url": "https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards"
+    }
   },
   {
     "slug": "intel-spends-26-percent-of-revenue-on-rd-as-amd-and-qualcomm-outpace-on-profits",
@@ -384,7 +588,7 @@
     "publishedAt": "2026-12-11T17:30:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Silicon Desk",
-    "image": "/images/gpu-hardware.jpg",
+    "image": "/images/intel-spends-26-percent-of-revenue-on-rd-as-amd-and-qualcomm.jpg",
     "imageAlt": "High-performance desktop graphics card with triple-fan cooling shroud",
     "excerpt": "SEC 10-K R&D intensity ratios reveal why fabless chip designers out-earn integrated foundries across smartphones, laptops, and desktop GPUs.",
     "keyTakeaways": [
@@ -403,7 +607,53 @@
         "label": "SEC EDGAR 10-K Filings (INTC, AMD, QCOM, NVDA)",
         "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
       }
-    ]
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "R&D spending as a share of revenue, latest 10-K",
+          "categories": [
+            "Intel",
+            "Qualcomm",
+            "Advanced Micro Devices",
+            "GoPro",
+            "Sonos",
+            "Garmin Ltd.",
+            "Apple",
+            "NVIDIA",
+            "Logitech International",
+            "Dell Technologies",
+            "HP"
+          ],
+          "series": [
+            {
+              "name": "R&D / revenue",
+              "data": [
+                26.1,
+                23.7,
+                23.4,
+                19.5,
+                16.7,
+                15.5,
+                9.6,
+                8.6,
+                6.5,
+                2.8,
+                2.6
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Research and development expense divided by revenue from each company's latest Form 10-K (SEC EDGAR XBRL). Best Buy reports no R&D line."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Intel in Deutschland, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:4th_Generation_Intel%C2%AE_Core%E2%84%A2_Processor_Die_02.jpg"
+    }
   },
   {
     "slug": "why-holding-a-1299-flagship-phone-for-four-years-cuts-daily-cost-by-nearly-half",

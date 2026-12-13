@@ -12,6 +12,8 @@ interface Props {
   ogImage?: string;
   ogType?: 'website' | 'article';
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** Thin evergreen pages: noindex, follow until rewritten (pipeline/evergreen/EVERGREEN.md). */
+  noindex?: boolean;
 }
 
 const {
@@ -21,6 +23,7 @@ const {
   ogImage = '/images/gpu-hardware.jpg',
   ogType = 'website',
   jsonLd,
+  noindex = false,
 } = Astro.props;
 
 const fullTitle = title === SITE_NAME ? `${SITE_NAME} | Hardware Economics, CISA Device Security & CPSC Battery Recalls` : `${title} | ${SITE_NAME}`;
@@ -48,6 +51,7 @@ const schemas = [orgSchema, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonL
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS Feed`} href="/rss.xml" />
 

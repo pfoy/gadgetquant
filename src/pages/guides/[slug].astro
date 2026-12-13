@@ -55,6 +55,9 @@ const schemas = [
     </div>
 
     <img class="article-hero" src={guide.image} alt={guide.imageAlt} width="1200" height="675" />
+    {guide.imageCredit && (
+      <p class="hero-credit"><a href={guide.imageCredit.url} target="_blank" rel="noopener noreferrer">{guide.imageCredit.text}</a></p>
+    )}
 
     <div class="grid-3" style="margin-bottom:26px;">
       {guide.keyFacts.map((f) => (

@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { GLOSSARY_TERMS, getGlossaryTerm } from '../../data/glossary';
 import { CALCULATORS, SITE_URL } from '../../config';
 import { getAllGuides } from '../../lib/content';
+import { getDeep } from '../../lib/deep';
+import DeepContent from '../../components/DeepContent.astro';
 
 export function getStaticPaths() {
   return GLOSSARY_TERMS.map((term) => ({
@@ -19,8 +21,9 @@ const relatedTerms = term.relatedTermSlugs
 const relatedCalcs = CALCULATORS.filter((c) => (term.relatedCalcSlugs || []).includes(c.slug));
 const relatedGuides = allGuides.filter((g) => (term.relatedGuideSlugs || []).includes(g.slug));
 
-const pageTitle = `${term.term}: Hardware Spec Explained & Benchmarks`;
-const pageDesc = term.summary;
+const deep = getDeep('glossary', term.slug);
+const pageTitle = deep?.title ?? `${term.term}: Hardware Spec Explained & Benchmarks`;
+const pageDesc = deep?.metaDescription ?? term.summary;
 
 const schemas = [
   {
@@ -43,7 +46,7 @@ const schemas = [
 ];
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas} noindex={!deep}>
   <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
     <a href="/glossary/">Hardware &amp; Spec Glossary</a> / <span>{term.shortName}</span>
   </div>
@@ -65,6 +68,8 @@ const schemas = [
       </div>
     ))}
   </div>
+
+  {deep && <DeepContent deep={deep} />}
 
   <div class="card" style="margin-bottom:26px;">
     <p class="eyebrow">Engineering Breakdown</p>

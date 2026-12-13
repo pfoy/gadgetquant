@@ -355,40 +355,6 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     relatedCalcSlugs: ['pc-power-wattage', 'device-tco'],
   },
   {
-    slug: 'cvss-vs-kev',
-    term: 'CVSS vs. CISA KEV (Vulnerability Prioritization)',
-    shortName: 'CVSS vs. CISA KEV',
-    category: 'Security',
-    summary:
-      'CVSS scores theoretical vulnerability severity from 0.0 to 10.0, whereas the CISA Known Exploited Vulnerabilities (KEV) catalog flags the roughly 1% of CVEs confirmed to be actively exploited in the wild.',
-    keySpecs: [
-      { label: 'CVSS Scale', value: '0.0 to 10.0 (Theoretical Severity)' },
-      { label: 'CISA KEV Share', value: '~0.7% to 1.0% of all published CVEs' },
-      { label: 'Federal Mandate', value: 'CISA BOD 22-01 (14 to 21 day SLA)' },
-      { label: 'Best Practice', value: 'Patch KEV first, then high EPSS + CVSS' },
-    ],
-    explanation: [
-      'The Common Vulnerability Scoring System (CVSS v3.1 / v4.0) estimates how severe a flaw would be if exploited, based on attack vector, privileges required, and impact on confidentiality, integrity, and availability. Because tens of thousands of CVEs are disclosed every year, patching strictly by CVSS >= 7.0 overwhelms IT and consumer security workflows.',
-      'The CISA Known Exploited Vulnerabilities (KEV) catalog cuts through the noise by listing only vulnerabilities with confirmed real-world exploitation evidence and a clear vendor remediation action. Many KEV entries carry moderate CVSS scores (6.5 to 7.8) yet are actively chained by ransomware gangs and spyware operators.',
-    ],
-    comparisonTable: {
-      headers: ['Dimension', 'CVSS Score (0.0 to 10.0)', 'CISA KEV Catalog'],
-      rows: [
-        ['What It Measures', 'Theoretical impact & exploitability', 'Confirmed active exploitation in the wild'],
-        ['Volume', '250,000+ total CVEs (~40,000/yr)', '~1,800+ total KEVs (~300 to 350/yr)'],
-        ['Ransomware Signal', 'Not tracked natively', 'Explicitly tags Known ransomware campaigns'],
-        ['Remediation Deadline', 'None (informational)', 'Mandatory federal due date (BOD 22-01)'],
-      ],
-    },
-    buyingTips: [
-      'Treat any CISA KEV entry affecting your phone, browser, router, or firewall as an immediate emergency patch regardless of its CVSS score.',
-      'Track vendor-specific CISA KEV patch hubs (Apple, Microsoft, Google, Cisco, Fortinet) to see which products are most frequently targeted.',
-      'Combine CISA KEV with EPSS (Exploit Prediction Scoring System) to prioritize unexploited CVEs before attackers weaponize them.',
-    ],
-    relatedTermSlugs: ['wifi-7-mlo'],
-    relatedGuideSlugs: ['cisa-kev-vs-cvss-how-to-prioritize-device-security-patches'],
-  },
-  {
     slug: 'hbm3e-vram-bandwidth',
     term: 'HBM3E & GPU VRAM Bandwidth',
     shortName: 'HBM3E & VRAM',

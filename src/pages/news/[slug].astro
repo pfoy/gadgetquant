@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_NAME, SITE_URL } from '../../config';
 import { getAllNews, formatShortDate, type NewsArticle } from '../../lib/content';
+import StoryExhibit from '../../components/StoryExhibit.astro';
 
 export function getStaticPaths() {
   return getAllNews().map((article) => ({
@@ -15,6 +16,8 @@ interface Props {
 }
 
 const { article } = Astro.props;
+const exhibitsAfter = (i: number) => (article.exhibits ?? []).filter((e) => e.after === i);
+const trailing = (article.exhibits ?? []).filter((e) => e.after >= article.body.length || e.after < 0);
 const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
 
 const articleSchema = {
@@ -50,6 +53,9 @@ const articleSchema = {
     </div>
 
     <img class="article-hero" src={article.image} alt={article.imageAlt} width="1200" height="675" />
+    {article.imageCredit && (
+      <p class="hero-credit"><a href={article.imageCredit.url} target="_blank" rel="noopener noreferrer">{article.imageCredit.text}</a></p>
+    )}
 
     <div class="takeaway-box">
       <div class="kpi-label" style="margin-bottom:8px;color:var(--violet);">Key Lab Takeaways</div>
@@ -61,9 +67,13 @@ const articleSchema = {
     </div>
 
     <div class="prose">
-      {article.body.map((p) => (
-        <p>{p}</p>
+      {article.body.map((p, i) => (
+        <>
+          <p>{p}</p>
+          {exhibitsAfter(i).map((e) => <StoryExhibit {...e} />)}
+        </>
       ))}
+      {trailing.map((e) => <StoryExhibit {...e} />)}
     </div>
 
     {article.sources.length > 0 && (

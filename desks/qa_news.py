@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """GadgetQuant Newsroom QA Gate.
 
-Checks src/data/news.json (schema, duplicate slugs, zero em dashes, zero news.google.com
+Checks src/data/news.json (schema, desk categories, exhibits/visual notes, duplicate slugs, zero em dashes, zero news.google.com
 redirect URLs, image existence and >=1200px width, headline length on new articles) and,
 with --dist, validates built dist/ HTML (0 broken internal links/images, 0 em dashes in
 news pages, valid dist/news-sitemap.xml).
@@ -34,6 +34,94 @@ REQUIRED_FIELDS = [
     "body",
     "sources",
 ]
+# Fixed desk categories: mirror of DESKS in src/lib/content.ts and desks/SLOT.md.
+CATEGORIES = {
+    "Devices & Gaming",
+    "Silicon & Chips",
+    "Device Security",
+    "Battery Safety",
+    "OS & Software",
+    "Tech Economics",
+}
+EXHIBIT_KINDS = ("figure", "embed", "quote", "chart", "table", "agenda")
+
+
+def check_exhibits(art: dict, fails: list[str], notes: list[str]) -> None:
+    """Validate in-article visuals (schema: src/components/StoryExhibit.astro) and print advisory
+    NOTE visual: lines when a story obviously calls for a visual and has none."""
+    slug = art.get("slug", "?")
+    body = art.get("body", [])
+    exhibits = art.get("exhibits", []) or []
+    kinds: set[str] = set()
+    for i, ex in enumerate(exhibits):
+        present = [k for k in EXHIBIT_KINDS if ex.get(k)]
+        if len(present) != 1:
+            fails.append(f"FAIL: {slug} exhibit {i} must have exactly one of {EXHIBIT_KINDS} (has {present})")
+            continue
+        kind = present[0]
+        kinds.add(kind)
+        if not isinstance(ex.get("after"), int) or not (0 <= ex["after"] < max(len(body), 1)):
+            fails.append(f"FAIL: {slug} exhibit {i} 'after' must be a body paragraph index 0..{len(body) - 1}")
+        v = ex[kind]
+        if kind == "figure":
+            if v.get("fetch") and not v.get("src"):
+                fails.append(f"FAIL: {slug} figure {i} not downloaded yet: run python3 desks/news_figures.py")
+            src = v.get("src", "")
+            if src and not (ROOT / "public" / src.lstrip("/")).exists():
+                fails.append(f"FAIL: {slug} figure {i} file missing: {src}")
+            if not v.get("sourceUrl", "").startswith("https://"):
+                fails.append(f"FAIL: {slug} figure {i} needs an https sourceUrl (every figure links to its source)")
+            if not (v.get("alt") or v.get("caption")):
+                fails.append(f"FAIL: {slug} figure {i} needs alt or caption")
+        elif kind == "embed":
+            url = v.get("url", "")
+            if v.get("type") == "x":
+                if not re.match(r"^https://(x|twitter)\.com/[^/]+/status/\d+", url):
+                    fails.append(f"FAIL: {slug} embed {i} X url must be https://x.com/<handle>/status/<id>: {url}")
+            elif v.get("type") == "youtube":
+                if not re.search(r"(?:youtu\.be/|v=|embed/|shorts/)[A-Za-z0-9_-]{11}", url):
+                    fails.append(f"FAIL: {slug} embed {i} YouTube url has no video id: {url}")
+            else:
+                fails.append(f"FAIL: {slug} embed {i} type must be 'x' or 'youtube'")
+        elif kind == "quote":
+            if not v.get("text") or not v.get("attribution"):
+                fails.append(f"FAIL: {slug} quote {i} needs text and attribution")
+        elif kind == "chart":
+            cats = v.get("categories") or []
+            series = v.get("series") or []
+            if not cats or not series or len(series) > 4:
+                fails.append(f"FAIL: {slug} chart {i} needs categories and 1-4 series")
+            for se in series:
+                if len(se.get("data", [])) != len(cats):
+                    fails.append(f"FAIL: {slug} chart {i} series '{se.get('name')}' length != categories")
+            if not v.get("footnote"):
+                fails.append(f"FAIL: {slug} chart {i} needs a footnote saying what was counted and the source")
+        elif kind == "table":
+            hdr = v.get("headers") or []
+            if not hdr or len(hdr) > 5 or not v.get("rows"):
+                fails.append(f"FAIL: {slug} table {i} needs 1-5 headers and rows")
+            for r in v.get("rows", []):
+                if len(r) != len(hdr):
+                    fails.append(f"FAIL: {slug} table {i} row width {len(r)} != {len(hdr)} headers")
+
+    credit = art.get("imageCredit")
+    if credit is not None and not (credit.get("text") and str(credit.get("url", "")).startswith("https://")):
+        fails.append(f"FAIL: {slug} imageCredit needs text and an https url")
+
+    # Advisory only: obvious visual opportunities with nothing shown.
+    text = " ".join([art.get("title", "")] + body)
+    srcs = " ".join(s.get("url", "") for s in art.get("sources", []))
+    cover_is_cpsc = "Consumer Product Safety" in (credit or {}).get("text", "")
+    if re.search(r"\brecall", text, re.I) and "figure" not in kinds and not cover_is_cpsc:
+        notes.append(f"NOTE visual: {slug} is a recall story with no official product photo (desks/news_figures.py --cpsc <recall no.>)")
+    if re.search(r"https://(x|twitter)\.com/[^/]+/status/", srcs + text) and "embed" not in kinds:
+        notes.append(f"NOTE visual: {slug} cites an X post but does not embed it")
+    if re.search(r"https://(www\.)?(youtube\.com|youtu\.be)/", srcs) and "embed" not in kinds:
+        notes.append(f"NOTE visual: {slug} cites a YouTube video but does not embed it")
+    if re.search(r"CVE-\d{4}-\d+", art.get("title", "")) and not kinds & {"table", "chart"}:
+        notes.append(f"NOTE visual: {slug} headlines a CVE but has no KEV table (desks/news_figures.py --kev <CVE ids>)")
+    if art.get("category") == "Tech Economics" and re.search(r"10-K|revenue|R&D", text) and not kinds & {"table", "chart"}:
+        notes.append(f"NOTE visual: {slug} compares filing numbers with no chart/table (build one from src/data/hardware_companies.json)")
 
 
 def image_width(path: Path) -> int:
@@ -52,6 +140,7 @@ def main() -> int:
     a = ap.parse_args()
 
     fails: list[str] = []
+    notes: list[str] = []
     news_path = ROOT / "src" / "data" / "news.json"
     raw = news_path.read_text(encoding="utf-8")
 
@@ -76,6 +165,10 @@ def main() -> int:
         for field in REQUIRED_FIELDS:
             if field not in art or not art[field]:
                 fails.append(f"FAIL: {slug} missing required field '{field}'")
+
+        if art.get("category") not in CATEGORIES:
+            fails.append(f"FAIL: {slug} category '{art.get('category')}' is not a desk: {sorted(CATEGORIES)}")
+        check_exhibits(art, fails, notes)
 
         title = art.get("title", "")
         if strict_slugs and slug in strict_slugs:
@@ -132,6 +225,9 @@ def main() -> int:
                             fails.append(f"FAIL: {expected} missing from news-sitemap.xml")
                 except Exception as e:
                     fails.append(f"FAIL: invalid XML in dist/news-sitemap.xml: {e}")
+
+    for n in notes:
+        print(n)
 
     if fails:
         for f in fails[:25]:

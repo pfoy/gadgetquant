@@ -548,6 +548,21 @@ tr:last-child td {
   margin: 18px 0 24px;
 }
 
+.hero-credit {
+  margin: -18px 0 22px;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.hero-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.pq-ex-credit {
+  color: var(--ink-muted);
+}
+
 .prose {
   font-size: 16.5px;
   line-height: 1.75;

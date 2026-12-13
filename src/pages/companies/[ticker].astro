@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import hwData from '../../data/hardware_companies.json';
 import { COMPANY_PROFILES } from '../../data/company_profiles';
 import { CALCULATORS, SITE_URL } from '../../config';
+import { getDeep } from '../../lib/deep';
+import DeepContent from '../../components/DeepContent.astro';
 
 export function getStaticPaths() {
   return hwData.companies.map((company) => ({
@@ -59,8 +61,9 @@ const fmtB = (n: number | null) => {
   return n < 0 ? `-$${Math.abs(n).toFixed(2)}B` : `$${n.toFixed(2)}B`;
 };
 
-const pageTitle = `${company.name} (${company.ticker}) SEC 10-K Financials, R&D Intensity & Margins`;
-const pageDesc = `Audited SEC Form 10-K analysis for ${company.name} (${company.ticker}): ${fmtB(company.revenueB)} revenue, ${fmtB(company.netIncomeB)} net income (${company.netMarginPct?.toFixed(1)}% margin), ${company.rdB ? `${fmtB(company.rdB)} R&D (${company.rdPctRev}% of rev)` : 'operating cash flow'}, and hardware peer benchmarks.`;
+const deep = getDeep('companies', company.ticker.toLowerCase());
+const pageTitle = deep?.title ?? `${company.name} (${company.ticker}) SEC 10-K Financials, R&D Intensity & Margins`;
+const pageDesc = deep?.metaDescription ?? `Audited SEC Form 10-K analysis for ${company.name} (${company.ticker}): ${fmtB(company.revenueB)} revenue, ${fmtB(company.netIncomeB)} net income (${company.netMarginPct?.toFixed(1)}% margin), ${company.rdB ? `${fmtB(company.rdB)} R&D (${company.rdPctRev}% of rev)` : 'operating cash flow'}, and hardware peer benchmarks.`;
 
 const schemas = [
   {
@@ -83,7 +86,7 @@ const schemas = [
 ];
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas} noindex={!deep}>
   <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
     <a href="/companies/">Tech Giants 10-K Scoreboard</a> / <span>{company.ticker}</span>
   </div>
@@ -318,6 +321,8 @@ const schemas = [
       </tbody>
     </table>
   </div>
+
+  {deep && <DeepContent deep={deep} />}
 
   <div class="grid-2" style="margin-bottom:28px;">
     <div class="card">
