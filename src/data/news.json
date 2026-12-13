@@ -1,34 +1,559 @@
 [
   {
+    "slug": "windows-11-kb5135566-fails-with-0x800f081f-as-microsoft-ships-out-of-band-fix",
+    "title": "Windows 11 KB5135566 Fails With 0x800f081f as Microsoft Ships OOB Fix",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-13T14:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS Desk",
+    "image": "/images/windows-11-kb5135566-fails-with-0x800f081f-as-microsoft-ship.jpg",
+    "imageAlt": "Microsoft Surface Laptop 7 open on a table, showing the Windows boot screen",
+    "excerpt": "Microsoft is investigating December update KB5135566 install failures (error 0x800f081f), shipped out-of-band KB5143899 to fix Bluetooth calling and confirmed a Task Manager CPU-speed bug.",
+    "keyTakeaways": [
+      "The December 8 update KB5135566 can fail with error 0x800f081f, sometimes at 99%, on PCs that installed the October 2026 preview KB5127936. Microsoft's status is Investigating, with no workaround yet.",
+      "Out-of-band updates KB5143899 (builds 26300/26200/26100.10253) and KB5143901 (26H1, build 28000.3784), released December 11, fix Bluetooth hands-free calling, including Phone Link calls, that the December update broke.",
+      "Since the November 19 preview KB5132057, Task Manager may show CPU speed stuck at base frequency. Microsoft says real performance is unaffected; a fix is planned for a future update."
+    ],
+    "body": [
+      "Microsoft's Windows release health dashboard now lists five Windows 11 issues logged in December. Two of them are still open. The newest, posted December 11 at 17:35 PT, says some PCs \"might repeatedly fail to install\" the December 8 security update KB5135566 (OS Build 26200.10248 on version 25H2) and later updates, failing with error 0x800f081f. Microsoft says the update can download fine, and \"in some cases, installation might progress to 99% before failing.\" Its initial investigation points to PCs that had installed the optional October 2026 preview update, KB5127936. The status is Investigating, with no workaround or fix yet, and it affects Windows 11 versions 26H2, 25H2 and 24H2.",
+      "The second fix shipped quickly. On December 11 Microsoft released out-of-band update KB5143899 (OS Builds 26300.10253, 26200.10253 and 26100.10253) for Windows 11 26H2 and 25H2, plus 24H2 Enterprise and Education. It also released KB5143901 (OS Build 28000.3784) for version 26H1. Both fix a December regression in which PCs could still pair with a phone over Bluetooth but could not make or receive hands-free calls. Microsoft Phone Link was affected: its Calls tab could show \"We couldn't connect to your mobile device\". Bluetooth speakers and headphones were not affected. Both updates install automatically through Windows Update.",
+      "The third issue is cosmetic but confusing. Since the November 19 non-security preview update KB5132057 (OS Build 26200.10075), some PCs show the wrong CPU speed in Task Manager: stuck at the processor's base frequency, or at \"a fixed low value\". Microsoft says \"this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance.\" Other monitoring tools still report frequency changes correctly. The issue is Confirmed for 26H2, 26H1, 25H2 and 24H2, with a fix \"planned for a future Windows update.\" No date has been given.",
+      "What to do now. If KB5135566 keeps failing with 0x800f081f, there is no official fix yet. Do not try registry or component-store workarounds you find online until Microsoft publishes guidance. Your PC remains on November's patch level in the meantime, so check the release health page daily. The December update fixed actively exploited flaws, covered in our earlier /news/ story on the 1,329-flaw Patch Tuesday. If December's update did install and Bluetooth calling broke, run Windows Update again and confirm KB5143899 (or KB5143901 on 26H1) is listed in update history. If Task Manager shows a flat clock speed, ignore it or cross-check with another monitoring tool; nothing is wrong with your chip.",
+      "There are two more items worth knowing. KB5135566 itself fixed a boot loop on PCs with PxHlpa64.sys driver version 3.1.16 or earlier, installed by Adobe Photoshop Elements 9 and older Roxio, Corel or Sonic disc-burning software. Microsoft says machines that already cannot start can be recovered through Quick Machine Recovery update KB5143112 from the Windows Recovery Environment (BitLocker users may need their recovery key). Both the December update and the out-of-band releases also list an open Autodesk Desktop Connector issue: synced files that grow in size can be partly unreadable, causing corruption errors in Revit. Microsoft is still investigating, and enterprise customers can request mitigation KB5138279 through Microsoft Support for business. For exploited Microsoft flaws, see our /security/ KEV vendor hubs."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft: Windows 11, version 25H2 known issues and notifications",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2"
+      },
+      {
+        "label": "Microsoft Support: KB5143899 (OS Builds 26300.10253, 26200.10253, 26100.10253) Out-of-band",
+        "url": "https://support.microsoft.com/help/5143899"
+      },
+      {
+        "label": "Microsoft Support: KB5143901 (OS Build 28000.3784) Out-of-band",
+        "url": "https://support.microsoft.com/help/5143901"
+      },
+      {
+        "label": "Microsoft Support: KB5135566 December 8, 2026 update",
+        "url": "https://support.microsoft.com/help/5135566"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Windows 11 update issues on Microsoft's release health page (as of Dec 11, 2026)",
+          "headers": [
+            "Issue",
+            "Originating KB",
+            "Versions",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Install fails, error 0x800f081f",
+              "KB5135566 (Dec 8)",
+              "26H2, 25H2, 24H2",
+              "Investigating"
+            ],
+            [
+              "Bluetooth hands-free calls fail",
+              "KB5135566 (Dec 8)",
+              "26H2, 26H1, 25H2, 24H2",
+              "Fixed: KB5143899 / KB5143901"
+            ],
+            [
+              "Task Manager wrong CPU speed",
+              "KB5132057 (Nov 19)",
+              "26H2, 26H1, 25H2, 24H2",
+              "Confirmed, fix planned"
+            ],
+            [
+              "Boot loop, PxHlpa64.sys 3.1.16 or older",
+              "KB5127936 (Oct 28)",
+              "26H2, 26H1, 25H2, 24H2",
+              "Fixed: KB5135566"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance.",
+          "attribution": "Microsoft",
+          "role": "Windows release health"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: StrangeApparition2011, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Laptop_7.jpg"
+    }
+  },
+  {
+    "slug": "trump-signs-hr-973-cpsc-180-days-e-bike-battery-standard",
+    "title": "Trump Signs H.R. 973: CPSC Gets 180 Days to Mandate E-Bike Battery Rules",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-13T14:20:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Battery Safety Desk",
+    "image": "/images/trump-signs-hr-973-cpsc-180-days-e-bike-battery-standard.jpg",
+    "imageAlt": "Lithium-ion e-bike battery pack seated in its charging dock",
+    "excerpt": "H.R. 973, signed December 9, orders the CPSC to make UL 2271, UL 2849 and UL 2272 mandatory for e-bike and scooter batteries within 180 days.",
+    "keyTakeaways": [
+      "The President signed H.R. 973, the Setting Consumer Standards for Lithium-Ion Batteries Act, on Wednesday, December 9, 2026, per the White House.",
+      "The enrolled text gives the CPSC 180 days after enactment (by about June 7, 2027) to adopt UL 2271, UL 2849 and UL 2272 as mandatory consumer product safety standards.",
+      "CPSC staff count 45 deaths in 29 lithium-ion battery fire incidents across e-bikes, e-scooters and hoverboards from 2017 through 2024."
+    ],
+    "body": [
+      "The White House says the President signed H.R. 973, the \"Setting Consumer Standards for Lithium-Ion Batteries Act,\" on Wednesday, December 9, 2026, one of six bills signed that day. The enrolled bill published by the Government Publishing Office is short: two sections, one of which orders the Consumer Product Safety Commission to turn three existing voluntary UL standards into federal law for consumer micromobility products.",
+      "Section 2(a) requires the CPSC, \"not later than 180 days after the date of the enactment,\" to promulgate ANSI/CAN/UL 2271 (batteries for light electric vehicles), ANSI/CAN/UL 2849 (electrical systems for e-bikes) and UL 2272 (electrical systems for personal e-mobility devices such as hoverboards and e-scooters) \"as final consumer product safety standards,\" using the versions in effect on the date of enactment. Counting from December 9, that deadline falls on or about June 7, 2027. The standards apply only to consumer products as defined in the Consumer Product Safety Act, and each is treated as a consumer product safety rule under section 9 of that act, which is what gives the CPSC enforcement and recall leverage over non-compliant packs.",
+      "The law also keeps the federal rule tied to UL's future work. If any of the three standards is revised, the standards body must notify the CPSC, and the revision becomes the federal standard 180 days later unless the Commission objects within 90 days that it does not improve safety. Within five years (by December 9, 2031) the CPSC must report to the Senate Commerce and House Energy and Commerce committees on battery fires and explosions, including whether the battery involved complied with the standard and, where known, the manufacturer and country of manufacture.",
+      "The scale of the problem is in the CPSC's own data. Its April 2026 staff report, Micromobility Products-Related Deaths, Injuries, and Hazard Patterns: 2017-2024, counts 533 micromobility fatalities over those eight years, rising from 5 in 2017 to 135 in 2024. Most were crashes, but 45 deaths were tied to lithium-ion battery fires: 19 deaths in 13 e-bike fire incidents, 15 in 11 e-scooter incidents and 11 in 5 self-balancing scooter incidents. CPSC staff also estimate 698,500 emergency department visits linked to these products over the same period, and note that 2023-2024 reporting is still ongoing.",
+      "For owners, nothing changes overnight: the enrolled text sets a rulemaking deadline, not a ban on bikes or batteries already sold. Until the rule takes effect, the practical steps are the same as before: buy e-bikes, packs and chargers that are certified to UL 2849 or UL 2271 by a recognized test lab, avoid rebuilt or aftermarket packs, charge on a hard surface away from exits, and stop using any battery that swells, smells or overheats. Before buying a used bike, scooter or spare pack, check the model against the GadgetQuant /recalls/ tracker.",
+      "What to watch next: whether the CPSC publishes the standards by the June 2027 deadline, and how it handles imported packs sold directly to consumers online, which is where enforcement of a mandatory rule will be tested. The public law number had not been published on the official sources we could reach at writing time."
+    ],
+    "sources": [
+      {
+        "label": "White House: Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
+        "url": "https://whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law"
+      },
+      {
+        "label": "GovInfo: H.R. 973 Enrolled Bill (119th Congress)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr973enr/html/BILLS-119hr973enr.htm"
+      },
+      {
+        "label": "CPSC: Micromobility Products-Related Deaths, Injuries, and Hazard Patterns 2017-2024 (April 2026)",
+        "url": "https://www.cpsc.gov/s3fs-public/Micromobility_Products-Related_Deaths_Injuries_and_Hazard_Patterns_2017-2024.pdf"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "H.R. 973: what happens next",
+          "headers": [
+            "Date",
+            "Step",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Dec 9, 2026",
+              "President signs H.R. 973",
+              "White House notice"
+            ],
+            [
+              "By ~Jun 7, 2027",
+              "CPSC must adopt UL 2271, 2849, 2272 as mandatory standards",
+              "Sec. 2(a): 180 days after enactment"
+            ],
+            [
+              "Any later UL revision",
+              "CPSC has 90 days to object; otherwise revision binds 180 days after notice",
+              "Sec. 2(c)"
+            ],
+            [
+              "By Dec 9, 2031",
+              "CPSC report to Congress on battery fires",
+              "Sec. 2(e): 5 years after enactment"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Deaths in lithium-ion battery fires by product, 2017-2024",
+          "categories": [
+            "E-bikes",
+            "E-scooters",
+            "Self-balancing scooters"
+          ],
+          "series": [
+            {
+              "name": "Deaths",
+              "data": [
+                19,
+                15,
+                11
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Reported fatalities associated with lithium-ion battery-related fires (13, 11 and 5 incidents respectively). Source: CPSC staff report, April 2026; 2023-2024 reporting ongoing."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: J. Hammerschmidt, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pedelec-Lader-Gepida_Akku-Li-Ion_Foto-quer.JPG"
+    }
+  },
+  {
+    "slug": "bls-cpi-us-computer-prices-up-10-5-percent-year-to-november-2026",
+    "title": "BLS CPI: US Computer Prices Up 10.5% in Year to November vs 3.7% Overall",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-13T14:10:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/bls-cpi-us-computer-prices-up-10-5-percent-year-to-november-.jpg",
+    "imageAlt": "HP Windows laptop on display in a store with a price card beside it",
+    "excerpt": "The official CPI index for computers, peripherals and smart home assistants rose 10.5% in the year to November 2026, against 3.7% for all items.",
+    "keyTakeaways": [
+      "BLS CPI index for computers, peripherals and smart home assistants: 37.778 in November 2026 vs 34.184 a year earlier, a 10.5% rise (not seasonally adjusted).",
+      "All-items CPI rose 3.7% over the same 12 months (336.040 vs 324.122), so computer prices climbed nearly three times as fast as prices overall.",
+      "The jump is recent: computer prices were still 0.2% lower year on year in November 2025, then rose 9.5% between June and October 2026 before easing 2.5% in November."
+    ],
+    "body": [
+      "US computer prices rose 10.5% in the 12 months to November 2026, according to the Bureau of Labor Statistics consumer price index. GadgetQuant calculated the change from the official index for \"computers, peripherals, and smart home assistants\" (series CUUR0000SEEE01, not seasonally adjusted), which stood at 37.778 in November 2026 against 34.184 in November 2025. That confirms the 10.5% figure reported in the press, and it is our arithmetic from the index levels, not a number taken from a third party.",
+      "Over the same period, the all-items CPI for urban consumers rose 3.7% (336.040 vs 324.122), and CPI excluding food and energy rose 2.9% (339.968 vs 330.425). Computer prices therefore rose 2.8 times as fast as overall inflation. This is a sharp reversal: through the first half of 2025 the computer index was running 5% to 6% below its year-earlier level, the long-run pattern for a category where quality-adjusted prices usually fall.",
+      "Most of the increase arrived in the second half of 2026. The computer index rose 9.5% between June (35.406) and October 2026 (38.761), with the 12-month rate climbing from minus 0.8% in June to 3.9% in July, 8.4% in August and 9.7% in September. November brought the first pause: the index fell 2.5% from October, though it remains 12.0% above December 2025. The broader BLS aggregate for information technology hardware and services, which also includes internet service, software and phones, was 1.7% lower year on year, so the pressure is concentrated in computer hardware rather than tech spending as a whole.",
+      "Producer prices point in the same direction at the factory gate. The BLS producer price index for electronic computer manufacturing (PCU334111334111) was 103.266 in October 2026, 3.1% above October 2025, after a 2.8% step up in July alone. Industry reports have linked PC price rises to memory and DRAM costs; the official data cannot isolate that, and the BLS producer index for semiconductor manufacturing overall, which is not a memory-specific gauge, was 2.7% lower year on year in October.",
+      "For buyers, the practical reading is that the post-pandemic era of steadily cheaper laptops and desktops has paused, at least for now. November's 2.5% monthly dip suggests holiday discounting is taking some heat out of prices, so comparing a model's current price against its launch or summer price is worth doing before paying up. Our /calculators/ and /guides/ pages cover total-cost-of-ownership math for upgrades, and /news/ tracks the next CPI release.",
+      "One data caveat: the BLS series has no October 2025 value (the field is blank in FRED), so year-on-year rates for October 2025 and October 2026 cannot be calculated and are omitted from the chart below. The CPI figures here are not seasonally adjusted, the basis BLS uses for 12-month changes."
+    ],
+    "sources": [
+      {
+        "label": "FRED (St. Louis Fed), BLS CPI: Computers, Peripherals, and Smart Home Assistants (CUUR0000SEEE01)",
+        "url": "https://fred.stlouisfed.org/series/CUUR0000SEEE01"
+      },
+      {
+        "label": "FRED (St. Louis Fed), BLS CPI-U All Items, not seasonally adjusted (CPIAUCNS)",
+        "url": "https://fred.stlouisfed.org/series/CPIAUCNS"
+      },
+      {
+        "label": "FRED (St. Louis Fed), BLS CPI-U All Items Less Food and Energy, NSA (CPILFENS)",
+        "url": "https://fred.stlouisfed.org/series/CPILFENS"
+      },
+      {
+        "label": "FRED (St. Louis Fed), BLS CPI: Information Technology, Hardware and Services (CUUR0000SEEE)",
+        "url": "https://fred.stlouisfed.org/series/CUUR0000SEEE"
+      },
+      {
+        "label": "FRED (St. Louis Fed), BLS PPI: Electronic Computer Manufacturing (PCU334111334111)",
+        "url": "https://fred.stlouisfed.org/series/PCU334111334111"
+      },
+      {
+        "label": "FRED (St. Louis Fed), BLS PPI: Semiconductor and Related Device Manufacturing (PCU334413334413)",
+        "url": "https://fred.stlouisfed.org/series/PCU334413334413"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "line",
+          "title": "US computer prices vs all-items CPI, 12-month % change",
+          "categories": [
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Nov 2025",
+            "Dec 2025",
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026",
+            "Nov 2026"
+          ],
+          "series": [
+            {
+              "name": "Computers, peripherals & smart home assistants",
+              "data": [
+                -6.0,
+                -6.0,
+                -5.4,
+                -5.6,
+                -3.5,
+                -0.3,
+                -1.8,
+                -2.0,
+                -0.7,
+                -0.2,
+                -0.6,
+                1.6,
+                0.9,
+                2.2,
+                2.3,
+                1.3,
+                -0.8,
+                3.9,
+                8.4,
+                9.7,
+                10.5
+              ]
+            },
+            {
+              "name": "All items CPI-U",
+              "data": [
+                3.0,
+                2.8,
+                2.4,
+                2.3,
+                2.4,
+                2.7,
+                2.7,
+                2.9,
+                3.0,
+                2.7,
+                2.7,
+                2.4,
+                2.4,
+                3.3,
+                3.8,
+                4.2,
+                3.5,
+                3.4,
+                3.4,
+                3.7,
+                3.7
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "12-month % change computed by GadgetQuant from BLS CPI-U index levels, not seasonally adjusted (series CUUR0000SEEE01 and CPIAUCNS via FRED). October 2025 and October 2026 omitted: no October 2025 index value published."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Rowanswiki, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:HP_Laptop_at_Best_Buy_Edmonton_2020.jpg"
+    }
+  },
+  {
+    "slug": "nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe",
+    "title": "Nvidia Cuts Jensen Huang's Salary to $1 After Megaspeed Probe, 8-K Shows",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-13T14:05:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-pr.jpg",
+    "imageAlt": "NVIDIA headquarters building and entrance sign in Santa Clara, California",
+    "excerpt": "A December 9 Form 8-K cuts Huang's base salary from $1.5 million to $1 through fiscal 2028; Nvidia's 10-Q lists eight new lawsuits and SEC, DOJ and Commerce probes.",
+    "keyTakeaways": [
+      "Nvidia's Form 8-K filed December 9, 2026 says Jensen Huang agreed to a $1 annual base salary, no cash incentive plan and no new equity in the March 2027 grant cycle, through the end of fiscal 2028. His fiscal 2026 base salary was $1,500,000.",
+      "Huang forfeited unvested equity valued at about $189 million when he resigned on November 11, 2026; the board reinstated him on November 22.",
+      "The Q3 10-Q filed the same day lists three securities class actions and five derivative suits filed November 9 to December 8, plus SEC, Justice Department, Commerce Department and state investigations."
+    ],
+    "body": [
+      "Nvidia has cut chief executive Jensen Huang's annual base salary to $1, according to a Form 8-K (Item 5.02) the company filed with the SEC on December 9, 2026. The board's Compensation Committee approved the change on December 7. The filing says Huang agreed that his salary will be $1 \"after deductions for amounts necessary to cover employee benefit contributions\", that he will not participate in any cash incentive plan through the end of fiscal 2028, and that he will receive no new equity awards in the fiscal 2028 annual compensation process expected in March 2027. Nvidia's May 2026 proxy statement put his fiscal 2026 base salary at $1,500,000 and his variable cash target at $3,000,000, which paid out at 200%, or $6,000,000.",
+      "The pay cut follows a month of upheaval that the filings lay out in sequence. On November 8 the board opened an independent investigation into Huang's relationship with a former executive of Megaspeed International Pte. Ltd., including whether it breached US law or Nvidia's Code of Conduct and Conflict of Interest Policy. Huang resigned on November 11, forfeiting unvested equity valued at about $189 million; CFO Colette Kress became interim CEO. The board reinstated Huang on November 22, after it \"was satisfied with respect to his candor and his ability to lead NVIDIA\", according to the 10-Q.",
+      "Nvidia's quarterly report for the period ended October 25, 2026, filed on December 9 after a December 4 notice of late filing, details the legal exposure. It lists securities class actions Kistenmacher (filed November 9) and Lee (November 18) in federal court in Northern California, plus Lynn (November 25) in Santa Clara County Superior Court, which targets disclosures in Nvidia's June 2026 bond offering. Five derivative suits followed: Vanegas, Schnipper, Jennis (Delaware Chancery), Arrington and Sherrill. The company says the SEC, the US Departments of Justice and Commerce and multiple state authorities are investigating matters including Megaspeed, export control compliance and the board's decisions about Huang. Separately, Nvidia is reviewing Taiwan deliveries of controlled products involving one customer and says fines and penalties are \"reasonably possible and could be material\".",
+      "The audit trail is also under strain. Nvidia identified material weaknesses in internal control over financial reporting and said that management's control conclusion in its fiscal 2026 10-K, and PricewaterhouseCoopers' report on those controls, \"should no longer be relied upon\". The headline audit-fee figure in circulation is not new: Nvidia's May 12, 2026 proxy shows total PwC fees of $13,361,322 for fiscal 2026, up 33.6% from $10,002,351, with core audit fees up 26.0% to $10,166,400.",
+      "The same 8-K grants $15 million retention RSU awards to four executives (Kress, chief commercial officer Nicholas Parker, operations chief Debora Shoquist and general counsel Timothy Teter), vesting quarterly over two years. Kress also receives a $250,000 cash stipend and a further $20 million RSU grant for her stint as interim CEO. For shareholders, the filings mean litigation and regulatory costs are now open-ended: Nvidia says it cannot estimate a range of loss on the export matter. Our /companies/nvda/ page tracks Nvidia's audited 10-K figures alongside other hardware makers."
+    ],
+    "sources": [
+      {
+        "label": "NVIDIA Form 8-K, filed December 9, 2026 (Item 5.02)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+      },
+      {
+        "label": "NVIDIA Form 10-Q for quarter ended October 25, 2026, filed December 9, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "label": "NVIDIA Form 12b-25 (NT 10-Q), filed December 4, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      },
+      {
+        "label": "NVIDIA Form 8-K, filed November 12, 2026 (CEO resignation)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+      },
+      {
+        "label": "NVIDIA Form 8-K, filed November 23, 2026 (CEO reinstatement)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+      },
+      {
+        "label": "NVIDIA DEF 14A proxy statement, filed May 12, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Jensen Huang pay terms and related figures, from Nvidia SEC filings",
+          "headers": [
+            "Item",
+            "Before",
+            "After / amount",
+            "Filing"
+          ],
+          "rows": [
+            [
+              "Huang base salary",
+              "$1,500,000 (FY2026)",
+              "$1 through FY2028",
+              "8-K Dec 9, 2026; DEF 14A May 2026"
+            ],
+            [
+              "Huang cash incentive",
+              "$3,000,000 target (paid $6,000,000)",
+              "None through FY2028",
+              "8-K Dec 9, 2026; DEF 14A May 2026"
+            ],
+            [
+              "Huang unvested equity",
+              "Forfeited Nov 11, 2026",
+              "About $189 million",
+              "8-K Dec 9, 2026"
+            ],
+            [
+              "Retention RSUs, 4 executives",
+              "n/a",
+              "$15,000,000 each",
+              "8-K Dec 9, 2026"
+            ],
+            [
+              "Kress interim CEO award",
+              "n/a",
+              "$250,000 cash + $20,000,000 RSUs",
+              "8-K Dec 9, 2026"
+            ],
+            [
+              "Total PwC fees",
+              "$10,002,351 (FY2025)",
+              "$13,361,322 (FY2026), +33.6%",
+              "DEF 14A May 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "After Mr. Huang's reinstatement as the Company's President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan, through the end of the Company's fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027.",
+          "attribution": "NVIDIA Corporation",
+          "role": "Form 8-K, Item 5.02, filed December 9, 2026"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+    }
+  },
+  {
+    "slug": "broadcom-ai-chip-revenue-hits-22-3-billion-up-245-percent-in-fiscal-q4",
+    "title": "Broadcom AI chip revenue hits $22.3 billion, up 245% in fiscal Q4",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-13T14:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/broadcom-ai-chip-revenue-hits-22-3-billion-up-245-percent-in.jpg",
+    "imageAlt": "Broadcom office building and entrance sign on a clear day",
+    "excerpt": "Broadcom's AI semiconductor revenue reached $22.3 billion in the quarter ended November 1, up 245%, and it guides to $26.0 billion for the quarter ending January 31.",
+    "keyTakeaways": [
+      "Fiscal Q4 2026 (ended November 1) revenue was $35.44 billion, up 97% from $18.02 billion; AI semiconductor revenue was $22.3 billion, up 245% and above the $21.7 billion Broadcom guided in September.",
+      "Semiconductor solutions brought in $26.53 billion (+140%, 75% of revenue) and infrastructure software $8.91 billion (+28%); full-year FY2026 revenue was $106.53 billion, up 67%.",
+      "Q1 FY2027 guidance: about $38.7 billion in revenue (+100%), $26.0 billion of it AI semiconductors, at a non-GAAP operating margin of about 66%."
+    ],
+    "body": [
+      "Broadcom reported on December 9 that revenue for its fiscal fourth quarter, which ended November 1, 2026, was $35.442 billion, up 97% from $18.015 billion a year earlier, according to the earnings release it filed with the SEC as exhibit 99.1 to a Form 8-K. The 245% figure in this weekend's headlines is correct. \"In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,\" CEO Hock Tan said in the release. That beat the company's own forecast: in September Broadcom guided Q4 AI revenue to $21.7 billion, up 236%.",
+      "By segment, semiconductor solutions revenue was $26.534 billion, up 140% from $11.072 billion, and made up 75% of the total, against 61% a year earlier. Infrastructure software (the VMware-led business) grew 28% to $8.908 billion. Subtracting AI from the chip segment leaves about $4.2 billion of non-AI semiconductor revenue, which is our arithmetic, not a line Broadcom reports. GAAP diluted EPS was $3.22 and non-GAAP EPS $3.91, while free cash flow of $13.3 billion was 38% of revenue.",
+      "The growth has compounded through the year. Broadcom's own quarterly releases put AI semiconductor revenue at $8.4 billion in Q1 (up 106%), $10.8 billion in Q2 (up 143%), $16.7 billion in Q3 (up 221%) and $22.3 billion in Q4. In those earlier releases Tan said the gains came from \"custom AI accelerators and AI networking\". For the full fiscal year, revenue reached $106.531 billion (up 67%) and semiconductor solutions $74.897 billion (up 103%).",
+      "For Q1 of fiscal 2027, which ends January 31, Broadcom expects revenue of about $38.7 billion, up 100% year over year, and Tan said \"we expect AI semiconductor revenue of $26.0 billion.\" CFO Amie Thuener said the company expects to keep its non-GAAP operating margin at 66%. The board raised the quarterly dividend 11% to $0.72 a share, payable December 31 to holders of record on December 21, and authorized up to $20 billion of buybacks through December 31, 2027.",
+      "What it means for gadget buyers: the release does not mention consumer products, component supply or pricing, so it says nothing about chip availability for phones or PCs. What it does show is scale. AI accelerators and networking chips sold to data centers now make up about 84% of Broadcom's semiconductor revenue ($22.3 billion of $26.5 billion), and the company expects that to keep growing next quarter. To see how other chipmakers' annual filings compare, check our SEC 10-K scoreboard at /companies/."
+    ],
+    "sources": [
+      {
+        "label": "Broadcom Q4 and FY2026 results, Form 8-K exhibit 99.1 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      },
+      {
+        "label": "Broadcom Q3 FY2026 results, Form 8-K exhibit 99.1 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+      },
+      {
+        "label": "Broadcom Q2 FY2026 results, Form 8-K exhibit 99.1 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/avgo-05032026x8kxex99.htm"
+      },
+      {
+        "label": "Broadcom Q1 FY2026 results, Form 8-K exhibit 99.1 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-02012026x8kxex99.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Broadcom AI semiconductor revenue by fiscal quarter ($ billions)",
+          "categories": [
+            "Q1 FY26",
+            "Q2 FY26",
+            "Q3 FY26",
+            "Q4 FY26",
+            "Q1 FY27 (guide)"
+          ],
+          "series": [
+            {
+              "name": "AI semiconductor revenue ($B)",
+              "data": [
+                8.4,
+                10.8,
+                16.7,
+                22.3,
+                26.0
+              ]
+            }
+          ],
+          "y_axis_format": "$",
+          "footnote": "Broadcom-reported AI semiconductor revenue for each fiscal quarter of FY2026, plus company guidance for Q1 FY2027 (quarter ending January 31, 2027). Source: Broadcom earnings releases, Form 8-K exhibit 99.1, SEC EDGAR."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Coolcaesar, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Broadcomheadquarters.jpg"
+    }
+  },
+  {
     "slug": "openai-delays-jony-ive-hardware-device-debut-to-2027-amid-ai-push",
-    "title": "OpenAI Delays Jony Ive Hardware Device Debut to 2027 Amid AI Push",
+    "title": "OpenAI Won't Unveil Jony Ive Hardware Device in 2026, Pushing Debut to 2027",
     "category": "Devices & Gaming",
     "publishedAt": "2026-12-12T12:15:00Z",
     "readTime": "5 min read",
     "author": "GadgetQuant Hardware Desk",
     "image": "/images/openai-hardware-companion.jpg",
     "imageAlt": "Minimalist anodized aluminum and dark glass screenless smart home hardware device on an oak table",
-    "excerpt": "OpenAI confirms its first consumer device co-designed with Jony Ive will skip a 2026 preview and debut in 2027 alongside its Dots agent platform.",
+    "excerpt": "OpenAI confirms its first consumer device co-designed with Jony Ive will not be unveiled in 2026, pushing its debut to 2027; the device is reportedly built around OpenAI's Dots agent.",
     "keyTakeaways": [
       "OpenAI pushed the public unveiling of its Jony Ive-designed consumer hardware device from late 2026 into 2027, aligning the reveal with its commercial launch year.",
-      "Court filings previously indicated commercial shipments would not begin before February 2027, with the device built around OpenAI's Dots agentic AI software.",
-      "CEO Sam Altman called the hardware a fundamentally new form factor during a GPT-6.3 Astra press briefing and asked reporters not to publish supply-chain leaks."
+      "A court filing earlier this year said the device would not ship to customers before the end of February 2027; it is reportedly built around OpenAI's Dots agentic assistant.",
+      "CEO Sam Altman called the hardware a fundamentally new form factor during a GPT-6.3 Astra press call and asked reporters not to write about potential leaks."
     ],
     "body": [
       "OpenAI has pushed back the public unveiling of its first consumer hardware device, co-designed with former Apple design chief Jony Ive, from a planned late 2026 preview into 2027. The company confirmed the schedule shift this week, meaning consumers will see the device for the first time in the same calendar year it is slated to go on sale.",
-      "Commercial shipments were already not expected before February 2027 according to prior court filings, but OpenAI had originally aimed to preview the hardware before the end of 2026. Addressing the delay on a press call tied to OpenAI's GPT-6.3 Astra model rollout, CEO Sam Altman described the product as a fundamentally new form factor and urged journalists to hold back if early manufacturing leaks surface.",
-      "While OpenAI has kept final industrial specifications confidential, supply-chain reporting points to a compact, screenless home companion roughly resembling a hockey puck. Rather than functioning as a traditional smartphone replacement, the hardware is engineered around OpenAI's Dots agentic AI platform, offloading persistent voice, ambient context, and multi-step task execution to cloud and edge compute.",
-      "The shift into 2027 reflects three converging bottlenecks facing first-generation AI hardware: tightening consumer electronics component timelines, high sustained inference compute requirements for always-on Dots agents, and supplier friction connected to an ongoing trade-secrets dispute involving Apple.",
-      "For buyers weighing smart home speakers, wearables, and ambient AI gadgets this holiday season, the delay leaves incumbent ecosystems from Apple, Google, and Amazon unchallenged by OpenAI hardware through the start of 2027. Watch for formal FCC hardware filings and Dots SDK developer documentation in early 2027 as the clearest indicators of final power, microphone, and wireless specs."
+      "Commercial shipments were already not expected before the end of February 2027, according to a sworn court filing earlier this year, but OpenAI had originally aimed to preview the hardware before the end of 2026. Addressing the delay on a press call tied to OpenAI's GPT-6.3 Astra model rollout, CEO Sam Altman described the product as a fundamentally new form factor and urged journalists to hold back if early manufacturing leaks surface.",
+      "While OpenAI has kept final industrial specifications confidential, Bloomberg has reported a screenless household speaker shaped roughly like a hockey puck. Rather than functioning as a traditional smartphone replacement, the hardware is engineered around OpenAI's Dots agentic AI platform, offloading persistent voice, ambient context, and multi-step task execution to cloud and edge compute.",
+      "OpenAI has not explained the shift. Possible factors include the compute demands of its Dots agent and supplier friction that OpenAI described in a November 27 filing in Apple's trade-secrets lawsuit against it.",
+      "For buyers weighing smart home speakers, wearables, and ambient AI gadgets this holiday season, the delay leaves incumbent ecosystems from Apple, Google, and Amazon unchallenged by OpenAI hardware through the start of 2027. Watch for formal FCC hardware filings and Dots SDK developer documentation in early 2027 as the clearest indicators of final power, microphone, and wireless specs.",
+      "Correction (Dec 13, 2026): an earlier version stated causes for the delay as fact; OpenAI declined to explain it. The court filing date and sources have been corrected."
     ],
     "sources": [
       {
-        "label": "OpenAI Official Newsroom",
-        "url": "https://openai.com/news/"
+        "label": "Fortune: OpenAI will not reveal hardware device in 2026 as planned (Dec 11, 2026)",
+        "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
       },
       {
-        "label": "FCC Equipment Authorization Database",
-        "url": "https://www.fcc.gov/oet/ea/fccid"
+        "label": "MacRumors: court filing says device will not ship before end of February 2027",
+        "url": "https://www.macrumors.com/2026/02/10/openais-jony-ive-designed-device-delayed-to-2027/"
       }
     ]
   },
@@ -41,27 +566,28 @@
     "author": "GadgetQuant Silicon Desk",
     "image": "/images/desktop-gpu-manufacturing.jpg",
     "imageAlt": "Desktop graphics card circuit boards and high-speed memory modules on a clean electronics assembly line",
-    "excerpt": "Jon Peddie Research reports Q3 2026 desktop AIB shipments fell 9.9% to 11.22M units while data center GPU boards surged 29% amid an HBM and DRAM squeeze.",
+    "excerpt": "Jon Peddie Research reports Q3 2026 desktop AIB shipments fell 9.9% to 11.22M units while data center GPU boards surged 29% as memory and component costs rose.",
     "keyTakeaways": [
       "Global desktop graphics add-in board (AIB) shipments fell 9.9% quarter-over-quarter and 6.6% year-over-year in Q3 2026 to 11.22 million units, per Jon Peddie Research.",
-      "Data center GPU board shipments jumped 29.0% sequentially over the same quarter as hyperscale AI clusters absorbed global HBM and DRAM wafer capacity.",
+      "Data center GPU board shipments jumped 29.0% sequentially over the same quarter, while JPR said memory and component costs surged as AI demand absorbed supply.",
       "NVIDIA held 89% desktop AIB share (down 0.7 points), AMD rose 0.65 points to 9%, and Intel held 2%, with JPR forecasting a -9.1% AIB CAGR through 2028."
     ],
     "body": [
       "Global desktop graphics card shipments fell 9.9% sequentially in Q3 2026 to 11.22 million units, reversing typical pre-holiday demand as hyperscale AI infrastructure drains global memory supply. According to Jon Peddie Research (JPR), Q3 desktop add-in board (AIB) volume also declined 6.6% year-over-year, sharply underperforming the historical Q3 seasonal average of 13.6% growth.",
-      "The contraction sits in direct contrast to server hardware demand. Over the exact same period, data center GPU board shipments surged 29.0% quarter-over-quarter. Because leading memory fabricators are prioritizing high-bandwidth memory (HBM) stacks and server DRAM for AI accelerators, consumer GDDR and DDR5 component prices have climbed sharply, pushing mid-range and enthusiast graphics cards above mainstream PC builder budgets.",
+      "The contraction sits in direct contrast to server hardware demand. Over the exact same period, data center GPU board shipments surged 29.0% quarter-over-quarter. Because AI infrastructure demand has absorbed a growing share of memory manufacturing capacity, memory and component costs have climbed sharply, pushing mid-range and enthusiast graphics cards above mainstream PC builder budgets.",
       "Vendor market share shifted modestly inside the smaller desktop pool. NVIDIA remained dominant at 89% unit share, slipping 0.7 percentage points from the prior quarter as consumer board allocation tightened. AMD gained 0.65 percentage points to reach 9% share, while Intel held roughly 2% of discrete desktop add-in shipments.",
-      "JPR warned that structural headwinds for discrete PC graphics are unlikely to clear quickly, projecting a compound annual growth rate (CAGR) of -9.1% for desktop AIBs between 2025 and 2028. Elevated system RAM pricing and lengthening upgrade cycles are pushing budget and midrange buyers toward integrated laptop and desktop silicon instead of standalone PCIe graphics cards.",
-      "PC builders planning a 2027 upgrade should factor both inflated GPU street prices and power-supply headroom into total system cost. Compare audited semiconductor R&D and margin splits across NVIDIA, AMD, and Intel on GadgetQuant's SEC Companies Scoreboard, and size ATX 3.1 power requirements in our PC Power Calculator."
+      "JPR warned that structural headwinds for discrete PC graphics are unlikely to clear quickly, projecting a compound annual growth rate (CAGR) of -9.1% for desktop AIBs between 2025 and 2028. JPR attributed the decline to surging memory and component costs, tighter GPU supply, and weak DIY desktop demand.",
+      "PC builders planning a 2027 upgrade should factor both inflated GPU street prices and power-supply headroom into total system cost. Compare audited semiconductor R&D and margin splits across NVIDIA, AMD, and Intel on GadgetQuant's SEC Companies Scoreboard, and size ATX 3.1 power requirements in our PC Power Calculator.",
+      "Correction (Dec 13, 2026): an earlier version attributed the decline to HBM and DRAM wafer allocation and a shift to integrated graphics; those claims are not in JPR's report and were removed. Sources now link the JPR report directly."
     ],
     "sources": [
       {
-        "label": "Jon Peddie Research Q3 2026 Market Watch",
-        "url": "https://www.jonpeddie.com/"
+        "label": "Jon Peddie Research: Q3 2026 PC graphics add-in board shipments",
+        "url": "https://www.jonpeddie.com/news/q326-pc-graphics-add-in-board-shipments-decreased-9-9-from-last-quarter-to-11-2-million-units-with-a-cagr-to-2028-of-9-1/"
       },
       {
-        "label": "SEC EDGAR Semiconductor 10-K Filings",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+        "label": "Jon Peddie Research: Graphics board shipments fall as costs rise",
+        "url": "https://www.jonpeddie.com/news/graphics-board-shipments-fall-as-costs-rise/"
       }
     ],
     "exhibits": [
@@ -102,16 +628,17 @@
     "imageAlt": "Enterprise server rack aisle with glowing blue and amber network blade LEDs in a dark data center",
     "excerpt": "Microsoft's December 2026 patch wave addresses 1,329 bugs, led by CVSS 9.8 NemesIIS (CVE-2026-142748), emergency IIS fix CVE-2026-105519, and Exchange OWA XSS.",
     "keyTakeaways": [
-      "Microsoft's December 2026 Patch Tuesday cycle resolves 1,329 vulnerabilities across Windows, .NET Framework, IIS, Exchange, SharePoint, and Azure.",
+      "Microsoft's December 2026 Patch Tuesday cycle covers 1,329 vulnerabilities across Windows, .NET Framework, IIS, Exchange, SharePoint, and Azure.",
       "CISA set a December 12, 2026 patch deadline for CVE-2026-142748 (NemesIIS, CVSS 9.8), an actively exploited pre-auth ASP.NET RCE flaw linked to ransomware campaigns.",
       "Microsoft also shipped an emergency December 10 out-of-band patch for IIS bypass CVE-2026-105519 (CVSS 8.1), while Exchange OWA zero-day CVE-2026-145693 (CVSS 9.3) relies on interim mitigations."
     ],
     "body": [
-      "Microsoft's December 2026 security update wave has landed as one of the largest patching cycles on record, resolving 1,329 vulnerabilities across Windows, .NET Framework, Internet Information Services (IIS), Exchange Server, SharePoint, and Azure. Three actively exploited zero-days sit at the center of the rollout, triggering emergency out-of-band patches and immediate federal remediation mandates.",
+      "Microsoft's December 2026 security update wave has landed as one of the largest patching cycles on record, resolving 1,329 vulnerabilities across Windows, .NET Framework, Internet Information Services (IIS), Exchange Server, SharePoint, and Azure. Four actively exploited flaws are in the release, three of them in customer-managed Windows, .NET and Exchange software, triggering emergency out-of-band patches and immediate federal remediation mandates.",
       "The highest-urgency threat is CVE-2026-142748, dubbed NemesIIS, a CVSS 9.8 unauthenticated remote code execution flaw in the ASP.NET dynamic compilation pipeline on .NET Framework hosted under IIS. Security telemetry confirms automated mass exploitation delivering web shells and cryptominers via a single crafted HTTP request against default configurations. CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) catalog with confirmed ransomware usage and a mandatory December 12, 2026 deadline.",
       "During incident response into NemesIIS, researchers uncovered a second actively exploited IIS flaw, CVE-2026-105519 (CVSS 8.1), an improper path-equivalence vulnerability that bypasses ASP.NET Forms authentication restrictions to enable remote code execution. Microsoft shipped an emergency out-of-band Windows and Windows Server update on December 10, followed immediately by a CISA KEV listing with a December 13 deadline.",
       "On-premises mail administrators face a third active zero-day: CVE-2026-145693, a CVSS 9.3 cross-site scripting spoofing vulnerability in Outlook on the Web (OWA) for Exchange Server. Attackers trigger script execution in a user's session when a malicious email is viewed. Because out-of-support Exchange 2016 and 2019 installations will not receive patches, Microsoft directed Exchange Server Subscription Edition operators to apply temporary mitigations pending a permanent fix.",
-      "Beyond the three zero-days, the December bundle patches CVSS 9.8 remote code execution bugs in SharePoint (CVE-2026-130196), Windows OLE, and Windows Kerberos, plus privilege-escalation flaws in Entra Connect and Azure API Management. Windows administrators should deploy the December 8 cumulative patches and December 10 out-of-band IIS update immediately, reboot affected hosts, and audit live deadlines in GadgetQuant's CISA KEV Security Tracker."
+      "Beyond the three on-premises zero-days, the December bundle patches CVSS 9.8 remote code execution bugs in SharePoint (CVE-2026-130196), Windows OLE, and Windows Kerberos, plus a privilege-escalation flaw in Entra Connect; an actively exploited Azure API Management flaw (CVE-2026-139934) was fixed by Microsoft on the service side. Windows administrators should deploy the December 8 cumulative patches and December 10 out-of-band IIS update immediately, reboot affected hosts, and audit live deadlines in GadgetQuant's CISA KEV Security Tracker.",
+      "Correction (Dec 13, 2026): Microsoft's December data marks four exploited CVEs, not three: the Azure API Management flaw CVE-2026-139934 was also exploited and fixed service-side."
     ],
     "sources": [
       {
@@ -121,6 +648,10 @@
       {
         "label": "CISA Known Exploited Vulnerabilities Catalog",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "MSRC: Customer guidance for the out-of-band IIS security update (CVE-2026-105519)",
+        "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
       }
     ],
     "exhibits": [
@@ -220,23 +751,20 @@
     "keyTakeaways": [
       "Elon Musk disclosed at Tesla's December 2026 annual shareholder meeting that a hardware bug in a licensed third-party IP block crippled Tesla's AI3 (Hardware 3) computer.",
       "Instead of operating at roughly one-third the memory bandwidth of newer AI4 silicon as designed, AI3 delivers only one-eighth of AI4's effective memory bandwidth.",
-      "The silicon bottleneck explains why running larger end-to-end neural network Full Self-Driving models on millions of legacy HW3 vehicles has proved severely constrained."
+      "Musk did not say whether the bug can be worked around in software, and Tesla has not committed to replacing HW3 computers in roughly 4 million vehicles."
     ],
     "body": [
       "Tesla CEO Elon Musk has disclosed a previously unpublicized silicon defect inside the company's AI3 (Hardware 3) self-driving computer that cut its effective memory bandwidth to roughly one-eighth of the newer AI4 platform. Speaking at Tesla's annual shareholder meeting in December 2026, Musk attributed the bottleneck to a hardware bug inside a licensed third-party intellectual property (IP) block governing the chip's internal network controller.",
-      "On paper, AI3 was engineered to deliver roughly one-third the memory bandwidth of Tesla's subsequent AI4 hardware. In practice, the faulty third-party interconnect block restricted sustained data movement between memory and the neural processing units, compounding the compute gap as Tesla shifted Full Self-Driving (FSD) away from hand-coded heuristics toward larger parameter-heavy vision models.",
+      "On paper, AI3 was engineered to deliver roughly one-third the memory bandwidth of Tesla's subsequent AI4 hardware. In practice, Musk said, a bug in third-party IP in the chip's network controller cut effective bandwidth to about one-eighth of AI4, compounding the compute gap as Tesla shifted Full Self-Driving (FSD) away from hand-coded heuristics toward larger parameter-heavy vision models.",
       "Memory bandwidth is frequently the primary gating factor for real-time edge AI inference. Even when raw matrix-multiply throughput appears adequate, starving neural accelerators of weights and high-resolution camera frames forces engineers to quantize, prune, or shrink models to fit within tight per-frame latency budgets.",
-      "The disclosure carries immediate stakes for millions of Tesla owners driving HW3 vehicles purchased with Full Self-Driving software packages. Because a fixed silicon interconnect bug cannot be patched away in firmware, squeezing next-generation FSD releases onto AI3 requires heavily distilled neural networks or eventual hardware retrofits.",
-      "Musk's admission also lands amid broader industry scrutiny over DRAM pricing and memory bandwidth scarcity across both automotive edge compute and consumer GPUs. Track semiconductor R&D budgets and hardware margin pressure across major chip designers on GadgetQuant's SEC Companies Scoreboard."
+      "The disclosure carries immediate stakes for millions of Tesla owners driving HW3 vehicles purchased with Full Self-Driving software packages. Musk did not say whether the bug can be worked around in software, and Tesla has not committed to replacing HW3 computers; asked whether HW3 FSD buyers could transfer FSD to a new car at a reduced price, Musk answered yes without giving terms.",
+      "Musk's admission also lands amid broader industry scrutiny over DRAM pricing and memory bandwidth scarcity across both automotive edge compute and consumer GPUs. Track semiconductor R&D budgets and hardware margin pressure across major chip designers on GadgetQuant's SEC Companies Scoreboard.",
+      "Correction (Dec 13, 2026): sources now point to the report of Musk's December 3 remarks; lines about firmware limits and retrofits, which Musk did not say, were removed."
     ],
     "sources": [
       {
-        "label": "Tesla Investor Relations",
-        "url": "https://ir.tesla.com/"
-      },
-      {
-        "label": "SEC EDGAR Tesla Inc. Filings",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605"
+        "label": "Electrek: Musk admits Tesla HW3 chip defect (Dec 4, 2026, reporting the Dec 3 shareholder meeting)",
+        "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
       }
     ]
   },
@@ -253,13 +781,14 @@
     "keyTakeaways": [
       "CISA added Meta Platforms WhatsApp vulnerability CVE-2026-23871 to its Known Exploited Vulnerabilities catalog on December 9, 2026 with a December 23 federal patch deadline.",
       "The improper input validation flaw (CWE-20, CVSS 3.5) affects WhatsApp for Android and WhatsApp Business for Android versions prior to 2.26.17.4.",
-      "Attackers abuse crafted Click to WhatsApp ad-reply messages referencing external media URLs to force target Android phones to reveal their IP addresses."
+      "Crafted Click to WhatsApp ad-reply messages can make target Android phones reveal their IP addresses; WhatsApp says the issue may have been abused alongside specific spam messages."
     ],
     "body": [
       "The US Cybersecurity and Infrastructure Security Agency (CISA) has escalated an actively exploited Meta WhatsApp for Android vulnerability, CVE-2026-23871, into its Known Exploited Vulnerabilities (KEV) catalog. Added on December 9, 2026, the advisory sets a mandatory December 23, 2026 remediation deadline for federal civilian agencies and serves as an urgent update signal for Android users worldwide.",
       "Tracked as an improper input validation weakness (CWE-20), CVE-2026-23871 affects both consumer WhatsApp for Android and WhatsApp Business for Android builds prior to version 2.26.17.4. Despite carrying a modest CVSS 3.5 base severity score because it does not enable remote code execution or direct account takeover, CISA cataloged the bug after confirming real-world weaponization.",
-      "According to CISA and NVD technical disclosures, the flaw occurs when an attacker sends media hosted on an attacker-controlled URL inside a crafted Click to WhatsApp ad-reply message. Once rendered in a target chat thread, the unpatched Android client automatically fetches the external resource, leaking the victim device's IP address and network metadata directly to the attacker's server.",
-      "Threat analysts report that the IP-exposure vector has been paired with targeted spam and social-engineering campaigns to make fraudulent outreach appear legitimate while profiling victim networks. Android users and enterprise mobile device administrators should verify immediately via Google Play that WhatsApp and WhatsApp Business are updated to version 2.26.17.4 or newer, and monitor GadgetQuant's live CISA KEV Security Tracker for active mobile deadlines."
+      "According to CISA and NVD technical disclosures, the flaw occurs when an attacker sends media hosted on an attacker-controlled URL inside a crafted Click to WhatsApp ad-reply message. Once rendered in a target chat thread, the unpatched Android client can reveal the victim device's IP address to the attacker.",
+      "WhatsApp says the issue may have been abused in conjunction with specific spam messages. Android users and enterprise mobile device administrators should verify immediately via Google Play that WhatsApp and WhatsApp Business are updated to version 2.26.17.4 or newer, and monitor GadgetQuant's live CISA KEV Security Tracker for active mobile deadlines.",
+      "Correction (Dec 13, 2026): an earlier version said the flaw leaked network metadata and cited unnamed threat analysts; WhatsApp's advisory only confirms IP address exposure and possible abuse alongside spam messages."
     ],
     "sources": [
       {
@@ -269,6 +798,10 @@
       {
         "label": "NIST NVD CVE-2026-23871 Detail",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+      },
+      {
+        "label": "WhatsApp Security Advisories 2026",
+        "url": "https://www.whatsapp.com/security/advisories/2026"
       }
     ],
     "exhibits": [
@@ -342,24 +875,25 @@
   },
   {
     "slug": "sony-launches-128gb-playstation-portal-player-with-firmware-8-0",
-    "title": "Sony Launches 128GB PlayStation Portal Player With Firmware 8.0",
+    "title": "Sony Launches PlayStation Portal Player With Built-In Storage, Firmware 8.0",
     "category": "Devices & Gaming",
     "publishedAt": "2026-12-12T11:15:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Hardware Desk",
     "image": "/images/playstation-portal-midnight.jpg",
     "imageAlt": "Midnight black handheld game streaming console with ergonomic split grips on a minimalist desk",
-    "excerpt": "Sony drops Remote from its regional Portal branding on December 10, adding 128GB storage in Midnight Black alongside global Firmware 8.0.0 cloud upgrades.",
+    "excerpt": "Sony drops Remote from its regional Portal branding on December 10, adding built-in storage in Midnight Black alongside global Firmware 8.0.0 updates.",
     "keyTakeaways": [
-      "Sony released a refreshed Midnight Black PlayStation Portal Player with 128GB internal storage in Japan (39,980 JPY) and South Korea (378,000 KRW) on December 10, 2026.",
+      "Sony released a refreshed Midnight Black PlayStation Portal Player with added internal storage (reported as 128GB) in Japan (39,980 JPY) and South Korea (378,000 KRW) on December 10, 2026.",
       "Dropping Remote from the regional name reflects standalone PlayStation Plus Premium PS5 cloud streaming, though the Qualcomm chip still does not run native offline PS5 games.",
-      "Global System Software Update 8.0.0 unlocks cloud streaming for child accounts via PlayStation Family controls, adds a streamlined Quick Menu, and refines virtual touchpad input."
+      "Global System Software Update 8.0.0 unlocks cloud streaming for child accounts via PlayStation Family controls, redesigns the quick menu, and makes touch-and-hold the default for the on-screen touch pad button."
     ],
     "body": [
       "Sony has quietly refreshed its handheld streaming ecosystem with a new 128GB hardware revision in Asia and a global firmware upgrade that deepens standalone cloud play. Released on December 10, 2026 in Japan for 39,980 yen (tax included) and South Korea for 378,000 won, the Midnight Black revision drops the word Remote from its regional branding, shifting to PlayStation Portal Player.",
-      "The headline hardware addition is 128GB of onboard flash storage, which Sony describes as preparation for future functionality. Despite the expanded local capacity, the refreshed handheld retains a streaming-class Qualcomm system-on-chip rather than native console silicon, meaning users still cannot download and execute full PS5 titles offline. The regional models also enforce local language and regional PlayStation Network account requirements.",
+      "The headline hardware addition is built-in storage, which Sony says will be used for future features; a Famitsu hands-on reported 128GB, a figure Sony has not confirmed. Despite the expanded local capacity, the refreshed handheld retains a streaming-class Qualcomm system-on-chip rather than native console silicon, meaning users still cannot download and execute full PS5 titles offline. The regional models also enforce local language and regional PlayStation Network account requirements.",
       "Globally, the standard PlayStation Portal remains priced at $249.99 MSRP with its 8-inch 1080p 60Hz LCD touchscreen, full DualSense adaptive triggers and haptic feedback, and PlayStation Link wireless audio support. Owners can stream games either over local Wi-Fi from an existing PS5 console or directly from Sony's servers with a PlayStation Plus Premium subscription.",
-      "Alongside the hardware revision, Sony rolled out System Software Update 8.0.0 worldwide in early December. The firmware unlocks PlayStation Plus Premium cloud streaming for child accounts managed through PlayStation Family parental controls, introduces a faster redesigned Quick Menu for device status checks, and improves press-and-hold responsiveness on the virtual dual touchpad."
+      "Alongside the hardware revision, Sony rolled out System Software Update 8.0.0 worldwide in early December. The firmware unlocks PlayStation Plus Premium cloud streaming for child accounts managed through PlayStation Family parental controls, redesigns the quick menu to make settings and features easier to find, and switches the on-screen touch pad button to touch-and-hold by default, with double-tap still available in settings.",
+      "Correction (Dec 13, 2026): an earlier version said Sony confirmed 128GB of storage; Sony has said only that storage was added, and 128GB comes from a Famitsu hands-on. Firmware 8.0.0 changes are now described as Sony lists them."
     ],
     "sources": [
       {
@@ -381,7 +915,7 @@
     "author": "GadgetQuant Consumer Desk",
     "image": "/images/macos-ios-27-3-privacy.jpg",
     "imageAlt": "Silver aluminum laptop and titanium smartphone side by side displaying dark-mode privacy interfaces",
-    "excerpt": "Seeded ahead of a mid-December launch, macOS 27.3 Build 26C60 splits AI agent override permissions, adds menu bar alerts, and introduces daily Siri AI usage meters.",
+    "excerpt": "Apple's macOS 27.3 RC (Build 26C60) splits AI agent override permissions, adds a menu bar indicator, and ships the daily Siri AI usage limits first added in November betas.",
     "keyTakeaways": [
       "Apple seeded Release Candidates for macOS 27.3 (Build 26C60), iOS 27.3, iPadOS 27.3, watchOS 27.3, and tvOS 27.3 ahead of a projected mid-December public rollout.",
       "macOS 27.3 splits legacy Device Control into System & App Protection Override and Accessibility, adds per-folder and per-app scoping, and shows a menu bar indicator during app control.",
@@ -390,8 +924,9 @@
     "body": [
       "Apple is finalizing its winter operating system cycle after seeding Release Candidate builds of macOS 27.3 (Build 26C60), iOS 27.3, iPadOS 27.3, watchOS 27.3, and tvOS 27.3 to developers and public testers ahead of an expected mid-December launch. The release pairs tighter security guardrails for local AI agents on Mac with new daily usage caps on cloud-processed Siri AI requests.",
       "On macOS 27.3, Apple is overhauling how automated software and autonomous AI agents request elevated desktop privileges. The legacy Device Control and Data Access pane is now split into two distinct controls: System & App Protection Override and Accessibility. Users can restrict Full Disk Access to specific folders, limit override permissions to individual apps, or enforce an Ask Every Time prompt. Whenever an app actively controls another application via override permissions, macOS displays a persistent transparency indicator in the menu bar.",
-      "Across iOS 27.3 and macOS 27.3, Siri AI expands multi-step execution across native apps including Calendar, Journal, and Messages, while adding language support for Norwegian, Traditional Chinese, Turkish, and Vietnamese alongside Apple Intelligence availability in China. Safari also gains site-by-site Adaptive Dark Mode and vertical tab support on Mac and iPad.",
-      "Notably, the 27.3 Release Candidates introduce explicit daily usage meters for heavy server-processed Siri AI queries, complex Apple Foundation Model tasks, and image generation. Basic on-device commands such as timers and local text formatting remain unlimited, while users seeking higher daily cloud-inference ceilings are directed to expanded iCloud+ subscription tiers."
+      "Across iOS 27.3 and macOS 27.3, Siri AI expands multi-step execution across native apps including Calendar, Journal, and Messages, while adding Siri AI support for Norwegian, Traditional Chinese, Turkish, and Vietnamese, and bringing Apple Intelligence to Mac users in China for the first time. Safari also gains site-by-site Adaptive Dark Mode and vertical tab support on Mac and iPad.",
+      "Notably, the 27.3 release carries daily usage limits, first added during the November betas, for heavier server-processed Siri AI and Apple Intelligence requests. Basic on-device commands such as timers and local text formatting remain unlimited, while users seeking higher daily cloud-inference ceilings are directed to expanded iCloud+ subscription tiers.",
+      "Correction (Dec 13, 2026): the daily Siri AI limits arrived in the November 27.3 betas, not the RC, and the China expansion of Apple Intelligence is for Mac users."
     ],
     "sources": [
       {
@@ -399,8 +934,8 @@
         "url": "https://developer.apple.com/news/releases/"
       },
       {
-        "label": "Apple Security Releases",
-        "url": "https://support.apple.com/en-us/100100"
+        "label": "Apple Developer News",
+        "url": "https://developer.apple.com/news?id=oqng0zjk"
       }
     ]
   },
@@ -411,20 +946,21 @@
     "publishedAt": "2026-12-11T22:45:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Silicon Desk",
-    "image": "/images/silicon-wafer.jpg",
-    "imageAlt": "Precision semiconductor silicon wafer reflecting rainbow light in a cleanroom",
-    "excerpt": "Audited FY2026 SEC Form 10-K filings show Apple ($132.2B NI) and NVIDIA ($120.1B NI, 55.6% margin) powering a $1.055 trillion hardware cohort spending $102.9B on R&D.",
+    "image": "/images/apple-and-nvidia-cross-252-billion-combined-net-income-as-ha.jpg",
+    "imageAlt": "Close-up of a patterned silicon wafer with rows of chip dies reflecting rainbow light",
+    "excerpt": "The latest audited SEC Form 10-K filings show Apple ($132.2B NI) and NVIDIA ($120.1B NI, 55.6% margin) powering a $1.055 trillion hardware cohort spending $102.9B on R&D.",
     "keyTakeaways": [
       "Twelve public consumer hardware and silicon leaders logged $1,055.4 billion ($1.06T) in combined SEC Form 10-K revenue and $102.9 billion in annual R&D.",
       "Apple led total sales at $478.83 billion with $132.18 billion in net income (27.6% margin) and $45.77 billion in R&D (FY ended September 26, 2026).",
       "NVIDIA achieved a 55.6% net profit margin ($120.07B net income on $215.94B revenue), while Intel posted a -$0.27B net loss despite spending $13.77B on R&D."
     ],
     "body": [
-      "Audited SEC EDGAR Form 10-K filings across twelve flagship consumer electronics, PC, and semiconductor giants confirm an unprecedented profit split across the hardware stack. Combined annual revenue reached $1,055.4 billion ($1.06 trillion) alongside $102.9 billion in annual engineering R&D, yet over 89% of sector net income flowed to just two ecosystems: Apple and NVIDIA.",
+      "Audited SEC EDGAR Form 10-K filings across twelve consumer electronics, PC, retail, and semiconductor companies, including retailer Best Buy ($41.69B revenue, $1.07B net income), show a lopsided profit split across the hardware stack. Figures are each company's most recent 10-K fiscal year, which ended between December 2025 and October 2026. Combined annual revenue reached $1,055.4 billion ($1.06 trillion) alongside $102.9 billion in annual engineering R&D, yet over 89% of sector net income flowed to just two ecosystems: Apple and NVIDIA.",
       "Apple reported $478.83 billion in fiscal 2026 revenue (period ended September 26, 2026), generating $132.18 billion in net income (a 27.6% net margin) while scaling annual R&D to $45.77 billion. NVIDIA posted $215.94 billion in fiscal 2026 revenue and converted an extraordinary 55.6% directly to bottom-line profit ($120.07 billion in net income) on $18.50 billion in R&D.",
-      "Further down the silicon and PC value chain, margin structures diverge sharply. Mobile chip leader Qualcomm delivered $13.63 billion in net income on $43.12 billion in revenue (31.6% margin), and AMD earned $4.33 billion on $34.64 billion (12.5% margin). By contrast, OEM PC builders Dell ($113.54B rev, $5.94B NI, 5.2% margin) and HP Inc. ($60.53B rev, $2.42B NI, 4.0% margin) operate on single-digit assembly margins, while Intel recorded a -$0.27 billion net loss on $52.85 billion in revenue as foundry R&D consumed $13.77 billion.",
+      "Further down the silicon and PC value chain, margin structures diverge sharply. Mobile chip leader Qualcomm delivered $13.63 billion in net income on $43.12 billion in revenue (31.6% margin), and AMD earned $4.33 billion on $34.64 billion (12.5% margin). By contrast, OEM PC builders Dell ($113.54B rev, $5.94B NI, 5.2% margin) and HP Inc. ($60.53B rev, $2.42B NI, 4.0% margin) operate on single-digit assembly margins, while Intel recorded a -$0.27 billion net loss on $52.85 billion in revenue and spent $13.77 billion on R&D.",
       "Among niche consumer device brands, Garmin stood out with a 22.9% net margin ($1.66B NI on $7.25B revenue), ahead of Logitech ($0.71B NI, 14.7% margin), Sonos ($0.09B NI on $1.55B), and GoPro (-$0.09B loss on $0.65B).",
-      "Explore all 12 audited 10-K filings and R&D-to-revenue ratios on GadgetQuant's SEC Tech Giants Scoreboard."
+      "Explore all 12 audited 10-K filings and R&D-to-revenue ratios on GadgetQuant's SEC Tech Giants Scoreboard.",
+      "Correction (Dec 13, 2026): the cohort mixes fiscal years ending December 2025 to October 2026 (not all FY2026), and Intel's $13.77 billion is total R&D, not foundry R&D."
     ],
     "sources": [
       {
@@ -474,7 +1010,11 @@
           "footnote": "Fiscal-year figures from each company's latest Form 10-K (SEC EDGAR XBRL CompanyFacts); fiscal years end on different dates."
         }
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: Rob Bulmahn, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
+    }
   },
   {
     "slug": "cisa-kev-catalog-reaches-1826-exploited-cves-with-fresh-windows-vite-and-fortinet-alerts",
@@ -657,30 +1197,35 @@
   },
   {
     "slug": "why-holding-a-1299-flagship-phone-for-four-years-cuts-daily-cost-by-nearly-half",
-    "title": "Smartphone TCO Math: Why Holding a $1,299 Flagship 4 Years Cuts Daily Cost Nearly in Half",
+    "title": "Holding a $1,299 Flagship Phone 3.5 Years Costs About $0.90 a Day",
     "category": "Tech Economics",
     "publishedAt": "2026-12-11T15:10:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Consumer Desk",
-    "image": "/images/smartphone-lab.jpg",
-    "imageAlt": "Five modern smartphones laid side by side for hardware comparison",
-    "excerpt": "With Apple, Samsung, and Google promising 5 to 7 years of OS security patches, stretching device ownership from 2 to 4 years slashes net depreciation dramatically.",
+    "image": "/images/why-holding-a-1299-flagship-phone-for-four-years-cuts-daily-.jpg",
+    "imageAlt": "Back of a white Samsung Galaxy S24 Ultra flagship smartphone showing its camera array",
+    "excerpt": "With Apple, Samsung, and Google promising 5 to 7 years of OS security patches, holding a $1,299 flagship for 3.5 years instead of 2 cuts its daily cost by roughly a third.",
     "keyTakeaways": [
       "A $1,299 flagship with $200 in accessories/warranty and a $350 trade-in costs $0.90/day ($27.36/month) over 3.5 years.",
-      "Replacing the same flagship every 24 months pushes effective monthly ownership above $40 even with higher early trade-in quotes.",
-      "A $99 mid-life battery swap at year three typically restores full daily endurance at a fraction of a $1,000+ upgrade."
+      "Replacing the same flagship every 24 months with a $500 trade-in quote works out to about $41.63 per month ($999 over 24 months).",
+      "A mid-life battery swap, roughly $99 for many models, typically costs a fraction of a $1,000+ upgrade."
     ],
     "body": [
       "Flagship smartphone prices have climbed steadily past $1,199 to $1,499 with storage tiers, yet hardware longevity has never been stronger. Because leading chipmakers now deliver multi-year CPU overhead and 5 to 7 years of active OS security updates, the biggest lever in personal tech budgeting is upgrade cadence rather than hunting for a $50 launch coupon.",
-      "Running the exact net Total Cost of Ownership (TCO) illustrates the gap. A $1,299 flagship paired with $200 in warranty or accessories and sold for $350 after 3.5 years carries a net ownership cost of $1,149, equal to $27.36 per month or $0.90 per day. Extending that horizon to 5 years with a single $99 battery replacement drops effective cost under $0.68 per day.",
-      "Model your exact retail price, trade-in resale quote, and upgrade timeline in GadgetQuant's interactive Device TCO Calculator."
+      "Running the exact net Total Cost of Ownership (TCO) illustrates the gap. A $1,299 flagship paired with $200 in warranty or accessories and sold for $350 after 3.5 years carries a net ownership cost of $1,149, equal to $27.36 per month or $0.90 per day. Extending that horizon to 5 years with a single $99 battery replacement costs about $0.88 per day even with zero resale value ($1,598 over 1,826 days), and less for every dollar the phone still fetches at trade-in.",
+      "Model your exact retail price, trade-in resale quote, and upgrade timeline in GadgetQuant's interactive Device TCO Calculator.",
+      "Correction (Dec 13, 2026): an earlier headline said holding a phone four years cuts daily cost nearly in half; the story's own math shows about a one-third cut over 3.5 years, and the 5-year figure was recomputed."
     ],
     "sources": [
       {
         "label": "GadgetQuant Device TCO Model",
         "url": "https://gadgetquant.com/calculators/device-tco/"
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_Ultra_with_dark_Background.jpg"
+    }
   },
   {
     "slug": "4k-prores-and-retina-ppi-the-real-numbers-behind-laptop-display-and-ssd-specs",
@@ -689,25 +1234,30 @@
     "publishedAt": "2026-12-11T12:40:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Lab Desk",
-    "image": "/images/laptop-desk.jpg",
-    "imageAlt": "Aluminum pro laptop open on a clean testing workbench",
-    "excerpt": "Why a 1 TB SSD delivers only 931 GiB in your OS, why 4K60 ProRes burns 630 GB per hour, and how viewing distance dictates whether 5K beats 4K.",
+    "image": "/images/4k-prores-and-retina-ppi-the-real-numbers-behind-laptop-disp.jpg",
+    "imageAlt": "Space gray Apple MacBook Pro laptop opened at an angle on a white background",
+    "excerpt": "Why a 1 TB SSD delivers only 931 GiB in your OS, why 4K60 ProRes 422 HQ burns about 795 GB per hour, and how viewing distance dictates whether 5K beats 4K.",
     "keyTakeaways": [
       "A 27-inch 4K monitor registers 163.2 PPI (Retina threshold at 21.1 inches), while a 27-inch 5K panel hits 217.6 PPI (Retina at 15.8 inches).",
       "Advertised 1 TB (1,000 GB decimal) SSDs format to 931.3 GiB in binary OS reporting before system reserves.",
-      "Recording 4K60 Apple ProRes 422 HQ (~1,400 Mbps) consumes 175 MB/s (630 GB/hr), filling a 1 TB drive in roughly 90 minutes."
+      "Recording 4K60 Apple ProRes 422 HQ (about 1,768 Mbps) consumes about 221 MB/s (795 GB/hr), filling a 1 TB drive in roughly 75 minutes."
     ],
     "body": [
       "Spec sheets on modern laptops, monitors, and creator smartphones are packed with marketing terms that obscure straightforward physics. Two of the most misunderstood purchase upgrades are display resolution density (PPI) and internal SSD storage tiers.",
-      "On desktop displays, 20/20 human visual acuity resolves roughly 1 arcminute of angular detail (~57.3 pixels per degree). A 27-inch 4K monitor (3840x2160) achieves 163.2 PPI, reaching Retina smoothness at 21.1 inches (53.5 cm). Upgrading to a 27-inch 5K display (5120x2880) jumps density to 217.6 PPI, enabling crisp 2x integer macOS scaling without non-integer fractional blur.",
-      "Meanwhile, video creators buying 256 GB or 512 GB devices quickly hit bitrate walls. Because storage vendors market decimal gigabytes (10^9 bytes) while operating systems compute binary gibibytes (2^30 bytes), every 1 TB SSD yields 931.3 GiB raw. At 4K30 H.265 (100 Mbps), 1 TB holds roughly 21 hours of footage; switch to 4K60 ProRes 422 HQ (1,400 Mbps) and the same drive fills in about 90 minutes.",
-      "Test any screen size or codec bitrate directly in our Display PPI Calculator and Storage Bitrate Calculator."
+      "On desktop displays, 20/20 human visual acuity resolves roughly 1 arcminute of angular detail (about 60 pixels per degree). A 27-inch 4K monitor (3840x2160) achieves 163.2 PPI, reaching Retina smoothness at 21.1 inches (53.5 cm). Upgrading to a 27-inch 5K display (5120x2880) jumps density to 217.6 PPI, enabling crisp 2x integer macOS scaling without non-integer fractional blur.",
+      "Meanwhile, video creators buying 256 GB or 512 GB devices quickly hit bitrate walls. Because storage vendors market decimal gigabytes (10^9 bytes) while operating systems compute binary gibibytes (2^30 bytes), every 1 TB SSD yields 931.3 GiB raw. At 4K30 H.265 (100 Mbps), 1 TB holds roughly 22 hours of footage; switch to 4K60 ProRes 422 HQ (about 1,768 Mbps) and the same drive fills in about 75 minutes.",
+      "Test any screen size or codec bitrate directly in our Display PPI Calculator and Storage Bitrate Calculator.",
+      "Correction (Dec 13, 2026): 4K60 ProRes 422 HQ is about 1,768 Mbps and 795 GB per hour per Apple's white paper (not 1,400 Mbps and 630 GB), filling 1 TB in about 75 minutes; 1 arcminute is 60 pixels per degree; 100 Mbps fills 1 TB in about 22 hours."
     ],
     "sources": [
       {
-        "label": "Apple ProRes Data Rate White Paper Reference",
-        "url": "https://support.apple.com/"
+        "label": "Apple ProRes White Paper (target data rates)",
+        "url": "https://www.apple.com/final-cut-pro/docs/Apple_ProRes_White_Paper.pdf"
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_Retina_001.jpg"
+    }
   }
 ]

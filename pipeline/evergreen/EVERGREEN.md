@@ -55,8 +55,5 @@ chat deploys. The newsroom (`desks/SLOT.md`) is separate: evergreen pushes never
 - **Every push:** facts sweep, duplicate check, merges.
 
 ## Known issues (oldest first; delete when fixed)
-- Several cover images from the launch (`/images/laptop-desk.jpg`, `gpu-hardware.jpg`, `smartphone-lab.jpg`,
-  `silicon-wafer.jpg`) look like Wikimedia Commons photos stored without author/license credit; still used by
-  guides and older stories. Replace (or credit via `imageCredit`) with `desks/news_figures.py --cover-commons`.
 - Company profile prose is formulaic ("Accounts for X% of combined..."); deep files should replace that framing,
   not repeat it.

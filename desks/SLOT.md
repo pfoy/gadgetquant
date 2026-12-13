@@ -24,12 +24,12 @@ Schedule (every 3h at **:27 CET**, offset from sister newsrooms):
 **Coverage, not a quota.** Publish 3 to 5 strong stories on an active slot (more on a major FULL anchor, fewer on a quiet overnight slot). Never pad thin stories to hit a number. Never touch evergreen guides, calculators, or layout files during a newsroom run.
 
 ## 0. Start of Slot
-1. `git pull --rebase --autostash origin main`
+1. `git status --short`: another session may be working here; only ever stage your own files. (Never push, so no pull is needed.)
 2. Refresh live government and SEC feeds: `python3 scripts/fetch_data.py`
 3. Check `desks/carryover.txt` for any scheduled events now live.
 
 ## 1. Scan (Two Layers + Hits)
-Run all three commands into `S=/tmp/gq-desk/$(date +%Y%m%d-%H)`:
+Run the scans into a run folder (any temp dir):
 ```bash
 S=/tmp/gq-desk/$(date +%Y%m%d-%H)
 mkdir -p "$S"
@@ -41,7 +41,8 @@ python3 desks/hitscan.py "$S" --hours 8 > "$S/hits.txt"
 
 ## 2. Triage & Deduplicate
 - Review `[no]` / `new` and `[maybe]` rows in `$S/desk_digest.md` and `$S/hits.txt`.
-- Deduplicate against `src/data/news.json` (never duplicate an existing slug or story angle).
+- Deduplicate against `src/data/news.json` (never duplicate an existing slug or story angle). Also check what other publishers shipped: `git log --since="12 hours ago" --format="%h %an %s" -- src/data/news.json` and `git status --short` (another session may be mid-batch). Anything there is covered; a real new development is an update, not a new story.
+- Writers: launch general-purpose agents in parallel (1-2 leads each) told to follow `desks/WRITER_BRIEF.md`, each writing a JSON file you merge into `news.json`. Review their `verification` notes, drop anything unverified, then strip the `verification`/`coverCommons` keys.
 - Trace every candidate back to a **primary source** (CISA, CPSC, NVD, SEC EDGAR, official vendor newsroom/support doc, Jon Peddie Research). Never cite `news.google.com` redirects.
 - Hard skips: affiliate deals/discounts, stock tips/price targets, startup VC funding rounds, opinion/reviews.
 
@@ -78,7 +79,10 @@ This automatically runs:
 5. Live HTTP `200` checks on all new article URLs + `/news/` + `/news-sitemap.xml`
 6. IndexNow ping (`gq61e48b2d9a7c3f05e12b8a4d6c9f7e`)
 
-## 5. Commit, Push & Log
+## 5. Commit & Log (never push)
 1. Stage ONLY newsroom files touched in this slot (`src/data/news.json`, updated data JSONs, new `public/images/*.jpg` and `public/images/news/fig/*.jpg`, and `desks/log.md` — never commit unrelated untracked files from other workflows).
-2. Commit, `git pull --rebase --autostash origin main`, and `git push origin main`.
-3. Append one summary line to `desks/log.md`.
+2. Append one summary line to `desks/log.md` (slot, stories + visual each got, drops and why, deploy result).
+3. Commit with `GIT_AUTHOR_NAME="Peter Foy" GIT_AUTHOR_EMAIL="peterfoy@Peters-MacBook-Pro.local" GIT_COMMITTER_NAME="Peter Foy" GIT_COMMITTER_EMAIL="peterfoy@Peters-MacBook-Pro.local"`, message `newsroom: <slot> <YYYY-MM-DD HH:MM> (N new, M updated)` and the Co-Authored-By trailer. Do not push.
+
+## 6. Top up the schedule
+Run CronList. Make sure every slot in the next 24 hours has a one-shot cron (`recurring: false`) at its :27 CET time, prompt: `GadgetQuant newsroom slot <HH:27> <group>: read /Users/peterfoy/code/gadgetquant/desks/SLOT.md and follow it exactly.` Create any that are missing. Never ask questions in pop-up dialogs during a slot; put questions in the final report.

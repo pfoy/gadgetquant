@@ -5,8 +5,8 @@
     "category": "Display Lab",
     "updatedAt": "2026-12-12",
     "readTime": "7 min read",
-    "image": "/images/laptop-desk.jpg",
-    "imageAlt": "High-resolution laptop screen displaying crisp text on a studio desk",
+    "image": "/images/guide-display-ppi-retina-viewing-distance-and-scaling-guide.jpg",
+    "imageAlt": "Open MacBook Pro laptop on a wooden desk next to a notebook and a phone",
     "excerpt": "The ISO 8596 angular optics behind Retina pixel density, why 27-inch 4K vs. 5K behaves differently on macOS and Windows, and how OLED subpixel geometry affects text clarity.",
     "keyFacts": [
       {
@@ -159,7 +159,11 @@
         "label": "LTPO 120Hz Explained",
         "href": "/glossary/ltpo-120hz/"
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: Bram Naus bramnaus, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_2016_(Unsplash).jpg"
+    }
   },
   {
     "slug": "usb-c-power-delivery-mah-to-wh-and-faa-airline-limits",
@@ -313,8 +317,8 @@
     "category": "PC Hardware",
     "updatedAt": "2026-12-12",
     "readTime": "7 min read",
-    "image": "/images/gpu-hardware.jpg",
-    "imageAlt": "High-wattage graphics card hardware installed for workstation power testing",
+    "image": "/images/guide-pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency.jpg",
+    "imageAlt": "Rear of a fully modular ATX PC power supply with sleeved cables plugged in",
     "excerpt": "Why a 450 W to 575 W GPU can trigger 200% microsecond excursions, how Intel ATX 3.1 and 12V-2x6 prevent connector failures, and how to calculate real annual electricity costs at US EIA tariffs.",
     "keyFacts": [
       {
@@ -444,7 +448,11 @@
         "label": "NVIDIA (NVDA) 10-K Profile",
         "href": "/companies/nvda/"
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: Project Kei, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Full_modular_ATX_power_supply_unit.jpg"
+    }
   },
   {
     "slug": "cisa-kev-vs-cvss-how-to-prioritize-device-security-patches",
@@ -569,8 +577,8 @@
     "category": "Storage & Media",
     "updatedAt": "2026-12-12",
     "readTime": "6 min read",
-    "image": "/images/smartphone-lab.jpg",
-    "imageAlt": "Modern mobile devices used for 4K video capture and storage testing",
+    "image": "/images/guide-decimal-gb-vs-binary-gib-and-4k-video-bitrate-math.jpg",
+    "imageAlt": "Western Digital SN850X 8TB NVMe M.2 solid state drive, front side",
     "excerpt": "Why a brand-new 1 TB SSD shows 931 GiB in Windows under NIST/IEC 80000-13 rules, how to convert Mbps video bitrates into GB/hour, and why 4K60 ProRes 422 HQ requires 1,768 Mbps.",
     "keyFacts": [
       {
@@ -695,7 +703,11 @@
         "label": "USB4 vs. Thunderbolt 5",
         "href": "/glossary/usb4-vs-thunderbolt-5/"
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Western_Digital_SN850X_NVME_solid_state_drive_8TB_front_side.jpg"
+    }
   },
   {
     "slug": "how-to-read-semiconductor-and-hardware-sec-10k-filings",
@@ -703,8 +715,8 @@
     "category": "Silicon & Hardware",
     "updatedAt": "2026-12-12",
     "readTime": "7 min read",
-    "image": "/images/silicon-wafer.jpg",
-    "imageAlt": "Semiconductor wafer illustrating silicon manufacturing economics",
+    "image": "/images/guide-how-to-read-semiconductor-and-hardware-sec-10k-filings.jpg",
+    "imageAlt": "Silicon wafer covered in rows of chip dies under colored light",
     "excerpt": "Why fabless chip designers earn 30% to 55% net margins while PC OEMs earn 4% to 5%, how R&D intensity separates foundry IDMs from integrators, and how to read audited SEC EDGAR 10-K cash conversion.",
     "keyFacts": [
       {
@@ -852,6 +864,10 @@
         "label": "AMD (AMD) 10-K Profile",
         "href": "/companies/amd/"
       }
-    ]
+    ],
+    "imageCredit": {
+      "text": "Photo: Enrique Jiménez, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
+    }
   }
 ]
