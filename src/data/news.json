@@ -1,5 +1,85 @@
 [
   {
+    "slug": "hp-caps-fortis-g1m-chromebook-batteries-at-50-percent-after-overheating",
+    "title": "HP Caps Fortis G1m Chromebook Batteries at 50% After Two Overheating Cases",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-13T20:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/hp-caps-fortis-g1m-chromebook-batteries-at-50-percent-after-.jpg",
+    "imageAlt": "An HP 11 G2 education Chromebook, an earlier HP school model, not the affected Fortis G1m",
+    "excerpt": "HP says Fortis G1m and Fortis Flip G1m Chromebooks should not be used until a firmware update caps the battery at 50%, after a stray screw damaged batteries in two units.",
+    "keyTakeaways": [
+      "HP's December 2 statement covers every HP Fortis G1m and Fortis Flip G1m Chromebook in the US, because its manufacturing partner could not identify which units are affected.",
+      "Two overheating incidents in October 2026: minor property damage in Minnesota and a minor injury to a child at a Japanese elementary school. HP blames a stray screw left inside during manufacturing.",
+      "An interim firmware update, rolling out in the US from December 3, caps battery charge at 50%. HP says not to use the devices until they have it. A physical screening program to restore 100% is still being set up."
+    ],
+    "body": [
+      "HP published a statement on December 2, 2026 telling owners of the HP Fortis G1m Chromebook and HP Fortis Flip G1m Chromebook not to use the devices until each one has received an interim firmware update. The update temporarily limits the maximum battery capacity to 50%. HP said US deployment was targeted to begin Thursday, December 3, and could take several days to reach all systems. The models are 11.6-inch education Chromebooks sold mainly to schools, so most of the affected machines sit in district device carts and student backpacks.",
+      "The trigger was two overheating incidents HP learned of in late October 2026: one in Minnesota that caused minor property damage, and one at an elementary school in Japan that caused a minor injury to a child. HP says its investigation found that \"an unintended screw was introduced into each of the devices during manufacturing.\" The screw lodged between the battery and the chassis and damaged the battery over time. HP calls it a workmanship issue at a manufacturing partner and says it \"was not the result of a product design defect.\" Because the partner could not identify a specific affected population, HP is applying the action to all G1m and Flip G1m units, and it gives no unit count for the US.",
+      "This is not a CPSC recall, at least not yet. HP describes the action as a precautionary program and says it has notified the US Consumer Product Safety Commission and will work with it. As of December 13 there is no CPSC recall notice for the Fortis G1m, and HP's own US recalls page still lists only its 2017 and 2019 notebook battery programs. The Fortis notice is also not in our /recalls/ tracker for that reason. HP says a broader physical screening program for US units is being developed: once a device is screened and cleared, its battery charging capacity returns to 100%. HP has not announced timing or how screening will work.",
+      "What to do if you or your school has one: turn the Chromebook on only to connect it to Wi-Fi and install the update, then leave it unused until the update is in place. Until then, HP says not to stack the devices or put heavy objects on them, and not to open, repair or modify them. After the update, HP suggests running on AC power where possible, lowering screen brightness, turning on Battery Saver, shortening the screen timeout, turning off the keyboard backlight and charging overnight. Owners can reach HP Support at +1-800-544-9976. HP Japan's notice says a Japanese device that shows ChromeOS version 158.0.8127.104 under Settings > About ChromeOS has the update. HP's US statement does not give a version number, so US schools should confirm with HP or in the Google Admin console that automatic updates are allowed and applied.",
+      "Schools are where the program is landing. The Daily Hampshire Gazette reported on December 12 that Easthampton Public Schools in Massachusetts collected about 230 Fortis G1m Chromebooks from 9th and 11th graders. The district learned of HP's notice on December 7 from a school committee member, not from HP, and is holding the laptops until it can confirm the update is installed. Superintendent Michelle Balch told the paper \"We don't know which ones are actually impacted.\" In Japan, HP's notice says about 74,000 devices in one municipality were temporarily taken out of use after the October 27 incident, and the same 50% cap began rolling out nationwide there on December 1, with a voluntary inspection program under discussion with authorities.",
+      "The Fortis G1m's battery is built in, so the fix has to come from HP's firmware and screening program rather than a battery swap in the school IT room. A 50% cap roughly halves runtime on a device designed to last a school day, which is why HP's own guidance focuses on keeping the machines plugged in. For a refresher on why damaged lithium-ion cells overheat, see our /guides/."
+    ],
+    "sources": [
+      {
+        "label": "HP: Official Statement Regarding HP Fortis G1m Chromebooks (including Flip model) & Precautionary Actions",
+        "url": "https://www.hp.com/us-en/newsroom/blogs/2026/hp-statement-hp-fortis-g1m-chromebook-precautionary-actions.html"
+      },
+      {
+        "label": "HP Japan: HP Fortis Flip G1m Chromebook overheating notice (Japanese)",
+        "url": "https://jp.ext.hp.com/info/whatsnew/hpi/fy2027/preventive_measures/"
+      },
+      {
+        "label": "Daily Hampshire Gazette: Easthampton schools pull 230 HP Chromebooks",
+        "url": "https://gazettenet.com/2026/12/12/easthampton-schools-pull-230-hp-chromebooks-over-battery-fire-risk/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "HP Fortis G1m battery action, key dates (HP statements; Gazette for Easthampton)",
+          "headers": [
+            "Date (2026)",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "Oct 27",
+              "Overheating at a Japanese elementary school, child slightly hurt"
+            ],
+            [
+              "Late Oct",
+              "HP learns of incidents in Minnesota and Japan"
+            ],
+            [
+              "Dec 1",
+              "50% cap firmware starts rolling out in Japan"
+            ],
+            [
+              "Dec 2",
+              "HP US statement: stop using until updated"
+            ],
+            [
+              "Dec 3",
+              "US firmware rollout targeted to begin"
+            ],
+            [
+              "Dec 7-8",
+              "Easthampton, MA learns of notice and briefs school board"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Edoderoo, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:HP_11_G2_Chromebook_G6V82ES.jpg"
+    }
+  },
+  {
     "slug": "samsung-december-2026-security-update-49-google-patches-galaxy-s26-s25",
     "title": "Samsung December 2026 Patch Fixes 49 Google CVEs, Hits Galaxy S26 First",
     "category": "Device Security",
