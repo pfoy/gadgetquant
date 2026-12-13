@@ -1,5 +1,257 @@
 [
   {
+    "slug": "leaked-hdcp-2x-keys-in-303-monitors-let-a-researcher-decrypt-hdmi-video",
+    "title": "Leaked HDCP 2.x Keys in 303 Monitors Let a Researcher Decrypt HDMI Video",
+    "category": "Device Security",
+    "publishedAt": "2026-12-13T23:45:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/leaked-hdcp-2x-keys-in-303-monitors-let-a-researcher-decrypt.jpg",
+    "imageAlt": "Close-up of an HDMI cable connector",
+    "excerpt": "Xusheng Li found 12 HDCP 2.x receiver keys in public monitor firmware for 303 models, built his own receiver and decrypted protected HDMI video. The cipher itself was not broken.",
+    "keyTakeaways": [
+      "In a December 10, 2026 Binary Ninja post, researcher Xusheng Li says 814 public monitor firmware images held 12 HDCP 2.x receiver identities with their private keys, covering 303 models from 31 brands, led by Samsung (71) and LG (68).",
+      "He also recovered LC128, the 16-byte global constant HDCP 2.x uses with every session key, built a receiver on an FPGA board and decrypted a Widevine-protected stream played in Chrome. This is a key leak, not a break of the HDCP 2.x cryptography.",
+      "DCP's published HDCP 2.x revocation list contained no revoked receiver IDs when Li checked. Pixio and LG have confirmed the issue and planned fixes; DCP said it could not answer questions, and no public statement from DCP or Intel was found."
+    ],
+    "body": [
+      "Security researcher Xusheng Li published \"Breaking HDCP 2.x, Part 1: Keys in the Firmware\" on the Binary Ninja blog on December 10, 2026. HDCP is the copy protection that encrypts video on HDMI and DisplayPort links between a source (a PC, console, streaming box or Mac) and a display. Li scanned 814 publicly downloadable monitor firmware images and found 12 distinct HDCP 2.x receiver identities, each a certificate plus its matching private key, across 303 models from 31 brands. Some keys sat in plaintext next to their certificates. In a Sony INZONE M9 II update the key was inside an encrypted MStar secure-store record, which was decrypted with an AES constant found elsewhere in the same image. Li says an AI agent did the initial flagging while he was searching the firmware for something else.",
+      "What was extracted matters. These are per-device receiver keys, not a master key like the HDCP 1.x master key that was published in 2010. Li also recovered LC128, a 16-byte global constant that HDCP 2.x combines with the session key, by abusing a byte-by-byte oracle in a OnePlus 7 Pro trusted-execution app; he later found the same constant in 627 firmware files. With a leaked identity and LC128, he built an HDCP receiver on an AMD/Xilinx ZCU104 FPGA board, got all 12 keys to authenticate with a MacBook Pro, and decrypted a Widevine-protected Sintel stream played in Chrome. He writes that the setup \"could capture Netflix video at 4K (3840 × 2160) when I played it in Safari\" but withheld details. Li does not claim to have broken the cipher: \"HDCP 2.3 is the current HDMI revision, and its cryptographic design appears to have withstood the test of time.\"",
+      "The brand list is long: Samsung (71 models), LG (68), ASUS (27), Gigabyte/AORUS (18), KTC (15), HP and I-O DATA (13 each) and MSI (11), plus Sony INZONE, Dell, Alienware, Acer, Lenovo, ViewSonic, ZOWIE by BenQ, CORSAIR, Pixio and others. The 303 figure counts models whose firmware contains a key, not units proven to use it: Li confirmed live handshakes on only a few, such as the Pixio PX278 Wave and Samsung U32J590 presenting leaked identities. One identity is tied to an LG G5 TV, so the issue is not limited to PC monitors.",
+      "For owners, nothing about a TV, console, streaming box or monitor stops working, and the leak does not expose personal data. The impact falls on studios and streaming services: anyone with a leaked identity and LC128 can build a receiver that decrypts protected HDMI video, which is the job HDCP-stripping capture hardware has always tried to do. Li's receiver is a custom FPGA build, not an off-the-shelf capture card. The fix HDCP has for this is revocation: Digital Content Protection LLC (DCP) can push a signed System Renewability Message that tells sources to refuse specific receiver IDs. Li writes: \"When I checked DCP's published HDCP 2.x revocation message, it contained no revoked receiver IDs.\"",
+      "Revocation is messy here. Sources that rarely update would not get a new list quickly, and revoking these 12 IDs could also block protected playback on legitimate monitors that share them, so a Samsung or LG display could lose 4K streaming from a Mac or streaming app. Swapping keys in shipped units is hard too, because, as Li puts it, \"Simply shipping the replacement private key in another downloadable firmware image would let anyone extract it again.\" If you own one of the listed monitors, watch for firmware updates from the maker, and expect that a future revocation could affect protected playback until the display is updated.",
+      "Li's disclosure timeline starts on October 10, 2026, when he reported to DCP, which forwarded the report to legal and compliance and replied that it \"will not be able to answer any questions regarding this matter.\" Pixio verified the handshake and confirmed a planned fix on November 16. LG first called the keys unused default data, then said production keys are separate and confirmed the issue and a planned fix on November 25. Samsung and Lightware have not responded, per the post. DCP's news page shows no statement (its latest items date from December 2023), and we found no Intel statement. Li says Part 2 will cover ways to find keys that are not stored in firmware. For more security coverage, see /security/."
+    ],
+    "sources": [
+      {
+        "label": "Binary Ninja blog (Xusheng Li): Breaking HDCP 2.x, Part 1: Keys in the Firmware",
+        "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      },
+      {
+        "label": "Digital Content Protection LLC: News",
+        "url": "https://www.digital-cp.com/news"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Monitor models with leaked HDCP 2.x keys in firmware, by brand (top 8)",
+          "headers": [
+            "Brand",
+            "Models"
+          ],
+          "rows": [
+            [
+              "Samsung",
+              "71"
+            ],
+            [
+              "LG",
+              "68"
+            ],
+            [
+              "ASUS",
+              "27"
+            ],
+            [
+              "Gigabyte/AORUS",
+              "18"
+            ],
+            [
+              "KTC",
+              "15"
+            ],
+            [
+              "HP",
+              "13"
+            ],
+            [
+              "I-O DATA",
+              "13"
+            ],
+            [
+              "MSI",
+              "11"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Disclosure timeline, per the researcher's post",
+          "headers": [
+            "Date (2026)",
+            "Party",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Oct 10",
+              "DCP LLC",
+              "Reported; forwarded to legal Oct 12, no comment"
+            ],
+            [
+              "Oct 22 to Nov 25",
+              "LG",
+              "Confirmed, fix planned"
+            ],
+            [
+              "Oct 30 to Nov 16",
+              "Pixio",
+              "Confirmed, fix planned"
+            ],
+            [
+              "Nov 12",
+              "Samsung",
+              "Reported, no response"
+            ],
+            [
+              "Dec 10",
+              "Public",
+              "Part 1 published"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Pradeep717, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:HDMI_CableEnd.jpg"
+    }
+  },
+  {
+    "slug": "nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill",
+    "title": "AI Chip-Tracking Mandate for Nvidia, AMD Stalls in 197-224 House Vote",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-13T23:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defen.jpg",
+    "imageAlt": "West front of the United States Capitol in Washington, DC",
+    "excerpt": "The Chip Security Act, which would make exported AI data-center chips prove they were not diverted to China, rode in the defense bill. The House rejected its rule 197-224 on December 10.",
+    "keyTakeaways": [
+      "The Chip Security Act is Subtitle A of Title CIII in H.R. 11244, the FY2027 defense authorization bill introduced December 8, 2026. On December 10 the House rejected the rule to debate it, 197-224 (Roll Call 351), with 14 Republicans and 210 Democrats voting no.",
+      "If enacted, Commerce's Bureau of Industry and Security must issue proposed rules within 270 days and an interim final rule within one year requiring exported AI data-center chips (ECCN 3A090, 4A090 and related items) to carry a mechanism that verifies they were not diverted, such as ping-based location verification.",
+      "The text bars kill switches, geofencing and mandatory hardware changes, and it exempts chips used inside the US. Exporters would have to report when a mechanism fails to confirm a chip has not been diverted. The 119th Congress ends January 3, 2027."
+    ],
+    "body": [
+      "The bill that would make Nvidia, AMD and other AI chip designers prove their exported data-center processors have not been smuggled to China hit a wall on the House floor this week. The Chip Security Act was folded in full into H.R. 11244, the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, which House Armed Services Chairman Mike Rogers introduced on December 8, 2026. The Rules Committee reported H. Res. 1691 on December 9, a closed rule to bring the defense bill and a FISA Section 702 reauthorization (H.R. 11245) to the floor together. On December 10 the House narrowly ordered the previous question 212-210 (Roll Call 350), then rejected the rule itself 197-224 (Roll Call 351). Republicans split 196 yes to 14 no, all 210 voting Democrats opposed it, and 11 members did not vote. The defense bill itself never got a floor vote.",
+      "The chip-tracking language had been waiting since spring. Rep. Bill Huizenga (R-MI) introduced the Chip Security Act as H.R. 3447 on May 15, 2025, and the House Foreign Affairs Committee ordered it reported 42-0 on March 26, 2026, but it never reached the floor on its own. Sen. Tom Cotton's Senate companion, S. 1705, has sat in the Senate Banking Committee since May 8, 2025. Attaching it to the defense bill was the fastest route to enactment. The House did pass an earlier FY2027 defense bill, H.R. 8800, 216-212 on July 22, 2026; H.R. 11244 is the new year-end vehicle.",
+      "What the text in H.R. 11244 requires: within one year of enactment, the Under Secretary of Commerce for Industry and Security must require any covered chip product that is exported, re-exported or transferred abroad to be secured by a \"chip security mechanism\" that can verify it has not been illegally diverted to a destination of concern. Covered products are items classified under export control numbers 3A090, 4A090 and 5A002.z, the categories that cover advanced AI accelerators and the servers built around them, limited to products designed or marketed for data centers. Ordinary CPUs, network switch chips and non-data-center products are excluded. Accepted mechanisms include on-site audits, attestations from US-headquartered operators that keep continuous control of the hardware, and \"ping-based location verification through a trusted landmark server\" using software or firmware.",
+      "The deadlines all run from the date the bill is signed. Commerce must start an assessment on day one and report to Congress within 210 days, publish proposed regulations within 270 days, and issue an interim final rule within one year. That rule must include a requirement to report to Commerce when a mechanism fails to confirm a chip has not been diverted, including signs of tampering or attempts to \"disable, spoof, falsify, manipulate, mislead, or circumvent\" it. Commerce could also keep a record of each exported chip's location and end user and demand that information from anyone in the design, sale or export chain. Violations would be treated as violations of the Export Control Reform Act. Stronger mechanisms could follow after yearly assessments starting two years after enactment.",
+      "The text also limits what Washington can demand. It may not be read to require a kill switch or geofencing, a location mechanism that needs physical hardware changes, or anything that undermines a chip's cybersecurity. Foundries such as TSMC are covered only if they also design the chip, and nothing applies to chips that stay in the United States. Commerce may waive the rules if they put US chipmakers at an undue competitive disadvantage, with 30 days' notice to Congress. For PC buyers nothing changes: gaming GPUs and laptop chips are not marketed for data centers and fall outside the definition.",
+      "What happens next: House leaders need a new rule, or a different vehicle, to move the defense bill before the 119th Congress ends on January 3, 2027. Anything not enacted by then has to be reintroduced and start over. The fight lands as federal prosecutors pursue Nvidia server diversion cases; see /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/ and /news/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe/ for that case, and /companies/nvda/ and /companies/amd/ for the two companies' audited numbers."
+    ],
+    "sources": [
+      {
+        "label": "Clerk of the House, Roll Call 351 (H. Res. 1691), December 10, 2026",
+        "url": "https://clerk.house.gov/votes/2026351"
+      },
+      {
+        "label": "GovInfo, H.R. 11244 text as introduced (Chip Security Act at Title CIII, Subtitle A)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/xml/BILLS-119hr11244ih.xml"
+      },
+      {
+        "label": "GovInfo bill status, H. Res. 1691",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1691.xml"
+      },
+      {
+        "label": "GovInfo bill status, H.R. 3447 (Chip Security Act)",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml"
+      },
+      {
+        "label": "Rep. Bill Huizenga, committee passage release",
+        "url": "https://huizenga.house.gov/news/documentsingle.aspx?DocumentID=404259"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "House Roll Call 351 on H. Res. 1691, December 10, 2026 (Clerk of the House)",
+          "headers": [
+            "Party",
+            "Yes",
+            "No",
+            "Not voting"
+          ],
+          "rows": [
+            [
+              "Republican",
+              "196",
+              "14",
+              "8"
+            ],
+            [
+              "Democratic",
+              "0",
+              "210",
+              "3"
+            ],
+            [
+              "Independent",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "Total",
+              "197",
+              "224",
+              "11"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Chip Security Act deadlines in H.R. 11244, counted from enactment",
+          "headers": [
+            "Deadline",
+            "What Commerce must do"
+          ],
+          "rows": [
+            [
+              "Day of enactment",
+              "Start assessment of chip security mechanisms"
+            ],
+            [
+              "210 days",
+              "Report to Congress with planned mechanisms and roadmap"
+            ],
+            [
+              "270 days",
+              "Publish proposed regulations"
+            ],
+            [
+              "1 year",
+              "Interim final rule; exported data-center AI chips must carry a mechanism; failure reporting"
+            ],
+            [
+              "2 years, then yearly for 3 years",
+              "Assess and report on stronger mechanisms"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "The Chip Security Act enhances protections on AI chip exports by scaling up best security practices and encouraging innovative technologies",
+          "attribution": "Bill Huizenga",
+          "role": "US Representative (R-MI), sponsor of H.R. 3447"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg"
+    }
+  },
+  {
     "slug": "hp-caps-fortis-g1m-chromebook-batteries-at-50-percent-after-overheating",
     "title": "HP Caps Fortis G1m Chromebook Batteries at 50% After Two Overheating Cases",
     "category": "Battery Safety",
