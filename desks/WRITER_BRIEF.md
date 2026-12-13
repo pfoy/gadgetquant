@@ -58,3 +58,6 @@ So write "see our /companies/nvda/", not "see our /companies/nvda/ page". Only l
 ## Output
 Write a JSON array (one entry per item you were given, in order; a story object or {"drop": "..."}) to the output
 path you are given. Then reply with a 3-line summary per item: kept/dropped, headline, the primary source URL.
+
+## Headlines
+55 to 75 characters. One plain sentence that tells the reader what changed for their device, data or money, with the big name first and one concrete number, CVE or date. No colon formula ("Number: Generic Tag", "Source: claim", "X: What It Means"), no unexplained jargon (OOB, SMR, KEV). Good: "New Law Gives CPSC 180 Days to Set Mandatory E-Bike Battery Rules". Bad: "Trump Signs H.R. 973: CPSC Gets 180 Days to Mandate E-Bike Battery Rules".

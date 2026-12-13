@@ -176,6 +176,11 @@ def main() -> int:
         if strict_slugs and slug in strict_slugs:
             if not (45 <= len(title) <= 75):
                 fails.append(f"FAIL: {slug} headline length {len(title)} outside 45-75 chars: {title}")
+        # Reader-first headlines: no "Stat: Generic Tag" / "Source: claim" colon formula (all stories, not only new ones).
+        if re.search(r"\w[)%]?: \S", title):
+            fails.append(f"FAIL: {slug} headline uses the colon-tag formula; write one plain sentence: {title}")
+        if len(title) > 80:
+            fails.append(f"FAIL: {slug} headline is {len(title)} chars (max 75 for new, 80 for any): {title}")
 
         img = art.get("image", "")
         img_path = ROOT / "public" / img.lstrip("/")
