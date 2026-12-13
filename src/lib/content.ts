@@ -57,3 +57,16 @@ export function formatShortDate(iso: string): string {
     timeZone: 'UTC',
   });
 }
+
+/**
+ * Fixed newsroom desks. `category` in news.json must be exactly one of these names (enforced by
+ * desks/qa_news.py CATEGORIES and listed in desks/SLOT.md). Keys match desks/desks.json.
+ */
+export const DESKS = [
+  { key: 'hardware', category: 'Devices & Gaming' },
+  { key: 'silicon', category: 'Silicon & Chips' },
+  { key: 'security', category: 'Device Security' },
+  { key: 'safety', category: 'Battery Safety' },
+  { key: 'os', category: 'OS & Software' },
+  { key: 'earnings', category: 'Tech Economics' },
+] as const;

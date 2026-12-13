@@ -2,7 +2,7 @@
   {
     "slug": "openai-delays-jony-ive-hardware-device-debut-to-2027-amid-ai-push",
     "title": "OpenAI Delays Jony Ive Hardware Device Debut to 2027 Amid AI Push",
-    "category": "AI Hardware",
+    "category": "Devices & Gaming",
     "publishedAt": "2026-12-12T12:15:00Z",
     "readTime": "5 min read",
     "author": "GadgetQuant Hardware Desk",
@@ -22,14 +22,20 @@
       "For buyers weighing smart home speakers, wearables, and ambient AI gadgets this holiday season, the delay leaves incumbent ecosystems from Apple, Google, and Amazon unchallenged by OpenAI hardware through the start of 2027. Watch for formal FCC hardware filings and Dots SDK developer documentation in early 2027 as the clearest indicators of final power, microphone, and wireless specs."
     ],
     "sources": [
-      { "label": "OpenAI Official Newsroom", "url": "https://openai.com/news/" },
-      { "label": "FCC Equipment Authorization Database", "url": "https://www.fcc.gov/oet/ea/fccid" }
+      {
+        "label": "OpenAI Official Newsroom",
+        "url": "https://openai.com/news/"
+      },
+      {
+        "label": "FCC Equipment Authorization Database",
+        "url": "https://www.fcc.gov/oet/ea/fccid"
+      }
     ]
   },
   {
     "slug": "desktop-gpu-shipments-drop-9-9-percent-in-q3-2026-as-ai-memory-costs-surge",
     "title": "Desktop GPU Shipments Drop 9.9% in Q3 2026 as AI Memory Costs Surge",
-    "category": "Silicon & Hardware",
+    "category": "Silicon & Chips",
     "publishedAt": "2026-12-12T12:10:00Z",
     "readTime": "5 min read",
     "author": "GadgetQuant Silicon Desk",
@@ -49,8 +55,14 @@
       "PC builders planning a 2027 upgrade should factor both inflated GPU street prices and power-supply headroom into total system cost. Compare audited semiconductor R&D and margin splits across NVIDIA, AMD, and Intel on GadgetQuant's SEC Companies Scoreboard, and size ATX 3.1 power requirements in our PC Power Calculator."
     ],
     "sources": [
-      { "label": "Jon Peddie Research Q3 2026 Market Watch", "url": "https://www.jonpeddie.com/" },
-      { "label": "SEC EDGAR Semiconductor 10-K Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "Jon Peddie Research Q3 2026 Market Watch",
+        "url": "https://www.jonpeddie.com/"
+      },
+      {
+        "label": "SEC EDGAR Semiconductor 10-K Filings",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
     ]
   },
   {
@@ -76,14 +88,20 @@
       "Beyond the three zero-days, the December bundle patches CVSS 9.8 remote code execution bugs in SharePoint (CVE-2026-130196), Windows OLE, and Windows Kerberos, plus privilege-escalation flaws in Entra Connect and Azure API Management. Windows administrators should deploy the December 8 cumulative patches and December 10 out-of-band IIS update immediately, reboot affected hosts, and audit live deadlines in GadgetQuant's CISA KEV Security Tracker."
     ],
     "sources": [
-      { "label": "Microsoft Security Update Guide (MSRC)", "url": "https://msrc.microsoft.com/update-guide/" },
-      { "label": "CISA Known Exploited Vulnerabilities Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }
+      {
+        "label": "Microsoft Security Update Guide (MSRC)",
+        "url": "https://msrc.microsoft.com/update-guide/"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
     ]
   },
   {
     "slug": "sony-sets-december-1-2027-cutoff-for-new-playstation-disc-production",
     "title": "Sony Sets December 1, 2027 Cutoff for New PlayStation Disc Production",
-    "category": "Gaming Hardware",
+    "category": "Devices & Gaming",
     "publishedAt": "2026-12-12T12:00:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Hardware Desk",
@@ -103,14 +121,20 @@
       "For console buyers, the policy reinforces the growing importance of internal NVMe SSD capacity over optical disc drives when budgeting for PS5 Pro or next-generation hardware. Estimate real formatted SSD space and game download sizes in GadgetQuant's Storage Bitrate Calculator."
     ],
     "sources": [
-      { "label": "Sony Interactive Entertainment Official Site", "url": "https://sonyinteractive.com/en/" },
-      { "label": "PlayStation 5 Hardware Overview", "url": "https://www.playstation.com/en-us/ps5/" }
+      {
+        "label": "Sony Interactive Entertainment Official Site",
+        "url": "https://sonyinteractive.com/en/"
+      },
+      {
+        "label": "PlayStation 5 Hardware Overview",
+        "url": "https://www.playstation.com/en-us/ps5/"
+      }
     ]
   },
   {
     "slug": "musk-reveals-tesla-ai3-chip-bug-cut-memory-bandwidth-to-one-eighth-ai4",
     "title": "Musk Reveals Tesla AI3 Chip Bug Cut Memory Bandwidth to One-Eighth AI4",
-    "category": "Semiconductors",
+    "category": "Silicon & Chips",
     "publishedAt": "2026-12-12T11:55:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Silicon Desk",
@@ -130,8 +154,14 @@
       "Musk's admission also lands amid broader industry scrutiny over DRAM pricing and memory bandwidth scarcity across both automotive edge compute and consumer GPUs. Track semiconductor R&D budgets and hardware margin pressure across major chip designers on GadgetQuant's SEC Companies Scoreboard."
     ],
     "sources": [
-      { "label": "Tesla Investor Relations", "url": "https://ir.tesla.com/" },
-      { "label": "SEC EDGAR Tesla Inc. Filings", "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605" }
+      {
+        "label": "Tesla Investor Relations",
+        "url": "https://ir.tesla.com/"
+      },
+      {
+        "label": "SEC EDGAR Tesla Inc. Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605"
+      }
     ]
   },
   {
@@ -156,8 +186,14 @@
       "Threat analysts report that the IP-exposure vector has been paired with targeted spam and social-engineering campaigns to make fraudulent outreach appear legitimate while profiling victim networks. Android users and enterprise mobile device administrators should verify immediately via Google Play that WhatsApp and WhatsApp Business are updated to version 2.26.17.4 or newer, and monitor GadgetQuant's live CISA KEV Security Tracker for active mobile deadlines."
     ],
     "sources": [
-      { "label": "CISA Known Exploited Vulnerabilities Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" },
-      { "label": "NIST NVD CVE-2026-23871 Detail", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871" }
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "NIST NVD CVE-2026-23871 Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+      }
     ]
   },
   {
@@ -182,14 +218,20 @@
       "Approved claimants can choose between a full purchase-price cash refund delivered via PayPal or a $249.99 store gift card redeemable across Anker, Soundcore, and Eufy gear. Because damaged or defective lithium-ion packs can trigger thermal runaway inside waste compactors, CPSC explicitly warns owners never to place recalled speakers in household trash, curbside recycling, or retail battery drop-off boxes, and instead to use a local municipal household hazardous waste (HHW) facility."
     ],
     "sources": [
-      { "label": "US CPSC Official Recall #27116", "url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards" },
-      { "label": "Soundcore Official Model A3305 Recall Portal", "url": "https://www.soundcore.com/recall3305" }
+      {
+        "label": "US CPSC Official Recall #27116",
+        "url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards"
+      },
+      {
+        "label": "Soundcore Official Model A3305 Recall Portal",
+        "url": "https://www.soundcore.com/recall3305"
+      }
     ]
   },
   {
     "slug": "sony-launches-128gb-playstation-portal-player-with-firmware-8-0",
     "title": "Sony Launches 128GB PlayStation Portal Player With Firmware 8.0",
-    "category": "Gaming Hardware",
+    "category": "Devices & Gaming",
     "publishedAt": "2026-12-12T11:15:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Hardware Desk",
@@ -208,14 +250,20 @@
       "Alongside the hardware revision, Sony rolled out System Software Update 8.0.0 worldwide in early December. The firmware unlocks PlayStation Plus Premium cloud streaming for child accounts managed through PlayStation Family parental controls, introduces a faster redesigned Quick Menu for device status checks, and improves press-and-hold responsiveness on the virtual dual touchpad."
     ],
     "sources": [
-      { "label": "Sony PlayStation Portal Official Hardware Page", "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/" },
-      { "label": "PlayStation Portal System Software Update Notes", "url": "https://www.playstation.com/en-us/support/hardware/psportal/system-software-info/" }
+      {
+        "label": "Sony PlayStation Portal Official Hardware Page",
+        "url": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/"
+      },
+      {
+        "label": "PlayStation Portal System Software Update Notes",
+        "url": "https://www.playstation.com/en-us/support/hardware/psportal/system-software-info/"
+      }
     ]
   },
   {
     "slug": "apple-macos-27-3-and-ios-27-3-rc-add-ai-agent-locks-and-siri-limits",
     "title": "Apple macOS 27.3 and iOS 27.3 RC Add AI Agent Locks and Siri Limits",
-    "category": "Silicon & OS",
+    "category": "OS & Software",
     "publishedAt": "2026-12-12T11:00:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Consumer Desk",
@@ -234,14 +282,20 @@
       "Notably, the 27.3 Release Candidates introduce explicit daily usage meters for heavy server-processed Siri AI queries, complex Apple Foundation Model tasks, and image generation. Basic on-device commands such as timers and local text formatting remain unlimited, while users seeking higher daily cloud-inference ceilings are directed to expanded iCloud+ subscription tiers."
     ],
     "sources": [
-      { "label": "Apple Developer Releases", "url": "https://developer.apple.com/news/releases/" },
-      { "label": "Apple Security Releases", "url": "https://support.apple.com/en-us/100100" }
+      {
+        "label": "Apple Developer Releases",
+        "url": "https://developer.apple.com/news/releases/"
+      },
+      {
+        "label": "Apple Security Releases",
+        "url": "https://support.apple.com/en-us/100100"
+      }
     ]
   },
   {
     "slug": "apple-and-nvidia-cross-252-billion-combined-net-income-as-hardware-giants-top-1-trillion-revenue",
     "title": "Apple ($478.8B) and NVIDIA ($215.9B) Push 12 Hardware Giants Past $1.05 Trillion in Audited SEC Revenue",
-    "category": "Silicon & Hardware",
+    "category": "Tech Economics",
     "publishedAt": "2026-12-11T22:45:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Silicon Desk",
@@ -261,7 +315,10 @@
       "Explore all 12 audited 10-K filings and R&D-to-revenue ratios on GadgetQuant's SEC Tech Giants Scoreboard."
     ],
     "sources": [
-      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "SEC EDGAR XBRL CompanyFacts Filings",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
     ]
   },
   {
@@ -286,7 +343,10 @@
       "Unlike theoretical CVSS severity scores, every entry in the KEV catalog has verified proof of active real-world exploitation. Search every vendor, product, and mandatory patch deadline on GadgetQuant's live CISA KEV Security Tracker."
     ],
     "sources": [
-      { "label": "CISA Known Exploited Vulnerabilities Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
     ]
   },
   {
@@ -311,13 +371,16 @@
       "Search every 2026 electronics and battery recall on GadgetQuant's live CPSC Recall Tracker, and verify any power bank's Watt-hour rating and FAA compliance in our USB-C Battery Calculator."
     ],
     "sources": [
-      { "label": "US CPSC SaferProducts Recall API", "url": "https://www.cpsc.gov/Recalls" }
+      {
+        "label": "US CPSC SaferProducts Recall API",
+        "url": "https://www.cpsc.gov/Recalls"
+      }
     ]
   },
   {
     "slug": "intel-spends-26-percent-of-revenue-on-rd-as-amd-and-qualcomm-outpace-on-profits",
     "title": "Intel Spends 26.1% of Revenue ($13.8B) on R&D While Qualcomm and AMD Convert Silicon Into Profits",
-    "category": "Semiconductors",
+    "category": "Tech Economics",
     "publishedAt": "2026-12-11T17:30:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Silicon Desk",
@@ -336,7 +399,10 @@
       "Track full R&D ratios across all 12 hardware and semiconductor giants on our SEC Companies Scoreboard, and size PSU wattage and annual electricity bills for modern high-TDP GPUs in our PC Power Calculator."
     ],
     "sources": [
-      { "label": "SEC EDGAR 10-K Filings (INTC, AMD, QCOM, NVDA)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "SEC EDGAR 10-K Filings (INTC, AMD, QCOM, NVDA)",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
     ]
   },
   {
@@ -360,13 +426,16 @@
       "Model your exact retail price, trade-in resale quote, and upgrade timeline in GadgetQuant's interactive Device TCO Calculator."
     ],
     "sources": [
-      { "label": "GadgetQuant Device TCO Model", "url": "https://gadgetquant.com/calculators/device-tco/" }
+      {
+        "label": "GadgetQuant Device TCO Model",
+        "url": "https://gadgetquant.com/calculators/device-tco/"
+      }
     ]
   },
   {
     "slug": "4k-prores-and-retina-ppi-the-real-numbers-behind-laptop-display-and-ssd-specs",
     "title": "Retina PPI & 4K60 ProRes Bitrates: The Hard Numbers Behind Laptop Display and SSD Upgrades",
-    "category": "Display & Storage",
+    "category": "Devices & Gaming",
     "publishedAt": "2026-12-11T12:40:00Z",
     "readTime": "4 min read",
     "author": "GadgetQuant Lab Desk",
@@ -385,7 +454,10 @@
       "Test any screen size or codec bitrate directly in our Display PPI Calculator and Storage Bitrate Calculator."
     ],
     "sources": [
-      { "label": "Apple ProRes Data Rate White Paper Reference", "url": "https://support.apple.com/" }
+      {
+        "label": "Apple ProRes Data Rate White Paper Reference",
+        "url": "https://support.apple.com/"
+      }
     ]
   }
 ]

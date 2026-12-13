@@ -1,0 +1,319 @@
+---
+// Homepage desks below the lead block. One section per fixed desk (DESKS in src/lib/content.ts;
+// `category` in news.json is exactly the desk name). Each desk asks for a layout; the resolver
+// falls back when there are too few stories (feature layouts need >= 4, the rail needs >= 3) and
+// never repeats the previous desk's layout. Desks render only with >= 2 stories; leftovers go to
+// the "More headlines" index, which only lists stories not shown above.
+import { formatShortDate, type NewsArticle } from '../lib/content';
+import kevData from '../data/cisa_kev.json';
+import recallsData from '../data/cpsc_recalls.json';
+
+interface Props {
+  stories: NewsArticle[]; // newest first, already excluding the lead + side stories
+  total: number;
+}
+const { stories, total } = Astro.props;
+
+type Layout = 'feature' | 'feature-rev' | 'rail' | 'hrows' | 'grid' | 'tiles' | 'pair' | 'band';
+interface Desk {
+  code: string;
+  title: string;
+  cat: string;
+  link: { href: string; label: string };
+  prefer: Layout;
+  fallback: Layout;
+}
+
+const DESKS: Desk[] = [
+  { code: 'HW', title: 'Devices & Gaming', cat: 'Devices & Gaming', link: { href: '/calculators/device-tco/', label: 'Upgrade cost-per-day calculator' }, prefer: 'feature', fallback: 'grid' },
+  { code: 'SI', title: 'Silicon & Chips', cat: 'Silicon & Chips', link: { href: '/companies/', label: 'Chipmaker 10-K profiles' }, prefer: 'rail', fallback: 'tiles' },
+  { code: 'SEC', title: 'Device Security', cat: 'Device Security', link: { href: '/security/', label: 'CISA KEV tracker' }, prefer: 'band', fallback: 'band' },
+  { code: 'BAT', title: 'Battery Safety', cat: 'Battery Safety', link: { href: '/recalls/', label: 'CPSC electronics recalls' }, prefer: 'hrows', fallback: 'hrows' },
+  { code: 'OS', title: 'OS & Software', cat: 'OS & Software', link: { href: '/news/', label: 'All OS coverage' }, prefer: 'feature-rev', fallback: 'tiles' },
+  { code: 'ECO', title: 'Tech Economics', cat: 'Tech Economics', link: { href: '/companies/', label: 'SEC 10-K hardware giants' }, prefer: 'pair', fallback: 'pair' },
+];
+
+const MIN: Record<Layout, number> = { feature: 4, 'feature-rev': 4, rail: 3, hrows: 2, grid: 2, tiles: 2, pair: 2, band: 2 };
+const CAP: Record<Layout, number> = { feature: 7, 'feature-rev': 7, rail: 7, hrows: 4, grid: 6, tiles: 3, pair: 3, band: 6 };
+const ALTERNATES: Layout[] = ['grid', 'hrows', 'tiles', 'pair'];
+
+const used = new Set<string>();
+let prev: Layout | null = null;
+const sections: { desk: Desk; layout: Layout; items: NewsArticle[] }[] = [];
+for (const desk of DESKS) {
+  const pool = stories.filter((a) => !used.has(a.slug) && a.category === desk.cat);
+  if (pool.length < 2) continue;
+  let layout: Layout = pool.length >= MIN[desk.prefer] ? desk.prefer : desk.fallback;
+  if (layout === prev || pool.length < MIN[layout]) {
+    layout = ALTERNATES.find((l) => l !== prev && pool.length >= MIN[l]) ?? 'grid';
+  }
+  let items = pool.slice(0, CAP[layout]);
+  if ((layout === 'grid' || layout === 'band') && items.length === 5) items = items.slice(0, 4);
+  items.forEach((a) => used.add(a.slug));
+  sections.push({ desk, layout, items });
+  prev = layout;
+}
+const more = stories.filter((a) => !used.has(a.slug)).slice(0, 12);
+const cols = (n: number) => (n % 3 === 0 ? 'gd-3' : 'gd-2');
+const href = (a: NewsArticle) => `/news/${a.slug}/`;
+const newestKev = kevData.recent[0];
+---
+
+{sections.map(({ desk, layout, items }) => (
+  <section class:list={['gd-sec', layout === 'band' && 'gd-band']}>
+    <div class="gd-bar">
+      <h2><span class="gd-code">{desk.code}</span>{desk.title}</h2>
+      <a href={desk.link.href}>{desk.link.label} &rarr;</a>
+    </div>
+
+    {layout === 'band' && (
+      <div class="gd-band-stats">
+        <a href="/security/"><strong>{kevData.totalCount.toLocaleString('en-US')}</strong> CVEs in CISA KEV</a>
+        <a href="/security/"><strong>{kevData.added2026}</strong> added in 2026</a>
+        <a href="/security/"><strong>{kevData.ransomwareCount}</strong> tied to ransomware</a>
+        {newestKev && <a href="/security/"><strong>{newestKev.cveID}</strong> newest, due {formatShortDate(newestKev.dueDate)}</a>}
+      </div>
+    )}
+
+    {(layout === 'grid' || layout === 'band') && (
+      <div class={cols(items.length)}>
+        {items.map((a) => (
+          <article class="gd-card">
+            <a href={href(a)} class="gd-pic"><img src={a.image} alt={a.imageAlt} width="440" height="248" loading="lazy" /></a>
+            <div class="gd-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
+            <h3 class="gd-h-md"><a href={href(a)}>{a.title}</a></h3>
+            <p class="gd-clamp">{a.excerpt}</p>
+          </article>
+        ))}
+      </div>
+    )}
+
+    {(layout === 'feature' || layout === 'feature-rev') && (
+      <div class:list={['gd-feature', layout === 'feature-rev' && 'gd-feature-rev']}>
+        <article class="gd-card gd-feat-main">
+          <a href={href(items[0])} class="gd-pic"><img src={items[0].image} alt={items[0].imageAlt} width="800" height="450" loading="lazy" /></a>
+          <div class="gd-kicker">{formatShortDate(items[0].publishedAt)} &middot; {items[0].readTime}</div>
+          <h3 class="gd-h-lg"><a href={href(items[0])}>{items[0].title}</a></h3>
+          <p>{items[0].excerpt}</p>
+        </article>
+        <div class="gd-list">
+          {items.slice(1).map((a, i) => (
+            <article class:list={['gd-row', i >= 3 && 'gd-row-t']}>
+              {i < 3 && <a href={href(a)} class="gd-pic"><img src={a.image} alt={a.imageAlt} width="224" height="168" loading="lazy" /></a>}
+              <div>
+                <div class="gd-kicker">{formatShortDate(a.publishedAt)}</div>
+                <h3 class="gd-h-xs"><a href={href(a)}>{a.title}</a></h3>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {layout === 'rail' && (
+      <div class="gd-split">
+        <div class="gd-2">
+          {items.slice(0, 2).map((a) => (
+            <article class="gd-card">
+              <a href={href(a)} class="gd-pic"><img src={a.image} alt={a.imageAlt} width="440" height="248" loading="lazy" /></a>
+              <div class="gd-kicker">{formatShortDate(a.publishedAt)}</div>
+              <h3 class="gd-h-md"><a href={href(a)}>{a.title}</a></h3>
+              <p class="gd-clamp">{a.excerpt}</p>
+            </article>
+          ))}
+        </div>
+        <ol class="gd-rail">
+          {items.slice(2).map((a) => (
+            <li>
+              <div class="gd-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
+              <a href={href(a)}>{a.title}</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    )}
+
+    {layout === 'hrows' && (
+      <div class="gd-hrows">
+        {desk.cat === 'Battery Safety' && (
+          <p class="gd-note">
+            <a href="/recalls/">{recallsData.batteryRecallCount} battery-related</a> of {recallsData.electronicsCount} electronics recalls among {recallsData.totalCpsc2026} US CPSC recalls this year.
+          </p>
+        )}
+        {items.map((a) => (
+          <article class="gd-hrow">
+            <a href={href(a)} class="gd-pic"><img src={a.image} alt={a.imageAlt} width="360" height="203" loading="lazy" /></a>
+            <div>
+              <div class="gd-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
+              <h3 class="gd-h-md"><a href={href(a)}>{a.title}</a></h3>
+              <p>{a.excerpt}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    )}
+
+    {layout === 'tiles' && (
+      <div class:list={['gd-tiles', items.length === 3 ? 'gd-3' : 'gd-2']}>
+        {items.map((a) => (
+          <a href={href(a)} class="gd-tile">
+            <img src={a.image} alt={a.imageAlt} width="600" height="400" loading="lazy" />
+            <div class="gd-tile-body">
+              <div class="gd-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
+              <h3>{a.title}</h3>
+            </div>
+          </a>
+        ))}
+      </div>
+    )}
+
+    {layout === 'pair' && (
+      <div class="gd-pair">
+        <article class="gd-pair-main">
+          <a href={href(items[0])} class="gd-pic"><img src={items[0].image} alt={items[0].imageAlt} width="560" height="315" loading="lazy" /></a>
+          <div>
+            <div class="gd-kicker">{formatShortDate(items[0].publishedAt)} &middot; {items[0].readTime}</div>
+            <h3 class="gd-h-lg"><a href={href(items[0])}>{items[0].title}</a></h3>
+            <p>{items[0].excerpt}</p>
+          </div>
+        </article>
+        <div class="gd-pair-side">
+          {items.slice(1).map((a) => (
+            <article class="gd-brief">
+              <div class="gd-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
+              <h3 class="gd-h-md"><a href={href(a)}>{a.title}</a></h3>
+              <p class="gd-clamp">{a.excerpt}</p>
+              {a.keyTakeaways?.[0] && items.length === 2 && <p class="gd-takeaway">{a.keyTakeaways[0]}</p>}
+            </article>
+          ))}
+        </div>
+      </div>
+    )}
+  </section>
+))}
+
+{more.length > 0 && (
+  <section class="gd-sec">
+    <div class="gd-bar">
+      <h2><span class="gd-code">ALL</span>More Headlines</h2>
+      <a href="/news/">All {total} stories &rarr;</a>
+    </div>
+    <ul class:list={['gd-index', more.length === 2 && 'gd-index-2', more.length === 1 && 'gd-index-1']}>
+      {more.map((a) => (
+        <li>
+          <a href={href(a)} class="gd-index-pic"><img src={a.image} alt={a.imageAlt} width="160" height="90" loading="lazy" /></a>
+          <div>
+            <div class="gd-kicker">{a.category} &middot; {formatShortDate(a.publishedAt)}</div>
+            <a href={href(a)} class="gd-index-h">{a.title}</a>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .gd-sec { margin-top: 44px; }
+  .gd-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 10px; margin-bottom: 20px; border-bottom: 1px solid var(--border-strong); position: relative; }
+  .gd-bar::after { content: ''; position: absolute; left: 0; bottom: -1px; width: 72px; height: 3px; background: var(--violet); }
+  .gd-bar h2 { margin: 0; font: 700 22px/1.2 var(--font-display); display: flex; align-items: center; gap: 10px; }
+  .gd-code { font: 700 10.5px/1 var(--font-mono); letter-spacing: .08em; background: #12131a; color: #c4b5fd; padding: 5px 7px; border-radius: 4px; }
+  .gd-bar a { font: 600 13px/1.4 var(--font-sans); color: var(--violet); white-space: nowrap; }
+
+  .gd-pic { display: block; overflow: hidden; border-radius: 8px; background: #1b1c26; }
+  .gd-pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+  .gd-card { min-width: 0; }
+  .gd-card .gd-pic { aspect-ratio: 16 / 9; margin-bottom: 11px; }
+  .gd-card:hover .gd-pic img, .gd-row:hover .gd-pic img, .gd-hrow:hover .gd-pic img, .gd-pair-main:hover .gd-pic img { transform: scale(1.03); }
+  .gd-card p, .gd-hrow p, .gd-pair p { color: var(--ink-secondary); font-size: 14px; line-height: 1.55; margin: 0; }
+  .gd-clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .gd-kicker { font: 700 10.5px/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--violet); margin-bottom: 5px; }
+  .gd-sec h3 { margin: 0 0 6px; line-height: 1.24; font-family: var(--font-display); }
+  .gd-sec h3 a { color: var(--ink); }
+  .gd-sec h3 a:hover, .gd-rail a:hover, .gd-index-h:hover { color: var(--violet); text-decoration: none; }
+  .gd-h-lg { font-size: clamp(21px, 2.2vw, 25px); }
+  .gd-h-md { font-size: 17.5px; }
+  .gd-h-xs { font-size: 15px; }
+
+  .gd-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 22px; }
+  .gd-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+
+  .gd-feature { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+  .gd-feature-rev { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .gd-feature-rev .gd-feat-main { order: 2; }
+  .gd-list { display: flex; flex-direction: column; min-width: 0; }
+  .gd-row { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .gd-row.gd-row-t { grid-template-columns: minmax(0, 1fr); }
+  .gd-row:first-child { padding-top: 0; }
+  .gd-row:last-child { border-bottom: 0; }
+  .gd-row .gd-pic { aspect-ratio: 4 / 3; }
+
+  .gd-hrows { display: flex; flex-direction: column; }
+  .gd-note { margin: 0 0 16px; font: 600 12px/1.5 var(--font-mono); color: var(--ink-muted); background: var(--amber-soft); border-left: 3px solid var(--amber); padding: 8px 12px; border-radius: 0 6px 6px 0; }
+  .gd-note a { color: var(--amber); }
+  .gd-hrow { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px; align-items: center; padding: 16px 0; border-bottom: 1px dashed var(--border-strong); }
+  .gd-hrow:first-of-type { padding-top: 0; }
+  .gd-hrow:last-child { border-bottom: 0; padding-bottom: 0; }
+  .gd-hrow .gd-pic { aspect-ratio: 16 / 9; }
+  .gd-hrow p { max-width: 680px; }
+
+  .gd-split { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+  .gd-rail { list-style: none; margin: 0; padding: 0 0 0 20px; border-left: 1px solid var(--border); min-width: 0; }
+  .gd-rail li { padding: 0 0 12px; margin-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .gd-rail li:last-child { border-bottom: 0; margin-bottom: 0; }
+  .gd-rail a, .gd-index-h { font: 700 15px/1.3 var(--font-display); display: block; color: var(--ink); }
+
+  .gd-tile { position: relative; display: block; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: #12131a; }
+  .gd-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .gd-tile:hover { text-decoration: none; }
+  .gd-tile:hover img { transform: scale(1.04); }
+  .gd-tile-body { position: absolute; inset: auto 0 0 0; padding: 60px 20px 18px; background: linear-gradient(to top, rgba(18,19,26,.95) 15%, rgba(18,19,26,.6) 60%, rgba(18,19,26,0)); }
+  .gd-tile .gd-kicker { color: #c4b5fd; }
+  .gd-tile h3 { color: #fff; font-size: 19px; margin: 0; }
+  .gd-tiles.gd-2 .gd-tile { aspect-ratio: 16 / 9; }
+
+  .gd-pair { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 22px; align-items: stretch; }
+  .gd-pair-main { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; }
+  .gd-pair-main .gd-pic { aspect-ratio: 4 / 3; }
+  .gd-pair-side { display: flex; flex-direction: column; gap: 14px; }
+  .gd-brief { flex: 1; background: var(--violet-soft); border-left: 3px solid var(--violet); border-radius: 0 var(--radius) var(--radius) 0; padding: 16px 18px; }
+  .gd-takeaway { margin-top: 10px !important; padding-top: 10px; border-top: 1px solid rgba(109,40,217,.18); font-size: 13px !important; }
+
+  /* Security band: lab-terminal black with violet scanline, matching the site's top lab bar */
+  .gd-band { background: #12131a; border-top: 3px solid #8b5cf6; border-radius: var(--radius); padding: 22px 24px 26px; }
+  .gd-band .gd-bar { border-bottom-color: rgba(255,255,255,.14); margin-bottom: 14px; }
+  .gd-band .gd-bar::after { background: transparent; }
+  .gd-band .gd-bar h2 { color: #fff; }
+  .gd-band .gd-code { background: #8b5cf6; color: #12131a; }
+  .gd-band .gd-bar a, .gd-band .gd-kicker { color: #c4b5fd; }
+  .gd-band h3 a { color: #fff; }
+  .gd-band h3 a:hover { color: #c4b5fd; }
+  .gd-band .gd-card p { color: #b9bacb; }
+  .gd-band-stats { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 20px; font: 500 12px/1.4 var(--font-mono); }
+  .gd-band-stats a { color: #9f9fb8; }
+  .gd-band-stats a:hover { color: #fff; text-decoration: none; }
+  .gd-band-stats strong { color: #fff; font-weight: 700; margin-right: 4px; }
+
+  .gd-index { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 28px; }
+  .gd-index-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gd-index-1 { grid-template-columns: minmax(0, 1fr); }
+  .gd-index li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); min-width: 0; }
+  .gd-index-pic { display: block; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: #1b1c26; }
+  .gd-index-pic img { width: 100%; height: 100%; object-fit: cover; }
+  .gd-index-1 li { grid-template-columns: 200px minmax(0, 1fr); gap: 20px; border-bottom: 0; }
+  .gd-index-1 .gd-index-h { font-size: 19px; }
+
+  @media (max-width: 960px) {
+    .gd-3, .gd-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .gd-feature, .gd-feature-rev, .gd-split, .gd-pair { grid-template-columns: 1fr; }
+    .gd-feature-rev .gd-feat-main { order: 0; }
+    .gd-rail { border-left: 0; padding-left: 0; }
+  }
+  @media (max-width: 600px) {
+    .gd-hrow { grid-template-columns: 120px minmax(0, 1fr); gap: 14px; }
+    .gd-hrow p { display: none; }
+    .gd-3, .gd-2, .gd-index, .gd-pair-main { grid-template-columns: 1fr; }
+    .gd-row { grid-template-columns: 96px minmax(0, 1fr); }
+    .gd-band { padding: 18px 16px 20px; }
+  }
+</style>
