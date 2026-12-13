@@ -26,8 +26,11 @@ The hits lane runs inside **every** rotation slot (`desks/SLOT.md` Step 1) so tr
    - Stock tips, price targets, analyst upgrades/downgrades
    - Pure opinion, rumors without credible primary/supply-chain backing, listicles, sponsored posts
    - Startup funding rounds / VC valuations (hard skip)
-4. **Headline & Copy Rules:**
-   - **55 to 75 characters**, single clear angle, big name + ONE concrete number front-loaded.
+4. **Headline & Copy Rules (Additive Headline Upgrade):**
+   - **Review the last 10 published headlines** in `src/data/news.json` before writing each new batch. Never publish two stories in a row with the same opening word, cadence, or grammatical pattern.
+   - **Kill the "Event: Generic Tag" colon crutch:** Write natural, active Subject-Verb-Object headlines at least 80% of the time. Never append filler colon tags like `: What It Means`, `: Full Breakdown`, `: Key Math`, `: What Buyers Need to Know`, `: Market Impact`, or `: Complete Guide`.
+   - **Lead with ONE concrete, reader-first angle:** Anchor on the sharpest real number, entity, location, payout, CVE, or deadline. Never cram 2-3 sub-stories into one headline.
+   - **Mobile-first length:** **55 to 75 characters** so Google News and Google Discover cards display cleanly without truncation.
+   - **Zero AI tells or hype fluff:** Zero em dashes, zero sensationalist verbs (`skyrockets`, `crashes`, `shocks`, `stuns`, `game-changer`), and zero clickbait. Final 3-second test: would a senior human editor at Ars Technica or The Verge run this exact headline on their homepage?
    - Payoff in paragraph 1. Reported-story depth (4 to 6 tight paragraphs, 350 to 650 words).
-   - **Zero em dashes** anywhere.
    - **Literal 1200x675 JPG news cover** in `public/images/` (one high-contrast focal subject, natural color, zero embedded text or logos).
