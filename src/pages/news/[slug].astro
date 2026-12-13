@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_NAME, SITE_URL } from '../../config';
 import { getAllNews, formatShortDate, type NewsArticle } from '../../lib/content';
 import StoryExhibit from '../../components/StoryExhibit.astro';
+import { linkify } from '../../lib/linkify';
 
 export function getStaticPaths() {
   return getAllNews().map((article) => ({
@@ -61,7 +62,7 @@ const articleSchema = {
       <div class="kpi-label" style="margin-bottom:8px;color:var(--violet);">Key Lab Takeaways</div>
       <ul style="margin:0;padding-left:18px;font-size:15px;">
         {article.keyTakeaways.map((t) => (
-          <li style="margin-bottom:6px;">{t}</li>
+          <li style="margin-bottom:6px;">{linkify(t).map((seg) => (seg.href ? <a href={seg.href}>{seg.text}</a> : seg.text))}</li>
         ))}
       </ul>
     </div>
@@ -69,7 +70,7 @@ const articleSchema = {
     <div class="prose">
       {article.body.map((p, i) => (
         <>
-          <p>{p}</p>
+          <p>{linkify(p).map((seg) => (seg.href ? <a href={seg.href}>{seg.text}</a> : seg.text))}</p>
           {exhibitsAfter(i).map((e) => <StoryExhibit {...e} />)}
         </>
       ))}

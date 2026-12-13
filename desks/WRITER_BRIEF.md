@@ -51,6 +51,9 @@ Each exhibit: {"after": <0-based body paragraph index>, <one of the types below>
 ## Internal pages you can mention (use these paths only)
 /security/ (KEV vendor hubs), /recalls/ , /companies/ (SEC 10-K scoreboard, e.g. /companies/nvda/),
 /calculators/ , /guides/ , /glossary/ , /news/
+Write the bare path in the sentence; the page turns it into a link with a readable label (src/lib/linkify.ts):
+/companies/nvda/ shows as "NVDA company page", /news/<slug>/ as that story's headline, /recalls/ as "recall tracker".
+So write "see our /companies/nvda/", not "see our /companies/nvda/ page". Only link /news/<slug>/ for slugs that exist.
 
 ## Output
 Write a JSON array (one entry per item you were given, in order; a story object or {"drop": "..."}) to the output
