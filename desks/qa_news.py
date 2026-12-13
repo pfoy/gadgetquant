@@ -112,7 +112,9 @@ def check_exhibits(art: dict, fails: list[str], notes: list[str]) -> None:
     text = " ".join([art.get("title", "")] + body)
     srcs = " ".join(s.get("url", "") for s in art.get("sources", []))
     cover_is_cpsc = "Consumer Product Safety" in (credit or {}).get("text", "")
-    if re.search(r"\brecall", text, re.I) and "figure" not in kinds and not cover_is_cpsc:
+    # A recall story cites a specific CPSC recall page; a law or policy story that only mentions recalls does not.
+    cites_recall = re.search(r"cpsc\.gov/Recalls/\d{4}/", srcs, re.I)
+    if cites_recall and "figure" not in kinds and not cover_is_cpsc:
         notes.append(f"NOTE visual: {slug} is a recall story with no official product photo (desks/news_figures.py --cpsc <recall no.>)")
     if re.search(r"https://(x|twitter)\.com/[^/]+/status/", srcs + text) and "embed" not in kinds:
         notes.append(f"NOTE visual: {slug} cites an X post but does not embed it")

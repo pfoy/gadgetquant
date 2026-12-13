@@ -1,5 +1,256 @@
 [
   {
+    "slug": "samsung-december-2026-security-update-49-google-patches-galaxy-s26-s25",
+    "title": "Samsung December 2026 Patch Fixes 49 Google CVEs, Hits Galaxy S26 First",
+    "category": "Device Security",
+    "publishedAt": "2026-12-13T18:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/samsung-december-2026-security-update-49-google-patches-gala.jpg",
+    "imageAlt": "Samsung Galaxy S25 Ultra smartphone",
+    "excerpt": "Samsung's SMR-DEC-2026 bulletin, published December 8, applies 49 Google patches (six critical) and claims 48 Samsung fixes. Galaxy S26 and S25 firmware shipped December 9.",
+    "keyTakeaways": [
+      "Samsung's December 2026 bulletin (SMR-DEC-2026, published December 8) applies 49 Google patches: 6 critical, 42 high and 1 moderate. Five more Google CVEs do not apply to Samsung phones.",
+      "Samsung says it fixes 48 of its own SVE items but lists only 25 (10 high, 15 moderate, none critical). It says some items \"cannot be disclosed at this time.\"",
+      "Samsung's release notes show security patch level 2026-12-05 dated December 9 for the Galaxy S26, S26+, S26 Ultra, S25, S25+, S25 Ultra and S25 Edge. Neither Samsung nor Google flags any of the fixes as exploited."
+    ],
+    "body": [
+      "Samsung published its December 2026 Android security bulletin, SMR-DEC-2026, on December 8, 2026. The bulletin says the release applies Google patches for 49 CVEs from the Android Security Bulletin: 6 rated critical, 42 high and 1 moderate. It lists five more Google CVEs (CVE-2026-21377, CVE-2026-25296, CVE-2026-66136, CVE-2026-66137 and CVE-2026-74915) as not applicable to Samsung devices. Samsung also says it \"provides 48 Samsung Vulnerabilities and Exposures (SVE) items,\" but only 25 are described on the page: 10 rated high and 15 moderate. None of Samsung's own items is rated critical. The bulletin notes that \"Some SVE items included in the Samsung Android Security Update cannot be disclosed at this time,\" so 23 of the 48 are still unexplained.",
+      "Three of Samsung's six critical items match Google's own Android Security Bulletin for December, published December 7. CVE-2026-55268 and CVE-2026-58820 are elevation-of-privilege flaws in the Android System component, and CVE-2026-59062 is a denial-of-service bug, also in System, that Google is shipping to phones through a Google Play system update (the Cell Broadcast module). Google describes the worst issue as a System flaw that \"could lead to paired device escalation of privilege with no additional execution privileges needed,\" adding that \"User interaction is not needed for exploitation.\" Samsung's list also has three more critical IDs, CVE-2026-68592, CVE-2026-68593 and CVE-2026-68594. They do not appear in Google's public December bulletin, and Samsung gives no details for them.",
+      "Samsung's own fixes include two high-severity bootloader memory bugs on \"selected\" Android 14 to 17 devices and a heap overflow in the libimagecodec.quram.so image library. Other high-severity items are a stack overflow in SCameraService, a race condition in the fingerprint trustlet, a SetupWizard flaw triggered by a spoofed broadcast, and two system-privilege bugs in a component called Voyager. On the moderate list are a secure boot bypass in the Exynos bootloader (CVE-2026-21204), a Settings intent flaw that can allow a biometric bypass with user interaction, and two issues specific to Android XR 14 on the Galaxy XR headset. Every SVE entry is marked as privately disclosed.",
+      "Is anything being exploited? Neither bulletin says so. Google's December bulletin has no \"limited, targeted exploitation\" note, and Samsung's bulletin does not flag any item as exploited. None of the 49 Google CVEs or the 25 disclosed SVE CVEs is in CISA's Known Exploited Vulnerabilities catalog as of catalog version 2026.12.11 (see our /security/ hub). The most recent Android-related KEV addition is a WhatsApp bug, not a Samsung or Android OS flaw: /news/cisa-adds-active-whatsapp-android-flaw-cve-2026-23871-to-kev-catalog/.",
+      "Which Galaxy phones have it so far: Samsung's firmware release notes for the international models show security patch level 2026-12-05 with a release date of December 9 for the Galaxy S26 (build S942BXXS7BZL3), S26+ (S947BXXS7BZL3) and S26 Ultra (S948BXXS7BZL3), and for the Galaxy S25, S25+, S25 Ultra (SxxxBXXSEDZL1 builds) and S25 Edge (S937BXXSCDZL1). As of December 13, the same release notes still show the November 2026 patch level for the Galaxy Z Fold8 Ultra, Z Flip8, Z Fold7, Z Flip7, S26 FE, S24, S24 Ultra, Galaxy A56 5G, A57 5G and Tab S11 Ultra. The Galaxy S25 FE page still shows October. Carrier and regional builds roll out separately, so dates will vary.",
+      "What to do: on a Galaxy phone, open Settings > Software update > Download and install, then check Settings > About phone > Software information. A patched phone shows an Android security patch level of December 5, 2026 (2026-12-05). If you own a Fold, Flip, FE or A-series model, the December build has not appeared in Samsung's notes yet, so keep checking. More phone security explainers are in our /guides/."
+    ],
+    "sources": [
+      {
+        "label": "Samsung Mobile Security: Android Security Updates (SMR-DEC-2026)",
+        "url": "https://security.samsungmobile.com/securityUpdate.smsb"
+      },
+      {
+        "label": "Google: Android Security Bulletin, December 2026",
+        "url": "https://source.android.com/docs/security/bulletin/2026/2026-12-01"
+      },
+      {
+        "label": "Samsung firmware release notes: Galaxy S26 Ultra (SM-S948B)",
+        "url": "https://doc.samsungmobile.com/SM-S948B/EUX/doc.html"
+      },
+      {
+        "label": "Samsung firmware release notes: Galaxy S25 (SM-S931B)",
+        "url": "https://doc.samsungmobile.com/SM-S931B/EUX/doc.html"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "bar",
+          "title": "Google patches in Samsung's December 2026 update, by severity",
+          "categories": [
+            "Critical",
+            "High",
+            "Moderate"
+          ],
+          "series": [
+            {
+              "name": "Google CVEs applied",
+              "data": [
+                6,
+                42,
+                1
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Count of Google CVEs that Samsung's SMR-DEC-2026 bulletin says are applied (49 total; 5 more listed as not applicable). Source: security.samsungmobile.com"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "December 2026 patch level in Samsung release notes (international models), as of Dec 13",
+          "headers": [
+            "Model",
+            "Build",
+            "Release date",
+            "Patch level"
+          ],
+          "rows": [
+            [
+              "Galaxy S26",
+              "S942BXXS7BZL3",
+              "2026-12-09",
+              "2026-12-05"
+            ],
+            [
+              "Galaxy S26+",
+              "S947BXXS7BZL3",
+              "2026-12-09",
+              "2026-12-05"
+            ],
+            [
+              "Galaxy S26 Ultra",
+              "S948BXXS7BZL3",
+              "2026-12-09",
+              "2026-12-05"
+            ],
+            [
+              "Galaxy S25 / S25+ / S25 Ultra",
+              "S931B/S936B/S938B XXSEDZL1",
+              "2026-12-09",
+              "2026-12-05"
+            ],
+            [
+              "Galaxy S25 Edge",
+              "S937BXXSCDZL1",
+              "2026-12-09",
+              "2026-12-05"
+            ],
+            [
+              "Galaxy Z Fold7 / Z Flip7",
+              "F966BXXSECZK2 / F766BXXSECZK1",
+              "2026-11-16",
+              "2026-11-05"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Jakub CA, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25_Ultra.jpg"
+    }
+  },
+  {
+    "slug": "tsmc-november-2026-revenue-nt-561-9-billion-up-63-5-percent",
+    "title": "TSMC November 2026 Revenue Hits NT$561.9 Billion, Up 63.5% Year on Year",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-13T18:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/tsmc-november-2026-revenue-nt-561-9-billion-up-63-5-percent.jpg",
+    "imageAlt": "TSMC Fab 14B building at Tainan Science Park, Taiwan",
+    "excerpt": "TSMC booked NT$561.91 billion in November 2026, down 4.3% from October's record but up 63.5% on a year earlier. January to November sales reached NT$5,047.52 billion, up 45.3%.",
+    "keyTakeaways": [
+      "TSMC's consolidated revenue for November 2026 was NT$561,907 million, down 4.3% from NT$586,890 million in October and up 63.5% from NT$343,614 million in November 2025 (TSMC report, December 10, 2026).",
+      "January to November 2026 revenue totaled NT$5,047,524 million, up 45.3% from NT$3,474,051 million in the same period of 2025, an increase of about NT$1.57 trillion.",
+      "October and November together came to NT$1,148.8 billion. To land inside TSMC's fourth-quarter guidance of US$52.3 billion to US$54.3 billion (at NT$31.8 per dollar), December needs roughly NT$514 billion to NT$578 billion (GadgetQuant calculation)."
+    ],
+    "body": [
+      "TSMC reported on December 10, 2026 that its consolidated revenue for November 2026 was approximately NT$561.91 billion (NT$561,907 million). That is a decrease of 4.3% from October 2026, when the company booked NT$586,890 million, and an increase of 63.5% from NT$343,614 million in November 2025. Revenue for January through November 2026 totaled NT$5,047.52 billion, up 45.3% from NT$3,474,051 million in the same period of 2025. The figures are unaudited monthly numbers from TSMC's own revenue report.",
+      "The month-on-month dip follows an unusually strong October, which is 2026's highest month so far. November is still the year's second-highest month, and its 63.5% year-on-year gain is the second-fastest of 2026, behind June's 67.9%. TSMC's monthly table shows year-on-year growth rising every month since July: 44.7% in July, 53.3% in August, 54.6% in September, 59.7% in October and 63.5% in November. November revenue was about 1.4 times January's NT$401,255 million and about 1.77 times February's NT$317,657 million, the year's low. In NT$ terms, November alone added roughly NT$218.3 billion over the same month last year (GadgetQuant calculation from TSMC figures).",
+      "The quarter is tracking ahead of the third. October and November together came to NT$1,148.8 billion, already about 77% of TSMC's entire third-quarter revenue of NT$1,494.24 billion. On October 15, TSMC guided fourth-quarter revenue to between US$52.3 billion and US$54.3 billion, based on an exchange rate assumption of 1 US dollar to 31.8 NT dollars. At that rate the range works out to about NT$1,663 billion to NT$1,727 billion, so December revenue of roughly NT$514 billion to NT$578 billion would keep the quarter inside guidance. That is a GadgetQuant calculation; the US-dollar result TSMC reports in January will also depend on the actual exchange rate.",
+      "Why it matters to buyers: TSMC is the contract manufacturer behind many of the processors in phones, PCs and graphics cards, and its 2026 growth is concentrated in leading-edge nodes. In the third quarter, TSMC said 3-nanometer accounted for 33% of wafer revenue, 5-nanometer for 28% and 2-nanometer for 8%, with 7-nanometer and more advanced technologies making up 79% of wafer revenue. When the most advanced capacity is this busy, chip designers have little room to negotiate on wafer prices, and those costs flow into device pricing. TrendForce's ranking of TSMC's share of the foundry market is in our /news/tsmc-foundry-market-share-74-percent-3q26-trendforce/.",
+      "What to watch: TSMC reports monthly revenue around the 10th of the following month, so December figures and the full-year total should arrive around January 10, followed by fourth-quarter results that will show whether gross margin held inside the guided 65% to 67% range. For the audited revenue and R&D figures of the US chip and device companies that rely on foundry capacity, see /companies/."
+    ],
+    "sources": [
+      {
+        "label": "TSMC: November 2026 Revenue Report (Dec 10, 2026)",
+        "url": "https://pr.tsmc.com/english/news/3361"
+      },
+      {
+        "label": "TSMC: November 2026 Revenue Report PDF with revenue table",
+        "url": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20(E)_final_wmn.pdf"
+      },
+      {
+        "label": "TSMC Investor Relations: 2026 monthly revenue",
+        "url": "https://investor.tsmc.com/english/monthly-revenue/2026"
+      },
+      {
+        "label": "TSMC: Third quarter 2026 results and fourth quarter guidance (Oct 15, 2026)",
+        "url": "https://pr.tsmc.com/english/news/3346"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "TSMC November 2026 revenue report (NT$ million)",
+          "headers": [
+            "Period",
+            "Revenue",
+            "Change"
+          ],
+          "rows": [
+            [
+              "November 2026",
+              "561,907",
+              "n/a"
+            ],
+            [
+              "October 2026",
+              "586,890",
+              "Nov down 4.3%"
+            ],
+            [
+              "November 2025",
+              "343,614",
+              "Nov up 63.5%"
+            ],
+            [
+              "Jan to Nov 2026",
+              "5,047,524",
+              "up 45.3%"
+            ],
+            [
+              "Jan to Nov 2025",
+              "3,474,051",
+              "n/a"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "TSMC monthly revenue, 2026 (NT$ billion)",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Consolidated net revenue (NT$ bn)",
+              "data": [
+                401.3,
+                317.7,
+                415.2,
+                410.7,
+                417.0,
+                442.7,
+                467.6,
+                514.8,
+                511.9,
+                586.9,
+                561.9
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Unaudited consolidated monthly net revenue, rounded from NT$ million. Source: TSMC Investor Relations 2026 monthly revenue table and November 2026 revenue report."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_14B_May_2025_1.jpg"
+    }
+  },
+  {
     "slug": "nvidia-reflex-2-frame-warp-ships-in-the-finals-cutting-latency-up-to-74",
     "title": "Nvidia Reflex 2 Frame Warp Ships in The Finals, Cutting Latency Up to 74%",
     "category": "Devices & Gaming",
