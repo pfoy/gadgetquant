@@ -6,3 +6,4 @@
 2026-12-21 09:27 CET | Antigravity SSD write bug fix | Check antigravity changelog and GitHub issue 1641; update one-user-says-googles-antigravity-wrote-210-tb-to-their-mac-ssd if fixed
 2026-12-17 15:00 CET | Lutnick Senate Banking testimony on Nvidia/Megaspeed | Update nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17 or write the hearing story (Entity List decision, Rubio/Bessent dates)
 2026-12-21 09:27 CET | hotd0g fix check | Re-check Apple 100100 and lostfnm/hotd0g README; add dated note to unpatched-iphone-flaw story if fixed (27.3 did not document a fix)
+2027-01-11 15:30 CET | Apple v. Epic Supreme Court argument (No. 25-1311) | Update apple-tells-supreme-court-epic-injunction story or write argument story from transcript

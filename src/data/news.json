@@ -1,5 +1,180 @@
 [
   {
+    "slug": "apple-tells-supreme-court-epic-injunction-never-barred-its-27-percent-link-fee",
+    "title": "Apple Tells Supreme Court Epic Injunction Never Barred Its 27% Link Fee",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-14T23:32:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/apple-tells-supreme-court-epic-injunction-never-barred-its-2.jpg",
+    "imageAlt": "The US Supreme Court building in Washington, DC",
+    "excerpt": "In its last brief before the January 11 argument, Apple says its 27% fee on web purchases was \"not close to the line\" of contempt. US iPhone apps can still link out commission-free for now.",
+    "keyTakeaways": [
+      "Apple filed its final merits brief in Apple v. Epic Games (No. 25-1311) on December 14, 2026, asking the Supreme Court to reverse the Ninth Circuit's December 2025 ruling that upheld a civil contempt finding over Apple's 27% commission and link design rules.",
+      "Apple's core argument: Epic itself conceded the 2021 injunction \"did not explicitly prohibit\" a new fee on purchases made outside an app, so there was at least a \"fair ground of doubt\" and no basis for contempt. Epic says Apple set the rate so developers would lose money on web sales.",
+      "Oral argument is set for Monday, January 11, 2027, with the US Solicitor General arguing too. Apple told the Court in August it charges no commission on link-out purchases and will not change that while the case is pending."
+    ],
+    "body": [
+      "Apple has filed its last word before the Supreme Court hears its App Store fight with Epic Games. The reply brief in Apple Inc. v. Epic Games, Inc., No. 25-1311, was submitted on December 14, 2026, by Apple's counsel of record Gregory G. Garre of Latham & Watkins. It ends with a one-line request: \"The Ninth Circuit's decision should be reversed.\" The Court granted review on June 30, 2026, limited to one question: whether a judge may hold a company in civil contempt for violating an injunction's \"spirit\" when the order is silent on the conduct at issue. Argument is set for Monday, January 11, 2027, and on December 7 the Court let the Solicitor General take part in the argument as a friend of the court.",
+      "The money at stake is Apple's cut of purchases that iPhone users make on a developer's website after tapping a link in an app. After the original injunction barred Apple from prohibiting such links, Apple allowed them but charged developers a 27% commission on link-out purchases made within seven days, versus the typical 30% on purchases through Apple's in-app system. A federal judge in California held Apple in contempt in April 2025, and the Ninth Circuit affirmed on December 11, 2025. Apple's brief says the key concession came from Epic: \"Epic conceded that the injunction 'did not explicitly prohibit' Apple from 'introducing a new fee on purchases made outside [an] app,'\" and it quotes the US government's brief that \"the 27% commission is not close to the line of civil contempt.\"",
+      "Apple also argues the fee only trims developer margins. Its example: a developer selling a $100 digital item pays $30 through Apple's in-app system or $27 on a link-out, plus payment processing either way. \"A rule that causes a firm to make less profit than it otherwise would have is hardly a prohibition,\" the brief says. On link design, Apple says the injunction stopped it from prohibiting buttons and links, not from regulating how they look. It asks the Court to vacate the Ninth Circuit's remand instructions, including what it calls an \"extraordinary statement purporting to limit Apple to its 'necessary costs'\" on link-out purchases, and says any new challenge to the commission should be brought as a new lawsuit rather than by modifying the old order.",
+      "Epic's November brief tells a different story. \"Apple knew exactly what it was doing,\" it opens, arguing Apple set the commission \"at a rate so high that app developers would lose money\" if customers paid outside Apple's system, and citing district court findings that Apple relied on a \"sham\" consultant report and that its Vice President of Finance \"outright lied under oath.\" Epic asks the Court to affirm, or, if it clarifies the contempt standard, to send the case back for the lower courts to apply it. Apple's reply calls Epic's approach a \"subjective standard\" that would turn contempt into a \"mind-reading exercise\" about a company's intentions.",
+      "What it means for iPhone users in the US: nothing changes before a ruling. In an August 13, 2026 filing, Apple told the Court that \"Apple is currently charging no commission on link-out purchases, and that will not change while the Court considers this case.\" That means US apps can link to web checkouts without Apple taking a cut. Justice Kagan denied Apple's request to pause the district court's remand proceedings the same day, so the trial judge can keep examining what Apple may charge. A win for Apple would wipe out the contempt finding and the \"necessary costs\" instruction, reopening the door to a commission on web purchases; a win for Epic keeps the zero-commission regime and the remand on track. For Apple's services revenue and margins, see /companies/aapl/."
+    ],
+    "sources": [
+      {
+        "label": "Supreme Court docket No. 25-1311, Apple Inc. v. Epic Games, Inc.",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1311.html"
+      },
+      {
+        "label": "Reply brief for petitioner Apple Inc. (Dec 14, 2026)",
+        "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/437546/20261214150942126_2026-12-14%20No.%2025-1311%20Apple%20Merits%20Reply%20Brief.pdf"
+      },
+      {
+        "label": "Brief for respondent Epic Games, Inc. (corrected, Nov 2026)",
+        "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/432659/20261119164224177_25-1311%20CorrectedRespBrf.pdf"
+      },
+      {
+        "label": "Apple reply in support of stay application No. 26A194 (Aug 13, 2026)",
+        "url": "https://www.supremecourt.gov/DocketPDF/26/26A194/418912/20260813114458159_2023-08-13%20SCOTUS%20No.%2026A194%20-%20Reply%20iso%20Application%20for%20Stay%20of%20District%20Court%20Proceedings.pdf"
+      },
+      {
+        "label": "Question presented, No. 25-1311",
+        "url": "https://www.supremecourt.gov/qp/25-01311qp.pdf"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Epic conceded that the injunction “did not explicitly prohibit” Apple from “introducing a new fee on purchases made outside [an] app,” JA549, as did the Ninth Circuit, Pet.App.34a n.9. The new commission is separate conduct, implicating different questions, from the anti-steering rules explicitly targeted by the injunction.",
+          "attribution": "Gregory G. Garre",
+          "role": "Counsel of Record for Apple Inc., Latham & Watkins (reply brief, Dec 14, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Apple v. Epic Games at the Supreme Court (No. 25-1311). Source: supremecourt.gov docket",
+          "headers": [
+            "Date",
+            "Step"
+          ],
+          "rows": [
+            [
+              "Dec 11, 2025",
+              "Ninth Circuit affirms contempt"
+            ],
+            [
+              "May 21, 2026",
+              "Apple files cert petition"
+            ],
+            [
+              "Jun 30, 2026",
+              "Review granted, Question 1 only"
+            ],
+            [
+              "Aug 13, 2026",
+              "Justice Kagan denies stay of remand"
+            ],
+            [
+              "Sep 14, 2026",
+              "Apple opening brief"
+            ],
+            [
+              "Nov 13, 2026",
+              "Epic brief"
+            ],
+            [
+              "Dec 14, 2026",
+              "Apple reply brief"
+            ],
+            [
+              "Jan 11, 2027",
+              "Oral argument"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Photo by Mr. Kjetil Ree., CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG"
+    }
+  },
+  {
+    "slug": "verizon-turns-on-iphone-handoff-at-10-a-month-to-share-one-number",
+    "title": "Verizon Turns On iPhone Handoff at $10 a Month to Share One Number",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-14T23:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/verizon-turns-on-iphone-handoff-at-10-a-month-to-share-one-n.jpg",
+    "imageAlt": "A Verizon retail store in Burlington, Vermont",
+    "excerpt": "Verizon now offers Apple's iPhone Handoff, which moves one phone number between two iPhones, for $10 a month. It needs iOS 27.3, released December 14.",
+    "keyTakeaways": [
+      "Verizon's iPhone page now says \"iPhone Handoff is now available on Verizon\" for $10/month on compatible iPhones running iOS 27.3, including iPhone 18 Pro and iPhone Duo.",
+      "Apple's support page now lists Verizon as the second US carrier after T-Mobile, with the note \"requires iOS 27.3 or later\"; Telekom in Germany and EE in the UK are the only others. AT&T is not listed.",
+      "The number is live on one iPhone at a time and switches when you unlock the other phone; calls, voicemail, messages and Find My location move with it, but your Apple Watch does not."
+    ],
+    "body": [
+      "Verizon has switched on iPhone Handoff, the iOS 27 feature that lets two iPhones share a single phone number. Verizon's iPhone Duo announcement, first published October 16, 2026 with the service listed as coming, now reads: \"iPhone Handoff is now available on Verizon.\" The price is unchanged: \"iPhone Handoff is available from Verizon for $10/month on compatible iPhones models running iOS 27.3.\" Verizon names the iPhone 18 Pro and the foldable iPhone Duo as examples of compatible models. Apple released iOS 27.3 on December 14, and Apple's own setup page now lists Verizon alongside T-Mobile with the line \"requires iOS 27.3 or later.\"",
+      "How it works, per Apple: the number is active on only one iPhone at a time, and switching is automatic. Unlock the phone you want to use and \"your phone number automatically becomes active on that device\"; the new phone shows \"Switched to this iPhone.\" Calls, voicemail, messages (iMessage, RCS or SMS) and Find My location follow the number, while other iCloud data syncs to both phones. Verizon pitches it for people who carry the pocketable iPhone Duo on the go and an iPhone 18 Pro for work.",
+      "Check the fine print before paying. Both iPhones need iOS 27 or later (iOS 27.3 for Verizon), the same Apple Account, Messages in iCloud, Wi-Fi during setup and an eSIM from a supported carrier. iPhone Handoff \"doesn't switch your Apple Watch to your other iPhone,\" so a watch paired to the other phone falls back to Wi-Fi or its own cellular connection. Some carrier settings such as call forwarding and caller ID can be changed only on the main iPhone, some Wallet items such as transit passes, IDs and corporate badges may work on only one device, and some banking apps may need approval on the original phone before they work on the second.",
+      "To set it up, choose \"Use Number on This iPhone and Another\" on the Set Up Cellular screen of a new iPhone, or later go to Settings, Cellular, Set Up Cellular or Add eSIM on the second phone, then pick which iPhone is the main device. Apple warns that you must contact your carrier to turn Handoff off, because deleting the eSIM may not stop the charges, so budget for the $10 every month until you call Verizon. Verizon's page does not say which plans qualify, so confirm eligibility in the My Verizon app or a store before enrolling.",
+      "The wider picture: Apple's list of supported carriers is still short. In the US it is T-Mobile and Verizon; abroad, only Telekom in Germany and EE in the UK. AT&T customers cannot use the feature yet. At $120 a year, the fee is a new recurring cost on top of a two-iPhone setup that already starts with the iPhone Duo; for Apple's device business, see /companies/aapl/, and for the security fixes in the iOS 27.3 update Verizon requires, see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/."
+    ],
+    "sources": [
+      {
+        "label": "Verizon News: Verizon launches iPhone Duo pre-orders (iPhone Handoff section)",
+        "url": "https://www.verizon.com/about/news/iphone-duo-verizon-offers"
+      },
+      {
+        "label": "Apple Support: Set up iPhone Handoff",
+        "url": "https://support.apple.com/en-us/127274"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "iPhone Handoff carrier support, per Apple Support (Dec 14, 2026)",
+          "headers": [
+            "Country",
+            "Carrier",
+            "Note"
+          ],
+          "rows": [
+            [
+              "USA",
+              "T-Mobile",
+              "iOS 27 or later"
+            ],
+            [
+              "USA",
+              "Verizon",
+              "iOS 27.3 or later, $10/month"
+            ],
+            [
+              "Germany",
+              "Telekom",
+              ""
+            ],
+            [
+              "United Kingdom",
+              "EE",
+              ""
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_modern_Verizon_retail_store_in_Burlington,_Vermont.jpg"
+    }
+  },
+  {
     "slug": "apple-holds-back-siri-recap-and-live-rewind-from-watchos-27-3-release",
     "title": "Apple Holds Back Siri Recap and Live Rewind From watchOS 27.3 Release",
     "category": "Devices & Gaming",
