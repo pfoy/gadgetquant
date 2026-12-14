@@ -1,5 +1,361 @@
 [
   {
+    "slug": "google-finds-netscaler-bootkit-used-since-2025-that-survives-upgrades",
+    "title": "Google Finds NetScaler Bootkit Used Since 2025 That Survives Upgrades",
+    "category": "Device Security",
+    "publishedAt": "2026-12-14T14:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/google-finds-netscaler-bootkit-used-since-2025-that-survives.jpg",
+    "imageAlt": "Citrix office building with glass facade and parked cars in Fort Lauderdale, Florida",
+    "excerpt": "Google says suspected China-linked spies planted a bootkit on Citrix NetScaler gateways that restores itself after firmware upgrades. Upgrading alone will not clean an infected box.",
+    "keyTakeaways": [
+      "Google Threat Intelligence Group and Mandiant said on December 10, 2026 that PLUME CASTLE (formerly UNC6851), a suspected China-nexus espionage group, hit telecom, aerospace and other organizations in North America and Europe between July 2025 and July 2026.",
+      "Its FLASHHILL bootkit replaces /flash/boot/loader on NetScaler appliances, and a trojanized tar tool called SMOKEHILL puts it back during firmware upgrades. Google says upgrades and 'clear ns config full' resets will not remove it.",
+      "Google names no NetScaler CVE, only a 'suspected NetScaler vulnerability'. The group also used SharePoint zero-day CVE-2026-56164, patched in July 2026 and listed in CISA's known-exploited catalog since July 14."
+    ],
+    "body": [
+      "A suspected Chinese espionage group broke into Citrix NetScaler gateways and left behind a bootkit that comes back after the appliance is upgraded, Google Threat Intelligence Group (GTIG) and Mandiant reported on December 10, 2026. Google tracks the group as PLUME CASTLE (formerly UNC6851) and says its activity overlaps with what Microsoft calls Storm-2562. The intrusions Google studied ran between July 2025 and July 2026 and targeted \"telecommunications, aerospace, and other organizations in North America and Europe,\" with intellectual property stolen from some victims. Google assesses the motive as intelligence gathering, not crime.",
+      "The NetScaler implant, FLASHHILL, is a C-based bootkit that replaces the appliance's bootloader at /flash/boot/loader and hooks the FreeBSD boot sequence. NetScaler loads a fresh root filesystem into memory on every boot and keeps only /flash and /var, so FLASHHILL re-infects that in-memory system each time the box starts. A normal firmware upgrade should wipe it, because the upgrade writes a clean bootloader from bootloader.tgz. Google found the attackers had beaten that too: a second tool, SMOKEHILL, is a trojanized copy of the bsdtar 3.4.2 archiver that replaces /usr/bin/tar in memory. When it sees bootloader.tgz being unpacked, it copies the infected loader aside, lets the upgrade finish, then moves the infected loader back. Google's conclusion: \"neither standard NetScaler firmware upgrades nor standard configuration resets (clear ns config full) will remove FLASHHILL.\" One FLASHHILL build was compiled in May 2025.",
+      "How the attackers got in is less clear. Google says the group \"compromised perimeter NetScaler appliances via a suspected NetScaler vulnerability\" and does not name a CVE, affected firmware builds or whether the bug was a zero-day. Once inside, the group added hidden content-switching and authentication policies to /nsconfig/ns.conf that skip login when a request carries a secret value in custom headers named Sec-Fetch-VpnAuth or Sec-Fetch-Vpnmfa. The other route in was Microsoft SharePoint: Google says the group exploited CVE-2026-56164, an authentication bypass, as a zero-day in May 2026, before Microsoft's July 2026 fix. Microsoft's advisory marks that bug as exploited, and CISA added it to its Known Exploited Vulnerabilities catalog on July 14, 2026. The three Citrix NetScaler entries CISA has added since September (CVE-2026-88771, CVE-2026-88772 and CVE-2026-88779) are not linked to this campaign in Google's report.",
+      "What NetScaler admins should do: check /nsconfig/ns.conf, its backups and HA sync logs for 'add cs policy' or 'add authentication Policy' rules that reference Sec-Fetch-VpnAuth or Sec-Fetch-Vpnmfa, and inspect /flash/boot/loader, /flash/nsconfig/.sigchk.disabled, /netscaler/nsstart.sh, /netscaler/nsstartpe.sh and /etc/httpd.conf for tampering. Google warns that a \"No Compromise Detected\" result from NetScaler's indicator-of-compromise tool \"does not guarantee an appliance is clean.\" Citrix's own incident guide, CTX694799, says that if its IoC v7 scan flags FLASHHILL or SMOKEHILL, customers should \"raise a support ticket.\"",
+      "Cleaning an infected appliance means rebuilding it, not upgrading it. For virtual VPX appliances, Google says to destroy the virtual machine and disk and deploy a fresh instance from trusted media running patched firmware. SDX hosts need a factory reset, which Google says clears the bootkit, before VPX instances are redeployed. For physical MPX boxes, \"engage NetScaler Support for recovery assistance,\" because self-service resets and upgrades do not reliably clear the loader. In every case, restore only configurations known to predate the compromise and rotate the nsroot password, key encryption keys, TLS certificates and keys, and LDAP, RADIUS and Active Directory service credentials. Citrix adds that rebuilt systems should be watched \"for at least 90 days after recovery.\"",
+      "SharePoint server owners should confirm they are on Subscription Edition build 16.0.19725.20434, SharePoint 2019 build 16.0.10417.20175 or SharePoint 2016 build 16.0.5561.1001 or later, and Google advises rotating ASP.NET MachineKey values twice after patching if compromise is suspected. Microsoft's patch history and other exploited Microsoft bugs are on our /security/microsoft/."
+    ],
+    "sources": [
+      {
+        "label": "Google Threat Intelligence Group and Mandiant: PLUME CASTLE deploys FLASHHILL bootkit and COLDSTART (Dec 10, 2026)",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework"
+      },
+      {
+        "label": "Citrix (Cloud Software Group) CTX694799: Steps to take if NetScaler ADC is suspected to be compromised",
+        "url": "https://support.citrix.com/external/article/CTX694799/steps-to-take-if-netscaler-adc-is-suspec.html"
+      },
+      {
+        "label": "Microsoft Security Update Guide: CVE-2026-56164",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56164"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How FLASHHILL survives on a NetScaler appliance. Source: Google Threat Intelligence Group and Mandiant, Dec 10, 2026",
+          "headers": [
+            "Event",
+            "Normal result",
+            "With FLASHHILL and SMOKEHILL"
+          ],
+          "rows": [
+            [
+              "Reboot",
+              "Root filesystem reloaded clean from image",
+              "Bootkit in /flash/boot/loader re-infects it"
+            ],
+            [
+              "Firmware upgrade",
+              "Clean loader written from bootloader.tgz",
+              "SMOKEHILL backs up and restores the bad loader"
+            ],
+            [
+              "clear ns config full",
+              "Configuration reset",
+              "Bootkit not removed"
+            ],
+            [
+              "VPX rebuild from trusted media",
+              "Fresh appliance",
+              "Removed (Google's advice)"
+            ],
+            [
+              "SDX factory reset",
+              "Fresh host",
+              "Clears the bootkit, per Google"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Recovery by NetScaler platform. Sources: Google GTIG/Mandiant and Citrix CTX694799",
+          "headers": [
+            "Platform",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "VPX (virtual)",
+              "Destroy VM and disk, redeploy from trusted media on patched firmware"
+            ],
+            [
+              "SDX",
+              "Factory reset, then redeploy patched VPX instances"
+            ],
+            [
+              "MPX (physical)",
+              "Contact NetScaler Support; resets and upgrades may not clear it"
+            ],
+            [
+              "All",
+              "Restore pre-compromise config only, rotate all secrets, monitor 90 days"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Coolcaesar at en.wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Citrix_headquarters.jpg"
+    }
+  },
+  {
+    "slug": "microsoft-blocks-365-spoofing-trick-that-let-phishers-pose-as-101-brands",
+    "title": "Microsoft Blocks 365 Spoofing Trick That Let Phishers Pose as 101 Brands",
+    "category": "Device Security",
+    "publishedAt": "2026-12-14T14:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/microsoft-blocks-365-spoofing-trick-that-let-phishers-pose-a.jpg",
+    "imageAlt": "Building 92 entrance on Microsoft's Redmond campus with the Microsoft sign in front",
+    "excerpt": "Phishers abused Microsoft 365 mail settings to send emails that passed SPF and DMARC as 101 real brands. Microsoft says it has blocked the pattern; no user action is needed.",
+    "keyTakeaways": [
+      "Guardio Labs says a campaign starting in October 2026 used attacker-owned Microsoft 365 tenants to send mail as 101 brands, including GitHub, Accenture, Hilton, American Airlines and UBS, with SPF and DMARC passing at Gmail.",
+      "Guardio reported it to Microsoft on November 9; it says Microsoft confirmed it December 5 and fixed it December 6. Microsoft's advisory ADV260002 (December 10) describes a worldwide containment rule in Defender for Office 365.",
+      "No customer action is needed for the fix. Because the mail used the brand's real address and passed checks, readers should judge links and urgent requests, not the sender line."
+    ],
+    "body": [
+      "Microsoft has shut down a way for scammers to send phishing emails that looked, to receiving mail systems, like genuine mail from big companies. Researchers at Guardio Labs, in a write-up published December 14, 2026, said a campaign that started in October 2026 sent \"spoofed emails from 101 major brands,\" naming GitHub, Accenture, Hilton, American Airlines and UBS among them. The emails used each brand's real address and passed SPF and DMARC, the standard checks inboxes use to tell real senders from fakes. \"Gmail shows no warning, and nothing looks out of place,\" Guardio wrote.",
+      "No brand was hacked. According to Guardio, attackers set up their own Microsoft 365 tenants and chained ordinary Exchange Online features: an on-premises inbound connector that accepted mail without checking who owned the sender domain, and Enhanced Filtering for Connectors, which ran the SPF check against an IP address the attacker had planted in a forged header. Microsoft then recorded the passing result in an ARC seal signed by its own servers and relayed the mail out through its shared outbound pool. \"Microsoft's cryptographic seal is genuine, even though the attacker wrote the verdict inside it,\" Guardio's Shaked Biner wrote. Guardio says any domain whose SPF record trusts Microsoft's outbound servers was exposed, and that \"One in six of the world's top 10,000 domains were exposed.\"",
+      "The scale is partly an estimate. Guardio says \"over 50K of these emails surfaced in Guardio's visibility alone\" in two months, which it extrapolates to tens of millions worldwide. Between November 10 and December 9 it counted more than 40,000 emails across 76 brands. Lures it published included \"Your card was blocked. Log in now to cancel the block!\" and \"Your merge has conflicts. Click here to fix them.\"",
+      "Microsoft's advisory, ADV260002, published December 10, says the company \"deployed a containment rule worldwide in Microsoft Defender for Office 365 that causes mail matching this pattern to fail authentication checks at the receiving mail system,\" took action against the attacker tenants and is testing a longer-term safeguard in monitoring mode first. Guardio's timeline says it reported the issue on November 9, Microsoft confirmed it on December 5 and a fix went out on December 6, and that \"By December 6, it had gone silent.\" Microsoft says it found \"no evidence of unauthorized access to customer tenants, mailboxes or data\" and credits Guardio's Shaked Biner and Yuval Barkan. No CVE was assigned.",
+      "What to do: Microsoft says \"No customer action is required\" to get the protection, and it is not asking companies to turn off Enhanced Filtering for Connectors. For everyone else, the lesson is that a correct sender address and a clean inbox are not proof an email is real. Be wary of messages that push you to log in to unblock a card or fix an account problem, and open the site or app yourself instead of clicking. Domain owners should sign all outgoing mail with DKIM, move DMARC to quarantine or reject, and read DMARC aggregate reports, which Microsoft calls the best way to see mail claiming to come from your domain. More on Microsoft's security record is on our /security/microsoft/, and terms like DMARC are explained in our /glossary/."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Response Center: ADV260002, email spoofing through Exchange Online inbound connector configurations (Dec 10, 2026)",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
+      },
+      {
+        "label": "Guardio Labs: SoftSeal, Microsoft 365 flaw let attackers forge emails from major brands (Dec 14, 2026)",
+        "url": "https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "SoftSeal timeline. Sources: Guardio Labs and Microsoft ADV260002",
+          "headers": [
+            "Date (2026)",
+            "Event"
+          ],
+          "rows": [
+            [
+              "October",
+              "Campaign begins, per Guardio"
+            ],
+            [
+              "Nov 9",
+              "Guardio reports the flaw to Microsoft"
+            ],
+            [
+              "Nov 10 to Dec 9",
+              "Guardio sees 40,000+ emails across 76 brands"
+            ],
+            [
+              "Dec 5",
+              "Microsoft confirms the issue, per Guardio"
+            ],
+            [
+              "Dec 6",
+              "Fix deployed; campaign goes silent, per Guardio"
+            ],
+            [
+              "Dec 10",
+              "Microsoft publishes advisory ADV260002"
+            ],
+            [
+              "Dec 14",
+              "Guardio publishes its research"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Thus far, no evidence of unauthorized access to customer tenants, mailboxes or data has been found.",
+          "attribution": "Microsoft",
+          "role": "Security advisory ADV260002"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg"
+    }
+  },
+  {
+    "slug": "nvidia-and-amd-gpus-share-vram-in-free-linux-tool-cutting-training-time-20-percent",
+    "title": "Nvidia and AMD GPUs Share VRAM in Free Linux Tool, Cutting Training 20%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-14T14:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/nvidia-and-amd-gpus-share-vram-in-free-linux-tool-cutting-tr.jpg",
+    "imageAlt": "Close-up of an AMD Radeon RX 6800 XT graphics card showing its fans and heatsink",
+    "excerpt": "VRAMShare, an MIT-licensed Linux project, lets an RTX 3080 and a Radeon RX 6800 XT write into each other's memory. A small training test ran 20% faster per step.",
+    "keyTakeaways": [
+      "Developer Kamil Skowron's VRAMShare lets GPUs that CUDA will not link (mixed Nvidia generations, or Nvidia plus AMD Radeon) exchange data over PCIe directly instead of bouncing it through system RAM.",
+      "On an RTX 3080 12 GB plus Radeon RX 6800 XT, a 42 million parameter PyTorch DDP training step took 70.9 to 71.0 ms against 88.1 to 88.6 ms through system RAM, about 20% less time, on 2026-12-09.",
+      "It is Linux-only and experimental, needs a patched driver path and careful slot placement, does not merge the cards into one big GPU, and was slower in some setups, including with both AMD-Nvidia directions card to card."
+    ],
+    "body": [
+      "An open-source Linux project called VRAMShare lets an Nvidia GeForce card and an AMD Radeon card read and write each other's video memory directly, and its author's own benchmarks show a PyTorch training step finishing about 20% faster on a pair of 2020-era gaming cards. The project, published on GitHub by software engineer Kamil Skowron and created on November 25, 2026, targets machines where CUDA's own peer-to-peer link is not available: Nvidia cards of different generations, such as a Tesla V100 beside an RTX 3090, or an Nvidia card beside a Radeon. Normally, every byte one card sends the other takes a detour through system RAM.",
+      "The headline number comes from a test rig with an RTX 3080 12 GB and an XFX Radeon RX 6800 XT 16 GB, each on a PCIe 3.0 x4 link through a splitter on an MSI B550 board with a Ryzen 9 3900X and 8 GB of RAM, running Ubuntu 26.04 and Nvidia's 580 driver. In a distributed data parallel (DDP) training check of a 42 million parameter model, a step took 70.9 and 71.0 ms when the Radeon wrote straight into the RTX 3080's memory, against 88.1 and 88.6 ms through system RAM. That is roughly 20% less time per step. FSDP2 training fell from about 131 ms to 113 ms a step. In llama.cpp, running a 27B Qwen model too big for the RTX 3080 alone, VRAMShare's tensor-parallel mode added 12 to 16% to prompt reading and 1 to 3% to text generation over stock tensor parallel, after the author corrected an earlier, larger figure that turned out to be a llama.cpp bug.",
+      "The gains are narrow and conditional, and the repository says so. The 20% result only held with one direction card to card: with both directions going card to card, the same step took 94.2 ms, slower than system RAM, because two streams shared the processor's I/O die. The AMD card has to sit on CPU lanes, and on a split slot it needs Re-Size BAR switched on in the BIOS. Two cards on two CPU sockets read prompts 71% slower in one reader's report, and jobs across three or more GPU generations read prompts 8 to 19% slower. The cards are not fused into one GPU with a pooled memory, and nothing here speeds up games. A separate test that trained one LoRA on an RTX 3060 and an RX 6800 XT at 1.76 times the RTX 3060's speed routed its data through system RAM, so that gain comes from adding a second card, not from VRAMShare's direct sharing.",
+      "What owners need: Linux with a kernel built with PCIe peer-to-peer DMA support, either an opt-in option in VRAMShare's version of Nvidia's nvidia-drm module or a small amdgpu-side module, plus an experimental fork of Nvidia's NCCL library so programs like PyTorch, vLLM and llama.cpp can use the shared path without code changes. Tested Radeon cards are the RX 470, the RX 6800 XT and, in one reader's report, a Radeon AI PRO R9700 beside an RTX 3090 Ti; other cards and boards are untested. The project is under the MIT license, with the AMD-side kernel module under GPL version 2 because it uses GPL-only kernel functions. For two identical modern Nvidia cards, the author points to plain CUDA peer-to-peer as the simpler route.",
+      "The project lands as hobbyists push consumer GeForce cards into jobs Nvidia reserves for its data-center products and licensed software. In a separate project, open-iov-rs, a developer reports running four virtual machines at once on a single RTX 3090, each with its own 4 GB slice of memory and an unmodified Nvidia guest driver, without Nvidia's paid vGPU software; it is labeled experimental and asks owners to help test. Neither Nvidia nor AMD supports either setup. For the companies behind the hardware, see our /companies/nvda/ and /companies/amd/, and for terms like PCIe and VRAM, our /glossary/."
+    ],
+    "sources": [
+      {
+        "label": "VRAMShare repository and README (Kamil Skowron, GitHub)",
+        "url": "https://github.com/Cinderella-Man/vramshare"
+      },
+      {
+        "label": "VRAMShare benchmark results, Nvidia plus AMD",
+        "url": "https://github.com/Cinderella-Man/vramshare/blob/main/docs/results/amd.md"
+      },
+      {
+        "label": "VRAMShare results summary",
+        "url": "https://github.com/Cinderella-Man/vramshare/blob/main/docs/results/README.md"
+      },
+      {
+        "label": "open-iov-rs repository (GitHub)",
+        "url": "https://github.com/luke/open-iov-rs"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "RTX 3080 12 GB + Radeon RX 6800 XT, PyTorch training step time (two runs each, author's test rig, 2026-12-09)",
+          "headers": [
+            "Route",
+            "DDP step",
+            "FSDP2 step"
+          ],
+          "rows": [
+            [
+              "Through system RAM",
+              "88.1 / 88.6 ms",
+              "130.7 / 132.5 ms"
+            ],
+            [
+              "VRAMShare, Radeon writes into RTX 3080",
+              "70.9 / 71.0 ms",
+              "113.1 / 113.5 ms"
+            ],
+            [
+              "VRAMShare, both directions card to card",
+              "94.2 / 94.3 ms",
+              "137.5 / 139.2 ms"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Vitaly Zdanevich, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Amd-radeon-rx6800xt-from2020year-angle.jpg"
+    }
+  },
+  {
+    "slug": "azure-storage-failure-knocked-out-microsoft-cloud-services-for-11-hours",
+    "title": "Azure Storage Failure Knocked Out Microsoft Cloud Services for 11 Hours",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-14T14:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/azure-storage-failure-knocked-out-microsoft-cloud-services-f.jpg",
+    "imageAlt": "Aerial view of a Microsoft Azure datacenter campus near Wenatchee, Washington",
+    "excerpt": "Microsoft says Azure Storage failed across multiple regions from 17:20 UTC Dec 13 to 04:30 UTC Dec 14, taking VMs and databases with it. A faulty server agent was to blame.",
+    "keyTakeaways": [
+      "Microsoft's Azure status history says a subset of Azure Storage infrastructure in multiple regions failed between about 17:20 UTC on December 13 and 04:30 UTC on December 14, 2026, roughly 11 hours, also disrupting virtual machines and database services.",
+      "Microsoft blamed its Host Agent (RDAgent), which was crashing or failing to start with signs of memory corruption; it found no evidence of a cyberattack and is still investigating the exact change behind it.",
+      "The incident is mitigated. A preliminary post-incident review is due within 72 hours. It follows a Microsoft 365 outage in mid-November that knocked out Outlook, Teams and Copilot."
+    ],
+    "body": [
+      "Microsoft's cloud had its second major failure in about a month on Sunday. According to the company's own Azure status history (tracking ID YG6T-SK8), a subset of Azure Storage infrastructure across multiple Azure regions failed between approximately 17:20 UTC on Sunday, December 13 and 04:30 UTC on Monday, December 14, 2026, about 11 hours. Customers saw failed storage operations, higher latency and intermittent availability, and other Azure services that depend on that storage, \"including virtual machines and database services,\" were disrupted too. Microsoft has marked the incident mitigated.",
+      "Microsoft pinned the failure on the Host Agent, known as RDAgent, the software that manages the servers behind Azure Storage. The agent \"was unexpectedly terminating or failing to start,\" the status entry says, pushing servers into an unhealthy state where they could not serve storage requests. Engineers later found \"indications of memory corruption within the agent\" and stopped the activity that triggered the failures, but Microsoft says the investigation into \"the precise change and underlying mechanism\" is still ongoing. Early in the investigation it \"found no evidence that this incident was caused by a cybersecurity event.\"",
+      "Recovery was slow because the fix had to be applied server by server at first. Microsoft identified the suspected Host Agent problem at 19:15 UTC and paused deployments across its standard systems at 19:20 UTC, after which new server failures stabilized. A recovery procedure that reset the agent without a full reboot was validated at 20:11 UTC, but problems with recovery tooling and permissions slowed automation, and only 7% of affected storage scale units were mitigated in that phase. Automated recovery took over from 23:46 UTC, reaching about 97.8% of affected storage nodes by 00:28 UTC, and the remaining infrastructure recovered by 04:30 UTC.",
+      "Microsoft did not list every affected region or customer, and says the impact times describe the whole incident, with actual impact varying by customer. Because many apps, websites and company systems run on Azure, people may have seen failures in services that never mention Microsoft.",
+      "What to do: consumers do not need to take action, since the fault was on Microsoft's side; retry anything that failed during the window, such as uploads, saves or sign-ins to apps hosted on Azure. Businesses on Azure should check Azure Service Health for targeted notices, which Microsoft says it will send to customers still seeing impact, and set up Service Health alerts. A preliminary post-incident review is promised within 72 hours of full mitigation, with preventive actions in a final review.",
+      "The outage comes a month after a separate Microsoft 365 failure. Beginning Thursday, November 12, Outlook, Teams and Copilot went down for users in more than 70 countries and territories, according to Downdetector figures reported by the Boston Globe, before Microsoft said services were fully restored that Saturday. Microsoft said that problem \"was introduced by an issue during an earlier network capacity upgrade that surfaced,\" and found \"no indication\" of malicious activity."
+    ],
+    "sources": [
+      {
+        "label": "Azure status history, Azure Storage experiencing issues across multiple regions (Tracking ID YG6T-SK8)",
+        "url": "https://azure.status.microsoft/en-us/status/history/"
+      },
+      {
+        "label": "Boston Globe, Microsoft says services fully restored after hourslong global outage (Nov 14, 2026)",
+        "url": "https://www.bostonglobe.com/2026/11/14/business/microsoft-says-services-fully-restored-after-hourslong-global-outage/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "How Microsoft says the Azure Storage outage unfolded (UTC, from the Azure status history entry YG6T-SK8)",
+          "headers": [
+            "Time (UTC)",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "Dec 13, 17:20",
+              "Storage node failures begin in multiple regions"
+            ],
+            [
+              "19:15",
+              "Host Agent identified as suspected cause"
+            ],
+            [
+              "19:20",
+              "Deployments paused; new failures stabilize"
+            ],
+            [
+              "20:11",
+              "Recovery procedure validated; 7% of scale units fixed manually"
+            ],
+            [
+              "23:46",
+              "Automated recovery rolled out widely"
+            ],
+            [
+              "Dec 14, 00:28",
+              "About 97.8% of affected storage nodes restored"
+            ],
+            [
+              "04:30",
+              "Remaining infrastructure recovered"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Tedder, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wenatchee_washington_azure_datacenter_aerial_1.jpg"
+    }
+  },
+  {
     "slug": "meta-blames-internal-system-for-instagram-facebook-whatsapp-outage",
     "title": "Meta Blames Internal System as Instagram Outage Tops 180,000 Reports",
     "category": "OS & Software",
