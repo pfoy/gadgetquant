@@ -1,5 +1,209 @@
 [
   {
+    "slug": "etherscan-says-hackers-breached-its-servers-through-microsoft-iis-flaws",
+    "title": "Etherscan Says Hackers Breached Its Servers Through Microsoft IIS Flaws",
+    "category": "Device Security",
+    "publishedAt": "2026-12-14T17:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/etherscan-says-hackers-breached-its-servers-through-microsof.jpg",
+    "imageAlt": "Server room racks with cables and status lights",
+    "excerpt": "Etherscan says attackers exploited the NemesIIS and IIS2Bleed flaws on some of its servers. It has patched and rotated keys; users are told only to watch for phishing.",
+    "keyTakeaways": [
+      "Etherscan's status page said at 06:17 UTC on December 14, 2026 that it found 'instances of exploitation on some of our servers' tied to NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705).",
+      "It has applied patches and rotated security keys and credentials. It has not said how many servers were hit, what was accessed, or who did it; the investigation is ongoing.",
+      "Users are not asked to reset passwords or API keys. Etherscan says it will never ask for private keys, seed phrases or wallet recovery phrases, and warns of phishing and impersonation."
+    ],
+    "body": [
+      "Etherscan, the Ethereum blockchain explorer, says attackers exploited two newly patched Microsoft web server flaws on part of its infrastructure. In a notice on its status page posted at 06:17 UTC on December 14, 2026, the company said a review prompted by the NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) \"identified instances of exploitation on some of our servers.\" Microsoft fixed both bugs on December 8, as we covered in /news/microsoft-fixes-1329-flaws-as-active-nemesiis-zero-day-hits-windows/.",
+      "Etherscan says it has applied the security patches, rotated \"security keys and credentials\" and is hardening its infrastructure, but that \"our investigation into the scope and potential impact of the incident remains ongoing.\" The notice, still marked Investigating, does not say how many servers were affected, which flaw was used where, who the attackers were, or whether any user data was touched.",
+      "For users, Etherscan's own advice is limited to fraud warnings: \"Etherscan will never ask for your private keys, seed phrases or wallet recovery phrases,\" and people should be careful with unsolicited emails, messages and links claiming to come from Etherscan, watch for phishing, impersonation and fake websites, and check they are on its official sites. The notice does not ask anyone to change passwords or regenerate API keys. Developers who want to be cautious can rotate their own Etherscan API keys, but that is a precaution, not something Etherscan has requested.",
+      "The two flaws differ. NemesIIS is the serious one: Microsoft rates CVE-2026-142748 a critical 9.8, a code injection bug in the .NET Framework that lets an unauthenticated attacker run code over the network, and marks it as exploited. CISA added it to its known exploited catalog on December 9 with a December 12 federal deadline and \"Known\" ransomware use. CVE-2026-145705 is a 7.5-rated HTTP.sys out-of-bounds read that can disclose information; Microsoft's entry still lists it as not exploited, and it was not in CISA's catalog as of the December 11 release. Etherscan's notice is the first public claim we have seen of it being used in a real breach.",
+      "Etherscan is not alone. UK firm Infrawatch reported on December 11 that one actor, which it says almost certainly used the AI-driven attack framework ARTEX or a fork, planted working web shells on 81 US government servers across 65 federal, state and local bodies between December 9 and 10, with full SYSTEM control on 31. Infrawatch did not name any victim. It says the shells could extract ASP.NET secret keys and that in one case the actor took database secrets from a county land-records server.",
+      "What IIS admins should do now: install Microsoft's December .NET Framework security update (a separate package from the Windows cumulative update) and the December Windows update that fixes HTTP.sys, then restart. Patching does not change ASP.NET machine keys, so Infrawatch and Sophos both advise generating new keys on any server that was exposed and invalidating existing sessions. Hunt for w3wp.exe launching cmd.exe or powershell.exe and for new .aspx, .ashx or .asmx files since December 8. Sophos notes Windows Server 2012 and 2012 R2 get no fix and should be upgraded or pulled off untrusted networks. Track the federal deadlines on our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "Etherscan status page: Security Incident Disclosure, NemesIIS & IIS2Bleed",
+        "url": "https://status.etherscan.io/incidents/q6ybsk24b2rw"
+      },
+      {
+        "label": "Microsoft Security Update Guide: CVE-2026-142748",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      },
+      {
+        "label": "Microsoft Security Update Guide: CVE-2026-145705",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "Infrawatch: ARTEX NemesIIS campaign compromised 81 U.S. government servers",
+        "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+      },
+      {
+        "label": "Sophos advisory SA-20261210 (NemesIIS)",
+        "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261210-nemesiis"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "The two flaws Etherscan named (MSRC data; CISA catalog 2026.12.11)",
+          "headers": [
+            "CVE",
+            "Component",
+            "CVSS",
+            "Microsoft: exploited",
+            "CISA catalog"
+          ],
+          "rows": [
+            [
+              "CVE-2026-142748 (NemesIIS)",
+              ".NET Framework (ASP.NET)",
+              "9.8",
+              "Yes",
+              "Added Dec 9, due Dec 12"
+            ],
+            [
+              "CVE-2026-145705 (IIS2Bleed)",
+              "Windows HTTP.sys",
+              "7.5",
+              "No",
+              "Not listed"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "Our investigation into the scope and potential impact of the incident remains ongoing.",
+          "attribution": "Team Etherscan",
+          "role": "Status page notice, December 14, 2026"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Florian Hirzinger - www.fh-ap.com, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg"
+    }
+  },
+  {
+    "slug": "house-defense-bill-could-bar-asml-from-servicing-chip-tools-in-china",
+    "title": "House Defense Bill Could Bar ASML From Servicing Chip Tools in China",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-14T17:38:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/house-defense-bill-could-bar-asml-from-servicing-chip-tools-.jpg",
+    "imageAlt": "ASML headquarters building in Veldhoven, the Netherlands",
+    "excerpt": "The MATCH Act, now Section 10323 of the House defense bill, would push the Netherlands and Japan to stop servicing chip tools in Chinese fabs. The Rules Committee meets on it today.",
+    "keyTakeaways": [
+      "The MATCH Act's chip-tool rules sit in Section 10323 of H.R. 11244, the FY2027 defense bill. The House rejected its first rule 197-224 on December 10, and the Rules Committee meets again at 4:00 PM on December 14.",
+      "The text names all deep ultraviolet (DUV) immersion lithography machines, ASML's main China product, plus hybrid bonding and through-silicon via tools, and adds a license requirement for servicing tools in Chinese fabs, including remote software updates.",
+      "If the Netherlands or Japan do not match US rules within 150 days (one 90-day waiver allowed), Commerce must extend US jurisdiction over their equipment. The Dutch cabinet told parliament in May it opposes that extraterritorial reach."
+    ],
+    "body": [
+      "A US bill that would force allies to cut off China's access to older chipmaking tools, and to the service crews that keep them running, goes back before the House Rules Committee at 4:00 PM on Monday, December 14, 2026, the same day President Trump opens the G20 leaders' summit at Trump National Doral Miami (December 14 to 15). The measure is the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. Rep. Michael Baumgartner (R-WA) introduced it as H.R. 8170 on April 2, 2026, and the House Foreign Affairs Committee ordered it reported 36-8 on April 22. Sen. Pete Ricketts (R-NE) filed the Senate version, S. 4281, on April 13 with Sens. Andy Kim, Jim Risch and Democratic Leader Chuck Schumer among 15 cosponsors; it has not moved out of the Senate Banking Committee. The live version is now Section 10323 of H.R. 11244, the FY2027 defense authorization bill introduced December 8. The House rejected the rule to debate that bill 197-224 on December 10, so leaders need a new rule before the 119th Congress ends on January 3, 2027.",
+      "What the text covers: within 90 days of enactment, Commerce and State must list \"key chokepoint\" semiconductor manufacturing equipment, which must include all deep ultraviolet (DUV) immersion lithography machines (Export Control Classification Number 3B993.f.1), tools under ECCNs 3B001 and 3B002, advanced through-silicon via deposition and etch tools, and advanced hybrid bonding and thermocompression bonding equipment. Older dry DUV scanners are excluded. The review must also consider cryogenic etch, cobalt deposition, electrostatic chucks, RF power generators, advanced optics and lasers. Countries of concern are the four \"covered nations\" in US defense law: China, Russia, Iran and North Korea. For those, the bill wants license requirements with a presumption of denial, plus a license requirement for \"servicing,\" defined to include in-person or remote installation, calibration, repair, software or firmware updates, training and troubleshooting. Fabs that already exist and are owned by companies headquartered outside those countries are carved out of the countrywide controls.",
+      "The part aimed at ASML and its Japanese peers is the deadline. Commerce and State must certify within 150 days whether each \"allied supplier country\" has adopted harmonized controls. If one has not, Commerce must issue rules asserting US jurisdiction over chokepoint tools produced in that country, a countrywide license requirement, and a servicing ban for tools in Chinese \"covered facilities.\" A single waiver can add up to 90 days. The provision sunsets after five years. The introduced House bill named five Chinese chipmakers whose fabs would all be covered (Huawei, SMIC, Hua Hong, CXMT and YMTC); the defense-bill version instead defines covered facilities by ownership and existing US end-user restrictions as of October 1, 2026. ASML's most advanced extreme ultraviolet (EUV) machines are already barred from China, so immersion DUV sales and servicing of the installed base are what is at stake.",
+      "The Dutch government has opposed this since spring. In a May 12, 2026 answer to parliament, Trade Minister Sjoerd Sjoerdsma wrote that the cabinet views the MATCH Act \"met zorg\" (with concern) and is against \"de extraterritoriale werking\" (the extraterritorial effect) of the proposal, adding that each country is responsible for its own export control law and that the servicing rules could stop companies from maintaining machines already delivered without a license. ASML said in a statement reported by CNBC on December 14 that it is \"concerned about the potential unintended consequences of this approach to the expansion of export controls\" and that the impact \"will depend heavily on alignment with relevant governments.\" CNBC also reported that Sjoerdsma lobbied in Washington last week and that Prime Minister Rob Jetten plans to raise the bill with Trump at the G20. The White House did not comment to CNBC.",
+      "What it means for devices: nothing changes for phones, PCs or graphics cards on sale today, and the bill does not touch EUV-made chips such as Nvidia's AI accelerators built by TSMC outside China. The target is China's ability to keep expanding mature and multi-patterned advanced-node output with Western tools. If the provision is enacted and allies do not align, ASML engineers could need a US license to service immersion DUV scanners in covered Chinese fabs, and new immersion DUV shipments to those fabs would face a presumption of denial. The same defense bill also carries the Chip Security Act's location-verification rules for exported AI chips; see /news/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill/. Nvidia's audited numbers are on our /companies/nvda/."
+    ],
+    "sources": [
+      {
+        "label": "H.R. 11244 (FY2027 NDAA) text, Sec. 10323, govinfo",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/xml/BILLS-119hr11244ih.xml"
+      },
+      {
+        "label": "H.R. 8170 MATCH Act bill status (Library of Congress via govinfo)",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml"
+      },
+      {
+        "label": "S. 4281 MATCH Act bill status (govinfo)",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml"
+      },
+      {
+        "label": "House Rules Committee: meeting announcement for December 14, 2026",
+        "url": "https://rules.house.gov/"
+      },
+      {
+        "label": "House Clerk Roll Call 351 (December 10, 2026)",
+        "url": "https://clerk.house.gov/votes/2026351"
+      },
+      {
+        "label": "Rep. Baumgartner: MATCH Act introduction release (April 2, 2026)",
+        "url": "https://baumgartner.house.gov/2026/04/02/baumgartner-introduces-bipartisan-bill-to-tighten-controls-on-sensitive-chipmaking-equipment/"
+      },
+      {
+        "label": "Tweede Kamer: Minister Sjoerdsma's answers on the MATCH Act (May 12, 2026)",
+        "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1903.pdf"
+      },
+      {
+        "label": "City of Doral: G20 Leaders' Summit, December 14-15, 2026",
+        "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+      },
+      {
+        "label": "CNBC: ASML statement and Dutch lobbying (December 14, 2026)",
+        "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What Section 10323 of H.R. 11244 would control. Source: bill text, govinfo",
+          "headers": [
+            "Item",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "DUV immersion lithography (3B993.f.1)",
+              "Must be on chokepoint list"
+            ],
+            [
+              "Dry DUV lithography",
+              "Excluded"
+            ],
+            [
+              "3B001/3B002 tools, TSV etch and deposition",
+              "Must be on chokepoint list"
+            ],
+            [
+              "Hybrid and thermocompression bonders",
+              "Must be on chokepoint list"
+            ],
+            [
+              "Servicing in Chinese covered fabs",
+              "License required, incl. remote updates"
+            ],
+            [
+              "Allied tools if no harmonized rules",
+              "US jurisdiction after 150 days (+90 waiver)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "For too long, our export controls have been a patchwork of entity-based restrictions that Beijing easily bypasses using front companies. At the same time, U.S. restrictions on SME are stronger than those of our close allies and partners.",
+          "attribution": "Pete Ricketts",
+          "role": "US Senator (R-NE), Senate sponsor of the MATCH Act"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: A ansems, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg"
+    }
+  },
+  {
     "slug": "google-finds-netscaler-bootkit-used-since-2025-that-survives-upgrades",
     "title": "Google Finds NetScaler Bootkit Used Since 2025 That Survives Upgrades",
     "category": "Device Security",

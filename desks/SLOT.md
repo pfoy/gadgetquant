@@ -72,6 +72,8 @@ First run `python3 desks/news_figures.py` if any story has a pending `figure.fet
 ```bash
 bash desks/publish.sh <slug1> <slug2> ...
 ```
+**If `git status` shows uncommitted non-newsroom changes (another session's site work), never build from this tree: it would deploy their unreleased pages.** Publish from a clean worktree instead: `git worktree add --detach <scratch>/gq-clean HEAD`, copy in `src/data/news.json` and the new `public/images/*.jpg`, symlink `node_modules`, run `publish.sh` there, copy the stamped `news.json` back, then `git worktree remove --force`.
+
 This automatically runs:
 1. `python3 desks/qa_news.py` (JSON schema, desk categories, exhibit schema + `NOTE visual:` advisories, 55-75 char headlines, zero em dashes, zero `news.google.com` links, 1200px JPG check)
 2. `npm run build`
