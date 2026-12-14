@@ -21,7 +21,7 @@ Schedule (every 3h at **:27 CET**, offset from sister newsrooms):
 | 18:27 | **FULL** | West Coast launch window (Apple, NVIDIA, AMD, Intel, Valve) |
 | 21:27 | **B** | Afternoon CISA KEV updates, Patch Tuesday / OOB fixes, CPSC recalls |
 
-**Coverage, not a quota.** Publish 3 to 5 strong stories on an active slot (more on a major FULL anchor, fewer on a quiet overnight slot). Never pad thin stories to hit a number. Never touch evergreen guides, calculators, or layout files during a newsroom run.
+**Coverage, not a quota.** Take every hit that clears `desks/HITS.md` step 2 (being too cautious costs us the Discover day 0-1 window). Publish 3 to 5 strong stories on an active slot (more on a major FULL anchor, fewer on a quiet overnight slot). Never pad thin stories to hit a number. Never touch evergreen guides, calculators, or layout files during a newsroom run.
 
 ## 0. Start of Slot
 1. `git status --short`: another session may be working here; only ever stage your own files. (Never push, so no pull is needed.)
@@ -43,7 +43,7 @@ python3 desks/hitscan.py "$S" --hours 8 > "$S/hits.txt"
 - Review `[no]` / `new` and `[maybe]` rows in `$S/desk_digest.md` and `$S/hits.txt`.
 - Deduplicate against `src/data/news.json` (never duplicate an existing slug or story angle). Also check what other publishers shipped: `git log --since="12 hours ago" --format="%h %an %s" -- src/data/news.json` and `git status --short` (another session may be mid-batch). Anything there is covered; a real new development is an update, not a new story.
 - Writers: launch general-purpose agents in parallel (1-2 leads each) told to follow `desks/WRITER_BRIEF.md`, each writing a JSON file you merge into `news.json`. Review their `verification` notes, drop anything unverified, then strip the `verification`/`coverCommons` keys.
-- Trace every candidate back to a **primary source** (CISA, CPSC, NVD, SEC EDGAR, official vendor newsroom/support doc, Jon Peddie Research). Never cite `news.google.com` redirects.
+- Trace every candidate back to a **primary source** (CISA, CPSC, NVD, SEC EDGAR, official vendor newsroom/support doc or status page, Jon Peddie Research). A named company spokesperson quoted in a reputable outlet, and original exclusive reporting by Bloomberg/Reuters/WSJ/FT/Nikkei/The Information, also count (attribute them). Never cite `news.google.com` redirects. Do not drop a big-name hit just because the company has no page of its own yet: see `desks/HITS.md` step 2.
 - Hard skips: affiliate deals/discounts, stock tips/price targets, startup VC funding rounds, opinion/reviews.
 
 ## 3. Write & Generate Covers
