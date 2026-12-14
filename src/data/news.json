@@ -1,5 +1,176 @@
 [
   {
+    "slug": "unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows",
+    "title": "Unpatched iPhone Flaw Lets Apps Read Other Apps' Data, Researcher Shows",
+    "category": "Device Security",
+    "publishedAt": "2026-12-14T11:20:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/unpatched-iphone-flaw-lets-apps-read-other-apps-data-researc.jpg",
+    "imageAlt": "Silver iPhone 17 Pro seen from the back",
+    "excerpt": "A researcher published hotd0g, an iOS sandbox escape that lets an app read and write other apps' data on iOS 15 to 27.3 RC. Apple lists no fix and no CVE yet, and no attacks are reported.",
+    "keyTakeaways": [
+      "On December 11, 2026, researcher lostfnm published hotd0g on GitHub, calling it \"a sandbox escape for iOS 15.0 to 27.3 (RC)\" and \"a 0 day\". It means unpatched and public, not seen in attacks: no attacks have been reported and no CVE number is assigned.",
+      "The bug chains a missing permission check in siriactionsd, the background service behind the Shortcuts app, with a path traversal in PhotosFileProvider. That gives an app read and write access to other apps' data containers, but not to Keychain, TCC privacy settings or live Health data, according to the write-up.",
+      "Apple's security releases page lists no fix as of December 14, and iOS 27.3 is still at RC build 24C65. Until a fix ships, delete sideloaded apps and \"no jailbreak\" file managers or tweak tools, and install iOS 27.3 once it is out."
+    ],
+    "body": [
+      "A working iPhone sandbox escape is now public, and Apple has not shipped a fix. On December 11, 2026, a researcher who goes by lostfnm posted a proof of concept called hotd0g on GitHub, describing it as \"a sandbox escape for iOS 15.0 to 27.3 (RC)\" and stating that \"as of writing, Hotd0g is a 0 day.\" Headlines calling it a zero-day are right only in that sense: it is unpatched and public. Nobody has reported it being used in attacks, and no CVE number has been assigned.",
+      "The iOS sandbox is the wall that keeps each app inside its own folder. According to the researcher's write-up, hotd0g gets around it with two bugs. The first is in siriactionsd, the background service that runs and syncs Shortcuts. One of its functions, resolveBookmarkData, resolves file bookmarks for any app that asks, skipping the permission check (allowFileBookmarksAccess) that its sister functions use. The second is a path traversal in PhotosFileProvider that reaches out of its own folder into other apps' data. Together they let an ordinary app read and write anything owned by the user account under /private/var/mobile/Containers, /private/var/mobile/Media and /private/var/mobile/Library. The researcher says Keychain, TCC (the privacy permissions database) and live Health data are excluded.",
+      "For owners, the risk is a malicious or compromised app quietly copying what other apps keep in their own folders: chat databases, cached documents, login tokens, and for crypto users, any wallet data stored as files rather than in the Keychain. The code is spreading fast. The original repository had 608 stars and 161 forks by midday on December 14, and more than 20 other public GitHub projects created since December 11 use the name, mostly file managers, app-data backup tools and customization hacks. The researcher says they reported the flaw to Apple on July 24, 2026 and published after the report stalled for five months.",
+      "Apple has not commented. Its security releases page (support.apple.com/100100) shows no iOS update since iOS 27.2.1 and 26.7.3 on November 9, and neither release note mentions a sandbox escape. Apple's developer releases page still lists iOS 27.3 as RC build 24C65 from December 7. We covered that RC in /news/apple-macos-27-3-and-ios-27-3-rc-add-ai-agent-locks-and-siri-limits/. The public 27.3 release is expected around now. Whether it fixes hotd0g will only be clear once Apple posts its security notes, and the researcher says the GitHub page will be updated when a fix lands.",
+      "What to do now: delete apps installed outside the App Store, through AltStore, SideStore or enterprise profiles, especially \"no jailbreak\" file browsers, app-data cleaners and theming tools, because several are built on this exploit or its November predecessor, worse_query. Install iOS 27.3 or later as soon as it appears in Settings, General, Software Update, then check Apple's notes for a Shortcuts or FileProvider fix. If you keep a crypto wallet recovery phrase in a note, screenshot or app file on your iPhone, move it offline. For Apple bugs that are confirmed to be under attack, see our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "lostfnm, hotd0g write-up and proof of concept (GitHub)",
+        "url": "https://github.com/lostfnm/hotd0g"
+      },
+      {
+        "label": "Apple security releases",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      {
+        "label": "Apple Developer releases (iOS 27.3 RC 24C65)",
+        "url": "https://developer.apple.com/news/releases/"
+      },
+      {
+        "label": "Apple, security content of iOS 27.2.1 and iPadOS 27.2.1",
+        "url": "https://support.apple.com/en-us/149715"
+      },
+      {
+        "label": "forcequitOS, worse_query (GitHub)",
+        "url": "https://github.com/forcequitOS/worse_query"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Public iOS sandbox escapes, status as of December 14, 2026 (researcher write-ups; Apple security releases page)",
+          "headers": [
+            "Flaw (CVE)",
+            "Component",
+            "Affected, per researcher",
+            "Fixed in",
+            "Exploited?"
+          ],
+          "rows": [
+            [
+              "hotd0g (no CVE)",
+              "siriactionsd (Shortcuts) + PhotosFileProvider",
+              "iOS 15.0 to 27.3 RC",
+              "No fix listed by Apple",
+              "No attacks reported; public code"
+            ],
+            [
+              "worse_query (no CVE)",
+              "App Group containers",
+              "iOS 26.0 to 26.7.2, 27.2",
+              "Not confirmed by Apple",
+              "No attacks reported; public code"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Olgierd Rudak, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_(2025-12-28).jpg"
+    }
+  },
+  {
+    "slug": "one-user-says-googles-antigravity-wrote-210-tb-to-their-mac-ssd",
+    "title": "One User Says Google's Antigravity Wrote 210 TB to Their Mac's SSD",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-14T11:15:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/one-user-says-googles-antigravity-wrote-210-tb-to-their-mac-.jpg",
+    "imageAlt": "A MacBook Air laptop, the kind of Apple silicon Mac where the 210 TB of writes was reported",
+    "excerpt": "A confirmed bug in Google's Antigravity coding tool rewrites a background task's whole log file about once a second. One Mac user reports roughly 210 TB of writes. It is still unfixed in the latest builds.",
+    "keyTakeaways": [
+      "On December 3, 2026, a developer on Google's AI Developers Forum reported that Antigravity 2.36.0 wrote roughly 210 TB to their Mac, including about 1.01 TB in one ten-minute window (1.69 GB/s), after a background task's log reached 1.71 GB.",
+      "The cause, confirmed by many independent measurements on Google's antigravity-cli GitHub tracker: while a background command keeps printing output, Antigravity rewrites that task's entire log file about once a second instead of adding the new lines. One test saw 287 GB written in about 3.5 hours for a 25 MB log.",
+      "Google has not shipped a fix. Desktop 2.40.0 (December 11) and CLI 1.5.30 (December 12) still reproduce it. A repository maintainer labeled the GitHub issue a bug and assigned it on December 14."
+    ],
+    "body": [
+      "Google's Antigravity, the company's agent-based AI coding app and command-line tool, has a logging bug that can write enormous amounts of data to a computer's SSD. In a December 3, 2026 post on Google's AI Developers Forum titled \"Antigravity is about to kill my SSD\", a user who goes by silent said a friend prompted them to check disk activity on a Mac bought a few months earlier, and found the drive had used 20% of its rated lifespan. macOS attributed about 1.01 TB of writes to Antigravity in a single ten-minute interval, an average of 1.69 GB/s, and the poster put the Antigravity process group's total at roughly 210 TB.",
+      "The mechanism is well documented. When Antigravity's agent runs a shell command in the background, it checks the command's output every second and, if anything changed, writes the whole accumulated output back to a task log (task-N.log under ~/.gemini/antigravity/brain for the desktop app, ~/.gemini/antigravity-cli/brain for the CLI) instead of appending the new bytes. In the forum case, a recursive search matched one JSON line about 245 MB long, the task ran for 46 hours and 37 minutes, and its log grew to 1.71 GB, so every new line cost a full rewrite. On Google's antigravity-cli GitHub repository, issue #1641 (filed November 18 against CLI 1.5.11 on Linux) measured 287 GB written in about 3.5 hours for a 25 MB log. Later testers there reported roughly one full-file rewrite per second on Linux, Windows 11 and Apple Silicon Macs, and one Linux tester using block-device counters showed the rewrites do reach the NVMe flash rather than being absorbed by the cache.",
+      "For scale, Samsung's 990 PRO data sheet rates the 1TB model for 600 TB written (TBW) and the 2TB model for 1,200 TB, with a 5-year limited warranty that ends at whichever limit comes first. Roughly 210 TB would be about 35% of the 1TB drive's rating. The forum poster did not name their Mac's SSD size or rating, and their totals come from macOS's own write attribution, not a drive-level reading, so treat the 210 TB figure as one user's measurement. The bug itself is not in doubt: more than a dozen developers have posted reproducible numbers on the GitHub issue, on versions up to Desktop 2.40.0 and CLI 1.5.30.",
+      "Google has not fixed it yet. The Antigravity changelog entries for 2.38.0 (December 3), 2.39.0 (December 8) and 2.40.0 (December 11) contain no fix for task-log rewrites or disk writes, and no Google reply appears in the December 3 forum thread. On December 14 a repository maintainer labeled issue #1641 as a bug against version 1.5.30 and assigned it, the first sign of triage beyond the \"performance\" label added in November. A separate, older issue (#1486) covers smaller extra writes from Antigravity's conversation database.",
+      "What to do now if you use Antigravity: watch long-running background commands (dev servers, test runners, training jobs) and cancel any task whose log keeps growing, or restart the app. A forum regular posted this command to find oversized logs on macOS or Linux: find \"$HOME/.gemini/antigravity/brain\" -path '*/.system_generated/tasks/task-*.log' -size +5M -exec ls -lh {} + (CLI users should check ~/.gemini/antigravity-cli/brain as well). Cap search output by bytes, for example with rg --max-columns or head -c, rather than head -n alone. Do not delete conversations/*.db or state.vscdb, which hold your sessions. To see how much life your SSD has used, read its SMART \"Percentage Used\" and \"Data Units Written\" values (smartctl -a on macOS or Linux, or a tool such as CrystalDiskInfo on Windows) and compare them with the drive's TBW rating. Our /guides/ and /glossary/ explain SSD endurance terms."
+    ],
+    "sources": [
+      {
+        "label": "Google AI Developers Forum: \"Antigravity is about to kill my SSD\" (Dec 3, 2026, with replies)",
+        "url": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954"
+      },
+      {
+        "label": "google-antigravity/antigravity-cli GitHub issue #1641",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+      },
+      {
+        "label": "Google AI Developers Forum: earlier Windows write-churn thread (Oct 2026)",
+        "url": "https://discuss.ai.google.dev/t/antigravity-is-quietly-writing-30-gib-day-to-my-ssd-a-wal-level-breakdown-of-where-it-goes/187421"
+      },
+      {
+        "label": "Google Antigravity changelog",
+        "url": "https://antigravity.google/changelog"
+      },
+      {
+        "label": "Samsung 990 PRO data sheet (Rev. 1.0)",
+        "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514072296.pdf"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Reported Antigravity write amplification (user measurements)",
+          "headers": [
+            "Report",
+            "Version",
+            "Log size",
+            "Data written"
+          ],
+          "rows": [
+            [
+              "Forum, Mac (Dec 3)",
+              "Desktop 2.36.0",
+              "1.71 GB",
+              "~1.01 TB in 10 min; ~210 TB total"
+            ],
+            [
+              "GitHub #1641 (Nov 18)",
+              "CLI 1.5.11, Linux",
+              "25 MB",
+              "287 GB in ~3.5 h"
+            ],
+            [
+              "Forum reply (Dec 13)",
+              "CLI 1.5.30, Linux",
+              "~4 MB",
+              "3.9 to 4.1 MB/s for ~2 B/s of output"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "During one ten-minute interval, macOS attributed approximately 1.01 TB of writes to Antigravity, averaging 1.69 GB/s.",
+          "attribution": "silent",
+          "role": "Original poster, Google AI Developers Forum, December 3, 2026"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: KKPCW（Kyu3）, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:M2_Macbook_Air_Midnight_model_-_1.jpg"
+    }
+  },
+  {
     "slug": "xbox-reverses-2-day-suspensions-triggered-by-a-profane-gta-vi-achievement",
     "title": "Xbox Reverses 2-Day Suspensions Triggered by a Profane GTA VI Achievement",
     "category": "Devices & Gaming",

@@ -4,3 +4,6 @@
 2026-12-14 21:00 CET | CISA KEV deadline for Vite CVE-2026-140097 | Check federal/developer remediation advisories and new KEV additions
 2027-01-05 18:00 CET | CES 2027 keynotes (NVIDIA, AMD, Intel, Qualcomm, Samsung) | Flagship GPU/CPU announcements, Wi-Fi 7, OLED monitor specs and pricing
 2026-12-17 09:27 CET | OnePlus Turbo 7 Pro launch (185 Hz display) | Confirm specs/price from OnePlus; only cover if it ships outside China
+2026-12-14 19:00 CET | iOS 27.3 security notes vs hotd0g | If Apple ships 27.3 notes, check for a siriactionsd/Shortcuts or PhotosFileProvider fix and update unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows (Fixed in column)
+2026-12-21 09:27 CET | Google apksim / Android apps on Mac | Retry only if Google documents it on developer.android.com
+2026-12-21 09:27 CET | Antigravity SSD write bug fix | Check antigravity changelog and GitHub issue 1641; update one-user-says-googles-antigravity-wrote-210-tb-to-their-mac-ssd if fixed
