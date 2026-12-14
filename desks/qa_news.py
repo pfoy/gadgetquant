@@ -179,6 +179,14 @@ def main() -> int:
         # Reader-first headlines: no "Stat: Generic Tag" / "Source: claim" colon formula (all stories, not only new ones).
         if re.search(r"\w[)%]?: \S", title):
             fails.append(f"FAIL: {slug} headline uses the colon-tag formula; write one plain sentence: {title}")
+        pa = str(art.get("publishedAt", ""))
+        try:
+            from datetime import datetime, timezone, timedelta
+            pdt = datetime.fromisoformat(pa.replace("Z", "+00:00"))
+            if pdt > datetime.now(timezone.utc) + timedelta(minutes=5):
+                fails.append(f"FAIL: {slug} publishedAt {pa} is in the future; publish.sh stamps the real publish time")
+        except ValueError:
+            fails.append(f"FAIL: {slug} publishedAt '{pa}' is not ISO 8601 UTC")
         if len(title) > 80:
             fails.append(f"FAIL: {slug} headline is {len(title)} chars (max 75 for new, 80 for any): {title}")
 

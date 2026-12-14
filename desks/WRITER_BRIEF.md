@@ -25,7 +25,7 @@ reader cannot get from a rewrite of someone else's article.
   "slug": "lowercase-hyphenated-from-title",
   "title": "55 to 75 characters, big name first + ONE concrete number/CVE/date",
   "category": "<exactly one of: Devices & Gaming | Silicon & Chips | Device Security | Battery Safety | OS & Software | Tech Economics>",
-  "publishedAt": "<ISO UTC time I give you>",
+  "publishedAt": "<leave as now, ISO UTC; publish.sh overwrites it with the real publish time>",
   "readTime": "4 min read",
   "author": "GadgetQuant <Desk name> Desk",
   "image": "", "imageAlt": "",

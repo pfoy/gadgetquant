@@ -6,6 +6,27 @@ cd "$(dirname "$0")/.."
 
 SLUGS_CSV=$(IFS=,; echo "$*")
 
+echo "== 0. Stamp publishedAt = now (UTC) on NEW slugs (not yet live); never back-date or future-date"
+STAMP=$(date -u +%Y-%m-%dT%H:%M:00Z)
+NEW_SLUGS=""
+for slug in "$@"; do
+  code=$(curl -s -o /dev/null -w "%{http_code}" "https://gadgetquant.com/news/$slug/")
+  if [ "$code" = "404" ]; then NEW_SLUGS+="$slug,"; fi
+done
+if [ -n "$NEW_SLUGS" ]; then
+  python3 - "$STAMP" "$NEW_SLUGS" <<'PY'
+import json, sys
+stamp, slugs = sys.argv[1], set(filter(None, sys.argv[2].split(",")))
+p = "src/data/news.json"
+n = json.load(open(p))
+for a in n:
+    if a["slug"] in slugs:
+        print(f"  stamped {a['slug']}: {a.get('publishedAt')} -> {stamp}")
+        a["publishedAt"] = stamp
+json.dump(n, open(p, "w"), ensure_ascii=False, indent=2)
+PY
+fi
+
 echo "== 1. Pre-build QA"
 if [ -n "$SLUGS_CSV" ]; then
   python3 desks/qa_news.py --slugs "$SLUGS_CSV"
