@@ -1,0 +1,771 @@
+{
+  "changesFromBaseline": {
+    "05179": [
+      "review or metadata"
+    ],
+    "06023": [
+      "review or metadata"
+    ],
+    "06245": [
+      "review or metadata"
+    ],
+    "10744": [
+      "review or metadata"
+    ],
+    "13739": [
+      "review or metadata"
+    ],
+    "14162": [
+      "review or metadata"
+    ],
+    "15249": [
+      "review or metadata"
+    ],
+    "16053": [
+      "review or metadata"
+    ],
+    "16126": [
+      "review or metadata"
+    ],
+    "23178": [
+      "review or metadata"
+    ]
+  },
+  "collisions": {
+    "A1061": [
+      "05179",
+      "06245"
+    ],
+    "A1078": [
+      "05179",
+      "06245"
+    ],
+    "A1079": [
+      "05179",
+      "06245"
+    ],
+    "A1647": [
+      "25011",
+      "25466"
+    ],
+    "A1652": [
+      "25011",
+      "25466"
+    ],
+    "E33A": [
+      "25227",
+      "26418",
+      "26610"
+    ],
+    "VGP-BPS26": [
+      "16197",
+      "17732"
+    ]
+  },
+  "counts": {
+    "battery pack": 53,
+    "bundled pack": 10,
+    "charger or accessory": 30,
+    "chemistry or scope unresolved": 20,
+    "host device": 4,
+    "incidental or packaging": 7,
+    "mixed power bank notice": 4,
+    "multifunction device": 6,
+    "other chemistry": 6,
+    "pending": 132,
+    "power bank": 45
+  },
+  "sources": {
+    "05179.html": {
+      "bytes": 81066,
+      "fileTimeUTC": "2026-12-14T16:01:32+00:00",
+      "sha256": "9b47a18f401e07456e59912b1ff2733ed530cbfdc755240ec9c4b68b373b371f",
+      "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Apple-Announce-Recall-of-iBook-and-PowerBook-Computer-Batteries"
+    },
+    "05204.html": {
+      "bytes": 76870,
+      "fileTimeUTC": "2026-12-14T16:01:32+00:00",
+      "sha256": "0c89db63730f03613af844a43bd87f2a724a1d278d9a623cb3528f842c3663c4",
+      "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Battery-Biz-Announce-Recall-of-Notebook-Computer-Batteries"
+    },
+    "05582.html": {
+      "bytes": 75188,
+      "fileTimeUTC": "2026-12-14T16:01:33+00:00",
+      "sha256": "be3520759254f72cef7475f3fc53d2252fc3c3dc34abcc095487c2e454e14414",
+      "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Belkin-Announce-Recall-of-Batteries-Sold-with-Bluetooth-GPS-Navigation-System"
+    },
+    "06007.html": {
+      "bytes": 79653,
+      "fileTimeUTC": "2026-12-14T16:01:33+00:00",
+      "sha256": "230fe7ac1236b8fe8c8bcdb1d6a8b629ead674708887306f9ab9189556da67ba",
+      "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Hewlett-Packard-Company-Announce-Recall-of-Notebook-Computer-Batteries"
+    },
+    "06023.html": {
+      "bytes": 77294,
+      "fileTimeUTC": "2026-12-14T16:01:33+00:00",
+      "sha256": "f76050d2eb0ea57146538aea3dcf901c6e13b97b041caa463cc84fadbfe25ee1",
+      "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Nikon-Inc-Announce-Recall-to-Replace-Rechargeable-Battery-Packs-Sold-with-Digital-SLR-Cameras"
+    },
+    "06092.html": {
+      "bytes": 83801,
+      "fileTimeUTC": "2026-12-14T16:01:32+00:00",
+      "sha256": "2678768602ac7251f81ea69aa29d820c907ffdf6f98c525e3af2238417e40aa8",
+      "url": "https://www.cpsc.gov/Recalls/2006/Polycom-Inc-Recalls-Conference-Phone-Batteries-for-Fire-Hazard"
+    },
+    "06145.html": {
+      "bytes": 75682,
+      "fileTimeUTC": "2026-12-14T16:01:31+00:00",
+      "sha256": "91dc84948988865ba5f821418d36eeef9eb96e96c7ddc792afb1afd54e96d09a",
+      "url": "https://www.cpsc.gov/Recalls/2006/HP-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "06231.html": {
+      "bytes": 82421,
+      "fileTimeUTC": "2026-12-14T16:01:31+00:00",
+      "sha256": "9a35442d59a2371be5d18c65182719008a1234607f9cfcdd7b5e14275c1ffbc2",
+      "url": "https://www.cpsc.gov/Recalls/2006/Dell-Announces-Recall-of-Notebook-Computer-Batteries-Due-To-Fire-Hazard"
+    },
+    "06245.html": {
+      "bytes": 81903,
+      "fileTimeUTC": "2026-12-14T16:01:31+00:00",
+      "sha256": "52f2029991280983519d3241102dcc9bfe0897330c5a48a169e4c83c1c2cac48",
+      "url": "https://www.cpsc.gov/Recalls/2006/Apple-Announces-Recall-of-Batteries-Used-in-Previous-iBook-and-PowerBook-Computers-Due-To-Fire-Hazard"
+    },
+    "06270.html": {
+      "bytes": 85793,
+      "fileTimeUTC": "2026-12-14T16:01:31+00:00",
+      "sha256": "a24b9e28860e2eb89735b2a7e7c44bbeaa1216645208887684b0b4612b35369c",
+      "url": "https://www.cpsc.gov/Recalls/2006/Lenovo-and-IBM-Announce-Recall-of-ThinkPad-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "07011.html": {
+      "bytes": 88603,
+      "fileTimeUTC": "2026-12-14T16:01:31+00:00",
+      "sha256": "fa6ca8c6ff9e950f9c08942a09bda18e5b77cc6f17ee2f0fe33dbfb01309de11",
+      "url": "https://www.cpsc.gov/Recalls/2007/Sony-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires"
+    },
+    "07101.html": {
+      "bytes": 80642,
+      "fileTimeUTC": "2026-12-14T16:01:33+00:00",
+      "sha256": "755e74f58f30b18970fd7940a770e7cb56936b42f7a32ee6794820485036a84f",
+      "url": "https://www.cpsc.gov/Recalls/2007/Battery-Packs-for-Toy-Vehicles-Recalled-by-JAKKS-Pacific-Due-to-Fire-Hazard"
+    },
+    "07118.html": {
+      "bytes": 78773,
+      "fileTimeUTC": "2026-12-14T16:01:30+00:00",
+      "sha256": "9541bd74b50127c2f6fa337be91cbc75e7f9cdb41d135f3b51363d80190487ce",
+      "url": "https://www.cpsc.gov/Recalls/2007/Lenovo-Recalls-ThinkPad-Notebook-PC-Extended-Life-Batteries-Due-to-Fire-Hazard"
+    },
+    "07167.html": {
+      "bytes": 81659,
+      "fileTimeUTC": "2026-12-14T16:01:30+00:00",
+      "sha256": "114200d2c2e8bdc0ac37ec0f5fc9963c8aa10ef75362ba6edb75f0aebd238fbb",
+      "url": "https://www.cpsc.gov/Recalls/2007/Acer-America-Corporation-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires"
+    },
+    "07219.html": {
+      "bytes": 77998,
+      "fileTimeUTC": "2026-12-14T16:01:33+00:00",
+      "sha256": "e5f02c48d7f8fa2aadecbae852a67c9c76c15a17599dbd2927df0e1ca9bb494c",
+      "url": "https://www.cpsc.gov/Recalls/2007/Gateway-Inc-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "07267.html": {
+      "bytes": 81263,
+      "fileTimeUTC": "2026-12-14T16:01:30+00:00",
+      "sha256": "b671a54ef106214efbff4ce39b8d2e1daea9dbb1ac8a24ee9eeab2020655cecb",
+      "url": "https://www.cpsc.gov/Recalls/2007/Toshiba-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "08297.html": {
+      "bytes": 73987,
+      "fileTimeUTC": "2026-12-14T16:01:30+00:00",
+      "sha256": "349188d9a1018f84cabd7d832885c0189316ae820ef131446cc5d42695620871",
+      "url": "https://www.cpsc.gov/Recalls/2008/Simmons-Kids-Recalls-Crib-Mattresses-Due-to-Entrapment-Hazard1"
+    },
+    "09035.html": {
+      "bytes": 83678,
+      "fileTimeUTC": "2026-12-14T16:01:29+00:00",
+      "sha256": "c7f2a4e4272f9e1ce4181409ffa8e46843e46c0ba0b880e3b8e10457daeff79d",
+      "url": "https://www.cpsc.gov/Recalls/2009/PC-Notebook-Computer-Batteries-Recalled-Due-to-Fire-and-Burn-Hazard"
+    },
+    "09045.html": {
+      "bytes": 74758,
+      "fileTimeUTC": "2026-12-14T16:01:29+00:00",
+      "sha256": "35009a9978d8a1ccd373d6627c9c76b404444cf9727f792c948d1fc327de0387",
+      "url": "https://www.cpsc.gov/Recalls/2009/Lithium-Ion-Batteries-Used-with-Bicycle-Lights-Recalled-By-DiNotte-Lighting-Due-to-Burn-Hazard"
+    },
+    "09221.html": {
+      "bytes": 81723,
+      "fileTimeUTC": "2026-12-14T16:01:29+00:00",
+      "sha256": "941ad5f0d0cfdfe848c5ac118263a5116823e9fba56453ea654f4da5a74141f3",
+      "url": "https://www.cpsc.gov/Recalls/2009/HP-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "10169.html": {
+      "bytes": 75028,
+      "fileTimeUTC": "2026-12-14T16:01:32+00:00",
+      "sha256": "de62d87938809b2bf0265ac0aa9a1e8358e8246a3cb8e3fb63715671646a3f10",
+      "url": "https://www.cpsc.gov/Recalls/2010/Mobile-Power-Packs-Recalled-By-Tumi-Due-to-Fire-Hazard"
+    },
+    "10240.html": {
+      "bytes": 81659,
+      "fileTimeUTC": "2026-12-14T16:01:26+00:00",
+      "sha256": "8b3d032ec63536dd0e32fa3c61d9bb04ea2fce9b6bf4b95c22ddb1a2fa0b3e49",
+      "url": "https://www.cpsc.gov/Recalls/2010/HP-Expands-Recall-of-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "10744.html": {
+      "bytes": 75520,
+      "fileTimeUTC": "2026-12-14T16:01:26+00:00",
+      "sha256": "83600713c080eb5437a75d90418ac578a2f4d116921debdad6133e16162bf612",
+      "url": "https://www.cpsc.gov/Recalls/2010/Tekkeon-Inc-Recalls-MyPower-ALL-Plus-External-Laptop-Batteries-Due-to-Fire-Hazard"
+    },
+    "11234.html": {
+      "bytes": 83541,
+      "fileTimeUTC": "2026-12-14T16:01:27+00:00",
+      "sha256": "9ad5b158b807ed01d610b8f360fbc080c9864189d74f86d34538dfcfc5116cfd",
+      "url": "https://www.cpsc.gov/Recalls/2011/HP-Expands-Recall-of-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+    },
+    "11734.html": {
+      "bytes": 74774,
+      "fileTimeUTC": "2026-12-14T16:01:27+00:00",
+      "sha256": "cdb6a8112dfd2918ef60a21ff53afc983a44ea010349023d36b52e838e0e99e7",
+      "url": "https://www.cpsc.gov/Recalls/2011/Lithium-Ion-Batteries-Used-with-Bicycle-Lights-Recalled-by-GeoManGear-Due-to-Fire-Hazard"
+    },
+    "12219.html": {
+      "bytes": 76425,
+      "fileTimeUTC": "2026-12-14T16:01:32+00:00",
+      "sha256": "e891b82b03b3d625b562e83e44599595f0072dc4047170f9df29603113bfa327",
+      "url": "https://www.cpsc.gov/Recalls/2012/Nikon-Recalls-Rechargeable-Battery-Packs-Sold-with-Digital-SLR-Cameras-Due-to-Burn-Hazard"
+    },
+    "12702.html": {
+      "bytes": 75777,
+      "fileTimeUTC": "2026-12-14T16:01:28+00:00",
+      "sha256": "832473b9d55932b1eac2f624d21fda2d8505611ff4a719308f9c11fa52f14d65",
+      "url": "https://www.cpsc.gov/Recalls/2012/Electric-Motion-Systems-LLC-Recalls-Lithium-Poly-Battery-Pack-Due-to-Fire-Hazard"
+    },
+    "12705.html": {
+      "bytes": 80332,
+      "fileTimeUTC": "2026-12-14T16:01:28+00:00",
+      "sha256": "948aa7fc59b9a00f4b26754b09653c1df012a42d547d2ae6b0cd4aebeb892f33",
+      "url": "https://www.cpsc.gov/Recalls/2012/Columbia-Sportswear-Recalls-Batteries-Sold-With-Jackets-Due-To-Fire-Hazard"
+    },
+    "13089.html": {
+      "bytes": 82407,
+      "fileTimeUTC": "2026-12-14T16:01:28+00:00",
+      "sha256": "6395d834a05d8cec26d5ccf60a732a49b9f53cbd50adaafbd9846dbaf10e2a80",
+      "url": "https://www.cpsc.gov/Recalls/2013/Columbia-Sportswear-Reannounces-Its-Recall-of-Batteries-Sold-With-Jackets-Due-To-Fire-Hazard"
+    },
+    "16148.html": {
+      "bytes": 72296,
+      "fileTimeUTC": "2026-12-14T16:01:32+00:00",
+      "sha256": "f46022e8a94a993529824d03a3a09f9e2aeb11dabfc625ebbdffb58c3c5ccd6c",
+      "url": "https://www.cpsc.gov/Recalls/2016/Brunton-Outdoors-Recalls-Battery-Packs"
+    },
+    "all.json": {
+      "byYear": {
+        "1973": 8,
+        "1974": 14,
+        "1975": 13,
+        "1976": 27,
+        "1977": 36,
+        "1978": 43,
+        "1979": 33,
+        "1980": 22,
+        "1981": 12,
+        "1982": 23,
+        "1983": 23,
+        "1984": 44,
+        "1985": 30,
+        "1986": 46,
+        "1987": 49,
+        "1988": 75,
+        "1989": 80,
+        "1990": 78,
+        "1991": 84,
+        "1992": 82,
+        "1993": 75,
+        "1994": 109,
+        "1995": 128,
+        "1996": 138,
+        "1997": 151,
+        "1998": 133,
+        "1999": 156,
+        "2000": 191,
+        "2001": 245,
+        "2002": 256,
+        "2003": 215,
+        "2004": 278,
+        "2005": 323,
+        "2006": 319,
+        "2007": 452,
+        "2008": 392,
+        "2009": 383,
+        "2010": 362,
+        "2011": 313,
+        "2012": 310,
+        "2013": 290,
+        "2014": 296,
+        "2015": 305,
+        "2016": 330,
+        "2017": 280,
+        "2018": 258,
+        "2019": 241,
+        "2020": 257,
+        "2021": 219,
+        "2022": 292,
+        "2023": 324,
+        "2024": 305,
+        "2025": 420,
+        "2026": 558
+      },
+      "bytes": 27976449,
+      "count": 10126,
+      "fileTimeUTC": "2026-12-14T16:01:22+00:00",
+      "first": "1973-06-08",
+      "last": "2026-12-10",
+      "missing": {
+        "Description": 2,
+        "Distributors": 8024,
+        "Hazards": 168,
+        "Images": 1638,
+        "Importers": 5897,
+        "Injuries": 1614,
+        "Manufacturers": 4704,
+        "Products": 0,
+        "Remedies": 1611,
+        "RemedyOptions": 5057,
+        "Title": 0
+      },
+      "sha256": "939d702fcbef2669c0a7d1431f5658c56d286fd49482eab1a6e5b42f2896914f",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json"
+    },
+    "anker.html": {
+      "bytes": 76449,
+      "fileTimeUTC": "2026-12-14T16:01:25+00:00",
+      "sha256": "f2352b49626c06a252b8af95cf3320215fe34a4b587c02a0a98505d479614adf",
+      "url": "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1"
+    },
+    "bank.json": {
+      "byYear": {
+        "2014": 1,
+        "2015": 1,
+        "2018": 2,
+        "2019": 4,
+        "2020": 2,
+        "2023": 3,
+        "2024": 5,
+        "2025": 10,
+        "2026": 6
+      },
+      "bytes": 110432,
+      "count": 34,
+      "fileTimeUTC": "2026-12-14T16:01:24+00:00",
+      "first": "2014-11-19",
+      "last": "2026-12-10",
+      "missing": {
+        "Description": 0,
+        "Distributors": 24,
+        "Hazards": 0,
+        "Images": 0,
+        "Importers": 13,
+        "Injuries": 0,
+        "Manufacturers": 22,
+        "Products": 0,
+        "Remedies": 0,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "d305ae25e6f15f6a410180e6ad0e7cdfdc3046c2635efef39d4a2dc6a1c807df",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=power%20bank"
+    },
+    "battery.json": {
+      "byYear": {
+        "1974": 1,
+        "1996": 2,
+        "1997": 1,
+        "2000": 3,
+        "2002": 2,
+        "2003": 1,
+        "2004": 1,
+        "2005": 1,
+        "2006": 1,
+        "2007": 1,
+        "2008": 2,
+        "2013": 1,
+        "2015": 1,
+        "2018": 1,
+        "2024": 1,
+        "2025": 1,
+        "2026": 3
+      },
+      "bytes": 63305,
+      "count": 24,
+      "fileTimeUTC": "2026-12-14T16:01:24+00:00",
+      "first": "1974-02-01",
+      "last": "2026-08-06",
+      "missing": {
+        "Description": 0,
+        "Distributors": 20,
+        "Hazards": 0,
+        "Images": 5,
+        "Importers": 16,
+        "Injuries": 4,
+        "Manufacturers": 8,
+        "Products": 0,
+        "Remedies": 4,
+        "RemedyOptions": 16,
+        "Title": 0
+      },
+      "sha256": "6d6b057da8719a671d1d267653f3f96c8ca8a25558fc2d284ae39b9fca6e073c",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=battery%20charger"
+    },
+    "casely.html": {
+      "bytes": 82870,
+      "fileTimeUTC": "2026-12-14T16:01:26+00:00",
+      "sha256": "0a55b5dce0963c5a774eb00e96af68cf33b5311103e218a46e5e0b69f0bb0f64",
+      "url": "https://www.cpsc.gov/Recalls/2026/Casely-Reannounces-Recall-of-Wireless-Portable-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Fatality-Reported-After-2025-Recall"
+    },
+    "charger.json": {
+      "byYear": {
+        "2023": 1,
+        "2024": 1,
+        "2025": 1,
+        "2026": 1
+      },
+      "bytes": 12984,
+      "count": 4,
+      "fileTimeUTC": "2026-12-14T16:01:24+00:00",
+      "first": "2023-07-06",
+      "last": "2026-04-09",
+      "missing": {
+        "Description": 0,
+        "Distributors": 3,
+        "Hazards": 0,
+        "Images": 0,
+        "Importers": 1,
+        "Injuries": 0,
+        "Manufacturers": 4,
+        "Products": 0,
+        "Remedies": 0,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "0270529dcc88c7fec144cf529e1178090598114aa7168a39fb7edf2126ec4ba6",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=portable%20charger"
+    },
+    "control.json": {
+      "byYear": {
+        "2025": 1
+      },
+      "bytes": 3815,
+      "count": 1,
+      "fileTimeUTC": "2026-12-14T16:01:23+00:00",
+      "first": "2025-06-12",
+      "last": "2025-06-12",
+      "missing": {
+        "Description": 0,
+        "Distributors": 1,
+        "Hazards": 0,
+        "Images": 0,
+        "Importers": 1,
+        "Injuries": 0,
+        "Manufacturers": 0,
+        "Products": 0,
+        "Remedies": 0,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "88d34894f05498e32dab697acd683e885ea1eb5633897b971b17fd131378f8db",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=25338"
+    },
+    "month.json": {
+      "byYear": {
+        "2025": 20
+      },
+      "bytes": 61544,
+      "count": 20,
+      "fileTimeUTC": "2026-12-14T16:01:22+00:00",
+      "first": "2025-09-04",
+      "last": "2025-09-25",
+      "missing": {
+        "Description": 0,
+        "Distributors": 11,
+        "Hazards": 0,
+        "Images": 0,
+        "Importers": 10,
+        "Injuries": 0,
+        "Manufacturers": 17,
+        "Products": 0,
+        "Remedies": 0,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "fdbef6d4dd2674343c56742885c99bb8c6922e0161164f6120834b3384304404",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2025-09-01&RecallDateEnd=2025-09-30"
+    },
+    "number.json": {
+      "byYear": {},
+      "bytes": 2,
+      "count": 0,
+      "fileTimeUTC": "2026-12-14T16:01:23+00:00",
+      "first": null,
+      "last": null,
+      "missing": {
+        "Description": 0,
+        "Distributors": 0,
+        "Hazards": 0,
+        "Images": 0,
+        "Importers": 0,
+        "Injuries": 0,
+        "Manufacturers": 0,
+        "Products": 0,
+        "Remedies": 0,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=25466"
+    },
+    "packs.json": {
+      "byYear": {
+        "1992": 1,
+        "1996": 1,
+        "1997": 1,
+        "2000": 2,
+        "2002": 1,
+        "2003": 1,
+        "2005": 5,
+        "2006": 2,
+        "2007": 3,
+        "2011": 1,
+        "2012": 2,
+        "2013": 1,
+        "2014": 2,
+        "2015": 3,
+        "2016": 6,
+        "2017": 2,
+        "2018": 1,
+        "2020": 2,
+        "2021": 3,
+        "2022": 2,
+        "2023": 1,
+        "2024": 1,
+        "2025": 1,
+        "2026": 4
+      },
+      "bytes": 149349,
+      "count": 49,
+      "fileTimeUTC": "2026-12-14T16:01:24+00:00",
+      "first": "1992-08-18",
+      "last": "2026-11-19",
+      "missing": {
+        "Description": 0,
+        "Distributors": 42,
+        "Hazards": 0,
+        "Images": 3,
+        "Importers": 16,
+        "Injuries": 4,
+        "Manufacturers": 29,
+        "Products": 0,
+        "Remedies": 3,
+        "RemedyOptions": 17,
+        "Title": 0
+      },
+      "sha256": "5a3cffc72386aa22bbfa5b54a457526969da97a2b14680fc637ea0a5e9346394",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=battery%20pack"
+    },
+    "power.json": {
+      "byYear": {
+        "1977": 1,
+        "1992": 1,
+        "2007": 1,
+        "2010": 1,
+        "2014": 1,
+        "2015": 1,
+        "2016": 1,
+        "2025": 1
+      },
+      "bytes": 23382,
+      "count": 8,
+      "fileTimeUTC": "2026-12-14T16:01:24+00:00",
+      "first": "1977-05-11",
+      "last": "2025-03-20",
+      "missing": {
+        "Description": 0,
+        "Distributors": 5,
+        "Hazards": 0,
+        "Images": 2,
+        "Importers": 5,
+        "Injuries": 2,
+        "Manufacturers": 2,
+        "Products": 0,
+        "Remedies": 2,
+        "RemedyOptions": 4,
+        "Title": 0
+      },
+      "sha256": "9a4a46f7f41a435951026d410d4459747852d4afa50cc045896b67a02be3e9d1",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=power%20pack"
+    },
+    "recalls.csv": {
+      "ambiguousNumbers": {
+        "": 3,
+        "00016": 2,
+        "00026": 2,
+        "00061": 2,
+        "01124": 2,
+        "01127a": 2,
+        "02125": 2,
+        "08312": 2,
+        "09097": 2,
+        "09145": 2,
+        "09236": 2,
+        "09247": 2,
+        "09767": 2,
+        "10135": 2,
+        "10238": 2,
+        "10239": 2,
+        "10278": 2,
+        "11230": 2,
+        "12244": 2,
+        "12274": 2,
+        "15253": 2,
+        "76035": 2,
+        "78074": 2,
+        "91113": 3,
+        "96142": 2,
+        "99119b": 2,
+        "99123b": 2
+      },
+      "apiOnly": [
+        "00013a",
+        "00013b",
+        "00016a",
+        "00016b",
+        "00026a",
+        "00026b",
+        "00061a",
+        "00061b",
+        "00061d",
+        "01005",
+        "01127b",
+        "06063",
+        "07143",
+        "10236",
+        "13721",
+        "16255",
+        "21730",
+        "23207",
+        "25010",
+        "75034",
+        "76043",
+        "86047",
+        "86052",
+        "96040",
+        "99003a",
+        "99010a",
+        "99068b"
+      ],
+      "bytes": 18591608,
+      "count": 10178,
+      "directoryOnly": [
+        "",
+        "00013",
+        "00016",
+        "00026",
+        "00061",
+        "00190",
+        "00193",
+        "00194",
+        "00501",
+        "06086",
+        "08396",
+        "09099",
+        "09175",
+        "09323",
+        "10073",
+        "11203",
+        "11315",
+        "12126",
+        "12179",
+        "14238",
+        "16 255",
+        "16039",
+        "21121",
+        "22048",
+        "23456",
+        "25016",
+        "25163",
+        "25466",
+        "26282",
+        "26418",
+        "26439",
+        "26760",
+        "75035",
+        "76041s",
+        "76068S",
+        "83041",
+        "98167",
+        "99003",
+        "99010",
+        "99020",
+        "99068",
+        "99089",
+        "99100",
+        "99107",
+        "99111",
+        "99117",
+        "99119",
+        "99123",
+        "99133",
+        "99163"
+      ],
+      "fileTimeUTC": "2026-12-14T16:01:25+00:00",
+      "sha256": "64996c245ab1b727e298cb5c91c3c0f967dc1d0557c7e274cdccc0a3216e2dd9",
+      "url": "https://www.cpsc.gov/s3fs-public/recall-data/recalls_recall_listing.csv"
+    },
+    "recent.json": {
+      "byYear": {
+        "2025": 420,
+        "2026": 558
+      },
+      "bytes": 3045310,
+      "count": 978,
+      "fileTimeUTC": "2026-12-14T16:01:22+00:00",
+      "first": "2025-01-02",
+      "last": "2026-12-10",
+      "missing": {
+        "Description": 0,
+        "Distributors": 625,
+        "Hazards": 2,
+        "Images": 0,
+        "Importers": 482,
+        "Injuries": 1,
+        "Manufacturers": 749,
+        "Products": 0,
+        "Remedies": 1,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "b0554171f6a591cf346ab7243cce62da35da04749db4964e339591565d6e8080",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2025-01-01"
+    },
+    "second.json": {
+      "byYear": {},
+      "bytes": 2,
+      "count": 0,
+      "fileTimeUTC": "2026-12-14T16:01:23+00:00",
+      "first": null,
+      "last": null,
+      "missing": {
+        "Description": 0,
+        "Distributors": 0,
+        "Hazards": 0,
+        "Images": 0,
+        "Importers": 0,
+        "Injuries": 0,
+        "Manufacturers": 0,
+        "Products": 0,
+        "Remedies": 0,
+        "RemedyOptions": 0,
+        "Title": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26418"
+    }
+  }
+}

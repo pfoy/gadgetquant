@@ -1,0 +1,81 @@
+---
+import { sample, compareCosts, money } from '../lib/ownership.mjs';
+const result=compareCosts(sample);
+const options=[
+  {name:'Keep or repair',fields:{repair:'Repair quote',keepResale:'Final resale',keepFees:'Taxes and fees',keepInsurance:'Insurance',keepInterest:'Financing charges'}},
+  {name:'Replace',fields:{purchase:'Purchase price',sale:'Sale or trade today',newResale:'Final resale',newFees:'Taxes and fees',newInsurance:'Insurance',newInterest:'Financing charges'}},
+];
+---
+<section id="decision">
+  <h2>What would each option cost from today?</h2>
+  <p>First check <a href="/recalls/">recalls</a>, <a href="/security/phone-support/">software support</a> and whether each option can run the apps you need. A lower cost cannot determine whether a device is safe or usable.</p>
+  <p>Start with these hypothetical US dollar amounts or enter your own quotes. Ignore what you originally paid. Use the same end date for both options.</p>
+  <details class="repair">
+    <summary>US Galaxy S24 screen repair prices · December 14, 2026</summary>
+    <p><a href="https://www.samsung.com/us/support/cracked-screen-repair/">Samsung US</a> suggested $174 for the base Galaxy S24, $199 for the S24+ and $259 for the S24 Ultra for front-screen repair. These prices exclude taxes and fees and can vary by location. A full module also includes the frame and battery. Samsung showed no module price for the base S24.</p>
+    <p>The screen-only service requires inspection. A damaged frame, swollen battery or another hardware failure can rule it out. Ask the service provider about eligibility, parts in stock and the final total. A listed service says little about the difficulty of a home repair.</p>
+    <p>Check warranty and protection coverage first. Samsung describes a limited 90-day repair warranty. That does not establish coverage for the original damage. Enter what you would actually pay, including any deductible, and count tax only once. The sample below stays hypothetical.</p>
+  </details>
+  <form id="cost-choice">
+    <label>Months from today <input name="months" type="number" min="1" max="120" step="1" required value={sample.months}/></label>
+    <div class="grid-2">
+      {options.map(o=><fieldset class="card">
+        <legend>{o.name}</legend>
+        {Object.entries(o.fields).map(([name,label])=><label>{label}
+          <input type="number" required name={name} value={sample[name]/100} step="0.01" min="0" max="1000000"/>
+        </label>)}
+      </fieldset>)}
+    </div>
+    <p>Enter total charges across the whole period. Include tax, coverage and fees once. Use only the interest and financing fees when the full purchase price is already included. If your quote already deducts a trade, enter zero for the sale today. Use zero for costs that do not apply.</p>
+    <button type="reset">Restore example</button>
+    <output role="status" aria-live="polite" aria-atomic="true">Keep {money(result.keep)} · Replace {money(result.replace)} · Replacement minus keeping {money(result.difference)}</output>
+    <noscript>The figures show the example. Enable JavaScript to recalculate.</noscript>
+  </form>
+  <p>At the break-even quote, both paths cost the same. The scenarios below the totals reduce one final resale estimate at a time by 20%, rounded to cents. A positive difference means replacement costs more. A negative difference means it costs less. These are hypothetical changes.</p>
+  <details><summary>Check the calculation</summary>
+    <p>Keeping costs the repair plus extras less the final sale. Replacing costs the purchase plus extras less the proceeds from selling your current device today and the replacement at the end. Use net proceeds after selling expenses. A negative total means projected proceeds exceed future spending.</p>
+    <p>Over 24 months, $100 minus $30 leaves $70 to keep. A $600 purchase minus $150 today and $220 at the end leaves $230 to replace. The $160 difference works out to $6.67 per month. This simple cash comparison excludes discounting and assumes both options last the period.</p>
+  </details>
+</section>
+<script>
+  import { sample, compareCosts, money } from '../lib/ownership.mjs';
+  const form=document.querySelector<HTMLFormElement>('#cost-choice')!;
+  const out=form.querySelector('output')!;
+  function render() {
+    const values={...sample};
+    for (const key of Object.keys(sample)) {
+      const field=form.elements.namedItem(key) as HTMLInputElement;
+      if (!field.validity.valid) {
+        out.textContent='Complete all fields. Use 1 to 120 whole months and nonnegative dollar amounts up to $1 million with at most two decimal places.';
+        return;
+      }
+      values[key]=Math.round(field.valueAsNumber*(key==='months'?1:100));
+    }
+    const r=compareCosts(values);
+    out.textContent=[
+      'Keep '+money(r.keep)+' · Replace '+money(r.replace),
+      'Replacement minus keeping '+money(r.difference)+' · '+money(r.monthly)+' per month',
+      r.breakEven<0?'Even a free repair leaves a higher cost to keep.':'Break-even repair quote '+money(r.breakEven),
+      'Current device resale falls 20% → difference '+money(r.lowerKeep),
+      'Replacement resale falls 20% → difference '+money(r.lowerNew),
+    ].join('\n');
+  }
+  form.addEventListener('input',render);
+  form.addEventListener('reset',()=>queueMicrotask(render));
+  form.addEventListener('submit',event=>{event.preventDefault();render()});
+  render();
+</script>
+<style>
+  section {margin-bottom:36px}
+  p {max-width:80ch}
+  .repair {margin:20px 0;padding:16px;border:1px solid var(--border);border-radius:8px}
+  fieldset {min-width:0;margin:0}
+  legend {font-size:1.15rem;font-weight:700}
+  label {display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:460px;margin:10px 0;font-weight:600}
+  input {min-width:0;width:40%;padding:10px;border:1px solid var(--ink-muted);border-radius:6px;color:var(--ink);font:inherit;text-align:right}
+  output {display:block;margin:16px 0;background:var(--surface-alt);padding:18px;font-size:1.1rem;font-weight:700;line-height:1.7;white-space:pre-line}
+  summary,button {cursor:pointer;font:inherit;color:var(--violet);font-weight:600}
+  button {padding:10px 16px;border:1px solid;border-radius:6px;background:white}
+  :focus-visible {outline:3px solid var(--violet);outline-offset:3px}
+  @media(max-width:680px){.grid-2{grid-template-columns:1fr}}
+</style>

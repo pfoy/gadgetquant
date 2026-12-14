@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
 import kevData from '../data/cisa_kev.json';
-import recallsData from '../data/cpsc_recalls.json';
+import { recalls } from '../lib/recalls';
 import hwData from '../data/hardware_companies.json';
 
 interface Props {
@@ -78,15 +78,15 @@ const schemas = [orgSchema, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonL
     ))}
   </head>
   <body>
-    <div class="lab-bar" aria-label="Live hardware security, recall, and silicon telemetry">
+    <div class="lab-bar" aria-label="Hardware security, recall, and silicon telemetry">
       <div class="container lab-inner">
         <a href="/security/" class="lab-item">
           <span class="lab-tag">CISA KEV</span>
-          <span class="lab-val">{kevData.totalCount.toLocaleString()} CVEs ({kevData.added2026} in 2026)</span>
+          <span class="lab-val">{kevData.totalCount.toLocaleString()} CVEs ({kevData.addedThisYear} in {kevData.year})</span>
         </a>
         <a href="/recalls/" class="lab-item">
           <span class="lab-tag">CPSC TECH</span>
-          <span class="lab-val">{recallsData.electronicsCount} Recalls ({recallsData.batteryRecallCount} Battery)</span>
+          <span class="lab-val">{recalls.count} indexed · {recalls.battery} battery mentions</span>
         </a>
         <a href="/companies/" class="lab-item">
           <span class="lab-tag">SEC 10-K</span>

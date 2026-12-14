@@ -1,0 +1,1493 @@
+{
+  "00073": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "09aea0b0a3ba7c20cf888c866baff5e9d49f8d8102b98f58ba8d21760228bb96"
+  },
+  "00100": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "e5fd54408b40274ef49bb17fa591a19be3e626124c0528623bd39e28e94846e4"
+  },
+  "01010": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "d54fb48d879833cc9034b3427646bd1e35b5592dd04796b66985ac4824269780"
+  },
+  "01022": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "0ccc10a51f1014634a3c307eb2c64aca21024944c5076181513c78b60cce39cd"
+  },
+  "01057": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "b65961818763fd58f6db8af0baaf508364d2e61fc97f26b2ab4091afbb3159d2"
+  },
+  "02250": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "01d01f1c94c4540e4dd96ad022848b03f8b28f6c8ca5f38698bef1016d70e70d"
+  },
+  "02546": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "other chemistry",
+    "version": "b6fba4d67ecf37cece1ab8657289ae6c6bb606920b3c9d67ec053bda9e14e7e0"
+  },
+  "03082": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "f6f8aacf8aca33db71e66d333faf67b6a95f043d6f67dd49faa38b7a0197d7a1"
+  },
+  "03113": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "b368a195a57d7121b07cfd6ac8a4d333134261ab649c3b97238b431eacfd5cb6"
+  },
+  "03509": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "37aed29cd316a94fb5bbb751584697fdc5263aed97a5f4c5da2d7bcf251a5742"
+  },
+  "04160": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "5bb849f3f97c503dcb12cef58f5229bef314bb295a5723bbbfcd7105a5337f1c"
+  },
+  "05179": {
+    "brand": "Apple",
+    "modelSource": "api.Description",
+    "models": [
+      "A1061",
+      "A1078",
+      "A1079"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Check the battery serial range for each model in the 2005 notice. The 2006 notice covers different ranges.",
+    "version": "c65f0dcad83c779913fdbe59a64f2df2282eeabe6ec78690d080f27dff1eed7c"
+  },
+  "05187": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "7c16ec3108c8532f4cf7550a5ed3495d358700fa15670605227c5f2fa67aea46"
+  },
+  "05194": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "036f351dd91ae6e29f6f2a165233e49497b67bb741732eb3a9dd03961bb895b8"
+  },
+  "05204": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "57a8fecf0cc303ad6fd1500694d620bda9db798cbdb0b7c1d3582ba83a3085dd"
+  },
+  "05582": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "2c9733ee97b43c6a4ae918cdd1e02a9b3425f09b0e24074ff65a38c2dc69e831"
+  },
+  "06007": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "fbd82774f85a8a3ff30ffc99e2e0d0374946b5b46018154ba763fb167c353204"
+  },
+  "06023": {
+    "brand": "Nikon",
+    "modelSource": "api.Description",
+    "models": [
+      "EN-EL3"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Check the battery label. Camera model alone cannot identify the pack.",
+    "version": "58f39e3c2a57d159f1dfff9f14eb8cba9d5657e013272e26f322713459a870a8"
+  },
+  "06060": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "3b2584c890f29da0670eda7556d0b5cc73a06220c05715119b1dac09a87243ca"
+  },
+  "06092": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "1963b2895bdce029b2429aa8a62bbd5a5a938149a316a3cfa4a146127a678dd4"
+  },
+  "06120": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "32dad7376c4ff8792b1aa314159614ff99a11d43b5aac1612c89cafec68d8a8b"
+  },
+  "06134": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "other chemistry",
+    "version": "8d16fc0f1cb21e69dab73620cbf6d3861978145d6f026b2f74ce923d85f2834e"
+  },
+  "06139": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "4f4697f704f85a72a75dd5c6d14f078dbdd0d81ee44cfebe4ce148e013827f3b"
+  },
+  "06145": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "627dee8c63e39385180adaebfcd93c4aec0590d3a850458b13eb6145269a1c80"
+  },
+  "06231": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "0350085edfbb08c3b3eb66bfe6f03c0be732dcdf3b75fa801c943fe4032dd849"
+  },
+  "06245": {
+    "brand": "Apple",
+    "modelSource": "api.Description",
+    "models": [
+      "A1061",
+      "A1079",
+      "A1078",
+      "A1148"
+    ],
+    "relationships": {
+      "05179": "shares codes"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Use the 2006 table to match the battery model and serial range. Check the separate 2005 notice too.",
+    "version": "9badb3273e8ad4c69eed55aa025082c517761ec113485fbadb42c39af727dfbc"
+  },
+  "06270": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "93f72e512197f419992b73ca88f83c73e03df8228d23168d22f87cc02756c671"
+  },
+  "07011": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "822922c960702d7aea7d5f8e3d402e1859e6cab9a57c09003f3a06611c0989e6"
+  },
+  "07101": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "5fb38be4ca2d776bc02eb93aed81a0f7fb2658ef4399f980d38bce2d0c522b50"
+  },
+  "07118": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "4cb7e1856700c5739e77a1f9e37d481b818ed79fe1c8487a7ba7413830a46dd1"
+  },
+  "07167": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "aa3175d7eef8092fb3fcd06c30cbcb09ad62b7f2a25faccb806913c20e1e7ac1"
+  },
+  "07219": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "31d127cb2387ad75f1022bd39c39a830010bdf2bd8b417ab6e497dde8ef36e7a"
+  },
+  "07234": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "other chemistry",
+    "version": "3f31a0ee39ceca4bf715661b875417716e586fcd767f71e0102d07c5e765f70b"
+  },
+  "07267": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "57b86555c2bd1a7dfd7af2bb51cc5f384d4c4aeceb73a82b5a7b6252a33e1d71"
+  },
+  "08297": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "5fc07033edfbac742672fe9d60b9d1f1a21f523b32f4d2926b253d4cb36e7970"
+  },
+  "08511": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "fb01377eb1c7726259acee2e479aa9352826cad1e5797bc90e4d2adc5b1d056b"
+  },
+  "08513": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "e2863c1e7cc2da987eec885a65f393818dd21f79ea2968dad7111eac71ab8102"
+  },
+  "08558": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "f338832e00d95176c7aa64849fd4b970ac430042a3bcaa714f15c2d55a1bec5a"
+  },
+  "09013": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "d6fb332f67154dc89bb766e72347fa95c869f9810c7f26ffaca3f5c36f4ce661"
+  },
+  "09035": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "8ad039fc3fc7521e4b37534162dafa9176690262f868f17267c6b6ed90c57a15"
+  },
+  "09045": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "a5d146f5da4d583b643569dac4a2837e255e354aa6ee979bb6249146642bba1f"
+  },
+  "09221": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "fb32f744aa90afc5590921a9f485b7b8c8f56d1c4b47d44333aa7712587cfdcf"
+  },
+  "10169": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "d45e570fea35dd420ecd5d40de417a47e99141ace480b1f932618dbff7ef44dc"
+  },
+  "10240": {
+    "models": [],
+    "relationships": {
+      "09221": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "cb68a54b2c1de381be83ccdb8e2932ff34277cf14355f1cf07a247f8d8b62d92"
+  },
+  "10744": {
+    "brand": "Tekkeon",
+    "modelSource": "api.Description",
+    "models": [
+      "MP3750"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "The model number is on the label on the back.",
+    "version": "a5f0b7748404fbe128349fcb008d7cf1c1b8722dff3b745adf2e822f0aad2956"
+  },
+  "11234": {
+    "models": [],
+    "relationships": {
+      "09221": "expands",
+      "10240": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "47e6b45487c278d463d8ddde38319e9fb68be173c46e922af64a4dfa8ac5cd9f"
+  },
+  "11734": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "30b270f688fd677f7ca836ba60891f7fb43d52c2e85a671aaad827dff6224e6b"
+  },
+  "12015": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "fe3008193d9d82206644b4acca6c075e76a6f42398edc0429a1d8af45030a152"
+  },
+  "12063": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "other chemistry",
+    "version": "1167a919768cd97be62f55f1dd54a3b2519bd6e3d5677ca961df00558072e96f"
+  },
+  "12153": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "fb60a249942295db81c5f90be32af3b49cccd627153ff4d77cefa9dcac2d9ad7"
+  },
+  "12219": {
+    "brand": "Nikon",
+    "modelSource": "api.Description",
+    "models": [
+      "EN-EL",
+      "15"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Only lot codes E and F.",
+    "version": "fdd04d28bcb4d38f4213457adb52c12b5c99fa3700299a4d736d2c9cc97bd5ca"
+  },
+  "12267": {
+    "models": [],
+    "relationships": {
+      "12063": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "other chemistry",
+    "version": "a20baef62cb0b0536b2c25dee911012f1a84d58246c7b9efe7e0995c6e623e94"
+  },
+  "12702": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "97ccbfb9a10533eaf4ea22e87d1370ddcc5fc6e75f579b6ce35c280c6439d73e"
+  },
+  "12705": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "a04ba41466a75ae7633166415659b960f6f3a0ce17284811291afdbcd5bfbd4a"
+  },
+  "13089": {
+    "models": [],
+    "relationships": {
+      "12705": "reannounces"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "0f9591d53a72ed15dc4870cf445bc4587d1989d5e3467d0cb5682d761b03bdc6"
+  },
+  "13124": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "8cf50d36f56d13b02a99929d746aa68f8ed9c7e0546f4f58d2a184b05bf9c2bd"
+  },
+  "13239": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "6214ac9594388c9bad1529761e48cd7472bbf8e15da2383012decfb36092109d"
+  },
+  "13739": {
+    "brand": "ATG",
+    "modelSource": "api.Description",
+    "models": [
+      "MC-MBOOK13B",
+      "MC-BOOK13W"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Check the ATG replacement battery label, including the last letter.",
+    "version": "4675a568f36f54801ffc751aa63b240086fe0f2c1aa49a5fbaa547b184a88492"
+  },
+  "14014": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "480e2cbeeb72040e44b1a36627961dde23e4ad8290ba667d852730003dba8a9f"
+  },
+  "14061": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "cdeea3c06537d414f5378c9d2360c934336bb8cd8d1d7fa78ee150f7ef72e9e0"
+  },
+  "14115": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "2dad551a2bfb9de1305940fe47b50a370695fbaec269ead95fc3bc4dcd0d2b92"
+  },
+  "14142": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "4cab85a45705412deebb0a31fea9b943a8e1c864ee6e293c8d7726b983477ec5"
+  },
+  "14162": {
+    "brand": "Vibe",
+    "modelSource": "api.Description",
+    "models": [
+      "FB-Bar"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Look below the UPC on the bottom of the packaging.",
+    "version": "3cd0d6c235f2e6912f9d753f3fee7b25ab08f02fb125daf935a7ff521c9ec356"
+  },
+  "14723": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "8db18e82d5a2cbd096900350cab7795a3d3b200b211304de40f4378499ffc8d9"
+  },
+  "15030": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "c981ea447506ee9787b9cc3d1024784c93deca1bc75ba380367da724a85e32df"
+  },
+  "15036": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "3fd443d23e7ba301cedec089e464074bd77757de02f76927a5028a4dcc0252e6"
+  },
+  "15070": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "multifunction device",
+    "version": "a2c673359309f1ec75d013382955fb9160d9b41d8060e407674b93f6e64da59f"
+  },
+  "15117": {
+    "models": [],
+    "relationships": {
+      "14142": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "8a83f0fdc257aba81396ce7045b34203763f6c92996c08ef73fe2802136bd435"
+  },
+  "15124": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "cc9377f12bbfc3671cd69b2968995de21413e95b957d083aa9685c63f2077d26"
+  },
+  "15248": {
+    "brand": "CleggPromo",
+    "modelSource": "api.Description",
+    "models": [
+      "CPB-100"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "6b78e25c218745b29cc44ef75b808067caa7eb63b587cf0adf4d3e7cbd8610aa"
+  },
+  "15249": {
+    "brand": "Fujitsu",
+    "modelSource": "api.Description",
+    "models": [
+      "CP556150-1",
+      "CP556150-2"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "All serials for CP556150-1. For CP556150-2, check Z120102 through Z120512.",
+    "version": "94ee12abf40b7d71d3a71bfb52d948502b9584d47fe3ed172f99b9108326f3a3"
+  },
+  "16008": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "ae53c155c9392c7d79418a0c469c1581e2431a9a3d8611e4d871006c6c49cda2"
+  },
+  "16032": {
+    "brand": "PNY",
+    "modelSource": "api.Description",
+    "models": [
+      "T10400"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "a370b137b80b7b20eb47c7968fa57266be6d9771c011d8ad554db06e971977b7"
+  },
+  "16053": {
+    "brand": "Limoss",
+    "modelSource": "api.Description",
+    "models": [
+      "ZB-B1800"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Check for MC 160 and compare the date code on the white sticker with the notice.",
+    "version": "75ae58afe002a69edb0f491194952e74a88e5e76297dae8b7db4b6cb7027adf7"
+  },
+  "16090": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "multifunction device",
+    "version": "237393324cba592bfed32c8b46eb450b75f8009ab3b574a360fe7750f3df7d3c"
+  },
+  "16113": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "0ef1ed70c31c303144a017ace67ce63de53679ed5b3ed6b9e4b41459cdbb3e87"
+  },
+  "16126": {
+    "brand": "Panasonic",
+    "modelSource": "api.Description",
+    "models": [
+      "CF-VZSU61U",
+      "CF-VZSU61R"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Check the model and production lot on the battery nameplate.",
+    "version": "e9a31133ad503015522139dfd4a3437c8a551c2d3ca789260d6f027e2fd469eb"
+  },
+  "16131": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "2a04b93f3b9e66e626e6f6296a35885b865f24c5265f4a204f276a7433e08f22"
+  },
+  "16148": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "72cb96bf2cbe8195e4e7c68a5328485f2e3cd7e8b53ad275e3272d61296cd620"
+  },
+  "16197": {
+    "brand": "Sony",
+    "modelSource": "api.Description",
+    "models": [
+      "VGP-BPS26"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "c5d9a96a0c98e49e4f2e3cbf5d2d065fc68fd6278f3ce3cfd8c528907f13fe09"
+  },
+  "16202": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "66ffe38f1b365635662aa0c0f0b88495545100ed7459659ad71592029eb31975"
+  },
+  "16267": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "0f1f206b81165f05f72787f70b27bd4e44d06972838affb59a946cecdb20e8ce"
+  },
+  "17064": {
+    "models": [],
+    "relationships": {
+      "16131": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "b4fb0929255b2337a94e9e6512c270f912367fd0deb0cf47b3d0e4dc92aa4f56"
+  },
+  "17071": {
+    "models": [],
+    "relationships": {
+      "16202": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "a35549fdeaa1f193501413811833b89a16c8c855b64a97cf8990c005416bda84"
+  },
+  "17109": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "baff78072f5f1dc0c238f56ee97430b0938747906eb472c6623b9e2dec74592a"
+  },
+  "17168": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "version": "8bc2c2a3bcc4c84fce5a1cb9047a2a38b58d0b45aac9f7130a6fe72dc076c30f"
+  },
+  "17716": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "multifunction device",
+    "version": "420a9914e536f5444eb13799710c4d5a9d2c61fc54038f8359efaa3cdf7ead94"
+  },
+  "17732": {
+    "brand": "Sony",
+    "modelSource": "api.Description",
+    "models": [
+      "VGP-BPS26"
+    ],
+    "relationships": {
+      "16197": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "058909f4406620313bc43c1a45ff147eb0febbe91572a259590c397f22524a2e"
+  },
+  "18077": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "b57a2998f3055bf8f063c5658ca6c8c7dd5cce6ed44671f79882b6980aa97b0a"
+  },
+  "18096": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "005708717c5789941cef2275e85b6d90a7763ee390e3dad667555b7de803ce58"
+  },
+  "18138": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "mixed power bank notice",
+    "version": "ac8be994eba5f0085355f8f0a6a6f6034543854efebd8c2e1cf51e0011de24fe"
+  },
+  "18728": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "4a174a93fc3cd908cb1d93f27da4f7ca0935814d956dbaa2092ee88f50bd94c8"
+  },
+  "18729": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "multifunction device",
+    "version": "d1a3b8db44a1e0f9643a245d8a2cc8a3c8924b1527d33e7f16d045f96ec97757"
+  },
+  "19060": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "scopeNote": "Adapter recalled. Do not classify the companion power bank as recalled.",
+    "version": "7dc0a344318e9514067904edd351ee2d78b425154348f835cd84857880a32147"
+  },
+  "19077": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "scopeNote": "Power bank is a possible power source for the pad.",
+    "version": "50962e247e93062bea3642543e1d37bd341cee57f4d0f427788d738ab398a7f2"
+  },
+  "19079": {
+    "models": [],
+    "relationships": {
+      "18077": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "5647895aa612a03c56a6ed0e5152323ebd4910e9175fb78d387e77893e269006"
+  },
+  "19082": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "48e5744f17d2f9650a1b0eb70547769752c7afc9d088f0a356268fd6208ac857"
+  },
+  "19090": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "2e03605c512aa909f20502668ca071023c0b3b8f0395000c58ec9828a39aa5ef"
+  },
+  "19096": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "acbf598b4c7c05900cdd0d6c700ea0be5a922560025e245ef0b77ca4718226a9"
+  },
+  "20013": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "11607cbf7fe4e905170247edfffe078adb0ebe16b3c7ce36500326714a3e4c28"
+  },
+  "20058": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Check PO marking 1813582.",
+    "version": "05c85a5e13de717db527c2cd0f2acd89a88389316dc2f0bd913163549b730ccb"
+  },
+  "20103": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "79b957c86042599e5bab5703d0066e51bbaf3dd422ff68969d5d403ee6d46a70"
+  },
+  "20115": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "other chemistry",
+    "version": "019599eb82b935269c4df8b8a53ec2d613ed693e192205c2f06e42ab8561b7f1"
+  },
+  "20177": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "version": "cbd5eb877f5c82f2fdcf78e545663d74c88327040739c16220d9d2a73c4b9b01"
+  },
+  "21003": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "d086c61cd9bda357b0b33a89f8713ee30f26a942228e8ff6f83cb70c46b5cbef"
+  },
+  "21037": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "mixed power bank notice",
+    "scopeNote": "Corporate distribution. Includes wall and wireless chargers.",
+    "version": "e2f47ed016dc55d59f9b5a407ffdf7ac4c2abc02dfbb011919917ae9aa18e403"
+  },
+  "21066": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "mixed power bank notice",
+    "version": "4eba14172605fc58c5af752e77c0a2bc816872d3fef8907a9129294386a596fb"
+  },
+  "21073": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "37921b29b7d71a7c5c8df496e35a07c123c0acd1224188c89ee82cd2e6f64520"
+  },
+  "21167": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "123e9ac583d628e835f278a5b711234e0f7255cb244a58316d9d63ef57081356"
+  },
+  "21189": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "cc9bab42ee2d7c4c2cbb5301ee17b9f0a5834b87dcb2bb6c275e99cb7b3b49f1"
+  },
+  "21770": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "ef29d16c0c79e660bce42a5fbb74403e039168a79c1403741d2b0b5a420cdd5e"
+  },
+  "22009": {
+    "brand": "myCharge",
+    "dateCodes": {
+      "AVC20KG-A": [
+        "2818",
+        "3718",
+        "4018",
+        "4518"
+      ],
+      "AVCQC20KG-A": [
+        "2818"
+      ],
+      "RZ20KK-A": [
+        "3818",
+        "4118",
+        "4418",
+        "4918",
+        "1719"
+      ],
+      "RZ24NK-A": [
+        "0319"
+      ],
+      "RZPD26BK-A": [
+        "2818",
+        "3718",
+        "3918"
+      ],
+      "RZQC20KK-A": [
+        "3818"
+      ],
+      "RZQC24NK-A": [
+        "3319",
+        "3519"
+      ]
+    },
+    "modelSource": "api.Description",
+    "models": [
+      "AVC20KG-A",
+      "AVCQC20KG-A",
+      "RZ20KK-A",
+      "RZQC20KK-A",
+      "RZ24NK-A",
+      "RZQC24NK-A",
+      "RZPD26BK-A"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "5a2d5082b97135375ad94844f690ea179d46e9f310edfe2bb13f8f0e914a41e6"
+  },
+  "22237": {
+    "brand": "HyperJuice",
+    "modelSource": "api.Description",
+    "models": [
+      "HJ307"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "b94bebaea42caa0a39be361875adea0d59fd86f077e1753dd28606aa70626a3c"
+  },
+  "22737": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "e574e1e1be37537760b4eb283db200089b6e5f809ffb3030e7cd32ed37414c84"
+  },
+  "23030": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "host device",
+    "version": "1d6dc6f08f460ca9806de31f5e006fc6c3c3beff976338011e630c372003a26b"
+  },
+  "23057": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "abe6e1f97721a49e1db3f7aeb4cfcc68a5014a77adc0ee566b6c6a28a734b454"
+  },
+  "23140": {
+    "brand": "RELiON",
+    "modelSource": "api.Description",
+    "models": [
+      "48V030-GC2"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Only listed serial ranges qualify.",
+    "version": "2a1f96c92a1a28e3d9ebd2c3f04c0c00c4dbca57778ac08f180bf9a83d6f5c47"
+  },
+  "23147": {
+    "brand": "Anker",
+    "modelSource": "api.Description",
+    "models": [
+      "A1366"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "de6fe81ce3bdffcd0b530b2a00ffb5ffc2099e98967ec51955de8f08d306de96"
+  },
+  "23166": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "66abd3b8c34dac058c9f55c9960a0a004fc04a5196037312a4e452ae89158945"
+  },
+  "23167": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "scopeNote": "API description contains unrelated text. CPSC directory identifies a hair styler cord issue.",
+    "version": "396be106fb3abfe692b89f6bc731e859f8f0121c0f18130091949a8aed6e26c1"
+  },
+  "23178": {
+    "brand": "Moen",
+    "modelSource": "api.Description",
+    "models": [
+      "920-001"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Only the optional battery backup is included. Check the FLO label.",
+    "version": "3d5aba2b2e83f866ed62823a28d1b384794833dda356d136686dd665b3395a29"
+  },
+  "23238": {
+    "brand": "VRURC",
+    "modelSource": "api.Description",
+    "models": [
+      "OD-B7"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "e7f4e131c490f09187d7031d9ffd680d29906fa6450be7999bf469d48744a5d9"
+  },
+  "23716": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "affe03d8618921d232b344d722ded7f6f7d4e702ac175e6acb895a08a75f30ac"
+  },
+  "23783": {
+    "brand": "Ubio Labs",
+    "modelSource": "api.Description",
+    "models": [
+      "PWB1071"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "cd14cf00f8aaa88123b8a4186170b470ec145d89801a8dce52c96788d4593a61"
+  },
+  "24031": {
+    "brand": "Lenovo",
+    "modelSource": "api.Description",
+    "models": [
+      "PBLG2W"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Manufactured January through June 2022.",
+    "version": "61a4942f22e20e4ac023f73f8ddc1f48ce286c66b3a2426b3333ef7f2013b171"
+  },
+  "24067": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "host device",
+    "version": "adbd2d098690ea455082e251ccd6cbb83e51099f04bb0b1cf46c05c5e8a3668d"
+  },
+  "24095": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "d5846824b5d6795f1af6d3e592d9cbd2b649fa3f81a468ee2ff8bd65531b0ca2"
+  },
+  "24146": {
+    "brand": "Anker",
+    "modelSource": "api.Description",
+    "models": [
+      "A17B0"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "scopeNote": "A17B0 identifies the pack. Cooler models are host products.",
+    "version": "47ea1fba4466067f2adc07c7b6703e03fa0c5cdd494423434b272bc76211e5cd"
+  },
+  "24190": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "host device",
+    "scopeNote": "Earlier cable remedy superseded. Consult 25-065.",
+    "version": "2fd0c8831f92e0cc2b771da69252be2000c6e7642f092ab697f660ab8161a76a"
+  },
+  "24271": {
+    "brand": "myCharge",
+    "modelSource": "api.Description",
+    "models": [
+      "AO10FK-A",
+      "AO10FK-B",
+      "AO10FK-C"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "WWYY ending 21 or 22, or 0123, 0923, 1523 or 1723.",
+    "version": "4e016c60bf3c311a8733cd13272a57fbc8e73c6873feb0c1ee3ffdfa64b651eb"
+  },
+  "24287": {
+    "brand": "Baseus",
+    "modelSource": "api.Description",
+    "models": [
+      "PPCXM06",
+      "PPCXW06"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "41beb1156bf97604f34dfaffe9b70f7201f850bf7f39af4a4109f5d41ede32e3"
+  },
+  "24344": {
+    "brand": "IKEA",
+    "dateCodes": {
+      "E2037": [
+        "2318",
+        "2319",
+        "2322"
+      ],
+      "E2038": [
+        "2313",
+        "2316",
+        "2318",
+        "2319"
+      ]
+    },
+    "modelSource": "api.Description",
+    "models": [
+      "E2037",
+      "E2038"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "ad0d6b8c22dfada04b89ea0257a72635858741d8f62e7e216cccbd9d71fe3122"
+  },
+  "24350": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "multifunction device",
+    "version": "349112dba374a640ac7a201f5123db9bfd9215f408870fe58b395b389f260557"
+  },
+  "25011": {
+    "brand": "Anker",
+    "modelSource": "api.Description",
+    "models": [
+      "A1642",
+      "A1647",
+      "A1652"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Replacement notice. A1647 and A1652 appear again with different output ratings in 25-466.",
+    "version": "dd29ad2a3539cbf6df4fe4914c5f85943be463bec8d1897d61876f09bddcb5b9"
+  },
+  "25035": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "3e9987ac2c31296a25c9c0557fbe915d48cf499d13cfd677533cb26d6f2f4c91"
+  },
+  "25056": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "scopeNote": "The listed speaker models are hosts. Check the SN Code with Anker.",
+    "version": "7da3ced1e648f94d5053222038448af955e0ee284020f12a41416b177662a359"
+  },
+  "25061": {
+    "brand": "Belkin",
+    "modelSource": "api.Description",
+    "models": [
+      "BPD005"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Check the 14-digit serial starting 57V.",
+    "version": "7e1ed58ff7655b74e218d83ee09284469ecdb905efe226057a95ef23fd67cb22"
+  },
+  "25065": {
+    "models": [],
+    "relationships": {
+      "24190": "reannounces with new remedy"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "host device",
+    "scopeNote": "Battery replacement kit even for those who received the earlier cable.",
+    "version": "d72d744433bad21e766657f31c2bfeccf4d2ecc195c37fd08475e185fb7b807a"
+  },
+  "25066": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "c875451767328f499d8e757d2ebdfa42537e4cf27b88aa36ddf4cc88dafc5350"
+  },
+  "25071": {
+    "brand": "SKIL",
+    "modelSource": "api.Description",
+    "models": [
+      "BY8708-00"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Manufactured before May 1, 2021. Check kit and separate battery listings.",
+    "version": "ac65250b8dd8503f105b06faf051726b6f54536a08c1d81ef76c66463fc432c5"
+  },
+  "25072": {
+    "brand": "Charmast",
+    "modelSource": "api.Description",
+    "models": [
+      "W1056"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "dbcdc99676dc24198d2403480fba1c478bd389b4f0a58831a9dfe5de0af30633"
+  },
+  "25169": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "scopeNote": "Black batteries only.",
+    "version": "c758522c77200d1bef91c3a58f54b7580ad1e189338b33e1bca2c423a9a95d1b"
+  },
+  "25190": {
+    "brand": "Velvet Caviar",
+    "modelSource": "api.Description",
+    "models": [
+      "ZHX-PB21"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "PO-PP001 through PO-PP010 or no PO marking.",
+    "version": "fb13065c287f4f926eb77f0d6ba55f7ef99b16dc69520d64f8c8407510c77045"
+  },
+  "25227": {
+    "brand": "Casely",
+    "modelSource": "api.Description",
+    "models": [
+      "E33A"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "See the later Casely reannouncement. Flaunt also uses E33A.",
+    "version": "455abe694c914bc9117a2fb837fb7df67729bc4d1dc4fef6c210e24521a6d5f3"
+  },
+  "25248": {
+    "brand": "Baseus",
+    "modelSource": "api.Description",
+    "models": [
+      "BS-30KP365"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Serial ends in a digit or D.",
+    "version": "926dbd52c638472b708fbeb8d9e3c54f38e619285e780e9f3b652a2d8fa2dea7"
+  },
+  "25304": {
+    "brand": "iWALK",
+    "modelSource": "api.Description",
+    "models": [
+      "MXB008",
+      "DBL6000M",
+      "DBL6000P"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Check the model-specific serial list in the notice.",
+    "version": "b8e7ae754e207402be37fa2bf3e3f0bd8ac0a4f7b4ca055bfbb2eae6daa57687"
+  },
+  "25338": {
+    "brand": "Anker",
+    "modelSource": "api.Description",
+    "models": [
+      "A1263"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Only US sales with qualifying serial numbers. Use the Anker verification link in the notice.",
+    "version": "51ed811a173eb4d3bee695093dc084741974e633cf62bac8633f6be0744b2309"
+  },
+  "25355": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "414240 and 41424 occur in different contexts. Leave model mapping unresolved.",
+    "version": "8b61a84ab487d8118f4de432486fee3a68b69a812f1048b6ed84b8d803b9005d"
+  },
+  "25390": {
+    "brand": "iStore",
+    "modelSource": "api.Description",
+    "models": [
+      "IST-09991/W05"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "5c9ff3c1a17d918cd9f3fe44ec54de3daf18c9f96acd6d6ad02c77f162615cd7"
+  },
+  "25391": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "c01e583653780b4a53509be80129d61f763dfb1407eea63bdfabd3f110614210"
+  },
+  "25437": {
+    "brand": "ESR",
+    "modelSource": "api.Description",
+    "models": [
+      "2G520",
+      "2G505B",
+      "2G512B"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "See 26-011 for the additional model. Preserve the final B where present.",
+    "version": "f50da42feb12ce04a12a4801c1cdf7c5e68719585d7ef719cdbbb2c9af7c8e5d"
+  },
+  "25449": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "d095f5b6a07898253cb7aeb94e07587f587202c126a1163dd6d45888092e10b1"
+  },
+  "25466": {
+    "brand": "Anker",
+    "modelSource": "directory.Description",
+    "models": [
+      "A1647",
+      "A1652",
+      "A1257",
+      "A1681",
+      "A1689"
+    ],
+    "relationships": {
+      "25011": "shares codes"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Verify the serial number with Anker. The remedy offers cash or a gift card.",
+    "version": "cf278adeaf8f88ff23f64726059623039a543b0503fce8b2aa69cf86371ec5f3"
+  },
+  "26002": {
+    "brand": "Kogalla",
+    "modelSource": "api.Description",
+    "models": [
+      "BP125",
+      "BatPak 2F",
+      "BatPak 3F"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "ccf1f5ac106ec7d9e5fc4e7eb368387289bd431d7dbe242bed811597075d462b"
+  },
+  "26008": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "multifunction device",
+    "version": "8861d5d106c90adba7e29040087595ac3378bb7db06c2704b590eb4d19949746"
+  },
+  "26011": {
+    "brand": "ESR",
+    "modelSource": "api.Description",
+    "models": [
+      "2G505"
+    ],
+    "relationships": {
+      "25437": "expands"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Only 2G505 was added. Three earlier codes appear as context.",
+    "version": "c4b131bc08fc879d2a86efb0b991836e9c70438b6ea1fdccd0f5237eee39b3af"
+  },
+  "26064": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "version": "d290a4d4336c7dfa558f7d841604a3fda9dab9d1026aee203638ce843e0bf1ce"
+  },
+  "26089": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "version": "a2d1f046d7ab6b614471ed100bf02d1a1fee07d7d707abc3560526dafda5b76d"
+  },
+  "26090": {
+    "brand": "Belkin",
+    "modelSource": "api.Description",
+    "models": [
+      "BPB002",
+      "PB0003"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "mixed power bank notice",
+    "scopeNote": "BPB002 has a 14-digit serial starting 35S. PB0003 includes all serials. MMA008 is a stand. Units cover multiple products.",
+    "version": "9e3abc2228ca9b11e43da0a98b9a51be80ba49646c29b2a06d52278475484a6f"
+  },
+  "26135": {
+    "brand": "INIU",
+    "modelSource": "api.Description",
+    "models": [
+      "BI-B41"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Only listed serial numbers qualify.",
+    "version": "5d71ea2ebba8699ffce749a9fa20e029dd151a92deba5f3eeb7adb5b8ce4e07b"
+  },
+  "26179": {
+    "brand": "Isla Rae",
+    "modelSource": "api.Description",
+    "models": [
+      "RM5PBM"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Magnetic charger with a 5000 mAh marking. Check the device label.",
+    "version": "0fb7288f2a77b0ca57e9dd9242f9d2ba3e91c009f56be0a7b46f241619f5c319"
+  },
+  "26379": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "b35f5a496034d9fc704de63519feb38de2ba1abc9acba320f14b57d88092b503"
+  },
+  "26399": {
+    "brand": "VEEKTOMX",
+    "modelSource": "api.Description",
+    "models": [
+      "VT103"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "f09d558feb7f8b3213e80423b823ceec298ae9bf318eefa3b8ce2f45cc5c6328"
+  },
+  "26418": {
+    "brand": "Casely",
+    "modelSource": "directory.Description",
+    "models": [
+      "E33A"
+    ],
+    "relationships": {
+      "25227": "reannounces"
+    },
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Reannouncement of the April 2025 recall. Do not count these units again.",
+    "version": "446843d3752eda12d58ffa6bc93a483802d569962e4b723bebd4732e375bd48b"
+  },
+  "26465": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "incidental or packaging",
+    "scopeNote": "Coin battery packaging.",
+    "version": "07333c53ea09419698fce23f419ffc8a31807f26753554489c01939808cd6c6c"
+  },
+  "26575": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "8adf2aaa0f9b5164f6565ed832a560e6b66e786c35dc313f53e0c5912b35f60f"
+  },
+  "26595": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "bundled pack",
+    "version": "c304b3a0bcd1a95f2e5f8fc545d815005176913daece732461223020847f5c1e"
+  },
+  "26610": {
+    "brand": "Flaunt",
+    "modelSource": "api.Description",
+    "models": [
+      "E33A"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Flaunt only. E33A also appears on Casely power banks.",
+    "version": "82dc32b4047bc50122ebdeb13cfd778fd4a805f115777809403ef195ed7ece32"
+  },
+  "26670": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "9990e314fed483d4f75974bd0a99399a97c82baacd5bd10d95fbd32af7460845"
+  },
+  "26740": {
+    "brand": "XO Poppy",
+    "modelSource": "api.Description",
+    "models": [
+      "PYPBK5M"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "scopeNote": "Additional color-specific packaging codes appear in the description.",
+    "version": "9190a1d5039e54c3269a97c47fbae9fa8a9cbf326f9b0fb278f507643a35f8df"
+  },
+  "26791": {
+    "brand": "Blue Cactus",
+    "modelSource": "api.Description",
+    "models": [
+      "RWX-RBP02"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "version": "47edbf7452787efd16fd653a65373df08f8da9691e7f512e81921ccc74dfd529"
+  },
+  "26792": {
+    "brand": "NEWDERY",
+    "modelSource": "api.Description",
+    "models": [
+      "ZHX-PB22"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "91318c8b54fa60f7c30e495070fdf61060942c504873e50f0064959929b7dac2"
+  },
+  "27056": {
+    "brand": "HAIARA",
+    "modelSource": "api.Description",
+    "models": [
+      "W5 PRO"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "90e773af19e2db6b0bb521a35234964510e06097bec9284ea888b452fb859d5f"
+  },
+  "27065": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Serial prefix restrictions apply. Check the complete list.",
+    "version": "0ada221e92a593f5b4b955c56c459bda60e69929c10af8f95f2c119be5041bac"
+  },
+  "27097": {
+    "brand": "ororo",
+    "modelSource": "api.Description",
+    "models": [
+      "PD10K-Pro"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "battery pack",
+    "scopeNote": "Check the seven-character serial and listed prefixes.",
+    "version": "76735c845619bfad3fd70526d983b175af44182b78c91a7c01a2edacbe395b86"
+  },
+  "27131": {
+    "brand": "HALO",
+    "modelSource": "api.Description",
+    "models": [
+      "HAL-PBK-0060",
+      "HAL-PBK-0061",
+      "HAL-PBK-0062",
+      "HAL-PBK-0063",
+      "HAL-PBK-0064",
+      "HAL-PBK-0085",
+      "HAL-PBK-0086",
+      "HAL-PBK-0087"
+    ],
+    "reviewed": "2026-12-14",
+    "scope": "power bank",
+    "version": "7fdaaf139ce2665d8808a925bc6ae2179952dfa99ac8a87a25c60ee7a2ee112b"
+  },
+  "74003": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "44999e8a44d0a6c736f5d21f8744df40207abeb3e03f1dc844728054bb9f357e"
+  },
+  "77033": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "c14c1460320536e2e60cdcfb27e738755a0efe07256b9c5db44ec2d12d91bf97"
+  },
+  "92127": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "b2b67385ad6d39aa17f25aa83ebebe3e52522be932a23406016c43ffbb08b094"
+  },
+  "93008": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "d91c2128541f3b66cec63b8bb8a887226f9921a9f84d43f6ce30b417f6c5a10a"
+  },
+  "96064": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "1e2e236384b8def54b5d61543a252ef29afb4f0b3fe3bcde2e0ffdea718f72ab"
+  },
+  "96176": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "5d5b59213712ca19710b3fdea4027e5c1d584c3060d6e49868a8b21b6b93b521"
+  },
+  "97033": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "996085f12f1e4e96eb9e4eeeb2c1e02091e45efb6e516670e0fc24044ad9b75d"
+  },
+  "97084": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "chemistry or scope unresolved",
+    "version": "c76ceeea494443b0b6bf3a02d20538d0b596ad409eb4abbd36c642f4ab8c00d0"
+  },
+  "97108": {
+    "models": [],
+    "reviewed": "2026-12-14",
+    "scope": "charger or accessory",
+    "version": "c0b34af8d47296ed7fd35914237e7275883df28f69335e4cfcd0d94c9920e7e2"
+  }
+}

@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {phones,launches,priceHistory} from '../lib/iphone.mjs';
+import {supportFor} from '../lib/support.mjs';
+const title='iPhone 14, 15 and 16 compared';
+const description='Compare US base iPhone generations by connector, display, battery playback, storage, software evidence and repair options.';
+---
+<BaseLayout title={title} description={description}>
+  <header class="page-header">
+    <p class="eyebrow">US base models · Checked December 14, 2026</p>
+    <h1>{title}</h1>
+    <p class="lead">Moving from the 14 to the 15 changes the cable you need. Moving from the 15 to the 16 adds two hours to Apple’s stated maximum video playback. All three have the same published pixel density and storage choices.</p>
+  </header>
+  <div class="models">
+    {phones.map(d=><article id={d.id}>
+      <h2>{d.name}</h2>
+      <a href={d.source}>US model {d.model}</a>
+      <dl>
+        <dt>Connector</dt><dd>{d.port}</dd>
+        <dt>Video playback</dt><dd>Up to {d.playback} hours</dd>
+        <dt>Battery chemistry</dt><dd>{d.battery}</dd>
+        <dt>Screen pixels</dt><dd>{d.width} × {d.height}</dd>
+        <dt>Rectangle diagonal</dt><dd>{d.diagonal} inches</dd>
+        <dt>Apple density</dt><dd>{d.ppi} ppi</dd>
+        <dt>Storage options</dt><dd>{d.capacity.join(' / ')} GB</dd>
+        <dt>Verified release</dt><dd><a href={'/security/phone-support/#'+d.id}>{supportFor(d.id)!.releases[0].version}</a></dd>
+      </dl>
+      <a href={d.specs}>Apple {d.name} specifications</a>
+    </article>)}
+  </div>
+  <section id="launches">
+    <h2>US launch calendar</h2>
+    <p>Apple’s announcement gives the preorder date. A separate arrival report confirms when customers could get the base model. Dates here exclude later color launches and larger Plus models. For instance, the iPhone 14 Plus followed on October 7, three weeks after the 14.</p>
+    {launches.map(event=><details open>
+      <summary>{phones.find(p=>p.id===event.id)?.name} · {event.state}</summary>
+      <p><a href={event.notice}>Announcement {event.announced}</a> · US preorder {event.preorder ?? 'unknown'} · {event.released?<a href={event.arrival}>In stores {event.released}</a>:'Store arrival unconfirmed'}</p>
+      {event.revisions.length ? event.revisions.map(change=><p><a href={change.url}>{change.date} · {change.note}</a></p>) : <p>No revision or cancellation recorded in these sources.</p>}
+    </details>)}
+  </section>
+  <section id="prices">
+    <h2>What did Apple advertise at launch?</h2>
+    <p>These are historical US starting prices for new phones in the smallest storage tier. All three headlines showed the same number. Activation requirements can change what a buyer pays.</p>
+    {priceHistory.map(item=><p data-price={item.id}>
+      <strong>{phones.find(p=>p.id===item.id)?.name} · {item.gb} GB · {item.currency} ${item.amount}</strong><br/>
+      <a href={item.source}>{item.seller} announcement {item.date}</a> · Checked {item.checked}<br/>
+      {item.activation ?? 'Launch activation terms unverified.'}
+    </p>)}
+    <p>Tax treatment and bundle eligibility are unknown. These observations exclude trade-in credits and do not establish an unlocked cash price. We have no observations between these announcements or current retailer quotes. You cannot tell from these figures whether a used phone is a good deal today.</p>
+    <details>
+      <summary>How to compare a quote you have today</summary>
+      <p>Match storage, condition and carrier status. Compare a refurbished phone separately from a new one. Check whether activation, a paid membership or a specific plan is required. Add any extra plan cost over the time you must keep it.</p>
+      <p>A bill credit paid over several months can be worth less if you leave early. Count only credits you expect to receive. Enter a trade-in once in the <a href="/calculators/device-tco/#decision">ownership calculator</a>. Use the amount before the trade if you list it separately.</p>
+      <p>This history has one launch observation per model. It cannot establish a typical price, a discount or an all-time low.</p>
+    </details>
+  </section>
+  <h2>Which accessories can you keep?</h2>
+  <p>A Lightning cable that plugs directly into an iPhone 14 cannot plug into a 15 or 16. Check both ends of your cable before adding a new power adapter to your budget. For wired transfers Apple lists USB 2 speeds up to 480 Mb/s for the base 15 and 16. The connector shape alone does not establish transfer speed.</p>
+  <h2>Reading the battery figures</h2>
+  <p>These are Apple’s maximum playback figures under its test conditions. We have no independent runtime measurements here. A used phone’s battery condition, brightness and workload can change the result. Ask for the battery condition and a service quote before assigning a dollar value to the two-hour difference.</p>
+  <p>Playback hours do not tell us the battery’s energy capacity or charging efficiency. We leave watt-hours and estimated charge time unknown. Comparing a charger’s peak power with playback time would mix two different measurements.</p>
+  <h2>Why the same density with different resolutions?</h2>
+  <p>All three screens are marketed as 6.1 inches. The full rectangle is slightly larger on the two newer phones, so they can fit more pixels at the same stated density. Rounded corners reduce the visible area. Use the rectangle dimensions above in the <a href="/calculators/display-ppi/">pixel density calculator</a>. Rounding the diagonal can move your result slightly.</p>
+  <p>For storage, enter one of the advertised GB sizes in the <a href="/calculators/storage-bitrate/">storage converter</a>. Treat GiB as a unit conversion. Actual free space also depends on the system, downloaded apps and personal files. A video estimate needs your recording bitrate.</p>
+  <h2>Check service and software before buying used</h2>
+  <p>Use <a href="https://support.apple.com/iphone/repair">Apple’s service page</a> to select the model and damage type. Confirm coverage and the final amount with the provider. A quote for a different generation may cover different work.</p>
+  <p>We verified a published software release for each phone. A fixed US support end date remains unknown. Review the <a href="/security/phone-support/">support evidence</a> and check for <a href="/recalls/">recalls</a> before you <a href="/calculators/device-tco/#decision">compare a repair with replacement</a>.</p>
+</BaseLayout>
+<style>
+  p {max-width:76ch}
+  .models {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+  article {background:white;border:1px solid var(--border);border-radius:12px;padding:20px;scroll-margin-top:100px}
+  details {padding:12px 0;border-bottom:1px solid var(--border)}
+  summary {cursor:pointer;font-weight:700}
+  article h2 {margin-top:0}
+  dt {font-size:14px;color:var(--ink-secondary);margin-top:10px}
+  dd {margin:0;padding:4px 0;border-bottom:1px solid var(--border);font-weight:600}
+  a:focus-visible {outline:3px solid var(--violet)}
+</style>

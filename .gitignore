@@ -3,3 +3,6 @@ dist/
 .astro/
 .DS_Store
 *.log
+
+# Local one-generation rollback copies for recall feeds
+src/data/.recall-backups/

@@ -1,0 +1,342 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/recalls.css';
+import { notices, asOf } from '../../data/power_bank_notices.json';
+
+const directory = 'https://www.cpsc.gov/Recalls';
+const title = 'Power Bank & Battery Pack Recall Finder';
+const description = 'Search reviewed US CPSC notices by exact model number, brand or recall ID. Compare remedies, expansions and reannouncements, then verify your unit with the official source.';
+const dated = (date: string) => new Date(date+'T00:00:00Z').toLocaleDateString('en-US', {month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+const codes = new Set(notices.flatMap(n => n.models));
+const withModels = notices.filter(n => n.models.length).length;
+const firstDate = notices.at(-1)?.date ?? asOf;
+const first = Number(firstDate.slice(0,4));
+const last = Number(asOf.slice(0,4));
+const years = Array.from({length:last-first+1},(_,i) => first+i);
+const yearly = years.map(year => notices.filter(n => n.date.startsWith(String(year))));
+const annual = yearly.map(rows => rows.length);
+const peak = Math.max(...annual,1);
+const groups: Record<string,string> = {
+  'power bank':'Power bank', 'mixed power bank notice':'Power bank + other products',
+  'battery pack':'Battery pack', 'bundled pack':'Pack sold with a device'
+};
+const dataset = {
+  '@context':'https://schema.org', '@type':'Dataset', name:title, description,
+  creator:{'@type':'Organization',name:'GadgetQuant'}, dateModified:asOf,
+  isBasedOn:directory, temporalCoverage: firstDate+'/'+asOf,
+};
+---
+<BaseLayout title={title} description={description} jsonLd={dataset}>
+  <header>
+    <p class="eyebrow"><a href="/recalls/">US recalls</a> / Ownership tools</p>
+    <h1>Power bank &amp; battery pack recalls</h1>
+    <p class="intro">Look for “Model” on the label, back or base of your device. Then use the official notice to verify the serial number, date code and remedy.</p>
+  </header>
+  <div class="workspace">
+    <section class="lookup" aria-label="Find a notice">
+  <p><a href="/my-devices/">Save a model in this browser and review changes</a></p>
+      <div id="pb-controls" role="search" aria-label="Power bank and battery pack notices" hidden>
+        <div class="fields">
+          <label>Exact model number
+            <input id="pb-model" type="search" placeholder="e.g. A1647" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-controls="pb-list" aria-describedby="hint" />
+          </label>
+          <label>Brand, product or recall ID
+            <input id="pb-name" type="search" placeholder="e.g. Anker or 25-466" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-controls="pb-list" />
+          </label>
+        </div>
+        <p id="hint">Keep all letters, zeros and punctuation. Leave out serial numbers. Searches stay on this page.</p>
+        <div class="filters">
+          <label>Product type
+            <select id="pb-type">
+              <option value="">All products</option>
+              {Object.entries(groups).map(([k,v]) => <option value={k}>{v}</option>)}
+            </select>
+          </label>
+          <label>Notice year
+            <select id="pb-year">
+              <option value="">All years</option>
+              {[...years].reverse().map(y => <option value={y}>{y}</option>)}
+            </select>
+          </label>
+          <button id="pb-reset" type="button">Clear filters</button>
+        </div>
+        <button id="pb-show" class="btn" aria-controls="pb-list">View results</button>
+        <div class="examples">Try a model
+          {['E33A','A1647','2G505','HAL-PBK-0060'].map(code => <button data-example={code}>{code}</button>)}
+        </div>
+      </div>
+      <noscript>All reviewed notices are listed below. Use Find in your browser to locate a model or brand.</noscript>
+      <p class="snapshot">Snapshot from <time datetime={asOf}>{dated(asOf)}</time><span id="pb-age" data-date={asOf}></span>. Check CPSC for newer notices.</p>
+      <p class="warning"><strong>A missing result cannot establish safety.</strong>
+        {notices.length ? `Only ${withModels} of ${notices.length} notices have indexed models.` : 'The local index is unavailable.'} Try the brand alone and check the <a href={directory}>CPSC directory</a>.</p>
+    </section>
+    <section class="history" aria-labelledby="years-title">
+      <p class="eyebrow">Reviewed through {dated(asOf)}</p>
+      <h2 id="years-title">{notices.length} US notices by year</h2>
+      <div class="plot" aria-hidden="true">
+        {years.map((y,i) => (
+          <div class="column">
+            <b>{annual[i]}</b>
+            <i style={`height:${annual[i]/peak*86}px`}></i>
+            <small data-short={String(y).slice(-2)} aria-hidden="true">{(i%5===0 && last - y > 2) || y===last ? y : ''}</small>
+          </div>
+        ))}
+      </div>
+      <p>Full index, independent of filters. Counts include expansions and reannouncements. Coverage varies and {last} is partial. <a href="#coverage">How to read this chart</a></p>
+      <details class="year-table">
+        <summary>Annual counts by product type</summary>
+        <table>
+          <caption>Mixed notices count under banks. Bundled packs count under packs.</caption>
+          <thead><tr><th>Year</th><th>Banks</th><th>Packs</th><th>Total</th></tr></thead>
+          <tbody>
+            {[...yearly].reverse().map((rows,i) => {
+              const banks = rows.filter(r => r.scope.includes('power bank')).length;
+              return <tr><th scope="row">{last-i}</th><td>{banks}</td><td>{rows.length-banks}</td><td>{rows.length}</td></tr>;
+            })}
+          </tbody>
+        </table>
+      </details>
+    </section>
+  </div>
+
+  <div class="timeline-heading">
+    <h2 id="pb-results" tabindex="-1" aria-describedby="pb-status pb-message">Notice timeline</h2>
+    <span id="pb-status" role="status" aria-atomic="true">{notices.length} notices · newest first</span>
+  </div>
+  <div id="pb-guidance" hidden>
+    <p id="pb-message"></p>
+    <button id="pb-brand" hidden>Search by name only</button>
+    <button id="pb-code" hidden>Check this model across all brands and years</button>
+    <a href={directory}>Search all CPSC notices ↗</a>
+  </div>
+  <section id="pb-list" aria-label="Notices by publication date">
+    {notices.map(n => (
+      <article data-id={n.number} data-models={n.models.join('|')} data-year={n.date.slice(0,4)} data-type={n.scope}
+        data-name={`${n.brand} ${n.product} ${n.company} ${n.title}`}>
+        <div class="stamp">
+          <time datetime={n.date}>{dated(n.date)}</time>
+          <span>CPSC {n.number}</span>
+          {n.action !== 'Recall' && <strong>{n.action}</strong>}
+        </div>
+        <div class="record">
+          <div class="kind">{groups[n.scope]}</div>
+          <h3><a href={n.url}>{n.product}</a></h3>
+          {n.brand && !n.product.toLowerCase().includes(n.brand.toLowerCase()) && <strong>{n.brand}</strong>}
+          <div class="models">
+            {n.models.length ? n.models.map(m => <code>{m}</code>) : <span>Model lookup unavailable · Check the notice</span>}
+          </div>
+          {n.note && <p class="note">{n.note}</p>}
+          {Object.entries(n.dateCodes).map(([m,list]) => <p><strong>{m}</strong> · Date codes {list.join(', ')}</p>)}
+          <p>{n.hazard || 'Check the official notice for hazard details.'}</p>
+          {n.related.map(rel => <p class="relation">This notice {rel.relation === 'shares codes' ? 'shares codes with' : rel.relation.endsWith(' by') ? 'was '+rel.relation : rel.relation} <a href={rel.url}>CPSC {rel.number} · {dated(rel.date)}</a></p>)}
+          <details>
+            <summary>{n.photos.length ? 'CPSC notice, photos & incident reports' : 'Reported units & incidents'}</summary>
+            <div class="evidence">
+              <strong>{n.title}</strong>
+              <p><b>Reported units</b> · {n.units || 'Unavailable'}</p>
+              <p><b>Incidents</b> · {n.incidents || 'Unavailable'}</p>
+              {n.photos.length > 0 && <>
+                <p>US Consumer Product Safety Commission · CPSC {n.number} · {dated(n.date)}. This archived notice may have changed. <a href={n.url}>Read the current notice</a>.</p>
+                <div class="gallery">
+                  {n.photos.map(photo => <figure>
+                    <img loading="lazy" decoding="async" src={photo.path} alt={photo.caption} />
+                    <figcaption>{photo.caption} · CPSC</figcaption>
+                  </figure>)}
+                </div>
+                {Object.entries(n.fields).map(([label,body]) => <p><b>{label}</b><br/>{body}</p>)}
+              </>}
+              <a href={n.url}>Check details on CPSC.gov ↗</a>
+            </div>
+          </details>
+        </div>
+        <div class="action">
+          <span>Listed remedy</span>
+          <strong>{n.remedy || 'See notice'}</strong>
+          <a href={n.url} aria-label={`Verify recall ${n.number} with CPSC`}>Verify with CPSC ↗</a>
+        </div>
+      </article>
+    ))}
+  </section>
+  <button id="pb-more" class="btn" hidden>Show more notices</button>
+  <section id="coverage">
+    <h2>What this index covers</h2>
+    <p>We reviewed selected US notices from {first} through {dated(asOf)}. We include dedicated power banks, mixed notices covering a power bank and other items, and battery packs sold separately or with devices. An adapter sold alongside a power bank can be recalled on its own. Check which component the notice names.</p>
+    <p>Each numbered notice appears once in its publication year. An expansion can add a model, and a reannouncement can update the instructions for a previously recalled product. The same units can appear more than once. We keep each estimate with its original geographic limits. A higher bar shows more indexed notices, which cannot tell you the risk of owning a particular model.</p>
+    {notices.length > 0 && <p>The {codes.size} indexed model codes come from CPSC descriptions. Some notices only have product or company lookup. For example, <a href={notices.find(n=>n.number==='26-011')?.url}>ESR’s expansion</a> adds 2G505, while <a href={notices.find(n=>n.number==='25-437')?.url}>the earlier recall</a> includes 2G505B. Check the last letter before following the manufacturer’s verification steps.</p>}
+    <p><a href="/methodology/">Selection method</a> · <a href={directory}>CPSC recalls and safety warnings</a> · <a href="/recalls/">All electronics categories</a></p>
+    <p>Notice text and product photos courtesy of the US Consumer Product Safety Commission. GadgetQuant is independent. <a href="https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy">CPSC reuse terms</a></p>
+  </section>
+  <script is:inline>
+    (() => {
+      const byId = key => document.getElementById('pb-' + key);
+      const age = byId('age');
+      const days = Math.floor((Date.now() - Date.parse(age.dataset.date)) / 86400000);
+      if (days > 0) age.textContent = ' · ' + days + (days === 1 ? ' day old' : ' days old');
+      const model = byId('model'), nameField = byId('name');
+      const year = byId('year'), type = byId('type');
+      const normalize = value => value.trim().toUpperCase();
+      const rows = Array.from(document.querySelectorAll('#pb-list article'), el => ({
+        el, id: el.dataset.id.replace('-', ''), type: el.dataset.type, year: el.dataset.year,
+        models: (el.dataset.models || '').split('|').filter(Boolean).map(normalize),
+        text: normalize(el.dataset.name)
+      }));
+      const codes = [...new Set(rows.flatMap(r => r.models))].sort((a,b) => b.length-a.length);
+      const page = 12;
+      let limit = page;
+      function render() {
+        let term = normalize(nameField.value);
+        let code = normalize(model.value);
+        // Accept a complete indexed model on its own or after a brand in the browse field.
+        if (!code) {
+          const suffix = codes.find(m => term === m || term.endsWith(' '+m));
+          if (suffix) {
+            code = suffix;
+            term = term.slice(0,-suffix.length).trim();
+          }
+        }
+        const id = /^\d{2}[- ]?\d{3}$/.test(term) ? term.replace(/[- ]/g,'') : '';
+        const matched = rows.filter(r =>
+          (!code || r.models.includes(code)) &&
+          (!year.value || year.value === r.year) &&
+          (!type.value || type.value === r.type) &&
+          (id ? r.id === id : r.text.includes(term))
+        );
+        const visible = new Set(matched.slice(0,limit));
+        for (const row of rows) {
+          row.el.hidden = !visible.has(row);
+          for (const chip of row.el.querySelectorAll('code')) {
+            chip.classList.toggle('exact', code === normalize(chip.textContent));
+          }
+        }
+        const total = matched.length;
+        const alternatives = code ? rows.filter(r => r.models.includes(code)).length : 0;
+        const hasOther = alternatives > total;
+        const multiple = code && total > 1;
+        byId('status').textContent = (total > limit ? 'Showing '+limit+' of ' : '') +
+          total + (total === 1 ? ' notice' : ' notices') + (code ? ' · exact model' : ' · newest first');
+        byId('show').textContent = total ? 'View ' + total + (total === 1 ? ' match' : ' matches') : 'No matches · See options';
+        byId('more').hidden = limit >= total;
+        byId('guidance').hidden = !!total && !multiple && !hasOther;
+        byId('message').textContent = byId('guidance').hidden ? '' : !total
+          ? 'No matching notice in this index. A missing result cannot establish safety. Check the spelling or try the brand alone.'
+          : multiple ? 'This code appears in several notices. Compare the brand, date and remedy in each one.'
+          : 'Other notices use this code outside your filters. Check those notices too.';
+        byId('brand').hidden = !code || !term || !!id;
+        byId('code').hidden = !hasOther;
+        byId('brand').onclick = () => { clear(); nameField.value = term; update(); nameField.focus(); };
+        byId('code').onclick = () => { clear(); model.value = code; update(); model.focus(); };
+      }
+      function clear() { nameField.value = model.value = type.value = year.value = ''; }
+      function update() { limit = page; render(); }
+      model.oninput = nameField.oninput = type.onchange = year.onchange = update;
+      function showResults() { byId('results').focus(); }
+      byId('show').onclick = showResults;
+      model.onkeydown = nameField.onkeydown = event => {
+        if (event.key === 'Enter' && !event.isComposing) {
+          event.preventDefault();
+          showResults();
+        }
+      };
+      byId('reset').onclick = () => { clear(); update(); model.focus(); };
+      byId('more').onclick = () => {
+        const previous = rows.filter(r => !r.el.hidden).length;
+        limit += page;
+        render();
+        rows.filter(r => !r.el.hidden)[previous]?.el.querySelector('h3 a').focus();
+      };
+      for (const button of document.querySelectorAll('[data-example]')) {
+        button.onclick = () => { clear(); model.value = button.dataset.example; update(); model.focus(); };
+      }
+      update();
+      byId('controls').hidden = false;
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  [hidden] {display:none!important}
+  header {margin:0 0 24px}
+  .intro {margin:0; max-width:76ch; font-size:1.08rem; color:var(--ink-secondary)}
+  .workspace {display:grid; grid-template-columns:1.4fr 1fr; gap:18px}
+  .lookup,.history {border:1px solid var(--border);border-radius:var(--radius);padding:22px;background:white;min-width:0}
+  .lookup {align-self:start;border-top:4px solid var(--violet)}
+  .fields,.filters {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .filters {grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;align-items:end}
+  label {font-size:14px;font-weight:650;min-width:0}
+  input,select {display:block;width:100%;margin-top:5px;border:1px solid var(--border-strong);border-radius:6px;padding:0 10px;height:46px;color:var(--ink);background:white;font:16px var(--font-sans)}
+  #pb-model {font-family:var(--font-mono)}
+  button {min-height:44px;background:white;color:var(--violet);border:0;font:600 14px var(--font-sans);cursor:pointer}
+  button:hover {text-decoration:underline}
+  :is(input,select,button,summary,a):focus-visible {outline:3px solid var(--violet);outline-offset:3px}
+  #hint,.examples,.history > p:last-of-type {font-size:13px;color:var(--ink-secondary)}
+  #hint {margin:9px 0 16px}
+  .examples {display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;margin-top:8px}
+  .examples button {font:600 13px var(--font-mono);padding:0 2px}
+  .warning {font-size:14px;margin:12px 0 0;padding:10px 14px;background:#fffaec;border-left:3px solid var(--amber)}
+  .warning a,.relation a,#coverage a {text-decoration:underline}
+  .history {display:flex;flex-direction:column;justify-content:center}
+  h2 {margin:0;font-size:1.25rem}
+  .history > p:last-of-type {margin:14px 0 0}
+  .year-table table {min-width:0;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+  .year-table :is(td,th) {padding:4px;text-align:right;white-space:normal}
+  .year-table caption {text-align:left;font-size:13px;color:var(--ink-secondary);margin:5px 0}
+  .plot {display:flex;gap:3px;margin:22px 0 4px;align-items:end;padding:0 6px}
+  .column {display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;flex:1;min-width:0;font:11px var(--font-mono)}
+  .column i {background:var(--violet);width:100%;margin-top:5px;border-radius:2px 2px 0 0}
+  .column b,.column small {width:0;display:flex;justify-content:center}
+  .column small {height:16px;margin-top:6px;font-size:11px}
+
+
+  .timeline-heading {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:32px 0 14px}
+  #pb-status,.kind,.stamp,.action span {font:13px var(--font-mono);color:var(--ink-secondary)}
+  #pb-guidance {padding:16px;background:var(--violet-soft);margin-bottom:14px}
+  #pb-guidance p {margin:0 0 8px}
+  #pb-guidance button {margin:4px 12px 4px 0;border-radius:6px;padding:6px 12px}
+  article {display:grid;grid-template-columns:155px minmax(0,1fr) 175px;gap:24px;padding:24px;background:white;border-top:1px solid var(--border);overflow-wrap:anywhere}
+  .stamp,.action {display:flex;flex-direction:column;align-items:start;gap:8px}
+  time {font:700 15px var(--font-sans);color:var(--ink)}
+  .stamp strong {color:#92400e;background:var(--amber-soft);padding:4px}
+  .kind {text-transform:uppercase;font-size:11px;letter-spacing:.045em}
+  h3 {margin:5px 0 8px;font-size:1.16rem;line-height:1.35}
+  h3 a {color:var(--ink)}
+  .models {display:flex;gap:6px;flex-wrap:wrap;margin:8px 0;color:var(--ink-muted);font-size:13px}
+  code {background:var(--surface-alt);font:600 13px var(--font-mono);padding:3px 7px;border-radius:4px;color:var(--ink)}
+  code:global(.exact) {background:var(--violet);color:white}
+  .record p {font-size:15px;line-height:1.55;margin:9px 0;color:var(--ink-secondary)}
+  .record .note {font-weight:600}
+  .action a,summary {font-size:14px;font-weight:650}
+  summary {min-height:44px;cursor:pointer;color:var(--violet);padding:8px 0}
+  .evidence {border-left:2px solid var(--border);padding-left:14px}
+  .gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:16px}
+  figure {margin:0}
+  figure img {width:100%;height:190px;object-fit:contain}
+  figcaption {color:var(--ink-secondary);font-size:12px}
+  #pb-results:focus {outline:2px solid var(--violet);outline-offset:4px}
+  .snapshot {margin:8px 0;font-size:14px;color:var(--ink-secondary)}
+  #pb-show {margin-top:12px;background:var(--violet);color:white}
+  #pb-more {display:block;color:white;background:var(--violet);margin:18px auto}
+  #coverage {margin:36px 0 0;max-width:85ch}
+  @media(max-width:980px) {
+    .workspace {grid-template-columns:minmax(0,1fr)}
+    .history {display:grid;grid-template-columns:minmax(0,1fr);padding:18px}
+    article {grid-template-columns:minmax(0,1fr) 154px;gap:12px}
+    .stamp {flex-flow:row wrap;align-items:center;grid-column:1/-1}
+  }
+  @media(max-width:620px) {
+    .fields,article {grid-template-columns:minmax(0,1fr)}
+    .filters {grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:6px}
+    #pb-reset {grid-column:1/-1;justify-self:start;padding:0}
+    .lookup,.history,article {padding:15px}
+    #pb-show {width:100%;margin:0;justify-content:center}
+    .examples {margin:0;gap:0 8px}
+    .action {flex-flow:row wrap;align-items:center}
+    .action a {width:100%;padding:8px 0}
+    .plot {gap:2px}
+    .column,.column small {font-size:10px}
+  }
+  @media(max-width:425px) {
+    .plot {display:grid;grid-template-columns:repeat(11,minmax(0,1fr));row-gap:12px;padding:0}
+    .column small {font-size:0}
+    .column small::after {content:"’" attr(data-short);font-size:10px}
+  }
+</style>

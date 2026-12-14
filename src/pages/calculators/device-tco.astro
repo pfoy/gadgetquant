@@ -1,4 +1,5 @@
 ---
+import OwnershipChoice from '../../components/OwnershipChoice.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_URL } from '../../config';
 
@@ -27,10 +28,12 @@ const schemas = [
     <p class="eyebrow">Tech Economics Calculator</p>
     <h1>Device Upgrade Total Cost of Ownership (TCO)</h1>
     <p class="lead">
-      Headline retail prices hide the real economics of hardware depreciation. Upgrading a $1,299 flagship phone every 2 years vs. holding it for 4 years with a single battery swap cuts effective daily ownership cost sharply. Model your true net cost per day below.
+      Compare keeping, repairing or replacing your device. You can also calculate the daily cost of an entire purchase cycle below.
     </p>
   </div>
 
+  <OwnershipChoice />
+  <h2>Full purchase cycle in hypothetical dollars</h2>
   <div class="calc-grid" style="margin-bottom:32px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Purchase &amp; Resale Parameters</h3>
@@ -97,7 +100,7 @@ const schemas = [
         Daily Cost = Annual Cost / 365
       </div>
       <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;margin:0;">
-        Consumer electronics follow a front-loaded depreciation curve: a flagship smartphone or laptop loses 30% to 45% of its retail value in the first 12 to 18 months, then depreciates much more slowly in Years 3 through 5. Extending your hold cycle amortizes that steep Year-1 drop across far more days of utility.
+        Use dated resale quotes for comparable storage, condition and market. Try more than one estimate for a future sale.
       </p>
     </div>
 
@@ -105,13 +108,13 @@ const schemas = [
       <h3 style="margin-bottom:10px;">Worked Upgrade Cycle Comparison ($1,299 Flagship Phone)</h3>
       <ul style="margin:0;padding-left:18px;font-size:14.2px;color:var(--ink-secondary);line-height:1.75;">
         <li style="margin-bottom:8px;">
-          <strong>Annual Upgrade (1 Year):</strong> Buy at $1,299 + $50 case, sell for $750 after 12 months. Net cost = <strong>$599/year ($1.64/day)</strong>. Despite high resale value, absorbing Year-1 depreciation every 12 months is the most expensive ownership pattern.
+          <strong>Annual Upgrade (1 Year):</strong> Buy at $1,299 + $50 case, sell for $750 after 12 months. Net cost = <strong>$599/year ($1.64/day)</strong>. Despite high resale value, absorbing Year-1 depreciation every 12 months costs the most in these examples.
         </li>
         <li style="margin-bottom:8px;">
           <strong>2-Year Upgrade Cycle:</strong> Buy at $1,299 + $200 warranty/case, trade in for $550. Net cost = $949 over 2 years, or <strong>$475/year ($1.30/day)</strong>.
         </li>
         <li>
-          <strong>4-Year Hold With Year-3 Battery Swap:</strong> Buy at $1,299 + $50 case + $100 OEM battery replacement in Year 3, trade in for $250 at Year 4. Net cost = $1,199 over 4 years, or <strong>$300/year ($0.82/day)</strong>, saving <strong>$700</strong> over four years vs. two 2-year cycles.
+          <strong>4-Year Hold With Year-3 Battery Swap:</strong> Buy at $1,299 + $50 case + $100 OEM battery replacement in Year 3, trade in for $250 at Year 4. Net cost = $1,199 over 4 years, or <strong>$300/year ($0.82/day)</strong>, saving <strong>$699</strong> over four years vs. two 2-year cycles.
         </li>
       </ul>
     </div>
@@ -184,10 +187,10 @@ const schemas = [
     <h2 style="font-size:1.25rem;margin-bottom:14px;">Warranty Break-Even &amp; Security Patch Lifecycles</h2>
     <div class="prose">
       <p>
-        <strong>When does an extended protection plan (like AppleCare+) pay off mathematically?</strong> If a 2-year plan costs $200 plus a $99 accidental-damage deductible ($299 total) and an out-of-warranty OLED screen replacement costs $379, you save $80 only if you break the screen at least once during the coverage window. For buyers who rarely drop devices, self-insuring with a $30 case and saving $200 per device cycle lowers lifetime TCO across multiple phones.
+        <strong>When does an extended protection plan (like AppleCare+) pay off mathematically?</strong> If a 2-year plan costs $200 plus a $99 accidental-damage deductible ($299 total) and an out-of-warranty OLED screen replacement costs $379, you save $80 only if you break the screen at least once during the coverage window. Compare your own premium, deductible and covered repairs.
       </p>
       <p>
-        <strong>How long is it safe to keep a smartphone or laptop from a security perspective?</strong> Keep hardware only while the manufacturer actively delivers OS and browser security patches. Modern Apple iPhones, Google Pixel flagships, and flagship Samsung Galaxy devices provide 5 to 7 years of security updates, while enterprise laptops from Dell, HP, and Apple receive firmware and OS security fixes for 5+ years. Once a device hits End of Life (EOL) and stops patching CISA KEV vulnerabilities, security risk outweighs any remaining depreciation savings.
+        <strong>How long is it safe to keep a smartphone or laptop from a security perspective?</strong> Check the manufacturer’s current support policy and the updates available for your exact model. A release for another device in the same family may have different eligibility.
       </p>
     </div>
   </div>

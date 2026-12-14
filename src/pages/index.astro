@@ -4,7 +4,7 @@ import GadgetDesks from '../components/GadgetDesks.astro';
 import { SITE_NAME, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, formatShortDate } from '../lib/content';
 import kevData from '../data/cisa_kev.json';
-import recallsData from '../data/cpsc_recalls.json';
+import { recalls } from '../lib/recalls';
 import hwData from '../data/hardware_companies.json';
 
 const news = getAllNews();
@@ -19,22 +19,22 @@ const topCompanies = hwData.companies.slice(0, 10);
 // Data strip: every number comes straight from the repo's fetched data files.
 const newestKev = kevData.recent[0];
 const topVendor = kevData.topVendors[0];
-const latestRecall = recallsData.recalls[0];
+const latestRecall = recalls.rows[0];
 const rdLeader = [...hwData.companies].filter((c) => c.rdPctRev != null).sort((a, b) => (b.rdPctRev ?? 0) - (a.rdPctRev ?? 0))[0];
 const strip = [
-  { tag: 'CISA KEV', val: kevData.totalCount.toLocaleString('en-US'), sub: `${kevData.added2026} added in 2026`, href: '/security/' },
+  { tag: 'CISA KEV', val: kevData.totalCount.toLocaleString('en-US'), sub: `${kevData.addedThisYear} added in ${kevData.year}`, href: '/security/' },
   { tag: 'Ransomware-linked', val: kevData.ransomwareCount.toLocaleString('en-US'), sub: 'known KEV CVEs', href: '/security/' },
   { tag: 'Newest KEV', val: newestKev.cveID, sub: `${newestKev.vendor} · due ${formatShortDate(newestKev.dueDate)}`, href: '/security/' },
   { tag: 'Top KEV vendor', val: topVendor.vendor, sub: `${topVendor.count} exploited CVEs`, href: '/security/' },
-  { tag: 'CPSC tech recalls', val: String(recallsData.electronicsCount), sub: `${recallsData.batteryRecallCount} battery-related, 2026`, href: '/recalls/' },
-  { tag: 'Latest recall', val: latestRecall.units.replace(/^About /, ''), sub: `units · ${latestRecall.product}`, href: '/recalls/' },
+  { tag: 'CPSC notices indexed', val: String(recalls.count), sub: `${recalls.battery} battery keyword hits`, href: '/recalls/' },
+  { tag: 'Recent CPSC notice', val: latestRecall?.number ?? 'None indexed', sub: latestRecall?.product || recalls.through, href: '/recalls/' },
   { tag: '12-co 10-K revenue', val: `$${(hwData.combinedRevenueB / 1000).toFixed(2)}T`, sub: `$${hwData.combinedRdB}B R&D`, href: '/companies/' },
   { tag: 'R&D intensity leader', val: `${rdLeader.rdPctRev}%`, sub: `${rdLeader.ticker} R&D / revenue`, href: '/companies/' },
 ];
 ---
 
 <BaseLayout title={SITE_NAME}>
-  <div class="gq-strip" aria-label="Live hardware security, recall and 10-K data">
+  <div class="gq-strip" aria-label="Hardware security, recall and 10-K data">
     {strip.map((t) => (
       <a href={t.href} class="gq-stat">
         <span class="gq-tag">{t.tag}</span>

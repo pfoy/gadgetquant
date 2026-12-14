@@ -1,0 +1,2701 @@
+{
+  "AAPL": [
+    {
+      "start": "2025-09-28",
+      "end": "2026-09-26",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 478834000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 132175000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 45765000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 158063000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      }
+    },
+    {
+      "start": "2024-09-29",
+      "end": "2025-09-27",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 416161000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 112010000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 34550000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 133050000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      }
+    },
+    {
+      "start": "2023-10-01",
+      "end": "2024-09-28",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 391035000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 93736000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 31370000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-26-000026",
+        "form": "10-K",
+        "filed": "2026-11-03",
+        "val": 123216000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      }
+    },
+    {
+      "start": "2022-09-25",
+      "end": "2023-09-30",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000320193-25-000079",
+        "form": "10-K",
+        "filed": "2025-10-31",
+        "val": 383285000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-25-000079",
+        "form": "10-K",
+        "filed": "2025-10-31",
+        "val": 96995000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000320193-25-000079",
+        "form": "10-K",
+        "filed": "2025-10-31",
+        "val": 29915000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-25-000079",
+        "form": "10-K",
+        "filed": "2025-10-31",
+        "val": 114301000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      }
+    },
+    {
+      "start": "2021-09-26",
+      "end": "2022-09-24",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000320193-24-000123",
+        "form": "10-K",
+        "filed": "2024-11-01",
+        "val": 394328000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-24-000123",
+        "form": "10-K",
+        "filed": "2024-11-01",
+        "val": 99803000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000320193-24-000123",
+        "form": "10-K",
+        "filed": "2024-11-01",
+        "val": 26251000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000320193-24-000123",
+        "form": "10-K",
+        "filed": "2024-11-01",
+        "val": 119437000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+      }
+    }
+  ],
+  "NVDA": [
+    {
+      "start": "2025-01-27",
+      "end": "2026-01-25",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 215938000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 120067000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 18497000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 130387000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      }
+    },
+    {
+      "start": "2024-01-29",
+      "end": "2025-01-26",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 130497000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 72880000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 12914000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 81453000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      }
+    },
+    {
+      "start": "2023-01-30",
+      "end": "2024-01-28",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 60922000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 29760000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 8675000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-26-000021",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "val": 32972000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+      }
+    },
+    {
+      "start": "2022-01-31",
+      "end": "2023-01-29",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001045810-25-000023",
+        "form": "10-K",
+        "filed": "2025-02-26",
+        "val": 26974000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-25-000023",
+        "form": "10-K",
+        "filed": "2025-02-26",
+        "val": 4368000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001045810-25-000023",
+        "form": "10-K",
+        "filed": "2025-02-26",
+        "val": 7339000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-25-000023",
+        "form": "10-K",
+        "filed": "2025-02-26",
+        "val": 4224000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+      }
+    },
+    {
+      "start": "2021-02-01",
+      "end": "2022-01-30",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001045810-24-000029",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 26914000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-24-000029",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 9752000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001045810-24-000029",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 5268000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001045810-24-000029",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 10041000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      }
+    }
+  ],
+  "DELL": [
+    {
+      "start": "2025-02-01",
+      "end": "2026-01-30",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 113538000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 5936000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 3142000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 8149000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      }
+    },
+    {
+      "start": "2024-02-03",
+      "end": "2025-01-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 95567000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 4592000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 3061000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 6237000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      }
+    },
+    {
+      "start": "2023-02-04",
+      "end": "2024-02-02",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 88425000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 3388000000,
+        "previous": [
+          {
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "accn": "0001571996-24-000036",
+            "form": "10-K",
+            "filed": "2024-03-25",
+            "val": 3211000000,
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 2801000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-26-000008",
+        "form": "10-K",
+        "filed": "2026-03-16",
+        "val": 5411000000,
+        "previous": [
+          {
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "accn": "0001571996-24-000036",
+            "form": "10-K",
+            "filed": "2024-03-25",
+            "val": 5211000000,
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      }
+    },
+    {
+      "start": "2022-01-29",
+      "end": "2023-02-03",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001571996-25-000034",
+        "form": "10-K",
+        "filed": "2025-03-25",
+        "val": 102301000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-25-000034",
+        "form": "10-K",
+        "filed": "2025-03-25",
+        "val": 2442000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001571996-25-000034",
+        "form": "10-K",
+        "filed": "2025-03-25",
+        "val": 2779000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-25-000034",
+        "form": "10-K",
+        "filed": "2025-03-25",
+        "val": 5771000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm"
+      }
+    },
+    {
+      "start": "2021-01-30",
+      "end": "2022-01-28",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001571996-24-000036",
+        "form": "10-K",
+        "filed": "2024-03-25",
+        "val": 101197000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-24-000036",
+        "form": "10-K",
+        "filed": "2024-03-25",
+        "val": 5563000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001571996-24-000036",
+        "form": "10-K",
+        "filed": "2024-03-25",
+        "val": 2577000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001571996-24-000036",
+        "form": "10-K",
+        "filed": "2024-03-25",
+        "val": 4659000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+      }
+    }
+  ],
+  "HPQ": [
+    {
+      "start": "2025-11-01",
+      "end": "2026-10-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 60527000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 2425000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 1597000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 3107000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      }
+    },
+    {
+      "start": "2024-11-01",
+      "end": "2025-10-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 55295000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 2529000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 1602000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 3174000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      }
+    },
+    {
+      "start": "2023-11-01",
+      "end": "2024-10-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 53559000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 2775000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 1640000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-26-000057",
+        "form": "10-K",
+        "filed": "2026-12-04",
+        "val": 3818000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+      }
+    },
+    {
+      "start": "2022-11-01",
+      "end": "2023-10-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000047217-25-000071",
+        "form": "10-K",
+        "filed": "2025-12-10",
+        "val": 53718000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-25-000071",
+        "form": "10-K",
+        "filed": "2025-12-10",
+        "val": 3263000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000047217-25-000071",
+        "form": "10-K",
+        "filed": "2025-12-10",
+        "val": 1578000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-25-000071",
+        "form": "10-K",
+        "filed": "2025-12-10",
+        "val": 3456000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm"
+      }
+    },
+    {
+      "start": "2021-11-01",
+      "end": "2022-10-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000047217-24-000080",
+        "form": "10-K",
+        "filed": "2024-12-13",
+        "val": 62910000000,
+        "previous": [
+          {
+            "tag": "Revenues",
+            "unit": "USD",
+            "accn": "0000047217-22-000068",
+            "form": "10-K",
+            "filed": "2022-12-06",
+            "val": 62983000000,
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/hpq-20221031.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000080/hpq-20241031.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-24-000080",
+        "form": "10-K",
+        "filed": "2024-12-13",
+        "val": 3132000000,
+        "previous": [
+          {
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "accn": "0000047217-22-000068",
+            "form": "10-K",
+            "filed": "2022-12-06",
+            "val": 3203000000,
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/hpq-20221031.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000080/hpq-20241031.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000047217-24-000080",
+        "form": "10-K",
+        "filed": "2024-12-13",
+        "val": 1653000000,
+        "previous": [
+          {
+            "tag": "ResearchAndDevelopmentExpense",
+            "unit": "USD",
+            "accn": "0000047217-22-000068",
+            "form": "10-K",
+            "filed": "2022-12-06",
+            "val": 1593000000,
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/hpq-20221031.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000080/hpq-20241031.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000047217-24-000080",
+        "form": "10-K",
+        "filed": "2024-12-13",
+        "val": 4559000000,
+        "previous": [
+          {
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "accn": "0000047217-22-000068",
+            "form": "10-K",
+            "filed": "2022-12-06",
+            "val": 4676000000,
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/hpq-20221031.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000080/hpq-20241031.htm"
+      }
+    }
+  ],
+  "INTC": [
+    {
+      "start": "2024-12-29",
+      "end": "2025-12-27",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 52853000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": -267000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 13774000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": -2214000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      }
+    },
+    {
+      "start": "2023-12-31",
+      "end": "2024-12-28",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 53101000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": -18756000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 16546000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": -11678000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      }
+    },
+    {
+      "start": "2023-01-01",
+      "end": "2023-12-30",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 54228000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 1689000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 16046000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-26-000011",
+        "form": "10-K",
+        "filed": "2026-01-23",
+        "val": 93000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      }
+    },
+    {
+      "start": "2021-12-26",
+      "end": "2022-12-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000050863-25-000009",
+        "form": "10-K",
+        "filed": "2025-01-31",
+        "val": 63054000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-25-000009",
+        "form": "10-K",
+        "filed": "2025-01-31",
+        "val": 8014000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000050863-25-000009",
+        "form": "10-K",
+        "filed": "2025-01-31",
+        "val": 17528000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-25-000009",
+        "form": "10-K",
+        "filed": "2025-01-31",
+        "val": 2334000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+      }
+    },
+    {
+      "start": "2020-12-27",
+      "end": "2021-12-25",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000050863-24-000010",
+        "form": "10-K",
+        "filed": "2024-01-26",
+        "val": 79024000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-24-000010",
+        "form": "10-K",
+        "filed": "2024-01-26",
+        "val": 19868000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000050863-24-000010",
+        "form": "10-K",
+        "filed": "2024-01-26",
+        "val": 15190000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000050863-24-000010",
+        "form": "10-K",
+        "filed": "2024-01-26",
+        "val": 19456000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm"
+      }
+    }
+  ],
+  "QCOM": [
+    {
+      "start": "2025-09-29",
+      "end": "2026-09-27",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 43120000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 13628000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 10207000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 8658000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      }
+    },
+    {
+      "start": "2024-09-30",
+      "end": "2025-09-28",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 44284000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 5541000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 9042000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 12355000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      }
+    },
+    {
+      "start": "2023-09-25",
+      "end": "2024-09-29",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 38962000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 10142000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 8893000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-26-000128",
+        "form": "10-K",
+        "filed": "2026-11-04",
+        "val": 10071000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+      }
+    },
+    {
+      "start": "2022-09-26",
+      "end": "2023-09-24",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000804328-25-000085",
+        "form": "10-K",
+        "filed": "2025-11-05",
+        "val": 35820000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-25-000085",
+        "form": "10-K",
+        "filed": "2025-11-05",
+        "val": 7232000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000804328-25-000085",
+        "form": "10-K",
+        "filed": "2025-11-05",
+        "val": 8818000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-25-000085",
+        "form": "10-K",
+        "filed": "2025-11-05",
+        "val": 7788000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm"
+      }
+    },
+    {
+      "start": "2021-09-27",
+      "end": "2022-09-25",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000804328-24-000075",
+        "form": "10-K",
+        "filed": "2024-11-06",
+        "val": 44200000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-24-000075",
+        "form": "10-K",
+        "filed": "2024-11-06",
+        "val": 12936000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000804328-24-000075",
+        "form": "10-K",
+        "filed": "2024-11-06",
+        "val": 8194000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000804328-24-000075",
+        "form": "10-K",
+        "filed": "2024-11-06",
+        "val": 15860000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm"
+      }
+    }
+  ],
+  "BBY": [
+    {
+      "start": "2025-02-02",
+      "end": "2026-01-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 41691000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 1069000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      },
+      "rd": null,
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 1389000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      }
+    },
+    {
+      "start": "2024-02-04",
+      "end": "2025-02-01",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 41528000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 927000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      },
+      "rd": null,
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 1262000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      }
+    },
+    {
+      "start": "2023-01-29",
+      "end": "2024-02-03",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 43452000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 1241000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      },
+      "rd": null,
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-26-000009",
+        "form": "10-K",
+        "filed": "2026-03-18",
+        "val": 1574000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      }
+    },
+    {
+      "start": "2022-01-30",
+      "end": "2023-01-28",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000764478-25-000007",
+        "form": "10-K",
+        "filed": "2025-03-19",
+        "val": 46298000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000007/bby-20250201x10k.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-25-000007",
+        "form": "10-K",
+        "filed": "2025-03-19",
+        "val": 1419000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000007/bby-20250201x10k.htm"
+      },
+      "rd": null,
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-25-000007",
+        "form": "10-K",
+        "filed": "2025-03-19",
+        "val": 1795000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000007/bby-20250201x10k.htm"
+      }
+    },
+    {
+      "start": "2021-01-31",
+      "end": "2022-01-29",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0000764478-24-000010",
+        "form": "10-K",
+        "filed": "2024-03-15",
+        "val": 51761000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447824000010/bby-20240203x10k.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-24-000010",
+        "form": "10-K",
+        "filed": "2024-03-15",
+        "val": 2454000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447824000010/bby-20240203x10k.htm"
+      },
+      "rd": null,
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000764478-24-000010",
+        "form": "10-K",
+        "filed": "2024-03-15",
+        "val": 3039000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447824000010/bby-20240203x10k.htm"
+      }
+    }
+  ],
+  "AMD": [
+    {
+      "start": "2024-12-29",
+      "end": "2025-12-27",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 34639000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 4335000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 8091000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 3694000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      }
+    },
+    {
+      "start": "2023-12-31",
+      "end": "2024-12-28",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 25785000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 1641000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 6456000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 1900000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      }
+    },
+    {
+      "start": "2023-01-01",
+      "end": "2023-12-30",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 22680000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 854000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 5872000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-26-000018",
+        "form": "10-K",
+        "filed": "2026-02-04",
+        "val": 401000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+      }
+    },
+    {
+      "start": "2021-12-26",
+      "end": "2022-12-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000002488-25-000012",
+        "form": "10-K",
+        "filed": "2025-02-05",
+        "val": 23601000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-25-000012",
+        "form": "10-K",
+        "filed": "2025-02-05",
+        "val": 1320000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000002488-25-000012",
+        "form": "10-K",
+        "filed": "2025-02-05",
+        "val": 5005000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-25-000012",
+        "form": "10-K",
+        "filed": "2025-02-05",
+        "val": 1264000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+      }
+    },
+    {
+      "start": "2020-12-27",
+      "end": "2021-12-25",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000002488-24-000012",
+        "form": "10-K",
+        "filed": "2024-01-31",
+        "val": 16434000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-24-000012",
+        "form": "10-K",
+        "filed": "2024-01-31",
+        "val": 3162000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000002488-24-000012",
+        "form": "10-K",
+        "filed": "2024-01-31",
+        "val": 2845000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000002488-24-000012",
+        "form": "10-K",
+        "filed": "2024-01-31",
+        "val": 3648000000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm"
+      }
+    }
+  ],
+  "GRMN": [
+    {
+      "start": "2024-12-29",
+      "end": "2025-12-27",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 7245519000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1663887000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1126231000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1876076000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      }
+    },
+    {
+      "start": "2023-12-31",
+      "end": "2024-12-28",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 6296903000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1411436000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 993601000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1593994000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      }
+    },
+    {
+      "start": "2023-01-01",
+      "end": "2023-12-30",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 5228252000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1289636000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 904696000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001193125-26-056028",
+        "form": "10-K",
+        "filed": "2026-02-18",
+        "val": 1092160000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526056028/grmn-20251227.htm"
+      }
+    },
+    {
+      "start": "2021-12-26",
+      "end": "2022-12-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000950170-25-022760",
+        "form": "10-K",
+        "filed": "2025-02-19",
+        "val": 4860286000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017025022760/grmn-20241228.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000950170-25-022760",
+        "form": "10-K",
+        "filed": "2025-02-19",
+        "val": 973585000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017025022760/grmn-20241228.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000950170-25-022760",
+        "form": "10-K",
+        "filed": "2025-02-19",
+        "val": 834927000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017025022760/grmn-20241228.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000950170-25-022760",
+        "form": "10-K",
+        "filed": "2025-02-19",
+        "val": 1027845000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017025022760/grmn-20241228.htm"
+      }
+    },
+    {
+      "start": "2020-12-27",
+      "end": "2021-12-25",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0000950170-24-017559",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 4982795000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017024017559/grmn-20231230.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0000950170-24-017559",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 1082200000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017024017559/grmn-20231230.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0000950170-24-017559",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 778750000,
+        "previous": [
+          {
+            "tag": "ResearchAndDevelopmentExpense",
+            "unit": "USD",
+            "accn": "0000950170-22-001303",
+            "form": "10-K",
+            "filed": "2022-02-16",
+            "val": 840024000,
+            "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017022001303/grmn-20211225.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017024017559/grmn-20231230.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0000950170-24-017559",
+        "form": "10-K",
+        "filed": "2024-02-21",
+        "val": 1218620000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1121788/000095017024017559/grmn-20231230.htm"
+      }
+    }
+  ],
+  "LOGI": [
+    {
+      "start": "2025-04-01",
+      "end": "2026-03-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 4840761000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 711187000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 316221000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 775194000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      }
+    },
+    {
+      "start": "2024-04-01",
+      "end": "2025-03-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 4554900000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 631529000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 309008000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 654855000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      }
+    },
+    {
+      "start": "2023-04-01",
+      "end": "2024-03-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 4298467000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 612143000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 287243000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-26-000021",
+        "form": "10-K",
+        "filed": "2026-05-21",
+        "val": 587336000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm"
+      }
+    },
+    {
+      "start": "2022-04-01",
+      "end": "2023-03-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001032975-25-000029",
+        "form": "10-K",
+        "filed": "2025-05-23",
+        "val": 4538818000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297525000029/logi-20250331.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-25-000029",
+        "form": "10-K",
+        "filed": "2025-05-23",
+        "val": 364575000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297525000029/logi-20250331.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001032975-25-000029",
+        "form": "10-K",
+        "filed": "2025-05-23",
+        "val": 280796000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297525000029/logi-20250331.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-25-000029",
+        "form": "10-K",
+        "filed": "2025-05-23",
+        "val": 458469000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297525000029/logi-20250331.htm"
+      }
+    },
+    {
+      "start": "2021-04-01",
+      "end": "2022-03-31",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001032975-24-000023",
+        "form": "10-K",
+        "filed": "2024-05-16",
+        "val": 5481101000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297524000023/logi-20240331.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-24-000023",
+        "form": "10-K",
+        "filed": "2024-05-16",
+        "val": 644513000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297524000023/logi-20240331.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001032975-24-000023",
+        "form": "10-K",
+        "filed": "2024-05-16",
+        "val": 291844000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297524000023/logi-20240331.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001032975-24-000023",
+        "form": "10-K",
+        "filed": "2024-05-16",
+        "val": 774012000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297524000023/logi-20240331.htm"
+      }
+    }
+  ],
+  "SONO": [
+    {
+      "start": "2025-09-28",
+      "end": "2026-10-03",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 1546890000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 89600000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 257777000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 89628000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      }
+    },
+    {
+      "start": "2024-09-29",
+      "end": "2025-09-27",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 1443276000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": -61144000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 279969000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": -50468000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      }
+    },
+    {
+      "start": "2023-10-01",
+      "end": "2024-09-28",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 1518056000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": -38146000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": 304558000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-26-000113",
+        "form": "10-K",
+        "filed": "2026-11-18",
+        "val": -48046000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000113/sono-20261003.htm"
+      }
+    },
+    {
+      "start": "2022-10-02",
+      "end": "2023-09-30",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001314727-25-000090",
+        "form": "10-K",
+        "filed": "2025-11-14",
+        "val": 1655255000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472725000090/sono-20250927.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-25-000090",
+        "form": "10-K",
+        "filed": "2025-11-14",
+        "val": -10274000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472725000090/sono-20250927.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001314727-25-000090",
+        "form": "10-K",
+        "filed": "2025-11-14",
+        "val": 301001000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472725000090/sono-20250927.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-25-000090",
+        "form": "10-K",
+        "filed": "2025-11-14",
+        "val": -20547000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472725000090/sono-20250927.htm"
+      }
+    },
+    {
+      "start": "2021-10-03",
+      "end": "2022-10-01",
+      "revenue": {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "accn": "0001314727-24-000026",
+        "form": "10-K",
+        "filed": "2024-11-15",
+        "val": 1752336000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472724000026/sono-20240928.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-24-000026",
+        "form": "10-K",
+        "filed": "2024-11-15",
+        "val": 67383000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472724000026/sono-20240928.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001314727-24-000026",
+        "form": "10-K",
+        "filed": "2024-11-15",
+        "val": 256073000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472724000026/sono-20240928.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001314727-24-000026",
+        "form": "10-K",
+        "filed": "2024-11-15",
+        "val": 89532000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472724000026/sono-20240928.htm"
+      }
+    }
+  ],
+  "GPRO": [
+    {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": 651542000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": -92645000,
+        "previous": [
+          {
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "accn": "0001500435-26-000006",
+            "form": "10-K",
+            "filed": "2026-03-12",
+            "val": -93487000,
+            "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000006/gpro-20251231.htm"
+          }
+        ],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": 126796000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": -83341000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      }
+    },
+    {
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": 801473000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": -432311000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": 185897000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": -135033000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      }
+    },
+    {
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": 1005459000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": -53183000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": 165688000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-26-000068",
+        "form": "10-K/A",
+        "filed": "2026-10-19",
+        "val": -75463000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000068/gpro-20251231.htm"
+      }
+    },
+    {
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001628280-25-013046",
+        "form": "10-K",
+        "filed": "2025-03-17",
+        "val": 1093541000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828025013046/gpro-20241231.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001628280-25-013046",
+        "form": "10-K",
+        "filed": "2025-03-17",
+        "val": 28847000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828025013046/gpro-20241231.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001628280-25-013046",
+        "form": "10-K",
+        "filed": "2025-03-17",
+        "val": 139885000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828025013046/gpro-20241231.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001628280-25-013046",
+        "form": "10-K",
+        "filed": "2025-03-17",
+        "val": 38955000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828025013046/gpro-20241231.htm"
+      }
+    },
+    {
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "revenue": {
+        "tag": "Revenues",
+        "unit": "USD",
+        "accn": "0001500435-24-000021",
+        "form": "10-K",
+        "filed": "2024-02-09",
+        "val": 1161084000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043524000021/gpro-20231231.htm"
+      },
+      "income": {
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-24-000021",
+        "form": "10-K",
+        "filed": "2024-02-09",
+        "val": 371171000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043524000021/gpro-20231231.htm"
+      },
+      "rd": {
+        "tag": "ResearchAndDevelopmentExpense",
+        "unit": "USD",
+        "accn": "0001500435-24-000021",
+        "form": "10-K",
+        "filed": "2024-02-09",
+        "val": 141494000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043524000021/gpro-20231231.htm"
+      },
+      "operating": {
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "accn": "0001500435-24-000021",
+        "form": "10-K",
+        "filed": "2024-02-09",
+        "val": 113216000,
+        "previous": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043524000021/gpro-20231231.htm"
+      }
+    }
+  ]
+}

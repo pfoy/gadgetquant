@@ -1,0 +1,6064 @@
+{
+  "00073": {
+    "apiDate": "2000-03-02",
+    "directoryDates": [
+      "2000-03-01"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 3720,
+    "status": "chemistry or scope unresolved",
+    "title": "CPSC, DEWALT® Industrial Tool Co. Announce Recall of 18-Volt Battery Packs",
+    "url": "https://www.cpsc.gov/Recalls/2000/CPSC-DEWALT-Industrial-Tool-Co-Announce-Recall-of-18-Volt-Battery-Packs"
+  },
+  "00100": {
+    "apiDate": "2000-04-24",
+    "directoryDates": [
+      "2000-04-23"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 3,
+    "status": "charger or accessory",
+    "title": "CPSC, Sta-Rite Industries Inc. Announce Recall of Battery Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2000/CPSC-Sta-Rite-Industries-Inc-Announce-Recall-of-Battery-Chargers"
+  },
+  "00176": {
+    "apiDate": "2000-08-31",
+    "directoryDates": [
+      "2000-08-30"
+    ],
+    "matches": {
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 2003,
+    "status": "pending",
+    "title": "CPSC, Empire Industries Announce Recall of Children's Riding Vehicles",
+    "url": "https://www.cpsc.gov/Recalls/2000/CPSC-Empire-Industries-Announce-Recall-of-Childrens-Riding-Vehicles"
+  },
+  "00177": {
+    "apiDate": "2000-08-31",
+    "directoryDates": [
+      "2000-08-30"
+    ],
+    "matches": {
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 2004,
+    "status": "pending",
+    "title": "CPSC, Tek Nek Toys Announce Recall of Children's Riding Vehicles",
+    "url": "https://www.cpsc.gov/Recalls/2000/CPSC-Tek-Nek-Toys-Announce-Recall-of-Childrens-Riding-Vehicles"
+  },
+  "01010": {
+    "apiDate": "2000-10-12",
+    "directoryDates": [
+      "2000-10-11"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 96,
+    "status": "charger or accessory",
+    "title": "CPSC, DeWALT® Industrial Tool Co. Announce Recall of Battery Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-DeWALT-Industrial-Tool-Co-Announce-Recall-of-Battery-Chargers"
+  },
+  "01013": {
+    "apiDate": "2000-10-13",
+    "directoryDates": [
+      "2000-10-12"
+    ],
+    "matches": {
+      "directory": [
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 128,
+    "status": "pending",
+    "title": "CPSC, Dell Announce Recall of Batteries for Notebook-Computers",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Dell-Announce-Recall-of-Batteries-for-Notebook-Computers"
+  },
+  "01022": {
+    "apiDate": "2000-10-27",
+    "directoryDates": [
+      "2000-10-26"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 218,
+    "status": "chemistry or scope unresolved",
+    "title": "CPSC, Compaq Announce Recall of Notebook Computer Battery Packs",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Compaq-Announce-Recall-of-Notebook-Computer-Battery-Packs"
+  },
+  "01057": {
+    "apiDate": "2000-12-20",
+    "directoryDates": [
+      "2000-12-19"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 371,
+    "status": "charger or accessory",
+    "title": "CPSC, DEWALT® Industrial Tool Co. Announce Recall of Battery Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-DEWALT-Industrial-Tool-Co-Announce-Recall-of-Battery-Chargers1"
+  },
+  "01127a": {
+    "apiDate": "2001-04-18",
+    "directoryDates": [
+      "2001-04-17",
+      "2001-04-17"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ],
+      "directory": [
+        "power pack"
+      ]
+    },
+    "recallID": 714,
+    "status": "pending",
+    "title": "CPSC, Firms Announce Recall of On/Off Switches for Rope and Cable Lights",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Firms-Announce-Recall-of-OnOff-Switches-for-Rope-and-Cable-Lights2"
+  },
+  "01140": {
+    "apiDate": "2001-05-03",
+    "directoryDates": [
+      "2001-05-02"
+    ],
+    "matches": {
+      "all": [
+        "notebook computer batter"
+      ],
+      "directory": [
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 786,
+    "status": "pending",
+    "title": "CPSC, Dell Computer Corp. Announce Recall of Notebook Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Dell-Computer-Corp-Announce-Recall-of-Notebook-Computer-Batteries"
+  },
+  "02156": {
+    "apiDate": "2002-05-13",
+    "directoryDates": [
+      "2002-05-12"
+    ],
+    "matches": {
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 2139,
+    "status": "pending",
+    "title": "CPSC, Milwaukee Tool Corp. Announce Recall of Automotive Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2002/CPSC-Milwaukee-Tool-Corp-Announce-Recall-of-Automotive-Chargers-"
+  },
+  "02250": {
+    "apiDate": "2002-09-12",
+    "directoryDates": [
+      "2002-09-11"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 2218,
+    "status": "charger or accessory",
+    "title": "CPSC, Chargetek Announce Recall of Battery Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2002/CPSC-Chargetek-Announce-Recall-of-Battery-Chargers-"
+  },
+  "02251": {
+    "apiDate": "2002-09-17",
+    "directoryDates": [
+      "2002-09-16"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium batter",
+        "lithium ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium batter",
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 2219,
+    "status": "pending",
+    "title": "CPSC and EV Global Motors Co. Announce Recall of Lithium Batteries in Electric Bikes",
+    "url": "https://www.cpsc.gov/Recalls/2002/CPSC-and-EV-Global-Motors-Co-Announce-Recall-of-Lithium-Batteries-in-Electric-Bikes-"
+  },
+  "02546": {
+    "apiDate": "2002-06-06",
+    "directoryDates": [
+      "2002-06-05"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 2268,
+    "status": "other chemistry",
+    "title": "CPSC, Megatech Announce Recall of Rechargeable Battery Packs for Radio Controlled Airplanes",
+    "url": "https://www.cpsc.gov/Recalls/2002/CPSC-Megatech-Announce-Recall-of-Rechargeable-Battery-Packs-for-Radio-Controlled-Airplanes"
+  },
+  "03082": {
+    "apiDate": "2003-02-14",
+    "directoryDates": [
+      "2003-02-13"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 2355,
+    "status": "charger or accessory",
+    "title": "CPSC, Robert Bosch Tool Corp. Announce Recall of Skil® Warrior Drill Battery Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2003/CPSC-Robert-Bosch-Tool-Corp-Announce-Recall-of-Skil-Warrior-Drill-Battery-Chargers-"
+  },
+  "03113": {
+    "apiDate": "2003-04-23",
+    "directoryDates": [
+      "2003-04-22"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 2382,
+    "status": "chemistry or scope unresolved",
+    "title": "CPSC, Panasonic Consumer Electronics Announce Recall of Battery Packs",
+    "url": "https://www.cpsc.gov/Recalls/2003/CPSC-Panasonic-Consumer-Electronics-Announce-Recall-of-Battery-Packs-"
+  },
+  "03195": {
+    "apiDate": "2003-09-25",
+    "directoryDates": [
+      "2003-09-24"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 2446,
+    "status": "pending",
+    "title": "CPSC, Galls Announce Recall of Batteries Sold with Galls® H.A.L.O. Tactical Flashlights",
+    "url": "https://www.cpsc.gov/Recalls/2003/CPSC-Galls-Announce-Recall-of-Batteries-Sold-with-Galls-HALO-Tactical-Flashlights-"
+  },
+  "03509": {
+    "apiDate": "2002-11-19",
+    "directoryDates": [
+      "2002-11-18"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 2462,
+    "status": "charger or accessory",
+    "title": "CPSC, Evercel Announce Recall of Nickel Zinc Battery Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2003/CPSC-Evercel-Announce-Recall-of-Nickel-Zinc-Battery-Chargers-"
+  },
+  "04067": {
+    "apiDate": "2004-01-21",
+    "directoryDates": [
+      "2004-01-20"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 2558,
+    "status": "pending",
+    "title": "CPSC, Browning Announce Recall of Flashlight Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Browning-Announce-Recall-of-Flashlight-Batteries-"
+  },
+  "04075": {
+    "apiDate": "2004-02-03",
+    "directoryDates": [
+      "2004-02-02"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 2565,
+    "status": "pending",
+    "title": "CPSC, Dorcy International Announce Recall of Fuji Batteries Sold with Dorcy Xenon Flashlights",
+    "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Dorcy-International-Announce-Recall-of-Fuji-Batteries-Sold-with-Dorcy-Xenon-Flashlights-"
+  },
+  "04160": {
+    "apiDate": "2004-06-15",
+    "directoryDates": [
+      "2004-06-14"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "battery pack"
+      ]
+    },
+    "recallID": 2636,
+    "status": "charger or accessory",
+    "title": "CPSC, Associated Electrics Inc. Announce Recall of Battery Chargers for Radio Control Race Cars",
+    "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Associated-Electrics-Inc-Announce-Recall-of-Battery-Chargers-for-Radio-Control-Race-Cars-"
+  },
+  "04201": {
+    "apiDate": "2004-08-19",
+    "directoryDates": [
+      "2004-08-18"
+    ],
+    "matches": {
+      "all": [
+        "computer batter"
+      ],
+      "directory": [
+        "computer batter"
+      ]
+    },
+    "recallID": 2672,
+    "status": "pending",
+    "title": "CPSC, Apple Announce Recall of PowerBook Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Apple-Announce-Recall-of-PowerBook-Computer-Batteries-"
+  },
+  "05043": {
+    "apiDate": "2004-11-09",
+    "directoryDates": [
+      "2004-11-08"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 2818,
+    "status": "pending",
+    "title": "CPSC, Black Diamond Equipment Announce Recall of Headlamp Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Black-Diamond-Equipment-Announce-Recall-of-Headlamp-Batteries-"
+  },
+  "05081": {
+    "apiDate": "2005-01-11",
+    "directoryDates": [
+      "2005-01-10"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 2848,
+    "status": "pending",
+    "title": "CPSC, SHURflo Announce Recall to Repair Backpack Sprayers",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-SHURflo-Announce-Recall-to-Repair-Backpack-Sprayers-"
+  },
+  "05179": {
+    "apiDate": "2005-05-20",
+    "directoryDates": [
+      "2005-05-19"
+    ],
+    "matches": {
+      "all": [
+        "computer batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "computer batter",
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 2934,
+    "status": "battery pack",
+    "title": "CPSC, Apple Announce Recall of iBook and PowerBook Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Apple-Announce-Recall-of-iBook-and-PowerBook-Computer-Batteries"
+  },
+  "05187": {
+    "apiDate": "2005-06-08",
+    "directoryDates": [
+      "2005-06-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 2942,
+    "status": "chemistry or scope unresolved",
+    "title": "CPSC, Mintek Digital Inc. Announce Recall of Portable DVD Player Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Mintek-Digital-Inc-Announce-Recall-of-Portable-DVD-Player-Batteries"
+  },
+  "05194": {
+    "apiDate": "2005-06-14",
+    "directoryDates": [
+      "2005-06-13"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 2948,
+    "status": "charger or accessory",
+    "title": "CPSC, Razor USA Announce Recall of PowMax Battery Chargers Sold with Razor Electric Scooters, Motorcycles and Go Karts",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Razor-USA-Announce-Recall-of-PowMax-Battery-Chargers-Sold-with-Razor-Electric-Scooters-Motorcycles-and-Go-Karts"
+  },
+  "05204": {
+    "apiDate": "2005-06-22",
+    "directoryDates": [
+      "2005-06-21"
+    ],
+    "matches": {
+      "all": [
+        "notebook computer batter"
+      ],
+      "directory": [
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 2959,
+    "status": "battery pack",
+    "title": "CPSC, Battery-Biz Announce Recall of Notebook Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Battery-Biz-Announce-Recall-of-Notebook-Computer-Batteries"
+  },
+  "05582": {
+    "apiDate": "2005-06-21",
+    "directoryDates": [
+      "2005-06-20"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 3108,
+    "status": "battery pack",
+    "title": "CPSC, Belkin Announce Recall of Batteries Sold with Bluetooth™ GPS Navigation System",
+    "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Belkin-Announce-Recall-of-Batteries-Sold-with-Bluetooth-GPS-Navigation-System"
+  },
+  "06007": {
+    "apiDate": "2005-10-14",
+    "directoryDates": [
+      "2005-10-13"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 3141,
+    "status": "battery pack",
+    "title": "CPSC, Hewlett-Packard Company Announce Recall of Notebook Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Hewlett-Packard-Company-Announce-Recall-of-Notebook-Computer-Batteries"
+  },
+  "06023": {
+    "apiDate": "2005-11-08",
+    "directoryDates": [
+      "2005-11-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 3151,
+    "status": "battery pack",
+    "title": "CPSC, Nikon Inc. Announce Recall to Replace Rechargeable Battery Packs Sold with Digital SLR Cameras",
+    "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Nikon-Inc-Announce-Recall-to-Replace-Rechargeable-Battery-Packs-Sold-with-Digital-SLR-Cameras"
+  },
+  "06056": {
+    "apiDate": "2005-12-16",
+    "directoryDates": [
+      "2005-12-15"
+    ],
+    "matches": {
+      "all": [
+        "notebook computer batter"
+      ],
+      "directory": [
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3178,
+    "status": "pending",
+    "title": "CPSC, Dell Announce Recall of Notebook Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Dell-Announce-Recall-of-Notebook-Computer-Batteries"
+  },
+  "06059": {
+    "apiDate": "2005-12-20",
+    "directoryDates": [
+      "2005-12-19"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "external batter"
+      ]
+    },
+    "recallID": 3181,
+    "status": "pending",
+    "title": "CPSC, Family Dollar Stores Announce Recall of Spinning Star Christmas Tree Topper",
+    "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Family-Dollar-Stores-Announce-Recall-of-Spinning-Star-Christmas-Tree-Topper-"
+  },
+  "06060": {
+    "apiDate": "2005-12-22",
+    "directoryDates": [
+      "2005-12-21"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "external batter"
+      ],
+      "packs": true
+    },
+    "recallID": 3182,
+    "status": "chemistry or scope unresolved",
+    "title": "CPSC, Petters Consumer Brands LLC Announce Recall of Batteries Found In Polaroid Portable DVD Players",
+    "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Petters-Consumer-Brands-LLC-Announce-Recall-of-Batteries-Found-In-Polaroid-Portable-DVD-Players"
+  },
+  "06092": {
+    "apiDate": "2006-02-17",
+    "directoryDates": [
+      "2006-02-16"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "li-ion batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "li-ion batter",
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 3209,
+    "status": "battery pack",
+    "title": "Polycom Inc. Recalls Conference Phone Batteries for Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Polycom-Inc-Recalls-Conference-Phone-Batteries-for-Fire-Hazard"
+  },
+  "06120": {
+    "apiDate": "2006-03-28",
+    "directoryDates": [
+      "2006-03-27"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "battery pack",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 3234,
+    "status": "charger or accessory",
+    "title": "Pelican Power Brick Battery Charger Recalled for Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2006/Pelican-Power-Brick-Battery-Charger-Recalled-for-Fire-and-Burn-Hazards"
+  },
+  "06134": {
+    "apiDate": "2006-04-06",
+    "directoryDates": [
+      "2006-04-05"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 3246,
+    "status": "other chemistry",
+    "title": "Rechargeable Battery Packs Sold with MAX Wireless Conference Phones Recalled for Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Rechargeable-Battery-Packs-Sold-with-MAX-Wireless-Conference-Phones-Recalled-for-Burn-Hazard"
+  },
+  "06139": {
+    "apiDate": "2006-04-13",
+    "directoryDates": [
+      "2006-04-12"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 3251,
+    "status": "chemistry or scope unresolved",
+    "title": "CPSC, Memcorp Inc. Recall of Disney®-Brand Personal DVD Players Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Memcorp-Inc-Recall-Disney-Brand-Personal-DVD-Players-Due-to-Burn-Hazard"
+  },
+  "06145": {
+    "apiDate": "2006-04-20",
+    "directoryDates": [
+      "2006-04-20"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "lithium ion rechargeable batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3256,
+    "status": "battery pack",
+    "title": "HP Recalls Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/HP-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "06231": {
+    "apiDate": "2006-08-15",
+    "directoryDates": [
+      "2006-08-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3332,
+    "status": "battery pack",
+    "title": "Dell Recall of Notebook Computer Batteries Due To Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Dell-Announces-Recall-of-Notebook-Computer-Batteries-Due-To-Fire-Hazard"
+  },
+  "06241": {
+    "apiDate": "2006-08-22",
+    "directoryDates": [
+      "2006-08-21"
+    ],
+    "matches": {
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 3341,
+    "status": "pending",
+    "title": "Spin Master Radio-Controlled Toy Airplanes Sold Exclusively at Toys R Us Recalled for Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Spin-Master-Radio-Controlled-Toy-Airplanes-Sold-Exclusively-at-Toys-R-Us-Recalled-for-Burn-Hazard-"
+  },
+  "06245": {
+    "apiDate": "2006-08-24",
+    "directoryDates": [
+      "2006-08-23"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 3345,
+    "status": "battery pack",
+    "title": "Apple Announces Recall of Batteries Used in Previous iBook and PowerBook Computers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Apple-Announces-Recall-of-Batteries-Used-in-Previous-iBook-and-PowerBook-Computers-Due-To-Fire-Hazard"
+  },
+  "06270": {
+    "apiDate": "2006-09-28",
+    "directoryDates": [
+      "2006-09-27"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3367,
+    "status": "battery pack",
+    "title": "Lenovo and IBM Announce Recall of ThinkPad Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Lenovo-and-IBM-Announce-Recall-of-ThinkPad-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "06531": {
+    "apiDate": "2006-02-24",
+    "directoryDates": [
+      "2006-02-23"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 3400,
+    "status": "pending",
+    "title": "Remote Control Flying Saucers Sold by QVC Recalled for Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Remote-Control-Flying-Saucers-Sold-by-QVC-Recalled-for-Fire-Hazard"
+  },
+  "06539": {
+    "apiDate": "2006-03-29",
+    "directoryDates": [
+      "2006-03-28"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery charger",
+        "battery pack"
+      ]
+    },
+    "recallID": 3408,
+    "status": "pending",
+    "title": "Radio Control Toy Trucks Sold by QVC Recalled for Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2006/Radio-Control-Toy-Trucks-Sold-by-QVC-Recalled-for-Fire-Hazard"
+  },
+  "06576": {
+    "apiDate": "2006-08-17",
+    "directoryDates": [
+      "2006-08-16"
+    ],
+    "matches": {
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 3445,
+    "status": "pending",
+    "title": "Lands' End Children's Light-Up Backpacks Recalled for Overheating",
+    "url": "https://www.cpsc.gov/Recalls/2006/Lands-End-Childrens-Light-Up-Backpacks-Recalled-for-Overheating"
+  },
+  "07011": {
+    "apiDate": "2006-10-23",
+    "directoryDates": [
+      "2006-10-22"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium ion batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3467,
+    "status": "battery pack",
+    "title": "Sony Recalls Notebook Computer Batteries Due to Previous Fires",
+    "url": "https://www.cpsc.gov/Recalls/2007/Sony-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires"
+  },
+  "07056": {
+    "apiDate": "2006-12-14",
+    "directoryDates": [
+      "2006-12-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 3505,
+    "status": "pending",
+    "title": "Clarion Recalls Vehicle Navigation and Entertainment System Batteries Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2007/Clarion-Recalls-Vehicle-Navigation-and-Entertainment-System-Batteries-Due-to-Burn-and-Fire-Hazards"
+  },
+  "07101": {
+    "apiDate": "2007-02-13",
+    "directoryDates": [
+      "2007-02-12"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 3543,
+    "status": "battery pack",
+    "title": "Battery Packs for Toy Vehicles Recalled by JAKKS Pacific Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2007/Battery-Packs-for-Toy-Vehicles-Recalled-by-JAKKS-Pacific-Due-to-Fire-Hazard"
+  },
+  "07118": {
+    "apiDate": "2007-03-01",
+    "directoryDates": [
+      "2007-02-28"
+    ],
+    "matches": {
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 3559,
+    "status": "battery pack",
+    "title": "Lenovo Recalls ThinkPad Notebook PC Extended-Life Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2007/Lenovo-Recalls-ThinkPad-Notebook-PC-Extended-Life-Batteries-Due-to-Fire-Hazard"
+  },
+  "07139": {
+    "apiDate": "2007-03-27",
+    "directoryDates": [
+      "2007-03-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium polymer batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium polymer batter"
+      ]
+    },
+    "recallID": 3576,
+    "status": "pending",
+    "title": "Estes-Cox Radio Control Airplanes with Lithium Polymer Batteries Recalled for Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2007/Estes-Cox-Radio-Control-Airplanes-with-Lithium-Polymer-Batteries-Recalled-for-Fire-Hazard"
+  },
+  "07167": {
+    "apiDate": "2007-04-25",
+    "directoryDates": [
+      "2007-04-24"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter",
+        "notebook batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3602,
+    "status": "battery pack",
+    "title": "Acer America Corporation Recalls Notebook Computer Batteries Due to Previous Fires",
+    "url": "https://www.cpsc.gov/Recalls/2007/Acer-America-Corporation-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires"
+  },
+  "07219": {
+    "apiDate": "2007-06-19",
+    "directoryDates": [
+      "2007-06-18"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium ion batter",
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 3648,
+    "status": "battery pack",
+    "title": "Gateway Inc. Recalls Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2007/Gateway-Inc-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "07234": {
+    "apiDate": "2007-07-11",
+    "directoryDates": [
+      "2007-07-09"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 3659,
+    "status": "other chemistry",
+    "title": "Batteries Used with Power Tools Recalled by Milwaukee Electric Tool Co. Due To Laceration Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2007/Batteries-Used-with-Power-Tools-Recalled-by-Milwaukee-Electric-Tool-Co-Due-To-Laceration-Hazard"
+  },
+  "07250": {
+    "apiDate": "2007-07-24",
+    "directoryDates": [
+      "2007-07-23"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 3674,
+    "status": "pending",
+    "title": "Risk of Explosion and Hearing Damage Prompts Recall of Remote Control Airplanes",
+    "url": "https://www.cpsc.gov/Recalls/2007/Risk-of-Explosion-and-Hearing-Damage-Prompts-Recall-of-Remote-Control-Airplanes"
+  },
+  "07267": {
+    "apiDate": "2007-08-09",
+    "directoryDates": [
+      "2007-08-08"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter",
+        "notebook batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 3689,
+    "status": "battery pack",
+    "title": "Toshiba Recalls Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2007/Toshiba-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "07278": {
+    "apiDate": "2007-08-16",
+    "directoryDates": [
+      "2007-08-15"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 3699,
+    "status": "pending",
+    "title": "Clarion Expands Recall of Vehicle Navigation and Entertainment System Batteries Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2007/Clarion-Expands-Recall-of-Vehicle-Navigation-and-Entertainment-System-Batteries-Due-to-Burn-and-Fire-Hazards"
+  },
+  "07546": {
+    "apiDate": "2007-05-09",
+    "directoryDates": [
+      "2007-05-08"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 3819,
+    "status": "pending",
+    "title": "Cooper Lighting Emergency Lights Recalled, Could Fail to Illuminate in an Emergency",
+    "url": "https://www.cpsc.gov/Recalls/2007/Cooper-Lighting-Emergency-Lights-Recalled-Could-Fail-to-Illuminate-in-an-Emergency"
+  },
+  "08297": {
+    "apiDate": "2008-06-05",
+    "directoryDates": [
+      "2008-06-05"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "li-ion batter",
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 4316,
+    "status": "battery pack",
+    "title": "Polycom, Inc. Recalls Wireless Conference Phone Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2008/Simmons-Kids-Recalls-Crib-Mattresses-Due-to-Entrapment-Hazard1"
+  },
+  "08352": {
+    "apiDate": "2008-08-05",
+    "directoryDates": [
+      "2008-08-04"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 4391,
+    "status": "pending",
+    "title": "DEWALT Recalls Cordless Brad Nailers Due to Injury Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2008/DEWALT-Recalls-Cordless-Brad-Nailers-Due-to-Injury-Hazard"
+  },
+  "08364": {
+    "apiDate": "2008-08-19",
+    "directoryDates": [
+      "2008-08-18"
+    ],
+    "matches": {
+      "all": [
+        "lithium-polymer batter"
+      ],
+      "directory": [
+        "lithium-polymer batter"
+      ]
+    },
+    "recallID": 4402,
+    "status": "pending",
+    "title": "Hobbico Inc. Recalls Batteries Used In Radio-Controlled Helicopters Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2008/Hobbico-Inc-Recalls-Batteries-Used-In-Radio-Controlled-Helicopters-Due-to-Fire-Hazard"
+  },
+  "08403": {
+    "apiDate": "2008-09-18",
+    "directoryDates": [
+      "2008-09-17"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 4457,
+    "status": "pending",
+    "title": "Safety Alert: Petzl America Warns of Burn Hazard from Headlamps; Product Should Only Be Used with Non-Rechargeable Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2008/Safety-Alert-Petzl-America-Warns-of-Burn-Hazard-from-Headlamps-Product-Should-Only-Be-Used-with-Non-Rechargeable-Batteries"
+  },
+  "08405": {
+    "apiDate": "2008-09-23",
+    "directoryDates": [
+      "2008-09-22"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 4468,
+    "status": "pending",
+    "title": "Gotham Lighting Recalls Compact Fluorescent Recessed Ceiling Lights; Can Fail to Work in an Emergency",
+    "url": "https://www.cpsc.gov/Recalls/2008/Gotham-Lighting-Recalls-Compact-Fluorescent-Recessed-Ceiling-Lights-Can-Fail-to-Work-in-an-Emergency"
+  },
+  "08511": {
+    "apiDate": "2007-10-22",
+    "directoryDates": [
+      "2007-10-21"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ],
+      "directory": [
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 4533,
+    "status": "chemistry or scope unresolved",
+    "title": "Collegiate Pacific Recalls Power Packs for Portable Team Hydration Units Due to Injury Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2008/ATVs-Recalled-By-KTM-North-America-Due-to-Brake-Failure1"
+  },
+  "08513": {
+    "apiDate": "2007-10-25",
+    "directoryDates": [
+      "2007-10-24"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "battery pack"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "battery pack"
+      ]
+    },
+    "recallID": 4535,
+    "status": "charger or accessory",
+    "title": "Alltrade Tools Recalls Power Tool Battery Chargers Due to Burn and Laceration Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2008/Alltrade-Tools-Recalls-Power-Tool-Battery-Chargers-Due-to-Burn-and-Laceration-Hazards"
+  },
+  "08558": {
+    "apiDate": "2008-04-14",
+    "directoryDates": [
+      "2008-04-13"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "lithium-polymer batter"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "lithium-polymer batter"
+      ]
+    },
+    "recallID": 4580,
+    "status": "charger or accessory",
+    "title": "Hobby-Lobby Int'l Recalls Battery Chargers Used with Helicopters Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2008/Hobby-Lobby-Intl-Recalls-Battery-Chargers-Used-with-Helicopters-Due-to-Fire-Hazard"
+  },
+  "09013": {
+    "apiDate": "2008-10-15",
+    "directoryDates": [
+      "2008-10-14"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 4965,
+    "status": "charger or accessory",
+    "title": "Fujifilm Recalls Battery Chargers Due to Shock Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2009/Fujifilm-Recalls-Battery-Chargers-Due-to-Shock-Hazard"
+  },
+  "09035": {
+    "apiDate": "2008-10-30",
+    "directoryDates": [
+      "2008-10-29"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 4997,
+    "status": "battery pack",
+    "title": "PC Notebook Computer Batteries Recalled Due to Fire and Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2009/PC-Notebook-Computer-Batteries-Recalled-Due-to-Fire-and-Burn-Hazard"
+  },
+  "09045": {
+    "apiDate": "2008-11-18",
+    "directoryDates": [
+      "2008-11-17"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 5005,
+    "status": "battery pack",
+    "title": "Lithium-Ion Batteries Used with Bicycle Lights Recalled By DiNotte Lighting Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2009/Lithium-Ion-Batteries-Used-with-Bicycle-Lights-Recalled-By-DiNotte-Lighting-Due-to-Burn-Hazard"
+  },
+  "09221": {
+    "apiDate": "2009-05-14",
+    "directoryDates": [
+      "2009-05-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 5316,
+    "status": "battery pack",
+    "title": "HP Recalls Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2009/HP-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "09303": {
+    "apiDate": "2009-08-11",
+    "directoryDates": [
+      "2009-08-10"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 5404,
+    "status": "pending",
+    "title": "Wii(tm) Battery Recharge Stations Recalled by Griffin International Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2009/Wii-Battery-Recharge-Stations-Recalled-by-Griffin-International-Due-to-Burn-and-Fire-Hazards"
+  },
+  "10169": {
+    "apiDate": "2010-03-17",
+    "directoryDates": [
+      "2010-03-16"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "power pack"
+      ],
+      "directory": [
+        "battery pack",
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 166,
+    "status": "power bank",
+    "title": "Mobile Power Packs Recalled By Tumi Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2010/Mobile-Power-Packs-Recalled-By-Tumi-Due-to-Fire-Hazard"
+  },
+  "10186": {
+    "apiDate": "2010-03-31",
+    "directoryDates": [
+      "2010-03-30"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 184,
+    "status": "pending",
+    "title": "Ardica Recalls Heated Jackets and Vests Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2010/Ardica-Recalls-Heated-Jackets-and-Vests-Due-to-Burn-Hazard"
+  },
+  "10240": {
+    "apiDate": "2010-05-21",
+    "directoryDates": [
+      "2010-05-21"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 238,
+    "status": "battery pack",
+    "title": "HP Expands Recall of Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2010/HP-Expands-Recall-of-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "10744": {
+    "apiDate": "2010-07-01",
+    "directoryDates": [
+      "2010-06-30"
+    ],
+    "matches": {
+      "all": [
+        "external laptop batter"
+      ],
+      "directory": [
+        "external laptop batter"
+      ]
+    },
+    "recallID": 432,
+    "status": "power bank",
+    "title": "Tekkeon Inc. Recalls MyPower ALL Plus External Laptop Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2010/Tekkeon-Inc-Recalls-MyPower-ALL-Plus-External-Laptop-Batteries-Due-to-Fire-Hazard"
+  },
+  "11234": {
+    "apiDate": "2011-05-27",
+    "directoryDates": [
+      "2011-05-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter",
+        "notebook computer batter"
+      ]
+    },
+    "recallID": 684,
+    "status": "battery pack",
+    "title": "HP Expands Recall of Notebook Computer Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2011/HP-Expands-Recall-of-Notebook-Computer-Batteries-Due-to-Fire-Hazard"
+  },
+  "11734": {
+    "apiDate": "2011-04-19",
+    "directoryDates": [
+      "2011-04-18"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 846,
+    "status": "battery pack",
+    "title": "Lithium-Ion Batteries Used with Bicycle Lights Recalled by GeoManGear Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2011/Lithium-Ion-Batteries-Used-with-Bicycle-Lights-Recalled-by-GeoManGear-Due-to-Fire-Hazard"
+  },
+  "12015": {
+    "apiDate": "2011-10-20",
+    "directoryDates": [
+      "2011-10-19"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 898,
+    "status": "charger or accessory",
+    "title": "Horizon Hobby Recalls Losi NiMH Battery Charger Due to Possible Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2012/Horizon-Hobby-Recalls-Losi-NiMH-Battery-Charger-Due-to-Possible-Burn-and-Fire-Hazards"
+  },
+  "12049": {
+    "apiDate": "2011-11-30",
+    "directoryDates": [
+      "2011-11-29"
+    ],
+    "matches": {
+      "all": [
+        "external batter",
+        "lithium polymer batter"
+      ],
+      "directory": [
+        "external batter"
+      ]
+    },
+    "recallID": 924,
+    "status": "pending",
+    "title": "Mophie Recalls iPod Touch Rechargeable External Battery Case Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/Mophie-Recalls-iPod-Touch-Rechargeable-External-Battery-Case-Due-to-Burn-Hazard"
+  },
+  "12063": {
+    "apiDate": "2011-12-21",
+    "directoryDates": [
+      "2011-12-20"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 935,
+    "status": "other chemistry",
+    "title": "BatteriesPlus Recalls Replacement Battery Packs Used with Cordless Tools Due to Explosion Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/BatteriesPlus-Recalls-Replacement-Battery-Packs-Used-with-Cordless-Tools-Due-to-Explosion-Hazard"
+  },
+  "12153": {
+    "apiDate": "2012-04-19",
+    "directoryDates": [
+      "2012-04-18"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 1024,
+    "status": "charger or accessory",
+    "title": "Sakar International Recalls Battery Chargers Due to Electrocution, Electric Shock Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/Sakar-International-Recalls-Battery-Chargers-Due-to-Electrocution-Electric-Shock-Hazard"
+  },
+  "12219": {
+    "apiDate": "2012-07-11",
+    "directoryDates": [
+      "2012-07-10"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 1088,
+    "status": "battery pack",
+    "title": "Nikon Recalls Rechargeable Battery Packs Sold with Digital SLR Cameras Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/Nikon-Recalls-Rechargeable-Battery-Packs-Sold-with-Digital-SLR-Cameras-Due-to-Burn-Hazard"
+  },
+  "12267": {
+    "apiDate": "2012-08-30",
+    "directoryDates": [
+      "2012-08-29"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 1131,
+    "status": "other chemistry",
+    "title": "BatteriesPlus Expands Recall of Battery Packs Used with Cordless Tools Due to Explosion Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/BatteriesPlus-Expands-Recall-of-Battery-Packs-Used-with-Cordless-Tools-Due-to-Explosion-Hazard"
+  },
+  "12702": {
+    "apiDate": "2011-10-21",
+    "directoryDates": [
+      "2011-10-20"
+    ],
+    "matches": {
+      "all": [
+        "lithium-poly batter"
+      ],
+      "directory": [
+        "lithium-poly batter"
+      ]
+    },
+    "recallID": 1160,
+    "status": "battery pack",
+    "title": "Electric Motion Systems, LLC Recalls Lithium-Poly Battery Pack Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/Electric-Motion-Systems-LLC-Recalls-Lithium-Poly-Battery-Pack-Due-to-Fire-Hazard"
+  },
+  "12705": {
+    "apiDate": "2011-11-16",
+    "directoryDates": [
+      "2011-11-15"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 1163,
+    "status": "battery pack",
+    "title": "Columbia Sportswear Recalls Batteries Sold With Jackets Due To Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2012/Columbia-Sportswear-Recalls-Batteries-Sold-With-Jackets-Due-To-Fire-Hazard"
+  },
+  "12740": {
+    "apiDate": "2012-06-27",
+    "directoryDates": [
+      "2012-06-26"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 1198,
+    "status": "pending",
+    "title": "Alltrade Tools Recalls Kawasaki Cordless Drill Due to Burn Hazard; Sold Exclusively at Costco",
+    "url": "https://www.cpsc.gov/Recalls/2012/Alltrade-Tools-Recalls-Kawasaki-Cordless-Drill-Due-to-Burn-Hazard-Sold-Exclusively-at-Costco"
+  },
+  "13023": {
+    "apiDate": "2012-10-31",
+    "directoryDates": [
+      "2012-10-30"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 1231,
+    "status": "pending",
+    "title": "Imagine Nation Books Recalls Double Dazzler Light Show Toys Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2013/Imagine-Nation-Books-Recalls-Double-Dazzler-Light-Show-Toys-Due-to-Burn-Hazard"
+  },
+  "13047": {
+    "apiDate": "2012-11-27",
+    "directoryDates": [
+      "2012-11-26"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 1252,
+    "status": "pending",
+    "title": "Harbor Freight Tools Recalls Cordless Drill Due to Fire and Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2013/Harbor-Freight-Tools-Recalls-Cordless-Drill-Due-to-Fire-and-Burn-Hazard"
+  },
+  "13089": {
+    "apiDate": "2013-01-09",
+    "directoryDates": [
+      "2013-01-08"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "lithium polymer batter"
+      ]
+    },
+    "recallID": 1287,
+    "status": "battery pack",
+    "title": "Columbia Sportswear Reannounces Its Recall of Batteries Sold With Jackets Due To Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2013/Columbia-Sportswear-Reannounces-Its-Recall-of-Batteries-Sold-With-Jackets-Due-To-Fire-Hazard"
+  },
+  "13104": {
+    "apiDate": "2013-01-29",
+    "directoryDates": [
+      "2013-01-28"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 1302,
+    "status": "pending",
+    "title": "Columbia Sportswear Recalls Seven Models of Heated Jackets Due To Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2013/Columbia-Sportswear-Recalls-Seven-Models-of-Heated-Jackets"
+  },
+  "13124": {
+    "apiDate": "2013-02-26",
+    "directoryDates": [
+      "2013-02-26"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium 18 v 4ah batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium 18 v 4ah batter",
+        "lithium batter"
+      ],
+      "packs": true
+    },
+    "recallID": 1320,
+    "status": "chemistry or scope unresolved",
+    "title": "One World Technologies Recalls Ryobi Cordless Tool Battery Pack Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2013/One-World-Technologies-Recalls-Ryobi-Cordless-Tool-Battery-Pack"
+  },
+  "13197": {
+    "apiDate": "2013-05-22",
+    "directoryDates": [
+      "2013-05-22"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 1382,
+    "status": "pending",
+    "title": "Insolroll Recalls Roller Shades with Solar and Rechargeable Motors Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2013/Insolroll-Recalls-Roller-Shades-with-Solar-and-Rechargeable-Motors"
+  },
+  "13234": {
+    "apiDate": "2013-07-03",
+    "directoryDates": [
+      "2013-07-03"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ]
+    },
+    "recallID": 1414,
+    "status": "pending",
+    "title": "Toys R Us Recalls Remote-Controlled Helicopters Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2013/Toys-R-Us-Recalls-Remote-Controlled-Helicopters"
+  },
+  "13239": {
+    "apiDate": "2013-07-17",
+    "directoryDates": [
+      "2013-07-17"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 1419,
+    "status": "charger or accessory",
+    "title": "Industrial Revolution Recalls LED Lanterns Due to Fire Hazard; Sold Exclusively at REI Stores",
+    "url": "https://www.cpsc.gov/Recalls/2013/Industrial-Revolution-Recalls-LED-Lanterns"
+  },
+  "13739": {
+    "apiDate": "2013-06-19",
+    "directoryDates": [
+      "2013-06-19"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 1511,
+    "status": "battery pack",
+    "title": "Best Buy Recalls ATG Replacement Batteries for the MacBook Pro Due to Fire, Burn Hazards (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2013/Best-Buy-Recalls-ATG-Replacement-Batteries-for-the-MacBook-Pro"
+  },
+  "14014": {
+    "apiDate": "2013-11-05",
+    "directoryDates": [
+      "2013-11-05"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "battery pack"
+      ]
+    },
+    "recallID": 1540,
+    "status": "charger or accessory",
+    "title": "One World Technologies Recalls Ryobi Battery Chargers Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2014/One-World-Technologies-Recalls-Ryobi-Battery-Chargers"
+  },
+  "14061": {
+    "apiDate": "2013-12-17",
+    "directoryDates": [
+      "2013-12-17"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ]
+    },
+    "recallID": 1581,
+    "status": "charger or accessory",
+    "title": "Google and HP Recall HP Chromebook 11 Chargers Due to Fire and Burn Hazards; Charger Can Overheat and Melt",
+    "url": "https://www.cpsc.gov/Recalls/2014/Google-and-HP-Recall-HP-Chromebook-11-Chargers"
+  },
+  "14115": {
+    "apiDate": "2014-02-25",
+    "directoryDates": [
+      "2014-02-25"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion rechargeable batter"
+      ],
+      "directory": [
+        "lithium-ion rechargeable batter"
+      ]
+    },
+    "recallID": 1630,
+    "status": "battery pack",
+    "title": "BRP Recalls Ski-Doo and Can-Am Lithium-ion Rechargeable Batteries and Heated Gloves Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2014/BRP-Recalls-Ski-Doo-and-Can-Am-Lithium-ion-Rechargeable-Batteries-and-Heated-Gloves"
+  },
+  "14130": {
+    "apiDate": "2014-03-13",
+    "directoryDates": [
+      "2014-03-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 1639,
+    "status": "pending",
+    "title": "BMC Recalls Stromer Electric Bicycles Due to Crash and Injury Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2014/BMC-Recalls-Stromer-Electric-Bicycles"
+  },
+  "14142": {
+    "apiDate": "2014-03-27",
+    "directoryDates": [
+      "2014-03-27"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 6408,
+    "status": "chemistry or scope unresolved",
+    "title": "Lenovo Recalls Battery Packs for ThinkPad Notebook Computers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2014/Lenovo-Recalls-Battery-Packs-for-ThinkPad-Notebook-Computers"
+  },
+  "14156": {
+    "apiDate": "2014-04-23",
+    "directoryDates": [
+      "2014-04-23"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ]
+    },
+    "recallID": 1661,
+    "status": "pending",
+    "title": "Summer Infant Expands Recall to Replace Video Monitor Rechargeable Batteries Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2014/Summer-Infant-Expands-Recall-to-Replace-Video-Monitor-Rechargeable-Batteries"
+  },
+  "14162": {
+    "apiDate": "2014-04-29",
+    "directoryDates": [
+      "2014-04-29"
+    ],
+    "matches": {
+      "all": [
+        "mobile power bar",
+        "portable charger",
+        "power bank"
+      ],
+      "directory": [
+        "mobile power bar",
+        "portable charger"
+      ]
+    },
+    "recallID": 1667,
+    "status": "power bank",
+    "title": "DGL Group Recalls Vibe USB Mobile Power Bars Due to Fire Hazard; Sold Exclusively at Five Below",
+    "url": "https://www.cpsc.gov/Recalls/2014/DGL-Group-Recalls-Vibe-USB-Mobile-Power-Bars"
+  },
+  "14176": {
+    "apiDate": "2014-05-14",
+    "directoryDates": [
+      "2014-05-14"
+    ],
+    "matches": {
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 1679,
+    "status": "pending",
+    "title": "Cabela's Recalls Electronic Jerky Blaster Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2014/Cabelas-Recalls-Electronic-Jerky-Blaster"
+  },
+  "14220": {
+    "apiDate": "2014-07-01",
+    "directoryDates": [
+      "2014-07-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 1718,
+    "status": "pending",
+    "title": "Sony Recalls VAIO Flip PC Laptops Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2014/Sony-Recalls-VAIO-Flip-PC-Laptops"
+  },
+  "14723": {
+    "apiDate": "2014-03-14",
+    "directoryDates": [
+      "2014-03-14"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ],
+      "directory": [
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 1802,
+    "status": "chemistry or scope unresolved",
+    "title": "MobilePower Recalls Multi-Function Power Packs Due to Fire Hazard; Sold Exclusively by QVC (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2014/MobilePower-Recalls-Multi-Function-Power-Packs"
+  },
+  "15030": {
+    "apiDate": "2014-11-19",
+    "directoryDates": [
+      "2014-11-19"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 1865,
+    "status": "power bank",
+    "title": "AP Specialties Recalls Power Bank Chargers",
+    "url": "https://www.cpsc.gov/Recalls/2015/AP-Specialties-Recalls-Power-Bank-Chargers"
+  },
+  "15036": {
+    "apiDate": "2014-11-25",
+    "directoryDates": [
+      "2014-11-25"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 1870,
+    "status": "battery pack",
+    "title": "Goal Zero Recalls Battery Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Goal-Zero-Recalls-Battery-Packs"
+  },
+  "15070": {
+    "apiDate": "2015-02-12",
+    "directoryDates": [
+      "2015-02-12"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 1905,
+    "status": "multifunction device",
+    "title": "Jackco Transnational Recalls ZETA Battery Pack Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Jackco-Transnational-Recalls-ZETA-Battery-Pack"
+  },
+  "15091": {
+    "apiDate": "2015-03-06",
+    "directoryDates": [
+      "2015-03-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 1926,
+    "status": "pending",
+    "title": "Rapala Recalls StrikeMaster Ice Augers Due To Injury Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Rapala-Recalls-StrikeMaster-Ice-Augers"
+  },
+  "15117": {
+    "apiDate": "2015-04-21",
+    "directoryDates": [
+      "2015-04-21"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 6370,
+    "status": "chemistry or scope unresolved",
+    "title": "Lenovo Expands Recall of Battery Packs for ThinkPad Notebook Computers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Lenovo-Expands-Recall-of-Battery-Packs-for-ThinkPad-Notebook-Computers"
+  },
+  "15124": {
+    "apiDate": "2015-04-29",
+    "directoryDates": [
+      "2015-04-29"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion rechargeable batter"
+      ],
+      "directory": [
+        "lithium ion batter",
+        "lithium ion rechargeable batter"
+      ]
+    },
+    "recallID": 6377,
+    "status": "battery pack",
+    "title": "Pedego Recalls Electric Bicycle Batteries Due To Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Pedego-Recalls-Electric-Bicycle-Batteries"
+  },
+  "15204": {
+    "apiDate": "2015-07-31",
+    "directoryDates": [
+      "2015-07-31"
+    ],
+    "matches": {
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 6465,
+    "status": "pending",
+    "title": "NVIDIA Recalls Tablet Computers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/NVIDIA-Recalls-Tablet-Computers"
+  },
+  "15227": {
+    "apiDate": "2015-08-26",
+    "directoryDates": [
+      "2015-08-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 6492,
+    "status": "pending",
+    "title": "Robert Bosch Tool Recalls Dremel Rotary Tool Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Robert-Bosch-Tool-Recalls-Dremel-Rotary-Tool"
+  },
+  "15248": {
+    "apiDate": "2015-09-23",
+    "directoryDates": [
+      "2015-09-23"
+    ],
+    "matches": {
+      "all": [
+        "power bank",
+        "powerbank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 6520,
+    "status": "power bank",
+    "title": "CleggPromo Recalls CPB-100 Power Banks Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/CleggPromo-Recalls-Power-Banks"
+  },
+  "15249": {
+    "apiDate": "2015-09-24",
+    "directoryDates": [
+      "2015-09-24"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium ion batter",
+        "notebook computer batter"
+      ],
+      "directory": [
+        "battery pack",
+        "notebook computer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 6521,
+    "status": "battery pack",
+    "title": "Fujitsu America Recalls Battery Packs for Fujitsu Notebook Computers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2015/Fujitsu-America-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers"
+  },
+  "16008": {
+    "apiDate": "2015-10-15",
+    "directoryDates": [
+      "2015-10-15"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 6542,
+    "status": "charger or accessory",
+    "title": "Horizon Hobby Recalls E-flite Chargers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Horizon-Hobby-Recalls-E-flite-Chargers"
+  },
+  "16032": {
+    "apiDate": "2015-11-12",
+    "directoryDates": [
+      "2015-11-12"
+    ],
+    "matches": {
+      "all": [
+        "lithium polymer batter"
+      ],
+      "directory": [
+        "lithium polymer batter"
+      ],
+      "packs": true
+    },
+    "recallID": 6571,
+    "status": "power bank",
+    "title": "PNY Recalls Portable Lithium Polymer Battery Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/PNY-Recalls-Portable-Lithium-Polymer-Battery-Packs"
+  },
+  "16050": {
+    "apiDate": "2015-12-01",
+    "directoryDates": [
+      "2015-12-01"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ]
+    },
+    "recallID": 6587,
+    "status": "pending",
+    "title": "Harbor Freight Tools Recalls Cordless Drills Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2016/Harbor-Freight-Tools-Recalls-Cordless-Drills"
+  },
+  "16053": {
+    "apiDate": "2015-12-08",
+    "directoryDates": [
+      "2015-12-08"
+    ],
+    "matches": {
+      "all": [
+        "li-ion batter",
+        "lithium ion batter",
+        "power pack"
+      ],
+      "directory": [
+        "lithium ion batter",
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 6592,
+    "status": "battery pack",
+    "title": "Limoss Recalls Battery Power Packs for Power Recliners and Lift Chairs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Limoss-Recalls-Battery-Power-Packs-for-Power-Recliners-and-Lift-Chairs"
+  },
+  "16090": {
+    "apiDate": "2016-02-03",
+    "directoryDates": [
+      "2016-02-03"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter",
+        "power pack"
+      ],
+      "directory": [
+        "lithium ion batter",
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 6643,
+    "status": "multifunction device",
+    "title": "Eastwood Recalls Multi-Function Power Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Eastwood-Recalls-Multi-Function-Power-Packs"
+  },
+  "16113": {
+    "apiDate": "2016-03-03",
+    "directoryDates": [
+      "2016-03-03"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium ion batter"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 6670,
+    "status": "battery pack",
+    "title": "Pelican Products Recalls Flashlights and Replacement Battery Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Pelican-Products-Recalls-Flashlights-And-Replacement-Battery-Packs"
+  },
+  "16126": {
+    "apiDate": "2016-03-21",
+    "directoryDates": [
+      "2016-03-21"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "computer batter",
+        "lithium-ion laptop batter"
+      ],
+      "directory": [
+        "computer batter",
+        "lithium-ion laptop batter"
+      ],
+      "packs": true
+    },
+    "recallID": 6684,
+    "status": "battery pack",
+    "title": "Panasonic Recalls Lithium-ion Laptop Battery Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Panasonic-Recalls-Lithium-ion-Laptop-Battery-Packs"
+  },
+  "16131": {
+    "apiDate": "2016-03-30",
+    "directoryDates": [
+      "2016-03-30"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 6688,
+    "status": "battery pack",
+    "title": "Toshiba Recalls Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2016/Toshiba-Recalls-Laptop-Computer-Battery-Packs"
+  },
+  "16140": {
+    "apiDate": "2016-04-12",
+    "directoryDates": [
+      "2016-04-12"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 6702,
+    "status": "pending",
+    "title": "Coleman Recalls Flashlights Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Coleman-Recalls-Flashlights"
+  },
+  "16148": {
+    "apiDate": "2016-04-19",
+    "directoryDates": [
+      "2016-04-18"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "portable batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium ion batter",
+        "power pack"
+      ],
+      "packs": true
+    },
+    "recallID": 6711,
+    "status": "power bank",
+    "title": "Brunton Outdoors Recalls Battery Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Brunton-Outdoors-Recalls-Battery-Packs"
+  },
+  "16197": {
+    "apiDate": "2016-06-15",
+    "directoryDates": [
+      "2016-06-15"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 7772,
+    "status": "battery pack",
+    "title": "Sony Recalls VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2016/Sony-Recalls-VAIO-Laptop-Computer-Battery-Packs"
+  },
+  "16202": {
+    "apiDate": "2016-06-23",
+    "directoryDates": [
+      "2016-06-23"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7777,
+    "status": "battery pack",
+    "title": "HP Recalls Batteries for HP and Compaq Notebook Computers Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2016/HP-Recalls-Batteries-for-HP-and-Compaq-Notebook-Computers"
+  },
+  "16208": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7784,
+    "status": "pending",
+    "title": "PTX Performance Products Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/PTX-Performance-Products-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16209": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7785,
+    "status": "pending",
+    "title": "Yuka Clothing Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Yuka-Clothing-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16210": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7786,
+    "status": "pending",
+    "title": "Hoverboard LLC Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Hoverboard-LLC-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16211": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7787,
+    "status": "pending",
+    "title": "Swagway Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Swagway-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16212": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7788,
+    "status": "pending",
+    "title": "Boscov's Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Self-Balancing-Scooters-Hoverboards"
+  },
+  "16213": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7789,
+    "status": "pending",
+    "title": "Digital Gadgets Recalls Self-Balancing Scooters/ Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Digital-Gadgets-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16214": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7790,
+    "status": "pending",
+    "title": "Overstock.com Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Overstock-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16215": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7791,
+    "status": "pending",
+    "title": "Razor Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Razor-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16216": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7792,
+    "status": "pending",
+    "title": "Keenford Limited Recalls Self-Balancing Scooters/ Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Keenford-Limited-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16217": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7793,
+    "status": "pending",
+    "title": "Hype Wireless Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Hype-Wireless-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "16218": {
+    "apiDate": "2016-07-06",
+    "directoryDates": [
+      "2016-07-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7783,
+    "status": "pending",
+    "title": "Self-Balancing Scooters/Hoverboards Recalled by 10 Firms Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Self-Balancing-Scooters-Hoverboards-Recalled-by-10-Firms"
+  },
+  "16231": {
+    "apiDate": "2016-07-21",
+    "directoryDates": [
+      "2016-07-21"
+    ],
+    "matches": {
+      "all": [
+        "lithium polymer batter"
+      ]
+    },
+    "recallID": 7809,
+    "status": "pending",
+    "title": "Lorex Recalls Video Baby Monitors Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2016/Lorex-Recalls-Video-Baby-Monitors"
+  },
+  "16267": {
+    "apiDate": "2016-09-20",
+    "directoryDates": [
+      "2016-09-20"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion rechargeable batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion rechargeable batter"
+      ],
+      "packs": true
+    },
+    "recallID": 7858,
+    "status": "battery pack",
+    "title": "Denon Recalls Rechargeable Battery Packs Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2016/Denon-Recalls-Rechargeable-Battery-Packs"
+  },
+  "17051": {
+    "apiDate": "2016-12-13",
+    "directoryDates": [
+      "2016-12-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ],
+      "directory": [
+        "lithium ion batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7930,
+    "status": "pending",
+    "title": "World Trading Recalls Orbit Self-Balancing Scooters/Hoverboards Due to Fire Hazard; Sold by Evine",
+    "url": "https://www.cpsc.gov/Recalls/2017/World-Trading-Recalls-Orbit-Self-Balancing-Scooters-and-Hoverboards"
+  },
+  "17064": {
+    "apiDate": "2017-01-04",
+    "directoryDates": [
+      "2017-01-04"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 7946,
+    "status": "battery pack",
+    "title": "Toshiba Expands Recall of Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2017/Toshiba-Expands-Recall-of-Laptop-Computer-Battery-Packs"
+  },
+  "17068": {
+    "apiDate": "2017-01-12",
+    "directoryDates": [
+      "2017-01-12"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 7957,
+    "status": "pending",
+    "title": "Boosted Recalls Electric Skateboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2017/Boosted-Recalls-Electric-Skateboards"
+  },
+  "17071": {
+    "apiDate": "2017-01-24",
+    "directoryDates": [
+      "2017-01-24"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "notebook batter"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "notebook batter"
+      ]
+    },
+    "recallID": 7960,
+    "status": "battery pack",
+    "title": "HP Expands Recall of Batteries for HP and Compaq Notebook Computers Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2017/HP-Expands-Recall-of-Batteries-for-HP-and-Compaq-Notebook-Computers"
+  },
+  "17109": {
+    "apiDate": "2017-03-14",
+    "directoryDates": [
+      "2017-03-14"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 8000,
+    "status": "charger or accessory",
+    "title": "Battery Chargers for XBOX ONE Video Game Controllers Recalled by Performance Designed Products Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2017/Battery-Chargers-for-XBOX-ONE-Video-Game-Controllers-Recalled-by-Performance-Designed-Products"
+  },
+  "17114": {
+    "apiDate": "2017-03-23",
+    "directoryDates": [
+      "2017-03-23"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 8007,
+    "status": "pending",
+    "title": "Haibike Recalls Electric Bicycles Due to Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2017/Haibike-Recalls-Electric-Bicycles"
+  },
+  "17115": {
+    "apiDate": "2017-03-23",
+    "directoryDates": [
+      "2017-03-23"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8008,
+    "status": "pending",
+    "title": "Vecaro LifeStyle Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2017/Vecaro-LifeStyle-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "17137": {
+    "apiDate": "2017-04-20",
+    "directoryDates": [
+      "2017-04-20"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ],
+      "directory": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 8033,
+    "status": "pending",
+    "title": "Razor Recalls RipStik Motorized Caster Boards Due to Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2017/Razor-Recalls-RipStik-Motorized-Caster-Boards"
+  },
+  "17168": {
+    "apiDate": "2017-05-26",
+    "directoryDates": [
+      "2017-05-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ],
+      "directory": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 8068,
+    "status": "incidental or packaging",
+    "title": "Cordless Electric Lawn Mowers Recalled Due to Fire Hazard; Made by Hongkong Sun Rise Trading",
+    "url": "https://www.cpsc.gov/Recalls/2017/Cordless-Electric-Lawn-Mowers-Recalled"
+  },
+  "17193": {
+    "apiDate": "2017-07-24",
+    "directoryDates": [
+      "2017-07-24"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8101,
+    "status": "pending",
+    "title": "iRover Recalls Self-Balancing Scooters/Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2017/iRover-Recalls-Self-Balancing-Scooters-Hoverboards"
+  },
+  "17700": {
+    "apiDate": "2016-10-03",
+    "directoryDates": [
+      "2016-10-03"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 7864,
+    "status": "pending",
+    "title": "Glion Electric Scooters Recalled by Probity Cell Due to Fall Hazard (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2017/Glion-Electric-Scooters-Recalled-by-Probity-Cell"
+  },
+  "17716": {
+    "apiDate": "2016-11-30",
+    "directoryDates": [
+      "2016-11-30"
+    ],
+    "matches": {
+      "all": [
+        "powerbank"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "powerbank"
+      ]
+    },
+    "recallID": 7917,
+    "status": "multifunction device",
+    "title": "BioLite Recalls Lanterns Due to Fire Hazard; Sold Exclusively Online at Kickstarter.Com (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2017/BioLite-Recalls-Lanterns"
+  },
+  "17732": {
+    "apiDate": "2017-02-07",
+    "directoryDates": [
+      "2017-02-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "laptop computer batter",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 7974,
+    "status": "battery pack",
+    "title": "Sony Expands Recall of VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2017/Sony-Expands-Recall-of-VAIO-Laptop-Computer-Battery-Packs"
+  },
+  "17743": {
+    "apiDate": "2017-05-05",
+    "directoryDates": [
+      "2017-05-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 8044,
+    "status": "pending",
+    "title": "Springs Window Fashions Recalls Lithium Batteries Sold with Motorized Window Coverings Due to Fire and Burn Hazards (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2017/Springs-Window-Fashions-Recalls-Lithium-Batteries-Sold-with-Motorized-Window-Coverings-Recall-Alert"
+  },
+  "17746": {
+    "apiDate": "2017-05-12",
+    "directoryDates": [
+      "2017-05-12"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 8051,
+    "status": "pending",
+    "title": "Little Passports Recalls Science Kits Due to Burn Hazard (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2017/Little-Passports-Recalls-Science-Kits-Due-to-Burn-Hazard-Recall-Alert"
+  },
+  "18027": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8174,
+    "status": "pending",
+    "title": "Drone Nerds Recalls Self-Balancing Scooters/Hoverboards Due to Fire and Explosion Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2018/Drone-Nerds-Recalls-SelfBalancing-ScootersHoverboards-Due-to-Fire-and-Explosion-Hazards"
+  },
+  "18028": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8175,
+    "status": "pending",
+    "title": "Go Wheels Self-Balancing Scooters/Hoverboards Recalled by Four Star Imports Due to Fire and Explosion Hazards; Sold Exclusively at Village Mart",
+    "url": "https://www.cpsc.gov/Recalls/2018/Go-Wheels-SelfBalancing-ScootersHoverboards-Recalled-by-Four-Star-Imports-Due-to-Fire-and-Explosion-Hazards-Sold-Exclusively-at-Village-Mart"
+  },
+  "18029": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8176,
+    "status": "pending",
+    "title": "iHoverspeed Self-Balancing Scooters/Hoverboards Recalled by Simplified Wireless Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2018/iHoverspeed-SelfBalancing-ScootersHoverboards-Recalled-by-Simplified-Wireless-Due-to-Fire-Hazard"
+  },
+  "18030": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8177,
+    "status": "pending",
+    "title": "iLive Self-Balancing Scooters/Hoverboards Recalled by Digital Products Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2018/iLive-SelfBalancing-ScootersHoverboards-Recalled-by-Digital-Products-Due-to-Fire-Hazard"
+  },
+  "18031": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8178,
+    "status": "pending",
+    "title": "Tech Drift Recalls Self-Balancing Scooters/Hoverboards Due to Fire and Explosion Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2018/Tech-Drift-Recalls-SelfBalancing-ScootersHoverboards-Due-to-Fire-and-Explosion-Hazards"
+  },
+  "18032": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8179,
+    "status": "pending",
+    "title": "Sonic Smart Wheels Self-Balancing Scooters/Hoverboards Recalled by Dollar Mania Due to Explosion and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2018/Sonic-Smart-Wheels-SelfBalancing-ScootersHoverboards-Recalled-by-Dollar-Mania-Due-to-Explosion-and-Fire-Hazards"
+  },
+  "18034": {
+    "apiDate": "2017-11-14",
+    "directoryDates": [
+      "2017-11-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8180,
+    "status": "pending",
+    "title": "Smart Balance Wheel Self-Balancing Scooters/Hoverboards Recalled by Salvage World Due to Explosion and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2018/Smart-Balance-Wheel-SelfBalancing-ScootersHoverboards-Recalled-by-Salvage-World-Due-to-Explosion-and-Fire-Hazards"
+  },
+  "18077": {
+    "apiDate": "2018-01-04",
+    "directoryDates": [
+      "2018-01-04"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8226,
+    "status": "battery pack",
+    "title": "HP Recalls Batteries for Notebook Computers and Mobile Workstations Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2018/HP-Recalls-Batteries-for-Notebook-Computers-and-Mobile-Workstations-Due-to-Fire-and-Burn-Hazards"
+  },
+  "18090": {
+    "apiDate": "2018-02-01",
+    "directoryDates": [
+      "2018-02-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 8245,
+    "status": "pending",
+    "title": "Cordless Electric Chainsaws Recalled Due to Injury Hazard; Distributed by Hongkong Sun Rise Trading",
+    "url": "https://www.cpsc.gov/Recalls/2018/Cordless-Electric-Chainsaws-Recalled-Due-to-Injury-Hazard-Distributed-by-Hongkong-Sun-Rise-Trading"
+  },
+  "18096": {
+    "apiDate": "2018-02-08",
+    "directoryDates": [
+      "2018-02-08"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 8253,
+    "status": "battery pack",
+    "title": "Fujitsu Recalls Battery Packs for Fujitsu Notebook Computers and Workstations Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2018/Fujitsu-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers-and-Workstations-Due-to-Fire-and-Burn-Hazards"
+  },
+  "18138": {
+    "apiDate": "2018-04-05",
+    "directoryDates": [
+      "2018-04-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 8300,
+    "status": "mixed power bank notice",
+    "title": "Mizco International Recalls Power Bank Charging Stations Due to Fire and Burn Hazards; Sold at The Container Store",
+    "url": "https://www.cpsc.gov/Recalls/2018/Mizco-International-Recalls-Power-Bank-Charging-Stations-Due-to-Fire-and-Burn-Hazards-Sold-at-The-Container-Store"
+  },
+  "18177": {
+    "apiDate": "2018-06-12",
+    "directoryDates": [
+      "2018-06-12"
+    ],
+    "matches": {
+      "all": [
+        "lithium polymer batter"
+      ],
+      "directory": [
+        "lithium polymer batter"
+      ]
+    },
+    "recallID": 8345,
+    "status": "pending",
+    "title": "Lorex Recalls Three Models of Video Monitors Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2018/Lorex-Recalls-Three-Models-of-Video-Monitors-Due-to-Burn-Hazard"
+  },
+  "18728": {
+    "apiDate": "2018-03-13",
+    "directoryDates": [
+      "2018-03-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 8278,
+    "status": "power bank",
+    "title": "Amazon Recalls Portable Power Banks Due to Fire and Chemical Burn Hazards (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2018/Amazon-Recalls-Portable-Power-Banks-Due-to-Fire-and-Chemical-Burn-Hazards-Recall-Alert"
+  },
+  "18729": {
+    "apiDate": "2018-03-15",
+    "directoryDates": [
+      "2018-03-15"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 8284,
+    "status": "multifunction device",
+    "title": "Beanworthy Recalls Combination Battery Chargers/Hand Warmers Due to Fire and Burn Hazard; Sold Exclusively at Amazon.com (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2018/Beanworthy-Recalls-Combination-Battery-Chargers-Hand-Warmers-Due-to-Fire-and-Burn-Hazard-Sold-Exclusively-at-Amazon-com-Recall-Alert"
+  },
+  "19060": {
+    "apiDate": "2019-02-06",
+    "directoryDates": [
+      "2019-02-06"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8485,
+    "status": "charger or accessory",
+    "title": "Dell Recalls Hybrid Power Adapters Sold with Power Banks Due to Shock Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2019/Dell-Recalls-Hybrid-Power-Adapters-Sold-with-Power-Banks-Due-to-Shock-Hazard"
+  },
+  "19077": {
+    "apiDate": "2019-03-08",
+    "directoryDates": [
+      "2019-03-08"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8503,
+    "status": "incidental or packaging",
+    "title": "TJX Recalls Heating Pads Due to Fire and Burn Hazards; Sold Exclusively at T.J. Maxx and Marshalls Stores",
+    "url": "https://www.cpsc.gov/Recalls/2019/TJX-Recalls-Heating-Pads-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-T-J-Maxx-and-Marshalls-Stores"
+  },
+  "19079": {
+    "apiDate": "2019-03-12",
+    "directoryDates": [
+      "2019-03-12"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8504,
+    "status": "battery pack",
+    "title": "HP Expands Recall of Batteries for Notebook Computers and Mobile Workstations Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2019/HP-Expands-Recall-of-Batteries-for-Notebook-Computers-and-Mobile-Workstations-Due-to-Fire-and-Burn-Hazards"
+  },
+  "19082": {
+    "apiDate": "2019-03-14",
+    "directoryDates": [
+      "2019-03-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8507,
+    "status": "bundled pack",
+    "title": "Tech Gear 5.7 Recalls Performance Heated Socks Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2019/Tech-Gear-5-7-Recalls-Performance-Heated-Socks-Due-to-Fire-and-Burn-Hazards"
+  },
+  "19090": {
+    "apiDate": "2019-03-26",
+    "directoryDates": [
+      "2019-03-26"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8517,
+    "status": "power bank",
+    "title": "Rechargeable Power Banks Recalled by Daniel M. Friedman & Associates Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2019/Rechargeable-Power-Banks-Recalled-by-Daniel-M-Friedman-and-Associates-Due-to-Fire-Hazard"
+  },
+  "19096": {
+    "apiDate": "2019-04-02",
+    "directoryDates": [
+      "2019-04-02"
+    ],
+    "matches": {
+      "all": [
+        "portable batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8523,
+    "status": "power bank",
+    "title": "Spector & Co. Recalls Power Bank Chargers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2019/Spector--Co-Recalls-Power-Bank-Chargers-Due-to-Fire-Hazard"
+  },
+  "19729": {
+    "apiDate": "2019-03-19",
+    "directoryDates": [
+      "2019-03-19"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 8511,
+    "status": "pending",
+    "title": "myStromer Recalls Electric Bicycles Due to Crash and Injury Hazards (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2019/myStromer-Recalls-Electric-Bicycles-Due-to-Crash-and-Injury-Hazards-Recall-Alert"
+  },
+  "20013": {
+    "apiDate": "2019-10-29",
+    "directoryDates": [
+      "2019-10-29"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8687,
+    "status": "power bank",
+    "title": "Michaels Recalls Tassel Keychain Mobile Power Banks Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2020/Michaels-Recalls-Tassel-Keychain-Mobile-Power-Banks-Due-to-Fire-and-Burn-Hazards"
+  },
+  "20033": {
+    "apiDate": "2019-11-26",
+    "directoryDates": [
+      "2019-11-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8707,
+    "status": "pending",
+    "title": "Recalled Products Sold by T.J. Maxx, Marshalls and HomeGoods After Recalls Were Announced",
+    "url": "https://www.cpsc.gov/Recalls/2020/Recalled-Products-Sold-by-T-J-Maxx-Marshalls-and-HomeGoods-After-Recalls-Were-Announced"
+  },
+  "20058": {
+    "apiDate": "2020-01-23",
+    "directoryDates": [
+      "2020-01-23"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 8730,
+    "status": "power bank",
+    "title": "PCNA Recalls Power Banks Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2020/PCNA-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards"
+  },
+  "20103": {
+    "apiDate": "2020-04-02",
+    "directoryDates": [
+      "2020-04-02"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8786,
+    "status": "bundled pack",
+    "title": "Southern Motion Recalls \"Wireless Power\" Reclining Furniture Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2020/Southern-Motion-Recalls-Wireless-Power-Reclining-Furniture-Due-to-Fire-Hazard"
+  },
+  "20115": {
+    "apiDate": "2020-04-30",
+    "directoryDates": [
+      "2020-04-30"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 8807,
+    "status": "other chemistry",
+    "title": "Modular Robotics Recalls Rechargeable Battery Packs Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2020/Modular-Robotics-Recalls-Rechargeable-Battery-Packs-Due-to-Burn-Hazard"
+  },
+  "20177": {
+    "apiDate": "2020-09-09",
+    "directoryDates": [
+      "2020-09-09"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ],
+      "directory": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 8896,
+    "status": "incidental or packaging",
+    "title": "WHILL Recalls WHILL Personal Electric Vehicles Due to Crash and Injury Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2020/WHILL-Recalls-WHILL-Personal-Electric-Vehicles-Due-to-Crash-and-Injury-Hazards"
+  },
+  "21003": {
+    "apiDate": "2020-10-07",
+    "directoryDates": [
+      "2020-10-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 8915,
+    "status": "chemistry or scope unresolved",
+    "title": "Endliss Technology Recalls Trianium Battery Phone Cases Due to Burn Hazard; Sold Exclusively on Amazon.com",
+    "url": "https://www.cpsc.gov/Recalls/2021/Endliss-Technology-Recalls-Trianium-Battery-Phone-Cases-Due-to-Burn-Hazard-Sold-Exclusively-on-Amazon-com"
+  },
+  "21037": {
+    "apiDate": "2020-11-25",
+    "directoryDates": [
+      "2020-11-25"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8950,
+    "status": "mixed power bank notice",
+    "title": "Towsleys Recalls 3-in-1 Qi Wireless Chargers, Power Banks and Travel Chargers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2021/Towsleys-Recalls-3-in-1-Qi-Wireless-Chargers-Power-Banks-and-Travel-Chargers-Due-to-Fire-Hazard"
+  },
+  "21064": {
+    "apiDate": "2021-01-06",
+    "directoryDates": [
+      "2021-01-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion batter"
+      ],
+      "directory": [
+        "lithium ion batter"
+      ]
+    },
+    "recallID": 8982,
+    "status": "pending",
+    "title": "Massimo Motor Sports Recalls Percussion Massage Guns Due to Fire Hazard; Sold Exclusively at Costco",
+    "url": "https://www.cpsc.gov/Recalls/2021/Massimo-Motor-Sports-Recalls-Percussion-Massage-Guns-Due-to-Fire-Hazard-Sold-Exclusively-at-Costco"
+  },
+  "21066": {
+    "apiDate": "2021-01-13",
+    "directoryDates": [
+      "2021-01-13"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 8985,
+    "status": "mixed power bank notice",
+    "title": "Belkin Recalls Portable Wireless Chargers + Stand Special Edition Due to Fire and Shock Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2021/Belkin-Recalls-Portable-Wireless-Chargers-Stand-Special-Edition-Due-to-Fire-and-Shock-Hazards"
+  },
+  "21073": {
+    "apiDate": "2021-02-03",
+    "directoryDates": [
+      "2021-02-03"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 8991,
+    "status": "bundled pack",
+    "title": "Victory Innovations Recalls Electrostatic Sprayers with Lithium-ion Battery Packs Due to Fire and Explosion Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2021/Victory-Innovations-Recalls-Electrostatic-Sprayers-with-Lithium-ion-Battery-Packs-Due-to-Fire-and-Explosion-Hazards"
+  },
+  "21167": {
+    "apiDate": "2021-07-21",
+    "directoryDates": [
+      "2021-07-21"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium batter",
+        "lithium-batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium batter",
+        "lithium-batter"
+      ],
+      "packs": true
+    },
+    "recallID": 9102,
+    "status": "chemistry or scope unresolved",
+    "title": "American Outdoor Brands Recalls Caldwell Earmuffs with Rechargeable Lithium-Battery Packs Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2021/American-Outdoor-Brands-Recalls-Caldwell-Earmuffs-with-Rechargeable-Lithium-Battery-Packs-Due-to-Fire-and-Burn-Hazards"
+  },
+  "21189": {
+    "apiDate": "2021-08-25",
+    "directoryDates": [
+      "2021-08-25"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 9134,
+    "status": "chemistry or scope unresolved",
+    "title": "Razor USA Recalls GLW Battery Packs Sold with Hovertrax 2.0 Self-Balancing Hoverboards Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2021/Razor-USA-Recalls-GLW-Battery-Packs-Sold-with-Hovertrax-2-0-Self-Balancing-Hoverboards-Due-to-Fire-Hazard"
+  },
+  "21770": {
+    "apiDate": "2021-07-29",
+    "directoryDates": [
+      "2021-07-29"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 9114,
+    "status": "chemistry or scope unresolved",
+    "title": "Specialized Bicycle Components Recalls Electric Mountain Bike Battery Packs Due to Fire and Burn Hazards (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2021/Specialized-Bicycle-Components-Recalls-Electric-Mountain-Bike-Battery-Packs-Due-to-Fire-and-Burn-Hazards-Recall-Alert"
+  },
+  "22009": {
+    "apiDate": "2021-10-27",
+    "directoryDates": [
+      "2021-10-27"
+    ],
+    "matches": {
+      "all": [
+        "powerbank"
+      ],
+      "directory": [
+        "powerbank"
+      ]
+    },
+    "recallID": 9161,
+    "status": "power bank",
+    "title": "myCharge Recalls Powerbanks Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2022/myCharge-Recalls-Powerbanks-Due-to-Fire-and-Burn-Hazards"
+  },
+  "22191": {
+    "apiDate": "2022-07-28",
+    "directoryDates": [
+      "2022-07-28"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium batter"
+      ]
+    },
+    "recallID": 9360,
+    "status": "pending",
+    "title": "Ocean Technology Systems Recalls Underwater Communication Devices Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2022/Ocean-Technology-Systems-Recalls-Underwater-Communication-Devices-Due-to-Fire-Hazard"
+  },
+  "22237": {
+    "apiDate": "2022-09-29",
+    "directoryDates": [
+      "2022-09-29"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 9408,
+    "status": "power bank",
+    "title": "Hyper Products Recalls HyperJuice USB-C Battery Packs Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2022/Hyper-Products-Recalls-HyperJuice-USB-C-Battery-Packs-Due-to-Fire-Hazard"
+  },
+  "22727": {
+    "apiDate": "2022-02-17",
+    "directoryDates": [
+      "2022-02-17"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9244,
+    "status": "pending",
+    "title": "Husqvarna Recalls All-Wheel Drive Robotic Lawnmowers Due to Fire Hazard (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2022/Husqvarna-Recalls-All-Wheel-Drive-Robotic-Lawnmowers-Due-to-Fire-Hazard-Recall-Alert"
+  },
+  "22737": {
+    "apiDate": "2022-03-31",
+    "directoryDates": [
+      "2022-03-31"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9275,
+    "status": "bundled pack",
+    "title": "SOUNDBOKS Recalls Bluetooth Speakers with Lithium-Ion Batteries Due to Fire Hazard (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2022/SOUNDBOKS-Recalls-Bluetooth-Speakers-with-Lithium-Ion-Batteries-Due-to-Fire-Hazard-Recall-Alert"
+  },
+  "23025": {
+    "apiDate": "2022-10-27",
+    "directoryDates": [
+      "2022-10-27"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9433,
+    "status": "pending",
+    "title": "Radio Flyer Recalls Cyberquad for Kids, Due to Violations of Federal Safety Standard for All-Terrain Vehicles (ATVs) and Risk of Injury; Sold Exclusively Online by Tesla",
+    "url": "https://www.cpsc.gov/Recalls/2023/Radio-Flyer-Recalls-Cyberquad-for-Kids-Due-to-Violations-of-Federal-Safety-Standard-for-All-Terrain-Vehicles-ATVs-and-Risk-of-Injury-Sold-Exclusively-Online-by-Tesla"
+  },
+  "23030": {
+    "apiDate": "2022-11-03",
+    "directoryDates": [
+      "2022-11-03"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9439,
+    "status": "host device",
+    "title": "Power Plus Recalls Tora Portable Power Charging Stations Due to Fire and Explosion Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2023/Power-Plus-Recalls-Tora-Portable-Power-Charging-Stations-Due-to-Fire-and-Explosion-Hazards"
+  },
+  "23057": {
+    "apiDate": "2022-12-08",
+    "directoryDates": [
+      "2022-12-08"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 9468,
+    "status": "battery pack",
+    "title": "Cordless Window Shades Battery Packs Recalled Due to Fire Hazard; Manufactured by Ningbo Dooya Mechanic & Electronic Technology Co.",
+    "url": "https://www.cpsc.gov/Recalls/2023/Cordless-Window-Shades-Battery-Packs-Recalled-Due-to-Fire-Hazard-Manufactured-by-Ningbo-Dooya-Mechanic-and-Electronic-Technology-Co"
+  },
+  "23120": {
+    "apiDate": "2023-02-16",
+    "directoryDates": [
+      "2023-02-16"
+    ],
+    "matches": {
+      "all": [
+        "lithium ion rechargeable batter"
+      ],
+      "directory": [
+        "lithium ion rechargeable batter"
+      ]
+    },
+    "recallID": 9528,
+    "status": "pending",
+    "title": "Allpredatorcalls.com Recalls Wicked Lights Night Hunting Headlamps Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2023/Allpredatorcalls-com-Recalls-Wicked-Lights-Night-Hunting-Headlamps-Due-to-Burn-Hazard"
+  },
+  "23140": {
+    "apiDate": "2023-03-02",
+    "directoryDates": [
+      "2023-03-02"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9549,
+    "status": "battery pack",
+    "title": "Relion Battery Recalls Relion Insight Series Lithium Batteries Due to Thermal Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2023/Relion-Battery-Recalls-Relion-Insight-Series-Lithium-Batteries-Due-to-Thermal-Burn-and-Fire-Hazards"
+  },
+  "23147": {
+    "apiDate": "2023-03-09",
+    "directoryDates": [
+      "2023-03-09"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 9557,
+    "status": "power bank",
+    "title": "Fantasia Trading Recalls Anker Power Banks Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2023/Fantasia-Trading-Recalls-Anker-Power-Banks-Due-to-Fire-Hazard"
+  },
+  "23165": {
+    "apiDate": "2023-03-30",
+    "directoryDates": [
+      "2023-03-30"
+    ],
+    "matches": {
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9576,
+    "status": "pending",
+    "title": "Jetson Electric Bikes Recalls 42-Volt Rogue Self-Balancing Scooters/Hoverboards Due to Fire Hazard; Two Deaths Reported",
+    "url": "https://www.cpsc.gov/Recalls/2023/Jetson-Electric-Bikes-Recalls-42-Volt-Rogue-Self-Balancing-Scooters-Hoverboards-Due-to-Fire-Hazard-Two-Deaths-Reported"
+  },
+  "23166": {
+    "apiDate": "2023-03-30",
+    "directoryDates": [
+      "2023-03-30"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "li-ion batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "li-ion batter",
+        "lithium-ion batter"
+      ],
+      "packs": true
+    },
+    "recallID": 9577,
+    "status": "chemistry or scope unresolved",
+    "title": "Higdon Outdoors Recalls Battery Packs on XS Series Motion Waterfowl Decoys and Replacement Battery Packs Due to Fire and/or Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2023/Higdon-Outdoors-Recalls-Battery-Packs-on-XS-Series-Motion-Waterfowl-Decoys-and-Replacement-Battery-Packs-Due-to-Fire-and-or-Burn-Hazards"
+  },
+  "23167": {
+    "apiDate": "2023-03-30",
+    "directoryDates": [
+      "2023-03-30"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9578,
+    "status": "incidental or packaging",
+    "title": "Lexmark Ventures Recalls Solexio Hair Stylers Due to Electrocution or Shock Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2023/Lexmark-Ventures-Recalls-Solexio-Hair-Stylers-Due-to-Electrocution-or-Shock-Hazard"
+  },
+  "23178": {
+    "apiDate": "2023-04-13",
+    "directoryDates": [
+      "2023-04-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9591,
+    "status": "battery pack",
+    "title": "Moen Recalls Flo Battery Back-Ups for Flo Smart Water Monitors Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2023/Moen-Recalls-Flo-Battery-Back-Ups-for-Flo-Smart-Water-Monitors-Due-to-Fire-Hazard"
+  },
+  "23238": {
+    "apiDate": "2023-07-06",
+    "directoryDates": [
+      "2023-07-06"
+    ],
+    "matches": {
+      "all": [
+        "portable charger"
+      ],
+      "charger": true,
+      "directory": [
+        "portable charger"
+      ]
+    },
+    "recallID": 9663,
+    "status": "power bank",
+    "title": "VRURC Portable Chargers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by VRURC; Caught Fire on Commercial Flight",
+    "url": "https://www.cpsc.gov/Recalls/2023/VRURC-Portable-Chargers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-VRURC-Caught-Fire-on-Commercial-Flight"
+  },
+  "23716": {
+    "apiDate": "2022-12-15",
+    "directoryDates": [
+      "2022-12-15"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 9479,
+    "status": "chemistry or scope unresolved",
+    "title": "E-Bikes Recalled Due to Fire and Burn Hazards; Distributed by Gyroor (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2023/E-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Distributed-by-Gyroor-Recall-Alert"
+  },
+  "23783": {
+    "apiDate": "2023-08-17",
+    "directoryDates": [
+      "2023-08-17"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 9693,
+    "status": "power bank",
+    "title": "Costco Recalls Ubio Labs Power Banks Due to Fire Hazard; Caught Fire on Commercial Flight (Recall Alert)",
+    "url": "https://www.cpsc.gov/Recalls/2023/Costco-Recalls-Ubio-Labs-Power-Banks-Due-to-Fire-Hazard-Caught-Fire-on-Commercial-Flight-Recall-Alert"
+  },
+  "24031": {
+    "apiDate": "2023-11-22",
+    "directoryDates": [
+      "2023-11-22"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 9766,
+    "status": "power bank",
+    "title": "Lenovo Recalls USB-C Laptop Power Banks Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2024/Lenovo-Recalls-USB-C-Laptop-Power-Banks-Due-to-Fire-Hazard"
+  },
+  "24067": {
+    "apiDate": "2023-12-21",
+    "directoryDates": [
+      "2023-12-21"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9808,
+    "status": "host device",
+    "title": "Klein Tools Recalls Blackfire and Klein Tools Power Stations Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2024/Klein-Tools-Recalls-Blackfire-and-Klein-Tools-Power-Stations-Due-to-Fire-and-Burn-Hazards"
+  },
+  "24095": {
+    "apiDate": "2024-02-01",
+    "directoryDates": [
+      "2024-02-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9832,
+    "status": "bundled pack",
+    "title": "Snap Recalls Lithium-Ion Battery Sold for Pixy Flying Cameras Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2024/Snap-Recalls-Lithium-Ion-Battery-Sold-for-Pixy-Flying-Cameras-Due-to-Fire-Hazard"
+  },
+  "24107": {
+    "apiDate": "2024-02-01",
+    "directoryDates": [
+      "2024-02-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9844,
+    "status": "pending",
+    "title": "BISSELL Recalls Multi Reach Hand and Floor Vacuum Cleaners Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2024/BISSELL-Recalls-Multi-Reach-Hand-and-Floor-Vacuum-Cleaners-Due-to-Fire-Hazard"
+  },
+  "24146": {
+    "apiDate": "2024-03-07",
+    "directoryDates": [
+      "2024-03-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9881,
+    "status": "bundled pack",
+    "title": "Anker EverFrost Lithium-Ion Battery Powered Coolers Recalled Due to Battery Fire Hazard; Manufactured by Anker Innovations",
+    "url": "https://www.cpsc.gov/Recalls/2024/Anker-EverFrost-Lithium-Ion-Battery-Powered-Coolers-Recalled-Due-to-Battery-Fire-Hazard-Manufactured-by-Anker-Innovations"
+  },
+  "24190": {
+    "apiDate": "2024-04-11",
+    "directoryDates": [
+      "2024-04-11"
+    ],
+    "matches": {
+      "relatedFrom": "25065"
+    },
+    "recallID": 9916,
+    "status": "host device",
+    "title": "Yoto Recalls Yoto Mini Speakers for Children Due to Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2024/Yoto-Recalls-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards"
+  },
+  "24254": {
+    "apiDate": "2024-06-06",
+    "directoryDates": [
+      "2024-06-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9962,
+    "status": "pending",
+    "title": "Good Earth Lighting Recalls More than 1.2 Million Rechargeable Integrated Lights to Due to Fire and Burn Hazards; One Death Reported",
+    "url": "https://www.cpsc.gov/Recalls/2024/Good-Earth-Lighting-Recalls-More-than-1-2-Million-Rechargeable-Integrated-Lights-to-Due-to-Fire-and-Burn-Hazards-One-Death-Reported"
+  },
+  "24269": {
+    "apiDate": "2024-06-20",
+    "directoryDates": [
+      "2024-06-20"
+    ],
+    "matches": {
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 9975,
+    "status": "pending",
+    "title": "StyleCraft Recalls Instinct Cordless Hair Clippers Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2024/StyleCraft-Recalls-Instinct-Cordless-Hair-Clippers-Due-to-Fire-and-Burn-Hazards"
+  },
+  "24271": {
+    "apiDate": "2024-06-20",
+    "directoryDates": [
+      "2024-06-20"
+    ],
+    "matches": {
+      "all": [
+        "portable charger",
+        "power bank"
+      ],
+      "charger": true,
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ]
+    },
+    "recallID": 9977,
+    "status": "power bank",
+    "title": "myCharge Recalls POWER HUB All-In-One Portable Chargers Due to Fire and Burn Hazards; Sold Exclusively at Costco",
+    "url": "https://www.cpsc.gov/Recalls/2024/myCharge-Recalls-POWER-HUB-All-In-One-Portable-Chargers-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-Costco"
+  },
+  "24287": {
+    "apiDate": "2024-06-27",
+    "directoryDates": [
+      "2024-06-27"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 9991,
+    "status": "power bank",
+    "title": "Baseus Magnetic Wireless Charging Power Banks Recalled Due to Fire Hazard; Imported by Shenzhen Baseus Technology",
+    "url": "https://www.cpsc.gov/Recalls/2024/Baseus-Magnetic-Wireless-Charging-Power-Banks-Recalled-Due-to-Fire-Hazard-Imported-by-Shenzhen-Baseus-Technology"
+  },
+  "24313": {
+    "apiDate": "2024-07-25",
+    "directoryDates": [
+      "2024-07-25"
+    ],
+    "matches": {
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10011,
+    "status": "pending",
+    "title": "Razor Recalls Icon Electric Scooters Due to Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2024/Razor-Recalls-Icon-Electric-Scooters-Due-to-Fall-Hazard"
+  },
+  "24344": {
+    "apiDate": "2024-08-15",
+    "directoryDates": [
+      "2024-08-15"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": 10034,
+    "status": "power bank",
+    "title": "IKEA Recalls VARMFRONT Power Banks Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2024/IKEA-Recalls-VARMFRONT-Power-Banks-Due-to-Fire-Hazard"
+  },
+  "24350": {
+    "apiDate": "2024-08-29",
+    "directoryDates": [
+      "2024-08-29"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 10040,
+    "status": "multifunction device",
+    "title": "HALO 1000 Portable Power Stations Recalled Due to Serious Fire and Burn Hazards; One Death Reported; Imported by ZAGG; Sold by ACG, QVC and ZAGG",
+    "url": "https://www.cpsc.gov/Recalls/2024/HALO-1000-Portable-Power-Stations-Recalled-Due-to-Serious-Fire-and-Burn-Hazards-One-Death-Reported-Imported-by-ZAGG-Sold-by-ACG-QVC-and-ZAGG"
+  },
+  "25011": {
+    "apiDate": "2024-10-17",
+    "directoryDates": [
+      "2024-10-17"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 10067,
+    "status": "power bank",
+    "title": "Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
+    "url": "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations"
+  },
+  "25026": {
+    "apiDate": "2024-10-31",
+    "directoryDates": [
+      "2024-10-31"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10076,
+    "status": "pending",
+    "title": "Humane Recalls Charge Case Accessory for Ai Pin Due to Lithium Battery Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Humane-Recalls-Charge-Case-Accessory-for-Ai-Pin-Due-to-Lithium-Battery-Fire-Hazard"
+  },
+  "25027": {
+    "apiDate": "2024-10-31",
+    "directoryDates": [
+      "2024-10-31"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10077,
+    "status": "pending",
+    "title": "Harbor Freight Tools Recalls Bauer 4-Gallon Battery-Powered Backpack Sprayers Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Harbor-Freight-Tools-Recalls-Bauer-4-Gallon-Battery-Powered-Backpack-Sprayers-Due-to-Fire-Hazard"
+  },
+  "25035": {
+    "apiDate": "2024-11-07",
+    "directoryDates": [
+      "2024-11-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium batter",
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium batter",
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ],
+      "packs": true
+    },
+    "recallID": 10085,
+    "status": "power bank",
+    "title": "Quad Lock MAG Battery Pack Recalled Due to Fire Hazard; Imported by Quad Lock",
+    "url": "https://www.cpsc.gov/Recalls/2025/Quad-Lock-MAG-Battery-Pack-Recalled-Due-to-Fire-Hazard-Imported-by-Quad-Lock"
+  },
+  "25038": {
+    "apiDate": "2024-11-07",
+    "directoryDates": [
+      "2024-11-07"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ]
+    },
+    "recallID": 10087,
+    "status": "pending",
+    "title": "Tala North America Recalls Battery Powered Portable Lamps Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Tala-North-America-Recalls-Battery-Powered-Portable-Lamps-Due-to-Fire-Hazard"
+  },
+  "25056": {
+    "apiDate": "2024-12-05",
+    "directoryDates": [
+      "2024-12-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10099,
+    "status": "bundled pack",
+    "title": "Anker Soundcore Lithium-Ion Battery Powered Bluetooth Speakers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by Anker Innovations",
+    "url": "https://www.cpsc.gov/Recalls/2025/Anker-Soundcore-Lithium-Ion-Battery-Powered-Bluetooth-Speakers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-Anker-Innovations"
+  },
+  "25061": {
+    "apiDate": "2024-12-05",
+    "directoryDates": [
+      "2024-12-05"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "battery charger",
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 10104,
+    "status": "power bank",
+    "title": "Belkin Recalls Portable Wireless Battery Chargers for Smart Watches Due to Fire Hazard ",
+    "url": "https://www.cpsc.gov/Recalls/2025/Belkin-Recalls-Portable-Wireless-Battery-Chargers-for-Smart-Watches-Due-to-Fire-Hazard"
+  },
+  "25065": {
+    "apiDate": "2024-12-12",
+    "directoryDates": [
+      "2024-12-12"
+    ],
+    "matches": {
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10109,
+    "status": "host device",
+    "title": "Yoto Reannounces Recall of Yoto Mini Speakers for Children Due to Burn and Fire Hazards; New Full Battery Replacement Kit Now Available",
+    "url": "https://www.cpsc.gov/Recalls/2025/Yoto-Reannounces-Recall-of-Yoto-Mini-Speakers-for-Children-Due-to-Burn-and-Fire-Hazards-New-Full-Battery-Replacement-Kit-Now-Available"
+  },
+  "25066": {
+    "apiDate": "2024-12-12",
+    "directoryDates": [
+      "2024-12-12"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "lithium-ion batter"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10110,
+    "status": "charger or accessory",
+    "title": "HTRC C240 Battery Chargers Recalled Due to Fire and Burn Hazards; Risk of Serious Injury and Death; Manufactured by Shenzhen Haitan Technology Co.",
+    "url": "https://www.cpsc.gov/Recalls/2025/HTRC-C240-Battery-Chargers-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death-Manufactured-by-Shenzhen-Haitan-Technology-Co"
+  },
+  "25071": {
+    "apiDate": "2024-12-19",
+    "directoryDates": [
+      "2024-12-19"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ]
+    },
+    "recallID": 10114,
+    "status": "battery pack",
+    "title": "Chervon North America Recalls SKIL 40V 5.0Ah Lithium-Ion Batteries for SKIL Lawnmowers and Outdoor Tools Due to Fire and Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Chervon-North-America-Recalls-SKIL-40V-50Ah-Lithium-Ion-Batteries-for-SKIL-Lawnmowers-and-Outdoor-Tools-Due-to-Fire-and-Burn-Hazard"
+  },
+  "25072": {
+    "apiDate": "2024-12-19",
+    "directoryDates": [
+      "2024-12-19"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": 10115,
+    "status": "power bank",
+    "title": "Charmast Power Banks Recalled Due to Fire and Burn Hazards; Sold by Charmast Exclusively on Amazon.com",
+    "url": "https://www.cpsc.gov/Recalls/2025/Charmast-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-by-Charmast-Exclusively-on-Amazon-com"
+  },
+  "25087": {
+    "apiDate": "2025-01-08",
+    "directoryDates": [
+      "2025-01-08"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "recent": true
+    },
+    "recallID": 10123,
+    "status": "pending",
+    "title": "SIG SAUER Recalls ROMEO5 Red Dot Firearm Sights Due to Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Button Cell Batteries and Child Resistant Button Cell Battery Packaging",
+    "url": "https://www.cpsc.gov/Recalls/2025/SIG-SAUER-Recalls-ROMEO5-Red-Dot-Firearm-Sights-Due-to-Ingestion-Hazard-Violations-of-Reeses-Law-Federal-Safety-Regulations-for-Consumer-Products-with-Button-Cell-Batteries-and-Child-Resistant-Button-Cell-Battery-Packaging"
+  },
+  "25095": {
+    "apiDate": "2025-01-16",
+    "directoryDates": [
+      "2025-01-16"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10130,
+    "status": "pending",
+    "title": "Three61 Recalls Samurai Mini Smoke Alarms Due to Failure to Alert Consumers to a Fire; Sold Exclusively by HSN",
+    "url": "https://www.cpsc.gov/Recalls/2025/Three61-Recalls-Samurai-Mini-Smoke-Alarms-Due-to-Failure-to-Alert-Consumers-to-a-Fire-Sold-Exclusively-by-HSN"
+  },
+  "25111": {
+    "apiDate": "2025-01-30",
+    "directoryDates": [
+      "2025-01-30"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "recent": true
+    },
+    "recallID": 10140,
+    "status": "pending",
+    "title": "Greater Goods Recalls Digital Kitchen Scales Due to Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Coin Batteries and Child Resistant Coin Battery Packaging",
+    "url": "https://www.cpsc.gov/Recalls/2025/Greater-Goods-Recalls-Digital-Kitchen-Scales-Due-to-Ingestion-Hazard-Violations-of-Reeses-Law-Federal-Safety-Regulations-for-Consumer-Products-with-Coin-Batteries-and-Child-Resistant-Coin-Battery-Packaging"
+  },
+  "25125": {
+    "apiDate": "2025-02-06",
+    "directoryDates": [
+      "2025-02-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10151,
+    "status": "pending",
+    "title": "Jazwares Recalls America's Got Talent Microphones with Lithium-Ion Batteries Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Jazwares-Recalls-Americas-Got-Talent-Microphones-with-Lithium-Ion-Batteries-Due-to-Fire-Hazard"
+  },
+  "25132": {
+    "apiDate": "2025-02-13",
+    "directoryDates": [
+      "2025-02-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10158,
+    "status": "pending",
+    "title": "Rechargeable Portable Lamps with Lithium-Ion Batteries Recalled Due to Fire and Burn Hazards; Imported by BlockBlueLight",
+    "url": "https://www.cpsc.gov/Recalls/2025/Rechargeable-Portable-Lamps-with-Lithium-Ion-Batteries-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-BlockBlueLight"
+  },
+  "25138": {
+    "apiDate": "2025-02-20",
+    "directoryDates": [
+      "2025-02-20"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10164,
+    "status": "pending",
+    "title": "Walmart Recalls Swagtron SG-5 Swagger 5 Boost Commuter Electric Scooters with Lithium-Ion Batteries Due to Fire and Burn Hazards; Risk of Serious Injury and Death",
+    "url": "https://www.cpsc.gov/Recalls/2025/Walmart-Recalls-Swagtron-SG-5-Boost-Commuter-Electric-Scooters-with-Lithium-Ion-Batteries-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death"
+  },
+  "25143": {
+    "apiDate": "2025-02-20",
+    "directoryDates": [
+      "2025-02-20"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium coin batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10169,
+    "status": "pending",
+    "title": "Holosun Technologies Recalls Two Firearm Dot Sights Due to Battery Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Coin Batteries and Child Resistant Coin Battery Packaging",
+    "url": "https://www.cpsc.gov/Recalls/2025/Holosun-Technologies-Recalls-Two-Firearm-Dot-Sights-Due-to-Battery-Ingestion-Hazard-Violations-of-Reeses-Law-Federal-Safety-Regulations-for-Consumer-Products-with-Coin-Batteries-and-Child-Resistant-Coin-Battery-Packaging"
+  },
+  "25169": {
+    "apiDate": "2025-03-13",
+    "directoryDates": [
+      "2025-03-13"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10195,
+    "status": "bundled pack",
+    "title": "Sublue Recalls Lithium-Ion Batteries Sold for Sublue Mix Underwater Scooters Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Sublue-Recalls-Lithium-Ion-Batteries-Sold-for-Sublue-Mix-Underwater-Scooters-Due-to-Fire-Hazard"
+  },
+  "25190": {
+    "apiDate": "2025-03-20",
+    "directoryDates": [
+      "2025-03-20"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank",
+        "power pack"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank",
+        "power pack"
+      ],
+      "power": true,
+      "recent": true
+    },
+    "recallID": 10208,
+    "status": "power bank",
+    "title": "VC Group Recalls Wireless Portable Power Banks with Lithium-Ion Batteries Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2025/VC-Group-Recalls-Wireless-Portable-Power-Banks-with-Lithium-Ion-Batteries-Due-to-Fire-and-Burn-Hazards"
+  },
+  "25227": {
+    "apiDate": "2025-04-17",
+    "directoryDates": [
+      "2025-04-17"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10241,
+    "status": "power bank",
+    "title": "Casely Recalls Wireless Portable Power Banks Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2025/Casely-Recalls-Wireless-Portable-Power-Banks-Due-to-Fire-and-Burn-Hazards"
+  },
+  "25244": {
+    "apiDate": "2025-05-01",
+    "directoryDates": [
+      "2025-05-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10254,
+    "status": "pending",
+    "title": "Santa Cruz Bicycles Recalls Electric Bicycles Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Santa-Cruz-Bicycles-Recalls-Electric-Bicycles-Due-to-Fire-Hazard"
+  },
+  "25248": {
+    "apiDate": "2025-05-01",
+    "directoryDates": [
+      "2025-05-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "portable charger"
+      ],
+      "charger": true,
+      "directory": [
+        "lithium-ion batter",
+        "portable charger"
+      ],
+      "recent": true
+    },
+    "recallID": 10258,
+    "status": "power bank",
+    "title": "Baseus Portable Chargers Recalled Due to Fire Hazard; Sold on Amazon.com by Shenzhen Baseus Technology",
+    "url": "https://www.cpsc.gov/Recalls/2025/Baseus-Portable-Chargers-Recalled-Due-to-Fire-Hazard-Sold-on-Amazon-com-by-Shenzhen-Baseus-Technology"
+  },
+  "25279": {
+    "apiDate": "2025-05-15",
+    "directoryDates": [
+      "2025-05-15"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10269,
+    "status": "pending",
+    "title": "NICREW Submersible RGB LED Lights Recalled Due to Risk of Serious Injury or Death from Ingestion Hazard; Violations of Federal Regulations for Consumer Products with Coin Batteries; Sold on Amazon by Nicrew",
+    "url": "https://www.cpsc.gov/Recalls/2025/NICREW-Submersible-RGB-LED-Lights-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Ingestion-Hazard-Violations-of-Federal-Regulations-for-Consumer-Products-with-Coin-Batteries-Sold-on-Amazon-by-Nicrew"
+  },
+  "25304": {
+    "apiDate": "2025-05-29",
+    "directoryDates": [
+      "2025-05-29"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10286,
+    "status": "power bank",
+    "title": "iWALK Magnetic Wireless Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by U2O Global",
+    "url": "https://www.cpsc.gov/Recalls/2025/iWALK-Magnetic-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-U2O-Global"
+  },
+  "25322": {
+    "apiDate": "2025-06-05",
+    "directoryDates": [
+      "2025-06-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10302,
+    "status": "pending",
+    "title": "Apollo America Recalls Combination Smoke and Carbon Monoxide (CO) Detectors Due to Failure to Alert Consumers to a Fire or Carbon Monoxide Leak; Risk of Serious Injury or Death; Sold Exclusively by Vivint",
+    "url": "https://www.cpsc.gov/Recalls/2025/Apollo-America-Recalls-Combination-Smoke-and-Carbon-Monoxide-Detectors-Due-to-Failure-to-Alert-Consumers-to-a-Fire-or-Carbon-Monoxide-Leak-Risk-of-Serious-Injury-or-Death-Sold-Exclusively-by-Vivint"
+  },
+  "25323": {
+    "apiDate": "2025-06-05",
+    "directoryDates": [
+      "2025-06-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10303,
+    "status": "pending",
+    "title": "DR Power Equipment Recalls Battery-Powered Chainsaws Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2025/DR-Power-Equipment-Recalls-Battery-Powered-Chainsaws-Due-to-Fire-and-Burn-Hazards"
+  },
+  "25338": {
+    "apiDate": "2025-06-12",
+    "directoryDates": [
+      "2025-06-12"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "control": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10311,
+    "status": "power bank",
+    "title": "More than One Million Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
+    "url": "https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations"
+  },
+  "25355": {
+    "apiDate": "2025-06-26",
+    "directoryDates": [
+      "2025-06-26"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "packs": true,
+      "recent": true
+    },
+    "recallID": 10321,
+    "status": "battery pack",
+    "title": "DR Power Recalls Lithium-Ion Battery Packs Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2025/DR-Power-Recalls-Lithium-Ion-Battery-Packs-Due-to-Fire-and-Burn-Hazards"
+  },
+  "25360": {
+    "apiDate": "2025-06-26",
+    "directoryDates": [
+      "2025-06-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10325,
+    "status": "pending",
+    "title": "LED Fireplace Lanterns Recalled Due to Risk of Serious Injury or Death from Ingestion Hazard; Violations of Federal Standard for Consumer Products with Coin Batteries; Imported by Green Pastures Wholesale",
+    "url": "https://www.cpsc.gov/Recalls/2025/LED-Fireplace-Lanterns-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Ingestion-Hazard-Violations-of-Federal-Standard-for-Consumer-Products-with-Coin-Batteries-Imported-by-Green-Pastures-Wholesale"
+  },
+  "25390": {
+    "apiDate": "2025-07-17",
+    "directoryDates": [
+      "2025-07-17"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10347,
+    "status": "power bank",
+    "title": "iStore Magnetic Wireless Power Banks Recalled Due to Fire and Burn Hazards; Imported by Tomauri",
+    "url": "https://www.cpsc.gov/Recalls/2025/iStore-Magnetic-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-Tomauri"
+  },
+  "25391": {
+    "apiDate": "2025-07-17",
+    "directoryDates": [
+      "2025-07-17"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10348,
+    "status": "bundled pack",
+    "title": "VIVI E-Bikes Lithium-ion Batteries Sold with VIVI E-Bikes Recalled Due to Fire and Burn Hazards; Risk of Serious Injury or Death; Sold by VIVI",
+    "url": "https://www.cpsc.gov/Recalls/2025/VIVI-E-Bikes-Lithium-ion-Batteries-Sold-with-VIVI-E-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-or-Death-Sold-by-VIVI"
+  },
+  "25398": {
+    "apiDate": "2025-07-24",
+    "directoryDates": [
+      "2025-07-24"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium coin batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10355,
+    "status": "pending",
+    "title": "LED Gloves Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates the Mandatory Toy Standard and Child Resistant Coin Battery Packaging Standard; Sold on Amazon by Minongad",
+    "url": "https://www.cpsc.gov/Recalls/2025/LED-Gloves-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-the-Mandatory-Toy-Standard-and-Child-Resistant-Coin-Battery-Packaging-Standard-Sold-on-Amazon-by-Minongad"
+  },
+  "25405": {
+    "apiDate": "2025-07-24",
+    "directoryDates": [
+      "2025-07-24"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10362,
+    "status": "pending",
+    "title": "Transpro US Recalls Electric Scooters with Unauthorized Lithium-Ion Battery UL Certification Labels Due to Fire and Burn Hazards; Risk of Serious Injury and Death; $200,000 in Property Damage Reported",
+    "url": "https://www.cpsc.gov/Recalls/2025/Transpro-US-Recalls-Electric-Scooters-with-Unauthorized-Lithium-Ion-Battery-UL-Certification-Labels-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death-200000-in-Property-Damage-Reported"
+  },
+  "25423": {
+    "apiDate": "2025-08-07",
+    "directoryDates": [
+      "2025-08-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10374,
+    "status": "pending",
+    "title": "Fieldsheer Apparel Technologies Recalls Heated Socks Due to Injury Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/Fieldsheer-Apparel-Technologies-Recalls-Heated-Socks-Due-to-Injury-Hazard"
+  },
+  "25437": {
+    "apiDate": "2025-08-14",
+    "directoryDates": [
+      "2025-08-14"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10387,
+    "status": "power bank",
+    "title": "ESR HaloLock Wireless Power Banks Recalled Due to Fire and Burn Hazards; Distributed by Waymeet",
+    "url": "https://www.cpsc.gov/Recalls/2025/ESR-HaloLock-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet"
+  },
+  "25449": {
+    "apiDate": "2025-08-28",
+    "directoryDates": [
+      "2025-08-28"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium coin batter",
+        "lithium-ion batter"
+      ],
+      "battery": true,
+      "directory": [
+        "battery pack",
+        "lithium coin batter",
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10392,
+    "status": "charger or accessory",
+    "title": "CT-ENERGY Lithium Coin Battery Chargers Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violations of Standard for Coin Battery Products and Statute for Battery Packaging; Imported by CT New Energy Technology",
+    "url": "https://www.cpsc.gov/Recalls/2025/CT-ENERGY-Lithium-Coin-Battery-Chargers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violations-of-Standard-for-Coin-Battery-Products-and-Statute-for-Battery-Packaging-Imported-by-CT-New-Energy-Technology"
+  },
+  "25466": {
+    "apiDate": null,
+    "directoryDates": [
+      "2025-09-18"
+    ],
+    "matches": {
+      "directory": [
+        "power bank"
+      ]
+    },
+    "recallID": null,
+    "status": "power bank",
+    "title": "Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
+    "url": "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1"
+  },
+  "25468": {
+    "apiDate": "2025-09-18",
+    "directoryDates": [
+      "2025-09-18"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "month": true,
+      "recent": true
+    },
+    "recallID": 10404,
+    "status": "pending",
+    "title": "IcyBreeze Cooling Recalls Portable Misting Fans Due to Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2025/IcyBreeze-Cooling-Recalls-Portable-Misting-Fans-Due-to-Fire-Hazard"
+  },
+  "25470": {
+    "apiDate": "2025-09-18",
+    "directoryDates": [
+      "2025-09-18"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "month": true,
+      "recent": true
+    },
+    "recallID": 10406,
+    "status": "pending",
+    "title": "Arizer Solo II Portable Vaporizers Recalled Due to Fire and Burn Hazards; Imported by 7111495 Canada",
+    "url": "https://www.cpsc.gov/Recalls/2025/Arizer-Solo-II-Portable-Vaporizers-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-7111495-Canada"
+  },
+  "26002": {
+    "apiDate": "2025-10-02",
+    "directoryDates": [
+      "2025-10-02"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10417,
+    "status": "power bank",
+    "title": "Zyntony Recalls Kogalla Power Banks Due to Fire and Burn Hazards; Sold on Kogalla.com",
+    "url": "https://www.cpsc.gov/Recalls/2026/Zyntony-Recalls-Kogalla-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Kogalla-com"
+  },
+  "26008": {
+    "apiDate": "2025-10-09",
+    "directoryDates": [
+      "2025-10-09"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10423,
+    "status": "multifunction device",
+    "title": "Living Glow Portable Waist Fans Recalled Due to Fire Hazard; Manufactured by Guangzhou Jiguang Lighting; Sold by HSN",
+    "url": "https://www.cpsc.gov/Recalls/2026/Living-Glow-Portable-Waist-Fans-Recalled-Due-to-Fire-Hazard-Manufactured-by-Guangzhou-Jiguang-Lighting-Sold-by-HSN"
+  },
+  "26011": {
+    "apiDate": "2025-10-09",
+    "directoryDates": [
+      "2025-10-09"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10425,
+    "status": "power bank",
+    "title": "ESR HaloLock Wireless Power Banks Recall Expanded to Include Additional Model Due to Risk of Serious Burn Injury and Fire Hazard Due to Fire and Burn Hazards; Distributed by Waymeet",
+    "url": "https://www.cpsc.gov/Recalls/2026/ESR-HaloLock-Wireless-Power-Banks-Recall-Expanded-to-Include-Additional-Model-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet"
+  },
+  "26016": {
+    "apiDate": "2025-10-09",
+    "directoryDates": [
+      "2025-10-09"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10430,
+    "status": "pending",
+    "title": "Children's LED Tutu Skirts Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries; Sold on Amazon by Bmrwtg",
+    "url": "https://www.cpsc.gov/Recalls/2026/Childrens-LED-Tutu-Skirts-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries-Sold-on-Amazon-by-Bmrwtg"
+  },
+  "26051": {
+    "apiDate": "2025-10-30",
+    "directoryDates": [
+      "2025-10-30"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10452,
+    "status": "pending",
+    "title": "Knog Recalls Bicycle Lights Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2026/Knog-Recalls-Bicycle-Lights-Due-to-Fire-and-Burn-Hazards"
+  },
+  "26064": {
+    "apiDate": "2025-10-30",
+    "directoryDates": [
+      "2025-10-30"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "directory": [
+        "battery charger"
+      ],
+      "recent": true
+    },
+    "recallID": 10464,
+    "status": "incidental or packaging",
+    "title": "Milwaukee Tool Recalls M18 FUEL 14\" and 12\" Top Handle Chainsaws Due to Laceration Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2026/Milwaukee-Tool-Recalls-M18-FUEL-14-and-12-Top-Handle-Chainsaws-Due-to-Laceration-Hazard"
+  },
+  "26089": {
+    "apiDate": "2025-11-13",
+    "directoryDates": [
+      "2025-11-13"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "recent": true
+    },
+    "recallID": 10483,
+    "status": "incidental or packaging",
+    "title": "Great Lakes Wholesale International Recalls Select Battery Packs Due to Battery Ingestion; Violates Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/Great-Lakes-Wholesale-International-Recalls-Select-Battery-Packs-Due-to-Battery-Ingestion-Violates-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries"
+  },
+  "26090": {
+    "apiDate": "2025-11-13",
+    "directoryDates": [
+      "2025-11-13"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10484,
+    "status": "mixed power bank notice",
+    "title": "Belkin Recalls Portable Power Banks and Wireless Charging Stands Due to Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2026/Belkin-Recalls-Portable-Power-Banks-and-Wireless-Charging-Stands-Due-to-Fire-and-Burn-Hazards"
+  },
+  "26135": {
+    "apiDate": "2025-12-05",
+    "directoryDates": [
+      "2025-12-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10516,
+    "status": "power bank",
+    "title": "INIU Recalls Power Banks Due to Fire and Burn Hazards; Sold on Amazon",
+    "url": "https://www.cpsc.gov/Recalls/2026/INIU-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon"
+  },
+  "26179": {
+    "apiDate": "2026-01-08",
+    "directoryDates": [
+      "2026-01-08"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10553,
+    "status": "power bank",
+    "title": "Isla Rae Magnetic Wireless Chargers Recalled Due to Fire and Burn Hazards; Sold by TJX at T.J. Maxx and Marshalls Stores",
+    "url": "https://www.cpsc.gov/Recalls/2026/Isla-Rae-Magnetic-Wireless-Chargers-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-by-TJX-at-TJ-Maxx-and-Marshalls-Stores"
+  },
+  "26222": {
+    "apiDate": "2026-01-29",
+    "directoryDates": [
+      "2026-01-29"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10582,
+    "status": "pending",
+    "title": "LuxJet Submersible LED Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/LuxJet-Submersible-LED-Lights-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+  },
+  "26246": {
+    "apiDate": "2026-02-05",
+    "directoryDates": [
+      "2026-02-05"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter"
+      ],
+      "directory": [
+        "lithium batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10597,
+    "status": "pending",
+    "title": "Kitosun Submersible LED Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/Kitosun-Submersible-LED-Light-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+  },
+  "26276": {
+    "apiDate": "2026-02-19",
+    "directoryDates": [
+      "2026-02-19"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "recent": true
+    },
+    "recallID": 10622,
+    "status": "pending",
+    "title": "Prismatic 3D Prints Recalls Book Nooks Due to Risk of Serious Injury or Death Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries and Statute for Battery Packaging",
+    "url": "https://www.cpsc.gov/Recalls/2026/Prismatic-3D-Prints-Recalls-Book-Nooks-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries-and-Statute-for-Battery-Packaging"
+  },
+  "26307": {
+    "apiDate": "2026-02-26",
+    "directoryDates": [
+      "2026-02-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10650,
+    "status": "pending",
+    "title": "Babysense Max View Baby Monitors Recalled Due to Fire Hazard; Manufactured by Hisense",
+    "url": "https://www.cpsc.gov/Recalls/2026/Babysense-Max-View-Baby-Monitors-Recalled-Due-to-Fire-Hazard-Manufactured-by-Hisense"
+  },
+  "26344": {
+    "apiDate": "2026-03-26",
+    "directoryDates": [
+      "2026-03-26"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10674,
+    "status": "pending",
+    "title": "Sunnyyes LED Mini Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/Sunnyyes-LED-Mini-Lights-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+  },
+  "26379": {
+    "apiDate": "2026-04-02",
+    "directoryDates": [
+      "2026-04-02"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ],
+      "recent": true
+    },
+    "recallID": 10689,
+    "status": "charger or accessory",
+    "title": "HTRC and Haisito T400 Battery Chargers Recalled Due to Risk of Serious Injury and Death from Fire Hazard; Manufactured by Huizhou Haitan Technology",
+    "url": "https://www.cpsc.gov/Recalls/2026/HTRC-and-Haisito-T400-Battery-Chargers-Recalled-Due-to-Risk-of-Serious-Injury-and-Death-from-Fire-Hazard-Manufactured-by-Huizhou-Haitan-Technology"
+  },
+  "26398": {
+    "apiDate": "2026-04-09",
+    "directoryDates": [
+      "2026-04-09"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10705,
+    "status": "pending",
+    "title": "ShymeryDirect LED Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/ShymeryDirect-LED-Lights-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+  },
+  "26399": {
+    "apiDate": "2026-04-09",
+    "directoryDates": [
+      "2026-04-09"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ],
+      "bank": true,
+      "charger": true,
+      "directory": [
+        "lithium-ion batter",
+        "portable charger",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10706,
+    "status": "power bank",
+    "title": "Shenzhen Baihang Recalls VEEKTOMX Mini Power Banks, Due to Fire and Burn Hazards; Sold on Amazon",
+    "url": "https://www.cpsc.gov/Recalls/2026/Shenzhen-Baihang-Recalls-VEEKTOMX-Mini-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon"
+  },
+  "26403": {
+    "apiDate": "2026-04-09",
+    "directoryDates": [
+      "2026-04-09"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10708,
+    "status": "pending",
+    "title": "LED Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries; Sold on Amazon by Happiness Light",
+    "url": "https://www.cpsc.gov/Recalls/2026/LED-Lights-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries-Sold-on-Amazon-by-Happiness-Light"
+  },
+  "26418": {
+    "apiDate": null,
+    "directoryDates": [
+      "2026-04-16"
+    ],
+    "matches": {
+      "directory": [
+        "lithium batter",
+        "lithium-ion batter",
+        "power bank"
+      ]
+    },
+    "recallID": null,
+    "status": "power bank",
+    "title": "Casely Reannounces Recall of Wireless Portable Power Banks Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Fatality Reported After 2025 Recall",
+    "url": "https://www.cpsc.gov/Recalls/2026/Casely-Reannounces-Recall-of-Wireless-Portable-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Fatality-Reported-After-2025-Recall"
+  },
+  "26435": {
+    "apiDate": "2026-04-23",
+    "directoryDates": [
+      "2026-04-23"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "recent": true
+    },
+    "recallID": 10736,
+    "status": "pending",
+    "title": "32 Degrees Recalls Heated Socks Due to Burn Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2026/32-Degrees-Recalls-Heated-Socks-Due-to-Burn-Hazard"
+  },
+  "26465": {
+    "apiDate": "2026-05-07",
+    "directoryDates": [
+      "2026-05-07"
+    ],
+    "matches": {
+      "all": [
+        "lithium batter",
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium batter",
+        "lithium coin batter"
+      ],
+      "packs": true,
+      "recent": true
+    },
+    "recallID": 10756,
+    "status": "incidental or packaging",
+    "title": "EEMB USA Recalls Battery Pouches Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/EEMB-USA-Recalls-Battery-Pouches-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Coin-Batteries"
+  },
+  "26484": {
+    "apiDate": "2026-05-14",
+    "directoryDates": [
+      "2026-05-14"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10771,
+    "status": "pending",
+    "title": "Lithium Coin Batteries Recalled Due?to Risk of Serious Injury or Death from Battery Ingestion; Violates Federal Statute for Child-Resistant Packaging of Coin Batteries; Imported and Sold on Amazon by LiCB",
+    "url": "https://www.cpsc.gov/Recalls/2026/Lithium-Coin-Batteries-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Federal-Statute-for-Child-Resistant-Packaging-of-Coin-Batteries-Imported-and-Sold-on-Amazon-by-LiCB"
+  },
+  "26510": {
+    "apiDate": "2026-05-28",
+    "directoryDates": [
+      "2026-05-28"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10790,
+    "status": "pending",
+    "title": "Lithium Coin Batteries Recalled Due to Battery Ingestion; Violates Federal Statute for Child-Resistant Packaging of Coin Batteries; Imported by Proudly American Store, of Canada",
+    "url": "https://www.cpsc.gov/Recalls/2026/Lithium-Coin-Batteries-Recalled-Due-to-Battery-Ingestion-Violates-Federal-Statute-for-Child-Resistant-Packaging-of-Coin-Batteries-Imported-by-Proudly-American-Store-of-Canada"
+  },
+  "26524": {
+    "apiDate": "2026-06-04",
+    "directoryDates": [
+      "2026-06-04"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10797,
+    "status": "pending",
+    "title": "Wyze Labs Recalls Solar Cam Pan Security Cameras Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2026/Wyze-Labs-Recalls-Solar-Cam-Pan-Security-Cameras-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  "26565": {
+    "apiDate": "2026-06-18",
+    "directoryDates": [
+      "2026-06-18"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10826,
+    "status": "pending",
+    "title": "Arizer Solo III Portable Vaporizers Recalled Due to Fire and Burn Hazards; Risk of Serious Injury or Death; Imported by 7111495 Canada",
+    "url": "https://www.cpsc.gov/Recalls/2026/Arizer-Solo-III-Portable-Vaporizers-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-or-Death-Imported-by-7111495-Canada"
+  },
+  "26575": {
+    "apiDate": "2026-06-25",
+    "directoryDates": [
+      "2026-06-25"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10833,
+    "status": "power bank",
+    "title": "Super Off-Road Solar Power Banks Recalled Due to Overheating; Imported by Spector & Co.",
+    "url": "https://www.cpsc.gov/Recalls/2026/Super-Off-Road-Solar-Power-Banks-Recalled-Due-to-Overheating-Imported-by-Spector-Co"
+  },
+  "26595": {
+    "apiDate": "2026-07-02",
+    "directoryDates": [
+      "2026-07-02"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10845,
+    "status": "bundled pack",
+    "title": "Rowenta Recalls Cordless Vacuum Cleaners Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2026/Rowenta-Recalls-Cordless-Vacuum-Cleaners-Due-to-Risk-of-Serious-Injury-from-fire-and-Burn-Hazards"
+  },
+  "26600": {
+    "apiDate": "2026-07-02",
+    "directoryDates": [
+      "2026-07-02"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter"
+      ],
+      "directory": [
+        "lithium coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10849,
+    "status": "pending",
+    "title": "Junpower CR2032 Lithium Coin Batteries Recalled Due to Risk of Serious Injury or Death from Battery Ingestion Hazard; Violate Federal Statute for Child-Resistant Packaging of Coin Batteries; Sold on Amazon by JSNJ_Tech Store",
+    "url": "https://www.cpsc.gov/Recalls/2026/Junpower-CR2032-Lithium-Coin-Batteries-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Hazard-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Coin-Batteries-Sold-on-Amazon-by-JSNJ-Tech-Store"
+  },
+  "26610": {
+    "apiDate": "2026-07-09",
+    "directoryDates": [
+      "2026-07-09"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "power bank"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10858,
+    "status": "power bank",
+    "title": "Flaunt Recalls Magsafe Battery Chargers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2026/Flaunt-Recalls-Magsafe-Battery-Chargers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+  },
+  "26647": {
+    "apiDate": "2026-07-30",
+    "directoryDates": [
+      "2026-07-30"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10884,
+    "status": "pending",
+    "title": "BenQ America Recalls GV31 Portable Projectors Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2026/BenQ-America-Recalls-GV31-Portable-Projectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+  },
+  "26659": {
+    "apiDate": "2026-07-30",
+    "directoryDates": [
+      "2026-07-30"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10895,
+    "status": "pending",
+    "title": "OCOOPA Direct Recalls 1.5 Million Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Death Reported; Imported by Shenzhen Street Cat Technology",
+    "url": "https://www.cpsc.gov/Recalls/2026/OCOOPA-Direct-Recalls-1-5-Million-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Death-Reported-Imported-by-Shenzhen-Street-Cat-Technology"
+  },
+  "26670": {
+    "apiDate": "2026-08-06",
+    "directoryDates": [
+      "2026-08-06"
+    ],
+    "matches": {
+      "all": [
+        "lithium coin batter",
+        "lithium-ion batter",
+        "lithium-ion coin batter"
+      ],
+      "battery": true,
+      "directory": [
+        "lithium coin batter",
+        "lithium-ion batter",
+        "lithium-ion coin batter"
+      ],
+      "recent": true
+    },
+    "recallID": 10905,
+    "status": "charger or accessory",
+    "title": "A2batt Recalls EEMB Lithium Coin Battery Chargers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2026/A2batt-Recalls-EEMB-Lithium-Coin-Battery-Chargers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
+  },
+  "26740": {
+    "apiDate": "2026-09-03",
+    "directoryDates": [
+      "2026-09-03"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "lithium-ion batter",
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 10939,
+    "status": "power bank",
+    "title": "Truststone Group Recalls XO Poppy Power Trip Magnetic Wireless Power Banks Due to Fire and Burn Hazards; Sold Exclusively at TJX and Marshalls Stores",
+    "url": "https://www.cpsc.gov/Recalls/2026/Truststone-Group-Recalls-XO-Poppy-Power-Trip-Magnetic-Wireless-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-TJX-and-Marshalls-Stores"
+  },
+  "26791": {
+    "apiDate": "2026-09-24",
+    "directoryDates": [
+      "2026-09-24"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "packs": true,
+      "recent": true
+    },
+    "recallID": 10997,
+    "status": "battery pack",
+    "title": "The Blue Cactus Company Reclining Chair Battery Packs Recalled Due to Fire and Burn Hazards; Sold on Amazon",
+    "url": "https://www.cpsc.gov/Recalls/2026/The-Blue-Cactus-Company-Reclining-Chair-Battery-Packs-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon"
+  },
+  "26792": {
+    "apiDate": "2026-09-24",
+    "directoryDates": [
+      "2026-09-24"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 11000,
+    "status": "power bank",
+    "title": "NEWDERY Power Banks Recalled Due to Fire and Burn Hazards; Risk of Serious Injury; Sold on Amazon",
+    "url": "https://www.cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon"
+  },
+  "27009": {
+    "apiDate": "2026-10-01",
+    "directoryDates": [
+      "2026-10-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 11003,
+    "status": "pending",
+    "title": "Gobi Heat Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Gobi-Heat-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  "27011": {
+    "apiDate": "2026-10-01",
+    "directoryDates": [
+      "2026-10-01"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 11007,
+    "status": "pending",
+    "title": "Kobayashi Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Kobayashi-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  "27056": {
+    "apiDate": "2026-10-29",
+    "directoryDates": [
+      "2026-10-29"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 11044,
+    "status": "power bank",
+    "title": "HAIARA Power Banks Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards; Sold on Amazon.com by Mitrytech",
+    "url": "https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech"
+  },
+  "27065": {
+    "apiDate": "2026-11-05",
+    "directoryDates": [
+      "2026-11-05"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter",
+        "lithium-ion rechargeable batter"
+      ],
+      "packs": true,
+      "recent": true
+    },
+    "recallID": 11048,
+    "status": "battery pack",
+    "title": "Bose Recalls Lithium-Ion Battery Packs for S1 Pro and S1 Pro+ Bluetooth Speaker Systems Due to Risk of Injury from Fire and Overheating Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0"
+  },
+  "27085": {
+    "apiDate": "2026-11-12",
+    "directoryDates": [
+      "2026-11-12"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 11057,
+    "status": "pending",
+    "title": "Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+    "url": "https://www.cpsc.gov/Recalls/2027/Kakgold-Recalls-4WD-Remote-Controlled-Car-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  "27097": {
+    "apiDate": "2026-11-19",
+    "directoryDates": [
+      "2026-11-19"
+    ],
+    "matches": {
+      "all": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "battery pack",
+        "lithium-ion batter"
+      ],
+      "packs": true,
+      "recent": true
+    },
+    "recallID": 11072,
+    "status": "battery pack",
+    "title": "Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  "27107": {
+    "apiDate": "2026-11-25",
+    "directoryDates": [
+      "2026-11-25"
+    ],
+    "matches": {
+      "all": [
+        "lithium-ion batter"
+      ],
+      "directory": [
+        "lithium-ion batter"
+      ],
+      "recent": true
+    },
+    "recallID": 11079,
+    "status": "pending",
+    "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+    "url": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard"
+  },
+  "27131": {
+    "apiDate": "2026-12-10",
+    "directoryDates": [
+      "2026-12-10"
+    ],
+    "matches": {
+      "all": [
+        "power bank"
+      ],
+      "bank": true,
+      "directory": [
+        "power bank"
+      ],
+      "recent": true
+    },
+    "recallID": 11092,
+    "status": "power bank",
+    "title": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards"
+  },
+  "74003": {
+    "apiDate": "1974-02-01",
+    "directoryDates": [
+      "1974-01-31"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 3747,
+    "status": "charger or accessory",
+    "title": "CPSC Warns Of Potentially Fatal Shock Hazard From 12-Volt Battery Charger",
+    "url": "https://www.cpsc.gov/Recalls/1974/CPSC-Warns-Of-Potentially-Fatal-Shock-Hazard-From-12-Volt-Battery-Charger"
+  },
+  "77033": {
+    "apiDate": "1977-05-11",
+    "directoryDates": [
+      "1977-04-10"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ],
+      "directory": [
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 3889,
+    "status": "charger or accessory",
+    "title": "Road Racing Sets & Power Pack Toy Transformers Recalled by Strombecker",
+    "url": "https://www.cpsc.gov/Recalls/1977/httpwwwcpscgovcpscpubprerelprhtml7777033html"
+  },
+  "92127": {
+    "apiDate": "1992-08-18",
+    "directoryDates": [
+      "1992-07-31"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 5298,
+    "status": "chemistry or scope unresolved",
+    "title": "The Coleman Company Recalls The Powerstation II Rechargeable Battery Pack Due To Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/1992/The-Coleman-Company-Recalls-The-Powerstation-II-Rechargeable-Battery-Pack-Due-To-Fire-Hazard"
+  },
+  "93008": {
+    "apiDate": "1992-10-27",
+    "directoryDates": [
+      "1992-10-26"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ],
+      "directory": [
+        "power pack"
+      ],
+      "power": true
+    },
+    "recallID": 5389,
+    "status": "charger or accessory",
+    "title": "Fire Hazard Prompts The Toro Company To Replace Cable Connectors Of Outdoor Light Power Packs",
+    "url": "https://www.cpsc.gov/Recalls/1993/Fire-Hazard-Prompts-The-Toro-Company-To-Replace-Cable-Connectors-Of-Outdoor-Light-Power-Packs"
+  },
+  "94011": {
+    "apiDate": "1993-11-22",
+    "directoryDates": [
+      "1994-11-21"
+    ],
+    "matches": {
+      "all": [
+        "computer batter",
+        "laptop computer batter"
+      ],
+      "directory": [
+        "computer batter",
+        "laptop computer batter"
+      ]
+    },
+    "recallID": 5503,
+    "status": "pending",
+    "title": "NEC Technologies Inc. Recalls PC-17-01 And PC-17-02 Laptop Computer Batteries",
+    "url": "https://www.cpsc.gov/Recalls/1994/NEC-Technologies-Inc-Recalls-PC-17-01-And-PC-17-02-Laptop-Computer-Batteries"
+  },
+  "96064": {
+    "apiDate": "1996-01-25",
+    "directoryDates": [
+      "1996-01-24"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "external batter"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger",
+        "external batter"
+      ]
+    },
+    "recallID": 5759,
+    "status": "charger or accessory",
+    "title": "CPSC, Texas Instruments Announce Battery Charger Recall For Travelmate 4000m Notebook Computers",
+    "url": "https://www.cpsc.gov/Recalls/1996/httpwwwcpscgovcpscpubprerelprhtml9696064html"
+  },
+  "96111": {
+    "apiDate": "1996-04-25",
+    "directoryDates": [
+      "1996-04-24"
+    ],
+    "matches": {
+      "all": [
+        "power pack"
+      ],
+      "directory": [
+        "power pack"
+      ]
+    },
+    "recallID": 5792,
+    "status": "pending",
+    "title": "Photographer's Power Pack Recalled by Comet World",
+    "url": "https://www.cpsc.gov/Recalls/1996/CPSC-Comet-World-Inc-Announce-Photographers-Power-Pack-Recall"
+  },
+  "96176": {
+    "apiDate": "1996-08-01",
+    "directoryDates": [
+      "1996-07-31"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 5834,
+    "status": "charger or accessory",
+    "title": "One-Hour Battery Chargers Recalled by Dewalt",
+    "url": "https://www.cpsc.gov/Recalls/1996/CPSC-and-Dewalt-Announce-Recall-of-One-Hour-Battery-Chargers"
+  },
+  "97033": {
+    "apiDate": "1996-11-27",
+    "directoryDates": [
+      "1996-11-26"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 5877,
+    "status": "chemistry or scope unresolved",
+    "title": "Underwater Batteries Recalled by Light & Motion",
+    "url": "https://www.cpsc.gov/Recalls/1997/CPSC-Light--Motion-Industries-Announce-Recall-of-Underwater-Batteries"
+  },
+  "97084": {
+    "apiDate": "1997-03-20",
+    "directoryDates": [
+      "1997-03-19"
+    ],
+    "matches": {
+      "all": [
+        "battery charger",
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ],
+      "packs": true
+    },
+    "recallID": 5923,
+    "status": "chemistry or scope unresolved",
+    "title": "Cordless Drill Battery Packs Replace by Hitachi Koki",
+    "url": "https://www.cpsc.gov/Recalls/1997/CPSC-and-Hitachi-Koki-USA-Ltd-Announce-Recall-to-Replace-Battery-Packs-on-Cordless-Drills"
+  },
+  "97108": {
+    "apiDate": "1997-04-22",
+    "directoryDates": [
+      "1997-04-21"
+    ],
+    "matches": {
+      "all": [
+        "battery charger"
+      ],
+      "battery": true,
+      "directory": [
+        "battery charger"
+      ]
+    },
+    "recallID": 5948,
+    "status": "charger or accessory",
+    "title": "Sears Battery Chargers Recall by Schumacher",
+    "url": "https://www.cpsc.gov/Recalls/1997/CPSC-Schumacher-Announce-Recall-of-Sears-Battery-Chargers"
+  },
+  "98090": {
+    "apiDate": "1998-04-08",
+    "directoryDates": [
+      "1998-04-07"
+    ],
+    "matches": {
+      "all": [
+        "battery pack"
+      ],
+      "directory": [
+        "battery pack"
+      ]
+    },
+    "recallID": 6143,
+    "status": "pending",
+    "title": "Baby Monitors Recalled by Gerry Baby Products",
+    "url": "https://www.cpsc.gov/Recalls/1998/CPSC-Gerry-Baby-Products-Announce-Recall-to-Repair-Baby-Monitors"
+  }
+}

@@ -13,10 +13,11 @@ export function getStaticPaths() {
 
 const { vendor } = Astro.props;
 const byVendorMap = (kevData as any).byVendor || {};
-const stats = byVendorMap[vendor.kevVendor] || {
-  totalCount: 0,
-  added2026: 0,
-  ransomwareCount: 0,
+const found = byVendorMap[vendor.kevVendor];
+const stats = found ?? {
+  totalCount: null,
+  addedThisYear: null,
+  ransomwareCount: null,
   topProducts: [],
   recent: [],
 };
@@ -25,8 +26,8 @@ const catalogSharePct = kevData.totalCount > 0 ? (stats.totalCount / kevData.tot
 const ransomSharePct = stats.totalCount > 0 ? (stats.ransomwareCount / stats.totalCount) * 100 : 0;
 const topProduct = stats.topProducts[0];
 
-const pageTitle = `${vendor.displayName} Security Patch Hub & Live CISA KEV Tracker`;
-const pageDesc = `Track ${stats.totalCount} actively exploited ${vendor.displayName} CVEs in the CISA KEV catalog (${stats.added2026} added in 2026, ${stats.ransomwareCount} ransomware-linked), affected products, and official patch remediation guidance.`;
+const pageTitle = `${vendor.displayName} Security Patch Hub & CISA KEV Tracker`;
+const pageDesc = !found ? vendor.shortDesc : `Track ${stats.totalCount} actively exploited ${vendor.displayName} CVEs in the CISA KEV catalog (${stats.addedThisYear} added in ${kevData.year}, ${stats.ransomwareCount} ransomware-linked), affected products, and official patch remediation guidance.`;
 
 const schemas = [
   {
@@ -51,13 +52,13 @@ const schemas = [
 
 <BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
   <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
-    <a href="/security/">CISA KEV Security Tracker</a> / <span>{vendor.displayName}</span>
+    <a href="/security/">CISA KEV Security Tracker</a> / <a href="/security/kev-stats/">Monthly statistics</a> / <span>{vendor.displayName}</span>
   </div>
 
   <div class="page-header">
     <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
       <span class="chip-pill">CISA KEV {kevData.catalogVersion}</span>
-      <span class="badge badge-violet">{catalogSharePct.toFixed(1)}% of Federal Catalog</span>
+      {found && <span class="badge badge-violet">{catalogSharePct.toFixed(1)}% of Federal Catalog</span>}
       <a
         href={vendor.advisoryUrl}
         target="_blank"
@@ -69,20 +70,20 @@ const schemas = [
     </div>
     <h1>{vendor.displayName} Security Patch Hub (CISA KEV)</h1>
     <p class="lead">
-      {vendor.shortDesc} Currently tracking {stats.totalCount} confirmed in-the-wild {vendor.displayName} vulnerabilities ({stats.added2026} added in 2026).
+      {vendor.shortDesc} {found ? `The catalog includes ${stats.totalCount} entries under this vendor label, with ${stats.addedThisYear} added in ${kevData.year}.` : 'Vendor counts are unavailable for this snapshot.'}
     </p>
   </div>
 
-  <div class="grid-4" style="margin-bottom:24px;">
+  {found && <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
       <div class="kpi-label">Total {vendor.displayName} KEVs</div>
       <div class="kpi-value">{stats.totalCount}</div>
       <div class="kpi-sub">{catalogSharePct.toFixed(1)}% of {kevData.totalCount.toLocaleString()} catalog CVEs</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Added in 2026</div>
-      <div class="kpi-value" style="color:var(--red);">{stats.added2026}</div>
-      <div class="kpi-sub">Active 2026 zero-day / n-day exploits</div>
+      <div class="kpi-label">Added in {kevData.year}</div>
+      <div class="kpi-value" style="color:var(--red);">{stats.addedThisYear}</div>
+      <div class="kpi-sub">By catalog addition date</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Ransomware-Linked</div>
@@ -92,16 +93,16 @@ const schemas = [
       <div class="kpi-sub">{ransomSharePct.toFixed(1)}% of {vendor.displayName} KEV entries</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Most-Targeted Product</div>
+      <div class="kpi-label">Most listed product</div>
       <div class="kpi-value" style="font-size:1.15rem;line-height:1.25;">{topProduct?.product || 'Multiple Products'}</div>
       <div class="kpi-sub">{topProduct?.count || 0} cataloged KEV entries</div>
     </div>
-  </div>
+  </div>}
 
   <div class="grid-2" style="margin-bottom:26px;">
     <div class="card">
       <p class="eyebrow">Attack Surface Telemetry</p>
-      <h2 style="font-size:1.2rem;">Most-Affected {vendor.displayName} Products</h2>
+      <h2 style="font-size:1.2rem;">Most listed {vendor.displayName} Products</h2>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
         {stats.topProducts.map((p: { product: string; count: number }) => (
           <span class="badge badge-violet">{p.product}: {p.count}</span>
@@ -150,7 +151,7 @@ const schemas = [
   </div>
 
   <div class="section-head">
-    <h2>Latest {stats.recent.length} {vendor.displayName} CISA KEV Entries</h2>
+    <h2>Recent {vendor.displayName} CISA KEV entries</h2>
     <a href="/security/" class="section-link">All 1,826 KEV CVEs &rarr;</a>
   </div>
 
@@ -170,7 +171,7 @@ const schemas = [
           <th>CVE ID</th>
           <th>Product</th>
           <th>Vulnerability &amp; Summary</th>
-          <th>Due Date</th>
+          <th>Federal due date</th>
           <th>Ransomware</th>
         </tr>
       </thead>
@@ -195,7 +196,7 @@ const schemas = [
             </td>
             <td class="mono" style="white-space:nowrap;font-size:12.5px;">{v.dueDate}</td>
             <td>
-              <span class:list={['badge', v.ransomware === 'Known' ? 'badge-red' : 'badge-emerald']}>
+              <span class:list={['badge', v.ransomware === 'Known' ? 'badge-red' : 'badge-violet']}>
                 {v.ransomware}
               </span>
             </td>
@@ -217,7 +218,7 @@ const schemas = [
             class:list={['badge', sv.slug === vendor.slug ? 'badge-emerald' : 'badge-violet']}
             style="text-decoration:none;padding:6px 10px;"
           >
-            {sv.displayName}: {svStats?.totalCount ?? 0} KEVs
+            {sv.displayName}: {svStats?.totalCount ?? 'Unknown'} KEVs
           </a>
         );
       })}

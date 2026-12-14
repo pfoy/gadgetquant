@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { FACT_SOURCES } from '../../data/facts';
+import { kev, percent, deviceGroup, topProducts } from '../../lib/kev';
+
+const title = 'CISA KEV statistics by month';
+const description = 'Explore monthly additions to CISA’s Known Exploited Vulnerabilities catalog, federal deadline intervals, known ransomware use and selected device categories.';
+const rows = kev.catalog.vulnerabilities;
+const years = [...new Set(kev.monthly.map(m=>m.month.slice(0,4)))].reverse();
+const release = kev.dateReleased.slice(0,10);
+const current = kev.monthly[kev.monthly.length-1];
+const groups = ['Phones and tablets','Browsers','Routers','Network storage','Other labels'];
+const products = topProducts(rows);
+const sample = kev.monthly.find(m=>m.month==='2025-11');
+const dataset = {
+  '@context':'https://schema.org','@type':'Dataset',name:title,description,
+  creator:{'@type':'Organization',name:'GadgetQuant'},isBasedOn:kev.source,
+  dateModified:kev.dateReleased,temporalCoverage:kev.monthly[0].month+'-01/'+release
+};
+---
+<BaseLayout title={title} description={description} jsonLd={dataset}>
+  <header class="page-header">
+    <p class="eyebrow"><a href="/security/">Device security</a> / CISA release {kev.catalogVersion}</p>
+    <h1>{title}</h1>
+    <p class="lead">CISA added <strong>{current.count} entries</strong> in {current.month} through {release}. The median interval from addition to the federal due date was <strong>{current.medianDays ?? 'unknown'} days</strong>. The latest month is incomplete.</p>
+  </header>
+  <div class="grid-4">
+    {[
+      ['Catalog entries',kev.totalCount.toLocaleString('en-US'),'Distinct CVE identifiers'],
+      ['Added in '+kev.year,kev.addedThisYear,'Through '+release],
+      ['Median interval',kev.medianDays+' days','All catalog entries'],
+      ['Known ransomware use',percent(kev.ransomwareCount,kev.totalCount),kev.ransomwareCount+' known · '+(kev.totalCount-kev.ransomwareCount)+' unknown']
+    ].map(([label,value,detail])=><div class="kpi-card">
+      <div class="kpi-label">{label}</div><div class="kpi-value">{value}</div><div class="kpi-sub">{detail}</div>
+    </div>)}
+  </div>
+  <section class="context">
+    <h2>What the dates mean for a device you own</h2>
+    <p>Each row in the <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA catalog</a> records evidence of exploitation. A new entry can describe an older issue. It does not tell you when exploitation started or whether your particular phone or router is affected.</p>
+    <p>Federal deadlines cover Federal Civilian Executive Branch systems under <a href={FACT_SOURCES.CISA_BOD_26_04.sourceUrl}>CISA’s current directive</a>. A consumer should check the vendor’s affected versions and update guidance. Start with the <a href="/security/">device security tracker</a> to find vendor links.</p>
+  </section>
+
+  <p><a href="/security/kev-due-dates/">See the 30-day calendar of federal deadlines and vendor guidance →</a></p>
+  <h2>Monthly additions and federal intervals</h2>
+  <p>Choose a year to compare its months. Bar lengths use that year’s busiest month as the maximum. All counts come from the same release. Known and unknown refer to ransomware campaign use.</p>
+  {years.map(year=>{
+    const months=kev.monthly.filter(m=>m.month.startsWith(year));
+    const total=months.reduce((sum,m)=>sum+m.count,0);
+    const peak=Math.max(1,...months.map(m=>m.count));
+    return <details class="year" open={year===kev.year}>
+      <summary>{year} · {total} additions {year===kev.year && '(partial)'}</summary>
+      <table>
+        <caption>{year} additions by CISA date added</caption>
+        <thead><tr><th>Month</th><th>Added</th><th>Median days</th><th>Known</th><th>Unknown</th></tr></thead>
+        <tbody>
+          {months.map(m=><tr data-month={m.month}>
+            <th scope="row">{m.month}</th>
+            <td><span class="meter" aria-hidden="true"><i style={`width:${100*m.count/peak}%`}></i></span>{m.count}</td>
+            <td>{m.medianDays ?? 'N/A'}</td><td>{m.known}</td><td>{m.unknown}</td>
+          </tr>)}
+        </tbody>
+      </table>
+    </details>
+  })}
+  <section class="context">
+    <h2>How to reproduce a month</h2>
+    <p>Download the <a href={kev.source}>official JSON catalog</a> and check its version. This page uses {kev.catalogVersion}, released {release}. Group each distinct CVE by the year and month of <code>dateAdded</code>. For each entry, subtract that date from <code>dueDate</code> in calendar days. Sort the intervals and take the middle value, averaging the middle pair for even counts. A missing median means there were no additions.</p>
+    {sample?.count===11 && sample.known===0 && sample.medianDays===21 && kev.catalogVersion==='2026.12.11' && <p><strong>November 2025</strong> had eleven additions. Two had a seven-day interval and nine had a 21-day interval. The sixth interval was 21 days. CISA marked ransomware use unknown on all eleven. Unknown means the catalog does not establish whether ransomware campaigns used the vulnerability.</p>}
+    <p>The ransomware percentage divides rows marked Known by all {kev.totalCount.toLocaleString('en-US')} entries. We use flags and deadlines as they appear in this release. Later revisions can change earlier months. The intervals measure the time between two published dates. They cannot tell us how quickly a vendor shipped a fix or an agency installed it.</p>
+  </section>
+
+  <h2>Which product labels appear most often?</h2>
+  <p>These are the five most frequent vendor and product label pairs across the entire catalog. Labels can combine product families. Counts lack an installed-device denominator and should never be used to rank vendor safety.</p>
+  <ol>{products.map(([name,count])=><li>{name} <strong>{count}</strong></li>)}</ol>
+  <h2>Selected device groups</h2>
+  <p>These groups use a narrow set of product names to help readers explore the catalog. A component shared by several devices may be filed under a different label. Each row contributes to just one group.</p>
+  <ul>{groups.map(group=><li>{group} <strong>{rows.filter(r=>deviceGroup(r)===group).length}</strong></li>)}</ul>
+  <details class="context">
+    <summary>Which names count?</summary>
+    <p>Phones and tablets include Apple labels beginning with iOS, Android OS and Android Kernel under Android, and Google Pixel. Browsers include Google labels beginning with Chrome or Chromium and Mozilla labels beginning with Firefox.</p>
+    <p>Routers include labels containing the word Router or Routers at TP-Link, D-Link, ASUS, Zyxel, DrayTek and Tenda. Network storage includes QNAP labels containing NAS, QNAP QTS and Synology DiskStation Manager (DSM). Everything else stays in Other labels, including broad entries such as Multiple Products.</p>
+  </details>
+</BaseLayout>
+
+<style>
+  .context {max-width:82ch;margin:28px 0}
+  .year {background:white;border:1px solid var(--border);border-radius:8px;margin:9px 0;overflow:hidden}
+  summary {cursor:pointer;font-weight:700;color:var(--violet);padding:14px}
+  summary:focus-visible {outline:3px solid var(--violet);outline-offset:-4px}
+  caption {text-align:left;padding:6px 12px;font-size:14px}
+  td,th {text-align:right;font-variant-numeric:tabular-nums}
+  th:first-child {text-align:left}
+  th[scope] {color:var(--ink);background:white;font-weight:500;white-space:nowrap}
+  .meter {display:inline-block;width:clamp(70px,18vw,220px);margin-right:16px;background:var(--surface-alt);height:10px}
+  i {display:block;background:var(--violet);height:100%}
+  ul,ol {padding:0;list-style-position:inside;margin-bottom:32px;max-width:680px}
+  li {border-bottom:1px solid var(--border);padding:8px 0}
+  li strong {float:right}
+  @media(max-width:720px) {
+    .meter {display:none}
+    td,th {padding:10px 3px;font-size:12px}
+    thead th {font:600 11px var(--font-sans);text-transform:none;white-space:normal;letter-spacing:0}
+  }
+</style>

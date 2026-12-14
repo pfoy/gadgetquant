@@ -10,7 +10,12 @@ export const GET: APIRoute = () => {
   const byVendor = (kevData as any).byVendor || {};
   const items = [
     { type: 'Tracker', title: 'CISA Known Exploited Vulnerabilities (KEV) Tracker', url: '/security/', excerpt: `Live federal catalog of ${kevData.totalCount.toLocaleString()} actively exploited CVEs across Apple, Microsoft, Google, Cisco, and Fortinet.` },
-    { type: 'Tracker', title: '2026 US CPSC Electronics & Battery Recall Tracker', url: '/recalls/', excerpt: 'Live consumer electronics, power bank, charger, and lithium-ion battery recalls from saferproducts.gov.' },
+    { type: 'Comparison', title: 'iPhone 14, 15 and 16 compared', url: '/iphone-comparison/', excerpt: 'Compare US connectors, storage, battery playback and support.' },
+    { type: 'Tracker', title: 'Phone software support comparison', url: '/security/phone-support/', excerpt: 'Compare iPhone 14, 15, 16, Pixel 7 and Galaxy S24 security update windows and release history.' },
+    { type: 'Tracker', title: 'CISA KEV federal due dates', url: '/security/kev-due-dates/', excerpt: 'Check the next 30 days of federal deadlines and vendor update guidance.' },
+    { type: 'Tracker', title: 'CISA KEV statistics by month', url: '/security/kev-stats/', excerpt: 'Track monthly catalog additions, median federal deadline intervals, product labels and known ransomware campaign use.' },
+    { type: 'Tracker', title: 'US CPSC Electronics & Battery Recall Tracker', url: '/recalls/', excerpt: 'Search indexed CPSC notices by product, brand or recall number and check the official source.' },
+    { type: 'Tracker', title: 'Power Bank & Battery Pack Recall Finder', url: '/recalls/power-bank-recalls/', excerpt: 'Look up an exact model, brand or CPSC notice number. Compare US recalls, expansions and reannouncements by year.' },
     { type: 'Tracker', title: 'Consumer Tech & Silicon Giants SEC 10-K Scoreboard', url: '/companies/', excerpt: 'Audited annual revenue, net income, margins, and R&D spend across 12 tech hardware and silicon leaders.' },
     { type: 'Glossary', title: 'Consumer Hardware, Silicon & Security Spec Glossary', url: '/glossary/', excerpt: `Engineering reference covering ${GLOSSARY_TERMS.length} hardware specs: OLED vs. Mini-LED, PWM, LTPO, Thunderbolt 5, USB-PD 3.1 EPR, PCIe 5.0, ATX 3.1, Wi-Fi 7 MLO, and CISA KEV.` },
     ...hwData.companies.map((c) => ({
@@ -25,7 +30,7 @@ export const GET: APIRoute = () => {
         type: 'Security Hub',
         title: `${v.displayName} Security Patch Hub & CISA KEV Tracker`,
         url: `/security/${v.slug}/`,
-        excerpt: `${s ? `${s.totalCount} CISA KEV CVEs (${s.added2026} in 2026). ` : ''}${v.shortDesc}`,
+        excerpt: `${s ? `${s.totalCount} CISA KEV CVEs (${s.addedThisYear} in ${kevData.year}). ` : ''}${v.shortDesc}`,
       };
     }),
     ...GLOSSARY_TERMS.map((t) => ({

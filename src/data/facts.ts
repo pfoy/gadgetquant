@@ -29,6 +29,22 @@ export const FACT_SOURCES: Record<string, VerifiedFactSource> = {
     sourceUrl: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a',
     verifiedDate: '2026-12-12',
   },
+  CISA_KEV: {
+    id: 'CISA_KEV',
+    title: 'Known Exploited Vulnerabilities catalog data',
+    authority: 'Cybersecurity and Infrastructure Security Agency',
+    citation: 'KEV JSON catalog',
+    sourceUrl: 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json',
+    verifiedDate: '2026-12-14',
+  },
+  CISA_BOD_26_04: {
+    id: 'CISA_BOD_26_04',
+    title: 'Prioritizing Security Updates Based on Risk',
+    authority: 'Cybersecurity and Infrastructure Security Agency',
+    citation: 'Binding Operational Directive 26-04',
+    sourceUrl: 'https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk',
+    verifiedDate: '2026-12-14',
+  },
   CISA_BOD_22_01: {
     id: 'CISA_BOD_22_01',
     title: 'Reducing the Significant Risk of Known Exploited Vulnerabilities',

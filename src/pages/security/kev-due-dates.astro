@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { FACT_SOURCES } from '../../data/facts';
+import { kev } from '../../lib/kev';
+import { guidance } from '../../data/kev_guidance';
+
+const title = 'CISA KEV federal due dates';
+const start = kev.fetchedAt.slice(0,10);
+const end = new Date(Date.parse(start) + 29*86400000).toISOString().slice(0,10);
+const deadlines = kev.catalog.vulnerabilities
+  .filter(row=>row.dueDate>=start && row.dueDate<=end)
+  .sort((a,b)=>a.dueDate.localeCompare(b.dueDate) || a.vendorProject.localeCompare(b.vendorProject));
+const days = [...new Set(deadlines.map(row=>row.dueDate))];
+const description = 'Review federal deadlines for known exploited vulnerabilities from '+start+' through '+end+' and check original vendor guidance for affected versions.';
+---
+<BaseLayout title={title} description={description}>
+  <header class="page-header">
+    <p class="eyebrow"><a href="/security/">Device security</a> / 30-day calendar</p>
+    <h1>{title}</h1>
+    <p class="lead">As of {start}, CISA lists <strong>{deadlines.length} {deadlines.length===1?'entry':'entries'}</strong> due from {start} through {end}, inclusive.</p>
+    <p>These deadlines apply to covered Federal Civilian Executive Branch systems under <a href={FACT_SOURCES.CISA_BOD_26_04.sourceUrl}>CISA’s directive</a>. Personal devices have no deadline under this directive. Check for applicable updates now, even when the federal date is weeks away.</p>
+  </header>
+  <p>Catalog {kev.catalogVersion} · Released {kev.dateReleased.slice(0,10)} · Retrieved {kev.fetchedAt} UTC</p>
+  <p>This snapshot can miss later additions and revised dates. Check the <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">current CISA catalog</a> for changes.</p>
+  {days.length ? <nav aria-label="Jump to federal due date">
+    {days.map(day=><a href={'#due-'+day}>{day} · {deadlines.filter(r=>r.dueDate===day).length} due</a>)}
+  </nav> : <p>No federal deadlines appear in this window. Older entries and new vendor updates can still affect you.</p>}
+  {days.map(day=><section>
+    <h2 id={'due-'+day}>Due <time datetime={day}>{day}</time></h2>
+    {deadlines.filter(row=>row.dueDate===day).map(row=>{
+      const item=guidance[row.cveID];
+      const review=item?.vendor===row.vendorProject && item.product===row.product && row.notes?.includes(item.url) ? item : undefined;
+      return <article data-cve={row.cveID} data-due={day}>
+        <h3>{row.product.startsWith(row.vendorProject+' ') || row.product===row.vendorProject ? row.product : row.vendorProject+' · '+row.product}</h3>
+        <p><strong>{row.cveID}</strong> · Added {row.dateAdded}</p>
+        {review?.advice ? <p>{review.advice}</p> : <p>Version coverage unverified. Look up this identifier with the vendor before deciding whether an update applies.</p>}
+        {review ? <p><a href={review.url}>{row.vendorProject} advisory</a> · {review.advice?'Reviewed':'Linked by CISA, text unavailable on'} {review.checked}</p> :
+          <p><a href={kev.source}>Find the CISA record and its references</a> · Vendor review pending</p>}
+      </article>
+    })}
+  </section>)}
+  <h2>How to check a match</h2>
+  <p>CISA has evidence of exploitation for a listed issue. Seeing a familiar product name here does not establish that your device is affected, compromised or already patched. Compare the exact product, edition and installed version against the vendor’s affected range. A phone and the apps on it can have separate update schedules.</p>
+  <p>Follow the vendor’s instructions for your version. For equipment managed by a workplace or service provider, share the CVE identifier with the administrator. The calendar cannot see your software or tell whether anyone completed an update.</p>
+  <h2>Why might a product disappear?</h2>
+  <p>The window moves with each successful data refresh. An entry with a deadline yesterday drops out even if you have yet to check your device. Save the CVE identifier to find it again in the full catalog. If the date moves, compare the catalog version above with CISA’s latest release before drawing conclusions about what changed.</p>
+  <p>A single deadline can cover multiple software branches. If the vendor lists several fixes, use the row for your branch and check any prerequisites. An unfamiliar version number is a reason to check with the vendor.</p>
+  <h2>Reproduce the calendar</h2>
+  <p>Check the version of the <a href={kev.source}>source JSON</a>. Filter the complete catalog by the federal dueDate field, starting on our UTC retrieval date and ending 29 calendar days later. Each distinct CVE counts once, including entries added before the window. Vendor review dates record when we checked each source. Later edits can change the advice.</p>
+  <p>For longer trends, see <a href="/security/kev-stats/">monthly additions and federal deadline intervals</a>.</p>
+</BaseLayout>
+<style>
+  p {max-width:76ch;overflow-wrap:anywhere}
+  nav {display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+  nav a,article {padding:12px 16px;border:1px solid var(--border);border-radius:8px;background:white}
+  article {margin-bottom:12px;overflow-wrap:anywhere}
+  article p,article h3 {margin:6px 0}
+  h2 {scroll-margin-top:100px}
+  a:focus-visible {outline:3px solid var(--violet);outline-offset:3px}
+</style>

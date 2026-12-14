@@ -1,0 +1,87 @@
+---
+import {createHash} from 'node:crypto';
+import {devices} from '../lib/devices.mjs';
+import {supportFor,sources} from '../lib/support.mjs';
+import {notices,asOf} from '../data/power_bank_notices.json';
+import client from '../lib/saved.js?raw';
+const {offline=false}=Astro.props;
+const hash=(value:unknown)=>createHash('sha256').update(JSON.stringify(value)).digest('hex').slice(0,24);
+const phones=devices.map(d=>{
+  const policy=supportFor(d.id)!;
+  const r=policy.releases[0];
+  return {id:d.id,name:d.name+' · '+(d.model??d.sku),date:policy.checked,limit:'Software evidence only. No recall or price monitoring.',
+    events:[
+      {id:'policy',date:policy.checked,title:'Support commitment',detail:[policy.promise,policy.basis,policy.cadence].filter(Boolean).join(' '),
+        url:sources[policy.policySources.find(key=>['ios','s24','pixelPolicy'].includes(key))!],
+        hash:hash([policy.promise,policy.through,policy.end,policy.basis,policy.cadence])},
+      {id:'release',date:r.date,title:r.version,detail:r.scope,url:sources[r.source],hash:hash(r)}
+    ]};
+});
+const banks=[...new Set(notices.flatMap(n=>n.models))].sort().map(code=>{
+  const rows=notices.filter(n=>n.models.includes(code));
+  // Keep the scope of exact-code matches distinct from related cases.
+  const linked=new Map();
+  for (const n of rows) {
+    for (const link of n.related) {
+      if (rows.some(row=>row.number===link.number)) continue;
+      const related=notices.find(row=>row.number===link.number);
+      if (!related) throw Error('Missing related CPSC notice '+link.number);
+      linked.set(related.number,related);
+    }
+  }
+  const events=[...rows,...linked.values()].map(n=>{
+    const context=linked.has(n.number);
+    return {
+      id:'notice-'+n.number,date:n.date,title:n.number+' · '+n.product,url:n.url,
+      context,
+      detail:context
+        ? [n.action,n.models.length?'Codes indexed for this notice include '+n.models.join(', ')+'.':'No indexed codes for this notice.', 'Check the official scope separately.'].join(' · ')
+        : [n.action,n.remedy,n.note].filter(Boolean).join(' · '),
+      hash:hash([n.product,n.date,n.action,[...n.models].sort(),n.dateCodes,n.note,n.hazard,n.remedy,n.fields.Description,n.url,...(context?['related']:[])])
+    };
+  });
+  return {id:'pb-'+code,name:[...new Set(rows.map(n=>n.brand))].join(' / ')+' · '+code,date:asOf,
+    limit:'Indexed CPSC model mentions only. Confirm the brand, date range and eligibility with the official source.',events};
+}).sort((a,b)=>a.name.localeCompare(b.name,'en'));
+const catalog=JSON.stringify([...phones,...banks]).replace(/</g,'\\u003c');
+---
+<section id="saved-root" data-offline={String(offline)}>
+  <p>GadgetQuant · US devices</p>
+  <h1>My devices</h1>
+  <p>Choose a phone to follow software evidence or a power bank to check indexed recall notices. {!offline && 'We compare the records on this page with your last review when you return.'} There is no background monitoring. Check official sources for newer information.</p>
+  {offline?<p><strong>Offline copy</strong> · This copy includes notices reviewed {asOf}. Selections disappear when you close the file. Revisit GadgetQuant for updates. Official links require a connection.</p>:
+    <p>Saving stores public model IDs and record fingerprints in this browser. Anyone using this browser profile can see the list. We do not request serial numbers, scan your hardware or send your selections to a server.</p>}
+  <div id="saved-controls" hidden>
+    <label for="device-choice">Public model or product code</label>
+    <select id="device-choice">
+      <option value="">Choose a model</option>
+      <optgroup label="US phones">{phones.map(d=><option value={d.id}>{d.name}</option>)}</optgroup>
+      <optgroup label="Power banks and battery packs">{banks.map(d=><option value={d.id}>{d.name}</option>)}</optgroup>
+    </select>
+    <button id="save-device">{offline?'Show records':'Save model'}</button>
+    <button id="forget-devices">Remove all</button>
+    <p role="status" id="save-status"></p>
+    <div id="saved-list"></div>
+  </div>
+  <noscript>Enable JavaScript to manage selections. The official <a href="https://www.cpsc.gov/Recalls">CPSC directory</a> is available online.</noscript>
+  {!offline && <p><a download="gadgetquant-devices.html" href="/my-devices/offline/">Download an offline copy</a> with the public catalog only. Your selections stay in this browser. You can also browse <a href="/security/phone-support/">phone support</a> and the <a href="/recalls/power-bank-recalls/">recall finder</a>.</p>}
+  <details>
+    <summary>What counts as a change?</summary>
+    <p>Saving sets your starting point. On a return visit we flag newly indexed notices and revisions to reviewed information such as model coverage, remedy, software commitment or release. Read the source before choosing Mark changes reviewed. A second visit with the same records will then show no unreviewed changes.</p>
+    <p>Each official notice keeps its own number. A shared product code can appear in notices from more than one brand. Related notices are shown separately when the model code belongs to a different case. Check every relevant notice even when one has already been reviewed. Changes can be missed between snapshots, and review dates can lag publication. This view does not track retailer offers or show price alerts.</p>
+  </details>
+  <p>Model coverage is incomplete. A missing match gives no assurance of safety. A release announcement cannot tell us what software is installed on your phone.</p>
+</section>
+<style is:inline>
+  #saved-root {font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:24px auto;color:#202034;padding:12px;overflow-wrap:anywhere}
+  #saved-root article {padding:18px;border:1px solid #ccc9dc;border-radius:12px;margin:16px 0}
+  #saved-root select,#saved-root button {font:inherit;padding:10px;border:1px solid #62557c;border-radius:6px;max-width:100%;margin:6px 6px 6px 0;white-space:normal}
+  #saved-root select {display:block;width:100%;background:white;color:#202034}
+  #saved-root button {background:white;color:#482587;cursor:pointer}
+  #saved-root #save-device {background:#482587;color:white}
+  #saved-root :focus-visible {outline:3px solid #6147c6;outline-offset:3px}
+  #saved-root article a,#saved-root strong {display:block;margin:10px 0}
+  #saved-root a {color:#482587;text-decoration:underline}
+</style>
+<script type="application/json" id="saved-catalog" is:inline set:html={catalog}></script>
+<script is:inline set:html={client}></script>

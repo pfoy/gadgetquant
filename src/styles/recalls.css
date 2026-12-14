@@ -1,0 +1,13 @@
+/* Only loaded on the two recall routes. Keep keyboard targets clear of the header. */
+main :is(a, button, input, select, summary, [tabindex], [id]) {
+  scroll-margin-block-start: 100px;
+}
+
+@media (max-width: 960px), (max-height: 540px) {
+  .site-header { position: static }
+  .lab-item { white-space: normal }
+  .lab-tag { flex-shrink: 0 }
+  main :is(a, button, input, select, summary, [tabindex], [id]) {
+    scroll-margin-block-start: 14px;
+  }
+}

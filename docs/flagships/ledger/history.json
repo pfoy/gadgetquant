@@ -1,0 +1,1265 @@
+{
+  "05179": {
+    "ec13ed6e852100f7ffc8e557a0609391c0e52c4a9bdec6fed4ab35df5aca5597": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "c65f0dcad83c779913fdbe59a64f2df2282eeabe6ec78690d080f27dff1eed7c"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Contact Apple at (800) 275-2273 between 8 a.m. and 8 p.m. CT Monday through Sunday or log on to Apple's web site at www.apple.com/support/batteryexchange to check your battery's serial number and apply for a replacement battery.",
+          "Description": "The recalled lithium-ion batteries are used with the following computers: 12-inch iBook G4, 12-inch PowerBook G4 and 15-inch PowerBook G4. The recalled batteries include those with model numbers A1061, A1078 and A1079 and serial numbers that begin with HQ441 through HQ507 or 3X446 through 3X510. Consumers should remove the battery from the computer to view the model and serial numbers labeled on the bottom of the unit. No other PowerBook or iBook batteries are involved in this recall. Computer model name Battery model number Battery serial number range 12-inch iBook G4 A1061 HQ441 - HQ507 12-inch PowerBook G4 A1079 3X446 - 3X510 15-inch PowerBook G4 A1078 3X446 - 3X509",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "An internal short can cause the battery cells to overheat, posing a fire hazard to consumers."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "12-inch iBook G4",
+              "URL": "https://www.cpsc.gov/~/link/752e2076200346e4a3ed1cdb07686d9e.jpg"
+            },
+            {
+              "Caption": "Recalled iBook G4 Battery",
+              "URL": "https://www.cpsc.gov/~/link/b9d8ca5ca2b44568816063f225094c0b.jpg"
+            },
+            {
+              "Caption": "12-inch PowerBook G4",
+              "URL": "https://www.cpsc.gov/~/link/6dcc16123c0d4331aec0b29cca8b9ecf.jpg"
+            },
+            {
+              "Caption": "Recalled PowerBook G4 Battery",
+              "URL": "https://www.cpsc.gov/~/link/d41074ccda7042cb83eefde4f197a063.jpg"
+            },
+            {
+              "Caption": "15-inch PowerBook G4",
+              "URL": "https://www.cpsc.gov/~/link/e43eef4a59c748319343773a77fcfd9e.jpg"
+            },
+            {
+              "Caption": "Recalled PowerBook G4 Battery",
+              "URL": "https://www.cpsc.gov/~/link/36811833870e4c3e88987b7d4db51e7c.jpg"
+            }
+          ],
+          "Importers": [],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "Apple has received six reports worldwide of batteries overheating, including two reports in the United States."
+            }
+          ],
+          "LastPublishDate": "2024-10-07T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "Taiwan"
+            },
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [
+            {
+              "CompanyID": "",
+              "Name": "Apple Computer Inc., of Cupertino, Calif."
+            },
+            {
+              "CompanyID": "",
+              "Name": "LG Chem Ltd., of South Korea"
+            }
+          ],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "1808",
+              "Description": "",
+              "Model": "",
+              "Name": "Rechargeable batteries for iBook G4 and PowerBook G4 computers",
+              "NumberOfUnits": "About 128,000 units (in the United States)",
+              "Type": "Adapter/Power Supply/Charger/Battery"
+            }
+          ],
+          "RecallDate": "2005-05-20T00:00:00",
+          "RecallID": 2934,
+          "RecallNumber": "05179",
+          "Remedies": [
+            {
+              "Name": "Consumers should stop using the recalled batteries immediately and contact Apple to arrange for a replacement battery, free of charge. After removing the recalled battery from their iBook or PowerBook, consumers should plug in the AC adapter to power the computer until a replacement battery arrives."
+            }
+          ],
+          "RemedyOptions": [],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "National and regional resellers, catalogers, and Apple's online and retail stores sold the computers with the batteries, from October 2004 through May 2005, for between $900 to $2300. The batteries also were sold separately for about $130."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "CPSC, Apple Announce Recall of iBook and PowerBook Computer Batteries",
+          "URL": "https://www.cpsc.gov/Recalls/2005/CPSC-Apple-Announce-Recall-of-iBook-and-PowerBook-Computer-Batteries"
+        },
+        "date": "2005-05-20",
+        "dateSource": "notice",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "Apple Computer Inc., of Cupertino, Calif.",
+          "Custom Label": "Computer Manufacturer:",
+          "Date": "May 19, 2005",
+          "Description": "The recalled lithium ion batteries are used with the following computers: 12-inch iBook G4, 12-inch PowerBook G4 and 15-inch PowerBook G4. The recalled batteries include those with model numbers A1061, A1078 and A1079 and serial numbers that begin with HQ441 through HQ507 or 3X446 through 3X510. Consumers should remove the battery from the computer to view the model and serial numbers labeled on the bottom of the unit. No other PowerBook or iBook batteries are involved in this recall.Computer model nameBattery model numberBattery serial number range12-inch iBook G4A1061HQ441 - HQ50712-inch PowerBook G4A10793X446 - 3X51015-inch PowerBook G4A10783X446 - 3X509",
+          "Distributors": "",
+          "Hazard Description": "An internal short can cause the battery cells to overheat, posing a fire hazard to consumers.",
+          "Importers": "",
+          "Incidents": "Apple has received six reports worldwide of batteries overheating, including two reports in the United States.",
+          "Manufactured In": "Taiwan and China",
+          "Manufacturers": "",
+          "Name of product": "Rechargeable batteries for iBook G4 and PowerBook G4 computers",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "CPSC, Apple Announce Recall of iBook and PowerBook Computer Batteries",
+          "Recall Number": "05-179",
+          "Remedy": "Consumers should stop using the recalled batteries immediately and contact Apple to arrange for a replacement battery, free of charge. After removing the recalled battery from their iBook or PowerBook, consumers should plug in the AC adapter to power the computer until a replacement battery arrives.",
+          "Remedy Type": "Replace",
+          "Sold At": "National and regional resellers, catalogers, and Apple's online and retail stores sold the computers with the batteries from October 2004 through May 2005 for between $900 to $2300. The batteries also were sold separately for about $130.",
+          "Sold At Label": "Sold At",
+          "Units": "About 128,000 units (in the United States)"
+        },
+        "directoryDate": "2005-05-19",
+        "imageRights": "unreviewed",
+        "number": "05-179",
+        "recallID": 2934,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2024-10-07T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Apple-Announce-Recall-of-iBook-and-PowerBook-Computer-Batteries"
+      }
+    }
+  },
+  "06023": {
+    "26e91dc9c43256d7cdc9c97cecbd938b919b74ff66eaa14c71ad1bcf395af02d": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "58f39e3c2a57d159f1dfff9f14eb8cba9d5657e013272e26f322713459a870a8"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "For additional information, contact Nikon Inc. Customer Service at (800) 645-6678 anytime, or access Nikon's Web site at www.nikonusa.com",
+          "Description": "The recall involves the Nikon rechargeable lithium-ion battery pack with model number EN-EL3, which is written on the side of the battery. The batteries are rated at 7.4V/1400mAh, which also is written on the battery. The battery is included as a power source for Nikon's digital SLR D100, D70, and D50 model cameras. The battery pack was also sold separately.",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "These battery packs can short circuit, causing them to overheat and possibly melt, posing a burn hazard to consumers."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Recalled Battery Pack",
+              "URL": "https://www.cpsc.gov/~/link/026eaf9cdf1b46a7b9e2910f2629ec10.jpg"
+            },
+            {
+              "Caption": "Camera using Recalled Battery Pack",
+              "URL": "https://www.cpsc.gov/~/link/a5621d84f58948ba8d4a0fdb07e9b9cf.jpg"
+            },
+            {
+              "Caption": "Camera using Recalled Battery Pack",
+              "URL": "https://www.cpsc.gov/~/link/5d0331eda0aa45f39d841e65af42df8c.jpg"
+            },
+            {
+              "Caption": "Camera using Recalled Battery Pack",
+              "URL": "https://www.cpsc.gov/~/link/aa44cc19a5814751859fbfc0a5140a9b.jpg"
+            }
+          ],
+          "Importers": [],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "Nikon has confirmed four reports of incidents of the problem worldwide, with no reports of injuries."
+            }
+          ],
+          "LastPublishDate": "2024-04-08T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [
+            {
+              "CompanyID": "",
+              "Name": "Nikon Inc., of Melville, N.Y."
+            }
+          ],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "1808",
+              "Description": "",
+              "Model": "",
+              "Name": "Nikon Rechargeable Battery Packs with Model Number EN-EL3",
+              "NumberOfUnits": "About 200,000 (About 710,000 worldwide)",
+              "Type": "Adapter/Power Supply/Charger/Battery"
+            }
+          ],
+          "RecallDate": "2005-11-08T00:00:00",
+          "RecallID": 3151,
+          "RecallNumber": "06023",
+          "Remedies": [
+            {
+              "Name": "Consumers with battery backs with model number EN-EL3 should contact Nikon's Web site to determine if it is included in the recall. If so, they should stop using it immediately. Nikon will provide a free replacement battery pack."
+            }
+          ],
+          "RemedyOptions": [],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Camera, mass merchandise, catalog, Internet, and office supply stores nationwide from May 2004 through November 2005, for about $50 for the battery only and about $800 to $1500, when sold with the digital SLR camera."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "CPSC, Nikon Inc. Announce Recall to Replace Rechargeable Battery Packs Sold with Digital SLR Cameras",
+          "URL": "https://www.cpsc.gov/Recalls/2006/CPSC-Nikon-Inc-Announce-Recall-to-Replace-Rechargeable-Battery-Packs-Sold-with-Digital-SLR-Cameras"
+        },
+        "date": "2005-11-08",
+        "dateSource": "notice",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "November 07, 2005",
+          "Description": "The recall involves the Nikon rechargeable lithium-ion battery pack with model number EN-EL3, which is written on the side of the battery. The batteries are rated at 7.4V/1400mAh, which also is written on the battery. The battery is included as a power source for Nikon's digital SLR D100, D70, and D50 model cameras. The battery pack was also sold separately.",
+          "Distributors": "",
+          "Hazard Description": "These battery packs can short circuit, causing them to overheat and possibly melt, posing a burn hazard to consumers.",
+          "Importers": "",
+          "Incidents": "Nikon has confirmed four reports of incidents of the problem worldwide with no reports of injuries.",
+          "Manufactured In": "China",
+          "Manufacturers": "Nikon Inc., of Melville, N.Y.",
+          "Name of product": "Nikon Rechargeable Battery Packs with Model Number EN-EL3",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "CPSC, Nikon Inc. Announce Recall to Replace Rechargeable Battery Packs Sold with Digital SLR Cameras",
+          "Recall Number": "06-023",
+          "Remedy": "Consumers with battery backs with model number EN-EL3 should contact Nikon's Web site to determine if it is included in the recall. If so, they should stop using it immediately. Nikon will provide a free replacement battery pack.",
+          "Remedy Type": "Replace",
+          "Sold At": "Camera, mass merchandise, catalog, Internet, and office supply stores nationwide from May 2004 through November 2005 for about $50 for the battery only and about $800 to $1500 when sold with the digital SLR camera.",
+          "Sold At Label": "Sold At",
+          "Units": "About 200,000 (About 710,000 Worldwide)"
+        },
+        "directoryDate": "2005-11-07",
+        "imageRights": "unreviewed",
+        "number": "06-023",
+        "recallID": 3151,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2024-04-08T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Nikon-Inc-Announce-Recall-to-Replace-Rechargeable-Battery-Packs-Sold-with-Digital-SLR-Cameras"
+      }
+    }
+  },
+  "06245": {
+    "6f8d2c9d270dc4ef93668df5a556b43c760b1ef46a67f6b253642195354a94f5": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "9badb3273e8ad4c69eed55aa025082c517761ec113485fbadb42c39af727dfbc"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Contact Apple at (800) 275-2273 between 8 a.m. and 8 p.m. CT Monday through Sunday or log on to Apple's Web site at www.apple.com to check the battery's serial number and request a replacement battery.",
+          "Description": "The recalled lithium-ion batteries were used with the following computers: 12-inch iBook G4, 12-inch PowerBook G4 and 15-inch PowerBook G4. Consumers should remove the battery from the computer to view the model and serial numbers labeled on the bottom of the unit. Computer model name Battery model number Battery serial numbers 12-inch iBook G4 A1061 ZZ338 through ZZ4273K429 through 3K6116C519 through 6C552 12-inch PowerBook G4 A1079 ZZ411 through ZZ4273K428 through 3K611 15-inch PowerBook G4 A1078 and A1148 3K425 through 3K6016N530 through 6N5516N601 No other Apple notebook computers are involved in this recall.",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "These lithium-ion batteries can overheat, posing a fire hazard to consumers."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "PowerBook G4 Computer",
+              "URL": "https://www.cpsc.gov/~/link/d1507b730d0a4a48a3b1d976e203c3b3.jpg"
+            },
+            {
+              "Caption": "iBook G4 Computer",
+              "URL": "https://www.cpsc.gov/~/link/2c133fe31b914071bbf80ec7b5b4e2ab.jpg"
+            },
+            {
+              "Caption": "Recalled Battery",
+              "URL": "https://www.cpsc.gov/~/link/f54293b6f6014bb697b25afee7735ac8.jpg"
+            },
+            {
+              "Caption": "Recalled Battery",
+              "URL": "https://www.cpsc.gov/~/link/b19b7bce540b426bad43c749e8be5e5e.jpg"
+            }
+          ],
+          "Importers": [],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "Apple has received nine reports of batteries overheating, including two reports of minor burns from handling overheated computers and other reports of minor property damage. No serious injuries were reported."
+            }
+          ],
+          "LastPublishDate": "2024-07-15T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "Japan"
+            },
+            {
+              "Country": "Taiwan"
+            },
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [
+            {
+              "CompanyID": "",
+              "Name": "Sony Energy Devices Corp., of Japan"
+            },
+            {
+              "CompanyID": "",
+              "Name": "Apple Computer Inc., of Cupertino, Calif."
+            }
+          ],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "1808",
+              "Description": "",
+              "Model": "",
+              "Name": "Rechargeable lithium-ion batteries with cells manufactured by Sony for certain previous iBook G4 and PowerBook G4 notebook computers only",
+              "NumberOfUnits": "About 1.1 million battery packs (an additional 700,000 battery packs were sold outside the U.S.)",
+              "Type": "Adapter/Power Supply/Charger/Battery"
+            }
+          ],
+          "RecallDate": "2006-08-24T00:00:00",
+          "RecallID": 3345,
+          "RecallNumber": "06245",
+          "Remedies": [
+            {
+              "Name": "Consumers should stop using the recalled batteries immediately and contact Apple to arrange for a replacement battery, free of charge. After removing the recalled battery from their iBook or PowerBook, consumers should plug in the AC adapter to power the computer until a replacement battery arrives."
+            }
+          ],
+          "RemedyOptions": [],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Apple's online store, Apple retail stores nationwide, and Apple Authorized Resellers from October 2003 through August 2006 for between $900 and $2300. The batteries also were sold separately for about $130."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Apple Announces Recall of Batteries Used in Previous iBook and PowerBook Computers Due to Fire Hazard",
+          "URL": "https://www.cpsc.gov/Recalls/2006/Apple-Announces-Recall-of-Batteries-Used-in-Previous-iBook-and-PowerBook-Computers-Due-To-Fire-Hazard"
+        },
+        "date": "2006-08-24",
+        "dateSource": "notice",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "August 23, 2006",
+          "Description": "WASHINGTON, D.C. - In cooperation with the U.S. Consumer Product Safety Commission (CPSC), Apple Computer Inc., of Cupertino, Calif., is voluntarily recalling about 1.1 million battery packs. These lithium-ion batteries can overheat, posing a fire hazard to consumers.Name of Product:&nbsp;Rechargeable, lithium-ion batteries with cells manufactured by Sony for certain previous iBook G4 and PowerBook G4 notebook computers onlyUnits:&nbsp;About 1.1 million battery packs (an additional 700,000 battery packs were sold outside the U.S.)Battery Cell Manufacturer:&nbsp;Sony Energy Devices Corp., of JapanComputer Manufacturer:&nbsp;Apple Computer Inc., of Cupertino, Calif.Hazard:&nbsp;These lithium-ion batteries can overheat, posing a fire hazard to consumers.Incidents/Injuries:&nbsp;Apple has received nine reports of batteries overheating, including two reports of minor burns from handling overheated computers and other reports of minor property damage. No serious injuries were reported.Description:&nbsp;The recalled lithium-ion batteries were used with the following computers: 12-inch iBook G4, 12-inch PowerBook G4 and 15-inch PowerBook G4. Consumers should remove the battery from the computer to view the model and serial numbers labeled on the bottom of the unit.Computer model nameBattery model numberBattery serial numbers12-inch iBook G4A1061ZZ338 through ZZ4273K429 through 3K6116C519 through 6C55212-inch PowerBook G4A1079ZZ411 through ZZ4273K428 through 3K61115-inch PowerBook G4A1078 and A11483K425 through 3K6016N530 through 6N5516N601No other Apple notebook computers are involved in this recall.Sold Through:&nbsp;Apple's online store, Apple retail stores nationwide, and Apple Authorized Resellers from October 2003 through August 2006 for between $900 and $2300. The batteries also were sold separately for about $130.Assembled in:&nbsp;Japan, Taiwan and ChinaRemedy:&nbsp;Consumers should stop using the recalled batteries immediately and contact Apple to arrange for a replacement battery, free of charge. After removing the recalled battery from their iBook or PowerBook, consumers should plug in the AC adapter to power the computer until a replacement battery arrives.Consumer Contact:&nbsp;Contact Apple at (800) 275-2273 between 8 a.m. and 8 p.m. CT Monday through Sunday or log on to Apple's Web site at&nbsp;www.apple.com&nbsp;to check the battery's serial number and request a replacement battery.",
+          "Distributors": "",
+          "Hazard Description": "These lithium-ion batteries can overheat, posing a fire hazard to consumers.",
+          "Importers": "",
+          "Incidents": "Apple has received nine reports of batteries overheating, including two reports of minor burns from handling overheated computers and other reports of minor property damage. No serious injuries were reported.",
+          "Manufactured In": "Assembled in: Japan, Taiwan and China",
+          "Manufacturers": "Battery Cell Manufacturer:&nbsp;Sony Energy Devices Corp., of JapanComputer Manufacturer:&nbsp;Apple Computer Inc., of Cupertino, Calif.",
+          "Name of product": "Rechargeable, lithium-ion batteries with cells manufactured by Sony for certain previous iBook G4 and PowerBook G4 notebook computers only",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Apple Announces Recall of Batteries Used in Previous iBook and PowerBook Computers Due To Fire Hazard",
+          "Recall Number": "06-245",
+          "Remedy": "Consumers should stop using the recalled batteries immediately and contact Apple to arrange for a replacement battery, free of charge. After removing the recalled battery from their iBook or PowerBook, consumers should plug in the AC adapter to power the computer until a replacement battery arrives.",
+          "Remedy Type": "Replace",
+          "Sold At": "Apple's online store, Apple retail stores nationwide, and Apple Authorized Resellers from October 2003 through August 2006 for between $900 and $2300. The batteries also were sold separately for about $130.",
+          "Sold At Label": "Sold Through",
+          "Units": "About 1.1 million battery packs (an additional 700,000 battery packs were sold outside the U.S.)"
+        },
+        "directoryDate": "2006-08-23",
+        "imageRights": "unreviewed",
+        "number": "06-245",
+        "recallID": 3345,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2024-07-15T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2006/Apple-Announces-Recall-of-Batteries-Used-in-Previous-iBook-and-PowerBook-Computers-Due-To-Fire-Hazard"
+      }
+    }
+  },
+  "10744": {
+    "ce2ecc278d6792ccb88e3f945abb640e18e9a4e68f24caba40725b45e9d0f91c": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "power bank",
+        "version": "a5f0b7748404fbe128349fcb008d7cf1c1b8722dff3b745adf2e822f0aad2956"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "For more information, contact Tekkeon toll-free at (888) 787-5888, or visit the firm's website at http://www.tekkeon.com/recall",
+          "Description": "The myPower ALL Plus External Laptop Battery is a universal rechargeable battery used to power laptop computers, MP3 players, mobile phones, DVD players and other portable devices. It is black with \"Tekkeon\" printed on the front. The model number, MP3750, is printed on a label on the back.",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "The battery cell can short-circuit and overheat, posing a fire hazard to consumers."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Recalled external laptop battery",
+              "URL": "https://www.cpsc.gov/~/link/d1b2a93dc193471c9ab7dda9473607b7.jpg"
+            },
+            {
+              "Caption": "Recalled external laptop battery showing location of model number",
+              "URL": "https://www.cpsc.gov/~/link/9af95df42ecd4139b347c6f0cd109272.jpg"
+            }
+          ],
+          "Importers": [],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "Tekkeon has received one report of an overheating battery that resulted in minor damage to nearby furnishings. No injuries have been reported."
+            }
+          ],
+          "LastPublishDate": "2014-05-23T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [
+            {
+              "CompanyID": "",
+              "Name": "Tekkeon Inc. of Tustin, Calif."
+            }
+          ],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "1808",
+              "Description": "",
+              "Model": "",
+              "Name": "External laptop battery",
+              "NumberOfUnits": "About 500",
+              "Type": "Adapter/Power Supply/Charger/Battery"
+            }
+          ],
+          "RecallDate": "2010-07-01T00:00:00",
+          "RecallID": 432,
+          "RecallNumber": "10744",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately stop using the recalled batteries and contact Tekkeon for a free replacement battery. The company is contacting all known purchasers."
+            }
+          ],
+          "RemedyOptions": [],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Amazon.com and other online retailers from September 2009 through December 2009 for about $180."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Tekkeon Inc. Recalls MyPower ALL Plus External Laptop Batteries Due to Fire Hazard",
+          "URL": "https://www.cpsc.gov/Recalls/2010/Tekkeon-Inc-Recalls-MyPower-ALL-Plus-External-Laptop-Batteries-Due-to-Fire-Hazard"
+        },
+        "date": "2010-07-01",
+        "dateSource": "notice",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "June 30, 2010",
+          "Description": "The myPower ALL Plus External Laptop Battery is a universal rechargeable battery used to power laptop computers, MP3 players, mobile phones, DVD players and other portable devices. It is black with \"Tekkeon\" printed on the front. The model number, MP3750, is printed on a label on the back.",
+          "Distributors": "",
+          "Hazard Description": "The battery cell can short-circuit and overheat, posing a fire hazard to consumers.",
+          "Importers": "",
+          "Incidents": "Tekkeon has received one report of an overheating battery that resulted in minor damage to nearby furnishings. No injuries have been reported.",
+          "Manufactured In": "China",
+          "Manufacturers": "Tekkeon Inc. of Tustin, Calif.",
+          "Name of product": "External laptop battery",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Tekkeon Inc. Recalls MyPower ALL Plus External Laptop Batteries Due to Fire Hazard",
+          "Recall Number": "10-744",
+          "Remedy": "Consumers should immediately stop using the recalled batteries and contact Tekkeon for a free replacement battery. The company is contacting all known purchasers.",
+          "Remedy Type": "Replace",
+          "Sold At": "Amazon.com and other online retailers from September 2009 through December 2009 for about $180.",
+          "Sold At Label": "Sold At",
+          "Units": "About 500"
+        },
+        "directoryDate": "2010-06-30",
+        "imageRights": "unreviewed",
+        "number": "10-744",
+        "recallID": 432,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2014-05-23T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2010/Tekkeon-Inc-Recalls-MyPower-ALL-Plus-External-Laptop-Batteries-Due-to-Fire-Hazard"
+      }
+    }
+  },
+  "13739": {
+    "fdfccee5c58cbb7ef30b4afcb0dc1d2941de7f390b19efb2e87f45006c6219c9": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "4675a568f36f54801ffc751aa63b240086fe0f2c1aa49a5fbaa547b184a88492"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Best Buy at (800) 566-7498 from 8 a.m. to 9 p.m. CT Monday through Friday and 10 a.m. to 6:30 p.m. CT Saturdays and Sundays, or online at www.bestbuy.com, and click on \"Product Recalls\" at the bottom of the page for more information.",
+          "Description": "This recall involves both black and white ATG lithium-ion replacement batteries for MacBook Pro notebook computers. Model number \"MC-MBOOK13B\" is on the label of the black battery and model number \"MC-BOOK13W\" is on the label of the white battery. The ATG logo is on both batteries.",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "The battery can catch fire while charging."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "ATG replacement battery MC-MBOOK13B for black MacBook Pro",
+              "URL": "https://www.cpsc.gov/s3fs-public/ATG Battery Black_Large.jpg"
+            },
+            {
+              "Caption": "ATG replacement battery MC-BOOK13W for white MacBook Pro computers.",
+              "URL": "https://www.cpsc.gov/s3fs-public/ATG Battery White_Large.jpg"
+            }
+          ],
+          "Importers": [
+            {
+              "CompanyID": "",
+              "Name": "BTI Corp., of Las Vegas"
+            }
+          ],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "The firm has received 13 reports that the battery caught fire, including one report of a serious burn to a consumer's leg."
+            }
+          ],
+          "LastPublishDate": "2014-09-22T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "67666",
+              "Description": "",
+              "Model": "",
+              "Name": "ATG lithium-ion batteries",
+              "NumberOfUnits": "About 5,100",
+              "Type": "Batteries and Chargers"
+            }
+          ],
+          "RecallDate": "2013-06-19T00:00:00",
+          "RecallID": 1511,
+          "RecallNumber": "13739",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately stop using the recalled battery, remove it from the computer and contact Best Buy for a replacement Apple brand battery or a $50 Best Buy gift card as a full refund. Best Buy is contacting its customers directly."
+            }
+          ],
+          "RemedyOptions": [
+            {
+              "Option": "Replace"
+            },
+            {
+              "Option": "Refund"
+            }
+          ],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Bestbuy.com and Partstore.com, or shipped to customers through the Geek Squad Protection fulfillment at Best Buy from September 2008 through June 2012 for about $50."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Best Buy Recalls ATG Replacement Batteries for the MacBook Pro Due to Fire, Burn Hazards (Recall Alert)",
+          "URL": "https://www.cpsc.gov/Recalls/2013/Best-Buy-Recalls-ATG-Replacement-Batteries-for-the-MacBook-Pro"
+        },
+        "date": "2013-06-19",
+        "dateSource": "agreement",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "June 19, 2013",
+          "Description": "This recall involves both black and white ATG lithium-ion replacement batteries for MacBook Pro notebook computers. Model number \"MC-MBOOK13B\" is on the label of the black battery and model number \"MC-BOOK13W\" is on the label of the white battery. The ATG logo is on both batteries.",
+          "Distributors": "",
+          "Hazard Description": "The battery can catch fire while charging.",
+          "Importers": "",
+          "Incidents": "The firm has received 13 reports that the battery caught fire, including one report of a serious burn to a consumer's leg.",
+          "Manufactured In": "China",
+          "Manufacturers": "",
+          "Name of product": "ATG lithium-ion batteries",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Best Buy Recalls ATG Replacement Batteries for the MacBook Pro Due to Fire, Burn Hazards (Recall Alert)",
+          "Recall Number": "13-739",
+          "Remedy": "Consumers should immediately stop using the recalled battery, remove it from the computer and contact Best Buy for a replacement Apple brand battery or a $50 Best Buy gift card as a full refund. Best Buy is contacting its customers directly.",
+          "Remedy Type": "Refund, Replace",
+          "Sold At": "Bestbuy.com and Partstore.com, or shipped to customers through the Geek Squad Protection fulfillment at Best Buy from September 2008 through June 2012 for about $50.&nbsp;",
+          "Sold At Label": "Sold At",
+          "Units": "About 5,100"
+        },
+        "directoryDate": "2013-06-19",
+        "imageRights": "unreviewed",
+        "number": "13-739",
+        "recallID": 1511,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2014-09-22T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2013/Best-Buy-Recalls-ATG-Replacement-Batteries-for-the-MacBook-Pro"
+      }
+    }
+  },
+  "14162": {
+    "e42e5b2da1e986da59d74f55a9e12fcd64548e74c11869212a1d64784398538e": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "power bank",
+        "version": "3cd0d6c235f2e6912f9d753f3fee7b25ab08f02fb125daf935a7ff521c9ec356"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "DGL Group toll-free at (888) 456-4251 from 8 a.m. to 5:30 p.m. CT Monday through Friday or online at www.dglusa.com and click on \"Safety Recall\" for more information.",
+          "Description": "This recall involves Vibe USB mobile power bars also known as portable USB power supply or portable chargers. The power bars were sold in black, white, blue, green, pink and purple. The rectangular-shaped power bars measure one square inch by three inches long and have a cord with key ring attached at the end. \"Power Bank\" is embossed on the face of the device. \"Vibe\" and \"Power Bar\" are printed on the front of the black packaging along with an image of the device in one of the six colors. Model number FB-Bar is printed below the UPC code on the bottom of the packaging",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "The power bar can overheat, posing a fire hazard."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Vibe USB Mobile Power Bar",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2014.14162.FB%2520Bar%2520-%2520unit%2520picture%2520800.jpg"
+            },
+            {
+              "Caption": "Vibe USB Mobile Power Bars in packaging",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2014.14162.FB%2520Bar%2520-%2520all%2520pkg%2520800.jpg"
+            }
+          ],
+          "Importers": [
+            {
+              "CompanyID": "",
+              "Name": "DGL Group Ltd., of Edison, N.J."
+            }
+          ],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "DGL Group has received six reports of incidents involving melted parts, smoking, leaking batteries and fire resulting in reports of bursting power bars and minor property damage. No injuries have been reported."
+            }
+          ],
+          "LastPublishDate": "2014-05-23T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "67666",
+              "Description": "",
+              "Model": "",
+              "Name": "Vibe USB Mobile Power Bar",
+              "NumberOfUnits": "About 99,000",
+              "Type": "Batteries and Chargers"
+            }
+          ],
+          "RecallDate": "2014-04-29T00:00:00",
+          "RecallID": 1667,
+          "RecallNumber": "14162",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately stop using the recalled power bar, unplug it from the electrical outlet and return it to the DGL Group for a full refund and a $5 coupon towards another purchase at Five Below."
+            }
+          ],
+          "RemedyOptions": [
+            {
+              "Option": "Refund"
+            }
+          ],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Five Below stores nationwide from January 2014 to March 2014 for about $5."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "DGL Group Recalls Vibe USB Mobile Power Bars Due to Fire Hazard; Sold Exclusively at Five Below",
+          "URL": "https://www.cpsc.gov/Recalls/2014/DGL-Group-Recalls-Vibe-USB-Mobile-Power-Bars"
+        },
+        "date": "2014-04-29",
+        "dateSource": "agreement",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "April 29, 2014",
+          "Description": "The Vibe power bar, also known as a portable power supply or portable charger, can overheat. Incident reports include smoking, fire and bursting power bars.",
+          "Distributors": "",
+          "Hazard Description": "The power bar can overheat, posing a fire hazard.",
+          "Importers": "",
+          "Incidents": "DGL Group has received six reports of incidents involving melted parts, smoking, leaking batteries and fire resulting in reports of bursting power bars and minor property damage. No injuries have been reported.",
+          "Manufactured In": "China",
+          "Manufacturers": "",
+          "Name of product": "Vibe USB Mobile Power Bar",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "DGL Group Recalls Vibe USB Mobile Power Bars Due to Fire Hazard; Sold Exclusively at Five Below",
+          "Recall Number": "14-162",
+          "Remedy": "Consumers should immediately stop using the recalled power bar, unplug it from the electrical outlet and return it to the DGL Group for a full refund and a $5 coupon towards another purchase at Five Below.",
+          "Remedy Type": "Refund",
+          "Sold At": "Five Below stores nationwide from January 2014 to March 2014 for about $5.",
+          "Sold At Label": "Sold Exclusively At",
+          "Units": "About 99,000"
+        },
+        "directoryDate": "2014-04-29",
+        "imageRights": "unreviewed",
+        "number": "14-162",
+        "recallID": 1667,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2014-05-23T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2014/DGL-Group-Recalls-Vibe-USB-Mobile-Power-Bars"
+      }
+    }
+  },
+  "15249": {
+    "4fe84b4ad0b752daf530a9ca215c6954d4912513e808f6558e6bd4725b841d5e": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "94ee12abf40b7d71d3a71bfb52d948502b9584d47fe3ed172f99b9108326f3a3"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Fujitsu at 800-838-5487 from 7 a.m. to 7 p.m. CT Monday through Friday or online at www.fujitsu.com/us and click on \"Important Announcement: Voluntary Battery Recall and Replacement\" for more information.",
+          "Description": "This recall involves Fujitsu lithium ion battery packs sold or provided as replacement battery packs for the following Fujitsu notebook computers: Celsius H720 and LIFEBOOK E752, P701, P702, P770, P771, P772, S752, S762 and T580. The battery packs were also sold separately. The black battery packs measure about 8 inches long, 2 inches wide and about 0.8 inches high. Model number CP556150-1 including all serial numbers, and model number CP556150-2 with serial number range Z120102 through Z120512 are included in this recall. The model and serial numbers are printed on the white battery label. The notebook computer's model number is printed on a label on the bottom of the notebook.",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "The battery packs can overheat, posing a fire hazard."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Recalled notebook computer battery pack",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2015.15249.CIMG8517.jpg"
+            },
+            {
+              "Caption": "The model number is located on the white battery label",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2015.15249.Photo2.jpg"
+            },
+            {
+              "Caption": "The serial number is located on the white battery label",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2015.15249.Photo3.jpg"
+            },
+            {
+              "Caption": "LIFEBOOK S752 notebook computer",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2015.15249.Laptop1highres.jpg"
+            }
+          ],
+          "Importers": [
+            {
+              "CompanyID": "",
+              "Name": "Fujitsu America Inc., of Sunnyvale, Calif."
+            }
+          ],
+          "Inconjunctions": [
+            {
+              "URL": "http://healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2015/54964r-eng.php"
+            }
+          ],
+          "Injuries": [
+            {
+              "Name": "Fujitsu has received three reports of the battery packs catching fire, including two in Japan and one in China and causing fire damage to rugs, bedding, a desk and other furniture. No injuries have been reported."
+            }
+          ],
+          "LastPublishDate": "2015-09-24T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "Japan"
+            }
+          ],
+          "Manufacturers": [],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "67666",
+              "Description": "",
+              "Model": "",
+              "Name": "Fujitsu notebook computer battery packs",
+              "NumberOfUnits": "About 300 (in addition, about 5 were sold in Canada)",
+              "Type": "Batteries and Chargers"
+            }
+          ],
+          "RecallDate": "2015-09-24T00:00:00",
+          "RecallID": 6521,
+          "RecallNumber": "15249",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately turn off their Fujitsu notebook computer, remove the battery pack and contact Fujitsu for a free replacement battery pack. Consumers can continue to use their Fujitsu notebook computer without the battery pack by plugging in the AC adapter and power cord."
+            }
+          ],
+          "RemedyOptions": [
+            {
+              "Option": "Replace"
+            }
+          ],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Online at www.shopfujitsu.com and other Web retailers from August 2012 through July 2015 for about $150."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Fujitsu America Recalls Battery Packs for Fujitsu Notebook Computers Due to Fire Hazard",
+          "URL": "https://www.cpsc.gov/Recalls/2015/Fujitsu-America-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers"
+        },
+        "date": "2015-09-24",
+        "dateSource": "agreement",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "September 24, 2015",
+          "Description": "The battery packs can overheat, posing a fire hazard.",
+          "Distributors": "",
+          "Hazard Description": "The battery packs can overheat, posing a fire hazard.",
+          "Importers": "Fujitsu America Inc., of Sunnyvale, Calif.",
+          "Incidents": "Fujitsu has received three reports of the battery packs catching fire, including two in Japan and one in China and causing fire damage to rugs, bedding, a desk and other furniture. No injuries have been reported.",
+          "Manufactured In": "Japan",
+          "Manufacturers": "",
+          "Name of product": "Fujitsu notebook computer battery packs",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Fujitsu America Recalls Battery Packs for Fujitsu Notebook Computers Due to Fire Hazard",
+          "Recall Number": "15-249",
+          "Remedy": "Consumers should immediately turn off their Fujitsu notebook computer, remove the battery pack and contact Fujitsu for a free replacement battery pack. Consumers can continue to use their Fujitsu notebook computer without the battery pack by plugging in the AC adapter and power cord.",
+          "Remedy Type": "Replace",
+          "Sold At": "Online at www.shopfujitsu.com and other Web retailers from August 2012 through July 2015 for about $150.&nbsp;",
+          "Sold At Label": "Sold At",
+          "Units": "About 300 (in addition, about 5 were sold in Canada)"
+        },
+        "directoryDate": "2015-09-24",
+        "imageRights": "unreviewed",
+        "number": "15-249",
+        "recallID": 6521,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2015-09-24T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2015/Fujitsu-America-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers"
+      }
+    }
+  },
+  "16053": {
+    "99c94cd039d16d5e8f9fbf526a8f8893cf7149a2def05d097b06a1e3409b0132": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "75ae58afe002a69edb0f491194952e74a88e5e76297dae8b7db4b6cb7027adf7"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Limoss toll-free at 1-866-643-0394 from 7 a.m. to 4 p.m. CT Monday through Thursday and 7 a.m. to 11 a.m. CT on Friday or online at www.limoss-us.com and click on \"Support\" and then \"Notice and Recalls\" for more information.",
+          "Description": "This recall involves Limoss AKKU-PACK rechargeable lithium ion battery power packs sold as accessories for Palliser, Flexsteel and Best Home Furnishing power recliners and lift chairs. They are used to power the chair when an electrical outlet is not available. \"Limoss Li-ion Battery Pack,\" model number ZB-B1800, code MC 160 and dates codes of 11-0102011 through 6-14-2012 are printed on a white sticker on the side of the unit. Recalled battery power packs are black and measure 6 inches long by 3 inches wide.",
+          "Distributors": [
+            {
+              "CompanyID": "",
+              "Name": "Limoss US LLC, of Baldwyn, Miss."
+            }
+          ],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "The battery power packs can overheat, posing a fire hazard."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Recalled Limoss AKKU-PACK battery power pack",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2016.16053.Limoss%2520AKKU-PACK%2520battery%2520power%2520pack.jpg"
+            },
+            {
+              "Caption": "Label on recalled Limoss AKKU-PACK battery power pack",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2016.16053.Lable%2520on%2520Limoss%2520AKKU-PACK%2520battery%2520power%2520pack.jpg"
+            }
+          ],
+          "Importers": [
+            {
+              "CompanyID": "",
+              "Name": "Limoss US LLC, of Baldwyn, Miss."
+            }
+          ],
+          "Inconjunctions": [],
+          "Injuries": [
+            {
+              "Name": "Limoss has received two reports of the battery pack overheating, including one incident that resulted in undetermined fire damage. No injuries were reported."
+            }
+          ],
+          "LastPublishDate": "2015-12-08T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "67666",
+              "Description": "",
+              "Model": "",
+              "Name": "Limoss lithium ion battery power packs",
+              "NumberOfUnits": "About 2,500",
+              "Type": "Batteries and Chargers"
+            }
+          ],
+          "RecallDate": "2015-12-08T00:00:00",
+          "RecallID": 6592,
+          "RecallNumber": "16053",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately stop using the recalled battery power packs and contact Limoss for a free replacement."
+            }
+          ],
+          "RemedyOptions": [
+            {
+              "Option": "Replace"
+            }
+          ],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Best Home Furnishing, Flexsteel and Palliser dealers nationwide and online at amazon.com and other websites from November 2011 through August 2012 for about $100."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Limoss Recalls Battery Power Packs for Power Recliners and Lift Chairs Due to Fire Hazard",
+          "URL": "https://www.cpsc.gov/Recalls/2016/Limoss-Recalls-Battery-Power-Packs-for-Power-Recliners-and-Lift-Chairs"
+        },
+        "date": "2015-12-08",
+        "dateSource": "agreement",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "December 08, 2015",
+          "Description": "The battery power packs can overheat, posing a fire hazard.",
+          "Distributors": "Limoss US LLC, of Baldwyn, Miss.",
+          "Hazard Description": "The battery power packs can overheat, posing a fire hazard.",
+          "Importers": "Limoss US LLC, of Baldwyn, Miss.",
+          "Incidents": "Limoss has received two reports of the battery pack overheating, including one incident that resulted in undetermined fire damage. No injuries were reported.",
+          "Manufactured In": "China",
+          "Manufacturers": "",
+          "Name of product": "Limoss lithium ion battery power packs",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Limoss Recalls Battery Power Packs for Power Recliners and Lift Chairs Due to Fire Hazard",
+          "Recall Number": "16-053",
+          "Remedy": "Consumers should immediately stop using the recalled battery power packs and contact Limoss for a free replacement.&nbsp;",
+          "Remedy Type": "Replace",
+          "Sold At": "Best Home Furnishing, Flexsteel and Palliser dealers nationwide and online at amazon.com and other websites from November 2011 through August 2012 for about $100.",
+          "Sold At Label": "Sold At",
+          "Units": "About 2,500"
+        },
+        "directoryDate": "2015-12-08",
+        "imageRights": "unreviewed",
+        "number": "16-053",
+        "recallID": 6592,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2015-12-08T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2016/Limoss-Recalls-Battery-Power-Packs-for-Power-Recliners-and-Lift-Chairs"
+      }
+    }
+  },
+  "16126": {
+    "f290b7fea9bada69cea9c1953c6f88747a1bbf7d764188ae424101ee68fbb1e8": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "version": "e9a31133ad503015522139dfd4a3437c8a551c2d3ca789260d6f027e2fd469eb"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Panasonic toll-free at 855-772-8324 anytime or visit www.panasonic.com and click on Product Recall for more information.",
+          "Description": "This recall involves Panasonic six-cell lithium-ion (Li-ion) battery packs sold in Panasonic CF-S10 Series laptop computers. \"Panasonic\" and \"CF-S10\" are on the surface of the laptop on the left side below the keyboard. Battery packs with the following model numbers and production lot numbers are being recalled: Model Numbers Lot Numbers CF-VZSU61U BAW, BBX, BC, C1, C2 CF-VZSU61R The model number and lot number are located on the battery pack nameplate.",
+          "Distributors": [],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "Conductive foreign material was mixed into the battery cells during manufacturing, posing a risk of fire."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Panasonic CF-S10 Series laptop computer",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2016.16126.PanasonicCFS10Serieslaptop.jpg"
+            },
+            {
+              "Caption": "Panasonic lithium-ion battery pack",
+              "URL": "https://www.cpsc.gov/s3fs-public/Recall.2016.16126.Panasoniclithiumionbatteryp.jpg"
+            }
+          ],
+          "Importers": [
+            {
+              "CompanyID": "",
+              "Name": "Panasonic Corporation of North America, of Newark, N.J."
+            }
+          ],
+          "Inconjunctions": [
+            {
+              "URL": "http://healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2016/57492r-eng.php"
+            }
+          ],
+          "Injuries": [
+            {
+              "Name": "None reported"
+            }
+          ],
+          "LastPublishDate": "2016-03-21T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "Japan"
+            }
+          ],
+          "Manufacturers": [],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "67666",
+              "Description": "",
+              "Model": "",
+              "Name": "Lithium-ion Computer Battery Packs",
+              "NumberOfUnits": "About 387 (in addition, 110 were sold in Canada)",
+              "Type": "Batteries and Chargers"
+            }
+          ],
+          "RecallDate": "2016-03-21T00:00:00",
+          "RecallID": 6684,
+          "RecallNumber": "16126",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately stop using the laptop computer with the recalled battery, power off the device, remove the battery pack and contact Panasonic for a free replacement battery pack."
+            }
+          ],
+          "RemedyOptions": [
+            {
+              "Option": "Replace"
+            }
+          ],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Panasonic dealers from December 2011 through August 2013 for about $2,000 for the laptop."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Panasonic Recalls Lithium-ion Laptop Battery Packs Due to Fire Hazard",
+          "URL": "https://www.cpsc.gov/Recalls/2016/Panasonic-Recalls-Lithium-ion-Laptop-Battery-Packs"
+        },
+        "date": "2016-03-21",
+        "dateSource": "agreement",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "",
+          "Custom Label": "",
+          "Date": "March 21, 2016",
+          "Description": "Conductive foreign material was mixed into the battery cells during manufacturing, posing a risk of fire.",
+          "Distributors": "",
+          "Hazard Description": "Conductive foreign material was mixed into the battery cells during manufacturing, posing a risk of fire.",
+          "Importers": "Panasonic Corporation of North America, of Newark, N.J.",
+          "Incidents": "None reported",
+          "Manufactured In": "Japan",
+          "Manufacturers": "",
+          "Name of product": "Lithium-ion Computer Battery Packs",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Panasonic Recalls Lithium-ion Laptop Battery Packs Due to Fire Hazard",
+          "Recall Number": "16-126",
+          "Remedy": "Consumers should immediately stop using the laptop computer with the recalled battery, power off the device, remove the battery pack and contact Panasonic for a free replacement battery pack.",
+          "Remedy Type": "Replace",
+          "Sold At": "Panasonic dealers from December 2011 through August 2013 for about $2,000 for the laptop.&nbsp;&nbsp;",
+          "Sold At Label": "Sold At",
+          "Units": "About 387 (in addition, 110 were sold in Canada)"
+        },
+        "directoryDate": "2016-03-21",
+        "imageRights": "unreviewed",
+        "number": "16-126",
+        "recallID": 6684,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2016-03-21T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2016/Panasonic-Recalls-Lithium-ion-Laptop-Battery-Packs"
+      }
+    }
+  },
+  "23178": {
+    "006fa6839f1847da00a972a99fe55f7b745fe4580e5e4d20338d8915ce7fc7d0": {
+      "review": {
+        "models": [],
+        "reviewed": "2026-12-14",
+        "scope": "battery pack",
+        "scopeNote": "The optional backup is the subject of the recall.",
+        "version": "3d5aba2b2e83f866ed62823a28d1b384794833dda356d136686dd665b3395a29"
+      },
+      "source": {
+        "api": {
+          "ConsumerContact": "Moen Incorporated toll-free at 844-633-8356 from 8 a.m. to 8 p.m. ET Monday through Friday and from 11 a.m. to 8 p.m. ET Saturday, or online at https://www.moen.com/product-safety-recalls/flo-lithium-ion-battery-backup-model-920-001 or https://www.moen.com and click on \"Product Safety Recalls\" for more information.",
+          "Description": "This recall involves the Flo Smart Water Monitor Lithium-Ion Battery Back-Ups. The Flo Water Monitor Battery Backup device was an optional add-on accessory that could be purchased separately to extend certain features of Moen's Flo Smart Water Monitor and Shutoff in the event of a power disruption. Only the battery back-up is being recalled. The dark gray rectangular battery has the FLO logo printed on the lower right-hand side. A sticker showing the status of the light on battery is printed on the lower left-hand side as well as model number 920-001.",
+          "Distributors": [
+            {
+              "CompanyID": "",
+              "Name": "Moen Incorporated, of North Olmsted, Ohio"
+            }
+          ],
+          "Hazards": [
+            {
+              "HazardType": "",
+              "HazardTypeID": "",
+              "Name": "The lithium-ion battery back-up can overheat, posing a fire hazard."
+            }
+          ],
+          "Images": [
+            {
+              "Caption": "Recalled Flo Lithium-Ion Battery Back-Up",
+              "URL": "https://www.cpsc.gov/s3fs-public/flo-lithium-ion.png"
+            }
+          ],
+          "Importers": [],
+          "Inconjunctions": [
+            {
+              "URL": "https://recalls-rappels.canada.ca/en/alert-recall/flo-battery-backup-flo-smart-water-monitors-recalled-due-fire-hazard"
+            }
+          ],
+          "Injuries": [
+            {
+              "Name": "There have been three reports of backup batteries that have overheated and caught fire. No injuries have been reported, but minor property damage has been reported."
+            }
+          ],
+          "LastPublishDate": "2023-04-13T00:00:00",
+          "ManufacturerCountries": [
+            {
+              "Country": "China"
+            }
+          ],
+          "Manufacturers": [
+            {
+              "CompanyID": "",
+              "Name": "Moen Incorporated, of North Olmsted, Ohio"
+            }
+          ],
+          "ProductUPCs": [],
+          "Products": [
+            {
+              "CategoryID": "",
+              "Description": "",
+              "Model": "",
+              "Name": "Flo Smart Water Monitor Lithium-Ion Battery Back-Ups",
+              "NumberOfUnits": "About 10,000 (In addition, about 14 units sold in Canada)",
+              "Type": ""
+            }
+          ],
+          "RecallDate": "2023-04-13T00:00:00",
+          "RecallID": 9591,
+          "RecallNumber": "23178",
+          "Remedies": [
+            {
+              "Name": "Consumers should immediately unplug and stop using their recalled battery back-up and contact Moen for instructions to disable their battery back-up before disposing of the unit in accordance with applicable laws for the disposal of lithium-ion batteries."
+            }
+          ],
+          "RemedyOptions": [
+            {
+              "Option": "Refund"
+            }
+          ],
+          "Retailers": [
+            {
+              "CompanyID": "",
+              "Name": "Lowe's, The Home Depot and other stores nationwide and online including at Amazon.com from August 2019 through November 2022 for about $250 for the battery."
+            }
+          ],
+          "SoldAtLabel": null,
+          "Title": "Moen Recalls Flo Battery Back-Ups for Flo Smart Water Monitors Due to Fire Hazard",
+          "URL": "https://www.cpsc.gov/Recalls/2023/Moen-Recalls-Flo-Battery-Back-Ups-for-Flo-Smart-Water-Monitors-Due-to-Fire-Hazard"
+        },
+        "date": "2023-04-13",
+        "dateSource": "agreement",
+        "directory": {
+          "Consumer Action": "",
+          "Custom Field": "Recalled lithium-ion batteries should be disposed of in accordance with applicable laws, including following the procedures established by your municipal recycling center for damaged/defective/recalled lithium batteries, because these potentially hazardous batteries must be handled differently than other batteries. Do not throw this recalled battery in the trash. Do not deposit this recalled battery in used battery recycling boxes found at various retail and home improvement stores.",
+          "Custom Label": "Note:",
+          "Date": "April 13, 2023",
+          "Description": "This recall involves the Flo Smart Water Monitor Lithium-Ion Battery Back-Ups. The Flo Water Monitor Battery Backup device was an optional add-on accessory that could be purchased separately to extend certain features of Moen’s Flo Smart Water Monitor and Shutoff in the event of a power disruption. Only the battery back-up is being recalled. The dark gray rectangular battery has the FLO logo printed on the lower right-hand side. A sticker showing the status of the light on battery is printed on the lower left-hand side as well as model number 920-001.",
+          "Distributors": "Moen Incorporated, of North Olmsted, Ohio",
+          "Hazard Description": "The lithium-ion battery back-up can overheat, posing a fire hazard.",
+          "Importers": "",
+          "Incidents": "There have been three reports of backup batteries that have overheated and caught fire. No injuries have been reported, but minor property damage has been reported.",
+          "Manufactured In": "China",
+          "Manufacturers": "Moen Incorporated, of North Olmsted, Ohio",
+          "Name of product": "Flo Smart Water Monitor Lithium-Ion Battery Back-Ups",
+          "Original Product Safety Warning Announcement": "",
+          "Product Safety Warning Date": "",
+          "Product Safety Warning Number": "",
+          "Recall Heading": "Moen Recalls Flo Battery Back-Ups for Flo Smart Water Monitors Due to Fire Hazard",
+          "Recall Number": "23-178",
+          "Remedy": "Consumers should immediately unplug and stop using their recalled battery back-up and contact Moen for instructions to disable their battery back-up before disposing of the unit in accordance with applicable laws for the disposal of lithium-ion batteries.",
+          "Remedy Type": "Refund",
+          "Sold At": "Lowe’s, The Home Depot and other stores nationwide and online including at Amazon.com from August 2019 through November 2022 for about $250 for the battery.",
+          "Sold At Label": "Sold At",
+          "Units": "About 10,000 (In addition, about 14 units sold in Canada)"
+        },
+        "directoryDate": "2023-04-13",
+        "imageRights": "unreviewed",
+        "number": "23-178",
+        "recallID": 9591,
+        "region": "US",
+        "supplementalImages": [],
+        "updated": "2023-04-13T00:00:00",
+        "url": "https://www.cpsc.gov/Recalls/2023/Moen-Recalls-Flo-Battery-Back-Ups-for-Flo-Smart-Water-Monitors-Due-to-Fire-Hazard"
+      }
+    }
+  }
+}

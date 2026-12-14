@@ -1,0 +1,68 @@
+---
+import ledger from '../data/company_history.json';
+const {ticker}=Astro.props;
+const rows=ledger[ticker as keyof typeof ledger];
+const notes:Record<string,string>={
+  AAPL:'Apple reports geographic segments. Its consolidated margin blends services and hardware across those regions. It cannot tell you the profit on an iPhone.',
+  NVDA:'Compute & Networking contributes to the same consolidated results as Graphics. A rise in total margin cannot isolate the profitability of gaming GPUs.',
+  DELL:'Infrastructure Solutions and Client Solutions serve different markets. Movements in the server business can affect the total even when PC results move the other way.',
+  HPQ:'HP moved Print-as-a-Service from Corporate Investments to Printing in fiscal 2026. Compare like reporting boundaries before attributing a change to printer demand.',
+  INTC:'Intel Foundry appears alongside product operations. Internal transactions complicate adding segment sales. Use the consolidated total for company-wide ratios.',
+  QCOM:'Licensing through QTL contributes to Qualcomm earnings alongside chip operations. The combined margin cannot measure returns on handset silicon alone.',
+  BBY:'Best Buy reports Domestic and International operations. The missing research line gives no basis for treating investment in technology as zero.',
+  AMD:'AMD combined Client and Gaming in fiscal 2025. Compare the combined categories on both sides of that change before drawing conclusions about PC demand.',
+  GRMN:'Fitness, outdoor, aviation, marine and auto OEM are separate markets at Garmin. Watch revenue alone cannot explain the company-wide spending ratio.',
+  LOGI:'Logitech reports one operating segment covering peripherals. The company-wide margin cannot separate gaming accessories from video equipment.',
+  SONO:'Sonos evaluates one operating segment. A movement in overall operating margin cannot identify the economics of a particular speaker or soundbar.',
+  GPRO:'GoPro reports one segment. Its amended annual report revised the 2025 loss. The earlier figure remains linked below for readers checking older comparisons.',
+};
+const dollars=(v:number)=>v.toLocaleString('en-US');
+const millions=(v:number)=>(v/1e6).toLocaleString('en-US',{maximumFractionDigits:3});
+const pct=(v:number,total:number)=>total?(100*v/total).toFixed(1)+'%':'Unknown';
+const metrics={revenue:'Revenue',rd:'R&D',operating:'Operating income',income:'Net income'};
+const first=rows[rows.length-1],last=rows[0];
+---
+<section id="annual-history">
+  <h2>Five fiscal years of revenue and investment</h2>
+  <p>{notes[ticker]} <a href={last.revenue.url}>Latest filing in this series</a></p>
+  <p>Revenue moved from USD {millions(first.revenue.val)} million to USD {millions(last.revenue.val)} million.
+    {first.rd && last.rd && <> Research and development took {pct(first.rd.val,first.revenue.val)} of revenue in the first year and {pct(last.rd.val,last.revenue.val)} in the last.</>}
+  </p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Annual results, scroll horizontally">
+    <table>
+      <caption>Consolidated USD millions · December 14, 2026 review</caption>
+      <thead><tr><th>Fiscal end</th><th>Revenue</th><th>R&amp;D</th><th>R&amp;D / sales</th><th>Operating margin</th><th>Net margin</th></tr></thead>
+      <tbody>{rows.map(r=><tr data-period={r.end}>
+        <th scope="row"><a href={r.revenue.url}>{r.end}</a></th>
+        <td>{millions(r.revenue.val)}</td>
+        <td>{r.rd?millions(r.rd.val):'Unknown'}</td>
+        <td>{r.rd?pct(r.rd.val,r.revenue.val):'Unknown'}</td>
+        <td>{pct(r.operating.val,r.revenue.val)}</td>
+        <td>{pct(r.income.val,r.revenue.val)}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p>Each ratio divides that year’s expense or income by its revenue. Fiscal years can differ in length and closing month. Net income includes items outside operations. Later filings may revise comparative amounts. Unknown means the selected annual tags supplied no separate value.</p>
+  <details>
+    <summary>Check exact dollars and earlier figures</summary>
+    {rows.map(r=><div>
+      <h3>{r.start} through {r.end}</h3>
+      {Object.entries(metrics).map(([key,label])=>{
+        const f=r[key as keyof typeof metrics];
+        return <p>{label} · {f?<><strong>USD {dollars(f.val)}</strong> · {f.tag} · <a href={f.url}>{f.form} filed {f.filed} · {f.accn}</a>
+          {f.previous.map(old=><span>Earlier figure · USD {dollars(old.val)} · <a href={old.url}>{old.form} filed {old.filed} · {old.accn}</a></span>)}</>:'Unknown'}</p>
+      })}
+    </div>)}
+  </details>
+</section>
+<style>
+  section {margin:32px 0}
+  .scroll {overflow-x:auto;margin:18px 0}
+  th,td {white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+  th[scope] {text-transform:none;letter-spacing:normal}
+  p {max-width:78ch;overflow-wrap:anywhere}
+  caption {text-align:left;padding:8px}
+  summary {cursor:pointer;font-weight:700;color:var(--violet)}
+  span {display:block}
+  :focus-visible {outline:3px solid var(--violet);outline-offset:2px}
+</style>

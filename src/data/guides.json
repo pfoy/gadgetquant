@@ -458,7 +458,7 @@
     "slug": "cisa-kev-vs-cvss-how-to-prioritize-device-security-patches",
     "title": "CISA KEV vs. CVSS Scores: How to Prioritize Real-World Device Security Patches",
     "category": "Device Security",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-14",
     "readTime": "7 min read",
     "image": "/images/guide-cisa-kev-vs-cvss-how-to-prioritize-device-security-patches.jpg",
     "imageAlt": "Network security hardware rack running enterprise firmware",
@@ -466,11 +466,11 @@
     "keyFacts": [
       {
         "label": "CISA KEV Catalog",
-        "value": "1,826 Exploited CVEs"
+        "value": "1,826 as of Dec 11, 2026"
       },
       {
         "label": "2026 KEV Additions",
-        "value": "342 Active CVEs"
+        "value": "342 entries through Dec 11"
       },
       {
         "label": "Ransomware-Linked",
@@ -488,8 +488,8 @@
       {
         "heading": "How the CISA Known Exploited Vulnerabilities (KEV) Catalog Works",
         "paragraphs": [
-          "Under Binding Operational Directive 22-01 (BOD 22-01), the U.S. Cybersecurity and Infrastructure Security Agency (CISA) maintains the Known Exploited Vulnerabilities (KEV) catalog. A CVE only enters the KEV catalog when three strict conditions are met: it has an assigned CVE identifier, there is reliable evidence of active in-the-wild exploitation, and there is a clear remediation action (patch, update, or mitigation) available from the vendor.",
-          "As of CISA catalog version 2026.12.11, the KEV list tracks 1,826 actively exploited vulnerabilities, including 342 newly added in 2026 and 364 explicitly linked to ransomware campaigns. Federal Civilian Executive Branch (FCEB) agencies are legally required to remediate new KEV listings by CISA's assigned due date, typically 14 to 21 days for standard additions and as little as 3 days for acute edge-device zero-days."
+          "The Cybersecurity and Infrastructure Security Agency (CISA) maintains the Known Exploited Vulnerabilities catalog. It records CVEs with evidence of exploitation and a remediation action. An addition date tells you when CISA added the entry. It does not identify the first attack, the day a patch shipped or the day a device owner installed it.",
+          "CISA issued Binding Operational Directive 26-04 on June 10, 2026, superseding BOD 22-01. Catalog due dates concern covered Federal Civilian Executive Branch systems. For your own equipment, check the manufacturer’s advisory against the exact product, operating system and installed version. A model name alone may cover several hardware revisions with different update requirements."
         ]
       },
       {
@@ -519,7 +519,7 @@
         [
           "CISA KEV Catalog",
           "Confirmed active exploitation in the wild",
-          "~300 to 350 CVEs / yr (1,826 total)",
+          "Varies by calendar year",
           "Immediate Tier-1 emergency patching & ransomware defense"
         ],
         [
@@ -544,13 +544,21 @@
     ],
     "sources": [
       {
-        "label": "CISA Known Exploited Vulnerabilities (KEV) Catalog & BOD 22-01",
+        "label": "CISA Binding Operational Directive 26-04",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities (KEV) Catalog",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ],
     "relatedLinks": [
       {
-        "label": "Live CISA KEV Tracker",
+        "label": "Monthly CISA KEV statistics",
+        "href": "/security/kev-stats/"
+      },
+      {
+        "label": "CISA KEV Tracker",
         "href": "/security/"
       },
       {

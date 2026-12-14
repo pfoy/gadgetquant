@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { devices } from '../../lib/devices.mjs';
+import { checked, sources, supportFor, galaxyHistory, remaining } from '../../lib/support.mjs';
+const title='How long will your phone get updates?';
+const description='Compare US iPhone, Pixel and Galaxy software commitments, remaining security update months, release evidence and policy changes.';
+const rows=devices.map(d=>({...d,policy:supportFor(d.id)!}));
+const labels={ios:'Apple security releases',pixelStart:'First US availability',pixelPolicy:'Google update policy',s24:'Samsung launch commitment',knox:'Knox device directory',cadence:'Security schedule'};
+function duration(month:string|null) {
+  const count=remaining(month);
+  if(count===null) return 'Unknown';
+  if(count<0) return 'Recheck policy';
+  if(count===0) return 'Review this month';
+  return count+' months';
+}
+---
+<BaseLayout title={title} description={description}>
+  <header class="page-header">
+    <p class="eyebrow"><a href="/security/">Device security</a> / US phones / Reviewed {checked}</p>
+    <h1>{title}</h1>
+    <p class="lead">Buying a used phone does not restart its update clock. Compare the time left under each documented security commitment, then check the exact model and release history below.</p>
+  </header>
+  <p><a href="/my-devices/">Save a model in this browser and review changes</a></p>
+  <table>
+    <caption>Security commitments as of {checked}</caption>
+    <thead><tr><th>Phone</th><th>Policy month</th><th>Time left</th></tr></thead>
+    <tbody>{rows.map(d=><tr data-device={d.id}>
+      <th scope="row"><a href={'#'+d.id}>{d.name}</a></th>
+      <td>{d.policy.through ?? 'Unknown'}{d.policy.policySources.includes('knox') && <small>Provisional</small>}</td>
+      <td>{duration(d.policy.through)}</td>
+    </tr>)}</tbody>
+  </table>
+  <p>These are differences between calendar months. We subtract the review month from the published or calculated policy month. The actual day may vary. A policy month marks the limit of our evidence. The manufacturer could continue issuing updates afterward.</p>
+  <p><strong>Unknown</strong> means we could not verify a minimum US term. A recent iOS release shows that a phone qualified for that release. It tells us nothing certain about the next two years. <strong>Provisional</strong> means the source was visible in a search index and unavailable on a direct check.</p>
+  <h2>Check the phone you have</h2>
+  <p>Match the public model number or retail code before using these details. The pilot covers selected US configurations. Hardware revisions are unknown. A different radio, carrier or regional version can have a different rollout. Keep your serial number and IMEI private.</p>
+  <div class="cards">
+    {rows.map(d=><article id={d.id}>
+      <h3>{d.name}</h3>
+      <p>{d.variant} · <a href={d.source}>{d.model?'Model':'SKU'} {d.model ?? d.sku}</a></p>
+      <p>{d.policy.promise} {d.policy.basis}</p>
+      <p><strong>Cadence</strong> · {d.policy.cadence}</p>
+      <p><strong>Confirmed end of service</strong> · {d.policy.end ?? 'Unknown'}</p>
+      <h4>Last release we verified</h4>
+      {d.policy.releases.map(r=><p><time datetime={r.date}>{r.date}</time> · <a href={sources[r.source]}>{r.version}</a><br/>{r.scope}</p>)}
+      <footer>{d.policy.policySources.map(k=><a href={sources[k]}>{labels[k]}</a>)}</footer>
+    </article>)}
+  </div>
+  <h2>How Samsung changed its Galaxy S policy</h2>
+  <ol>{galaxyHistory.map(h=><li><a href={sources[h.source]}>{h.year} · {h.model}</a><p>{h.os} OS upgrade generations and {h.security} years of security updates.</p></li>)}</ol>
+  <p>Samsung increased the term for the newer series. An S23 buyer should use the S23 promise unless Samsung publishes a revision that explicitly covers that model. OS generations count major upgrades. Security years measure a duration. They can differ even on the same phone.</p>
+  <h2>Pixel 7 support timeline</h2>
+  <ol>
+    <li><a href={sources.pixelStart}>October 2022</a><p>First US Google Store availability starts the clock for this generation.</p></li>
+    <li><a href={sources.pixelRelease}>December 2026</a><p>Google listed a Pixel 7 global build in a phased monthly rollout. That announcement cannot establish what is installed on your phone.</p></li>
+    <li><a href={sources.pixelPolicy}>October 2027</a><p>Adding five years to the availability month gives the expected policy boundary. Check the current policy again before making a purchase.</p></li>
+  </ol>
+  <p><a href="/iphone-comparison/">Compare iPhone 14, 15 and 16 hardware and service options</a></p>
+  <h2>Before budgeting for another year</h2>
+  <p>Compare the time you need with the documented window. Ask whether the apps you depend on will still run, whether your employer requires a particular security patch level and whether the battery can last through the day. A repair can improve battery life without changing software eligibility.</p>
+  <p>Release examples are the last ones we checked and may lag newer publications. Use the manufacturer links to confirm current guidance, then <a href="/calculators/device-tco/">compare ownership costs</a>.</p>
+</BaseLayout>
+<style>
+  p,table,ol {max-width:76ch}
+  caption {text-align:left;padding-bottom:10px;font-weight:600}
+  th[scope] {text-transform:none;letter-spacing:normal;font:inherit}
+  small {display:block}
+  .cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+  article {border:1px solid var(--border);border-radius:12px;padding:20px;background:white;scroll-margin-top:100px;overflow-wrap:anywhere}
+  article:target,a:focus-visible {outline:3px solid var(--violet);outline-offset:3px}
+  article h3 {margin-top:0}
+  footer {display:flex;flex-wrap:wrap;gap:12px;font-size:14px}
+  ol {border-left:3px solid var(--violet);list-style:none;padding-left:18px}
+  ol a {font-weight:700}
+  @media(max-width:540px){td,th,th[scope]{padding:9px 4px;white-space:normal;font-size:13px;letter-spacing:normal}}
+</style>

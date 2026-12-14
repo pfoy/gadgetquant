@@ -68,6 +68,9 @@ const schemas = [
       ))}
     </div>
 
+    {guide.slug === 'usb-c-power-delivery-mah-to-wh-and-faa-airline-limits' && (
+      <p>Already own a power bank? <a href="/recalls/power-bank-recalls/">Check its model against US recall notices</a>.</p>
+    )}
     <div class="prose">
       {guide.sections.map((sec) => (
         <>

@@ -7,22 +7,22 @@ const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
   name: 'CISA Known Exploited Vulnerabilities (KEV) Hardware & Software Feed',
-  description: 'Live CISA KEV catalog tracking actively exploited CVEs across operating systems, browsers, routers, smartphones, and enterprise devices.',
+  description: 'CISA KEV catalog tracking actively exploited CVEs across operating systems, browsers, routers, smartphones, and enterprise devices.',
   creator: { '@type': 'Organization', name: 'Cybersecurity and Infrastructure Security Agency (CISA)' },
   dateModified: kevData.fetchedAt,
 };
 ---
 
 <BaseLayout
-  title="Live CISA Known Exploited Vulnerabilities (KEV) Device Security Tracker"
-  description="Real-time CISA KEV tracker covering 1,826 actively exploited CVEs across Microsoft, Apple, Google, Cisco, Fortinet, and consumer/enterprise hardware."
+  title="CISA Known Exploited Vulnerabilities (KEV) Device Security Tracker"
+  description={`Search the latest ${kevData.recent.length} entries in the CISA KEV catalog. Explore historical additions and federal deadlines across all ${kevData.totalCount} entries.`}
   jsonLd={datasetSchema}
 >
   <div class="page-header">
-    <p class="eyebrow">Live CISA Federal Security Feed (Catalog {kevData.catalogVersion})</p>
+    <p class="eyebrow">CISA federal catalog (Catalog {kevData.catalogVersion})</p>
     <h1>CISA Known Exploited Vulnerabilities Tracker</h1>
     <p class="lead">
-      Monitoring {kevData.totalCount.toLocaleString()} actively exploited vulnerabilities from the US Cybersecurity and Infrastructure Security Agency, including {kevData.added2026} newly added 2026 CVEs and {kevData.ransomwareCount} linked to ransomware campaigns.
+      Monitoring {kevData.totalCount.toLocaleString()} actively exploited vulnerabilities from the US Cybersecurity and Infrastructure Security Agency, including {kevData.addedThisYear} entries added in {kevData.year} and {kevData.ransomwareCount} linked to ransomware campaigns.
     </p>
   </div>
 
@@ -33,8 +33,8 @@ const datasetSchema = {
       <div class="kpi-sub">Catalog version {kevData.catalogVersion}</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Added in 2026</div>
-      <div class="kpi-value" style="color:var(--red);">{kevData.added2026}</div>
+      <div class="kpi-label">Added in {kevData.year}</div>
+      <div class="kpi-value" style="color:var(--red);">{kevData.addedThisYear}</div>
       <div class="kpi-sub">Active in-the-wild exploits</div>
     </div>
     <div class="kpi-card">
@@ -43,7 +43,7 @@ const datasetSchema = {
       <div class="kpi-sub">Confirmed ransomware use</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Top Affected Vendor</div>
+      <div class="kpi-label">Most catalog entries</div>
       <div class="kpi-value" style="font-size:1.3rem;">{kevData.topVendors[0]?.vendor}</div>
       <div class="kpi-sub">{kevData.topVendors[0]?.count} total KEV entries</div>
     </div>
@@ -65,8 +65,13 @@ const datasetSchema = {
     </div>
   </div>
 
+  <p><a href="/security/phone-support/">Compare US phone support windows and release histories →</a></p>
+  <p><a href="/security/kev-due-dates/">Check the 30-day federal deadline calendar and vendor updates →</a></p>
+  <p><a href="/security/kev-stats/">Explore monthly additions and federal deadline statistics →</a></p>
+  <h2>Latest {kevData.recent.length} additions</h2>
+  <p>Due dates apply to covered federal agencies. Check your installed version against the vendor’s guidance. A catalog entry alone cannot establish whether your device needs an update.</p>
   <div class="filter-bar">
-    <input id="kev-search" type="search" placeholder="Filter by CVE ID, vendor (Apple, Microsoft, Google, Cisco, Fortinet), or product..." />
+    <input aria-label="Filter recent CISA entries" id="kev-search" type="search" placeholder="Filter by CVE ID, vendor (Apple, Microsoft, Google, Cisco, Fortinet), or product..." />
   </div>
 
   <div class="table-wrap">
@@ -77,7 +82,7 @@ const datasetSchema = {
           <th>CVE ID</th>
           <th>Vendor &amp; Product</th>
           <th>Vulnerability &amp; Summary</th>
-          <th>Due Date</th>
+          <th>Federal due date</th>
           <th>Ransomware</th>
         </tr>
       </thead>
@@ -96,7 +101,7 @@ const datasetSchema = {
             </td>
             <td class="mono" style="white-space:nowrap;font-size:12.5px;">{v.dueDate}</td>
             <td>
-              <span class:list={['badge', v.ransomware === 'Known' ? 'badge-red' : 'badge-emerald']}>
+              <span class:list={['badge', v.ransomware === 'Known' ? 'badge-red' : 'badge-violet']}>
                 {v.ransomware}
               </span>
             </td>

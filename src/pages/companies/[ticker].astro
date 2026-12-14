@@ -1,4 +1,5 @@
 ---
+import AnnualHistory from '../../components/AnnualHistory.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import hwData from '../../data/hardware_companies.json';
 import { COMPANY_PROFILES } from '../../data/company_profiles';
@@ -130,7 +131,7 @@ const schemas = [
         {company.rdPctRev !== null ? `${company.rdPctRev.toFixed(1)}%` : 'N/A'}
       </div>
       <div class="kpi-sub">
-        {company.rdB ? `${fmtB(company.rdB)} spend (Rank #${rdIntensityRank} of ${rdCompanies.length})` : 'Not broken out on 10-K'}
+        {company.rdB ? `${fmtB(company.rdB)} spend (Rank #${rdIntensityRank} of ${rdCompanies.length})` : 'Separate R&D figure unavailable'}
       </div>
     </div>
     <div class="kpi-card">
@@ -145,6 +146,7 @@ const schemas = [
     </div>
   </div>
 
+  <AnnualHistory ticker={company.ticker}/>
   {profile && (
     <div class="grid-2" style="margin-bottom:26px;">
       <div class="card">
@@ -341,7 +343,7 @@ const schemas = [
             <a href={`/calculators/${calc.slug}/`}><strong>{calc.title}</strong></a>
           </li>
         ))}
-        <li><a href="/recalls/">2026 US CPSC Electronics &amp; Lithium-Ion Battery Recalls</a></li>
+        <li><a href="/recalls/">US CPSC Electronics &amp; Battery Notices</a></li>
       </ul>
     </div>
 

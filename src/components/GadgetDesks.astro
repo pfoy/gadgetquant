@@ -6,7 +6,7 @@
 // the "More headlines" index, which only lists stories not shown above.
 import { formatShortDate, type NewsArticle } from '../lib/content';
 import kevData from '../data/cisa_kev.json';
-import recallsData from '../data/cpsc_recalls.json';
+import { recalls } from '../lib/recalls';
 
 interface Props {
   stories: NewsArticle[]; // newest first, already excluding the lead + side stories
@@ -69,7 +69,7 @@ const newestKev = kevData.recent[0];
     {layout === 'band' && (
       <div class="gd-band-stats">
         <a href="/security/"><strong>{kevData.totalCount.toLocaleString('en-US')}</strong> CVEs in CISA KEV</a>
-        <a href="/security/"><strong>{kevData.added2026}</strong> added in 2026</a>
+        <a href="/security/"><strong>{kevData.addedThisYear}</strong> added in {kevData.year}</a>
         <a href="/security/"><strong>{kevData.ransomwareCount}</strong> tied to ransomware</a>
         {newestKev && <a href="/security/"><strong>{newestKev.cveID}</strong> newest, due {formatShortDate(newestKev.dueDate)}</a>}
       </div>
@@ -137,7 +137,7 @@ const newestKev = kevData.recent[0];
       <div class="gd-hrows">
         {desk.cat === 'Battery Safety' && (
           <p class="gd-note">
-            <a href="/recalls/">{recallsData.batteryRecallCount} battery-related</a> of {recallsData.electronicsCount} electronics recalls among {recallsData.totalCpsc2026} US CPSC recalls this year.
+            <a href="/recalls/">{recalls.battery} battery keyword matches</a> among {recalls.count} indexed CPSC notices through {recalls.through}.
           </p>
         )}
         {items.map((a) => (

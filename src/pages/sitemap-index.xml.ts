@@ -11,7 +11,12 @@ export const GET: APIRoute = () => {
   const staticUrls = [
     '/',
     '/security/',
+    '/iphone-comparison/',
+    '/security/phone-support/',
+    '/security/kev-due-dates/',
+    '/security/kev-stats/',
     '/recalls/',
+    '/recalls/power-bank-recalls/',
     '/companies/',
     '/calculators/',
     '/glossary/',

@@ -1,0 +1,90 @@
+{
+  "27131": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "f9a8096bb870fddb61801ea1aeeb87eb3db424ed636d33734c132c8d67223036"
+  },
+  "27097": {
+    "categories": [
+      "Lithium-ion pack"
+    ],
+    "sha256": "36c08e6574d5db886367e2a6b67a064b190ad7d869197139385f96d7f40d70e2"
+  },
+  "27085": {
+    "categories": [
+      "Button cell",
+      "Powered device",
+      "Bundled batteries"
+    ],
+    "sha256": "be93b2d4cc7a015c277694551405aa4709e35adf5a210bb613fd12ce9f51c6a0"
+  },
+  "27065": {
+    "categories": [
+      "Lithium-ion pack"
+    ],
+    "sha256": "c99519c46d05b0e579591045aef643dbf5374307bebd6e17492f8c1b61e13b01"
+  },
+  "27056": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "79a092e3ae63ec70314ada3583b7798b901af9c7daf836044e17d5c0e84f2f23"
+  },
+  "27015": {
+    "categories": [
+      "Button cell",
+      "Accessory"
+    ],
+    "sha256": "8a12a643b959868c2cee3994ba7ac484396ffdafefe02f55aa80c9cd09890593"
+  },
+  "26792": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "cab0579b9fdb88bdadc512ccb2896134e699c053e7546c5dd0547fa52291e7a4"
+  },
+  "26791": {
+    "categories": [
+      "Lithium-ion pack"
+    ],
+    "sha256": "09b1af68d35737dabf93163f70841dbdee0051def5c3f46ce74def9bde0c404d"
+  },
+  "26740": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "9b31543b567194394e9e9ab91a81d309bf8dd562d3d98111dbc373423991062b"
+  },
+  "26575": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "85caf215767656b5da8f86b02e9daa6574c888ff8039d5698fbc2a688480f3f0"
+  },
+  "26447": {
+    "categories": [
+      "Button cell",
+      "Powered device"
+    ],
+    "sha256": "db74dd5d47eaee28240c4ecefc700eeef4e583404a33594ff93937f6e2e1a64f"
+  },
+  "26399": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "e8ca382097ff93ba822326e420bfe14b0c4bc96e8aa0175009a2e1413fec44f5"
+  },
+  "26379": {
+    "categories": [
+      "Accessory"
+    ],
+    "sha256": "887d3e226f84d2a351876c79fc31b7725740f7e95fff4ebce807c4ebe55dd171"
+  },
+  "26610": {
+    "categories": [
+      "Power bank"
+    ],
+    "sha256": "49645ad354b8c3bfebc8575edb310692ba1a53ee7ff44e5e85a2edbe2efe5708"
+  }
+}

@@ -25,7 +25,7 @@ export const SECURITY_VENDORS: SecurityVendorMeta[] = [
       'Enable Automatic Security Responses and System Files under Settings > General > Software Update on iOS, iPadOS, and macOS.',
       'Verify Safari and WebKit builds immediately after emergency Apple zero-day advisories, as WebKit is the primary vector for drive-by mobile exploits.',
       'Enable Lockdown Mode on high-risk executive or journalist iPhones and Macs to disable JIT JavaScript compilation and risky attachment previews.',
-      'Audit managed Apple fleets via MDM declarative device management to enforce CISA KEV federal due dates within 72 hours.',
+      'For managed Apple devices, compare the installed build with Apple security releases and check the applicable organizational deadline.',
     ],
     relatedCompanySlug: 'aapl',
   },
@@ -42,7 +42,7 @@ export const SECURITY_VENDORS: SecurityVendorMeta[] = [
       'Prioritize CISA KEV-listed Windows and Exchange CVEs ahead of routine Patch Tuesday queues, especially ransomware-linked privilege escalation bugs.',
       'Enforce Attack Surface Reduction (ASR) rules and Microsoft Defender Exploit Guard on Windows 11 endpoints to block Office macro and script execution.',
       'Restrict internet exposure of RDP, SMB, IIS admin interfaces, and Exchange OWA behind MFA and VPN or zero-trust access gateways.',
-      'Track Windows Update for Business or WSUS compliance rings against CISA BOD 22-01 due dates.',
+      'Track Windows Update for Business or WSUS compliance rings against applicable federal remediation deadlines.',
     ],
   },
   {
