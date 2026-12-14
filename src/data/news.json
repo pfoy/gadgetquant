@@ -1,5 +1,285 @@
 [
   {
+    "slug": "apple-holds-back-siri-recap-and-live-rewind-from-watchos-27-3-release",
+    "title": "Apple Holds Back Siri Recap and Live Rewind From watchOS 27.3 Release",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-14T20:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/apple-holds-back-siri-recap-and-live-rewind-from-watchos-27-.jpg",
+    "imageAlt": "An Apple Watch Series 12 with a purple band lying on a blanket",
+    "excerpt": "Apple has held back Siri Recap and Live Rewind from the public watchOS 27.3 release after privacy pushback. The listening features stay in beta on Series 12 and Ultra 4, with no new date.",
+    "keyTakeaways": [
+      "Apple says it is \"delaying the public release of Siri Recap and Live Rewind while we continue to refine them\" and address feedback from customers and the broader community; both stay in the developer and public betas.",
+      "The features were announced in September for Apple Watch Series 12 and Ultra 4 and tested in watchOS 27.3 betas since November, but Apple's watchOS 27.3 release notes, published December 14, do not include them. Apple gave no new date.",
+      "The delay follows a December 7 report that New Hampshire's Department of Justice is reviewing the features over recording-consent law after 404 Media's tests caught strangers' conversations in a cafe."
+    ],
+    "body": [
+      "Apple has held back two of the headline features of its newest watches. The company said on December 14, 2026, in a statement given to CNBC and 9to5Mac, that it is \"delaying the public release of Siri Recap and Live Rewind while we continue to refine them\" and \"address feedback from customers and the broader community.\" Apple said both \"will remain in the developer and public betas\" and that it looks forward to \"bringing them to more users soon,\" but gave no new date. watchOS 27.3, which Apple released the same day, ships without them: Apple's own watchOS 27.3 release notes list Siri AI home controls, four new Siri AI languages and Enhanced Safety Alerts, and do not mention either feature.",
+      "Both are part of what Apple calls Audio Intelligence, announced with the Apple Watch Series 12 and Apple Watch Ultra 4 at its September event and promised for later this year. Live Rewind shows a text snippet of the last 15 seconds of speech when you double-press the Digital Crown; it plays an audible chime even in Silent Mode, and shows a full-screen animation and a microphone indicator so people nearby know. Siri Recap is opt-in and can run in the background on a schedule set by time or location, producing short summaries of the conversations around you, with a title and key points rather than a transcript. Apple's support page says summaries are processed on the iPhone and Private Cloud Compute and can auto-delete after up to 7 days.",
+      "Apple's privacy case rests on hardware: it says \"audio is not recorded or stored,\" and raw audio is handled in the Secure Exclave of the watch's S11 chip, which the operating system, apps and Apple cannot reach. The objection is about the other people in the room. On December 7, 404 Media reported that its tests caught conversations in a cafe its reporter was not part of, and parts of a phone call in another room. New Hampshire's Department of Justice told 404 Media its Data Privacy Unit \"is actively reviewing this matter and has been in contact with Apple regarding the technology.\" New Hampshire generally requires consent from everyone in a conversation before it is intercepted, and California is also an all-party consent state. Unlike Live Rewind, Siri Recap has no chime.",
+      "What owners should do: nothing changes if you have a Series 12 or Ultra 4 on the public watchOS 27.3 release; the features simply are not there. If you are on the watchOS 27.3 beta, Siri Recap and Live Rewind keep working. If you use them, tell people when you turn Siri Recap on, check your state's recording-consent rules, and review or delete summaries in the Siri app. Apple's support page lists the limits even for testers: English only, iPhone 16 or later with Apple Intelligence required, not available in the EU or China, not available to users under 18, and subject to daily usage limits on server-based processing.",
+      "For buyers, this removes the main software pitch of this year's watches for now. Apple sold the Series 12 and Ultra 4 partly on Audio Intelligence, and two of its four features, Sound Recognition and automatic Shazam music recognition, do not depend on Siri Recap or Live Rewind and are unaffected. Rivals are moving into the same space: CNBC notes Amazon's Bee wearable and Meta's $300 Muse Charm pendant both pitch always-listening AI. For Apple's financials, see /companies/aapl/."
+    ],
+    "sources": [
+      {
+        "label": "CNBC: Apple delays Siri Recap, Live Rewind for Apple Watch (Apple spokesperson statement, Dec 14, 2026)",
+        "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+      },
+      {
+        "label": "9to5Mac: Apple delays Siri Recap and Live Rewind for Apple Watch (Apple statement)",
+        "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+      },
+      {
+        "label": "Apple Support: About Audio Intelligence features on Apple Watch Series 12 and Apple Watch Ultra 4",
+        "url": "https://support.apple.com/en-us/148354"
+      },
+      {
+        "label": "Apple Support: About watchOS 27 Updates (watchOS 27.3 release notes)",
+        "url": "https://support.apple.com/en-us/149077"
+      },
+      {
+        "label": "404 Media: State attorneys general are looking into Apple Watch's always-listening AI features (Dec 7, 2026)",
+        "url": "https://404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features"
+      },
+      {
+        "label": "MacRumors: Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+        "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple Watch Audio Intelligence features and their status after December 14, 2026. Source: Apple Support (148354, 149077) and Apple's statement to CNBC and 9to5Mac.",
+          "headers": [
+            "Feature",
+            "What it does",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Live Rewind",
+              "Text of last 15 seconds of speech on Digital Crown double-press",
+              "Delayed, beta only"
+            ],
+            [
+              "Siri Recap",
+              "Background summaries of conversations, by schedule or on demand",
+              "Delayed, beta only"
+            ],
+            [
+              "Sound Recognition",
+              "Alerts for sounds around you",
+              "Not affected"
+            ],
+            [
+              "Music Recognition",
+              "Automatic Shazam song identification",
+              "Not affected"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Piperpet, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AppleWatchSeries12.jpg"
+    }
+  },
+  {
+    "slug": "microsoft-teams-and-onedrive-fail-in-west-europe-during-5-hour-azure-fault",
+    "title": "Microsoft Teams and OneDrive Fail in West Europe During 5-Hour Azure Fault",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-14T20:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/microsoft-teams-and-onedrive-fail-in-west-europe-during-5-ho.jpg",
+    "imageAlt": "Microsoft data center buildings in Middenmeer, the Netherlands",
+    "excerpt": "An Azure DNS fault in West Europe disrupted Teams, SharePoint and OneDrive on December 14 under incident MO1591835. Microsoft has not linked it to the earlier Azure Storage failure.",
+    "keyTakeaways": [
+      "Microsoft confirmed incident MO1591835 on December 14, 2026, saying an issue in the Azure Front Door routing layer in West Europe was \"impacting multiple Microsoft 365 services,\" including Teams, SharePoint Online, OneDrive for Business and Office for the web.",
+      "Azure's status history (tracking ID JR7S-M18) records Azure DNS failures primarily in West Europe from 10:55 to 16:00 UTC, about 5 hours, hitting dependent services including Azure Front Door, Microsoft Entra ID and Microsoft Graph.",
+      "The incident is mitigated. Microsoft blames unhealthy DNS resolver nodes and has not said whether it is connected to the 11-hour Azure Storage outage that ended hours earlier."
+    ],
+    "body": [
+      "Microsoft 365 had a second cloud failure in two days on Monday, this time centered on Western Europe. The Microsoft 365 Status account said, as quoted by TechCrunch, \"We've confirmed an issue affecting the Azure Front Door networking routing layer in West Europe,\" and that it was impacting multiple Microsoft 365 services under incident MO1591835 in the Microsoft 365 admin center. TechCrunch reported the affected list as Teams, SharePoint Online, OneDrive for Business, Office for the web, the Microsoft 365 admin center, Microsoft Defender for Office 365 and Microsoft Graph. Users saw errors or delays opening files, documents, chats and meetings. Outlook was not on the list.",
+      "Microsoft's own Azure status history gives the fullest official record so far. Under tracking ID JR7S-M18, it says customers using Azure DNS, including Azure Private DNS zones, saw intermittent DNS resolution failures and timeouts \"primarily in West Europe\" between 10:55 and 16:00 UTC on December 14, 2026, roughly 5 hours. Dependent services, including Azure Front Door, Microsoft Entra ID (the sign-in service behind Microsoft 365) and Microsoft Graph, could see connection failures or higher latency. Microsoft says \"some backend nodes had become unhealthy and intermittently unavailable\" in its West Europe DNS resolver infrastructure, dropping DNS packets, and that it is still looking at other contributing factors.",
+      "Recovery came in steps, per the Azure entry: automated monitoring alerted engineers at 11:05 UTC, some dependent services were failed over from West Europe to North Europe at 11:52, unhealthy DNS infrastructure was pulled from rotation at 14:00, when recovery began, and impact was mitigated at 16:00. On the Microsoft 365 side, Microsoft said it was rerouting requests to alternative infrastructure, which allowed some recovery.",
+      "Microsoft has not said this outage is connected to the Azure Storage failure that ran from 17:20 UTC on December 13 to 04:30 UTC on December 14, which we covered in /news/azure-storage-failure-knocked-out-microsoft-cloud-services-for-11-hours/. The two Azure status entries blame different components (a crashing Host Agent on storage servers versus unhealthy DNS resolver nodes), and neither mentions the other. Microsoft has also not said how many users were affected or which countries outside West Europe saw problems.",
+      "What to do: home and business users do not need to change anything; retry files, chats or meetings that failed during the window, and reopen Office documents you were editing in the browser to check your last changes saved. IT admins should check Service Health in the Microsoft 365 admin center for MO1591835 and Azure Service Health for JR7S-M18, and set up Service Health alerts. Microsoft says it will publish a Post Incident Review after an internal retrospective, generally within 14 days."
+    ],
+    "sources": [
+      {
+        "label": "Azure status history: Azure DNS experiencing issues primarily in West Europe (Tracking ID JR7S-M18)",
+        "url": "https://azure.status.microsoft/en-us/status/history/"
+      },
+      {
+        "label": "TechCrunch: Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams (quotes Microsoft 365 Status, MO1591835)",
+        "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "How Microsoft says the West Europe outage unfolded on December 14, 2026 (UTC). Source: Azure status history JR7S-M18; 17:37 resolution as reported by UC Today from Microsoft 365 Status.",
+          "headers": [
+            "Time (UTC)",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "10:55",
+              "Azure DNS failures begin, mainly West Europe"
+            ],
+            [
+              "11:05",
+              "Automated monitoring alerts engineers"
+            ],
+            [
+              "11:52",
+              "Some services failed over to North Europe"
+            ],
+            [
+              "14:00",
+              "Unhealthy DNS infrastructure removed; recovery begins"
+            ],
+            [
+              "16:00",
+              "Azure DNS impact mitigated"
+            ],
+            [
+              "17:37",
+              "Microsoft 365 incident MO1591835 marked resolved"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Hay Kranen, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer,_the_Netherlands_-_1.jpg"
+    }
+  },
+  {
+    "slug": "ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome",
+    "title": "iOS 27.3 Patches 137 iPhone Flaws, One Already Under Attack in Chrome",
+    "category": "Device Security",
+    "publishedAt": "2026-12-14T20:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-i.jpg",
+    "imageAlt": "A recent iPhone in sage green shown from the back",
+    "excerpt": "iOS 27.3 patches 137 CVEs on iPhone 11 and later. Apple flags none as exploited, but one, a libxslt bug, is on CISA's exploited list after a Chrome exploit.",
+    "keyTakeaways": [
+      "Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026 with fixes for 137 CVEs, alongside macOS Golden Gate 27.3 (268), macOS Tahoe 26.7.4 (205), macOS Sequoia 15.8.4 (211) and iOS 26.7.4 (97). None of Apple's notes say a flaw may have been exploited.",
+      "One iOS 27.3 fix, CVE-2026-125350 in libxslt, is in CISA's Known Exploited Vulnerabilities catalog since November 10 because Google said an exploit for it exists in the wild against Chrome. Apple's iOS 26.7.4, Tahoe and Sequoia notes do not list that fix.",
+      "Apple's notes list no fix for the public hotd0g sandbox escape in siriactionsd and PhotosFileProvider, and credit nobody linked to it. Install iOS 27.3 now (iPhone 11 and later) and keep treating sideloaded file-access tools as risky."
+    ],
+    "body": [
+      "Apple shipped iOS 27.3 and iPadOS 27.3 on December 14, 2026, and its security notes list fixes for 137 CVEs on the iPhone 11 and later and on recent iPads (iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, iPad mini 6th generation and later). The same day brought macOS Golden Gate 27.3 with 268 CVEs, macOS Tahoe 26.7.4 with 205, macOS Sequoia 15.8.4 with 211, iOS and iPadOS 26.7.4 with 97, visionOS 27.3 with 117, tvOS 27.3 with 74 and watchOS 27.3 with 61. The feature side of the update, including the Siri AI usage limits and new Mac controls for AI agents, is in our RC report, /news/apple-macos-27-3-and-ios-27-3-rc-add-ai-agent-locks-and-siri-limits/.",
+      "None of Apple's eight security documents flags any issue as possibly exploited, the wording Apple uses when it knows of attacks. But one fix deserves that weight anyway. CVE-2026-125350, which Apple lists under libxslt as a double free where \"processing maliciously crafted web content may lead to memory corruption,\" is the same CVE that Google patched in Chrome in November, writing that \"Google is aware that an exploit for CVE-2026-125350 exists in the wild.\" CISA added it to its Known Exploited Vulnerabilities catalog on November 10 with a November 24 federal deadline, and it is the only CVE across all of Apple's December 14 releases that appears in that catalog. Apple does not say iPhones were attacked through it. The fix is listed for iOS 27.3, macOS Golden Gate 27.3 and visionOS 27.3, but not in the notes for iOS 26.7.4, macOS Tahoe 26.7.4 or macOS Sequoia 15.8.4.",
+      "The rest of the iOS list is the usual mix, heavy on the browser engine: 27 WebKit and WebKit Storage CVEs, nine kernel fixes and dozens of file and image parsing bugs. A few stand out for owners. A kernel use-after-free (CVE-2026-132409) could let an app \"gain root privileges.\" A BackBoardServices bug (CVE-2026-145401) could let \"an unprivileged app\" log keystrokes in other apps \"including those using secure input mode.\" Two fixes, in TCC (CVE-2026-132413) and FaceTime (CVE-2026-132466), close ways for an app to break out of its sandbox. Of these, only the two sandbox fixes are also listed for iOS 26.7.4, so staying on iOS 26 leaves the root, keystroke and libxslt fixes off your phone, going by Apple's notes.",
+      "What iOS 27.3 does not visibly fix is hotd0g, the public sandbox escape we reported in /news/unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows/. Apple's notes have no entry for siriactionsd, PhotosFileProvider or FileProvider and no credit to its researcher, lostfnm. The only Shortcuts entry (CVE-2026-132450) is a shortcut using sensitive data \"without prompting the user,\" credited to a different researcher, and the Siri path handling fix (CVE-2026-132382) is credited to someone else too. The hotd0g README on GitHub, which says it \"will be updated once it is finally fixed,\" was unchanged as of the evening of December 14. Apple does sometimes fix bugs without listing them, so this is not proof hotd0g still works on 27.3, but nothing Apple has published says it is closed. Apple's TCC sandbox fix does credit Taj C (@forcequitOS), the developer who published the earlier worse_query escape, among four reporters.",
+      "What to do: on an iPhone or iPad, go to Settings, General, Software Update and install iOS 27.3 or iPadOS 27.3. On a Mac, use System Settings, General, Software Update for macOS 27.3, Tahoe 26.7.4 or Sequoia 15.8.4. iPhone XS and XR owners, who are on iOS 18, got no update today; Apple's last for them was iOS 18.7.12 on November 9. Because hotd0g has no listed fix, keep avoiding sideloaded file managers, app-data cleaners and theming tools built on it. For other Apple bugs on CISA's exploited list, see our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "Apple security releases",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      {
+        "label": "Apple, security content of iOS 27.3 and iPadOS 27.3",
+        "url": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "label": "Apple, security content of iOS 26.7.4 and iPadOS 26.7.4",
+        "url": "https://support.apple.com/en-us/150142"
+      },
+      {
+        "label": "Apple, security content of macOS Golden Gate 27.3",
+        "url": "https://support.apple.com/en-us/150143"
+      },
+      {
+        "label": "Apple, security content of macOS Tahoe 26.7.4",
+        "url": "https://support.apple.com/en-us/150144"
+      },
+      {
+        "label": "Apple, security content of macOS Sequoia 15.8.4",
+        "url": "https://support.apple.com/en-us/150145"
+      },
+      {
+        "label": "Google Chrome Releases, Stable Channel Update for Desktop (CVE-2026-125350)",
+        "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "lostfnm, hotd0g (GitHub)",
+        "url": "https://github.com/lostfnm/hotd0g"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key iOS 27.3 security fixes (Apple security notes, December 14, 2026; CISA KEV catalog 2026.12.11)",
+          "headers": [
+            "CVE",
+            "Component",
+            "What Apple says it could allow",
+            "Also in iOS 26.7.4?",
+            "Exploited?"
+          ],
+          "rows": [
+            [
+              "CVE-2026-125350",
+              "libxslt",
+              "Memory corruption from malicious web content",
+              "Not listed",
+              "In CISA KEV (Chrome exploit); Apple: no claim"
+            ],
+            [
+              "CVE-2026-132409",
+              "Kernel",
+              "An app may gain root privileges",
+              "Not listed",
+              "No report"
+            ],
+            [
+              "CVE-2026-145401",
+              "BackBoardServices",
+              "An app may log keystrokes in other apps",
+              "Not listed",
+              "No report"
+            ],
+            [
+              "CVE-2026-132413",
+              "TCC",
+              "An app may break out of its sandbox",
+              "Yes",
+              "No report"
+            ],
+            [
+              "CVE-2026-132466",
+              "FaceTime",
+              "A malicious app may break out of its sandbox",
+              "Yes",
+              "No report"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Ahmad Ali Karim, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sage_iPhone_17.jpg"
+    }
+  },
+  {
     "slug": "etherscan-says-hackers-breached-its-servers-through-microsoft-iis-flaws",
     "title": "Etherscan Says Hackers Breached Its Servers Through Microsoft IIS Flaws",
     "category": "Device Security",
@@ -981,7 +1261,8 @@
       "The iOS sandbox is the wall that keeps each app inside its own folder. According to the researcher's write-up, hotd0g gets around it with two bugs. The first is in siriactionsd, the background service that runs and syncs Shortcuts. One of its functions, resolveBookmarkData, resolves file bookmarks for any app that asks, skipping the permission check (allowFileBookmarksAccess) that its sister functions use. The second is a path traversal in PhotosFileProvider that reaches out of its own folder into other apps' data. Together they let an ordinary app read and write anything owned by the user account under /private/var/mobile/Containers, /private/var/mobile/Media and /private/var/mobile/Library. The researcher says Keychain, TCC (the privacy permissions database) and live Health data are excluded.",
       "For owners, the risk is a malicious or compromised app quietly copying what other apps keep in their own folders: chat databases, cached documents, login tokens, and for crypto users, any wallet data stored as files rather than in the Keychain. The code is spreading fast. The original repository had 608 stars and 161 forks by midday on December 14, and more than 20 other public GitHub projects created since December 11 use the name, mostly file managers, app-data backup tools and customization hacks. The researcher says they reported the flaw to Apple on July 24, 2026 and published after the report stalled for five months.",
       "Apple has not commented. Its security releases page (support.apple.com/100100) shows no iOS update since iOS 27.2.1 and 26.7.3 on November 9, and neither release note mentions a sandbox escape. Apple's developer releases page still lists iOS 27.3 as RC build 24C65 from December 7. We covered that RC in /news/apple-macos-27-3-and-ios-27-3-rc-add-ai-agent-locks-and-siri-limits/. The public 27.3 release is expected around now. Whether it fixes hotd0g will only be clear once Apple posts its security notes, and the researcher says the GitHub page will be updated when a fix lands.",
-      "What to do now: delete apps installed outside the App Store, through AltStore, SideStore or enterprise profiles, especially \"no jailbreak\" file browsers, app-data cleaners and theming tools, because several are built on this exploit or its November predecessor, worse_query. Install iOS 27.3 or later as soon as it appears in Settings, General, Software Update, then check Apple's notes for a Shortcuts or FileProvider fix. If you keep a crypto wallet recovery phrase in a note, screenshot or app file on your iPhone, move it offline. For Apple bugs that are confirmed to be under attack, see our /security/ hub."
+      "What to do now: delete apps installed outside the App Store, through AltStore, SideStore or enterprise profiles, especially \"no jailbreak\" file browsers, app-data cleaners and theming tools, because several are built on this exploit or its November predecessor, worse_query. Install iOS 27.3 or later as soon as it appears in Settings, General, Software Update, then check Apple's notes for a Shortcuts or FileProvider fix. If you keep a crypto wallet recovery phrase in a note, screenshot or app file on your iPhone, move it offline. For Apple bugs that are confirmed to be under attack, see our /security/ hub.",
+      "Update, December 14, 2026: Apple released iOS 27.3 tonight with fixes for 137 CVEs (see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/). Its security notes have no entry for siriactionsd, PhotosFileProvider or FileProvider and no credit to lostfnm, and the hotd0g README still says it will be updated once the flaw is fixed. A silent fix cannot be ruled out, but Apple has not documented one, so the advice above still stands."
     ],
     "sources": [
       {
