@@ -1,5 +1,260 @@
 [
   {
+    "slug": "xbox-reverses-2-day-suspensions-triggered-by-a-profane-gta-vi-achievement",
+    "title": "Xbox Reverses 2-Day Suspensions Triggered by a Profane GTA VI Achievement",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-14T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/xbox-reverses-2-day-suspensions-triggered-by-a-profane-gta-v.jpg",
+    "imageAlt": "Xbox Series X console standing in front of its retail box",
+    "imageCredit": {
+      "text": "Photo: Der. Bellemer, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_2.jpg"
+    },
+    "excerpt": "Xbox Support says its systems wrongly suspended accounts after a profane GTA VI achievement auto-posted to profiles and drew player reports. A fix is out and suspensions are being removed.",
+    "keyTakeaways": [
+      "On December 14, 2026, a Microsoft spokesperson told Windows Central that some Xbox accounts \"were incorrectly suspended by our systems\" after achievements containing profanity were automatically shared online.",
+      "The trigger was the GTA VI Chapter 2 achievement \"T*ts A** Drug Money\", which unlocks during the story and, by default, posts to an adult account's public Xbox activity feed. Windows Central reports affected players got 2-day enforcement actions.",
+      "Microsoft says it has issued a fix and \"began removing any suspensions that were given for this reason.\" It gave no count of affected accounts and did not say whether related strikes are also cleared."
+    ],
+    "body": [
+      "Xbox has admitted that its enforcement systems wrongly suspended players of Grand Theft Auto VI, and says it is undoing the penalties. A Microsoft spokesperson told Windows Central early on December 14, 2026: \"Some XBOX accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online. We've since issued a fix and began removing any suspensions that were given for this reason.\" Windows Central added the statement to its story at 3:30 AM CEST that morning.",
+      "The achievement at the center of it is named \"T*ts A** Drug Money\" (censored here). According to Windows Central's Jez Corden, it pops automatically during Chapter 2 of GTA VI and, by default, is shared to the player's Xbox network profile and activity feed. Other users could then report that feed post for profanity, and the automated system acted on the reports, even though the player had done nothing beyond progressing through the story of a game Microsoft sells on its own store. Corden says his podcast co-host was among \"many others\" who received a 2-day \"enforcement action\".",
+      "Xbox has not said how many accounts were hit. Its statement also does not say whether players need to do anything, so the reversal appears to be handled on Xbox's side. What it leaves open is the record: Xbox runs a strike-based enforcement system, and the statement does not say whether strikes attached to these suspensions are removed along with the suspension itself. Microsoft did not describe the \"fix\" it mentions.",
+      "If you were suspended after unlocking the achievement, check your account's enforcement history (enforcement.xbox.com redirects to it on Xbox Support) over the next few days to confirm the suspension is gone, and file a case review there if it is still listed. If you want to avoid a repeat with other games, Windows Central's workaround is to limit what your profile shares: on the console, open Settings, then General, Online Safety & Family, Privacy & Online Safety, Xbox Privacy, View Details & Customize. Set \"Others can see your activity feed\" (under Communication & Multiplayer), \"Others can see your game and app history\" (under Online Status & History) and \"Others can see your captures on Xbox\" (under Game Content) to \"Only me\". The achievement itself stays unlocked either way.",
+      "Windows Central's Jez Corden says Microsoft has a history of banning users for spurious reasons without explaining why. Xbox has not said whether it will change how profane achievement names are shared or reported. For more gaming and device coverage, see /news/."
+    ],
+    "sources": [
+      {
+        "label": "Windows Central (Jez Corden), with Microsoft spokesperson statement",
+        "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Some XBOX accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online.",
+          "attribution": "Microsoft spokesperson",
+          "role": "Statement to Windows Central, December 14, 2026"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "dropbear-ssh-flaw-can-leak-a-routers-key-in-about-1500-connections",
+    "title": "Dropbear SSH Flaw Can Leak a Router's Key in About 1,500 Connections",
+    "category": "Device Security",
+    "publishedAt": "2026-12-14T08:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/dropbear-ssh-flaw-can-leak-a-routers-key-in-about-1500-conne.jpg",
+    "imageAlt": "A Linksys home Wi-Fi router of the kind that can run OpenWrt and Dropbear",
+    "excerpt": "Dropbear 2026.95, released December 9, fixes CVE-2026-146431, a timing leak that can expose a device's ECDSA SSH key. On 32-bit routers, about 1,500 connections can be enough.",
+    "keyTakeaways": [
+      "CVE-2026-146431 affects Dropbear SSH from 2013.62 up to 2026.94 and is fixed in 2026.95, released December 9, 2026. It carries a CVSS 3.1 score of 8.7 (High).",
+      "A timing difference of around 200 microseconds in ECDSA signing (an elliptic-curve signature type used for SSH keys) lets an attacker on the network rebuild the private key. For the common P-256 curve that takes about 1,300 to 2,000 connections on 32-bit hardware, typical of routers, versus 1.3 to 2.0 million on 64-bit.",
+      "CISA's December 9 assessment lists exploitation as none. OpenWrt merged the update on December 10 but has not shipped it in a tagged release yet, and updating does not replace a key that may already have leaked."
+    ],
+    "body": [
+      "Dropbear, the small SSH server built into many home routers, OpenWrt builds and other embedded Linux devices, released version 2026.95 on December 9, 2026 with a fix for CVE-2026-146431. The project's changelog describes a \"network-visible timing variation in ecdsa signing that could expose private keys.\" The CVE record lists every version from 2013.62 up to (but not including) 2026.95 as affected, scores it 8.7 (High) on CVSS 3.1, and classifies it as CWE-208, an observable timing discrepancy. The flaw was reported by Lukas Gerlach.",
+      "The bug sits in libtomcrypt, the crypto library Dropbear bundles. According to the fix commit, the code that generates the one-time secret behind each ECDSA signature skips work when the top bits of that secret are zero, a difference of \"around 200us on a modern desktop CPU, enough to be observable over the internet.\" Each fast signature leaks a few bits, and with enough of them a standard lattice attack recovers the long-term key. An attacker just has to keep opening SSH connections and timing the server's responses, without logging in. Dropbear's own estimates show how much hardware matters: for a P-256 key, about 1,300 to 2,000 signatures on a 32-bit system versus 1.3 to 2.0 million on a 64-bit one. Many router chips are 32-bit, which puts them in the cheapest group.",
+      "With the stolen host key, an attacker can pose as your router to anyone who connects over SSH, and the client shows no warning about a changed key. The CVE record notes that user authentication keys can be exposed too, when Dropbear's own client signs with an ECDSA key. Only ECDSA keys are affected, so a device that presents only RSA or Ed25519 host keys is not exposed to this bug. OpenWrt's startup script, however, generates a host key for every type the build supports, and OpenWrt 25.12 enables ECDSA by default except on devices with very small flash. Because the SSH client picks which host key type it asks for, an attacker can request ECDSA signatures even if you never use them.",
+      "Patches are moving through the ecosystem. OpenWrt merged Dropbear 2026.95 into its main branch on December 10 and into the 25.12 stable branch on December 11. The newest tagged release, 25.12.6 from October 18, still predates the fix. The older 24.10 branch still uses Dropbear 2024.86, where elliptic-curve support is an off-by-default build option. Debian fixed Debian 12 on December 13 with dropbear 2022.83-1+deb12u4 and libtomcrypt 1.18.2-6+deb12u1, and says the full fix needs both packages. Builds that link Dropbear against a system copy of libtomcrypt need that library patched as well. The new release also makes dropbearkey generate P-384 ECDSA keys by default instead of Ed25519, and P-384 keys need far more signatures to attack than P-256.",
+      "What to do: check your Dropbear version (running \"ssh -v\" against the device prints a banner such as dropbear_2024.86), and install router firmware that includes Dropbear 2026.95 once your vendor or OpenWrt ships it. Upgrading does not replace an existing key. On OpenWrt, delete /etc/dropbear/dropbear_ecdsa_host_key after updating and restart Dropbear, and the startup script will generate a new one. Expect a changed-key warning in your SSH client. Until you can update, keep SSH off the internet-facing (WAN) side and limit it to your local network. Rotate any ECDSA user keys you have used with Dropbear's client.",
+      "CISA's December 9 assessment in the CVE record lists exploitation as \"none\" and the flaw as not automatable, and it is not in the agency's Known Exploited Vulnerabilities catalog, which our /security/ hub tracks. The 2026.95 release also fixes an out-of-bounds read in the -m and -c options, several scp issues and a bypass in which authorized_keys restrictions failed to block Unix socket forwarding."
+    ],
+    "sources": [
+      {
+        "label": "Dropbear CHANGES (2026.95 release notes)",
+        "url": "https://matt.ucc.asn.au/dropbear/CHANGES"
+      },
+      {
+        "label": "CVE-2026-146431 record (CVE.org)",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146431"
+      },
+      {
+        "label": "NVD: CVE-2026-146431",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146431"
+      },
+      {
+        "label": "Dropbear fix commit 851c0bd (GitHub)",
+        "url": "https://github.com/mkj/dropbear/commit/851c0bd19f2bf57c9983c1a0b2a7da9939cbdb87"
+      },
+      {
+        "label": "OpenWrt pull request 27374: dropbear update to 2026.95",
+        "url": "https://github.com/openwrt/openwrt/pull/27374"
+      },
+      {
+        "label": "Debian LTS advisory DLA-4986-1 (dropbear)",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00029.html"
+      },
+      {
+        "label": "Debian LTS advisory DLA-4985-1 (libtomcrypt)",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00028.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Signatures needed to recover a Dropbear ECDSA key, by curve and hardware (Dropbear's estimates)",
+          "headers": [
+            "Curve",
+            "32-bit device",
+            "64-bit device"
+          ],
+          "rows": [
+            [
+              "P-256",
+              "~1,300 to 2,000",
+              "~1.3M to 2.0M"
+            ],
+            [
+              "P-384",
+              "~26M to 31M",
+              "~335M to 420M"
+            ],
+            [
+              "P-521",
+              "~5M to 6M",
+              "~30 trillion"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "CVE-2026-146431 fix status as of December 14, 2026",
+          "headers": [
+            "Software",
+            "Affected",
+            "Fixed in",
+            "Fix date",
+            "Exploited?"
+          ],
+          "rows": [
+            [
+              "Dropbear (upstream)",
+              "2013.62 to 2026.94",
+              "2026.95",
+              "Dec 9, 2026",
+              "None known (CISA, Dec 9)"
+            ],
+            [
+              "OpenWrt",
+              "25.12.6 and earlier releases",
+              "2026.95 on main and 25.12 branches, no tagged release yet",
+              "Dec 10 to 11, 2026",
+              "None known"
+            ],
+            [
+              "Debian 12 dropbear",
+              "before 2022.83-1+deb12u4",
+              "2022.83-1+deb12u4 (plus libtomcrypt fix)",
+              "Dec 13, 2026",
+              "None known"
+            ],
+            [
+              "Debian 12 libtomcrypt",
+              "before 1.18.2-6+deb12u1",
+              "1.18.2-6+deb12u1",
+              "Dec 13, 2026",
+              "None known"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Kent Madsen, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Linksys_1900_ACS,_1.jpg"
+    }
+  },
+  {
+    "slug": "wikipedias-hardware-bill-triples-to-13-million-as-ai-hogs-memory-chips",
+    "title": "Wikipedia's Hardware Bill Triples to $13 Million as AI Hogs Memory Chips",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-14T08:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Earnings Desk",
+    "image": "/images/wikipedias-hardware-bill-triples-to-13-million-as-ai-hogs-me.jpg",
+    "imageAlt": "Rows of Wikimedia Foundation servers in a data center rack",
+    "excerpt": "The Wikimedia Foundation says its hardware costs have tripled since December 2025, with server purchases jumping from $4 to $5 million a year to $13 million this fiscal year.",
+    "keyTakeaways": [
+      "In a December 11, 2026 post, the Wikimedia Foundation says its hardware costs have tripled since December 2025, blaming a global shortage of memory chips, processors and storage driven by AI data centers.",
+      "Annual hardware purchases ran $4 to $5 million for the last couple of years and are rising to $13 million this fiscal year, for roughly 2,500 self-hosted servers behind Wikipedia and its sister sites.",
+      "Its FY26-27 plan budgets $116.5 million for technology, up from $99.8 million, while AI bot and scraper traffic adds load; the Foundation is buying early, adding suppliers and keeping hardware longer."
+    ],
+    "body": [
+      "The Wikimedia Foundation, the non-profit that runs Wikipedia, said on December 11, 2026 that \"Our hardware costs have tripled since December 2025 with no sign of easing in the near future.\" In a post on its Diff blog, the Foundation puts numbers on it: \"For the last couple of years, we have spent $4 to $5 million annually on hardware purchases alone, now rising to $13 million this fiscal year, with costs likely increasing further in the future.\" That figure covers equipment only. Rack space, power, cooling, network connectivity and data center staff are extra.",
+      "The Foundation names two causes. The first is the market: it says hardware prices have \"skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers.\" The post does not break the increase down by component, so it gives no separate RAM, SSD or CPU price figures. The second is AI traffic: \"AI bot and scraper traffic has driven up costs over the last two years,\" and even with better filtering, spikes in automated traffic still threaten to consume a disproportionate share of resources.",
+      "Wikimedia feels this more directly than most websites because it does not rent cloud capacity. It hosts all of its projects, including Wikipedia in more than 300 languages and Wikimedia Commons, on approximately 2,500 of its own servers, which it says has kept costs down and protected user privacy. The bill is also set to grow: new reader and editor features need more server capacity, and a plan to host large language models for trusted community developers will require more hardware, \"in this case also including GPUs.\"",
+      "The pressure shows in the budget. The Foundation's FY26-27 annual plan on Meta-Wiki budgets $116.5 million for Investment in Technology, up from $99.8 million in FY25-26 (about 17% more), making it 48% of a $240.0 million total budget. The plan says technology covers bot detection \"to manage the increased load from scraping\" and \"the costs of running our data centers.\" To stretch the money, the Foundation says it has added suppliers, standardized server configurations to buy in bulk, bought equipment up front to lock in prices, substituted components that are easier to source, and is weighing which servers to keep longer and which to retire early.",
+      "The same squeeze hits people buying gadgets, and the Foundation opens its post by pointing to the \"great sticker shock of 2026\" on smartphones, game consoles and laptops. Government data backs that up: as we reported in /news/bls-cpi-us-computer-prices-up-10-5-percent-year-to-november-2026/, the US consumer price index for computers rose 10.5% in the year to November 2026, nearly three times overall inflation. Graphics cards are feeling it too, per /news/desktop-gpu-shipments-drop-9-9-percent-in-q3-2026-as-ai-memory-costs-surge/. The Foundation's own outlook for its purchases is \"no sign of easing in the near future.\"",
+      "For Wikipedia readers nothing changes today, and the Foundation does not announce cuts. It does warn that it expects \"these escalating costs to have more far-reaching implications for Foundation spending in the coming years,\" and that, unlike tech companies, it \"can not simply turn to investors\" to pay for servers. For other chip and hardware company finances, see /companies/."
+    ],
+    "sources": [
+      {
+        "label": "Wikimedia Foundation, Diff: Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+        "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+      },
+      {
+        "label": "Wikimedia Foundation Annual Plan 2026-2027: Budget Overview (Meta-Wiki)",
+        "url": "https://meta.wikimedia.org/wiki/Wikimedia_Foundation_Annual_Plan/2026-2027/Budget_Overview"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Wikimedia Foundation hardware and technology spending",
+          "headers": [
+            "Item",
+            "Before",
+            "Now"
+          ],
+          "rows": [
+            [
+              "Hardware purchases",
+              "$4M to $5M a year (last couple of years)",
+              "$13M (this fiscal year)"
+            ],
+            [
+              "Investment in Technology budget",
+              "$99.8M (FY25-26)",
+              "$116.5M (FY26-27)"
+            ],
+            [
+              "Total annual budget",
+              "$208.5M (FY25-26)",
+              "$240.0M (FY26-27)"
+            ],
+            [
+              "Self-hosted servers",
+              "n/a",
+              "About 2,500"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Ongoing price increases have meant that the goal posts for budgeting keep shifting rapidly.",
+          "attribution": "Marzanne Collins",
+          "role": "Director of Program Management, Wikimedia Foundation"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: VGrigas (WMF), CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-63.jpg"
+    }
+  },
+  {
     "slug": "leaked-hdcp-2x-keys-in-303-monitors-let-a-researcher-decrypt-hdmi-video",
     "title": "Leaked HDCP 2.x Keys in 303 Monitors Let a Researcher Decrypt HDMI Video",
     "category": "Device Security",
