@@ -41,3 +41,11 @@ The December 14 follow-up compared all 83 public power-bank and battery codes wi
 The original fingerprint for a direct match stays stable. A related case receives a distinct fingerprint so a change from related to direct is reviewable. The coverage test compares IDs, dates and URLs against the source data. Check both direct and related groups during the pending browser review.
 
 The full follow-up suite including refresh fixtures passed in 209.1 seconds. The 109-page build took 17.84 seconds. Twelve glossary warnings remained. The offline copy cleared the content-length warning. All 41 newsroom checks passed. Browser discovery remained empty.
+
+## Production release
+
+On December 14 the owner authorized production publishing. Built from the same source and public assets as local commit 3c45bfe after the newsroom's 3130f38 update. Used the existing Cloudflare Pages project gadgetquant and main branch. Deployment 88b20f04 replaced 6d3b6615. The release was a direct upload of the isolated build. No newsroom stamping or GitHub push occurred.
+
+The release build generated 111 HTML files including the 404 page. All 43 news stories passed preflight and post-build QA. Twelve existing glossary warnings remained. The public domain returned all 110 index pages, the RSS feed, news sitemap, sitemap index and search index. The comparison required identical bytes or matching main content after accounting for Cloudflare's email protection markup and script. All 114 checks passed. The two production recall pages also passed the rendered HTML tests against all 170 board records, 112 historical notices and 83 model codes.
+
+Chrome now connects. A saved block for the local preview prevented a browser session on that site. HTTP and scripted checks do not verify keyboard navigation, the mobile layout, zoom or assistive technology. Keep the remaining M1 review open.
