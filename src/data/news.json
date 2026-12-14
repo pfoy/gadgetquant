@@ -1,5 +1,407 @@
 [
   {
+    "slug": "meta-blames-internal-system-for-instagram-facebook-whatsapp-outage",
+    "title": "Meta Blames Internal System as Instagram Outage Tops 180,000 Reports",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-14T11:55:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/meta-blames-internal-system-for-instagram-facebook-whatsapp-.jpg",
+    "imageAlt": "A hand holding a smartphone with a messaging app chat open on screen",
+    "excerpt": "Instagram, Facebook and WhatsApp failed for hours overnight. Meta says a technical issue in an internal system was to blame, not a cyber attack, and that service is restored.",
+    "keyTakeaways": [
+      "Problem reports began spiking around 11:15 p.m. ET on Sunday, December 13 (05:15 CET Monday). CNBC cited more than 180,000 Downdetector reports for Instagram and about 40,000 for Facebook, with WhatsApp and Meta's Muse AI agent also flagged.",
+      "Meta spokesperson Andy Stone wrote on X that \"A technical issue in an internal system disrupted some of our services\" and that \"This was not a cyber attack.\" Meta says the issue is resolved.",
+      "By about 6:40 a.m. ET Monday, reports had fallen below 200 for Instagram and about 100 for Facebook. Reinstalling or clearing app data would not have helped, since the fault was on Meta's side."
+    ],
+    "body": [
+      "Instagram, Facebook and WhatsApp stopped working properly for large numbers of people overnight from Sunday, December 13 into Monday, December 14, and Meta now says the cause was a failure inside its own systems. \"A technical issue in an internal system disrupted some of our services,\" Meta spokesperson Andy Stone wrote on X on Monday, as reported by CNBC. \"This was not a cyber attack.\" He said the company resolved the issue and apologized. Meta has not said which system failed or how many accounts were affected.",
+      "The trouble showed up first in user reports. Android Authority, tracking Downdetector, said the spike began around 9:45 a.m. India time, which is 11:15 p.m. ET Sunday (05:15 CET Monday), and that US Instagram reports passed 30,000 within minutes against a normal baseline of 14. Reuters, in a report carried by NBC News, put US Instagram reports at 34,000 at about 11:45 p.m. ET, with users in the US, Britain, Spain, India and Australia reporting problems. CNBC counted more than 180,000 Instagram reports and about 40,000 for Facebook from around midnight ET. Downdetector also logged complaints about WhatsApp and Meta's AI agent Muse. These are user-submitted reports, not a count of affected accounts.",
+      "What people saw depended on the app. CNBC found that images would not send on WhatsApp, some Facebook feeds would not load, and some Instagram profiles showed the screen normally shown to brand-new users. Android Authority reported WhatsApp messages stuck on the pending clock icon, WhatsApp Web and linked devices failing to connect, and Instagram and Facebook feeds that would not refresh or upload posts. In India, Downdetector's breakdown showed 58% of WhatsApp complaints were about messaging. Businesses were hit too: Meta's business status page reported \"high disruptions\" to parts of the WhatsApp Business Platform, including the Marketing Messages API and Coexistence messaging, and Facebook Ads Manager and the Marketing API were also affected, according to Reuters.",
+      "Meta's first response came while the outage was still running. \"We're aware that some people are having trouble accessing Meta platforms,\" the company told CNBC in a statement that also said it was working to restore service and apologized for the inconvenience. By about 2:31 a.m. ET, Reuters said US Instagram reports had dropped to just over 400, and by around 6:40 a.m. ET CNBC counted fewer than 200 for Instagram and about 100 for Facebook. Meta's business status page later marked the WhatsApp Business Platform issues as resolved, according to Reuters.",
+      "What to do: if an app still misbehaves, close and reopen it or check for a pending update, but there is no need to reinstall Instagram, Facebook or WhatsApp or clear their data. Android Authority noted that neither step helps when the fault is on Meta's servers, and switching between Wi-Fi and mobile data made no difference for WhatsApp users during the outage. Messages that sat on the clock icon should send on their own once the app reconnects, so check important chats for anything stuck. For urgent contact during a future Meta outage, fall back to SMS, RCS or another messaging app. More explainers are in our /guides/."
+    ],
+    "sources": [
+      {
+        "label": "CNBC, Meta outage disrupts Instagram, Facebook and WhatsApp (Dec 14, 2026)",
+        "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+      },
+      {
+        "label": "NBC News (Reuters), Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+        "url": "https://www.nbcnews.com/tech/tech-news/meta-outages-instagram-whatsapp-facebook-down-rcna614459"
+      },
+      {
+        "label": "Android Authority, WhatsApp, Instagram, and Facebook are down for thousands of users (Updated: Meta responds)",
+        "url": "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/"
+      },
+      {
+        "label": "Meta status page for business products",
+        "url": "https://metastatus.com/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How the December 13 to 14 Meta outage unfolded (times ET; Downdetector counts are user reports as cited by each outlet)",
+          "headers": [
+            "Time (ET)",
+            "What happened",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Sun 11:15 p.m.",
+              "Report spike begins; US Instagram reports pass 30,000 within minutes",
+              "Android Authority"
+            ],
+            [
+              "Sun 11:45 p.m.",
+              "34,000 US Instagram reports",
+              "Reuters via NBC News"
+            ],
+            [
+              "From ~12:00 a.m.",
+              "180,000+ Instagram and ~40,000 Facebook reports",
+              "CNBC"
+            ],
+            [
+              "Mon 1:25 a.m.",
+              "Meta tells CNBC it is aware of access problems",
+              "CNBC"
+            ],
+            [
+              "Mon 2:31 a.m.",
+              "US Instagram reports down to 400+",
+              "Reuters via NBC News"
+            ],
+            [
+              "Mon 6:40 a.m.",
+              "Under 200 Instagram, ~100 Facebook reports",
+              "CNBC"
+            ],
+            [
+              "Later Monday",
+              "Meta's Andy Stone: internal system issue, not a cyber attack, resolved",
+              "CNBC"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "quote": {
+          "text": "A technical issue in an internal system disrupted some of our services. This was not a cyber attack.",
+          "attribution": "Andy Stone",
+          "role": "Spokesperson, Meta (post on X, as reported by CNBC)"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Santeri Viinamäki, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:WhatsApp_chatting.jpg"
+    }
+  },
+  {
+    "slug": "bloomberg-says-apple-will-ship-more-iphones-than-ever-in-2027-plus-glasses",
+    "title": "Bloomberg Says Apple Will Ship More iPhones Than Ever in 2027, Plus Glasses",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-14T11:50:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/bloomberg-says-apple-will-ship-more-iphones-than-ever-in-202.jpg",
+    "imageAlt": "The iPhone 17, iPhone Air, iPhone 17 Pro and iPhone 17 Pro Max side by side",
+    "excerpt": "Bloomberg reports Apple is planning its biggest product year for the iPhone's 20th anniversary in 2027: more new iPhones than any year before (six models, by our count of the report), its first smart glasses, and new iPads, Macs and Watches.",
+    "keyTakeaways": [
+      "Bloomberg's Mark Gurman reports Apple will release more new iPhones in 2027 than in any prior year; his roadmap lists six: iPhone 18, 18e, Air 2, 20 Pro, 20 Pro Max and Duo 2.",
+      "Gurman expects Apple's first smart glasses to be unveiled at WWDC in June 2027; earlier Bloomberg reporting put shipments in late 2027.",
+      "This is a report, not an Apple announcement: Apple does not comment on unreleased products, and Gurman writes that the plans could change as release dates get closer."
+    ],
+    "body": [
+      "Apple is planning its \"biggest-ever new product cycle\" for 2027, timed to the iPhone's 20th anniversary, Bloomberg's Mark Gurman reported in his Power On newsletter on December 13, 2026. According to coverage of the newsletter by MacRumors, 9to5Mac and iPhone in Canada, Gurman says Apple will release more new iPhones in 2027 than in any year before, and that the year should also bring the company's first smart glasses. Apple has not announced any of these products and does not comment on future plans.",
+      "The iPhone schedule comes in three waves, per the report. By March, Apple plans an iPhone 18 and an iPhone 18e, which Gurman says are not \"particularly significant upgrades.\" An iPhone Air 2 is expected in the spring with an A20 Pro chip and a second rear camera. In the fall come the iPhone 20 Pro, iPhone 20 Pro Max and iPhone Duo 2, the second-generation foldable. Gurman describes the Pro models as major overhauls with \"nearly invisible bezels and glass that curves around all four edges of the devices.\" A new entry-level iPhone is reportedly pushed to 2028.",
+      "The smart glasses are part of a group of Siri-centered AI devices that also includes a tabletop robot, AirPods with cameras and a home sensor hub. \"I expect at least the glasses to be unveiled at the company's Worldwide Developers Conference in June,\" Gurman wrote. In July, he reported that Apple aims to begin shipping the glasses in late 2027, with speakers and microphones for music, calls and Siri-announced notifications, like Meta's Ray-Ban glasses. He also raised doubts about whether Apple's AI models will be ready in time.",
+      "The rest of the lineup is broad. Gurman expects new entry-level iPad, iPad Air and iPad Pro models in the first half of 2027, with an OLED display for the iPad Air and two new Apple Pencils. On the Mac side, he lists a faster MacBook Neo and updated MacBook Air early in the year, plus MacBook Pro models built on M7 chips; he does not expect an M7 Ultra until 2028, so a new Mac Studio looks unlikely next year. For the Apple Watch, he says full redesigns of the Series, Ultra and SE models are all possibilities, alongside a watchOS rethink centered on health tracking.",
+      "Software is changing for the new hardware too. Gurman reports Apple is working on a \"multitasking rethink\" for iOS 28 to take advantage of bigger iPhone screens, naming the iPhone Duo and next-generation Pro models, and expects multitasking and app-switching features to be among the main offerings at WWDC in June. Current iPhone Duo multitasking is limited, and 9to5Mac notes the need for better picture-in-picture on the foldable.",
+      "For buyers, the practical read is timing. If the report holds, anyone shopping for a base iPhone or entry iPad in early 2027 will see modest spec bumps, while the big design changes land in the fall. Gurman cautions that \"Apple's final plans could change as release dates get closer.\" For Apple's financial picture, see our /companies/aapl/."
+    ],
+    "sources": [
+      {
+        "label": "Bloomberg: Power On, Mark Gurman (Dec. 13, 2026, paywalled)",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking"
+      },
+      {
+        "label": "MacRumors: Apple Reportedly Plans to Release These New Products by March",
+        "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+      },
+      {
+        "label": "MacRumors: iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
+        "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/"
+      },
+      {
+        "label": "iPhone in Canada: Apple's 2027 Plans, roadmap from Power On",
+        "url": "https://www.iphoneincanada.ca/2026/12/13/apple-2027-roadmap-iphone-20-glasses-m7-ios-28/"
+      },
+      {
+        "label": "9to5Mac: iOS 28 could revamp iPhone multitasking, per report",
+        "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      },
+      {
+        "label": "MacRumors: Apple Aims to Release These New Macs Next Year",
+        "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      },
+      {
+        "label": "MacRumors: Two New Apple Pencils Expected Alongside Three New iPads",
+        "url": "https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/"
+      },
+      {
+        "label": "9to5Mac: Apple planning multiple Apple Watch redesigns in 2027",
+        "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      },
+      {
+        "label": "MacRumors: Apple planning to unveil smart glasses at WWDC 2027 (July 2026)",
+        "url": "https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple's reported 2027 lineup. Source: Bloomberg, Mark Gurman, Power On (Dec. 13, 2026), via MacRumors, 9to5Mac and iPhone in Canada. Not confirmed by Apple.",
+          "headers": [
+            "Product",
+            "Reported timing",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "iPhone 18 and iPhone 18e",
+              "By March 2027",
+              "Not significant upgrades, per Gurman"
+            ],
+            [
+              "iPhone Air 2",
+              "Spring 2027",
+              "A20 Pro chip, second rear camera"
+            ],
+            [
+              "iPhone 20 Pro and 20 Pro Max",
+              "Fall 2027",
+              "Near-invisible bezels, glass curved on all four edges"
+            ],
+            [
+              "iPhone Duo 2",
+              "Fall 2027",
+              "Second-generation foldable"
+            ],
+            [
+              "Smart glasses",
+              "Unveil at WWDC, June 2027",
+              "Apple's first; shipping aimed for late 2027"
+            ],
+            [
+              "iPad, iPad Air, iPad Pro",
+              "First half 2027",
+              "OLED iPad Air; two new Apple Pencils"
+            ],
+            [
+              "MacBook Neo, Air, Pro",
+              "Through 2027",
+              "M7 chips in MacBook Pro; no M7 Ultra until 2028"
+            ],
+            [
+              "Apple Watch",
+              "2027",
+              "Series, Ultra and SE redesigns possible"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Premeditated, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_17,_Air,_17_Pro,_and_Pro_max.jpg"
+    }
+  },
+  {
+    "slug": "sapphire-japan-tells-radeon-buyers-not-to-wait-as-card-prices-keep-rising",
+    "title": "Sapphire Japan Tells Radeon Buyers Not to Wait as Card Prices Keep Rising",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-14T11:45:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/sapphire-japan-tells-radeon-buyers-not-to-wait-as-card-price.jpg",
+    "imageAlt": "DisplayPort, HDMI and DVI outputs on the bracket of a Sapphire Radeon graphics card",
+    "excerpt": "Sapphire's official Japan account told PC builders not to wait too long to buy Radeon cards, after a Nitro+ RX 9070 XT climbed from $700 to $1,200 on Amazon this year.",
+    "keyTakeaways": [
+      "On December 14, 2026, Sapphire Technology Japan (@SapphireTech_JP, the X account linked from Sapphire's Japanese website) posted a message Tom's Hardware machine-translated as telling PC builders \"don't wait too long.\" It names no models, prices or dates.",
+      "Amazon price-tracker data compiled by Tom's Hardware shows the Sapphire Pulse RX 9060 XT 16GB going from $365 in early 2026 to $750 now, and the Nitro+ RX 9070 XT from $700 to $1,200.",
+      "TrendForce expects graphics memory prices to keep rising as suppliers cut GDDR6 and GDDR7 output stays limited. Its base case has DRAM price increases narrowing through 2027 and declines only from early 2028."
+    ],
+    "body": [
+      "Sapphire, one of AMD's biggest graphics card partners, is hinting that Radeon prices are about to rise again. On December 14, 2026, its Japanese X account, @SapphireTech_JP (the account Sapphire's own Japanese website links to), posted a message that Tom's Hardware machine-translated as telling PC builders \"don't wait too long.\" According to Tom's Hardware, the post opens by commenting on Radeon pricing trends and carries photos of Sapphire's current lineup, from the Pulse RX 9050 8GB and Pulse RX 9060 XT 16GB up to the Pure and Nitro+ RX 9070 XT. The wording is deliberately vague. It names no model, no price, no percentage and no date, and it is a company social media post, not a statement from a named executive.",
+      "The warning lands after a year of steep increases. Amazon price-tracker data compiled by Tom's Hardware shows the Sapphire Pulse RX 9060 XT 16GB at $365 in early 2026, $450 by mid-year and $750 now, roughly double. The Nitro+ RX 9070 XT went from $700 to $800 to $1,200 over the same period. Tom's Hardware says it has \"no idea of the scale\" of the rise Sapphire is hinting at, and that the account is probably talking about prices in Asia, though it expects any increase to reach US and European shelves in the coming months.",
+      "The cause is memory. In its September 30 outlook, TrendForce said conventional DRAM contract prices would rise 10 to 15% quarter on quarter in the fourth quarter of 2026, and that graphics DRAM prices would keep rising because suppliers are scaling back GDDR6 production and exiting that market, while GDDR7 output stays limited as advanced factory capacity is moved to server memory. TrendForce says GDDR7 demand is now driven mainly by AI chips. Radeon RX 9000 cards use GDDR6, so a shrinking GDDR6 supply hits AMD's partners directly.",
+      "Retail data already shows the squeeze. Jon Peddie Research counted desktop graphics card shipments down 9.9% in the third quarter as memory and component costs rose (see /news/desktop-gpu-shipments-drop-9-9-percent-in-q3-2026-as-ai-memory-costs-surge/), and the official US price index for computers and peripherals was up 10.5% in the year to November (see /news/bls-cpi-us-computer-prices-up-10-5-percent-year-to-november-2026/). A claim circulating this week that NVIDIA and AMD GPU prices will rise 15% in 2027 could not be traced to a named company, board partner or research firm, so we have left it out.",
+      "For a buyer, the question is timing. Sapphire's own advice is not to wait too long, and Tom's Hardware's buying guide has said since November that with \"further price increases likely, now is the time to buy if you have to.\" The longer view is less bleak: in its November 27 outlook, TrendForce's base case has DRAM contract price increases narrowing through 2027, leveling off in the second half of the year and falling across all product categories from the first quarter of 2028. In its bear case, declines start in the fourth quarter of 2027. Neither forecast says when graphics card prices will follow, and none of the sources gives a price for 2027 cards."
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware, Sapphire Japan warns of another Radeon price hike (Dec 14, 2026)",
+        "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team"
+      },
+      {
+        "label": "Sapphire Technology Japan website (links @SapphireTech_JP)",
+        "url": "https://www.sapphiretech.com/ja-jp"
+      },
+      {
+        "label": "TrendForce: 4Q26 memory contract price outlook (Sep 30, 2026)",
+        "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html"
+      },
+      {
+        "label": "TrendForce: DRAM contract price outlook for 2027 and 2028 (Nov 27, 2026)",
+        "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Sapphire Radeon card prices on Amazon.com in 2026, per Tom's Hardware price-tracker data",
+          "headers": [
+            "Card",
+            "Early 2026",
+            "Mid 2026",
+            "Now (Dec 14)"
+          ],
+          "rows": [
+            [
+              "Pulse RX 9060 XT 16GB",
+              "$365",
+              "$450",
+              "$750"
+            ],
+            [
+              "Nitro+ RX 9070 XT",
+              "$700",
+              "$800",
+              "$1,200"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: PantheraLeo1359531, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sapphire_Radeon_RX_560_4G_GDDR5_20250830_HOF4265_RAW-Export.png"
+    }
+  },
+  {
+    "slug": "nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17",
+    "title": "Nvidia Chip Exports Put Lutnick Before Senate Banking Panel on December 17",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-14T11:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-.jpg",
+    "imageAlt": "The Dirksen Senate Office Building in Washington, home of Senate committee hearing rooms",
+    "excerpt": "Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on Thursday, December 17, under a standby subpoena, over why Megaspeed was never put on the Entity List.",
+    "keyTakeaways": [
+      "Lutnick is scheduled to testify to the Senate Banking Committee on Thursday, December 17, 2026. The committee approved a subpoena by voice vote on December 3 in case he does not appear voluntarily; Sen. Thom Tillis made the motion.",
+      "The central question is why Commerce did not add Singapore's Megaspeed International to the Entity List. Treasury Secretary Scott Bessent says other agencies favored listing it \"for months\" but \"Commerce has the pen.\"",
+      "On December 13 Sen. John Kennedy said the committee will \"probably\" ask Secretary of State Marco Rubio, and at some point Bessent, to testify too. No dates are set for either."
+    ],
+    "body": [
+      "Commerce Secretary Howard Lutnick is set to answer questions from the Senate Banking Committee on Thursday, December 17, 2026, about how his department policed exports of Nvidia AI chips and why Megaspeed International, the Singapore cloud company at the center of the diversion case, was never put on the Entity List. The date was fixed after a two-week standoff. Lutnick had agreed to appear on December 10, then backed out; Chairman Tim Scott called that \"troubling and potentially telling,\" said he was \"prepared to compel\" testimony and demanded that Commerce preserve all documents and communications related to Nvidia and Megaspeed. On December 3, right after the committee finished questioning Nvidia CEO Jensen Huang, members approved by voice vote a subpoena, moved by Sen. Thom Tillis (R-NC) and written by Sen. Ruben Gallego (D-AZ), to be used if Lutnick does not show up voluntarily. Lutnick answered on X: \"You guys want a public hearing? I have nothing to hide. See you on the 17th!\" Reports differ on whether the session will be an open hearing or a transcribed interview under oath; Lutnick and his department say public.",
+      "The pressure rose over the weekend. On NBC's Meet the Press on December 13, Tillis, who sits on the committee and leaves the Senate in January, said \"the buck should stop with anybody who is guilty of what seems to be a series of lapses\" and that \"all roads, lead to Lutnick,\" and said Lutnick should not keep his job. Sen. John Kennedy (R-LA), also a committee member, said at an NBC News event, as NBC reported on December 13, that \"we'll probably ask the secretary of state to come in\" and that the panel would at some point call Treasury Secretary Scott Bessent \"because he knows a lot about this issue.\" Neither has a date. Both have already put the decision on Commerce: Bessent told CNBC that Treasury and other agencies \"were in favor of putting Megaspeed on the entity list for months,\" but \"Commerce has the pen,\" and Rubio has said \"policy is made by the Commerce Department on export controls and enforcement.\"",
+      "Why the Entity List matters for chip supply: a listing would require a Commerce license for any US-origin item shipped to Megaspeed, which in practice cuts it off from Nvidia accelerators and the servers built around them. That is the lever senators say was left unused while Megaspeed grew. C4ADS, a Washington nonprofit that traces illicit trade, counted US$4.6 billion of Megaspeed imports from 2022 to 2025 in its September 9, 2026 report \"Covert Compute,\" though it does not claim those chips reached China. The same report found at least 56 restricted Nvidia chips worth US$1.7 million bought by Chinese universities and research institutes between July 2025 and January 2026, and 50 export shipments of restricted Nvidia GPUs worth about US$13.4 million routed through Vietnam, India and Malaysia to Hong Kong and China from 2023 to 2025. C4ADS executive director Varun Vira told TechCrunch on December 13 that what the public has seen is \"the tip of the iceberg.\" Megaspeed denies wrongdoing.",
+      "Nvidia has moved first on its own controls. In a November 30 release it said it will require its Fleet Intelligence location-verification tool for non-US \"Neocloud\" providers (it already covers more than 100,000 data-center GPUs), keep doing on-site post-shipment checks, apply Commerce's new remote-access rules worldwide, and hire a Chief Compliance Officer reporting to the CEO and board. That is close to what the stalled Chip Security Act would mandate by rule; see /news/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill/. Nvidia's 10-Q already lists SEC, Justice Department and Commerce investigations tied to Megaspeed, covered in /news/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe/.",
+      "What to watch on Thursday: whether Lutnick commits to an Entity List decision on Megaspeed, whether Commerce tightens license terms for data-center GPU sales into Southeast Asia, and whether the committee formally schedules Rubio or Bessent. Any of those would hit the volume of Nvidia data-center hardware that can legally flow to the region, a market that matters to Nvidia's revenue mix (see /companies/nvda/). For PC buyers nothing changes: GeForce cards and laptop GPUs are not the products under scrutiny. The criminal case against three men accused of diverting Nvidia GPU servers to China through Megaspeed continues separately in Manhattan; see /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/."
+    ],
+    "sources": [
+      {
+        "label": "CBS News: Senate Banking Committee authorizes subpoena to Commerce Secretary Howard Lutnick (Dec 3, 2026)",
+        "url": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"
+      },
+      {
+        "label": "CNBC: Senate banking chair threatens to compel Lutnick to testify on Nvidia (Dec 1, 2026)",
+        "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+      },
+      {
+        "label": "NBC News: Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal (Dec 13, 2026)",
+        "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201"
+      },
+      {
+        "label": "NBC News: Meet the Press transcript, December 13, 2026",
+        "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234"
+      },
+      {
+        "label": "C4ADS: Covert Compute (Sep 9, 2026)",
+        "url": "https://c4ads.org/reports/covert-compute/"
+      },
+      {
+        "label": "NVIDIA: Expanded National Security and Export Controls Compliance Programs (Nov 30, 2026)",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+      },
+      {
+        "label": "TechCrunch: C4ADS says Megaspeed is just the tip of the iceberg (Dec 13, 2026)",
+        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Official moves in the Senate Banking Committee's Nvidia export inquiry",
+          "headers": [
+            "Who",
+            "What",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Sen. Tim Scott, chairman",
+              "Says he is prepared to compel Lutnick; orders Commerce to preserve Nvidia and Megaspeed records",
+              "Dec 1, 2026"
+            ],
+            [
+              "Senate Banking Committee",
+              "Questions Nvidia CEO Jensen Huang; approves Lutnick subpoena by voice vote (Tillis motion)",
+              "Dec 3, 2026"
+            ],
+            [
+              "Howard Lutnick, Commerce",
+              "Agrees to appear (\"See you on the 17th!\")",
+              "Dec 2-3, 2026"
+            ],
+            [
+              "Sen. John Kennedy",
+              "Says panel will probably call Rubio, and later Bessent",
+              "Reported Dec 13, 2026"
+            ],
+            [
+              "Howard Lutnick, Commerce",
+              "Scheduled testimony before Senate Banking",
+              "Thu Dec 17, 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "But we have export controls, and if you don't like them, change the law.",
+          "attribution": "John Kennedy",
+          "role": "US Senator (R-LA), Senate Banking Committee member, NBC News, Dec 13, 2026"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Office_Building_(53831703501).jpg"
+    }
+  },
+  {
     "slug": "unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows",
     "title": "Unpatched iPhone Flaw Lets Apps Read Other Apps' Data, Researcher Shows",
     "category": "Device Security",
