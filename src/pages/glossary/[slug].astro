@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { GLOSSARY_TERMS, getGlossaryTerm } from '../../data/glossary';
 import { CALCULATORS, SITE_URL } from '../../config';
 import { getAllGuides } from '../../lib/content';
+import {reviewedSource} from '../../lib/glossaryReview';
 import { getDeep } from '../../lib/deep';
 import DeepContent from '../../components/DeepContent.astro';
 
@@ -46,7 +47,7 @@ const schemas = [
 ];
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas} noindex={!deep}>
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas} noindex={!deep && !reviewedSource(term)}>
   <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
     <a href="/glossary/">Hardware &amp; Spec Glossary</a> / <span>{term.shortName}</span>
   </div>
@@ -57,6 +58,7 @@ const schemas = [
       <span class="chip-pill">SPEC REFERENCE</span>
     </div>
     <h1>{term.term}</h1>
+      {reviewedSource(term) && <a href={reviewedSource(term)}>Reference from USB Implementers Forum</a>}
     <p class="lead">{term.summary}</p>
   </div>
 
