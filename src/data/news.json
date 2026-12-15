@@ -1,5 +1,255 @@
 [
   {
+    "slug": "nvidia-gives-amazon-up-to-364-days-to-pay-for-ai-chips-ft-reports",
+    "title": "Nvidia Gives Amazon Up to 364 Days to Pay for AI Chips, FT Reports",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-15T11:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/nvidia-gives-amazon-up-to-364-days-to-pay-for-ai-chips-ft-re.jpg",
+    "imageAlt": "An Amazon Web Services data center building in Boardman, Oregon",
+    "excerpt": "The Financial Times says Amazon has 364 days to pay for Nvidia GPUs and Meta 90 days. Nvidia's 10-Q confirms terms of up to a year, and receivables of $81.0 billion.",
+    "keyTakeaways": [
+      "The Financial Times reported on December 15, 2026, citing people familiar with the agreements, that Nvidia gave Amazon 364 days to pay for deliveries of its advanced GPUs under a contract signed earlier this year, and gave Meta a 90-day payment window.",
+      "Nvidia's own 10-Q, filed December 9, confirms the practice without naming customers: payment is \"generally due shortly after delivery,\" but some investment-grade buyers get \"longer payment terms ranging from 90 days up to one year.\"",
+      "Accounts receivable reached $81.03 billion on October 25, 2026, up from $38.47 billion on January 25, and two direct customers held 18% and 17% of that balance. Nvidia, Amazon and Meta did not immediately comment, and Reuters said it could not verify the FT report."
+    ],
+    "body": [
+      "Nvidia has given Amazon up to a year to pay for some of its most advanced AI chips, the Financial Times reported on December 15, 2026. Citing people familiar with the agreements, the FT said Amazon has 364 days to pay for deliveries of Nvidia graphics processing units under a contract signed earlier this year, while Meta secured a separate 90-day payment window. Reuters, which summarized the FT story, put the Amazon deal at tens of billions of dollars' worth of chips and said it could not immediately verify the report. Nvidia, Amazon and Meta did not immediately respond to requests for comment, and neither Nvidia nor Amazon had published a statement on the report as of Tuesday morning.",
+      "The broad arrangement is not a secret: Nvidia disclosed it in the quarterly report it filed with the SEC on December 9. \"Payment from customers is generally due shortly after delivery of our products,\" the 10-Q says. \"In certain cases, for investment-grade customer purchases, we have provided and may in the future provide longer payment terms ranging from 90 days up to one year to assist customers with large data center builds.\" The filing does not name Amazon, Meta or any other customer, and it does not say which buyers have which terms. What the FT adds is the names and the exact windows, which only the FT's sources support so far.",
+      "The effect shows up on Nvidia's balance sheet. Accounts receivable, money customers owe for products already delivered, stood at $81.03 billion on October 25, 2026, compared with $38.47 billion at the start of the fiscal year on January 25, more than doubling in nine months. Two direct customers accounted for 18% and 17% of that receivables balance. The cash flow statement shows the rise in receivables absorbed $42.64 billion of operating cash in the first nine months of the fiscal year, against $10.33 billion a year earlier, and the 10-Q attributes the drag to \"extended payment terms on large multi-quarter agreements with certain investment-grade customers.\" The FT, by its own calculation, says Nvidia's days sales outstanding, the average time it takes to collect, rose from 51 to 64 days between January and October. According to the FT, the contracts still let Nvidia book the chips as revenue when it delivers them, even though the cash arrives later.",
+      "Why it matters beyond Nvidia's accounts: the largest cloud companies are spending heavily on AI data centers, and longer payment terms let them take delivery of hardware now and spread the cash cost over the following year. That support comes from the supplier rather than from banks or bond markets, and it gives Nvidia an incentive to keep its biggest customers on its chips while they design rivals. Amazon builds its own Trainium AI accelerators, and Meta, according to the FT and Reuters, has agreed to buy up to $60 billion of chips from AMD. Nvidia's filing warns that arrangements with investment-grade customers, \"including extended payment terms or other arrangements under large, multi-year agreements, will continue to affect the timing of our operating cash flows.\"",
+      "The risk sits with Nvidia, not with people buying graphics cards or renting cloud servers. Nvidia's filing limits longer terms to investment-grade customers, and nothing in the 10-Q or the FT report suggests any customer has missed a payment. What to watch is Nvidia's next annual report for the fiscal year ending in late January 2027, which will show whether receivables keep growing faster than sales. Nvidia's audited revenue, margins and cash flow history are on /companies/nvda/. For the company's China exposure in the same filing, see /news/nvidia-halts-china-shipments-four-export-legal-ai-chips-reuters/."
+    ],
+    "sources": [
+      {
+        "label": "NVIDIA Form 10-Q for quarter ended October 25, 2026, filed December 9, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "label": "Reuters via Global Banking & Finance Review: Nvidia gives Amazon up to a year to pay for AI chips, FT reports (Dec 15, 2026)",
+        "url": "https://www.globalbankingandfinance.com/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports/"
+      },
+      {
+        "label": "Investing.com via Yahoo Finance: Nvidia offers Amazon one-year payment window for AI chips, FT reports (Dec 15, 2026)",
+        "url": "https://sg.finance.yahoo.com/news/nvidia-offers-amazon-one-payment-062739572.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Amazon_Datacenter.jpg"
+    },
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Nvidia receivables and the cash they tied up. Source: Nvidia Form 10-Q filed December 9, 2026",
+          "headers": [
+            "Measure",
+            "Earlier",
+            "Oct 25, 2026"
+          ],
+          "rows": [
+            [
+              "Accounts receivable",
+              "$38.47B (Jan 25, 2026)",
+              "$81.03B"
+            ],
+            [
+              "Cash absorbed by rising receivables, 9 months",
+              "$10.33B (prior year)",
+              "$42.64B"
+            ],
+            [
+              "Largest two customers' share of receivables",
+              "n/a",
+              "18% and 17%"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "china-military-sought-nvidia-chips-304-procurements-since-2023-cbs",
+    "title": "China's Military Sought Nvidia Chips in 304 Tenders Since 2023, CBS Says",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-15T11:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/china-military-sought-nvidia-chips-304-procurements-since-20.jpg",
+    "imageAlt": "Data-center GPU accelerator cards in an open server chassis (illustration)",
+    "excerpt": "A CBS News report on Strider research counts 304 Chinese military procurements seeking Nvidia hardware from June 2023 to September 2026, 64 of them for export-restricted parts.",
+    "keyTakeaways": [
+      "CBS News reported on December 15, 2026 that China's military and related institutions sought Nvidia hardware in 304 separate procurements between June 2023 and September 2026, based on Chinese procurement records analyzed by risk firm Strider Technologies and shared exclusively with CBS.",
+      "Of those, 64 requested hardware already under US export restrictions. One March 2025 request sought two \"A100 80G GPU cards\" for an \"intelligent target extraction\" system; the A100 has needed a US license for China since August 2022.",
+      "Nvidia told CBS: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\" The records show requests and tenders; CBS does not say how many orders were delivered."
+    ],
+    "body": [
+      "China's military has kept trying to buy Nvidia chips, including models the US has barred from export, according to a CBS News investigation published on December 15, 2026. Reporters Josh Boswell and Isabel Vincent reviewed Chinese procurement records analyzed by Strider Technologies, a US risk intelligence firm, in a report Strider shared exclusively with CBS. The count: between June 2023 and September 2026, the Chinese military and related institutions sought Nvidia hardware in 304 separate procurements, and 64 of those asked for hardware that was already under US export restrictions. Strider had not posted the report on its own website as of Tuesday morning, so the figures rest on CBS's account of it.",
+      "The examples are specific. In March 2025, CBS says, the army sought an \"intelligent target extraction\" system covering \"special facilities, buildings, airfields, ports, wharves, roads and vegetation\" that required two \"A100 80G GPU cards.\" In November 2024 the military offered $374,000 for an image geolocation and analysis project calling for \"at least 8 Nvidia Tesla A100 GPU cards\" and \"at least 8 Nvidia 4090 GPU cards,\" the latter being the consumer GeForce RTX 4090. Other projects CBS describes include AI analysis of surveillance camera footage, mapping of sensitive ocean areas near US allies in Asia, and an AI system for satellite imagery of areas around the northern Philippines. The A100 restriction is on the record: Nvidia told the SEC in an August 2022 8-K that the US government had imposed a license requirement for exports of the A100 and H100 to China, citing the risk the chips \"may be used in, or diverted to, a 'military end use' or 'military end user' in China and Russia.\"",
+      "The report ties into the case already in front of Congress. CBS says some of the military chip sales in corporate filings involve Nanjing Jinning Microwave, a company controlled by Shuwei \"Sam\" Shao, whom the Justice Department charged last week with acting as an agent for the chip dealer Megaspeed. In a 2024 filing, CBS says, Nanjing Jinning expected to sell \"at least 5 million sets of radar devices and at least 300,000 sets of missile devices\" to the Chinese military. The Justice Department's December 8 superseding indictment says Shao \"owns and operates several companies, including one that develops components for Chinese missile and radar systems\"; our coverage of those charges is at /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/. Megaspeed has said in a statement on its website that Shao was never an employee and was never authorized to act on its behalf, and it denies wrongdoing. Nanjing Jinning did not respond to CBS.",
+      "There are limits to what the records prove. They are tenders and purchase requests, and CBS does not report how many of the 64 restricted orders were filled or where the chips came from. Several of the projects call for only a handful of cards, far below the scale of a large AI training cluster,. Nvidia's response to CBS was brief: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\" CBS carried no comment from the Commerce Department or the Chinese government.",
+      "The timing matters. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17 over why Megaspeed was never put on the Entity List (see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/), and Reuters reported this week that Nvidia has paused shipments of several export-legal chips to China (/news/nvidia-halts-china-shipments-four-export-legal-ai-chips-reuters/). For consumers, the RTX 4090 appearing in military tenders is a reminder of why US rules now reach gaming-class GPUs as well as data-center parts. Nvidia's China revenue and filings are tracked on /companies/nvda/."
+    ],
+    "sources": [
+      {
+        "label": "CBS News (exclusive): As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show (Dec 15, 2026)",
+        "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+      },
+      {
+        "label": "US Department of Justice: Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China (Dec 8, 2026)",
+        "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      },
+      {
+        "label": "NVIDIA Form 8-K, August 26, 2022 (A100/H100 export license requirement), SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm"
+      }
+    ]
+  },
+  {
+    "slug": "apple-health-redesign-lands-in-ios-27-3-with-health-age-and-119-lab-tests",
+    "title": "Apple Health Redesign Lands in iOS 27.3 With Health Age and $119 Lab Tests",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-15T11:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS Desk",
+    "image": "/images/apple-health-redesign-lands-in-ios-27-3-with-health-age-and-.jpg",
+    "imageAlt": "A hand holding a smartphone with a health dashboard of activity rings, heart rate and sleep charts, a smartwatch on the wrist (illustration)",
+    "excerpt": "iOS 27.3 brings Apple's redesigned Health app with Insights and Longevity tabs, a Health Age score and $119 Quest lab panels. It needs an iPhone 15 Pro or any iPhone 16 or later.",
+    "keyTakeaways": [
+      "Apple said on December 14, 2026 that its redesigned Health app is available with iOS 27.3 and iPadOS 27.3, built around Apple Intelligence, with a new Insights tab, a For You section and a Longevity tab that includes a Health Age score.",
+      "Only the iPhone 15 Pro, iPhone 15 Pro Max and all iPhone 16 models and later get it, per Apple's iOS 27.3 release notes, and the redesigned app is not available in mainland China. Older iPhones keep the current Health app.",
+      "New extras: 12 at-home movement assessments using the iPhone camera that run entirely on device, and $119 Quest Diagnostics lab panels covering over 50 biomarkers bookable at about 2,000 US locations."
+    ],
+    "body": [
+      "Apple's redesigned Health app is out. In a December 14, 2026 newsroom post, Apple said the new app is \"available today with iOS 27.3 and iPadOS 27.3\" and has been \"redesigned with Apple Intelligence to dynamically adapt to a user's personal health and fitness metrics.\" It now ships to everyone with a compatible device as part of the free iOS 27.3 update.",
+      "The biggest change is how the app is organised. A new Insights tab shows a summary that updates through the day across heart, sleep, readiness, fitness, vitals and cycle tracking data, and the layout shifts with time of day: Apple says a user may see sleep or readiness at the top in the morning and Activity ring progress later on. A For You section adds personalised recommendations and a library of articles. The new Longevity tab analyses long-term data across seven areas (heart health, sleep, mental wellbeing, movement health, metabolic health, hearing and nutrition) and includes Health Age, a single number showing how daily habits and modifiable metrics affect long-term health. Apple says the Health Age algorithm can use Apple Watch metrics such as VO2 max, resting heart rate, sleep and HRV, plus lab results like hemoglobin A1c and LDL cholesterol, and was developed using the Apple Heart and Movement Study (over 200,000 participants and over 5 million months of data).",
+      "Two features go beyond reading your data. Users can now run 12 types of in-depth physical assessments at home, measuring flexibility, strength, balance, movement mechanics and VO2 max, using the iPhone camera with an Apple Watch or AirPods Pro 3. Apple says this runs entirely on device and that \"no video is ever recorded, stored, or shared.\" In the US, the app can also sell new lab tests: for $119, users can buy a panel of over 50 key biomarkers, including cholesterol, cardiac and glucose labs, and schedule it at approximately 2,000 Quest Diagnostics locations. Siri AI can also now answer questions about Health data, such as your average sleep score or step count.",
+      "Check your phone before expecting any of this. Apple's iOS 27.3 release notes list the Health app redesign for \"All iPhone 16 models and later, iPhone 15 Pro, iPhone 15 Pro Max\" only, so an iPhone 15, iPhone 14 or older will update to iOS 27.3 without the new Health app. The redesign is not available in mainland China, and at launch it supports global English, Chinese (Simplified and Traditional), French, Japanese, Korean, Norwegian, Portuguese, Spanish, Turkish and Vietnamese. On a supported iPhone, go to Settings, General, Software Update to install iOS 27.3, which is worth doing anyway because it also carries a large batch of security fixes (see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/).",
+      "On privacy, Apple says Health data stays encrypted on the device and, with two-factor authentication on, end-to-end encrypted in iCloud. If you opt in to features such as personalised guidance, Apple says health data and other personal context \"may be processed using Private Cloud Compute, where it is never made accessible to Apple.\" Owners who prefer not to send any health context off the device should review those opt-ins when the new app first opens. The same update also brings Fitness+ Gym Strength, four-week strength plans included in the $9.99 per month Fitness+ subscription."
+    ],
+    "sources": [
+      {
+        "label": "Apple Newsroom: The redesigned Apple Health app is now available (Dec 14, 2026)",
+        "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/"
+      },
+      {
+        "label": "Apple Support: About iOS 27 Updates (iOS 27.3 release notes)",
+        "url": "https://support.apple.com/en-us/149076"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What changes in the Health app with iOS 27.3",
+          "headers": [
+            "Feature",
+            "What it does",
+            "Availability"
+          ],
+          "rows": [
+            [
+              "Insights tab",
+              "Daily summary across heart, sleep, readiness, fitness, vitals, cycle data",
+              "iPhone 15 Pro, all iPhone 16 and later"
+            ],
+            [
+              "For You",
+              "Personalised recommendations and articles",
+              "iPhone 15 Pro, all iPhone 16 and later"
+            ],
+            [
+              "Longevity tab and Health Age",
+              "Long-term analysis across 7 health areas",
+              "iPhone 15 Pro, all iPhone 16 and later"
+            ],
+            [
+              "Movement assessments",
+              "12 at-home tests via iPhone camera, on device",
+              "Needs Apple Watch or AirPods Pro 3"
+            ],
+            [
+              "Quest lab panel",
+              "Over 50 biomarkers for $119",
+              "US, about 2,000 Quest locations"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-december-10-update-fixes-surface-laptop-ultra-screen-ghosting",
+    "title": "Microsoft's December 10 Update Fixes Surface Laptop Ultra Screen Ghosting",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-15T11:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices Desk",
+    "image": "/images/microsoft-december-10-update-fixes-surface-laptop-ultra-scre.jpg",
+    "imageAlt": "A silver Windows laptop on a wooden table, its screen smearing as a dark page scrolls into a bright one (illustration)",
+    "excerpt": "Surface Laptop Ultra update 200.0.12.0 fixes shadow trails when scrolling from dark to light, plus random shutdowns and dock problems. It is the laptop's third firmware update since October.",
+    "keyTakeaways": [
+      "Microsoft's December 10, 2026 Surface Laptop Ultra update, listed in Windows Update as Microsoft Corporation System Hardware Update (200.0.12.0), fixes shadow trails on screen when scrolling from dark to light areas.",
+      "It also fixes frequent shutdowns, shutdowns or restarts under OpenBLAS-based workloads, intermittent screen flashing, distorted images on some external docks and Windows Hello setup failures.",
+      "Display parts updated include Surface TCON firmware 161.34.1.44, Surface Display Hardware Driver 3.6.383.0, Surface Calibrated Panel V2 3.10.441.0 and NVIDIA RTX Spark N1X graphics driver 32.0.16.2124. Firmware cannot be rolled back."
+    ],
+    "body": [
+      "Microsoft has shipped a third firmware and driver bundle for the Surface Laptop Ultra, its NVIDIA RTX Spark N1X laptop, and this one targets the display smearing owners have reported. Microsoft's Surface Laptop Ultra update history lists a December 10, 2026 release, named Microsoft Corporation System Hardware Update (200.0.12.0) in Windows Update, that \"resolves an issue that could cause shadow trails to appear on the screen when you scroll from dark to light areas.\" That matches the ghosting Windows Central and owners described. Microsoft's October 22 update (200.0.7.0) had fixed screen flickering, slow reboots and unexpected restarts but did not list any fix for the trails.",
+      "The December bundle fixes eight more problems. Microsoft lists issues that could stop updates installing or make Windows Hello facial recognition fail during setup, frequent device shutdowns, shutdowns or restarts when running OpenBLAS-based workloads (a maths library used by many data science and AI tools), intermittent screen flashing, distorted or wrapped images on external monitors with some adapters or docks, external monitors not working when certain policies are applied to the Surface Thunderbolt 4 Dock, the left speaker stopping after waking from hibernation and joining a call, and garbled Bluetooth LE audio during calls.",
+      "The display fix comes from several updated components. The bundle carries Surface TCON firmware 161.34.1.44 (up from 161.32.1.42 in October), Surface Display Hardware Driver 3.6.383.0 (from 3.5.49.0 in November), Surface Calibrated Panel V2 3.10.441.0 under Monitors, and the NVIDIA RTX Spark N1X display driver 32.0.16.2124 (from 32.0.16.2114). It also updates Surface UEFI to 8.53.1.0, Surface System Aggregator firmware to 6.68.137.0 and Surface Touch firmware to 4.0.3.0, along with MediaTek Wi-Fi 7 MT7925 driver 6.4.9.3982 and Bluetooth driver 1.1148.9.640.",
+      "What to do: Microsoft releases Surface updates in stages, so not every laptop sees it at once. Open the Surface app, expand Help & support and select Check for updates, or go to Settings, Windows Update. Restart afterwards to finish installation, then confirm \"System Hardware Update (200.0.12.0)\" in your Windows Update history. Microsoft notes that \"Firmware updates can't be uninstalled or reverted to an earlier version,\" so IT teams managing fleets may want to test on one machine first. Installing it also brings in the October and November fixes if a device skipped them. If trails remain after the update, contact Surface support while the laptop is under warranty.",
+      "The pace of fixes is notable: three bundles in about seven weeks (October 22, November 12 and December 10). November's 200.0.9.0 addressed a white diagonal line after updating, camera and audio dropouts, multi-monitor stability and 4K displays on some USB4 docks not reaching 60 Hz. Microsoft's page says the laptop is within its servicing period and will keep getting driver and firmware updates until its end-of-servicing date."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Support: Surface Laptop Ultra update history",
+        "url": "https://support.microsoft.com/en-us/surface/updates/surface-laptop-ultra-update-history"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Surface Laptop Ultra display components by update",
+          "headers": [
+            "Component",
+            "Oct 22 (200.0.7.0)",
+            "Nov 12 (200.0.9.0)",
+            "Dec 10 (200.0.12.0)"
+          ],
+          "rows": [
+            [
+              "Surface TCON firmware",
+              "161.32.1.42",
+              "not listed",
+              "161.34.1.44"
+            ],
+            [
+              "Surface Display Hardware Driver",
+              "not listed",
+              "3.5.49.0",
+              "3.6.383.0"
+            ],
+            [
+              "NVIDIA RTX Spark N1X driver",
+              "not listed",
+              "32.0.16.2114",
+              "32.0.16.2124"
+            ],
+            [
+              "Surface UEFI",
+              "7.3.0.0",
+              "8.29.0.0",
+              "8.53.1.0"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "nvidia-halts-china-shipments-four-export-legal-ai-chips-reuters",
     "title": "Nvidia Halts China Shipments of 4 Export-Legal AI Chips, Reuters Reports",
     "category": "Silicon & Chips",
