@@ -5,7 +5,7 @@ ledger=json.loads((root/'src/data/company_history.json').read_text())
 assert len(ledger)==12
 for ticker,years in ledger.items():
     page=(root/'dist/companies'/ticker.lower()/'index.html').read_text()
-    assert page.count('data-period=')==5 and 'noindex' in page
+    assert page.count('data-period=')==5 and 'noindex' not in page
     for row in years:
         assert row['start'] in page and row['end'] in page
         for key in ['income','rd','revenue','operating']:
