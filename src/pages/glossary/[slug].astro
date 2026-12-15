@@ -47,7 +47,7 @@ const schemas = [
 ];
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas} noindex={!deep && !reviewedSource(term)}>
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
   <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
     <a href="/glossary/">Hardware &amp; Spec Glossary</a> / <span>{term.shortName}</span>
   </div>

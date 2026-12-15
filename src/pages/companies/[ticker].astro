@@ -88,7 +88,7 @@ const schemas = [
 ];
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas} noindex={!deep && !reviewedCompany(company)}>
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
   <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
     <a href="/companies/">Tech Giants 10-K Scoreboard</a> / <span>{company.ticker}</span>
   </div>
