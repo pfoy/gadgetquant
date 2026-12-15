@@ -1,5 +1,107 @@
 [
   {
+    "slug": "gemini-for-mac-can-now-operate-your-apps-for-free-and-connect-to-messages",
+    "title": "Gemini for Mac Can Now Operate Your Apps for Free and Connect to Messages",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-15T23:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/gemini-for-mac-can-now-operate-your-apps-for-free-and-connec.jpg",
+    "imageAlt": "An open silver 14-inch MacBook Pro with a blank screen resting on a striped armchair",
+    "excerpt": "Gemini's Mac app can now operate other apps for free in the US, India, Japan and Korea, and US users can connect Apple Mail, Notes, Reminders, Calendar and Messages.",
+    "keyTakeaways": [
+      "Computer use in the Gemini app for Mac, launched Nov 19 for Google AI Plus, Pro and Ultra subscribers only, is now rolling out free to personal Google accounts (18+) in English in the US, India, Japan and Korea.",
+      "US users (18+, personal accounts, English) can now connect Apple Mail, Notes, Reminders, Calendar and Messages; Google says nothing is sent or saved unless you approve.",
+      "Requirements: an Apple Silicon Mac on macOS Sequoia 15.0 or later. Windows gets an Alt+G mini chat and window sharing for all users, including Workspace accounts."
+    ],
+    "body": [
+      "Google updated its Gemini Apps release notes on Dec 15, 2026 with two changes for the Gemini app on Mac. First, computer use, the feature that lets Gemini click, type and fill in forms across your local files, desktop apps and the web, \"is expanding beyond paid plans.\" It is rolling out free of charge in English to personal Google accounts for people 18 and over in the U.S., India, Japan and Korea. Second, Gemini now connects directly to Apple Mail, Notes, Reminders, Calendar and Messages, rolling out for personal Google accounts (18+) in English in the US, with more countries to follow.",
+      "The free tier is the real change for Mac owners. When Google introduced computer use on Nov 19, its blog post limited it to Google AI Plus, Pro and Ultra users in the U.S. on an Apple Silicon Mac running macOS Sequoia 15.0 or later. The Mac requirement has not moved: Intel Macs and older macOS versions are still out. Google's examples of what free users can now hand off include pulling specs from a PDF to fill out web forms, batch-editing portraits in a photo editor, and staging draft resale listings from a folder of photos. The work runs in its own virtual display, so your own screen and cursor stay free while you watch progress in the chat.",
+      "The Apple app links are aimed at the scattered to-do problem. Google's examples are pulling promised follow-ups from recent texts and emails into Reminders, turning travel details in Notes into Calendar events, and cross-checking tomorrow's meetings against your Notes to draft prep emails. Google's desktop page says this works \"with nothing sent or saved unless you approve.\" The release note does not tie the Apple app links to a paid plan.",
+      "Know what you are granting. For computer use, Gemini can only open apps you allow. Go to Gemini, then Settings (Command + comma), then Computer use, and add apps under \"Allowed apps\" or \"Blocked apps\". When a task first needs an app, you can pick Don't allow, Allow once, or Always allow; Always allow adds the app to your \"Allowed apps\" list, and you can remove it later from the same settings screen. For connected apps (Customize, then Connectors), each action such as reading, creating or deleting can be set to \"Allow\" or \"Always ask\". Google says Gemini still asks before sensitive actions like sending emails or messages, sharing sensitive info, or permanently deleting data, even when an app is set to Allow. Its help page also warns that if you grant permission, Gemini can view and edit most folders on your Mac, including downloads, desktop files, documents and photos. Google's help pages do not list which macOS system permissions the app requests, so read each prompt before you approve it.",
+      "To get started, download or update the app from gemini.google/desktop, sign in with a personal Google account, and click Task below the text box. Tasks can also be started on your Mac from your phone if both devices are signed in to the same account and on the same Wi-Fi network or linked by Bluetooth. Google advises against putting sign-in details or payment info into a task thread, and says the temporary backups Gemini makes when it edits files are deleted after 24 hours or when you start a new task. Our /guides/ cover more ways to manage AI features on your devices.",
+      "Windows users got a smaller update on the same day. Mini chat (Alt+G) opens a floating Gemini window over any app, and window sharing lets you show Gemini a single open window. Both are rolling out globally to all users, including Workspace accounts. Connected local folders in Task mode are available for personal accounts (18+) everywhere Gemini is supported except the European Economic Area, Nigeria, Switzerland and the United Kingdom. The Windows app runs on Windows 10 or later, on x64 and ARM64 PCs."
+    ],
+    "sources": [
+      {
+        "label": "Google: Gemini Apps release notes (2026.12.15)",
+        "url": "https://gemini.google/release-notes/"
+      },
+      {
+        "label": "Google blog: Let Gemini tackle repetitive chores on your Mac (Nov 19, 2026)",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+      },
+      {
+        "label": "Google: Gemini for desktop",
+        "url": "https://gemini.google/desktop/"
+      },
+      {
+        "label": "Gemini Help: Manage browser & app permissions for tasks in Gemini",
+        "url": "https://support.google.com/gemini/answer/18766567?hl=en"
+      },
+      {
+        "label": "Gemini Help: Assign tasks in the Gemini app on Mac",
+        "url": "https://support.google.com/gemini/answer/17208717?hl=en"
+      },
+      {
+        "label": "Gemini Help: Use the Gemini app on Mac",
+        "url": "https://support.google.com/gemini/answer/17011627?hl=en"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What changed in the Gemini desktop apps on Dec 15, 2026",
+          "headers": [
+            "Feature",
+            "Before",
+            "Now",
+            "Who gets it"
+          ],
+          "rows": [
+            [
+              "Computer use (Mac)",
+              "Google AI Plus, Pro, Ultra; US only",
+              "Free",
+              "Personal accounts 18+, English, US, India, Japan, Korea"
+            ],
+            [
+              "Apple Mail, Notes, Reminders, Calendar, Messages (Mac)",
+              "Not available",
+              "New",
+              "Personal accounts 18+, English, US"
+            ],
+            [
+              "Mini chat Alt+G, window sharing (Windows)",
+              "Not available",
+              "New",
+              "All users globally, incl. Workspace"
+            ],
+            [
+              "Connected local folders (Windows)",
+              "Not available",
+              "New",
+              "Personal 18+, not EEA, UK, Switzerland, Nigeria"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Even when an action is set to “Allow,” Gemini still checks in with you when it needs your input and before sensitive actions.",
+          "attribution": "Google",
+          "role": "Gemini Help Center, Manage browser & app permissions for tasks"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Oops4321, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_2021_14-inch_Silver_MacBook_Pro.jpg"
+    }
+  },
+  {
     "slug": "lg-199-apple-home-camera-needs-icloud-plus-and-a-home-hub-to-record",
     "title": "LG's $199.95 Apple Home Camera Needs iCloud+ and a Home Hub to Record",
     "category": "Devices & Gaming",
@@ -752,8 +854,9 @@
       "China's military has kept trying to buy Nvidia chips, including models the US has barred from export, according to a CBS News investigation published on December 15, 2026. Reporters Josh Boswell and Isabel Vincent reviewed Chinese procurement records analyzed by Strider Technologies, a US risk intelligence firm, in a report Strider shared exclusively with CBS. The count: between June 2023 and September 2026, the Chinese military and related institutions sought Nvidia hardware in 304 separate procurements, and 64 of those asked for hardware that was already under US export restrictions. Strider had not posted the report on its own website as of Tuesday morning, so the figures rest on CBS's account of it.",
       "The examples are specific. In March 2025, CBS says, the army sought an \"intelligent target extraction\" system covering \"special facilities, buildings, airfields, ports, wharves, roads and vegetation\" that required two \"A100 80G GPU cards.\" In November 2024 the military offered $374,000 for an image geolocation and analysis project calling for \"at least 8 Nvidia Tesla A100 GPU cards\" and \"at least 8 Nvidia 4090 GPU cards,\" the latter being the consumer GeForce RTX 4090. Other projects CBS describes include AI analysis of surveillance camera footage, mapping of sensitive ocean areas near US allies in Asia, and an AI system for satellite imagery of areas around the northern Philippines. The A100 restriction is on the record: Nvidia told the SEC in an August 2022 8-K that the US government had imposed a license requirement for exports of the A100 and H100 to China, citing the risk the chips \"may be used in, or diverted to, a 'military end use' or 'military end user' in China and Russia.\"",
       "The report ties into the case already in front of Congress. CBS says some of the military chip sales in corporate filings involve Nanjing Jinning Microwave, a company controlled by Shuwei \"Sam\" Shao, whom the Justice Department charged last week with acting as an agent for the chip dealer Megaspeed. In a 2024 filing, CBS says, Nanjing Jinning expected to sell \"at least 5 million sets of radar devices and at least 300,000 sets of missile devices\" to the Chinese military. The Justice Department's December 8 superseding indictment says Shao \"owns and operates several companies, including one that develops components for Chinese missile and radar systems\"; our coverage of those charges is at /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/. Megaspeed has said in a statement on its website that Shao was never an employee and was never authorized to act on its behalf, and it denies wrongdoing. Nanjing Jinning did not respond to CBS.",
-      "There are limits to what the records prove. They are tenders and purchase requests, and CBS does not report how many of the 64 restricted orders were filled or where the chips came from. Several of the projects call for only a handful of cards, far below the scale of a large AI training cluster,. Nvidia's response to CBS was brief: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\" CBS carried no comment from the Commerce Department or the Chinese government.",
-      "The timing matters. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17 over why Megaspeed was never put on the Entity List (see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/), and Reuters reported this week that Nvidia has paused shipments of several export-legal chips to China (/news/nvidia-halts-china-shipments-four-export-legal-ai-chips-reuters/). For consumers, the RTX 4090 appearing in military tenders is a reminder of why US rules now reach gaming-class GPUs as well as data-center parts. Nvidia's China revenue and filings are tracked on /companies/nvda/."
+      "There are limits to what the records prove. They are tenders and purchase requests, and CBS does not report how many of the 64 restricted orders were filled or where the chips came from. Several of the projects call for only a handful of cards, far below the scale of a large AI training cluster. Nvidia's response to CBS was brief: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\" CBS carried no comment from the Commerce Department or the Chinese government.",
+      "The timing matters. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on December 17 over why Commerce took until November 23 to put Megaspeed on the Entity List (see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/), and Reuters reported this week that Nvidia has paused shipments of several export-legal chips to China (/news/nvidia-halts-china-shipments-four-export-legal-ai-chips-reuters/). For consumers, the RTX 4090 appearing in military tenders is a reminder of why US rules now reach gaming-class GPUs as well as data-center parts. Nvidia's China revenue and filings are tracked on /companies/nvda/.",
+      "Correction, December 16, 2026: An earlier version of this story said Megaspeed was never put on the Entity List. Commerce added it and six affiliates in a rule effective November 23, 2026 (Federal Register 2026-23999); senators are asking why it took months."
     ],
     "sources": [
       {
@@ -767,6 +870,10 @@
       {
         "label": "NVIDIA Form 8-K, August 26, 2022 (A100/H100 export license requirement), SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm"
+      },
+      {
+        "label": "Federal Register: Additions to the Entity List (2026-23999)",
+        "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
       }
     ]
   },
@@ -931,8 +1038,9 @@
       "Nvidia has told customers in China that it is suspending shipments of several AI chips it is still legally allowed to sell there, Reuters reports. Citing two people familiar with the matter, the news agency said on December 15, 2026 that the suspension covers four products, \"including the L20, RTX Pro 5000 and RTX Pro 6000D\"; the fourth was not identified. The same people said Nvidia also cancelled planned December small-scale shipments of its newly developed RTX Pro 5500. Nvidia had planned to sell rack-level systems linking 256 RTX Pro 5500 cards, and one source told Reuters that the system's aggregate computing power would have exceeded limits set by US export restrictions. The people did not say why Nvidia paused the shipments or how long the halt will last, and Nvidia did not respond immediately to Reuters' request for comment. As of Tuesday morning Nvidia had filed no 8-K or press release on the matter on SEC EDGAR.",
       "Reuters calls the move a sharp break from Nvidia's long-running strategy of designing lower-performance parts that fit inside US rules so it could keep selling in China. Nvidia had already pulled back at the high end. Its quarterly report filed December 9 says that \"In November 2026, we announced that we are no longer shipping H200 into the China market\" and that \"At present, we are not pursuing licenses to ship a successor to the H200 into the China market.\" Those H200 licenses required each chip to pass a US inspection before shipment, which triggered a 25% import tariff that Nvidia says it could not pass on to customers. Data Center Hopper revenue to China was still $2.4 billion in the quarter. The halt Reuters describes goes further, reaching down to cards that need no license at all.",
       "The money involved is large. Nvidia's 10-Q shows revenue from customers headquartered in China (including Hong Kong) of $11.05 billion in the quarter ended October 25, 2026, against $2.97 billion a year earlier, or about 9.5% of the quarter's $115.84 billion total. The filing describes those customers as a large OEM, distributors and enterprise buyers of \"gaming, networking, automotive and licensed accelerated compute products.\" Investors had partly braced for a pullback: Nvidia's November 17 results release said it \"is not assuming any Data Center compute revenue from China\" in its fourth-quarter outlook of $130.0 billion, plus or minus 3%, and guided gross margins to between 71.0% and 72.0%, down from 74.8% in the third quarter. Reuters does not say whether the paused workstation-class RTX Pro cards were inside that assumption.",
-      "No reason has been given, but the backdrop is heavy. Nvidia's 10-Q says the SEC, the Justice and Commerce Departments and multiple state authorities are investigating matters related to Megaspeed, the Singapore cloud company at the center of the chip-diversion scandal, along with Nvidia's export control compliance and its board's decisions about Jensen Huang, who resigned in November and was reinstated 11 days later. New US rules effective November 19 also require a Commerce license for covered advanced chips shipped to Brazil, Indonesia, Malaysia, Singapore and Thailand. Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December 17 over how Megaspeed escaped the Entity List; see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/, and for Huang's $1 salary and the probes, /news/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe/.",
-      "For buyers, the named products are professional and data-center hardware, not gaming cards. The RTX Pro 5000 is a Blackwell workstation GPU with 48 GB or 72 GB of GDDR7 memory; the L20 and RTX Pro 6000D are cards Nvidia has sold to Chinese customers under US export limits. Reuters names no GeForce product, so Chinese gamers and PC builders are not directly affected on current reporting, though the fourth product remains unidentified. Chinese studios, universities and cloud firms that planned to equip AI workstations or inference servers with these cards now face an open-ended wait, which favors domestic accelerators. Outside China nothing changes for buyers. Nvidia's audited figures are on /companies/nvda/; the stalled chip-tracking mandate is covered at /news/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill/."
+      "No reason has been given, but the backdrop is heavy. Nvidia's 10-Q says the SEC, the Justice and Commerce Departments and multiple state authorities are investigating matters related to Megaspeed, the Singapore cloud company at the center of the chip-diversion scandal, along with Nvidia's export control compliance and its board's decisions about Jensen Huang, who resigned in November and was reinstated 11 days later. New US rules effective November 19 also require a Commerce license for covered advanced chips shipped to Brazil, Indonesia, Malaysia, Singapore and Thailand. Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December 17 over why Commerce took until November 23 to put Megaspeed on the Entity List; see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/, and for Huang's $1 salary and the probes, /news/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe/.",
+      "For buyers, the named products are professional and data-center hardware, not gaming cards. The RTX Pro 5000 is a Blackwell workstation GPU with 48 GB or 72 GB of GDDR7 memory; the L20 and RTX Pro 6000D are cards Nvidia has sold to Chinese customers under US export limits. Reuters names no GeForce product, so Chinese gamers and PC builders are not directly affected on current reporting, though the fourth product remains unidentified. Chinese studios, universities and cloud firms that planned to equip AI workstations or inference servers with these cards now face an open-ended wait, which favors domestic accelerators. Outside China nothing changes for buyers. Nvidia's audited figures are on /companies/nvda/; the stalled chip-tracking mandate is covered at /news/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill/.",
+      "Correction, December 16, 2026: An earlier version of this story said Megaspeed escaped the Entity List. Commerce added it and six affiliates in a rule effective November 23, 2026 (Federal Register 2026-23999); senators are asking why it took months."
     ],
     "sources": [
       {
@@ -954,6 +1062,10 @@
       {
         "label": "SEC EDGAR: NVIDIA filing index (CIK 1045810)",
         "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=&dateb=&owner=include&count=20"
+      },
+      {
+        "label": "Federal Register: Additions to the Entity List (2026-23999)",
+        "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
       }
     ],
     "exhibits": [
@@ -2455,18 +2567,19 @@
     "author": "GadgetQuant Silicon & Chips Desk",
     "image": "/images/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-.jpg",
     "imageAlt": "The Dirksen Senate Office Building in Washington, home of Senate committee hearing rooms",
-    "excerpt": "Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on Thursday, December 17, under a standby subpoena, over why Megaspeed was never put on the Entity List.",
+    "excerpt": "Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on Thursday, December 17, under a standby subpoena, over why it took Commerce months to put Megaspeed on the Entity List.",
     "keyTakeaways": [
       "Lutnick is scheduled to testify to the Senate Banking Committee on Thursday, December 17, 2026. The committee approved a subpoena by voice vote on December 3 in case he does not appear voluntarily; Sen. Thom Tillis made the motion.",
-      "The central question is why Commerce did not add Singapore's Megaspeed International to the Entity List. Treasury Secretary Scott Bessent says other agencies favored listing it \"for months\" but \"Commerce has the pen.\"",
+      "The central question is why Commerce waited until November 23 to add Singapore's Megaspeed International to the Entity List. Treasury Secretary Scott Bessent says other agencies favored listing it \"for months\" but \"Commerce has the pen.\"",
       "On December 13 Sen. John Kennedy said the committee will \"probably\" ask Secretary of State Marco Rubio, and at some point Bessent, to testify too. No dates are set for either."
     ],
     "body": [
-      "Commerce Secretary Howard Lutnick is set to answer questions from the Senate Banking Committee on Thursday, December 17, 2026, about how his department policed exports of Nvidia AI chips and why Megaspeed International, the Singapore cloud company at the center of the diversion case, was never put on the Entity List. The date was fixed after a two-week standoff. Lutnick had agreed to appear on December 10, then backed out; Chairman Tim Scott called that \"troubling and potentially telling,\" said he was \"prepared to compel\" testimony and demanded that Commerce preserve all documents and communications related to Nvidia and Megaspeed. On December 3, right after the committee finished questioning Nvidia CEO Jensen Huang, members approved by voice vote a subpoena, moved by Sen. Thom Tillis (R-NC) and written by Sen. Ruben Gallego (D-AZ), to be used if Lutnick does not show up voluntarily. Lutnick answered on X: \"You guys want a public hearing? I have nothing to hide. See you on the 17th!\" Reports differ on whether the session will be an open hearing or a transcribed interview under oath; Lutnick and his department say public.",
+      "Commerce Secretary Howard Lutnick is set to answer questions from the Senate Banking Committee on Thursday, December 17, 2026, about how his department policed exports of Nvidia AI chips and why Megaspeed International, the Singapore cloud company at the center of the diversion case, was not put on the Entity List until November 23. The date was fixed after a two-week standoff. Lutnick had agreed to appear on December 10, then backed out; Chairman Tim Scott called that \"troubling and potentially telling,\" said he was \"prepared to compel\" testimony and demanded that Commerce preserve all documents and communications related to Nvidia and Megaspeed. On December 3, right after the committee finished questioning Nvidia CEO Jensen Huang, members approved by voice vote a subpoena, moved by Sen. Thom Tillis (R-NC) and written by Sen. Ruben Gallego (D-AZ), to be used if Lutnick does not show up voluntarily. Lutnick answered on X: \"You guys want a public hearing? I have nothing to hide. See you on the 17th!\" Reports differ on whether the session will be an open hearing or a transcribed interview under oath; Lutnick and his department say public.",
       "The pressure rose over the weekend. On NBC's Meet the Press on December 13, Tillis, who sits on the committee and leaves the Senate in January, said \"the buck should stop with anybody who is guilty of what seems to be a series of lapses\" and that \"all roads, lead to Lutnick,\" and said Lutnick should not keep his job. Sen. John Kennedy (R-LA), also a committee member, said at an NBC News event, as NBC reported on December 13, that \"we'll probably ask the secretary of state to come in\" and that the panel would at some point call Treasury Secretary Scott Bessent \"because he knows a lot about this issue.\" Neither has a date. Both have already put the decision on Commerce: Bessent told CNBC that Treasury and other agencies \"were in favor of putting Megaspeed on the entity list for months,\" but \"Commerce has the pen,\" and Rubio has said \"policy is made by the Commerce Department on export controls and enforcement.\"",
-      "Why the Entity List matters for chip supply: a listing would require a Commerce license for any US-origin item shipped to Megaspeed, which in practice cuts it off from Nvidia accelerators and the servers built around them. That is the lever senators say was left unused while Megaspeed grew. C4ADS, a Washington nonprofit that traces illicit trade, counted US$4.6 billion of Megaspeed imports from 2022 to 2025 in its September 9, 2026 report \"Covert Compute,\" though it does not claim those chips reached China. The same report found at least 56 restricted Nvidia chips worth US$1.7 million bought by Chinese universities and research institutes between July 2025 and January 2026, and 50 export shipments of restricted Nvidia GPUs worth about US$13.4 million routed through Vietnam, India and Malaysia to Hong Kong and China from 2023 to 2025. C4ADS executive director Varun Vira told TechCrunch on December 13 that what the public has seen is \"the tip of the iceberg.\" Megaspeed denies wrongdoing.",
+      "Why the Entity List matters for chip supply: a listing requires a Commerce license for any US-origin item shipped to the company, reviewed under a presumption of denial, which in practice cuts it off from Nvidia accelerators and the servers built around them. Commerce added Megaspeed International and six affiliates in Malaysia, Singapore and Thailand in a rule effective November 23, 2026; senators say the lever sat unused for months while Megaspeed grew. C4ADS, a Washington nonprofit that traces illicit trade, counted US$4.6 billion of Megaspeed imports from 2022 to 2025 in its September 9, 2026 report \"Covert Compute,\" though it does not claim those chips reached China. The same report found at least 56 restricted Nvidia chips worth US$1.7 million bought by Chinese universities and research institutes between July 2025 and January 2026, and 50 export shipments of restricted Nvidia GPUs worth about US$13.4 million routed through Vietnam, India and Malaysia to Hong Kong and China from 2023 to 2025. C4ADS executive director Varun Vira told TechCrunch on December 13 that what the public has seen is \"the tip of the iceberg.\" Megaspeed denies wrongdoing.",
       "Nvidia has moved first on its own controls. In a November 30 release it said it will require its Fleet Intelligence location-verification tool for non-US \"Neocloud\" providers (it already covers more than 100,000 data-center GPUs), keep doing on-site post-shipment checks, apply Commerce's new remote-access rules worldwide, and hire a Chief Compliance Officer reporting to the CEO and board. That is close to what the stalled Chip Security Act would mandate by rule; see /news/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill/. Nvidia's 10-Q already lists SEC, Justice Department and Commerce investigations tied to Megaspeed, covered in /news/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe/.",
-      "What to watch on Thursday: whether Lutnick commits to an Entity List decision on Megaspeed, whether Commerce tightens license terms for data-center GPU sales into Southeast Asia, and whether the committee formally schedules Rubio or Bessent. Any of those would hit the volume of Nvidia data-center hardware that can legally flow to the region, a market that matters to Nvidia's revenue mix (see /companies/nvda/). For PC buyers nothing changes: GeForce cards and laptop GPUs are not the products under scrutiny. The criminal case against three men accused of diverting Nvidia GPU servers to China through Megaspeed continues separately in Manhattan; see /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/."
+      "What to watch on Thursday: whether Lutnick explains why the Megaspeed listing took months and whether more companies tied to it will be added, whether Commerce tightens license terms for data-center GPU sales into Southeast Asia, and whether the committee formally schedules Rubio or Bessent. Any of those would hit the volume of Nvidia data-center hardware that can legally flow to the region, a market that matters to Nvidia's revenue mix (see /companies/nvda/). For PC buyers nothing changes: GeForce cards and laptop GPUs are not the products under scrutiny. The criminal case against three men accused of diverting Nvidia GPU servers to China through Megaspeed continues separately in Manhattan; see /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/.",
+      "Correction, December 16, 2026: An earlier version of this story said Megaspeed had never been put on the Entity List. Commerce added Megaspeed International Pte. Ltd. and six affiliated entities in Malaysia, Singapore and Thailand in a rule effective November 23, 2026 and published in the Federal Register on November 25, citing \"the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to unauthorized end uses or end users.\" The question before the committee is why the listing took months. We have corrected the story."
     ],
     "sources": [
       {
@@ -2496,6 +2609,10 @@
       {
         "label": "TechCrunch: C4ADS says Megaspeed is just the tip of the iceberg (Dec 13, 2026)",
         "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+      },
+      {
+        "label": "Federal Register: Additions to the Entity List (2026-23999)",
+        "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
       }
     ],
     "exhibits": [
