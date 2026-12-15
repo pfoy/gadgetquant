@@ -3,7 +3,7 @@
 2027-01-05 18:00 CET | CES 2027 keynotes (NVIDIA, AMD, Intel, Qualcomm, Samsung) | Flagship GPU/CPU announcements, Wi-Fi 7, OLED monitor specs and pricing
 2026-12-17 09:27 CET | OnePlus Turbo 7 Pro launch (185 Hz display) | Confirm specs/price from OnePlus; only cover if it ships outside China
 2026-12-21 09:27 CET | Google apksim / Android apps on Mac | Retry only if Google documents it on developer.android.com
-2026-12-21 09:27 CET | Antigravity SSD write bug fix | Check antigravity changelog and GitHub issue 1641; update one-user-says-googles-antigravity-wrote-210-tb-to-their-mac-ssd if fixed
 2026-12-17 15:00 CET | Lutnick Senate Banking testimony on Nvidia/Megaspeed | Update nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17 or write the hearing story (Entity List decision, Rubio/Bessent dates)
 2026-12-21 09:27 CET | hotd0g fix check | Re-check Apple 100100 and lostfnm/hotd0g README; add dated note to unpatched-iphone-flaw story if fixed (27.3 did not document a fix)
 2027-01-11 15:30 CET | Apple v. Epic Supreme Court argument (No. 25-1311) | Update apple-tells-supreme-court-epic-injunction story or write argument story from transcript
+2026-12-18 09:27 CET | AMD Radeon/Instinct video BIOS flaws (AMD-SB-6017, AMD-SB-6023, 38 CVEs per BSI WID-SEC-W-2026-5123) | Write the Radeon-owner story once NVD/CVE.org records or a readable AMD bulletin confirm which cards get fixes

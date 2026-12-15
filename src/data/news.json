@@ -1,5 +1,285 @@
 [
   {
+    "slug": "apple-starts-mac-mini-assembly-in-houston-us-deliveries-due-next-week",
+    "title": "Apple Starts Mac mini Assembly in Houston, US Deliveries Due Next Week",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-15T14:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/apple-starts-mac-mini-assembly-in-houston-us-deliveries-due-.jpg",
+    "imageAlt": "Front of an M4-generation Mac mini on a wooden table",
+    "excerpt": "Apple says Mac minis assembled in Houston begin reaching US customers next week. The release names no price change, configurations or labeling, and parts still come from abroad.",
+    "keyTakeaways": [
+      "Apple said on December 15, 2026 that it has begun shipping Mac mini from its Houston facility, the first time the computer has been assembled in the US, and that the units reach US customers next week.",
+      "The current lineup uses M6 and M5 Pro chips. Apple's release does not say which configurations come from Houston, does not mention any price change and says the machines use components sourced from around the world.",
+      "The Mac mini factory, announced in February, doubles the footprint of Apple's Houston site, which already ships AI servers for Apple data centers. Apple gives no exact job count, only \"thousands of jobs,\" and repeats a plan to invest more than $60 billion in Texas from 2025 to 2028."
+    ],
+    "body": [
+      "Apple has begun final assembly of the Mac mini in Houston, the company said on December 15, 2026. \"Apple today announced it has begun shipping Mac mini from its Houston facility,\" the release says, adding that the units reach US customers next week. It is the first time the Mac mini has been assembled in the United States; Apple first announced the plan on February 24, 2026, when it said production would start \"later this year\" at a new factory on its Houston manufacturing site.",
+      "For buyers, the release is thin on specifics. Apple says the current Mac mini features M6 and M5 Pro chips, and its US online store lists six standard configurations: four M6 models with a 12-core CPU and memory from 16GB to 32GB, and two M5 Pro models with 24GB or 64GB of memory. Apple does not say whether every configuration, or only some, will come from Houston, and it does not say what share of US orders the Houston line will fill. The release also does not mention any change in price, and the Mac mini store page did not mention Houston when we checked on Tuesday.",
+      "There is also no stated way to tell a Houston unit apart. Apple's release does not mention an \"Assembled in USA\" label or any change to packaging, and it describes the computer as \"assembled in Houston with components sourced from around the world.\" In other words, the chips, board components and enclosure are not described as US-made; the US step is final assembly. Buyers who care about origin should not assume an order placed this week comes from Texas, since Apple only commits to Houston units arriving next week.",
+      "The factory itself is part of a broader expansion. According to Apple, the Mac mini plant, now operational, \"doubles the footprint of Apple's Houston site.\" The same campus already ships advanced AI servers for Apple's data centers nationwide, which Apple says began less than a year after it picked the location. Apple says its Houston operations \"will create thousands of jobs altogether\" but gives no exact number. A 20,000-square-foot Advanced Manufacturing Center that opened at the site in August offers free sessions run by Apple engineers for small and medium-sized businesses, and Apple says its Detroit-based Apple Manufacturing Academy has helped nearly 1,000 workers, students and entrepreneurs.",
+      "The money figures are commitments rather than new spending announced today. Apple ties the Houston work to its $600 billion US commitment, which includes its American Manufacturing Program, and says it plans to invest more than $60 billion in Texas between 2025 and 2028. Austin hosts Apple's largest US campus outside Cupertino, with more than 10,000 team members. \"Mac mini is one of the most capable and versatile computers we make, and we're proud that final assembly is now taking place in Houston,\" said John Ternus, Apple's CEO. Apple's audited revenue, margins and capital spending are on /companies/aapl/."
+    ],
+    "sources": [
+      {
+        "label": "Apple Newsroom: Apple begins Mac mini final assembly in Houston (Dec 15, 2026)",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+      },
+      {
+        "label": "Apple Newsroom: Apple accelerates US manufacturing with Mac mini production (Feb 24, 2026)",
+        "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/"
+      },
+      {
+        "label": "Apple Store: Buy Mac mini (US configurations)",
+        "url": "https://www.apple.com/shop/buy-mac/mac-mini"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What Apple's December 15 release says, and does not say, for US Mac mini buyers",
+          "headers": [
+            "Question",
+            "Answer from Apple"
+          ],
+          "rows": [
+            [
+              "When do Houston units arrive?",
+              "Reach US customers next week"
+            ],
+            [
+              "Which chips?",
+              "M6 and M5 Pro (current lineup)"
+            ],
+            [
+              "Which configurations?",
+              "Not specified"
+            ],
+            [
+              "Price change?",
+              "None mentioned"
+            ],
+            [
+              "Parts made in US?",
+              "No, components sourced worldwide"
+            ],
+            [
+              "Way to identify a Houston unit?",
+              "None mentioned"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Seasider53, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mac_mini_2024_M4.jpg"
+    }
+  },
+  {
+    "slug": "eset-finds-self-spreading-worm-hunting-microsoft-iis-servers-via-nemesiis",
+    "title": "ESET Finds Self-Spreading Worm Hunting Microsoft IIS Servers via NemesIIS",
+    "category": "Device Security",
+    "publishedAt": "2026-12-15T14:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/eset-finds-self-spreading-worm-hunting-microsoft-iis-servers.jpg",
+    "imageAlt": "A server in a data center rack with red warning lights (illustration)",
+    "excerpt": "ESET says a worm its authors call NemesIIS Autohunt scans the internet on its own for unpatched IIS servers, exploits CVE-2026-142748 and pulls down more malware.",
+    "keyTakeaways": [
+      "ESET Research reported on December 14, 2026 that a self-spreading worm, named NemesIIS Autohunt by its authors, finds, exploits and reports internet-facing Microsoft IIS and ASP.NET servers using CVE-2026-142748.",
+      "In automatic mode it picks a country (about 70% of the time from a preferred list of 34, otherwise from 74 others), downloads that country's IP list, and scans a random /16 block on ports 80 and 443 with 512 threads.",
+      "The fix is unchanged: Microsoft's December 8 .NET Framework update. Microsoft rates the flaw 9.8 and exploited, and CISA's federal deadline passed on December 12."
+    ],
+    "body": [
+      "Exploitation of NemesIIS, the critical ASP.NET flaw Microsoft patched on December 8, no longer needs an operator at the keyboard. ESET Research said on December 14, 2026 that it had identified a self-spreading worm that exploits CVE-2026-142748, which its authors call NemesIIS Autohunt. According to ESET, the worm \"is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,\" and supports both targets chosen by the attacker and automatic victim selection. Until now, the attacks we and others described were driven by scanners and hands-on intruders; see /news/microsoft-fixes-1329-flaws-as-active-nemesiis-zero-day-hits-windows/ for the original patch and /news/etherscan-says-hackers-breached-its-servers-through-microsoft-iis-flaws/ for the first named victim.",
+      "ESET's description of how it spreads is specific. In automatic mode the worm picks a country at random, with roughly a 70% chance of drawing from a preferred list of 34 (including the US, UK, Germany, Japan, Canada and Australia) and roughly 30% from a broader list of 74. It then downloads that country's IP address list from the legitimate ipdeny.com service, chooses a random /16 block (65,536 addresses) and scans all of it on ports 80 and 443 using 512 concurrent threads. Hosts that fingerprint as IIS with ASP.NET get the NemesIIS exploit. Successful infections are reported back to a command server, and the payload is a downloader that fetches the next stage, a file named iis.exe, from three web addresses ESET lists.",
+      "ESET says the worm \"appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese.\" That is an inference from the code, not an attribution to any group. ESET has not said how many servers the worm has infected, and its public note so far is a short research post with file hashes and command-server addresses, not a full report.",
+      "Why the change matters: a worm turns an exploited bug into a background hazard for every IIS server that stays unpatched, not just for organizations that attract a targeted attacker. Microsoft's Security Update Guide rates CVE-2026-142748 a critical 9.8, a remote code execution bug in .NET Framework, and marks it as exploited. CISA added it to its Known Exploited Vulnerabilities catalog on December 9 with a December 12 deadline for federal agencies and lists known ransomware use. A separate IIS flaw, CVE-2026-105519, is also in the catalog (added December 10, deadline December 13), but ESET ties this worm only to NemesIIS.",
+      "What to do: if you run IIS with ASP.NET on .NET Framework, install Microsoft's December .NET Framework security update and restart the server. Because servers may already have been hit before patching, also check for the ESET indicators (the files sihosts.exe and iis.exe, and outbound traffic to the domains jiancai008[.]com, zhzy999[.]net and trustx[.]cc), look for unexpected .aspx files and for w3wp.exe launching command shells, and rotate ASP.NET machine keys on any exposed server, as earlier NemesIIS advisories recommended. Federal deadlines for both IIS bugs are tracked on our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "ESET Research post on NemesIIS Autohunt worm (Mastodon, Dec 14, 2026)",
+        "url": "https://infosec.exchange/@ESETresearch/117785889975120696"
+      },
+      {
+        "label": "Microsoft Security Update Guide: CVE-2026-142748",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How NemesIIS Autohunt picks and attacks targets, per ESET",
+          "headers": [
+            "Step",
+            "What the worm does"
+          ],
+          "rows": [
+            [
+              "Pick country",
+              "~70% from 34 preferred countries, ~30% from 74 others"
+            ],
+            [
+              "Get addresses",
+              "Downloads that country's IP list from ipdeny.com"
+            ],
+            [
+              "Scan",
+              "Random /16 block, ports 80 and 443, 512 threads"
+            ],
+            [
+              "Exploit",
+              "Fingerprints IIS/ASP.NET, fires CVE-2026-142748"
+            ],
+            [
+              "Payload",
+              "Downloader fetches iis.exe, reports success to C&C"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-rewrites-xbox-pc-app-in-rust-cutting-startup-to-1-7-seconds",
+    "title": "Microsoft Rewrites Xbox PC App in Rust, Cutting Startup to 1.7 Seconds",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-15T14:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/microsoft-rewrites-xbox-pc-app-in-rust-cutting-startup-to-1-.jpg",
+    "imageAlt": "A PC monitor showing a game launcher loading, with a gamepad and keyboard on the desk (illustration)",
+    "excerpt": "Xbox Labs has rebuilt the Xbox PC app in Rust. On Microsoft's test handheld it reaches the home screen in 1.7 seconds, versus 4.6 seconds for November's redesign.",
+    "keyTakeaways": [
+      "The first Xbox Labs experiment is a Rust rewrite of the Xbox PC app, available now to Xbox Insiders on Windows PCs only.",
+      "Microsoft's internal test on an ASUS ROG Ally X20 shows startup to the home screen of 1.7 seconds, against 4.6 seconds for the app relaunched in November and 10.7 seconds for the current public app, with up to 70% lower memory use.",
+      "Joining takes the Xbox Insider Hub (Previews, PC Gaming, Manage, Xbox Labs) and a Microsoft Store update; there is no public release date."
+    ],
+    "body": [
+      "Microsoft has rebuilt the Xbox app for Windows PCs in Rust and opened it to testers. The Xbox Labs page for the project, labelled EXP 001 and dated December 2026, describes the app as \"Rewritten in Rust and available for XBOX Insiders to try today.\" It is the first public experiment from Xbox Labs, the small team of \"game makers, engineers and scientists\" that Xbox CEO Asha Sharma set up in an October 13 memo published on Xbox Wire.",
+      "The numbers come from Microsoft's own internal testing on an ASUS ROG Ally X20 handheld. Time from launch to the home screen is 1.7 seconds for the Rust build, 4.6 seconds for the redesigned app Microsoft began rolling out to Insiders in November, and 10.7 seconds for the current public app. Against the November version, Microsoft claims initial loading is up to 60% faster and memory use up to 70% lower. It gives percentages only, not megabytes, and says results may vary by device, internet connection, system configuration and usage.",
+      "Why it matters for players: the Xbox app is the launcher for PC Game Pass and the shell for full-screen handheld modes, so its startup time and memory footprint are felt every time a game is opened, most of all on handhelds with limited RAM shared between the system and the game. Rust is a systems language that avoids the garbage-collection and memory-safety overhead of many app frameworks, which is the usual reason for such gains, though Microsoft has not published a breakdown of where the savings came from.",
+      "How to try it: install the Xbox Insider Hub from the Microsoft Store and sign in, go to Previews, then PC Gaming, select Manage, choose the Xbox Labs option and save. Then open the Microsoft Store's Downloads page, select Check for updates, update the Xbox PC app and launch it. To go back, switch the PC Gaming preview to the regular PC Gaming option, uninstall the Xbox app from Settings, Apps, Installed apps, and reinstall it from the Store. Microsoft calls this an early preview that \"may have issues,\" says it is Windows PC only, and plans further updates during the preview.",
+      "What is not known yet: Microsoft has not said when, or whether, the Rust build will replace the app most players have. The November redesign itself is still Insider-only, so for now the public app remains the 10.7-second version in Microsoft's own chart. More Xbox and gaming hardware news is on /news/."
+    ],
+    "sources": [
+      {
+        "label": "Xbox Labs: XBOX PC app (EXP 001)",
+        "url": "https://labs.xbox.com/xbox-pc-app/"
+      },
+      {
+        "label": "Xbox Wire: Introducing Xbox Labs (Oct 13, 2026)",
+        "url": "https://news.xbox.com/en-us/2026/10/13/introducing-xbox-labs/"
+      },
+      {
+        "label": "Xbox Wire: A faster, simpler Xbox experience is coming to PC, web and cloud (Nov 5, 2026)",
+        "url": "https://news.xbox.com/en-us/2026/11/05/a-faster-simpler-xbox-experience-is-coming-to-pc-web-and-cloud/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Xbox PC app: seconds from launch to home screen",
+          "categories": [
+            "Rust build (Xbox Labs)",
+            "November redesign (Insiders)",
+            "Current public app"
+          ],
+          "series": [
+            {
+              "name": "Seconds",
+              "data": [
+                1.7,
+                4.6,
+                10.7
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Microsoft internal testing on an ASUS ROG Ally X20. Source: labs.xbox.com/xbox-pc-app"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-ends-legacy-bios-boot-in-next-windows-11-starting-january-2027",
+    "title": "Microsoft Ends Legacy BIOS Boot in Next Windows 11, Starting January 2027",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-15T14:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/microsoft-ends-legacy-bios-boot-in-next-windows-11-starting-.jpg",
+    "imageAlt": "An older desktop PC opened on a workbench, showing its motherboard firmware chip and CMOS battery (illustration)",
+    "excerpt": "The next Windows 11 and Windows Server releases will install only on UEFI firmware. Insider builds go UEFI-only in January 2027. Here is how to check your PC.",
+    "keyTakeaways": [
+      "Microsoft says the next Windows 11 and Windows Server releases support only UEFI firmware; Legacy BIOS (PC/AT or CSM) PCs and Hyper-V Generation 1 VMs cannot install or upgrade, and there is no supported bypass.",
+      "Windows Insider Preview builds go UEFI-only in January 2027. Windows 11 24H2 through 26H2 and Windows Server 2019, 2022 and 2025 keep working on Legacy BIOS and keep getting updates.",
+      "Check with msinfo32: if System Summary shows BIOS Mode Legacy, you are affected. Most such PCs can switch to UEFI after converting the system disk to GPT with Microsoft's MBR2GPT tool."
+    ],
+    "body": [
+      "Microsoft is ending Legacy BIOS boot support in Windows. A support article first published December 12, 2026 (KB5142933) says that \"starting with the next version of Windows 11 and Windows Server,\" Windows supports only devices and virtual machines that use UEFI firmware. PCs and VMs that boot in Legacy BIOS mode, which Microsoft also calls PC/AT or CSM, including Hyper-V Generation 1 VMs, will not be able to install or upgrade to those releases. Microsoft's deprecated-features list, updated December 14, adds that the Legacy BIOS versions of the Windows boot manager, boot loaders and installation media are deprecated. Press reports tie the change to Windows 11 version 27H2; Microsoft's own documents say only \"the next Windows feature update\" and do not name a version.",
+      "The first date is close. In January 2027, Windows Insider Preview builds for Windows and Windows Server begin supporting only UEFI firmware, so Legacy BIOS machines will stop receiving new Insider builds and clean installs will be blocked. Nothing changes for released versions: Windows 11 24H2, 25H2, 26H1 and 26H2 and Windows Server 2019, 2022 and 2025 keep running on Legacy BIOS and keep receiving updates under their normal lifecycle, and Microsoft says no data is removed from any device. Asked whether there is a workaround, Microsoft answers no: the Legacy BIOS boot components \"will be removed from the new releases, so there is no supported way to install or run\" them on such hardware.",
+      "Who is affected: Windows 11 has required UEFI with Secure Boot since its 2021 launch, so most Windows 11 PCs bought new already boot in UEFI mode. The exposure is mainly older desktops that were upgraded with the compatibility module (CSM) still switched on, PCs where requirement checks were bypassed, and virtual machines, especially Hyper-V Generation 1 VMs and Azure Generation 1 VMs. Microsoft says devices that support UEFI but are set to Legacy or CSM mode \"can likely run the new releases after it is converted to UEFI.\"",
+      "How to check: press Windows key + R, type msinfo32 and select OK, then look at BIOS Mode in System Summary. UEFI means you are fine; Legacy means you are affected. For Hyper-V, check the VM's Generation in Hyper-V Manager or run Get-VM | Select-Object Name, Generation on the host; Generation 1 is affected. In Azure, check the VM generation on the VM's Properties page.",
+      "How to fix it: Microsoft says it will publish more tooling and guidance for converting existing Legacy BIOS installs to UEFI before the next feature update ships. On physical PCs that support UEFI, the tool already built into Windows is MBR2GPT.exe in Windows\\System32, which converts the system disk from MBR to GPT without deleting data. Back up first, run mbr2gpt /validate /allowFullOS from an elevated prompt, then mbr2gpt /convert /allowFullOS if validation passes. Suspend BitLocker beforehand and recreate its protectors afterward, then switch the firmware setup to UEFI mode (and turn CSM off), or the PC will not boot. For VMs, Microsoft recommends building new Generation 2 VMs and upgrading Azure Gen1 VMs to Trusted Launch. More Windows changes are tracked in /guides/ and /news/."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Support KB5142933: Legacy BIOS boot support removal from future Windows releases",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases"
+      },
+      {
+        "label": "Microsoft Learn: Deprecated features in the Windows client",
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features"
+      },
+      {
+        "label": "Microsoft Learn: MBR2GPT",
+        "url": "https://learn.microsoft.com/en-us/windows/deployment/mbr-to-gpt"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Legacy BIOS boot removal timeline, per Microsoft",
+          "headers": [
+            "When",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Oct 2021",
+              "Windows 11 launches requiring UEFI with Secure Boot"
+            ],
+            [
+              "Dec 2026",
+              "Legacy BIOS boot announced as deprecated"
+            ],
+            [
+              "Jan 2027",
+              "Insider Preview builds become UEFI-only"
+            ],
+            [
+              "Next feature update",
+              "Windows 11 and Windows Server ship without Legacy BIOS"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "nvidia-gives-amazon-up-to-364-days-to-pay-for-ai-chips-ft-reports",
     "title": "Nvidia Gives Amazon Up to 364 Days to Pay for AI Chips, FT Reports",
     "category": "Tech Economics",
@@ -1989,7 +2269,8 @@
       "The mechanism is well documented. When Antigravity's agent runs a shell command in the background, it checks the command's output every second and, if anything changed, writes the whole accumulated output back to a task log (task-N.log under ~/.gemini/antigravity/brain for the desktop app, ~/.gemini/antigravity-cli/brain for the CLI) instead of appending the new bytes. In the forum case, a recursive search matched one JSON line about 245 MB long, the task ran for 46 hours and 37 minutes, and its log grew to 1.71 GB, so every new line cost a full rewrite. On Google's antigravity-cli GitHub repository, issue #1641 (filed November 18 against CLI 1.5.11 on Linux) measured 287 GB written in about 3.5 hours for a 25 MB log. Later testers there reported roughly one full-file rewrite per second on Linux, Windows 11 and Apple Silicon Macs, and one Linux tester using block-device counters showed the rewrites do reach the NVMe flash rather than being absorbed by the cache.",
       "For scale, Samsung's 990 PRO data sheet rates the 1TB model for 600 TB written (TBW) and the 2TB model for 1,200 TB, with a 5-year limited warranty that ends at whichever limit comes first. Roughly 210 TB would be about 35% of the 1TB drive's rating. The forum poster did not name their Mac's SSD size or rating, and their totals come from macOS's own write attribution, not a drive-level reading, so treat the 210 TB figure as one user's measurement. The bug itself is not in doubt: more than a dozen developers have posted reproducible numbers on the GitHub issue, on versions up to Desktop 2.40.0 and CLI 1.5.30.",
       "Google has not fixed it yet. The Antigravity changelog entries for 2.38.0 (December 3), 2.39.0 (December 8) and 2.40.0 (December 11) contain no fix for task-log rewrites or disk writes, and no Google reply appears in the December 3 forum thread. On December 14 a repository maintainer labeled issue #1641 as a bug against version 1.5.30 and assigned it, the first sign of triage beyond the \"performance\" label added in November. A separate, older issue (#1486) covers smaller extra writes from Antigravity's conversation database.",
-      "What to do now if you use Antigravity: watch long-running background commands (dev servers, test runners, training jobs) and cancel any task whose log keeps growing, or restart the app. A forum regular posted this command to find oversized logs on macOS or Linux: find \"$HOME/.gemini/antigravity/brain\" -path '*/.system_generated/tasks/task-*.log' -size +5M -exec ls -lh {} + (CLI users should check ~/.gemini/antigravity-cli/brain as well). Cap search output by bytes, for example with rg --max-columns or head -c, rather than head -n alone. Do not delete conversations/*.db or state.vscdb, which hold your sessions. To see how much life your SSD has used, read its SMART \"Percentage Used\" and \"Data Units Written\" values (smartctl -a on macOS or Linux, or a tool such as CrystalDiskInfo on Windows) and compare them with the drive's TBW rating. Our /guides/ and /glossary/ explain SSD endurance terms."
+      "What to do now if you use Antigravity: watch long-running background commands (dev servers, test runners, training jobs) and cancel any task whose log keeps growing, or restart the app. A forum regular posted this command to find oversized logs on macOS or Linux: find \"$HOME/.gemini/antigravity/brain\" -path '*/.system_generated/tasks/task-*.log' -size +5M -exec ls -lh {} + (CLI users should check ~/.gemini/antigravity-cli/brain as well). Cap search output by bytes, for example with rg --max-columns or head -c, rather than head -n alone. Do not delete conversations/*.db or state.vscdb, which hold your sessions. To see how much life your SSD has used, read its SMART \"Percentage Used\" and \"Data Units Written\" values (smartctl -a on macOS or Linux, or a tool such as CrystalDiskInfo on Windows) and compare them with the drive's TBW rating. Our /guides/ and /glossary/ explain SSD endurance terms.",
+      "Update, December 15, 2026: Google has shipped fixes in the Antigravity desktop app. Its official changelog lists version 2.40.1 on December 14 as a release that \"reduces excessive background disk writes\" during active sessions and long-running background commands, followed by version 2.41.1 on December 15, again titled \"Reduced background disk writes.\" App users should update and confirm they are on 2.40.1 or later. The GitHub issue for the separate Antigravity command-line tool (issue 1641) was still open on December 15, so CLI users should keep checking task log sizes until Google closes it."
     ],
     "sources": [
       {
