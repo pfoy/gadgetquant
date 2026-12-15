@@ -1,5 +1,388 @@
 [
   {
+    "slug": "lg-199-apple-home-camera-needs-icloud-plus-and-a-home-hub-to-record",
+    "title": "LG's $199.95 Apple Home Camera Needs iCloud+ and a Home Hub to Record",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-15T17:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/lg-199-apple-home-camera-needs-icloud-plus-and-a-home-hub-to.jpg",
+    "imageAlt": "A small white indoor security camera on a living room shelf",
+    "excerpt": "LG's Indoor Cam for Apple Home costs $199.95, records 2.5K video and tilts itself down when you get home, but saving clips needs an iCloud+ plan and a home hub.",
+    "keyTakeaways": [
+      "The LG Indoor Cam Plug-in is $199.95 in the US, shoots up to 2.5K at 30 fps with a 160-degree view, and is sold through Apple in the US, Canada and UK.",
+      "Recorded event history uses HomeKit Secure Video: the $0.99 50GB iCloud+ plan covers one camera, $2.99 200GB covers five, $9.99 2TB is unlimited.",
+      "You also need a home hub (HomeView, HomePod, HomePod mini or Apple TV 4K) and an iPhone on the latest software to pair it."
+    ],
+    "body": [
+      "The cheapest camera in Apple's new Apple Home Collection is the LG Indoor Cam Plug-in, built by LG Electronics and sold through Apple for $199.95 in the US. Apple announced the collection on October 13, 2026, saying availability for all products begins in December, with select accessories available starting early 2027. LG's own announcement lists the indoor and outdoor cameras and the video doorbell as the pieces arriving in December in the US, Canada and the UK.",
+      "The hardware is a small motorized camera that records up to 2.5K video at 30 fps through a 160-degree diagonal lens, with color night vision assisted by infrared, according to LG's product page (model TWMC1W25W, Essence White). Its party trick is privacy: Apple says the camera works by \"automatically tilting upward and downward to adjust the view when users check in on the home, and tilting back down to stop monitoring as soon as the first member of the household returns.\" You can also tilt it by hand or in the Home app. Apple says built-in storage keeps recording through Wi-Fi outages, and the camera recognizes people, familiar faces, pets, vehicles and packages.",
+      "The $199.95 sticker is not the whole bill. Saved clips run through HomeKit Secure Video, and Apple's footnote is explicit: event history requires an iCloud+ subscription. The 50GB plan ($0.99 a month in the US) covers one camera, 200GB ($2.99) covers up to five, and 2TB ($9.99) covers an unlimited number. Each camera keeps 10 days of event video. There is no separate LG or Apple camera subscription, so a one-camera home pays about $12 a year on top of the hardware if it has no iCloud+ plan already.",
+      "You also need a home hub. Apple's store page says HomeKit Secure Video requires a supported iCloud+ plan and HomeView, HomePod or Apple TV 4K running as a home hub, and LG's announcement adds HomePod mini to the list. Pairing uses NFC and requires an iPhone running the latest operating system. The newer Apple Intelligence features, video descriptions and natural-language search of footage, additionally need an Apple Intelligence-enabled iPhone or iPad, an eligible iCloud+ plan and a compatible hub, and Apple says some of them cover only a limited number of cameras depending on the plan.",
+      "On privacy, Apple says each accessory is encrypted end-to-end in Apple Home, and LG's announcement says camera footage stored in the Home app is never accessible to LG or Apple. Neither company's announcement lists Matter support for the cameras (Apple names Matter only for the lock, thermostats and sensors), so treat this as an Apple Home camera, not a cross-platform one. If you already pay for iCloud+ 200GB or 2TB, cloud recording adds nothing to your bill.",
+      "The rest of the LG lineup sits above it on price: the Outdoor Cam Plug-in is $299.95, the Video Doorbell Wired $249.95 and the Floodlight Cam $399.95. For Apple's finances behind the push into accessories, see /companies/aapl/, and for more device coverage see /news/."
+    ],
+    "sources": [
+      {
+        "label": "Apple Newsroom: Introducing Apple Home Collection (Oct 13, 2026)",
+        "url": "https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/"
+      },
+      {
+        "label": "Apple Store: LG Indoor Cam Plug-in",
+        "url": "https://www.apple.com/shop/product/hsn72zm/a/lg-indoor-cam-plug-in"
+      },
+      {
+        "label": "LG Electronics newsroom: smart home accessories designed with Apple",
+        "url": "https://www.lg.com/us/newsroom/home-appliance/lg-electronics-announces-new-smart-home-accessories-designed-in-collaboration-with-apple-for-the-apple-home-collection"
+      },
+      {
+        "label": "LG: Indoor Cam Plug-In product page (TWMC1W25W)",
+        "url": "https://www.lg.com/us/smart-home-cameras/lg-twmc1w25w-indoor-camera-plug-in"
+      },
+      {
+        "label": "Apple Support: iCloud+ plans and pricing",
+        "url": "https://support.apple.com/en-us/108047"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "LG Indoor Cam Plug-in at a glance (sources: Apple Newsroom, LG)",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Price (US)",
+              "$199.95"
+            ],
+            [
+              "Made by",
+              "LG Electronics, designed with Apple"
+            ],
+            [
+              "Video",
+              "Up to 2.5K, 30 fps"
+            ],
+            [
+              "Field of view",
+              "160 degrees diagonal"
+            ],
+            [
+              "Night vision",
+              "Color, with infrared"
+            ],
+            [
+              "Privacy",
+              "Auto tilt down when first person gets home"
+            ],
+            [
+              "Markets",
+              "US, Canada, UK"
+            ],
+            [
+              "Encryption",
+              "End-to-end in Apple Home"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "What recording costs: iCloud+ plans and HomeKit Secure Video camera limits (US monthly prices)",
+          "headers": [
+            "iCloud+ plan",
+            "Monthly price",
+            "Cameras supported"
+          ],
+          "rows": [
+            [
+              "50GB",
+              "$0.99",
+              "1"
+            ],
+            [
+              "200GB",
+              "$2.99",
+              "Up to 5"
+            ],
+            [
+              "2TB",
+              "$9.99",
+              "Unlimited"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-says-windows-11-kb5132061-can-freeze-pcs-without-tpm-2-0",
+    "title": "Microsoft Says Windows 11 KB5132061 Can Freeze PCs Without TPM 2.0",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-15T17:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/microsoft-says-windows-11-kb5132061-can-freeze-pcs-without-t.jpg",
+    "imageAlt": "A TPM security module plugged into a computer motherboard",
+    "excerpt": "Microsoft confirmed on December 15 that its November 10 Windows 11 update (KB5132061) and later can spike CPU use and hang apps on PCs without TPM 2.0. No fix yet.",
+    "keyTakeaways": [
+      "Microsoft added the known issue on December 15, 2026: after KB5132061 (November 10) and later updates, some Windows 11 PCs show high svchost.exe CPU use, slow startup or sign-in, and apps or input that stop responding.",
+      "It has been reported on devices without a Trusted Platform Module and on some third-party virtual TPM setups, including virtual desktops; Event Viewer logs repeated KeyPreGenTask failures (0x80090010 or 0x80090030).",
+      "There is no fix yet, and the December 8 update (KB5135566) carries the same warning. Microsoft says enable TPM 2.0 (check with Get-Tpm); IT admins can apply a Known Issue Rollback policy as a stopgap."
+    ],
+    "body": [
+      "Microsoft has confirmed that its November 2026 Windows 11 security update can bog down PCs that do not have a Trusted Platform Module (TPM). On December 15, 2026 it added a known issue titled \"High CPU usage and slow sign-in on some devices with November 2026 update\" to the support pages for KB5132061 (released November 10, OS builds 26300.9974, 26200.9974 and 26100.9974), the November 19 preview KB5132057, and the December 8 security update KB5135566 (OS builds 26300.10248, 26200.10248 and 26100.10248).",
+      "According to Microsoft, after installing KB5132061 and later updates, some Windows 11 devices \"might experience elevated CPU usage, delays with startup or sign-in, and applications or input that might stop responding.\" Task Manager may show high CPU use by svchost.exe, and Event Viewer may record repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030. Microsoft says the problem has been reported in virtual desktop infrastructure (VDI) environments, on devices without a TPM, and on \"certain third-party virtual TPM (vTPM) configurations.\"",
+      "The people most likely to hit this on a home PC are those who installed or upgraded to Windows 11 on hardware that skips its TPM 2.0 requirement, usually via a setup workaround. Microsoft's support note is blunt about where it stands: \"Windows 11 requires TPM 2.0.\" The fix it proposes is to restore a supported TPM setup rather than to change the update. The Known Issue Rollback (KIR) policy it offers, which IT departments deploy through Group Policy, is a temporary measure that \"will disable the change causing this issue while customers restore a supported TPM configuration.\" Microsoft has published KIR packages for Windows 11 versions 24H2, 25H2 and 26H2 plus Windows Server 2025, and a separate one for version 26H1.",
+      "What to do: open PowerShell as administrator and run Get-Tpm. If TpmPresent reads False, check whether your PC's firmware (UEFI/BIOS) settings have a TPM option you can turn on, following Microsoft's \"Enable TPM 2.0 on your PC\" instructions. Managed PCs and virtual desktops that cannot get a TPM right away need the KIR Group Policy set to Disabled, followed by a restart. Microsoft notes that devices on hotpatch updates must uninstall the hotpatch and install the matching standard cumulative update before the rollback applies.",
+      "Do not expect a quick patch. Microsoft lists the issue as under investigation with no resolution date, and its December 8 security update carries the same warning, so installing it does not fix the problem. Microsoft has also said there will be no December non-security preview update this year, with normal monthly servicing resuming in January 2027. This is a separate problem from the December update's 0x800f081f install failure covered in /news/windows-11-kb5135566-fails-with-0x800f081f-as-microsoft-ships-out-of-band-fix/ and the Task Manager CPU-speed display bug Microsoft is also tracking, which Microsoft says does not affect real performance."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Support: November 10, 2026, KB5132061 (known issue: High CPU usage and slow sign-in)",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update"
+      },
+      {
+        "label": "Microsoft Support: December 8, 2026, KB5135566",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update"
+      },
+      {
+        "label": "Microsoft Support: November 19, 2026, KB5132057 Preview",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update"
+      },
+      {
+        "label": "Microsoft Windows message center (December 2026 security update notice)",
+        "url": "https://learn.microsoft.com/en-us/windows/release-information/windows-message-center"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Windows 11 updates that carry Microsoft's TPM performance warning",
+          "headers": [
+            "Update",
+            "Released",
+            "OS builds",
+            "Status"
+          ],
+          "rows": [
+            [
+              "KB5132061 (security)",
+              "Nov 10, 2026",
+              "26300.9974, 26200.9974, 26100.9974",
+              "Originating update"
+            ],
+            [
+              "KB5132057 (preview)",
+              "Nov 19, 2026",
+              "26300.10075, 26200.10075",
+              "Affected"
+            ],
+            [
+              "KB5135566 (security)",
+              "Dec 8, 2026",
+              "26300.10248, 26200.10248, 26100.10248",
+              "Affected, no fix"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Note that this Group Policy will disable the change causing this issue while customers restore a supported TPM configuration.",
+          "attribution": "Microsoft",
+          "role": "KB5132061 known-issue note, Microsoft Support"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: FxJ, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:TPM_Asus.jpg"
+    }
+  },
+  {
+    "slug": "trend-micro-says-nemesiis-attack-leaked-partner-portal-passwords",
+    "title": "Trend Micro Says NemesIIS Attack Leaked Partner Portal Passwords",
+    "category": "Device Security",
+    "publishedAt": "2026-12-15T17:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/trend-micro-says-nemesiis-attack-leaked-partner-portal-passw.jpg",
+    "imageAlt": "A rack server in a data center with an amber and red warning light",
+    "excerpt": "Trend Micro says one IIS server hit through the NemesIIS flaw leaked partner portal names, emails, usernames and login passwords. It reset the passwords and says products were not affected.",
+    "keyTakeaways": [
+      "Trend Micro's Japanese notice, updated December 15, 2026, says one IIS server hit via NemesIIS leaked partner portal data: names, company names, email addresses, usernames and login passwords.",
+      "The company says it found more than 50,000 group assets at risk, reset all affected passwords, has seen no unauthorized logins, and that its products, services and contracts were not affected.",
+      "Affected partners should change any reused password and watch for emails impersonating Trend Micro; the notice does not give a head count or say whether passwords were stored hashed."
+    ],
+    "body": [
+      "Trend Micro, the security software maker, says attackers exploiting the Microsoft IIS flaw known as NemesIIS leaked data from its partner portal. In a notice on its Japanese site, last updated at 16:50 Japan time on December 15, 2026, the company says attacks using NemesIIS began worldwide right after the flaw was disclosed on December 8, and that one of its affected IIS servers leaked some customer information. The exposed records are partner portal data: first and last names, company names, email addresses, usernames and the passwords used to log in to the portal.",
+      "The portal is the registration site Trend Micro runs for companies in its partner program (resellers and other sales partners), so the people affected are staff at those businesses rather than home users of its antivirus apps. Trend Micro says its products, services and contracts were not affected. The notice does not say how many people were affected, when the server was breached, or whether the portal passwords were stored hashed or in readable form.",
+      "Trend Micro's account of the scope is unusually specific on one point: it says it identified more than 50,000 assets across its group that could be hit by the published attack method and put defenses in place immediately, detecting and containing attack attempts early. The leak came from a single server. The company says it has reset every affected password, contacted affected customers individually, is making the reports to authorities that the law requires, and has not confirmed any unauthorized logins using the leaked data.",
+      "What to do: if you have a Trend Micro partner portal account, expect a new password, and change the same password anywhere else you reused it, since attackers routinely try leaked credentials on other sites. Trend Micro also warns about suspicious emails pretending to come from the company, a real risk when names, employers and email addresses leak together. Affected partners can raise questions through the partner portal case form (category for the partner program and partner portal); press queries go to pressweb@trendmicro.com.",
+      "Ethereum explorer Etherscan has also said attackers got in through the IIS flaws (/news/etherscan-says-hackers-breached-its-servers-through-microsoft-iis-flaws/). The flaw, CVE-2026-142748, is a critical remote code execution bug in ASP.NET on .NET Framework that Microsoft fixed on December 8, and ESET has since found a self-spreading worm hunting unpatched IIS servers with it (/news/eset-finds-self-spreading-worm-hunting-microsoft-iis-servers-via-nemesiis/). Trend Micro's own advisory for its customers tells IIS admins to install the December .NET Framework update and the December 10 out-of-band Windows update for the related flaw CVE-2026-105519, restart, watch for unexpected child processes of w3wp.exe, and rotate credentials, keys and secrets if compromise is suspected. Federal deadlines for both flaws are on our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "Trend Micro (Japan): Notice regarding leakage of customer information, updated Dec 15, 2026",
+        "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+      },
+      {
+        "label": "Trend Micro security alert KA-0025508: NemesIIS (CVE-2026-142748) and CVE-2026-105519",
+        "url": "https://success.trendmicro.com/en-US/solution/KA-0025508"
+      },
+      {
+        "label": "Microsoft Security Update Guide: CVE-2026-142748",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "rows": [
+            [
+              "Cause",
+              "NemesIIS attack on one IIS server"
+            ],
+            [
+              "Data leaked",
+              "Names, company, email, username, portal password"
+            ],
+            [
+              "Whose data",
+              "Partner portal users (partner program companies)"
+            ],
+            [
+              "Assets reviewed",
+              "More than 50,000 across the group"
+            ],
+            [
+              "Passwords",
+              "All affected passwords reset"
+            ],
+            [
+              "Misuse seen",
+              "No unauthorized logins confirmed"
+            ],
+            [
+              "Products, services, contracts",
+              "Not affected"
+            ],
+            [
+              "Not disclosed",
+              "Number affected, breach date, password storage"
+            ]
+          ],
+          "caption": "What Trend Micro's December 15 notice says, and what it leaves out",
+          "headers": [
+            "Item",
+            "Trend Micro's notice"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "amnesty-says-kryptos-logic-supplied-predator-spyware-zero-days-until-2024",
+    "title": "Amnesty Says Kryptos Logic Supplied Predator Spyware Zero-Days Until 2024",
+    "category": "Device Security",
+    "publishedAt": "2026-12-15T17:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/amnesty-says-kryptos-logic-supplied-predator-spyware-zero-da.jpg",
+    "imageAlt": "Two smartphones on a dark table at night, one lit by a message notification",
+    "excerpt": "Amnesty's Security Lab says US firm Kryptos Logic supplied iPhone and Android zero-days to Predator maker Intellexa from 2021 to 2024. Kryptos disputes the framing.",
+    "keyTakeaways": [
+      "Amnesty International's Security Lab and Lighthouse Reports said on December 14, 2026 that US company Kryptos Logic was a key supplier of zero-day exploits to Intellexa, maker of Predator spyware, from 2021 to 2024.",
+      "Amnesty links Kryptos-tied exploits to attacks on journalists and an activist in Greece, Egypt and Angola, and says Intellexa kept using them after it was put on the US Entity List in July 2023.",
+      "Kryptos Logic says it stopped working with Intellexa after US sanctions and did not sell \"hacking tools\" or malware. The best-documented flaws (CVE-2023-41991, 41992, 41993 and Chrome CVE-2023-4762) were patched in September 2023."
+    ],
+    "body": [
+      "Amnesty International's Security Lab has named a US cybersecurity company as a key source of the zero-day exploits behind Predator, the spyware sold by Intellexa. In an investigation published on December 14, 2026 with Lighthouse Reports, Mother Jones, Haaretz and Inside Story, Amnesty says Kryptos Logic supplied exploits to Intellexa from 2021 to 2024. Lighthouse Reports, citing Amnesty's analysis and people familiar with the relationship, says the exploits that made Predator work \"came from Kryptos Logic,\" and quotes the Security Lab's finding that Intellexa has used \"dozens of zero-day exploits since 2021, many of which tie to Kryptos Logic.\" Amnesty also says the supply continued after Intellexa was added to the US Commerce Department's Entity List in July 2023.",
+      "Amnesty says its forensic analysis links Kryptos Logic exploits to attacks on Greek journalist Thanasis Koukakis, Egyptian political activist Ahmed Eltantawy and Angolan journalist Teixeira Cândido. The Eltantawy case is the one with public flaw numbers. In September 2023, Citizen Lab and Google's Threat Analysis Group reported that he was targeted with an iPhone exploit chain using three Apple bugs: CVE-2023-41993 in WebKit (code execution from web content), CVE-2023-41991 (a signature validation bypass) and CVE-2023-41992 (a kernel privilege escalation). Google said the Android side of the same campaign used Chrome flaw CVE-2023-4762. Amnesty's public summary does not list CVE numbers, so which specific bugs it attributes to Kryptos is a matter for its full technical report.",
+      "Amnesty also ties the iPhone exploit kit Google called DarkSword, which Google's Threat Intelligence Group reported in active use in March 2026, to the same source. After DarkSword samples were posted on GitHub, Amnesty says it found strong structural and code overlaps with a \"Smack\" exploit chain Kryptos Logic supplied to Intellexa, and it presents this as clues to DarkSword's origin rather than proof. The investigation separately names UK forensics firm Claritas Insight Services, which Amnesty says marketed a \"ToughBrass\" exploit for Snapchat on iOS and Android to Intellexa in early 2024, likely as a broker. Claritas and Q Insight Group deny knowingly dealing with Intellexa.",
+      "Kryptos Logic disputes the framing. It told Amnesty it \"stopped working with Intellexa after learning about the sanctions designation by the US Department of Treasury,\" which came in March 2024, and said: \"Those are not interchangeable terms, and Kryptos Logic did not sell 'hacking tools' or malware.\" In an email to Lighthouse Reports after publication, it said it \"ceased providing any materials or products to Intellexa\" \"after Intellexa was added to the Entity List in July 2023,\" and called parts of the reporting \"inaccurate\". Amnesty says Kryptos denied knowledge of the deployments against the three named targets. None of the findings has been tested in court.",
+      "For phone owners, the documented 2023 flaws are long fixed: Apple patched the three iPhone bugs in iOS 16.7 and iOS 17.0.1 on September 21, 2023, and Google patched CVE-2023-4762 in Chrome on September 5, 2023. The wider point of the report is that Predator's makers have kept buying fresh zero-days, so the defence is the latest update, not a fix for any one CVE. Keep iPhones on the current release (see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/), keep Chrome and Android security patches current, and treat unexpected one-time links in messaging apps with suspicion. Journalists, activists and others at higher risk should consider Apple's Lockdown Mode or Android's Advanced Protection. Our /security/ hubs track Apple and Google flaws that CISA confirms are exploited."
+    ],
+    "sources": [
+      {
+        "label": "Amnesty International: Amnesty exposes US and UK firms for fuelling spyware supply chains (Dec 14, 2026)",
+        "url": "https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/"
+      },
+      {
+        "label": "Lighthouse Reports: Hidden Exploits investigation",
+        "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
+      },
+      {
+        "label": "Apple: security content of iOS 17.0.1 and iPadOS 17.0.1",
+        "url": "https://support.apple.com/en-us/106369"
+      },
+      {
+        "label": "Citizen Lab: Predator in the Wires (Sept 22, 2023)",
+        "url": "https://citizenlab.ca/2023/09/predator-in-the-wires-ahmed-eltantawy-targeted-with-predator-spyware-after-announcing-presidential-ambitions/"
+      },
+      {
+        "label": "Google Threat Analysis Group: 0-days exploited by commercial surveillance vendor in Egypt",
+        "url": "https://blog.google/threat-analysis-group/0-days-exploited-by-commercial-surveillance-vendor-in-egypt/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "rows": [
+            [
+              "CVE-2023-41993",
+              "iPhone (WebKit)",
+              "Code execution from web content",
+              "iOS 16.7 / 17.0.1, Sept 21, 2023"
+            ],
+            [
+              "CVE-2023-41991",
+              "iPhone (Security)",
+              "Signature validation bypass",
+              "iOS 16.7 / 17.0.1, Sept 21, 2023"
+            ],
+            [
+              "CVE-2023-41992",
+              "iPhone (Kernel)",
+              "Privilege escalation",
+              "iOS 16.7 / 17.0.1, Sept 21, 2023"
+            ],
+            [
+              "CVE-2023-4762",
+              "Chrome (Android chain)",
+              "Renderer code execution",
+              "Chrome, Sept 5, 2023"
+            ]
+          ],
+          "caption": "Flaws used against Egyptian activist Ahmed Eltantawy in 2023",
+          "headers": [
+            "CVE",
+            "Product",
+            "What it allowed",
+            "Fixed"
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "By analyzing these two companies, this report offers an insight into a wider ecosystem of often unknown commercial surveillance actors that continue to operate with limited transparency and accountability.",
+          "attribution": "Donncha Ó Cearbhaill",
+          "role": "Head of Security Lab, Amnesty International"
+        }
+      }
+    ]
+  },
+  {
     "slug": "apple-starts-mac-mini-assembly-in-houston-us-deliveries-due-next-week",
     "title": "Apple Starts Mac mini Assembly in Houston, US Deliveries Due Next Week",
     "category": "Tech Economics",
