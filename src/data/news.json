@@ -1,5 +1,231 @@
 [
   {
+    "slug": "nvidia-halts-china-shipments-four-export-legal-ai-chips-reuters",
+    "title": "Nvidia Halts China Shipments of 4 Export-Legal AI Chips, Reuters Reports",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-15T10:03:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/nvidia-halts-china-shipments-four-export-legal-ai-chips-reut.jpg",
+    "imageAlt": "A wooden shipping crate on a pallet in the aisle of a GPU server data hall",
+    "excerpt": "Reuters says Nvidia told Chinese customers it is pausing four chips that US rules allow, including the L20 and RTX Pro 6000D. China was $11.05 billion of its last quarter.",
+    "keyTakeaways": [
+      "Reuters reported on December 15, 2026, citing two people familiar with the matter, that Nvidia told Chinese customers it is suspending shipments of four products that US export rules permit it to sell in China, including the L20, RTX Pro 5000 and RTX Pro 6000D. The fourth was not named.",
+      "Nvidia also cancelled planned December small-scale shipments of its new RTX Pro 5500, Reuters says; a planned rack linking 256 of the cards would have exceeded US limits on aggregate computing power. No reason or duration was given, and Nvidia did not immediately comment.",
+      "The stakes: customers headquartered in China and Hong Kong bought $11.05 billion of Nvidia products in the quarter ended October 25, 2026, up from $2.97 billion a year earlier, per its 10-Q. Its fourth-quarter outlook already assumes no China data-center compute revenue."
+    ],
+    "body": [
+      "Nvidia has told customers in China that it is suspending shipments of several AI chips it is still legally allowed to sell there, Reuters reports. Citing two people familiar with the matter, the news agency said on December 15, 2026 that the suspension covers four products, \"including the L20, RTX Pro 5000 and RTX Pro 6000D\"; the fourth was not identified. The same people said Nvidia also cancelled planned December small-scale shipments of its newly developed RTX Pro 5500. Nvidia had planned to sell rack-level systems linking 256 RTX Pro 5500 cards, and one source told Reuters that the system's aggregate computing power would have exceeded limits set by US export restrictions. The people did not say why Nvidia paused the shipments or how long the halt will last, and Nvidia did not respond immediately to Reuters' request for comment. As of Tuesday morning Nvidia had filed no 8-K or press release on the matter on SEC EDGAR.",
+      "Reuters calls the move a sharp break from Nvidia's long-running strategy of designing lower-performance parts that fit inside US rules so it could keep selling in China. Nvidia had already pulled back at the high end. Its quarterly report filed December 9 says that \"In November 2026, we announced that we are no longer shipping H200 into the China market\" and that \"At present, we are not pursuing licenses to ship a successor to the H200 into the China market.\" Those H200 licenses required each chip to pass a US inspection before shipment, which triggered a 25% import tariff that Nvidia says it could not pass on to customers. Data Center Hopper revenue to China was still $2.4 billion in the quarter. The halt Reuters describes goes further, reaching down to cards that need no license at all.",
+      "The money involved is large. Nvidia's 10-Q shows revenue from customers headquartered in China (including Hong Kong) of $11.05 billion in the quarter ended October 25, 2026, against $2.97 billion a year earlier, or about 9.5% of the quarter's $115.84 billion total. The filing describes those customers as a large OEM, distributors and enterprise buyers of \"gaming, networking, automotive and licensed accelerated compute products.\" Investors had partly braced for a pullback: Nvidia's November 17 results release said it \"is not assuming any Data Center compute revenue from China\" in its fourth-quarter outlook of $130.0 billion, plus or minus 3%, and guided gross margins to between 71.0% and 72.0%, down from 74.8% in the third quarter. Reuters does not say whether the paused workstation-class RTX Pro cards were inside that assumption.",
+      "No reason has been given, but the backdrop is heavy. Nvidia's 10-Q says the SEC, the Justice and Commerce Departments and multiple state authorities are investigating matters related to Megaspeed, the Singapore cloud company at the center of the chip-diversion scandal, along with Nvidia's export control compliance and its board's decisions about Jensen Huang, who resigned in November and was reinstated 11 days later. New US rules effective November 19 also require a Commerce license for covered advanced chips shipped to Brazil, Indonesia, Malaysia, Singapore and Thailand. Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December 17 over how Megaspeed escaped the Entity List; see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/, and for Huang's $1 salary and the probes, /news/nvidia-cuts-jensen-huang-salary-to-1-dollar-8-k-megaspeed-probe/.",
+      "For buyers, the named products are professional and data-center hardware, not gaming cards. The RTX Pro 5000 is a Blackwell workstation GPU with 48 GB or 72 GB of GDDR7 memory; the L20 and RTX Pro 6000D are cards Nvidia has sold to Chinese customers under US export limits. Reuters names no GeForce product, so Chinese gamers and PC builders are not directly affected on current reporting, though the fourth product remains unidentified. Chinese studios, universities and cloud firms that planned to equip AI workstations or inference servers with these cards now face an open-ended wait, which favors domestic accelerators. Outside China nothing changes for buyers. Nvidia's audited figures are on /companies/nvda/; the stalled chip-tracking mandate is covered at /news/nvidia-chip-tracking-mandate-stalls-197-224-house-vote-defense-bill/."
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Euronext: Exclusive: Nvidia halts China shipments of several AI chips that meet US export rules, sources say (Dec 15, 2026)",
+        "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources"
+      },
+      {
+        "label": "NVIDIA Form 10-Q for quarter ended October 25, 2026, filed December 9, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "label": "NVIDIA: Financial Results for Third Quarter Fiscal 2027 (Nov 17, 2026)",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+      },
+      {
+        "label": "NVIDIA: RTX PRO 5000 Blackwell product page",
+        "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5000/"
+      },
+      {
+        "label": "SEC EDGAR: NVIDIA filing index (CIK 1045810)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=&dateb=&owner=include&count=20"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Nvidia revenue from China-headquartered customers, quarter ended late October",
+          "categories": [
+            "Q3 FY2026 (Oct 26, 2025)",
+            "Q3 FY2027 (Oct 25, 2026)"
+          ],
+          "series": [
+            {
+              "name": "China incl. Hong Kong, $ billions",
+              "data": [
+                2.973,
+                11.05
+              ]
+            }
+          ],
+          "y_axis_format": "$",
+          "footnote": "Revenue by direct customer headquarters location, China including Hong Kong, in billions of US dollars. Source: NVIDIA Form 10-Q filed December 9, 2026."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-rushes-fix-for-0xc0000428-startup-failure-on-business-windows-pcs",
+    "title": "Microsoft Rushes Fix for 0xC0000428 Startup Failure on Business Windows PCs",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-15T10:03:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS Desk",
+    "image": "/images/microsoft-rushes-fix-for-0xc0000428-startup-failure-on-busin.jpg",
+    "imageAlt": "A laptop on an office desk showing a loading circle on a dark blue screen during startup",
+    "excerpt": "Microsoft's December 14 hotpatch KB5144098 fixes a startup failure with error 0xC0000428 on enterprise PCs and servers. It installs itself, with no restart. Home PCs are not affected.",
+    "keyTakeaways": [
+      "On December 14, 2026 Microsoft released out-of-band hotpatch updates KB5144098 (Windows 11 26H2, 25H2 and 24H2, OS Builds 26300.10191, 26200.10191 and 26100.10191) and KB5143994 (Windows Server 2025, OS Build 26100.33923).",
+      "They fix a bug where a device that restarted after any December hotpatch (from December 8 on) could fail to start with error 0xC0000428, because Windows could not verify the signatures of some hotpatched drivers that load at boot.",
+      "Microsoft says it has seen the failure only on \"a limited number of enterprise devices within Microsoft's own environment\". Only PCs and servers enrolled in hotpatching get the fix, automatically and without a restart. Home PCs on normal monthly updates are not affected."
+    ],
+    "body": [
+      "Microsoft has shipped a second round of emergency fixes for its December Windows updates, this time for businesses that use hotpatching. In a release health notice dated December 14, 2026 at 14:00 PT, the company said that \"after installing the December 2026 Windows hotpatch update, a limited number of enterprise devices failed to start and displayed error 0xC0000428.\" It explains the cause: when the device restarts, \"Windows can't verify the signatures of certain hotpatched drivers that load during startup.\" The fix is out-of-band hotpatch KB5144098 for Windows 11 versions 26H2, 25H2 and 24H2 (OS Builds 26300.10191, 26200.10191 and 26100.10191) and KB5143994 for Windows Server 2025 (OS Build 26100.33923).",
+      "Hotpatching is a paid enterprise feature that applies security fixes in memory so PCs and servers do not have to restart every month. It needs Windows 11 Enterprise or Education licences (or Microsoft 365 Business Premium or Windows 365 Enterprise) and devices enrolled through Microsoft Intune; Windows Server 2025 machines can be enrolled too. The bug only showed up when one of those machines did restart: according to the KB articles, any device that rebooted after a hotpatch \"released on or after December 8, 2026\" was at risk. For Windows 11 that means KB5135659 (December 8), KB5143587 (December 10, the emergency IIS security fix) and KB5143900 (December 11, the Bluetooth calling fix). For Windows Server 2025 it means KB5134633, KB5143439 and KB5143588.",
+      "The scale looks small. Microsoft says the issue \"has been observed only on a limited number of enterprise devices within Microsoft's own environment, with no reports of the issue outside this environment,\" and calls the release \"a proactive measure.\" That is very different from the December bugs that hit ordinary PCs, which we covered in /news/windows-11-kb5135566-fails-with-0x800f081f-as-microsoft-ships-out-of-band-fix/. KB5144098 and KB5143994 are non-security updates. They roll up earlier December fixes and are offered only to hotpatch-enrolled devices.",
+      "What to do. Home users and businesses on standard monthly updates need to do nothing: this update is not offered to them. IT admins with hotpatching enabled do not need to push it either, because Microsoft says it \"will be installed automatically only on enterprise devices enrolled in hotpatching without requiring a restart.\" They should check that KB5144098 or KB5143994 appears in update history before planned reboots, and hold reboots on December hotpatched machines until it does. Microsoft's notice gives no recovery steps for a device that already shows 0xC0000428 at startup, so a machine stuck at that error should go to Microsoft Support for business.",
+      "The Windows 11 KB article also still lists an older known issue for hotpatched PCs: some apps that load the 32-bit Windows Installer file msi.dll, including Outlook and other Office apps, can crash or fail to install with errors like ERROR_ALLOTTED_SPACE_EXCEEDED (0xC0000099). Microsoft's workaround is to set the registry value HotPatchTableSize under HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management to 2000 and restart, with a permanent fix \"planned for a future Windows update.\" The Autodesk Desktop Connector file corruption issue also remains open. Microsoft has said January 2027 is a baseline month, with hotpatches resuming in February. For exploited Windows flaws and federal patch deadlines, see our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Windows message center: Out-of-band hotpatch update released to address potential issue during Windows startup",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
+      },
+      {
+        "label": "Microsoft Support: December 14, 2026 Hotpatch KB5144098 (Windows 11 26H2, 25H2, 24H2) Out-of-band",
+        "url": "https://support.microsoft.com/help/5144098"
+      },
+      {
+        "label": "Microsoft Support: December 14, 2026 Hotpatch KB5143994 (Windows Server 2025) Out-of-band",
+        "url": "https://support.microsoft.com/help/5143994"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "December 2026 hotpatches that could trigger the startup failure, and their fixes",
+          "headers": [
+            "Platform",
+            "Affected hotpatches",
+            "Fix (Dec 14)",
+            "New build"
+          ],
+          "rows": [
+            [
+              "Windows 11 26H2/25H2/24H2",
+              "KB5135659, KB5143587, KB5143900",
+              "KB5144098",
+              "26300/26200/26100.10191"
+            ],
+            [
+              "Windows Server 2025",
+              "KB5134633, KB5143439, KB5143588",
+              "KB5143994",
+              "26100.33923"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apple-intelligence-reaches-china-in-ios-27-3-with-alibabas-qwen-in-siri",
+    "title": "Apple Intelligence Reaches China in iOS 27.3, With Alibaba's Qwen in Siri",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-15T10:03:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/apple-intelligence-reaches-china-in-ios-27-3-with-alibabas-q.jpg",
+    "imageAlt": "The cylindrical glass Apple Store in Pudong, Shanghai",
+    "excerpt": "Apple says Apple Intelligence is now available in mainland China with iOS 27.3, on iPhone 15 Pro and later, with optional Alibaba Qwen in Siri. Siri AI is not included.",
+    "keyTakeaways": [
+      "Apple's support page, published December 14, 2026, says \"Apple Intelligence is available in China mainland\" with iOS 27.3, iPadOS 27.3 and macOS 27.3, delivering the December launch Apple promised on its China newsroom on October 31.",
+      "It runs on iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16 and later, iPhone Duo and iPhone Air, plus M1 or later iPads and Macs, iPad mini (A17 Pro) and MacBook Neo, with device and Siri language set to English or Simplified Chinese and 7 GB free.",
+      "The China version differs from the global one: users can opt in to Alibaba's Qwen for Siri, Writing Tools and Visual Intelligence, Visual Intelligence can use Baidu Image Search, AI output is labeled, and Siri AI and other WWDC 2026 features are excluded."
+    ],
+    "body": [
+      "Apple Intelligence is now switched on in mainland China. A new Apple support document, \"How to get Apple Intelligence in China,\" published December 14, 2026, lists what users there need, and Apple's main Apple Intelligence guide, dated the same day, now states: \"Apple Intelligence is available in China mainland.\" Apple's Chinese Apple Intelligence page says the first core features \"现已推出\" (are now available) and ship with iOS 27.3, iPadOS 27.3 and macOS 27.3. That fulfils the timeline Apple set in an October 31 post on its China newsroom, which promised developer testing from November 4 and a consumer launch with the official iOS 27.3 release in December. The security side of that release is covered in /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/.",
+      "The first batch is the core Apple Intelligence set rather than Apple's newest work. Apple's China support page lists Live Translation (in Messages, Phone and FaceTime, and on AirPods for iPhone users), Clean Up and memory movies in Photos, Writing Tools, Genmoji, Siri improvements, notification summaries, summaries in Mail, Messages and Safari, Focus features, priority messages and notifications, and Visual Intelligence on iPhone. Apple's October 31 announcement said plainly that the update does not include Siri AI or the other next-generation Apple Intelligence features announced at WWDC 2026. Image Playground does not appear on the China feature list either.",
+      "Hardware support matches the global cutoff. On iPhone it needs an iPhone 15 Pro or 15 Pro Max, any iPhone 16 or later, iPhone Duo or iPhone Air; on iPad, an iPad mini (A17 Pro) or any iPad with M1 or later; on Mac, any M1 or later Mac or the A18 Pro MacBook Neo. In October Apple only confirmed iPhones and said other platforms would follow once the necessary approvals came through; the December 14 support page now includes iPad and Mac. AirPods Live Translation needs AirPods Pro 2 or later, AirPods 4 with active noise cancellation, AirPods 5 or AirPods Max 2 on current firmware.",
+      "The biggest difference from the global version is who supplies the outside model and how content is policed. Apple says Apple Intelligence in China runs on generative models Apple built, but users can opt in to a connection with Alibaba's Qwen for Siri, Writing Tools and Visual Intelligence, and Apple's Chinese page adds that Siri can draw on Qwen's broad world knowledge when needed. Visual Intelligence can also use Baidu Image Search. To meet local rules, Apple says the service \"uses third-party on-device safety mechanisms, separate from Apple's own generative models,\" and AI-generated text and images are labeled as such, with users responsible for declaring AI content they upload or share.",
+      "How to turn it on: update to iOS 27.3, iPadOS 27.3 or macOS 27.3, set both the device language and Siri language to English or Chinese (Simplified), free up 7 GB of storage, then enable it under Settings, Apple Intelligence & Siri; the on-device models download in the background, so stay on Wi-Fi and power. Phones bought outside China qualify only if the device location and Apple Account region are both set to China mainland. Changing the Siri language can make Apple Intelligence temporarily unavailable, and turning it off deletes the downloaded models.",
+      "The launch closes a two-year gap. Apple first listed Chinese among upcoming Apple Intelligence languages in a December 11, 2024 newsroom post, which said additional languages including Chinese would arrive \"throughout the year\" in 2025, but the mainland market waited on a local model partner and regulatory sign-off. For Apple's regional revenue and margins, see /companies/aapl/."
+    ],
+    "sources": [
+      {
+        "label": "Apple Support: How to get Apple Intelligence in China (Dec 14, 2026)",
+        "url": "https://support.apple.com/en-us/127035"
+      },
+      {
+        "label": "Apple Support: Get started with the next generation of Apple Intelligence",
+        "url": "https://support.apple.com/en-us/121115"
+      },
+      {
+        "label": "Apple 中国: Apple 智能 (Apple Intelligence China page)",
+        "url": "https://www.apple.com.cn/apple-intelligence/"
+      },
+      {
+        "label": "Apple Newsroom China: Apple 智能即将登陆中国 (Oct 31, 2026)",
+        "url": "https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/"
+      },
+      {
+        "label": "Apple Newsroom: Apple Intelligence now features Image Playground, Genmoji and more (Dec 11, 2024)",
+        "url": "https://www.apple.com/newsroom/2024/12/apple-intelligence-now-features-image-playground-genmoji-and-more/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Apple Intelligence in mainland China: requirements. Source: Apple Support 127035",
+          "headers": [
+            "Item",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Software",
+              "iOS, iPadOS or macOS 27.3 or later"
+            ],
+            [
+              "iPhone",
+              "15 Pro, 15 Pro Max, 16 and later, Duo, Air"
+            ],
+            [
+              "iPad",
+              "iPad mini (A17 Pro), M1 or later"
+            ],
+            [
+              "Mac",
+              "M1 or later, MacBook Neo (A18 Pro)"
+            ],
+            [
+              "Language",
+              "English or Chinese (Simplified)"
+            ],
+            [
+              "Storage",
+              "7 GB"
+            ],
+            [
+              "Outside model",
+              "Qwen (opt-in), Baidu Image Search"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Store_Pudong_20251126.jpg"
+    }
+  },
+  {
     "slug": "apple-tells-supreme-court-epic-injunction-never-barred-its-27-percent-link-fee",
     "title": "Apple Tells Supreme Court Epic Injunction Never Barred Its 27% Link Fee",
     "category": "Tech Economics",
@@ -666,7 +892,7 @@
     "readTime": "4 min read",
     "author": "GadgetQuant Security Desk",
     "image": "/images/google-finds-netscaler-bootkit-used-since-2025-that-survives.jpg",
-    "imageAlt": "Citrix office building with glass facade and parked cars in Fort Lauderdale, Florida",
+    "imageAlt": "A rack-mounted network gateway appliance with patched blue and yellow ethernet cables in a server room",
     "excerpt": "Google says suspected China-linked spies planted a bootkit on Citrix NetScaler gateways that restores itself after firmware upgrades. Upgrading alone will not clean an infected box.",
     "keyTakeaways": [
       "Google Threat Intelligence Group and Mandiant said on December 10, 2026 that PLUME CASTLE (formerly UNC6851), a suspected China-nexus espionage group, hit telecom, aerospace and other organizations in North America and Europe between July 2025 and July 2026.",
@@ -766,11 +992,7 @@
           ]
         }
       }
-    ],
-    "imageCredit": {
-      "text": "Photo: Coolcaesar at en.wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Citrix_headquarters.jpg"
-    }
+    ]
   },
   {
     "slug": "microsoft-blocks-365-spoofing-trick-that-let-phishers-pose-as-101-brands",
