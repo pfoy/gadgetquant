@@ -1,5 +1,237 @@
 [
   {
+    "slug": "cisa-lists-2022-apple-bugs-and-a-chrome-flaw-as-exploited-in-21-cve-batch",
+    "title": "CISA Lists 2022 Apple Bugs and a Chrome Flaw as Exploited in 21-CVE Batch",
+    "category": "Device Security",
+    "publishedAt": "2026-12-16T20:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/cisa-lists-2022-apple-bugs-and-a-chrome-flaw-as-exploited-in.jpg",
+    "imageAlt": "An older smartphone and tablet lying on a kitchen table",
+    "excerpt": "CISA added 21 exploited flaws on December 16, including Apple bugs fixed in iOS 15.5 and 15.6 and a Chrome bug fixed in version 123. Current devices are already patched.",
+    "keyTakeaways": [
+      "CISA's catalog version 2026.12.16 adds 21 CVEs, its biggest one-day addition of 2026 (the previous high was 10 on November 25); 17 carry a December 19 federal deadline and 4 a December 30 deadline.",
+      "Apple fixed CVE-2022-26771 in iOS and iPadOS 15.5 (May 16, 2022) and CVE-2022-32793 in iOS 15.6 and macOS Monterey 12.5 (July 20, 2022); Google fixed CVE-2024-3157 in Chrome 123.0.6312.122 on April 10, 2024.",
+      "Cisco's CVE-2026-131524 in ASA and FTD firewalls is rated 10.0, has no workaround, and Cisco says it learned of active exploitation in November 2026."
+    ],
+    "body": [
+      "The US Cybersecurity and Infrastructure Security Agency (CISA) added 21 vulnerabilities to its Known Exploited Vulnerabilities catalog on December 16, 2026, in catalog version 2026.12.16. That is the largest single-day addition this year, more than double the previous 2026 high of 10 on November 25, and the most in one day since June 2022. The catalog now lists 1,849 flaws, 365 of them added in 2026. CISA only adds a CVE when it has evidence of exploitation, so for each of these bugs someone has used it in a real attack. Most of the batch is business software (Veeam, F5, Fortinet, SAP, Liferay, Apache, Next.js), but three entries reach ordinary phones, tablets, Macs and browsers.",
+      "The consumer entries are old. CVE-2022-26771 is a memory corruption bug in Apple's IOSurfaceAccelerator that Apple says lets \"a malicious application\" run code \"with kernel privileges\"; Apple fixed it on May 16, 2022 in iOS and iPadOS 15.5, watchOS 8.6 and tvOS 15.5. CVE-2022-32793 is a set of out-of-bounds writes in Apple's GPU drivers that let an app \"disclose kernel memory\"; Apple fixed it on July 20, 2022 in iOS and iPadOS 15.6, macOS Monterey 12.5, watchOS 8.7 and tvOS 15.6, and later added it to its iOS 16 notes as well. CVE-2024-3157 is an out-of-bounds write in Chromium's Compositing code, fixed in Chrome 123.0.6312.122 on April 10, 2024. CISA notes it can affect other Chromium browsers, naming Microsoft Edge and Opera. Neither Apple security note marks these two CVEs as exploited, and CISA does not say who used them or when.",
+      "What to check: on an iPhone or iPad, go to Settings, General, About and make sure the version is at least 15.6; anything on iOS 16 or later is covered. On a Mac, Apple's notes list the CVE-2022-32793 fix for macOS Monterey 12.5, so any Mac on Monterey 12.5 or a later macOS release is covered. For Chrome, open Help, About Google Chrome; any version from 123.0.6312.122 up includes the fix, and current Chrome is far newer. The devices at risk are those that were never updated past mid-2022, such as a spare iPad, an old iPhone handed down to a child, or an Apple TV that sits unplugged for months. If such a device can still update, update it; if it cannot, stop installing new apps on it and keep it off sensitive accounts, because both Apple bugs need a malicious app to run on the device.",
+      "For businesses, the most urgent item is Cisco's CVE-2026-131524, a heap overflow in the VPN web server of Secure Firewall ASA and Secure Firewall Threat Defense (FTD) software. Cisco rates it 10.0, published its advisory at 16:00 GMT on December 16, says there are no workarounds, and states that its security team \"became aware of active exploitation of this vulnerability\" in November 2026. Zyxel's CVE-2022-0342, an authentication bypass rated 9.8 that can give an attacker admin access to USG/ZyWALL, USG FLEX, ATP, VPN and NSG firewalls, was patched in March 2022 in firmware such as ZLD V4.71 and ZLD V5.21 Patch 1. Small offices running either brand should confirm they are on fixed firmware today.",
+      "The deadlines follow CISA's Binding Operational Directive 26-04, issued June 10, 2026, which replaced the older BOD 22-01 rules. Under it, 17 of the 21 entries are due on December 19, three days after listing, and four (including the Chrome bug) are due December 30. A three-day deadline is now the norm rather than the exception: of the 232 CVEs added since June 10, 183 got three days and 49 got 14. The catalog-wide median of 21 days reflects the years under the old rules. CISA also flagged CVE-2022-26771, the Zyxel bug and the Cisco bug for forensic triage, meaning agencies must check whether affected systems were already compromised, not just patch them. We track every catalog entry by vendor on our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "CISA Known Exploited Vulnerabilities catalog feed (version 2026.12.16)",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      {
+        "label": "Apple: About the security content of iOS 15.5 and iPadOS 15.5",
+        "url": "https://support.apple.com/en-us/120323"
+      },
+      {
+        "label": "Apple: About the security content of iOS 15.6 and iPadOS 15.6",
+        "url": "https://support.apple.com/en-us/102892"
+      },
+      {
+        "label": "Apple: About the security content of macOS Monterey 12.5",
+        "url": "https://support.apple.com/en-us/102891"
+      },
+      {
+        "label": "Chrome Releases: Stable Channel Update for Desktop, April 10, 2024",
+        "url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
+      },
+      {
+        "label": "Cisco Security Advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+      },
+      {
+        "label": "Zyxel security advisory: authentication bypass in firewalls",
+        "url": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls"
+      },
+      {
+        "label": "CISA BOD 26-04: Prioritizing Security Updates Based on Risk",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CISA KEV entries (catalog 2026.12.16)",
+          "headers": [
+            "CVE",
+            "Product",
+            "Added",
+            "Federal due date",
+            "Ransomware use"
+          ],
+          "rows": [
+            [
+              "CVE-2022-26771",
+              "Apple Multiple Products",
+              "2026-12-16",
+              "2026-12-19",
+              "Unknown"
+            ],
+            [
+              "CVE-2022-32793",
+              "Apple Multiple Products",
+              "2026-12-16",
+              "2026-12-19",
+              "Unknown"
+            ],
+            [
+              "CVE-2024-3157",
+              "Google Chromium",
+              "2026-12-16",
+              "2026-12-30",
+              "Unknown"
+            ],
+            [
+              "CVE-2026-131524",
+              "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+              "2026-12-16",
+              "2026-12-19",
+              "Unknown"
+            ],
+            [
+              "CVE-2022-0342",
+              "Zyxel Multiple Firewalls",
+              "2026-12-16",
+              "2026-12-19",
+              "Unknown"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "germany-hijacks-keenadu-backdoor-to-warn-owners-of-infected-android-tablets",
+    "title": "Germany Hijacks Keenadu Backdoor to Warn Owners of Infected Android Tablets",
+    "category": "Device Security",
+    "publishedAt": "2026-12-16T20:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/germany-hijacks-keenadu-backdoor-to-warn-owners-of-infected-.jpg",
+    "imageAlt": "A budget Android tablet with a glowing amber screen on a sofa",
+    "excerpt": "Germany's BSI is sending commands through the Keenadu backdoor so infected budget Android tablets display a warning. Only a clean firmware update removes the malware.",
+    "keyTakeaways": [
+      "From December 16, 2026, Germany's BSI is pushing a pop-up warning to Keenadu-infected Android tablets through the malware's own plugin channel, the first time it has warned victims directly on the device.",
+      "German ISPs have redirected Keenadu's command servers to BSI sinkholes since May 2026 under Section 16 of the BSI Act, cutting the attackers off from infected tablets.",
+      "Keenadu ships preinstalled in tablet firmware, so a factory reset or antivirus scan cannot remove it: owners need clean firmware from the maker or should retire the device."
+    ],
+    "body": [
+      "Germany's Federal Office for Information Security (BSI) said on December 16, 2026 that it has started warning owners of malware-infected Android tablets directly on the devices themselves, a first for the agency. Tablets carrying the Keenadu backdoor now show a BSI pop-up telling the owner the device is infected and pointing them to the agency's website. The BSI says the warning does not access any data on the device. The measure is run in agreement with Germany's Federal Commissioner for Data Protection and Freedom of Information, with support from Deutsche Telekom Security GmbH.",
+      "The warning rides on infrastructure the BSI already controls. According to the agency's Keenadu fact sheet, it ordered German internet providers in May 2026, under Section 16 of the BSI Act (BSIG), to redirect traffic bound for Keenadu's command-and-control servers to BSI sinkhole servers. That cut the attackers off: the BSI says they have lost access to the malware and can no longer use it to load further malicious code. Acting as the command server, the BSI then sent commands to the existing malware that make it display the notice. The agency has published the banner's source code on GitHub. The repository describes a plugin loaded into Android's system_server process through Keenadu's own plugin mechanism, showing a banner that cannot be closed for 15 seconds, then a status-bar notification, in German or English depending on the device language. The BSI states the plugin does not remove the malware, scan the device, read data or send anything back.",
+      "Keenadu is a backdoor and loader built into tablet firmware at the factory. The BSI says it is found mostly on low-priced tablets from lesser-known manufacturers, is embedded in core Android system libraries or preinstalled apps such as launchers and face-recognition services, and downloads extra modules for ad fraud and for hijacking search queries, with the ability to add full remote control. Kaspersky, which documented Keenadu on February 17, 2026, found it in the firmware of several brands, including Alldocube's iPlay 50 mini Pro (T811M) firmware dated August 18, 2023, and counted 13,715 users worldwide who had encountered Keenadu or its modules, with Germany among the five countries with the most. Kaspersky later said new Alldocube firmware versions it was asked to check were not infected. The BSI does not name affected brands or say how many devices in Germany have been reached.",
+      "What owners should do, per the BSI: disconnect Wi-Fi and mobile data, stop entering passwords or banking details on the tablet, and ask the manufacturer whether a clean firmware update exists for the model. Change passwords for email, Google and bank accounts from a different, trusted device. Because Keenadu sits in the firmware, a factory reset or virus scan is not enough. If no clean firmware is available, the BSI advises taking the tablet out of service and replacing it with a current model from a well-known manufacturer. The BSI's free Cyber Security Network hotline is 0800 274 1000.",
+      "The pop-up doubles as a cleanup check. If the BSI warning appears again, the infection is still active; repeat notices come no sooner than 8 hours after the previous one. After installing clean firmware and reconnecting, the BSI says an owner who sees no new warning for at least two days can assume the device is clean. The official notice never asks the user to tap a link or enter passwords or bank details, and its authenticity can be checked at bsi.bund.de/dok/keenadu.",
+      "On data, the BSI says the only personal data it processed were IP addresses, which it keeps for up to three months, and that providers receive connection records (timestamp, source IP and port, destination, malware name) so they can notify customers. The agency cites Article 6 of the GDPR together with Sections 16 and 20 of the BSIG as its legal basis. For other actively exploited device flaws, see our /security/ hubs."
+    ],
+    "sources": [
+      {
+        "label": "BSI press release: BSI informiert Betroffene über Schadsoftware-Infektionen (Dec 16, 2026)",
+        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260316_BSI_informiert_Betroffene_Keenadu.html"
+      },
+      {
+        "label": "BSI Keenadu botnet fact sheet and FAQ",
+        "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Botnetze/Steckbriefe-aktueller-Botnetze/Steckbriefe/Keenadu/keenadu_node.html"
+      },
+      {
+        "label": "BSI-Bund/keenadu-notification source code (GitHub)",
+        "url": "https://github.com/BSI-Bund/keenadu-notification"
+      },
+      {
+        "label": "Kaspersky Securelist: Keenadu Android backdoor research",
+        "url": "https://securelist.com/keenadu-android-backdoor/118913/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What the BSI tells owners of Keenadu-infected tablets to do (source: BSI Keenadu fact sheet)",
+          "headers": [
+            "Step",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "1. Isolate",
+              "Turn off Wi-Fi and mobile data on the tablet"
+            ],
+            [
+              "2. Stop sensitive use",
+              "Enter no passwords, bank details or other confidential data"
+            ],
+            [
+              "3. Get clean firmware",
+              "Ask the maker if a clean firmware update exists for your model and install it"
+            ],
+            [
+              "4. Reset credentials",
+              "Change email, Google and bank passwords from another trusted device"
+            ],
+            [
+              "5. No fix available",
+              "Take the tablet out of service; reset and antivirus scans do not remove Keenadu"
+            ],
+            [
+              "6. Confirm",
+              "No new BSI pop-up for at least 2 days online after reflashing suggests it is clean"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "google-will-pay-1-billion-and-let-schools-switch-off-ai-in-kids-search",
+    "title": "Google Will Pay $1 Billion and Let Schools Switch Off AI in Kids' Search",
+    "category": "Device Security",
+    "publishedAt": "2026-12-16T20:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/google-will-pay-1-billion-and-let-schools-switch-off-ai-in-k.jpg",
+    "imageAlt": "Rows of school laptops open on desks in an empty classroom",
+    "excerpt": "Google agreed to pay $1 billion to settle FTC claims that it rolled out Gemini to under-13s without parental consent. Schools and parents will get an AI-free Search option.",
+    "keyTakeaways": [
+      "Google agreed to pay $1 billion to settle FTC claims over rolling out Gemini to under-13s without parental consent, the largest COPPA settlement to date, according to Reuters as cited by TechCrunch.",
+      "In the coming months, K-12 admins worldwide can choose a Google Search with no AI Overviews, AI Mode or Lens, set per student group such as grade level.",
+      "Parents will get the same AI-free Search option through Family Link, and Google says Gemini stays off by default for schools."
+    ],
+    "body": [
+      "Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated the Children's Online Privacy Protection Act (COPPA), Reuters reported on December 16, 2026, as cited by TechCrunch. That would make it the largest COPPA settlement to date, ahead of TikTok's $400 million deal with the FTC. According to the same reports, the agency accused Google of deceptively rolling out its Gemini AI to users under 13 without parental consent. Google confirmed the agreement with the FTC in a post the same day but did not mention the amount in it.",
+      "The practical change is in Search. Google says that in the coming months, K-12 school administrators anywhere in the world will be able to choose a version of Google Search without AI Overviews, AI Mode or Lens. That version keeps the Web, Images, Videos, News and Books tabs. Admins will set it in their admin settings and can apply different Search experiences to student groups they define, such as a grade level.",
+      "Parents get the same choice at home. Google says parents will be able to pick the AI-free Search option for their children's accounts through Family Link. As part of the FTC agreement, Google also says it will keep providing controls and notices to parents and schools when students use Gemini and Search, in and out of the classroom. It repeated that Gemini will be off by default for schools.",
+      "The move reverses Google's earlier position. TechCrunch notes that in November Google said AI and Search were \"deeply integrated\" and could not be separated, so a school that restricted AI features would in effect lose access to Search. Chris Phillips, Google's VP and general manager for education, wrote that the company had \"heard clearly from educators, parents, and policymakers\" that schools and families want more control over AI products for students.",
+      "What to do now: school IT admins on Google Workspace for Education should confirm that Gemini is still off for student organizational units, and watch the Admin console for the new Search option once it ships. Parents who manage a child's account in Family Link should look for the Search setting there over the coming months. The settlement terms, including payment timing and whether a court must approve them, were not in Google's post, and we will update this story once the FTC's documents can be confirmed."
+    ],
+    "sources": [
+      {
+        "label": "Google: Providing schools and parents controls for AI products (December 16, 2026)",
+        "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+      },
+      {
+        "label": "TechCrunch: Google will let schools switch off AI in Search after $1B FTC settlement",
+        "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Today, based on their feedback, and following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control.",
+          "attribution": "Chris Phillips",
+          "role": "VP & General Manager for Education, Google"
+        }
+      }
+    ]
+  },
+  {
     "slug": "googles-gemini-titanium-found-140-unknown-chrome-flaws-not-for-public-use",
     "title": "Google's Gemini Titanium Found 140 Unknown Chrome Flaws, Not for Public Use",
     "category": "Device Security",
