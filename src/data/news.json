@@ -1,5 +1,86 @@
 [
   {
+    "slug": "ios-27-3-brings-back-a-private-relay-leak-that-shows-sites-your-real-ip",
+    "title": "iOS 27.3 Brings Back a Private Relay Leak That Shows Sites Your Real IP",
+    "category": "Device Security",
+    "publishedAt": "2026-12-16T05:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/ios-27-3-brings-back-a-private-relay-leak-that-shows-sites-y.jpg",
+    "imageAlt": "A smartphone on a cafe table showing a street map with a single red location pin",
+    "excerpt": "Researchers Mysk say iOS 27.3 again lets websites see an iPhone's real IP address through WebTransport, even with iCloud Private Relay on. Apple fixed it in iOS 26.6.1.",
+    "keyTakeaways": [
+      "Mysk reported on December 14, 2026 that iOS 27.3 leaks the device's real IP address past iCloud Private Relay through WebTransport, a bug Apple fixed as CVE-2026-65352 in iOS 26.6.1.",
+      "Mysk says the leak stayed fixed through iOS 27.2.1; Apple's iOS 27.3 security notes have no Private Relay entry and Apple has not publicly acknowledged the regression.",
+      "Mysk says a VPN mitigates it; Private Relay users can check their own phone at leaks.psylo.app, and there is no newer iOS release with a fix yet."
+    ],
+    "body": [
+      "A privacy fix Apple shipped in August has come undone in iOS 27.3. Security researchers Talal Haj Bakry and Tommy Mysk, who publish as Mysk, posted on December 14, 2026, the day iOS 27.3 came out: \"It looks like there's a regression in iOS 27.3: iCloud Private Relay is once again leaking the device's real IP address through WebTransport.\" They added that \"the issue was originally fixed in iOS 26.6.1 and remained fixed through iOS 27.2.1,\" that a follower flagged it over the weekend, and that they waited for the public release of iOS 27.3 before writing about it. They published a screenshot of the leak in Safari on iOS 27.3 and a public test page, leaks.psylo.app.",
+      "What leaks, and to whom: iCloud Private Relay, part of an iCloud+ subscription, routes Safari's traffic through two relays so the websites you visit do not see your real IP address, which can reveal your rough location and your internet provider. WebTransport is a newer web feature for fast, low-latency connections over HTTP/3. In their August 4 write-up, Mysk explained that WebKit builds a WebTransport connection \"outside the web traffic that Private Relay proxies, so a WebTransport server learns the device's real IP address even with Private Relay enabled.\" In practice, any website you open in Safari can quietly start such a connection and log your real address, without a tap or a prompt. It does not expose your browsing to other people on your network.",
+      "Apple had treated this as a security bug. Its notes for iOS 26.6.1, released August 17, 2026, list a WebKit entry, CVE-2026-65352, credited to \"Talal Haj Bakry and Tommy Mysk of Mysk Inc.,\" with the impact \"A website may be able to determine a user's IP address with Private Relay turned on.\" Mysk says WebTransport itself changed substantially in iOS 27.3: in apps that set their own proxy, such as Tor browsers and Mysk's Psylo browser, it now respects the proxy and fails rather than going direct. Yet \"somehow, in the process of making these changes, WebTransport is once again bypassing iCloud Private Relay.\" Their guess is that commits from the original fix did not make it into the branch with the new WebTransport code, which they say they have not confirmed.",
+      "Apple has not acknowledged the regression publicly. Its iOS 27.3 security notes, which list 137 CVEs, contain no entry mentioning Private Relay, and Apple's security releases page shows no iOS update newer than iOS 27.3 and iOS 26.7.4 from December 14. Mysk's report covers iOS 27.3; it does not say whether iOS 26.7.4, iPadOS 27.3 or macOS 27.3 are also affected.",
+      "What to do: if you rely on Private Relay to hide your IP address from websites, open leaks.psylo.app in Safari on iOS 27.3 to see whether your real address shows up. Mysk says the issue \"can be mitigated with VPN,\" and their August research noted that VPNs were not affected by these WebKit leaks because they tunnel all of the phone's traffic. Lockdown Mode, which Mysk wrote disables WebTransport entirely, is a heavier option for people at real risk. Rolling back is not an option anyway (Apple's security page says iOS updates \"cannot be downgraded\" once installed), and iOS 27.3 carries fixes for 137 security flaws (see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/). Watch Settings, General, Software Update for iOS 27.3.1 or later and check its notes for a Private Relay or WebKit entry.",
+      "This is a privacy leak, not a takeover bug: it cannot read your data or install anything. Mysk put it in proportion themselves, writing that it \"feels silly to worry too much about this particular issue\" while the hotd0g sandbox escape remains public and unpatched on iOS 27.3 (see /news/unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows/). For Apple bugs confirmed to be under attack, see our /security/ hub."
+    ],
+    "sources": [
+      {
+        "label": "Mysk (Talal Haj Bakry, Tommy Mysk), iOS 27.3 Private Relay regression thread (Mastodon, Dec 14, 2026)",
+        "url": "https://mastodon.social/@mysk/117786659138846129"
+      },
+      {
+        "label": "Mysk Blog: IP and DNS Leaks in WebKit Affecting Proxy Browsers and Apple iCloud Private Relay (Aug 4, 2026)",
+        "url": "https://mysk.blog/2026/08/04/webkit-proxy-icloud-private-relay-ip-leak/"
+      },
+      {
+        "label": "Apple, security content of iOS 26.6.1 and iPadOS 26.6.1 (CVE-2026-65352)",
+        "url": "https://support.apple.com/en-us/148282"
+      },
+      {
+        "label": "Apple, security content of iOS 27.3 and iPadOS 27.3",
+        "url": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "label": "Apple security releases",
+        "url": "https://support.apple.com/en-us/100100"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "The WebTransport Private Relay leak, by iOS version",
+          "headers": [
+            "iOS version",
+            "Status",
+            "Source"
+          ],
+          "rows": [
+            [
+              "iOS 26.4 (March 2026)",
+              "WebTransport ships; leak present",
+              "Mysk blog"
+            ],
+            [
+              "iOS 26.6.1 (Aug 17, 2026)",
+              "Fixed, CVE-2026-65352",
+              "Apple notes"
+            ],
+            [
+              "Through iOS 27.2.1",
+              "Stayed fixed",
+              "Mysk"
+            ],
+            [
+              "iOS 27.3 (Dec 14, 2026)",
+              "Leak back",
+              "Mysk"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "nvidia-chips-worth-200-million-recovered-from-stolen-trailers-2-arrested",
     "title": "Nvidia Chips Worth $200 Million Recovered From Stolen Trailers, 2 Arrested",
     "category": "Silicon & Chips",
