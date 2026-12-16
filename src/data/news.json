@@ -1,5 +1,184 @@
 [
   {
+    "slug": "gemini-live-gets-a-new-voice-model-just-14-days-after-its-last-upgrade",
+    "title": "Gemini Live Gets a New Voice Model Just 14 Days After Its Last Upgrade",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-16T23:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS Desk",
+    "image": "/images/gemini-live-gets-a-new-voice-model-just-14-days-after-its-la.jpg",
+    "imageAlt": "A smartphone on a cafe table showing a glowing voice waveform",
+    "excerpt": "Google says Gemini Live 1 now powers Live voice mode in the Gemini app on phones, replacing Gemini 4 Live, which reached the app on December 2.",
+    "keyTakeaways": [
+      "Google released Gemini Live 1 on December 16, 2026, and says it now powers Gemini Live on mobile in the Gemini app, 14 days after Gemini 4 Live arrived on December 2.",
+      "Google cites a Tau-Bench 3.0 Voice task completion rate of 88.0%, up from 79.2% for its previous model, plus smoother speech while Gemini runs multi-step tasks.",
+      "For developers, per-token API prices match Gemini 4 Live, but Gemini Live 1 adds implicit caching at a 95% discount on cached input; gemini-4-live has no announced shutdown date."
+    ],
+    "body": [
+      "Google released Gemini Live 1 on December 16, 2026, a new real-time voice and video model that it says now powers Gemini Live, the talk-out-loud mode in the Gemini app on Android and iPhone. It is the second Live model in two weeks: Google announced Gemini 4 Live on December 2 and said at the time it was already available in the Gemini app. In its December 16 post, Google says Gemini Live 1 \"is available today across Gemini Live on mobile in the Gemini app\" and that the updated Live experience is \"rolling out now\". Google also dropped the version-number naming for audio models, a scheme it says started with Gemini Transcribe 1 on December 10.",
+      "What should change when you tap Live: Google says the new model brings voice quality comparable to its text-to-speech models, with \"warmer, clearer, and more consistent speech through long conversations\". It also says Gemini keeps talking naturally while it works through multi-step actions, \"avoiding repetitive phrases like 'Let me look that up for you.'\" On Sierra's Tau-Bench 3.0 Voice test of multilingual task completion, Google reports 88.0% for Gemini Live 1, up from 79.2% for its previous model. The model covers more than 70 languages and 2,000+ voices. All audio from the model carries an inaudible SynthID watermark, according to Google.",
+      "Google says Gemini Live 1 also powers the bigger Gemini Live overhaul it announced on December 14, which lets Live handle several to-dos in parallel, act on what you show it through the camera or screen share, and keep working after you hang up. That December 14 update is free on Android and iOS in 70+ languages and dialects. Google's Gemini release notes say the task features are available everywhere Gemini Live is offered except the EEA, the U.K., Switzerland and Nigeria, and Google's fine print says users must be 18+ and that \"some features require setup or subscription\". Google has not named any separate paid tier for the new model itself.",
+      "Google also announced a second model, Gemini Live Duplex 1, that can listen, watch and talk at the same time, adding cues like \"mm-hmm\" and interrupting when it spots a mistake. That one is not in the Gemini app yet: Google lists it for developers in Google AI Studio and the Live Interactions API only, and says it is primarily optimized for English. Google's own Artificial Analysis citation puts Duplex 1 at #1 and Gemini Live 1 at #3 on that firm's Speech-to-Speech Index.",
+      "For developers, the Gemini API changelog lists gemini-live-1 as generally available on the Free and Paid tiers. Paid per-token rates match Gemini 4 Live ($3.00 per 1M audio input tokens, $12.00 per 1M audio output tokens, about $0.005 and $0.018 per minute), but Gemini Live 1 adds implicit context caching at a 95% discount, which Gemini 4 Live's model page lists as not supported. Google's pricing page also shows a higher per-minute estimate for 1 FPS video input on the new model. Existing gemini-4-live integrations keep working: Google says that model \"remains active with no announced shutdown date\". Duplex 1 bills differently, at $0.09 per minute of audio session time.",
+      "What to do: nothing, if you use Gemini Live on your phone. The model switch happens on Google's side, so keeping the Gemini app updated is enough. If you build voice agents on gemini-4-live, test gemini-live-1 before switching, since the model page notes it requires \"store\": false on Live Interactions sessions. For more on this week's Gemini app changes, see /news/gemini-for-mac-can-now-operate-your-apps-for-free-and-connect-to-messages/."
+    ],
+    "sources": [
+      {
+        "label": "Google blog: Gemini Live 1 and Gemini Live Duplex 1 (Dec 16, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      },
+      {
+        "label": "Google blog: Introducing Gemini 4 Live (Dec 2, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      {
+        "label": "Google blog: The biggest upgrade to Gemini Live yet (Dec 14, 2026)",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      },
+      {
+        "label": "Gemini API release notes",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      {
+        "label": "Gemini API pricing",
+        "url": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      {
+        "label": "Gemini API model page: Gemini Live 1",
+        "url": "https://ai.google.dev/gemini-api/docs/models/gemini-live-1"
+      },
+      {
+        "label": "Gemini API model page: Gemini 4 Live",
+        "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-live"
+      },
+      {
+        "label": "Gemini Apps release notes",
+        "url": "https://gemini.google/release-notes/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Gemini 4 Live vs Gemini Live 1, per Google's blog posts and Gemini API docs",
+          "headers": [
+            "",
+            "Gemini 4 Live",
+            "Gemini Live 1"
+          ],
+          "rows": [
+            [
+              "Released",
+              "Dec 2, 2026",
+              "Dec 16, 2026"
+            ],
+            [
+              "In Gemini app",
+              "Yes (per Dec 2 post)",
+              "Yes, rolling out on mobile"
+            ],
+            [
+              "Languages / voices",
+              "2,000+ preset voices",
+              "70+ languages, 2,000+ voices"
+            ],
+            [
+              "Paid audio in / out (per 1M tokens)",
+              "$3.00 / $12.00",
+              "$3.00 / $12.00"
+            ],
+            [
+              "Context caching",
+              "Not supported",
+              "Implicit only, 95% discount"
+            ],
+            [
+              "Input / output token limit",
+              "131,072 / 65,536",
+              "131,072 / 65,536"
+            ],
+            [
+              "Status",
+              "Active, no shutdown date",
+              "Recommended production Live model"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "spacex-designing-ai-chip-with-broadcom-made-by-tsmc-by-mid-2028",
+    "title": "SpaceX Is Designing an AI Chip With Broadcom, Made by TSMC by Mid-2028",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-16T23:36:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/spacex-designing-ai-chip-with-broadcom-made-by-tsmc-by-mid-2.jpg",
+    "imageAlt": "A gloved hand holding a large AI accelerator chip in a clean room",
+    "excerpt": "SpaceX is developing an in-house AI chip with Broadcom that TSMC would make, possibly from mid-2028, Reuters reports. The design may not be ready until 2029, and Terafab is not in the plan.",
+    "keyTakeaways": [
+      "Reuters reported on Dec 16, 2026, citing people familiar with the plans, that SpaceX is developing an AI chip with Broadcom; production could start as early as mid-2028, though the design may not be ready until 2029.",
+      "TSMC would fabricate the chip, according to the report, and the plan leaves out Terafab, the chipmaking initiative SpaceX announced with Tesla in March 2026 and which Intel joined in April.",
+      "Broadcom's 10-K, filed the same day, says its top five end customers made up about 50% of fiscal 2026 revenue, up from about 40% in fiscal 2025, and its fiscal Q4 AI chip revenue was $22.3 billion."
+    ],
+    "body": [
+      "SpaceX is developing an in-house AI chip with Broadcom, Reuters reported on December 16, 2026, citing people familiar with the plans. According to the report, as summarized by Techmeme and The Information, the chip would be made by TSMC, production could start as early as mid-2028, and the design may not be ready until 2029. The project could reduce SpaceX's reliance on Nvidia, whose GPUs run its AI clusters. None of the companies has confirmed the project, and we could not find a statement from SpaceX or Broadcom.",
+      "The notable detail is where the chip would not be made. According to the Reuters report, the plan leaves out Terafab, the chip manufacturing effort SpaceX and Tesla are building. SpaceX's June 2026 IPO prospectus describes Terafab as \"a chip manufacturing initiative with a long-term goal of producing one terawatt of compute hardware each year\", announced with Tesla in March 2026 and joined by Intel in April 2026. The prospectus also says SpaceX and Tesla have only a \"general framework\" and that development timelines, milestones and capital spending \"have not yet been determined.\" It already warned that \"we expect to continue sourcing a significant portion of our compute hardware from third-party suppliers\", so a TSMC-made design fits the company's own caveats about Terafab.",
+      "Why SpaceX wants its own silicon is spelled out in the same filing. It says its plan to run AI data centers in orbit depends on access to \"significantly more\" AI chips than it currently has, and that \"over time, we plan to design AI compute processors optimized for the space environment.\" The prospectus also shows how much it leans on Nvidia today: the compute it rents to Anthropic across its COLOSSUS and COLOSSUS II clusters \"includes approximately 325,000 NVIDIA GPUs\", under agreements worth $1.25 billion a month through May 2029. Reuters' sources did not say what workload the Broadcom chip is meant for.",
+      "For Broadcom, SpaceX would join a short and increasingly important customer list. In its fiscal 2026 annual report (10-K), filed with the SEC on December 16, Broadcom says its AI products include \"custom AI accelerators or XPUs\" and that it outsources the majority of its front-end wafer manufacturing to foundries \"including Taiwan Semiconductor Manufacturing Company Limited\". The same filing says sales to its top five end customers \"accounted for approximately 50% of our revenue for fiscal year 2026\", up from about 40% in each of fiscal 2025 and 2024 according to the prior year's 10-K. Broadcom does not name those customers. Its December 9 earnings release put AI semiconductor revenue at $22.3 billion for the quarter ended November 1, up 245%, as we covered in /news/broadcom-ai-chip-revenue-hits-22-3-billion-up-245-percent-in-fiscal-q4/.",
+      "What it means for buyers: nothing changes for consumer gadgets now. A chip whose design may not be finished until 2029 will not affect phone or PC prices for years. But it would add another large customer for TSMC's foundry business. TSMC is adding US capacity, including the Texas campus covered in /news/tsmc-picks-texas-for-22-6-billion-chip-campus-with-2099-jobs/, though Reuters did not say which TSMC fabs would make the SpaceX chip. For the annual numbers behind Nvidia and Terafab partner Intel, see /companies/nvda/ and /companies/intc/."
+    ],
+    "sources": [
+      {
+        "label": "Reuters exclusive: SpaceX developing in-house AI chip with Broadcom, sources say (Dec 16, 2026)",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
+      },
+      {
+        "label": "SpaceX final IPO prospectus (Form 424B4), SEC EDGAR, June 12, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+      },
+      {
+        "label": "Broadcom fiscal 2026 annual report (Form 10-K), SEC EDGAR, Dec 16, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+      },
+      {
+        "label": "Broadcom fiscal 2025 annual report (Form 10-K), SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+      },
+      {
+        "label": "Broadcom Q4 FY2026 earnings release, Form 8-K exhibit 99.1, SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Broadcom's reliance on its top five end customers (share of revenue, per Broadcom 10-K filings)",
+          "headers": [
+            "Fiscal year",
+            "Top five end customers"
+          ],
+          "rows": [
+            [
+              "FY2024",
+              "about 40%"
+            ],
+            [
+              "FY2025",
+              "about 40%"
+            ],
+            [
+              "FY2026",
+              "about 50%"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "cisa-lists-2022-apple-bugs-and-a-chrome-flaw-as-exploited-in-21-cve-batch",
     "title": "CISA Lists 2022 Apple Bugs and a Chrome Flaw as Exploited in 21-CVE Batch",
     "category": "Device Security",
@@ -1031,9 +1210,10 @@
       "A privacy fix Apple shipped in August has come undone in iOS 27.3. Security researchers Talal Haj Bakry and Tommy Mysk, who publish as Mysk, posted on December 14, 2026, the day iOS 27.3 came out: \"It looks like there's a regression in iOS 27.3: iCloud Private Relay is once again leaking the device's real IP address through WebTransport.\" They added that \"the issue was originally fixed in iOS 26.6.1 and remained fixed through iOS 27.2.1,\" that a follower flagged it over the weekend, and that they waited for the public release of iOS 27.3 before writing about it. They published a screenshot of the leak in Safari on iOS 27.3 and a public test page, leaks.psylo.app.",
       "What leaks, and to whom: iCloud Private Relay, part of an iCloud+ subscription, routes Safari's traffic through two relays so the websites you visit do not see your real IP address, which can reveal your rough location and your internet provider. WebTransport is a newer web feature for fast, low-latency connections over HTTP/3. In their August 4 write-up, Mysk explained that WebKit builds a WebTransport connection \"outside the web traffic that Private Relay proxies, so a WebTransport server learns the device's real IP address even with Private Relay enabled.\" In practice, any website you open in Safari can quietly start such a connection and log your real address, without a tap or a prompt. It does not expose your browsing to other people on your network.",
       "Apple had treated this as a security bug. Its notes for iOS 26.6.1, released August 17, 2026, list a WebKit entry, CVE-2026-65352, credited to \"Talal Haj Bakry and Tommy Mysk of Mysk Inc.,\" with the impact \"A website may be able to determine a user's IP address with Private Relay turned on.\" Mysk says WebTransport itself changed substantially in iOS 27.3: in apps that set their own proxy, such as Tor browsers and Mysk's Psylo browser, it now respects the proxy and fails rather than going direct. Yet \"somehow, in the process of making these changes, WebTransport is once again bypassing iCloud Private Relay.\" Their guess is that commits from the original fix did not make it into the branch with the new WebTransport code, which they say they have not confirmed.",
-      "Apple has not acknowledged the regression publicly. Its iOS 27.3 security notes, which list 137 CVEs, contain no entry mentioning Private Relay, and Apple's security releases page shows no iOS update newer than iOS 27.3 and iOS 26.7.4 from December 14. Mysk's report covers iOS 27.3; it does not say whether iOS 26.7.4, iPadOS 27.3 or macOS 27.3 are also affected.",
+      "Apple has not acknowledged the regression publicly. Its iOS 27.3 security notes, which list 137 CVEs, contain no entry mentioning Private Relay, and Apple's security releases page shows no iOS update newer than iOS 27.3 from December 14 (the same day's iPadOS 26.7.4 covers only older iPads). Mysk's report covers iOS 27.3; it does not say whether iPadOS 26.7.4, iPadOS 27.3 or macOS 27.3 are also affected.",
       "What to do: if you rely on Private Relay to hide your IP address from websites, open leaks.psylo.app in Safari on iOS 27.3 to see whether your real address shows up. Mysk says the issue \"can be mitigated with VPN,\" and their August research noted that VPNs were not affected by these WebKit leaks because they tunnel all of the phone's traffic. Lockdown Mode, which Mysk wrote disables WebTransport entirely, is a heavier option for people at real risk. Rolling back is not an option anyway (Apple's security page says iOS updates \"cannot be downgraded\" once installed), and iOS 27.3 carries fixes for 137 security flaws (see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/). Watch Settings, General, Software Update for iOS 27.3.1 or later and check its notes for a Private Relay or WebKit entry.",
-      "This is a privacy leak, not a takeover bug: it cannot read your data or install anything. Mysk put it in proportion themselves, writing that it \"feels silly to worry too much about this particular issue\" while the hotd0g sandbox escape remains public and unpatched on iOS 27.3 (see /news/unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows/). For Apple bugs confirmed to be under attack, see our /security/ hub."
+      "This is a privacy leak, not a takeover bug: it cannot read your data or install anything. Mysk put it in proportion themselves, writing that it \"feels silly to worry too much about this particular issue\" while the hotd0g sandbox escape remains public and unpatched on iOS 27.3 (see /news/unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows/). For Apple bugs confirmed to be under attack, see our /security/ hub.",
+      "Correction, December 17, 2026: An earlier version of this story called the December 14 update for older devices iOS 26.7.4. Apple's security releases page lists it as iPadOS 26.7.4, for iPad Pro 12.9-inch (3rd generation), iPad Pro 11-inch (1st generation), iPad Air (3rd generation), iPad (8th generation) and iPad mini (5th generation) only; there is no iOS 26.7.4 for iPhone."
     ],
     "sources": [
       {
@@ -2822,16 +3002,17 @@
     "imageAlt": "A recent iPhone in sage green shown from the back",
     "excerpt": "iOS 27.3 patches 137 CVEs on iPhone 11 and later. Apple flags none as exploited, but one, a libxslt bug, is on CISA's exploited list after a Chrome exploit.",
     "keyTakeaways": [
-      "Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026 with fixes for 137 CVEs, alongside macOS Golden Gate 27.3 (268), macOS Tahoe 26.7.4 (205), macOS Sequoia 15.8.4 (211) and iOS 26.7.4 (97). None of Apple's notes say a flaw may have been exploited.",
-      "One iOS 27.3 fix, CVE-2026-125350 in libxslt, is in CISA's Known Exploited Vulnerabilities catalog since November 10 because Google said an exploit for it exists in the wild against Chrome. Apple's iOS 26.7.4, Tahoe and Sequoia notes do not list that fix.",
+      "Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026 with fixes for 137 CVEs, alongside macOS Golden Gate 27.3 (268), macOS Tahoe 26.7.4 (205), macOS Sequoia 15.8.4 (211) and iPadOS 26.7.4 (97). None of Apple's notes say a flaw may have been exploited.",
+      "One iOS 27.3 fix, CVE-2026-125350 in libxslt, is in CISA's Known Exploited Vulnerabilities catalog since November 10 because Google said an exploit for it exists in the wild against Chrome. Apple's iPadOS 26.7.4, Tahoe and Sequoia notes do not list that fix.",
       "Apple's notes list no fix for the public hotd0g sandbox escape in siriactionsd and PhotosFileProvider, and credit nobody linked to it. Install iOS 27.3 now (iPhone 11 and later) and keep treating sideloaded file-access tools as risky."
     ],
     "body": [
       "Apple shipped iOS 27.3 and iPadOS 27.3 on December 14, 2026, and its security notes list fixes for 137 CVEs on the iPhone 11 and later and on recent iPads (iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, iPad mini 6th generation and later). The same day brought macOS Golden Gate 27.3 with 268 CVEs, macOS Tahoe 26.7.4 with 205, macOS Sequoia 15.8.4 with 211, iOS and iPadOS 26.7.4 with 97, visionOS 27.3 with 117, tvOS 27.3 with 74 and watchOS 27.3 with 61. The feature side of the update, including the Siri AI usage limits and new Mac controls for AI agents, is in our RC report, /news/apple-macos-27-3-and-ios-27-3-rc-add-ai-agent-locks-and-siri-limits/.",
-      "None of Apple's eight security documents flags any issue as possibly exploited, the wording Apple uses when it knows of attacks. But one fix deserves that weight anyway. CVE-2026-125350, which Apple lists under libxslt as a double free where \"processing maliciously crafted web content may lead to memory corruption,\" is the same CVE that Google patched in Chrome in November, writing that \"Google is aware that an exploit for CVE-2026-125350 exists in the wild.\" CISA added it to its Known Exploited Vulnerabilities catalog on November 10 with a November 24 federal deadline, and it is the only CVE across all of Apple's December 14 releases that appears in that catalog. Apple does not say iPhones were attacked through it. The fix is listed for iOS 27.3, macOS Golden Gate 27.3 and visionOS 27.3, but not in the notes for iOS 26.7.4, macOS Tahoe 26.7.4 or macOS Sequoia 15.8.4.",
-      "The rest of the iOS list is the usual mix, heavy on the browser engine: 27 WebKit and WebKit Storage CVEs, nine kernel fixes and dozens of file and image parsing bugs. A few stand out for owners. A kernel use-after-free (CVE-2026-132409) could let an app \"gain root privileges.\" A BackBoardServices bug (CVE-2026-145401) could let \"an unprivileged app\" log keystrokes in other apps \"including those using secure input mode.\" Two fixes, in TCC (CVE-2026-132413) and FaceTime (CVE-2026-132466), close ways for an app to break out of its sandbox. Of these, only the two sandbox fixes are also listed for iOS 26.7.4, so staying on iOS 26 leaves the root, keystroke and libxslt fixes off your phone, going by Apple's notes.",
+      "None of Apple's eight security documents flags any issue as possibly exploited, the wording Apple uses when it knows of attacks. But one fix deserves that weight anyway. CVE-2026-125350, which Apple lists under libxslt as a double free where \"processing maliciously crafted web content may lead to memory corruption,\" is the same CVE that Google patched in Chrome in November, writing that \"Google is aware that an exploit for CVE-2026-125350 exists in the wild.\" CISA added it to its Known Exploited Vulnerabilities catalog on November 10 with a November 24 federal deadline, and it is the only CVE across all of Apple's December 14 releases that appears in that catalog. Apple does not say iPhones were attacked through it. The fix is listed for iOS 27.3, macOS Golden Gate 27.3 and visionOS 27.3, but not in the notes for iPadOS 26.7.4, macOS Tahoe 26.7.4 or macOS Sequoia 15.8.4.",
+      "The rest of the iOS list is the usual mix, heavy on the browser engine: 27 WebKit and WebKit Storage CVEs, nine kernel fixes and dozens of file and image parsing bugs. A few stand out for owners. A kernel use-after-free (CVE-2026-132409) could let an app \"gain root privileges.\" A BackBoardServices bug (CVE-2026-145401) could let \"an unprivileged app\" log keystrokes in other apps \"including those using secure input mode.\" Two fixes, in TCC (CVE-2026-132413) and FaceTime (CVE-2026-132466), close ways for an app to break out of its sandbox. Of these, only the two sandbox fixes are also listed for iPadOS 26.7.4, the update for older iPads, so those iPads miss the root, keystroke and libxslt fixes, going by Apple's notes. iPhones that can run iOS 26 can also run iOS 27.3.",
       "What iOS 27.3 does not visibly fix is hotd0g, the public sandbox escape we reported in /news/unpatched-iphone-flaw-lets-apps-read-other-apps-data-researcher-shows/. Apple's notes have no entry for siriactionsd, PhotosFileProvider or FileProvider and no credit to its researcher, lostfnm. The only Shortcuts entry (CVE-2026-132450) is a shortcut using sensitive data \"without prompting the user,\" credited to a different researcher, and the Siri path handling fix (CVE-2026-132382) is credited to someone else too. The hotd0g README on GitHub, which says it \"will be updated once it is finally fixed,\" was unchanged as of the evening of December 14. Apple does sometimes fix bugs without listing them, so this is not proof hotd0g still works on 27.3, but nothing Apple has published says it is closed. Apple's TCC sandbox fix does credit Taj C (@forcequitOS), the developer who published the earlier worse_query escape, among four reporters.",
-      "What to do: on an iPhone or iPad, go to Settings, General, Software Update and install iOS 27.3 or iPadOS 27.3. On a Mac, use System Settings, General, Software Update for macOS 27.3, Tahoe 26.7.4 or Sequoia 15.8.4. iPhone XS and XR owners, who are on iOS 18, got no update today; Apple's last for them was iOS 18.7.12 on November 9. Because hotd0g has no listed fix, keep avoiding sideloaded file managers, app-data cleaners and theming tools built on it. For other Apple bugs on CISA's exploited list, see our /security/ hub."
+      "What to do: on an iPhone or iPad, go to Settings, General, Software Update and install iOS 27.3 or iPadOS 27.3. On a Mac, use System Settings, General, Software Update for macOS 27.3, Tahoe 26.7.4 or Sequoia 15.8.4. iPhone XS and XR owners, who are on iOS 18, got no update today; Apple's last for them was iOS 18.7.12 on November 9. Because hotd0g has no listed fix, keep avoiding sideloaded file managers, app-data cleaners and theming tools built on it. For other Apple bugs on CISA's exploited list, see our /security/ hub.",
+      "Correction, December 17, 2026: An earlier version of this story called the December 14 update for older devices iOS 26.7.4. Apple's security releases page lists it as iPadOS 26.7.4, for iPad Pro 12.9-inch (3rd generation), iPad Pro 11-inch (1st generation), iPad Air (3rd generation), iPad (8th generation) and iPad mini (5th generation) only; there is no iOS 26.7.4 for iPhone."
     ],
     "sources": [
       {
@@ -2843,7 +3024,7 @@
         "url": "https://support.apple.com/en-us/150141"
       },
       {
-        "label": "Apple, security content of iOS 26.7.4 and iPadOS 26.7.4",
+        "label": "Apple, security content of iPadOS 26.7.4 and iPadOS 26.7.4",
         "url": "https://support.apple.com/en-us/150142"
       },
       {
@@ -2880,7 +3061,7 @@
             "CVE",
             "Component",
             "What Apple says it could allow",
-            "Also in iOS 26.7.4?",
+            "Also in iPadOS 26.7.4?",
             "Exploited?"
           ],
           "rows": [
