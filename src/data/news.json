@@ -1,5 +1,129 @@
 [
   {
+    "slug": "nvidia-chips-worth-200-million-recovered-from-stolen-trailers-2-arrested",
+    "title": "Nvidia Chips Worth $200 Million Recovered From Stolen Trailers, 2 Arrested",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-16T02:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/nvidia-chips-worth-200-million-recovered-from-stolen-trailer.jpg",
+    "imageAlt": "A recovered white tractor-trailer with open rear doors and pallets of boxes, stopped on a Southern California freeway shoulder beside a police car",
+    "excerpt": "Inland Empire police say they recovered more than $200 million in stolen Nvidia chips from two stolen trailers and arrested two men. The chip models and owner were not disclosed.",
+    "keyTakeaways": [
+      "Fontana police said in a Dec 15 release that more than $200 million in stolen Nvidia computer chips were recovered from two stolen tractor-trailers, one stopped on an Inland Empire freeway and one found in Palmdale.",
+      "Amrinder Singh, 25, the driver, and Partap Rana Bhanu, 36, were booked into the West Valley Detention Center; reports so far list no specific charges.",
+      "Police have not said which Nvidia products were aboard, how many, who owned the cargo or where it was going, and no Nvidia or shipper statement has been reported, so there is no sign yet of any effect on GPU supply."
+    ],
+    "body": [
+      "Police in San Bernardino County say they have recovered more than $200 million worth of stolen Nvidia computer chips and arrested two men. The details come from a Dec 15, 2026 news release from the Fontana Police Department, as reported by ABC7 Los Angeles and NBC Los Angeles. The Inland Empire Cargo Theft Task Force assisted, and NBC Los Angeles says officers from the Ontario, Chino, Fontana and Rialto police departments and the San Bernardino County Sheriff's Department took part.",
+      "The case began on Wednesday, Dec 9, when Ontario Police Department officers responded to a report of a stolen tractor-trailer. Officers found the rig on a freeway; the driver fled, and after a pursuit the truck was stopped and the tractor, trailer and cargo were recovered. The driver, identified as Amrinder Singh, 25, was taken into custody. Investigators then developed leads on two vehicles suspected of following the stolen rig, located both, and arrested a second man, Partap Rana Bhanu, 36 (NBC Los Angeles spells the surname Bhamu). Detectives also recovered a second stolen trailer in Palmdale, in northern Los Angeles County.",
+      "Both men were booked into the West Valley Detention Center. None of the published reports list specific charges, and NBC Los Angeles said it was unclear what charges they may face.",
+      "Several basics remain undisclosed. The $200 million figure is the value police gave for the cargo; no invoice, chip model or unit count has been published, and police have not said who owned the shipment or where it was headed. None of the reports includes a comment from Nvidia or from the carrier. Because the chips were recovered within days and the products are unidentified, there is no public evidence that this theft changes the availability or pricing of Nvidia GPUs for buyers.",
+      "The case adds to a run of thefts aimed at AI hardware in California. ABC7 previously reported that a six-pallet load of Nvidia gear valued at $11.4 million, picked up in Oakland on Aug 29, 2026 for delivery to Fort Worth, Texas, never arrived. A law enforcement source told ABC7 that the LAPD has seen a rise in cargo thefts targeting tech equipment for data centers. Nvidia's chip controls are also under scrutiny in Washington, see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/, and the company's financials are on /companies/nvda/."
+    ],
+    "sources": [
+      {
+        "label": "ABC7 Los Angeles: 2 arrested after $200M of stolen Nvidia chips recovered",
+        "url": "https://abc7.com/story/2-arrested-200m-stolen-nvidia-chips-recovered-tractor-trailers-fontana/20166745/"
+      },
+      {
+        "label": "NBC Los Angeles: $200 million worth of Nvidia chips recovered from stolen trailers",
+        "url": "https://www.nbclosangeles.com/news/local/nvidia-chips-stolen-trailers-inland-empire/3983310/"
+      },
+      {
+        "label": "ABC7: $11.4M shipment of Nvidia cargo stolen in California heist",
+        "url": "https://abc7.com/story/114m-shipment-nvidia-cargo-stolen-oakland-california/20020054/"
+      }
+    ]
+  },
+  {
+    "slug": "tsmc-picks-texas-for-22-6-billion-chip-campus-with-2099-jobs",
+    "title": "TSMC Picks Texas for $22.6 Billion Chip Campus With 2,099 Jobs, Abbott Says",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-16T02:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/tsmc-picks-texas-for-22-6-billion-chip-campus-with-2099-jobs.jpg",
+    "imageAlt": "Aerial view of TSMC's Fab 21 campus under construction in the Arizona desert, the company's existing US chip plant",
+    "excerpt": "Texas says TSMC chose Brazos County for a $22.6 billion chipmaking campus with 2,099 first-phase jobs, backed by $261.5 million in state grants. County and state tax deals are still pending.",
+    "keyTakeaways": [
+      "Gov. Greg Abbott said on Dec 15, 2026 that TSMC selected Brazos County, near College Station, for a $22.6 billion semiconductor manufacturing campus creating 2,099 jobs in the first phase.",
+      "Texas extended a $230 million Texas Semiconductor Innovation Fund grant and a $31,485,000 Texas Enterprise Fund grant (plus a $30,000 veteran job bonus); the project also qualifies for the state's JETI school-tax program.",
+      "TSMC's tax application describes chips made with 2-nanometer or better technology, per KBTX; the governor's JETI sign-off and a Brazos County abatement (vote possible late January) are still outstanding."
+    ],
+    "body": [
+      "TSMC has chosen Brazos County, Texas, for a new semiconductor manufacturing campus, Texas Gov. Greg Abbott's office announced on Dec 15, 2026. The press release puts the investment at $22.6 billion and says the campus will create 2,099 new Texas jobs in the first phase. TSMC Chairman and CEO C.C. Wei is quoted in the release: \"We are committed to expand in Brazos County, Texas, responsibly and sustainably, for generations to come.\" As of Dec 16, TSMC's own newsroom had not posted a separate release on the site.",
+      "The state is putting money behind the deal. Texas extended a Texas Semiconductor Innovation Fund grant of $230 million and a Texas Enterprise Fund grant of $31,485,000 with a $30,000 Veteran Created Job Bonus, about $261.5 million in total. The project is also a qualified project under the Jobs, Energy, Technology and Innovation (JETI) program, which limits school property taxes.",
+      "What the money buys: the governor's release describes only a \"semiconductor manufacturing campus\". The JETI application filed with the Texas Comptroller in November by a TSMC unit, TSMC Arizona Corporation, covers a site of about 3,232 acres in south Brazos County within College Station ISD, and KBTX reported the application describes making chips using \"2-nanometer or better technology\". College Station ISD's revenue projection is based on one fabrication facility. No advanced packaging plant has been announced for the site.",
+      "Several approvals are still open. College Station ISD trustees voted 6-0, with one recusal, on Dec 10 to approve the JETI agreement and designate a reinvestment zone of about 3,232 acres; under it the district would tax half the eligible property value for maintenance and operations for 10 years. The governor must still agree to the JETI deal, and Brazos County's separate tax abatement could come to a vote as early as late January, County Judge Kyle Kacal told KBTX. About 900 people attended a county town hall on the project, where residents raised concerns about water, traffic and nearby property.",
+      "The Texas campus sits on top of TSMC's Arizona plans. In March 2025 TSMC said its total US investment was expected to reach $165 billion, adding three new fabrication plants, two advanced packaging facilities and a major R&D team center to its existing $65 billion Phoenix, Arizona build-out. For device buyers, more US capacity at leading-edge nodes matters because TSMC builds the processors in phones, PCs and AI servers for Apple, AMD, Nvidia and Qualcomm, but TSMC said on Dec 7 that roadwork near the Texas site could begin in early 2027 if everything is approved (per Community Impact), so this campus will not change chip supply or prices for several years. See our earlier coverage: /news/tsmc-november-2026-revenue-nt-561-9-billion-up-63-5-percent/ and /news/tsmc-foundry-market-share-74-percent-3q26-trendforce/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This transformational $22.6 billion investment by TSMC in a new semiconductor manufacturing campus in Brazos County will create a generational impact with thousands of Texas jobs",
+          "attribution": "Greg Abbott",
+          "role": "Governor of Texas"
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "State incentives announced for TSMC's Brazos County campus",
+          "headers": [
+            "Incentive",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Texas Semiconductor Innovation Fund grant",
+              "$230,000,000"
+            ],
+            [
+              "Texas Enterprise Fund grant",
+              "$31,485,000"
+            ],
+            [
+              "Veteran Created Job Bonus",
+              "$30,000"
+            ],
+            [
+              "JETI school-tax limit",
+              "Qualified project (terms pending governor)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office of the Texas Governor: Governor Abbott Announces TSMC Expansion In Brazos County (Dec 15, 2026)",
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+      },
+      {
+        "label": "TSMC: TSMC Intends to Expand Its Investment in the United States to US$165 Billion (Mar 4, 2025)",
+        "url": "https://pr.tsmc.com/english/news/3210"
+      },
+      {
+        "label": "KBTX: What happens next for TSMC's proposed Brazos County chip plant?",
+        "url": "https://www.kbtx.com/2026/12/12/what-happens-next-tsmcs-proposed-brazos-county-chip-plant/"
+      },
+      {
+        "label": "KBTX: TSMC tax break application heads to governor and school district",
+        "url": "https://www.kbtx.com/2026/11/24/tsmc-tax-break-application-heads-governor-school-district/"
+      },
+      {
+        "label": "Community Impact: Abbott announces TSMC investment in Brazos County",
+        "url": "https://communityimpact.com/bryan-college-station/development/abbott-announces-tsmc-s-brazos-county-investment/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Hunter Trick (TrickHunter), CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg"
+    }
+  },
+  {
     "slug": "gemini-for-mac-can-now-operate-your-apps-for-free-and-connect-to-messages",
     "title": "Gemini for Mac Can Now Operate Your Apps for Free and Connect to Messages",
     "category": "OS & Software",
