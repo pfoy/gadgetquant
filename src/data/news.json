@@ -1,5 +1,171 @@
 [
   {
+    "slug": "chrome-159-update-fixes-236-security-bugs-over-half-found-by-anthropic",
+    "title": "Chrome 159 Update Fixes 236 Security Bugs, Over Half Found by Anthropic",
+    "category": "Device Security",
+    "publishedAt": "2026-12-16T08:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/chrome-159-update-fixes-236-security-bugs-over-half-found-by.jpg",
+    "imageAlt": "An open laptop on a kitchen table in morning light, its browser window showing a refresh arrow and a progress bar",
+    "excerpt": "Google's December 15 Chrome update, version 159.0.8154.107, carries 236 security fixes including 22 rated Critical. Anthropic researchers reported 132 of them. None is known to be exploited.",
+    "keyTakeaways": [
+      "Google's December 15 desktop update moves Chrome to 159.0.8154.107/.108 on Windows and Mac and 159.0.8154.107 on Linux, with 236 security fixes: 22 Critical, 196 High, 11 Medium and 7 Low.",
+      "Anthropic researchers reported 132 of the 236 fixes, including 15 of the 22 Critical ones; Google's own teams reported 54 and OpenAI Codex Security 12.",
+      "Google does not say any of the bugs is being exploited. The update rolls out over days or weeks; restarting Chrome after it downloads applies it."
+    ],
+    "body": [
+      "Google pushed a Chrome security update to desktop users on Tuesday, December 15, 2026, and it is an unusually large one. Version 159.0.8154.107/.108 for Windows and Mac, and 159.0.8154.107 for Linux, \"includes 236 security fixes,\" according to Google's Chrome Releases post. Twenty-two are rated Critical, 196 High, 11 Medium and 7 Low. It lands one week after Google promoted Chrome 159 to the stable channel on December 8 with 273 fixes of its own, so the browser has picked up more than 500 security fixes in eight days.",
+      "Nothing in the post says any of these bugs is under attack. Google flags actively exploited Chrome flaws in its release notes when it knows of them, and neither the December 15 nor the December 8 post contains such a warning. That makes this a routine but large patch rather than an emergency, and Google says the build \"will roll out over the coming days/weeks.\" Bug details stay restricted until most users have the fix.",
+      "The more striking detail is who found the bugs. Google credits 132 of the 236 fixes to researchers at Anthropic, almost all to Xinyang Ge, with five entries marked \"assisted by Claude,\" Anthropic's AI model. That includes 15 of the 22 Critical fixes, most of them use-after-free bugs in core browser components such as Layout, Navigation, BFCache, SVG and site isolation. Google's own teams reported 54 fixes, a tool listed as OpenAI Codex Security reported 12, and 38 came from other outside researchers.",
+      "The paid bounties show how much of the list came from in-house or partner work rather than the open bug bounty. Google lists \"N/A\" as the reward for 198 of the 236 entries, including every Anthropic report, and \"TBD\" for 27. Only 11 bugs carry a dollar amount, worth $51,000 together, led by three $10,000 awards for Critical flaws in Tint, the shader compiler behind Chrome's WebGPU graphics. Twelve of the fixes are in Tint or Dawn, Chrome's WebGPU layer, and 140 of the 236 are use-after-free memory bugs, the class of flaw attackers most often turn into browser exploits.",
+      "To get the fix, open Chrome's menu, go to Help, then About Google Chrome. Chrome checks for the update and asks you to relaunch; you are protected once the version reads 159.0.8154.107 or later. Chrome for Android got version 159.0.8154.107 the same day, and Google says Android releases carry the same security fixes as the matching desktop build. Businesses on Chrome's Extended Stable channel get version 156.0.8078.157 with 9 fixes. Other Chromium browsers such as Microsoft Edge, Brave and Opera ship these fixes on their own schedules. For flaws that are confirmed to be under attack, see our /security/ tracker of CISA's exploited-vulnerabilities list."
+    ],
+    "sources": [
+      {
+        "label": "Google Chrome Releases, Stable Channel Update for Desktop (Dec 15, 2026)",
+        "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      },
+      {
+        "label": "Google Chrome Releases, Chrome 159 stable promotion (Dec 8, 2026)",
+        "url": "https://chromereleases.googleblog.com/2026/12/"
+      },
+      {
+        "label": "Google Chrome Releases, Chrome for Android Update (Dec 15, 2026)",
+        "url": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html"
+      },
+      {
+        "label": "Google Chrome Releases, Extended Stable Update for Desktop (Dec 15, 2026)",
+        "url": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Chrome 159.0.8154.107 security fixes by reporter and severity (Google's Dec 15 release credits)",
+          "headers": [
+            "Reporter",
+            "Critical",
+            "High",
+            "Medium/Low",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Anthropic",
+              "15",
+              "117",
+              "0",
+              "132"
+            ],
+            [
+              "Google",
+              "0",
+              "45",
+              "9",
+              "54"
+            ],
+            [
+              "OpenAI Codex Security",
+              "0",
+              "12",
+              "0",
+              "12"
+            ],
+            [
+              "Other researchers",
+              "7",
+              "22",
+              "9",
+              "38"
+            ],
+            [
+              "All",
+              "22",
+              "196",
+              "18",
+              "236"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "openai-skydive-runs-your-mac-by-voice-for-pro-users-up-to-25-hours-a-week",
+    "title": "OpenAI's Skydive Runs Your Mac by Voice, Up to 25 Hours a Week on Pro",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-16T08:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/openai-skydive-runs-your-mac-by-voice-for-pro-users-up-to-25.jpg",
+    "imageAlt": "An open laptop on a desk at night with overlapping app windows and a highlighted button, a desk microphone in front",
+    "excerpt": "OpenAI's Skydive lets ChatGPT click, type and navigate Mac apps from voice or text. It is limited to Pro and Business Premium plans, with weekly caps from 2.7 to 25 hours.",
+    "keyTakeaways": [
+      "Skydive, launched December 14, 2026 in the ChatGPT desktop app for macOS, watches a live video feed of your screen and operates apps from spoken or typed requests.",
+      "It is rolling out to ChatGPT Pro users outside the EEA, UK and Switzerland and to Business Premium users worldwide; Windows support is promised \"soon.\"",
+      "Skydive draws on existing ChatGPT and Codex limits: OpenAI says that is 5 hours a week on Pro 100, 10 on Pro 200 and 25 on Pro 500, or 2.7 at the Fastest speed."
+    ],
+    "body": [
+      "OpenAI has given ChatGPT on the Mac a way to drive your computer for you. Skydive, announced on December 14, 2026, is a mode in the ChatGPT desktop app for macOS that \"turns words into actions\": you say or type what you want, and it clicks, types and moves through your apps while you watch. Google made Gemini's own Mac app control free a day later, but Skydive is aimed at the other end of the market: it is limited to ChatGPT Pro subscribers outside the European Economic Area, the UK and Switzerland, and to Business Premium customers globally. OpenAI says Pro users in Europe and a Windows version are coming \"soon,\" without dates.",
+      "The practical limit is time. Skydive draws on your existing ChatGPT and Codex usage limits whenever it acts or listens, and OpenAI published how long each plan lasts if you spend the whole allowance on it: 5 hours a week on Pro 100, 10 on Pro 200, 25 on Pro 500 at the Default speed, and 2.7 hours on Pro 500's costlier Fastest tier. Business Premium gets 5 hours a week. Only Pro 500 can use Fastest; everyone else runs at Default.",
+      "Speed is OpenAI's main claim. Earlier ChatGPT computer use took a screenshot, sent it to the model, acted, then took another. Skydive instead streams a live video feed of the whole desktop and your voice as audio straight to the model, and can start on the first step while you are still talking. OpenAI says its response time is 17 times faster at Default and 26 times faster at Fastest than the same model, GPT-6.1 Terra, in ChatGPT's existing computer use. On the OSWorld 2.1 desktop-task benchmark, it says accuracy was similar but tasks took about 2 minutes instead of 11. Those are OpenAI's own figures. It also says slow apps and websites still set the pace.",
+      "Privacy is the question most Mac owners will ask first, since Skydive sees everything on screen. OpenAI says it does not save images or video of your screen, or audio from your microphone, \"for any reason.\" It may keep a transcript of what you asked, a text summary of what was on screen and a log of Skydive's actions if its safety checks flag a concern. Moving your mouse takes control back at any time, pressing Escape twice or the start shortcut stops a session, and Skydive pauses for review before steps such as sending a message or permanently deleting files.",
+      "To try it, update the ChatGPT app for Mac, then click the new Skydive icon at the bottom left of the window, next to your profile; after that it can be started from the dock or a keyboard shortcut. Skydive can also draw on screen, for example circling where to click when you ask it to teach you a feature in a photo editor. For Google's free alternative, see our report on Gemini for Mac, /news/gemini-for-mac-can-now-operate-your-apps-for-free-and-connect-to-messages/."
+    ],
+    "sources": [
+      {
+        "label": "OpenAI, Meet Skydive (Dec 14, 2026)",
+        "url": "https://openai.com/index/meet-skydive"
+      },
+      {
+        "label": "OpenAI News RSS",
+        "url": "https://openai.com/news/rss.xml"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How long Skydive lasts per week if a plan's whole ChatGPT and Codex allowance goes to it (OpenAI)",
+          "headers": [
+            "Plan",
+            "Speed",
+            "Hours per week"
+          ],
+          "rows": [
+            [
+              "Pro 100",
+              "Default",
+              "5"
+            ],
+            [
+              "Pro 200",
+              "Default",
+              "10"
+            ],
+            [
+              "Pro 500",
+              "Default",
+              "25"
+            ],
+            [
+              "Pro 500",
+              "Fastest",
+              "2.7"
+            ],
+            [
+              "Business Premium",
+              "Default",
+              "5"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "ios-27-3-brings-back-a-private-relay-leak-that-shows-sites-your-real-ip",
     "title": "iOS 27.3 Brings Back a Private Relay Leak That Shows Sites Your Real IP",
     "category": "Device Security",
