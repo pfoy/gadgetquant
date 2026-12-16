@@ -1,5 +1,189 @@
 [
   {
+    "slug": "apple-ios-27-4-beta-adds-safari-image-search-siri-tuning-for-3-accents",
+    "title": "Apple's iOS 27.4 Beta Adds Safari Image Search, Siri Tuning for 3 Accents",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-16T11:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/apple-ios-27-4-beta-adds-safari-image-search-siri-tuning-for.jpg",
+    "imageAlt": "A hand holding a smartphone whose camera viewfinder frames a potted plant on a wooden desk",
+    "coverCommons": "",
+    "excerpt": "Apple seeded iOS 27.4 beta 1 (build 24D5036h) on December 15. Testers report Safari image search and Siri AI pace and expressivity controls for Australian, Irish and South African English.",
+    "keyTakeaways": [
+      "Apple released the first iOS 27.4 and iPadOS 27.4 developer betas, build 24D5036h, on December 15, 2026, one day after iOS 27.3 (24C69) shipped to the public.",
+      "MacRumors and 9to5Mac report a Safari Image Search feature (upload a photo or file, or snap a picture, to search Google or your chosen engine) and Siri AI pace and expressivity controls for Australian, Irish and South African English voices.",
+      "Apple's own 27.4 release notes list one change: iPhones will no longer fetch a missing intermediate certificate during TLS checks, so badly configured websites may fail to load. Apple has given no release date."
+    ],
+    "body": [
+      "Apple released the first developer beta of iOS 27.4 on December 15, 2026, a day after iOS 27.3 reached the public. Apple's developer releases page lists iOS 27.4 beta and iPadOS 27.4 beta as build 24D5036h, alongside first betas of macOS 27.4 (26D5036g), watchOS 27.4, tvOS 27.4 and visionOS 27.4. Apple's announcement to developers says only that the betas \"are now available\" and asks developers to confirm their apps \"work as expected on these releases.\" The beta is for developers only; anyone not testing apps should stay on iOS 27.3.",
+      "The most visible change is in Safari. According to MacRumors, which installed the beta, \"Safari has a new Image Search feature that lets you upload files or photos to Google or your search engine of choice,\" opened from the \"+\" button next to the address bar, and \"Apple also added an option to snap a picture.\" 9to5Mac describes the same feature as a new camera button in the address bar: \"Tap the new camera button to take a photo and search Google with it.\" That puts photo search directly in Apple's own browser rather than a separate app.",
+      "Siri AI voices also get more control. MacRumors reports that \"for the Irish, South African, and Australian English Siri AI voices, there are now options to adjust pace and expressivity,\" and 9to5Mac notes that \"previously, the Pace and Expressivity sliders were only available for American and British English on supported iPhones.\" 9to5Mac also found that the Dunes wallpaper on iPhone Duo now has a Dynamic option on the Lock Screen, switching between light and dark versions automatically.",
+      "Some features are in the code but not switched on. Both outlets found signs of an AI-driven search in Apple Music and the App Store: 9to5Mac says \"Apple is testing a new 'Search or Ask' field,\" and MacRumors quotes beta code describing Ask Music as able to \"create stations, create and manage playlists, find concerts, and take actions in your library.\" MacRumors says the apps do not yet show the setting needed to turn it on, so it may arrive in a later beta or not at all. Siri Recap and Live Rewind, which Apple held back from watchOS 27.3 (see /news/apple-holds-back-siri-recap-and-live-rewind-from-watchos-27-3-release/), are not confirmed in this build either.",
+      "Apple's own iOS & iPadOS 27.4 beta release notes are short and list one change that could affect browsing: certificate trust evaluation \"no longer fetches a missing intermediate certificate from the Authority Information Access (AIA) caIssuers URL during TLS handshakes.\" In plain terms, an iPhone will stop filling in a gap in a website's security certificate chain on its own. Apple tells server operators to \"confirm the server sends its complete intermediate certificate chain during the handshake.\" Well-run sites already do this, but a misconfigured site or company server that loads today could fail to connect on iOS 27.4 unless its owner fixes it.",
+      "Apple has not said when iOS 27.4 will ship. 9to5Mac expects the first public beta \"in the next few days.\" Until then, iOS 27.3 is the release to install: it carries the Health redesign (/news/apple-health-redesign-lands-in-ios-27-3-with-health-age-and-119-lab-tests/) and fixes for 137 flaws (/news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/), though it also brought back a Private Relay leak (/news/ios-27-3-brings-back-a-private-relay-leak-that-shows-sites-your-real-ip/)."
+    ],
+    "sources": [
+      {
+        "label": "Apple Developer: Releases",
+        "url": "https://developer.apple.com/news/releases/"
+      },
+      {
+        "label": "Apple Developer News: Get ready with the latest beta releases",
+        "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4"
+      },
+      {
+        "label": "Apple: iOS & iPadOS 27.4 Beta Release Notes",
+        "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_4-release-notes"
+      },
+      {
+        "label": "MacRumors: Everything New in iOS 27.4 Beta 1",
+        "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      },
+      {
+        "label": "9to5Mac: Everything new in iOS 27.4 beta 1",
+        "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What iOS 27.4 beta 1 changes, and who confirmed it",
+          "headers": [
+            "Change",
+            "Status in beta 1",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Safari Image Search (upload or snap a photo)",
+              "Working",
+              "MacRumors, 9to5Mac"
+            ],
+            [
+              "Siri AI pace and expressivity for Australian, Irish, South African English",
+              "Working",
+              "MacRumors, 9to5Mac"
+            ],
+            [
+              "Dynamic option for iPhone Duo Dunes wallpaper",
+              "Working",
+              "9to5Mac"
+            ],
+            [
+              "Search or Ask in Apple Music and App Store",
+              "In code, not active",
+              "MacRumors, 9to5Mac"
+            ],
+            [
+              "No automatic fetch of missing intermediate certificates",
+              "In release notes",
+              "Apple"
+            ]
+          ]
+        }
+      }
+    ],
+    "verification": "Beta date and builds: https://developer.apple.com/news/releases/ lists under December 15, 2026 'iOS 27.4 beta (24D5036h)', 'iPadOS 27.4 beta (24D5036h)', 'macOS 27.4 beta (26D5036g)', plus tvOS/visionOS/watchOS 27.4 betas; under December 14 'iOS 27.3 (24C69)'. | Apple announcement: https://developer.apple.com/news/get-ready-with-latest-beta-27-4 (Dec 15, 2026): 'The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available. Get your apps ready by confirming they work as expected on these releases.' | AIA change: Apple release notes JSON behind https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_4-release-notes (fetched from developer.apple.com/tutorials/data/documentation/ios-ipados-release-notes/ios-ipados-27_4-release-notes.json): 'Certificate trust evaluation no longer fetches a missing intermediate certificate from the Authority Information Access (AIA) caIssuers URL during TLS handshakes and Basic X.509 policy evaluation... confirm the server sends its complete intermediate certificate chain during the handshake.' Release notes contain no Safari/Siri items. | Safari Image Search: https://www.macrumors.com/guide/ios-27-4-beta-features/ (Juli Clover, Dec 15 2026): 'Safari has a new Image Search feature that lets you upload files or photos to Google or your search engine of choice.' 'Apple also added an option to snap a picture.' ; https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/ (Zac Hall): 'Tap the new camera button to take a photo and search Google with it.' | Siri voices: MacRumors: 'For the Irish, South African, and Australian English Siri AI voices, there are now options to adjust pace and expressivity.' 9to5Mac: 'Previously, the Pace and Expressivity sliders were only available for American and British English on supported iPhones.' | Wallpaper: 9to5Mac: 'The Dunes wallpaper on iPhone Duo now has a Dynamic option when customizing the Lock Screen.' | Search or Ask: 9to5Mac: 'Apple is testing a new “Search or Ask” field in Apple Music and the App Store.' MacRumors quoting code: 'Ask Music, where available, allows you to discover new music, create stations, create and manage playlists, find concerts, and take actions in your library'; MacRumors says the apps lack the 'Conversations' toggle so it likely arrives in a future beta. | Public beta timing: 9to5Mac: 'We’ll likely see the first iOS 27.4 public beta in the next few days.' No Apple release date found. | Recap/Rewind: 9to5Mac only says 'We also expect Siri Recap and Rewind to be included', so it is written as not confirmed. | AppleInsider returned 403 and was not used. | Internal links: the 4 /news/ slugs were checked in src/data/news.json."
+  },
+  {
+    "slug": "apple-app-store-group-subscriptions-let-one-person-pay-for-up-to-100-seats",
+    "title": "Apple App Store Group Subscriptions Let One Person Pay for Up to 100 Seats",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-16T11:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/apple-app-store-group-subscriptions-let-one-person-pay-for-u.jpg",
+    "imageAlt": "Five smartphones in a row on a wooden cafe table, each screen showing the same colourful app layout",
+    "coverCommons": "",
+    "excerpt": "Apple's new Group Purchases let one App Store subscriber buy up to 100 seats of an app subscription and invite others. The buyer pays every seat; volume discounts can cut the per-seat price.",
+    "keyTakeaways": [
+      "Apple launched Group Purchases on December 14, 2026: one person buys multiple seats of an auto-renewable app subscription in a single In-App Purchase and invites others, up to 100 people including the buyer.",
+      "The group purchaser pays for every seat, filled or empty, and all seats renew on the same date; invited members are never billed and join with their own Apple Account.",
+      "Developers can set one per-seat price or up to five volume discount tiers; buying a group subscription in an app needs iOS, iPadOS or macOS, and the full in-app experience needs version 27.3 or later."
+    ],
+    "body": [
+      "Apple has added group subscriptions to the App Store. In a December 14, 2026 developer announcement, Apple said that starting that day \"subscribers can buy multiple seats of your auto-renewable subscription with a single Apple In-App Purchase, then invite others to join.\" Apple calls the feature Group Purchases and pitches it at teams, groups of collaborators and employees at small businesses. Apple runs the invitation flow by default, the person who pays can reassign seats, and each member joins with their own Apple Account, so nobody shares a login.",
+      "The money rules are set out in Apple's StoreKit documentation. The group purchaser picks a group size, pays for every seat \"whether or not each seat has a member\", and every seat renews together on the same date each billing period. The buyer always holds the first seat, and a group tops out at 100 people including the buyer. Invited members are never billed. Developers can charge a flat per-seat price, which is the default, or define up to five volume discount tiers, each cheaper per seat than the last, with seats filling the most expensive tier first. Apple's own worked example: with seats 1 to 5 at $9.99 and seats 6 to 10 at $7.99, a group of eight costs $73.92 per period, or $9.24 a seat on average.",
+      "This is not Family Sharing. Family Sharing lets you and up to five family members share access to Apple services and eligible subscriptions without sharing an Apple Account. A group subscription is a paid bundle of seats for anyone the buyer invites, up to 100 people. If a developer has both turned on, Apple says only the group purchaser can share their access with family members, and every other seat is for individual use only. With Apple-hosted invitations, every invited member needs an Apple Account in the same country storefront as the buyer and must accept on an Apple device. Developers can instead run their own invitations, which work on any platform and from any storefront. If a member has Ask to Buy turned on, Apple asks a parent or guardian whether they can keep access.",
+      "Things to check before paying for a group. You can add seats at any time and pay a prorated amount for the rest of the current period. Cutting the group size only happens at the next renewal and only in your subscription settings, not in the app. A member who leaves does not reduce the bill: the seat stays paid for and opens up for someone else. If you cancel, everyone keeps access until the period ends, then all members lose it together, and Apple does not notify invited members that the subscription is ending. You cannot request a refund from inside the app. A partial refund removes the newest, cheapest seats first, starting with empty ones. Billing problems go only to the buyer, and if payment never recovers, the whole group loses access. Promo offer codes do not work on group purchases, though free trials and other introductory offers can apply to every seat.",
+      "Which devices: customers can buy group subscriptions inside apps on iOS, iPadOS and macOS. Apple says the seat purchase option works back to iOS 15 and macOS 12, but the seat-based pricing display, the invitation sheet and the rest of the multiseat system need iOS 27.3, iPadOS 27.3 or macOS 27.3, which Apple released on December 14 (see /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/). Members can use the subscription on Apple TV, Apple Watch and Vision Pro too. Developers need Xcode 27.3 to build it in, so expect individual apps to adopt the feature gradually, not all at once.",
+      "Multiseat purchasing is switched on by default for new subscriptions in App Store Connect. For existing subscriptions, it stays off if the app does not use StoreKit 2 or already has Family Sharing turned on. The same system also lets businesses and schools buy seats through Apple Business and Apple School Manager, with no size cap, but those seats are assigned by an administrator, not bought by an individual."
+    ],
+    "sources": [
+      {
+        "label": "Apple Developer News: Scale your subscriptions with Group Purchases",
+        "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases"
+      },
+      {
+        "label": "Apple StoreKit documentation: Supporting multiseat purchases in your app",
+        "url": "https://developer.apple.com/documentation/storekit/supporting-multiseat-purchases-in-your-app"
+      },
+      {
+        "label": "Apple StoreKit documentation: Managing the life cycle of multiseat subscriptions",
+        "url": "https://developer.apple.com/documentation/storekit/managing-the-life-cycle-of-multiseat-subscriptions"
+      },
+      {
+        "label": "App Store Connect Help: Manage purchase options for an auto-renewable subscription",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-purchase-options-for-auto-renewable-subscriptions"
+      },
+      {
+        "label": "Apple Support: How to set up Family Sharing",
+        "url": "https://support.apple.com/en-us/108380"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Group subscription vs Family Sharing, per Apple documentation",
+          "headers": [
+            "",
+            "Group Purchases",
+            "Family Sharing"
+          ],
+          "rows": [
+            [
+              "Who can join",
+              "Anyone the buyer invites",
+              "Family group members"
+            ],
+            [
+              "Maximum size",
+              "100 people incl. buyer",
+              "Buyer plus up to 5 family members"
+            ],
+            [
+              "Who pays",
+              "Buyer pays for every seat",
+              "One subscription shared by the family"
+            ],
+            [
+              "Pricing",
+              "Per seat, or up to 5 volume discount tiers",
+              "Single subscription price"
+            ],
+            [
+              "Own Apple Account",
+              "Yes",
+              "Yes"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The group purchaser pays for every seat; the people they invite, the invited members, are never billed.",
+          "attribution": "Apple",
+          "role": "StoreKit documentation, Supporting multiseat purchases in your app"
+        }
+      }
+    ],
+    "verification": "Launch date and core feature -> https://developer.apple.com/news/scale-subscriptions-with-group-purchases (RSS pubDate Mon, 14 Dec 2026 09:00:52 PST): \"Starting today, subscribers can buy multiple seats of your auto-renewable subscription with a single Apple In-App Purchase, then invite others to join.\" | Teams/small business, Apple handles invites, own Apple Account -> same page: \"This lets teams, a group of collaborators, or employees at a small business all use your app together\"; \"Apple handles the invitation flow, so the group purchaser can invite people and reassign seats based on their needs. Each member then joins with their own Apple Account\" | Five volume tiers, on by default, Xcode 27.3 -> same page: \"Set a single per-seat price, or offer up to five volume discount tiers\"; \"multiseat purchases, which are on by default in App Store Connect unless you've previously adjusted this setting\"; \"StoreKit 2 with Xcode 27.3 or later\" | 100-person cap, pays every seat, same renewal date -> https://developer.apple.com/documentation/storekit/supporting-multiseat-purchases-in-your-app : \"A group holds up to 100 people, including the group purchaser.\"; \"They pay for every seat in the group, whether or not each seat has a member, and every seat renews together, on the same date each billing period\" | Invited members never billed -> same page: \"The group purchaser pays for every seat; the people they invite, the invited members, are never billed.\" | OS versions -> same page: \"Customers can buy group subscriptions in your app on iOS, iPadOS, and macOS. The purchase options that buy seats ... are available in iOS 15, iPadOS 15, macOS 12, and later. The rest of the multiseat API ... requires iOS 27.3, iPadOS 27.3, or macOS 27.3 or later. On every platform, including tvOS, watchOS, and visionOS, your app receives the transactions that grant access to group members\" | Family Sharing interaction -> same page: \"If you turn on Family Sharing for a subscription that also allows multiseat purchases, only the group purchaser can share their access with family members. Every other seat is for individual use only.\" | Storefront/Apple device, developer-hosted any platform, Ask to Buy -> same page: \"Every invited member needs an Apple Account in the group purchaser's storefront. Invited members need to accept invitations on an Apple device.\"; \"Invited members can accept invitations on any platform and from any storefront.\"; \"when an invited member's account has Ask to Buy turned on, Apple asks a parent or guardian or the Family Organizer whether the member can keep access\" | Tiers fill most expensive first, $73.92 example -> same page: \"You define up to five price tiers, each cheaper per seat than the one before it. Seats fill the most expensive tier first.\"; \"eight seats cost 5 x $9.99 + 3 x $7.99, a total of $73.92\" ($9.24 average is my arithmetic: 73.92/8) | Offers, no offer codes -> same page: \"Group purchases support subscription offers in every payment mode, free trial, pay up front, and pay as you go. Offer codes aren't available for group purchases.\" | Volume purchasing no max -> same page table: \"Group size | Up to 100 people | No maximum\" | Prorated adds, reduce at renewal only in settings -> https://developer.apple.com/documentation/storekit/managing-the-life-cycle-of-multiseat-subscriptions : \"The App Store charges a prorated amount for the rest of the current period\"; \"Only the group purchaser can reduce the group size, in their subscription settings, and the change takes effect at the next renewal. Your app can't reduce the seat count\" | Cancel behaviour -> same page: \"Continue to provide access to the whole group until the current period ends... every member loses access along with the group purchaser. The App Store doesn't tell invited members that the group's subscription is ending\" | Leaving member -> same page: \"An invited member who leaves the group doesn't cancel the subscription seat; the seat stays paid for and becomes available for another invitation.\" | Billing -> same page: \"the App Store contacts the group purchaser about the billing issue. Invited members aren't told about the billing issue\"; \"if the subscription expires because billing doesn't recover, revoke access for everyone in the group\" | Refunds -> same page: \"A seat refund starts with the most recent seats, which are also the cheapest: first unfilled seats\"; \"Customers can't request a refund for a group subscription in your app\" | Defaults for existing subs -> https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-purchase-options-for-auto-renewable-subscriptions : \"Subscriptions are set to opted out by default if the app doesn't use StoreKit 2 or has Family Sharing turned on.\" | iOS/iPadOS/macOS 27.3 released Dec 14 -> https://developer.apple.com/news/releases/rss/releases.rss : \"iOS 27.3 (24C69)\", \"macOS 27.3 (26C62)\" pubDate Mon, 14 Dec 2026 | Family Sharing up to five -> https://support.apple.com/en-us/108380 : \"With Family Sharing, you and up to five family members can share access to Apple services like iCloud+, Apple Music, Apple TV, and more\". NOTE: Apple Newsroom has no consumer press release; all facts are from Apple developer/support pages."
+  },
+  {
     "slug": "chrome-159-update-fixes-236-security-bugs-over-half-found-by-anthropic",
     "title": "Chrome 159 Update Fixes 236 Security Bugs, Over Half Found by Anthropic",
     "category": "Device Security",
