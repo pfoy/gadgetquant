@@ -1,5 +1,338 @@
 [
   {
+    "slug": "googles-gemini-titanium-found-140-unknown-chrome-flaws-not-for-public-use",
+    "title": "Google's Gemini Titanium Found 140 Unknown Chrome Flaws, Not for Public Use",
+    "category": "Device Security",
+    "publishedAt": "2026-12-16T17:46:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/googles-gemini-titanium-found-140-unknown-chrome-flaws-not-f.jpg",
+    "imageAlt": "Two monitors in a dark security room, one showing source code with a single line flagged in red, the other a network graph",
+    "excerpt": "Google says its new Gemini Titanium security model found 140 unknown Chromium bugs, and outside testers reported 100+ zero-days in 48 hours. Only vetted partners get access.",
+    "keyTakeaways": [
+      "Google says Gemini Titanium, announced December 16, 2026, found 140 previously unknown vulnerabilities in Chromium, the code behind Chrome, and 5x more verified bugs than rival models.",
+      "Five outside research groups given 48 hours with the model reported more than 100 zero-days on unnamed \"critical systems\"; Google says all are going through responsible disclosure and has not named the software.",
+      "There is no consumer version: access is limited to vetted Fairwind Beacon partners at $6 per million input tokens and $30 per million output tokens, with Wiz building it into its Red Agent pentesting tool."
+    ],
+    "body": [
+      "Google on Wednesday, December 16, 2026, introduced Gemini Titanium, which it calls its frontier cybersecurity model, built to find software vulnerabilities, check whether they can be exploited, and write patches. The headline number in Google's announcement comes from Chrome: the Chrome security team used CodeMender, Google's automated bug-finding and patching agent, to test Titanium on Chromium's C++ codebase. Google says Titanium found 5x more verified vulnerabilities than competing models in its class, \"including 140 previously unknown vulnerabilities,\" and that its patches were rated higher quality than other leading models' in over 97% of cases.",
+      "The widely reported \"more than 100\" figure is a separate test. Google says it gave Titanium for 48 hours to five outside cyber researchers and research groups, who reported \"more than 100 zero-days on critical systems across the internet.\" Neither Google nor Wiz, its security subsidiary, names the affected products, so there is no list of apps, phones or routers to check yet. Google says only that \"All findings are going through responsible disclosure,\" which means vendors are told privately and given time to ship fixes before details go public.",
+      "For Chrome users, the practical step is the same as always: keep the browser updated. Google does not say which Chrome releases contain fixes for the 140 Titanium findings or whether all of them have shipped. It notes that Chrome's bug pipeline \"landed over 2,000 security fixes in 2026.\" The most recent desktop update, version 159.0.8154.107, carried 236 security fixes, more than half credited to Anthropic researchers, as we covered in /news/chrome-159-update-fixes-236-security-bugs-over-half-found-by-anthropic/. Open Chrome's menu, choose Help, then About Google Chrome, and relaunch when prompted.",
+      "Ordinary users cannot try Titanium. It is not in the Gemini app; Google offers it only through Fairwind Beacon, a new, stricter tier of its Fairwind program for cyber defenders. Access \"is reserved for approved critical infrastructure operators, allied governments\" and authorized red teams and security researchers, and Google's program page says Beacon applicants face enhanced due diligence, background checks and a requirement for security leadership such as a CISO. Early partners named by Google include Armadin, Chainguard, CrowdStrike, Fortinet, Palo Alto Networks, SentinelOne and Zscaler. Beacon partners can use it now, and Google says it will reach CodeMender \"in the coming weeks.\" The price is $6 per million input tokens and $30 per million output tokens.",
+      "Wiz, the cloud security company Google owns, says it spent three months working with Google DeepMind on the model and is building it into its Red Agent penetration-testing tool, now available to launch partners, and its Scan for Good program for critical infrastructure and public-interest groups. On one hardened target where more than 370 prior agent-hours had found no critical issues, Google says Titanium went \"from initial clue to full bypass in just 15 minutes.\"",
+      "On misuse, Google says Titanium builds on the Gemini 4 safety stack and that protections against chemical, biological, radiological and nuclear threats, plus anti-distillation controls, \"remain active across the stack.\" The cyber-misuse filters, however, \"are configurable for authorized security testing in Fairwind Beacon,\" which is why access is gated. The Fairwind page bars malware creation and the sharing or resale of access, and requires phishing-resistant multi-factor sign-in. All performance figures are Google's and Wiz's own; no independent evaluation has been published. For vulnerabilities confirmed under attack, see our /security/ tracker."
+    ],
+    "sources": [
+      {
+        "label": "Google, Advancing frontier cyber defense with Gemini Titanium (Dec 16, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "label": "Google DeepMind, Fairwind Program",
+        "url": "https://deepmind.google/fairwind-program/"
+      },
+      {
+        "label": "Wiz, Gemini Titanium: Frontier AI for Penetration Testing (Dec 16, 2026)",
+        "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What Google and Wiz say Gemini Titanium found, and who can use it",
+          "headers": [
+            "Item",
+            "Google's claim"
+          ],
+          "rows": [
+            [
+              "Chromium bugs (via CodeMender)",
+              "140 previously unknown"
+            ],
+            [
+              "Outside test, 48 hours",
+              "100+ zero-days, 5 research groups"
+            ],
+            [
+              "Disclosure status",
+              "All in responsible disclosure"
+            ],
+            [
+              "Who can use it",
+              "Vetted Fairwind Beacon partners"
+            ],
+            [
+              "Price",
+              "$6 / $30 per million input / output tokens"
+            ],
+            [
+              "Consumer access",
+              "None announced"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "samsung-lifts-texas-chip-investment-to-133-billion-with-3-new-taylor-fabs",
+    "title": "Samsung Lifts Texas Chip Investment to $133 Billion With 3 New Taylor Fabs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-16T17:46:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/samsung-lifts-texas-chip-investment-to-133-billion-with-3-ne.jpg",
+    "imageAlt": "Aerial view of a large chip fab complex under construction on flat Texas farmland, with cranes and parking lots",
+    "excerpt": "Samsung says it will invest up to $133 billion in Texas, up from more than $37 billion, with about $75 billion for three more Taylor fabs making 2nm-and-below logic chips.",
+    "keyTakeaways": [
+      "Samsung is raising its Texas semiconductor investment to up to $133 billion, from a prior commitment of more than $37 billion, through its subsidiary Samsung Austin Semiconductor.",
+      "About $75 billion goes to three additional fabs in Taylor that will make logic chips on 2-nanometer and below processes, including base dies for high-bandwidth memory (HBM), plus advanced packaging support.",
+      "Taylor's first fab is running with mass production targeted for 2027 and the second is due to start production in 2030; Samsung gave no start dates, job counts or new incentives for the three new fabs."
+    ],
+    "body": [
+      "Samsung Electronics says it will expand its semiconductor investment in Texas to up to $133 billion, building on an earlier decision to invest more than $37 billion in Austin and Taylor. The announcement, posted on Samsung Semiconductor's US site on Dec 16, 2026 (US time), says the money will be spent by Samsung Austin Semiconductor, LLC, a wholly owned subsidiary. That is roughly $96 billion more than the commitment tied to Samsung's federal CHIPS Act award.",
+      "About $75 billion is earmarked for three additional fabrication plants in Taylor, northeast of Austin. Samsung says these fabs will produce logic chips on 2-nanometer and below process technologies, including base dies, the logic layer at the bottom of advanced high-bandwidth memory (HBM) stacks used in AI accelerators, and will also support advanced packaging. The rest of the money goes to infrastructure for ongoing US projects. Samsung did not say when the three new fabs will be built or start production.",
+      "The existing Taylor build is further along. Samsung says its first Taylor fab is now in operation with mass production targeted for 2027, and the second fab is under construction with production targeted to begin in 2030. In Austin, where Samsung has made chips for more than 30 years, process and infrastructure upgrades are underway. Samsung counts 4,900 employees across the two campuses and nearly 10,000 additional jobs supported, but gave no job target for the new fabs. Commerce Secretary Howard Lutnick said in the release that the investment \"will create thousands of American jobs and build advanced semiconductors right here in America.\"",
+      "Public money so far is tied to the earlier plan. The Commerce Department's CHIPS for America office lists a final award of up to $4.745 billion in direct funding to Samsung Austin Semiconductor, against more than $37 billion of expected investment covering two leading-edge 2nm logic fabs and an R&D fab in Taylor plus an Austin expansion, with all facilities expected to be operational by 2030. Texas added a $250 million Texas Semiconductor Innovation Fund grant in September 2025 for a $4.73 billion Taylor project. Neither Samsung nor the Texas governor's office announced new incentives for the $133 billion plan.",
+      "For device buyers, nothing changes soon: the first Taylor fab is not due for mass production until 2027, and the three new fabs have no dates. The longer-term effect is more leading-edge chipmaking on US soil from a second foundry besides TSMC, which this week picked Brazos County for its own Texas campus (/news/tsmc-picks-texas-for-22-6-billion-chip-campus-with-2099-jobs/). Samsung's emphasis on HBM base dies and packaging also lines up with the industry push to build memory and packaging capacity closer to AI chip customers, as with SK hynix's reported Japan plan (/news/sk-hynix-eyes-miyagi-for-first-japan-chip-packaging-plant-plan-due-in-2027/). More chip coverage is at /news/."
+    ],
+    "sources": [
+      {
+        "label": "Samsung Semiconductor: Samsung Electronics to Expand Advanced Semiconductor Manufacturing Investment in Texas to US$133 Billion",
+        "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+      },
+      {
+        "label": "NIST CHIPS for America: Samsung Electronics (Texas) award",
+        "url": "https://www.nist.gov/node/1855106"
+      },
+      {
+        "label": "Office of the Texas Governor: Texas Semiconductor Innovation Fund grant to Samsung Austin Semiconductor (Sept 17, 2025)",
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-samsung-austin-semiconductor"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Samsung's Texas fab plan as of Dec 16, 2026 (source: Samsung Semiconductor, NIST CHIPS for America)",
+          "headers": [
+            "Site",
+            "Status",
+            "Production target",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Taylor fab 1",
+              "In operation",
+              "Mass production 2027",
+              "Leading-edge 2nm logic (CHIPS plan)"
+            ],
+            [
+              "Taylor fab 2",
+              "Under construction",
+              "2030",
+              "Leading-edge 2nm logic (CHIPS plan)"
+            ],
+            [
+              "Taylor fabs 3 to 5 (new)",
+              "Announced, about $75 billion",
+              "Not disclosed",
+              "2nm-and-below logic, HBM base dies, packaging support"
+            ],
+            [
+              "Austin",
+              "Process and infrastructure upgrades underway",
+              "Not disclosed",
+              "Existing Samsung Austin Semiconductor fabs"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "With this investment, we are opening a new chapter to facilitate our U.S. customers to bring advanced technologies to market, strengthen the U.S. semiconductor supply chain and create lasting opportunities for the communities we call home.",
+          "attribution": "Young Hyun Jun",
+          "role": "Vice Chairman and CEO of Device Solutions Division, Samsung Electronics"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apple-commits-8-5-billion-to-buy-us-made-micron-memory-from-2028",
+    "title": "Apple Commits $8.5 Billion to Buy US-Made Micron Memory From 2028",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-16T17:46:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/apple-commits-8-5-billion-to-buy-us-made-micron-memory-from-.jpg",
+    "imageAlt": "Gloved hands holding an iridescent silicon wafer of memory chips inside a clean room",
+    "excerpt": "Apple and Micron announced about $8.5 billion in purchase commitments for LPDDR5X modem memory made in Manassas, Virginia, with production starting in 2028 and running beyond 2030.",
+    "keyTakeaways": [
+      "Apple and Micron announced on Dec. 16, 2026 about $8.5 billion in direct financial commitments for memory purchases from Micron's Manassas, Virginia, facility.",
+      "The chips are a memory solution for Apple's in-house 5G cellular modems, built on Micron's 1-alpha process; the companies call it the first LPDDR5X production in the United States, starting in 2028 and lasting beyond 2030.",
+      "Apple CEO John Ternus said memory for consumer products 'remains constrained'; nothing in the release points to relief on iPhone or Mac pricing or memory supply before 2028."
+    ],
+    "body": [
+      "Apple and Micron Technology announced on Dec. 16, 2026 that Apple will buy American-made memory from Micron's fab in Manassas, Virginia. The joint release, datelined Boise, Idaho, and Cupertino, California, says the partnership \"encompasses approximately $8.5 billion in direct financial commitments, which provide for memory product purchases from Micron's Manassas, Virginia, facility.\" Production is expected to begin in 2028 and last beyond 2030.",
+      "The product is narrower than \"Apple memory\" suggests. The release describes a memory solution for Apple's in-house 5G cellular modems, built on Micron's 1-alpha (1α) process. The companies say it marks the first production of LPDDR5X in the United States and \"the most advanced low-power DRAM ever manufactured domestically.\" The release does not name a modem model, give volumes, or say which iPhone, iPad or Mac generations will use the parts.",
+      "Micron will put more than $1 billion into expanding Manassas capacity, bringing its total Virginia investment to more than $3.5 billion over several years and supporting more than 3,100 direct manufacturing and community jobs, according to the release. The deal sits inside Micron's broader commitment to invest more than $250 billion in U.S. memory manufacturing and R&D, and the companies say it comes \"amid robust demand that continues to exceed supply.\" The Boise dateline reflects Micron's headquarters; the fab named in the deal is Virginia, not Idaho or New York.",
+      "For Apple, Micron becomes the latest partner in its American Manufacturing Program, part of what Apple calls a $600 billion U.S. commitment. It follows Apple's move to assemble Mac mini in Houston, covered in /news/apple-starts-mac-mini-assembly-in-houston-us-deliveries-due-next-week/. Apple's filings and margins are tracked on our /companies/aapl/.",
+      "What it means for buyers: not much, yet. Ternus himself said memory for consumer products \"remains constrained,\" and the first Manassas parts are scheduled for 2028, so this agreement does not add supply for phones or laptops sold in 2027. The memory price squeeze already hitting hardware, from GPUs in /news/desktop-gpu-shipments-drop-9-9-percent-in-q3-2026-as-ai-memory-costs-surge/ to Wikipedia's servers in /news/wikipedias-hardware-bill-triples-to-13-million-as-ai-hogs-memory-chips/, is driven by main system memory demand that this modem-memory deal does not address. Neither company said anything about device pricing."
+    ],
+    "sources": [
+      {
+        "label": "Apple Newsroom: Micron and Apple expand partnership with American-made memory (Dec. 16, 2026)",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Apple and Micron memory agreement, as stated in the Dec. 16, 2026 release",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Apple purchase commitments",
+              "About $8.5 billion"
+            ],
+            [
+              "Fab",
+              "Micron, Manassas, Virginia"
+            ],
+            [
+              "Product",
+              "LPDDR5X for Apple 5G modems, 1-alpha process"
+            ],
+            [
+              "Production window",
+              "Begins 2028, lasts beyond 2030"
+            ],
+            [
+              "Micron Manassas expansion",
+              "More than $1 billion"
+            ],
+            [
+              "Micron total in Virginia",
+              "More than $3.5 billion"
+            ],
+            [
+              "Jobs supported",
+              "More than 3,100"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory.",
+          "attribution": "John Ternus",
+          "role": "CEO, Apple"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apple-shuts-its-last-support-forums-in-france-and-germany-on-december-18",
+    "title": "Apple Shuts Its Last Support Forums in France and Germany on December 18",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-16T17:46:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/apple-will-close-its-last-support-forums-in-france-and-germa.jpg",
+    "imageAlt": "A tablet on a cafe table showing a greyed-out forum page with a padlock, a cup of coffee beside it",
+    "excerpt": "Apple's French and German Support Communities are read-only and close for good on Dec 18, 2026. Every other language version already redirects to Apple Support.",
+    "keyTakeaways": [
+      "Apple's own notices on communities.apple.com/fr and /de say both forums close permanently on Dec 18, 2026 and accept no new posts.",
+      "The English Support Community at discussions.apple.com, and the Spanish, Japanese, Chinese and other versions we checked, already redirect to support.apple.com, including old thread links.",
+      "Apple's notices point users to the official Apple Support site; save any answers you rely on from the French or German forums before Dec 18."
+    ],
+    "body": [
+      "Apple is shutting down the last two versions of its Apple Support Community, its user-to-user help forums. Notices now posted on the French and German community home pages say both will close permanently on Dec 18, 2026. The French notice reads \"La Communauté d’assistance Apple fermera définitivement ses portes le 18 décembre 2026\", and the German one says \"Die Apple Support Community wird am 18. Dezember 2026 endgültig geschlossen.\" Both sites already refuse new posts and are read-only. MacRumors, which first noted the final shutdowns, says the last posts there were made on Dec 10.",
+      "The two sites are the last ones standing. When we checked on Dec 16, discussions.apple.com, the English community, returned a permanent (301) redirect to support.apple.com, and so did an individual English thread URL we tested. The Spanish community redirected to Apple's Spanish support site, and the Japanese, Chinese, Korean, Italian, Dutch and Brazilian community addresses all ended at support.apple.com. Only the French and German communities still loaded with their own pages and the closure notice.",
+      "Apple's notices do not say what happens to existing threads or to members' community profiles, points and rewards, and they give no reason for the shutdown. The English precedent is the best guide: MacRumors reported in November that the English forums went read-only on Nov 10 ahead of a Nov 20 closure, and they now redirect rather than stay online as an archive. Anyone who relies on solutions posted in the French or German forums should treat Dec 18 as the last day to read them, and should save or print the threads they need before then. Links to those threads in bookmarks, search results and older articles are likely to stop working.",
+      "Both notices send users to Apple's official support website instead: support.apple.com/fr-fr for French speakers and support.apple.com/de-de for German speakers. Apple's other support channels are unaffected. The Contact page at support.apple.com/contact and getsupport.apple.com let owners start a chat, call or repair request, and the Apple Support app on the App Store offers the same options on iPhone and iPad.",
+      "The closures end one of the largest free, searchable troubleshooting resources for Apple devices. For years, a search for an obscure iPhone, Mac or iCloud error often landed on a community thread where another owner, rather than Apple, had posted the fix. Apple's own knowledge base articles remain online, and our /guides/ cover common device setup and safety questions, but answers that existed only in community threads will no longer be reachable once the final sites go dark."
+    ],
+    "sources": [
+      {
+        "label": "Apple Support Community (France): closure notice",
+        "url": "https://communities.apple.com/fr/welcome"
+      },
+      {
+        "label": "Apple Support Community (Germany): closure notice",
+        "url": "https://communities.apple.com/de/welcome"
+      },
+      {
+        "label": "Apple Support: Contact",
+        "url": "https://support.apple.com/contact"
+      },
+      {
+        "label": "MacRumors: final Apple Support Community shutdowns",
+        "url": "https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/"
+      },
+      {
+        "label": "MacRumors: Apple Support Community permanently closing on November 20",
+        "url": "https://www.macrumors.com/2026/11/10/apple-support-community-closing-november-20/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple Support Community addresses as checked by GadgetQuant on Dec 16, 2026",
+          "headers": [
+            "Community",
+            "Status on Dec 16",
+            "Where it goes"
+          ],
+          "rows": [
+            [
+              "English (discussions.apple.com)",
+              "Closed",
+              "support.apple.com"
+            ],
+            [
+              "Spanish (communities.apple.com/es)",
+              "Closed",
+              "support.apple.com/es-es"
+            ],
+            [
+              "Japan, China, Korea, Italy, Netherlands, Brazil",
+              "Closed",
+              "support.apple.com"
+            ],
+            [
+              "French (communities.apple.com/fr)",
+              "Read-only, closes Dec 18",
+              "Notice points to support.apple.com/fr-fr"
+            ],
+            [
+              "German (communities.apple.com/de)",
+              "Read-only, closes Dec 18",
+              "Notice points to support.apple.com/de-de"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Ab heute können keine neuen Beiträge mehr erstellt werden, und die Website ist nur noch im Lesemodus verfügbar.",
+          "attribution": "Apple",
+          "role": "Closure notice, German Apple Support Community"
+        }
+      }
+    ]
+  },
+  {
     "slug": "sk-hynix-eyes-miyagi-for-first-japan-chip-packaging-plant-plan-due-in-2027",
     "title": "SK hynix Eyes Miyagi for First Japan Chip Packaging Plant, Plan Due in 2027",
     "category": "Silicon & Chips",
@@ -540,7 +873,7 @@
     "excerpt": "Inland Empire police say they recovered more than $200 million in stolen Nvidia chips from two stolen trailers and arrested two men. The chip models and owner were not disclosed.",
     "keyTakeaways": [
       "Fontana police said in a Dec 15 release that more than $200 million in stolen Nvidia computer chips were recovered from two stolen tractor-trailers, one stopped on an Inland Empire freeway and one found in Palmdale.",
-      "Amrinder Singh, 25, the driver, and Partap Rana Bhanu, 36, were booked into the West Valley Detention Center; reports so far list no specific charges.",
+      "Amrinder Singh, 25, the driver, and Bhanu Partap Rana, 36, pleaded not guilty on Dec 14 to charges including grand theft and are held on $100,000 bail, NBC News reports from court filings.",
       "Police have not said which Nvidia products were aboard, how many, who owned the cargo or where it was going, and no Nvidia or shipper statement has been reported, so there is no sign yet of any effect on GPU supply."
     ],
     "body": [
@@ -548,7 +881,8 @@
       "The case began on Wednesday, Dec 9, when Ontario Police Department officers responded to a report of a stolen tractor-trailer. Officers found the rig on a freeway; the driver fled, and after a pursuit the truck was stopped and the tractor, trailer and cargo were recovered. The driver, identified as Amrinder Singh, 25, was taken into custody. Investigators then developed leads on two vehicles suspected of following the stolen rig, located both, and arrested a second man, Partap Rana Bhanu, 36 (NBC Los Angeles spells the surname Bhamu). Detectives also recovered a second stolen trailer in Palmdale, in northern Los Angeles County.",
       "Both men were booked into the West Valley Detention Center. None of the published reports list specific charges, and NBC Los Angeles said it was unclear what charges they may face.",
       "Several basics remain undisclosed. The $200 million figure is the value police gave for the cargo; no invoice, chip model or unit count has been published, and police have not said who owned the shipment or where it was headed. None of the reports includes a comment from Nvidia or from the carrier. Because the chips were recovered within days and the products are unidentified, there is no public evidence that this theft changes the availability or pricing of Nvidia GPUs for buyers.",
-      "The case adds to a run of thefts aimed at AI hardware in California. ABC7 previously reported that a six-pallet load of Nvidia gear valued at $11.4 million, picked up in Oakland on Aug 29, 2026 for delivery to Fort Worth, Texas, never arrived. A law enforcement source told ABC7 that the LAPD has seen a rise in cargo thefts targeting tech equipment for data centers. Nvidia's chip controls are also under scrutiny in Washington, see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/, and the company's financials are on /companies/nvda/."
+      "The case adds to a run of thefts aimed at AI hardware in California. ABC7 previously reported that a six-pallet load of Nvidia gear valued at $11.4 million, picked up in Oakland on Aug 29, 2026 for delivery to Fort Worth, Texas, never arrived. A law enforcement source told ABC7 that the LAPD has seen a rise in cargo thefts targeting tech equipment for data centers. Nvidia's chip controls are also under scrutiny in Washington, see /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/, and the company's financials are on /companies/nvda/.",
+      "Update, December 16, 2026: Both men have now been charged and have pleaded not guilty. NBC News, citing court filings, reports that Amrinder Singh, 25, and Bhanu Partap Rana, 36 (the police release gave his name as Partap Rana Bhanu), entered not guilty pleas at a hearing on Monday, December 14, to charges that included grand theft. Both are being held at the San Bernardino County Sheriff's Department's High Desert Detention Center on $100,000 bail, and NBC says their next court appearance is scheduled for Monday, December 21. Fontana police Sgt. Nathan Weiske told ABC7 that investigators believe a \"sophisticated criminal syndicate\" was involved, and police said federal investigators could become involved given the value and sensitivity of the cargo. No federal charges have been announced. Police still have not named the chip models, the owner of the shipment or its destination."
     ],
     "sources": [
       {
@@ -562,6 +896,10 @@
       {
         "label": "ABC7: $11.4M shipment of Nvidia cargo stolen in California heist",
         "url": "https://abc7.com/story/114m-shipment-nvidia-cargo-stolen-oakland-california/20020054/"
+      },
+      {
+        "label": "NBC News: Stolen Nvidia chips worth $200 million recovered from trailers in California (updated Dec 16, 2026)",
+        "url": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868"
       }
     ]
   },
