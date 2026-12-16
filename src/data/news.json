@@ -1,5 +1,103 @@
 [
   {
+    "slug": "sk-hynix-eyes-miyagi-for-first-japan-chip-packaging-plant-plan-due-in-2027",
+    "title": "SK hynix Eyes Miyagi for First Japan Chip Packaging Plant, Plan Due in 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-16T14:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/sk-hynix-eyes-miyagi-for-first-japan-chip-packaging-plant-pl.jpg",
+    "imageAlt": "Black memory chips in a tray on a packaging line under a pick-and-place arm, a masked clean-room technician behind",
+    "excerpt": "Nikkei reports SK hynix plans its first Japanese chip plant, a back-end packaging and test site in Miyagi costing several hundred billion yen. SK hynix says nothing is final.",
+    "keyTakeaways": [
+      "Nikkei reported on Dec. 15, 2026 that SK hynix plans a back-end semiconductor plant in Miyagi Prefecture, its first manufacturing site in Japan.",
+      "The investment could reach several hundred billion yen, with an announcement targeted for 2027 and an R&D center planned near Tokyo, according to Nikkei as relayed by Korean media.",
+      "SK hynix told reporters it is exploring options and that nothing has been finalized; no construction date, site contract or subsidy figure has been made public."
+    ],
+    "body": [
+      "South Korean memory maker SK hynix plans to build a back-end semiconductor facility in Japan, Nikkei reported on Dec. 15, 2026. The site under consideration is Miyagi Prefecture in northeastern Japan, which Nikkei describes as home to a cluster of chipmaking equipment and materials suppliers. It would be the company's first manufacturing base in Japan.",
+      "A back-end plant does not make wafers. It takes finished chips, assembles and seals them into packages, and tests them before they ship, which is why the Korea Herald, citing Nikkei, describes the plan as an assembly and testing site. The Korea Herald also says SK hynix first considered a front-end fabrication plant but favored a less capital-intensive packaging facility, partly because of concerns in Seoul about moving sensitive technology overseas.",
+      "Nikkei put the cost at as much as several hundred billion yen. SK hynix is also reported to be planning a research and development center near Tokyo, with local engineer hiring and research partnerships with institutions such as the University of Tokyo. According to the Korea Herald's account of the Nikkei report, the company is in talks with Seoul and Tokyo with the aim of announcing the project in 2027. The report follows SK Group Chairman Chey Tae-won's confirmation that the group was exploring overseas locations for new chip plants, with access to electricity, water and skilled workers among the key considerations, the Korea Herald says.",
+      "SK hynix has not confirmed the plan. The company told the Korea Herald it is \"exploring various options to strengthen the competitiveness of our memory business,\" adding that \"nothing has been finalized.\" No construction start date has been set, and none of the reports we could read gives a subsidy figure from Tokyo. A Dec. 16 DigiTimes report said SK Group has asked Japan for incentives comparable to those granted to TSMC, but it did not name its source and neither government has commented. The Korea Herald notes that Samsung's packaging R&D center in Yokohama, announced in 2023, came with a Japanese pledge of up to 20 billion yen.",
+      "For PC and phone buyers, the takeaway is patience. Memory makers are chasing AI demand, and that has pushed component costs higher across consumer hardware, from Radeon cards (see /news/sapphire-japan-tells-radeon-buyers-not-to-wait-as-card-prices-keep-rising/) to desktop GPU shipments (/news/desktop-gpu-shipments-drop-9-9-percent-in-q3-2026-as-ai-memory-costs-surge/). A packaging and test plant adds finishing capacity, not new wafer output, and this one has no schedule yet beyond a hoped-for 2027 announcement, so it will not ease memory prices in the near term.",
+      "The plan still faces politics. The Korea Herald says securing Seoul's backing could prove a hurdle given the Korean government's emphasis on domestic investment, job creation and the protection of critical technologies. For more on where chipmakers are putting new capacity, see /news/tsmc-picks-texas-for-22-6-billion-chip-campus-with-2099-jobs/ and our /glossary/."
+    ],
+    "sources": [
+      {
+        "label": "Nikkei Asia: South Korea's SK Hynix to build first-ever Japan chip fab (Dec. 15, 2026)",
+        "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab"
+      },
+      {
+        "label": "Nikkei (Japanese edition), Dec. 15, 2026",
+        "url": "https://www.nikkei.com/article/DGXZQOGM117N50R11C26A2000000/"
+      },
+      {
+        "label": "The Korea Herald: SK hynix eyes Japan expansion as AI memory race intensifies",
+        "url": "https://www.koreaherald.com/article/10970081"
+      },
+      {
+        "label": "Seoul Economic Daily: Nikkei report on SK hynix Miyagi plant",
+        "url": "https://en.sedaily.com/world/2026/12/15/nikkei-sk-hynix-to-build-chip-packaging-plant-in-japans"
+      },
+      {
+        "label": "DigiTimes: SK Hynix reportedly seeks TSMC-style subsidies (Dec. 16, 2026)",
+        "url": "https://www.digitimes.com/news/a20261216VL218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "SK hynix in Japan: what is reported vs. confirmed (as of Dec. 16, 2026)",
+          "headers": [
+            "Item",
+            "Reported detail",
+            "Source",
+            "Confirmed by SK hynix?"
+          ],
+          "rows": [
+            [
+              "Plant type",
+              "Back-end (packaging and test)",
+              "Nikkei",
+              "No"
+            ],
+            [
+              "Site",
+              "Miyagi Prefecture",
+              "Nikkei",
+              "No"
+            ],
+            [
+              "Cost",
+              "Up to several hundred billion yen",
+              "Nikkei via Korea Herald",
+              "No"
+            ],
+            [
+              "R&D center",
+              "Near Tokyo",
+              "Nikkei via Korea Herald",
+              "No"
+            ],
+            [
+              "Announcement",
+              "Targeted in 2027",
+              "Nikkei via Korea Herald",
+              "No"
+            ],
+            [
+              "Subsidy",
+              "No figure reported",
+              "n/a",
+              "No"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "apple-ios-27-4-beta-adds-safari-image-search-siri-tuning-for-3-accents",
     "title": "Apple's iOS 27.4 Beta Adds Safari Image Search, Siri Tuning for 3 Accents",
     "category": "OS & Software",
