@@ -1,5 +1,356 @@
 [
   {
+    "slug": "lutnick-tells-senators-he-expects-megaspeed-chiefs-indictment-soon",
+    "title": "Lutnick Tells Senators He Expects Megaspeed Chief's Indictment Soon",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-17T17:37:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/lutnick-tells-senators-he-expects-megaspeed-chiefs-indictmen.jpg",
+    "imageAlt": "Howard Lutnick raises his hand as JD Vance administers the oath of office for Commerce Secretary in the Oval Office in 2025",
+    "excerpt": "Commerce Secretary Howard Lutnick told the Senate Banking Committee on Dec. 17 he expects ex-Megaspeed executive Alice Huang to be indicted \"very soon\" and denied delaying Megaspeed's blacklisting.",
+    "keyTakeaways": [
+      "Lutnick testified on Dec. 17, 2026 that he expects Alice Huang and her associate Kang Wei to be indicted \"very soon\"; he said he cleared the wording (\"I expect\") with the Justice Department but gave no date.",
+      "He denied holding up Megaspeed's Entity List listing, saying Sept. 9, 2026 was the first time an agency recommended it and that Nvidia's own no-sale list from June 2025 was \"effectively the same.\" Senators of both parties rejected that comparison.",
+      "Chairman Tim Scott and ranking member Elizabeth Warren asked Nvidia's board, Commerce Under Secretary Jeff Kessler and Nvidia counsel Tim Teter to testify publicly by Jan. 29, 2027. Nvidia shares rose more than 10% by midday, per PBS."
+    ],
+    "body": [
+      "Commerce Secretary Howard Lutnick spent Thursday, December 17, 2026 defending his department before the Senate Banking Committee over how advanced Nvidia AI chips reached China through Megaspeed International, the Singapore cloud company that Commerce added to the Entity List on November 23. He came out swinging. \"I will not sit quietly while I am called soft on national security,\" he said in his opening statement, as quoted by Time, and he told senators that BIS has \"increased the enforcement staff 50% over the last two years,\" per CBS News. The headline line came on the criminal case: \"Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,\" Lutnick said, per CBS News and NBC News. Huang ran Megaspeed. Asked whether the Justice Department had cleared that remark, he said, per CBS News: \"I cleared my sentence, which is, 'I expect.'\" Commerce does not make charging decisions, and no indictment had been announced by the time the hearing ended.",
+      "The core dispute was the delay. Chairman Tim Scott (R-SC) pressed Lutnick on why the listing took so long. Lutnick answered Sen. Raphael Warnock (D-GA) with \"That is completely wrong, I was not the hold-up,\" and said that Sept. 9, 2026 \"was the first time one of those agencies recommended Megaspeed go on the list,\" according to CBS News. He said the interagency End-User Review Committee, not the secretary, recommends listings. Asked by Sen. Elizabeth Warren (D-MA) whether Treasury Secretary Scott Bessent was right that Commerce refused to act for months, Lutnick said, per NBC News, \"No, he was wrong when he said that on television.\" His main defense was that Nvidia had already cut Megaspeed off: \"They were on the no-sale list, which is effectively the same,\" he told Sen. Mike Crapo (R-ID), per CBS. Scott disagreed, calling Nvidia's list \"an internal, nonpublic, non-enforced corporate policy,\" per NBC News, and Sen. Katie Britt (R-AL) said there is a \"stark difference\" between the two.",
+      "The record has gaps senators flagged in real time. Lutnick dated Nvidia's no-sale decision to June 2025, but Time reports that Nvidia general counsel Tim Teter testified under oath that the restriction began in October 2025. Sen. Andy Kim (D-NJ) cited a 13-month stretch, October 2025 to November 2026, with no Entity List additions at all, per CBS News, and called on Lutnick to resign. Sen. John Kennedy (R-LA) said, per PBS, \"right now our export controls are leaking like the Titanic.\" Lutnick also said Jensen Huang once texted him that \"$40 billion of sales\" were gone \"because of your licenses,\" per Time, and asked by Warnock whether Huang had put national security at risk, said \"Not that I know of,\" per NBC News.",
+      "What was agreed: Lutnick said he would share all his communications with Jensen Huang with the committee, according to CBS News, and Scott said the panel wants all communications on the subject. Scott and Warren separately asked Nvidia's board, Commerce Under Secretary for Industry and Security Jeff Kessler and Nvidia counsel Tim Teter to appear voluntarily at a public hearing by Jan. 29, 2027, with Scott saying the committee would compel them otherwise, per CBS. Outside the room, NBC News and PBS report that New York's attorney general opened a civil investigation into Nvidia and sent subpoenas in November. PBS also reports that a proposed rule to close the loophole that lets Chinese buyers rent restricted GPUs through overseas clouds could come soon, with Lutnick reportedly pushing a narrower version.",
+      "Why it matters for GPU buyers and Nvidia: an Entity List entry requires a Commerce license, reviewed under a presumption of denial, for any US-origin item, which is why senators treat it as far stronger than a company's private customer list. More listings of Southeast Asian resellers and cloud operators, or a tighter cloud-rental rule, would shrink the pool of buyers that can legally take Nvidia data-center accelerators and servers; that affects Nvidia's data-center revenue (see /companies/nvda/) rather than GeForce card prices. Investors read the day as lower risk: Nvidia was up more than 9% during the hearing, per NBC News, and more than 10% by midday, per PBS, which said the stock is still nearly 43% below its early-October high. Background on the run-up is in /news/nvidia-chip-exports-put-lutnick-before-senate-banking-panel-december-17/ and the criminal case in /news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/."
+    ],
+    "sources": [
+      {
+        "label": "CBS News: Lutnick Senate hearing live updates (Dec 17, 2026)",
+        "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+      },
+      {
+        "label": "NBC News: Lutnick Senate hearing live blog (Dec 17, 2026)",
+        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"
+      },
+      {
+        "label": "Time: Lutnick defends record on AI chip controls (Dec 17, 2026)",
+        "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/"
+      },
+      {
+        "label": "PBS NewsHour: Lutnick testifies on AI chips and China, live updates (Dec 17, 2026)",
+        "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+      },
+      {
+        "label": "Federal Register: Additions to the Entity List (2026-23999)",
+        "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "I will not sit quietly while I am called soft on national security.",
+          "attribution": "Howard Lutnick",
+          "role": "US Secretary of Commerce, opening statement to the Senate Banking Committee, Dec. 17, 2026 (via Time)"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Megaspeed and Nvidia chips: the timeline senators worked through",
+          "items": [
+            {
+              "date": "Late 2024",
+              "title": "BIS opens Megaspeed investigation",
+              "detail": "Per Lutnick (CBS News)"
+            },
+            {
+              "date": "May 2025",
+              "title": "BIS asks Nvidia for financial information on Megaspeed",
+              "detail": "CBS News"
+            },
+            {
+              "date": "Jun 2025",
+              "title": "Nvidia puts Megaspeed on its no-sale list, per Lutnick",
+              "detail": "Nvidia counsel Tim Teter testified the restriction began in October 2025 (Time)"
+            },
+            {
+              "date": "Sep 9, 2026",
+              "title": "First agency recommendation to list Megaspeed",
+              "detail": "Lutnick's testimony (CBS News)"
+            },
+            {
+              "date": "Nov 23, 2026",
+              "title": "Megaspeed and six affiliates added to the Entity List",
+              "detail": "Federal Register 2026-23999"
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "Lutnick testifies before Senate Banking",
+              "detail": "Says he expects Alice Huang indictment \"very soon\""
+            },
+            {
+              "date": "By Jan 29, 2027",
+              "title": "Requested public hearing for Nvidia board, Jeff Kessler, Tim Teter",
+              "detail": "Scott and Warren letters (CBS News)"
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: The White House, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_(2025).jpg"
+    }
+  },
+  {
+    "slug": "govee-fixes-flaw-that-exposed-14-8-million-smart-home-accounts",
+    "title": "Govee Fixes Flaw That Exposed 14.8 Million Smart Home Accounts",
+    "category": "Device Security",
+    "publishedAt": "2026-12-17T17:37:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/govee-fixes-flaw-that-exposed-14-8-million-smart-home-accoun.jpg",
+    "imageAlt": "A living room at night lit by colorful smart LED light strips behind a TV and along the ceiling",
+    "excerpt": "A single signing key hard-coded in the Govee Home app let anyone forge logins. Govee fixed it server-side on November 5 and says users need no app update.",
+    "keyTakeaways": [
+      "Researcher Sammy Azdoufal found the Govee Home app shipped one hard-coded key that signed every user's login token, so forged tokens could open any account (CVE-2026-127225).",
+      "His write-up counts 14,785,821 accounts and 37,614,802 linked devices behind the same cloud, including 82,550 kettles, 282,680 heaters and 4,844 water timers.",
+      "Govee fixed the token flaw on its servers on November 5 and a 4-digit password-reset weakness (CVE-2026-127226) on November 16; it says it has seen no evidence of exploitation."
+    ],
+    "body": [
+      "Govee, the smart lighting brand owned by Shenzhen Intellirocks, has published two Critical security advisories for flaws that let a stranger take over customer accounts and the devices linked to them. The bugs were found by independent researcher Sammy Azdoufal, who published his full write-up on GitHub on December 17, 2026. Govee posted the advisories, GOVEE-SA-2026-001 and GOVEE-SA-2026-002, on its security site on December 16, alongside a third notice covering further fixes.",
+      "The core problem, in plain words: every Govee Home login token was signed with the same secret key, and that key was built into the app itself. Govee's advisory for CVE-2026-127225 says \"client-side protections for the signing key were insufficient, allowing the key to be extracted and used to forge authentication tokens,\" and that its cloud accepted those forged tokens as valid sessions. Azdoufal writes that because account IDs were sequential numbers, a forged token could speak for any user. The second bug, CVE-2026-127226, was a password reset that used a 4-digit emailed code with no limit on wrong guesses: he says his own account accepted 9,801 wrong codes with no lockout.",
+      "The scale is the reason this matters. Azdoufal's write-up counts 14,785,821 accounts, 14,717,230 email addresses and 37,614,802 devices on the platform as of October 3, 2026, spanning 629 products. Lights dominate (7.97 million bulbs and 7.46 million LED strips), but the same control system also runs 1.55 million smart plugs, 282,680 heaters, 82,550 kettles and 4,844 outdoor water timers. He says stored home coordinates were readable for 399,025 accounts. With the consent of two journalists at The Verge, he wrote text on one's wall lights, switched on her empty kettle and turned on the other's garden hose from Barcelona.",
+      "Govee says both flaws are fixed on its servers: the token forgery on November 5, 2026 and the password-reset weakness on November 16, with fixes verified by a third party. The advisory for the reset bug states that no app update is required, so owners do not need to install anything for these two fixes. Govee says it has \"found no evidence\" that the vulnerabilities were exploited or that customer data was accessed without authorization. Azdoufal, who says he confirmed both fixes from his side, was paid a $26,900 bug bounty. Govee also told The Verge that work on remaining findings continues, with fixes expected to be fully deployed by the end of Q1 2027.",
+      "What to do now: Azdoufal recommends a ten-minute check in the Govee Home app, because a server fix cannot undo anything left behind before it. Open each device's sharing settings and remove any account you do not recognize, delete automations or scenes you did not create, unlink Alexa, Google or IFTTT if you do not use them, and check the schedules on any Govee water timer. Owners of the GoveeLife Smart Kettle Pro (H717A) should not leave it empty, plugged in and connected while away; Govee extended the kettle's dry-boil lockout from 30 seconds to one hour on November 19. For other vendor flaws under active attack, see /security/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "It was confirmed that client-side protections for the signing key were insufficient, allowing the key to be extracted and used to forge authentication tokens, and that the cloud authentication service could recognize forged tokens as valid sessions, thereby bypassing account access controls.",
+          "attribution": "Govee",
+          "role": "Security advisory GOVEE-SA-2026-001 (CVE-2026-127225)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Govee account takeover flaws: disclosure timeline (2026)",
+          "items": [
+            {
+              "date": "Oct 3",
+              "title": "First report to Govee",
+              "detail": "Researcher's first private email to Govee's security address (researcher write-up)"
+            },
+            {
+              "date": "Oct 13",
+              "title": "Govee replies",
+              "detail": "First human reply from Govee's security team (researcher write-up)"
+            },
+            {
+              "date": "Nov 2",
+              "title": "Full report sent",
+              "detail": "Researcher write-up"
+            },
+            {
+              "date": "Nov 5",
+              "title": "Login token flaw fixed",
+              "detail": "Server-side fix for CVE-2026-127225 (Govee advisory GOVEE-SA-2026-001)"
+            },
+            {
+              "date": "Nov 16",
+              "title": "Password reset flaw fixed",
+              "detail": "Server-side fix for CVE-2026-127226 (Govee advisory GOVEE-SA-2026-002)"
+            },
+            {
+              "date": "Nov 19",
+              "title": "Kettle safeguards deployed",
+              "detail": "Dry-boil lockout extended from 30 seconds to 1 hour (researcher write-up)"
+            },
+            {
+              "date": "Dec 16",
+              "title": "Govee publishes advisories",
+              "detail": "GOVEE-SA-2026-001, -002 and -003 on security.govee.com"
+            },
+            {
+              "date": "Dec 17",
+              "title": "Public disclosure",
+              "detail": "Researcher publishes write-up on GitHub"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Govee security advisory GOVEE-SA-2026-001 (CVE-2026-127225)",
+        "url": "https://security.govee.com/security-advisories/GOVEE-SA-2026-001"
+      },
+      {
+        "label": "Govee security advisory GOVEE-SA-2026-002 (CVE-2026-127226)",
+        "url": "https://security.govee.com/security-advisories/GOVEE-SA-2026-002"
+      },
+      {
+        "label": "Govee security advisories list (incl. GOVEE-SA-2026-003)",
+        "url": "https://security.govee.com/security-advisories"
+      },
+      {
+        "label": "Sammy Azdoufal, Make Yourself At Home (GitHub write-up)",
+        "url": "https://github.com/xn0tsa/make-yourself-at-home"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks"
+      },
+      {
+        "label": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/"
+      }
+    ]
+  },
+  {
+    "slug": "clam-recalls-3000-oc-h01-rechargeable-hand-warmers-over-fire-risk",
+    "title": "CLAM Recalls 3,000 OC-H01 Rechargeable Hand Warmers Over Fire Risk",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-17T17:37:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Battery Safety Desk",
+    "image": "/images/clam-recalls-3000-oc-h01-rechargeable-hand-warmers-over-fire.jpg",
+    "imageAlt": "A gloved hand holding two gray rechargeable hand warmers on a frozen lake",
+    "excerpt": "CLAM Outdoors is recalling about 3,000 rechargeable hand warmers, model OC-H01, because the lithium-ion battery can overheat and ignite. Owners get a $49.99 refund.",
+    "keyTakeaways": [
+      "About 3,000 CLAM rechargeable hand warmers (model OC-H01, CLAM SKU 117735), sold September 2023 to March 2024 for about $50, are recalled under CPSC recall 27153.",
+      "The lithium-ion battery and electrical components can overheat and ignite; no incidents or injuries have been reported.",
+      "Stop using them now, mark the unit \"RECALL\", photograph it and file a claim with CLAM for a $49.99 refund by check or store credit."
+    ],
+    "body": [
+      "CLAM Outdoors, the Rogers, Minnesota ice fishing brand, is recalling about 3,000 rechargeable hand warmers because the lithium-ion battery and electrical components inside can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards. The U.S. Consumer Product Safety Commission posted the recall (number 27153) on December 17, 2026. The warmers were sold at Scheels, Cabela's, Dick's Sporting Goods and other stores nationwide, and online at clamoutdoors.com, from September 2023 through March 2024 for about $50. They were made in China.",
+      "The recalled product is the first-generation CLAM Rechargeable Hand Warmer. It is gray with blue accents, comes as a pack of two warmers that magnetically join together, charges over a USB-C port, has LED indicator lights on a hard plastic shell and a silicone lanyard, with a white CLAM logo on top. To check yours, turn it over: the model number OC-H01 is printed on the underside. CLAM's own notice lists the store SKU as 117735 and the capacity as 10,000 mAh, and says the hand warmer released in fall 2024 is not affected.",
+      "Neither CPSC nor CLAM reports any incidents or injuries so far, but the timing matters: these are pocket heaters carried in gloves and jacket pockets through ice fishing season, and the recall lands just as winter use peaks. CLAM says the warmer was produced by another company and privately labeled under the CLAM brand.",
+      "What to do: stop using the hand warmers immediately and do not throw them away before filing a claim. On CLAM's recall page, fill in the claim form, write \"RECALL\" on each unit in permanent marker along with your last name and a unit number (for example RECALL JOHNSON-1), and upload photos of the marked front and the model number on the back. CLAM says it reviews claims within 7 business days and pays a full $49.99 refund, by mailed check or clamoutdoors.com store credit (your choice), within 30 business days of a valid claim. Contact CLAM Outdoors at 763-231-4120 (8 a.m. to 5 p.m. ET, Monday to Friday) or recall@clamoutdoors.com. The recall page link printed in the CPSC notice (/pages/hand-warmer-recall) returned a 404 when we checked; the live page is reachable from the PRODUCT RECALL banner at the top of clamoutdoors.com.",
+      "Do not put the warmers in household trash, curbside recycling or the battery drop-off boxes at retail and home improvement stores. CPSC says recalled lithium-ion batteries carry a greater fire risk and should go to a municipal household hazardous waste collection center; call ahead to confirm it accepts recalled lithium-ion batteries, and if not, ask your municipality. Our /recalls/ lists other battery recalls, and batteries have driven most 2026 tech recalls (see /news/halo-power-bank-recall-tops-101k-units-as-batteries-drive-54-percent-of-2026-tech-recalls/).",
+      "CPSC posted two other lithium battery recalls the same day. CompoCloset is recalling about 451 S1 Dry Flush Sealing Toilets and S1 Adapter Kits (sold March to September 2026 for $330 to $1,500) because their lithium-ion batteries do not prevent charging below 0 degrees Celsius (32 degrees Fahrenheit), which can damage the battery and cause a fire; owners get a refund or a free repair with a 12V bypass cable and new battery. LiCB expanded its recall of CR1225 and CR1632 button and coin batteries sold on Amazon from May to September 2026 for $4 to $7, because they lack the child-resistant packaging and warning labels required under Reese's Law; contact LiCB at LiCBCoinBatteryrecall@outlook.com."
+    ],
+    "sources": [
+      {
+        "label": "CPSC: CLAM Outdoors Recalls Rechargeable Hand Warmers (recall 27153)",
+        "url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
+      },
+      {
+        "label": "CLAM Outdoors: Hand Warmer Recall notice",
+        "url": "https://clamoutdoors.com/pages/hand-warmer-reacll"
+      },
+      {
+        "label": "CPSC: CompoCloset Recalls Dry Flush Toilets and Adapter Kits (recall 27142)",
+        "url": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard"
+      },
+      {
+        "label": "CPSC: LiCB Expands Recall of Button Cell and Coin Batteries (recall 27145)",
+        "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Recalled CLAM Outdoors rechargeable hand warmer",
+          "caption": "Recalled CLAM Outdoors rechargeable hand warmer.",
+          "source": "CPSC recall 27-153",
+          "sourceUrl": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+          "src": "/images/news/fig/clam-recalls-3000-oc-h01-rechargeable-hand-warmers-over-fire-1.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "gmail-keeps-send-as-for-outside-addresses-but-ends-pop-in-january-2027",
+    "title": "Gmail Keeps Send As for Outside Addresses, Still Ends POP in January 2027",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-17T17:37:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/gmail-keeps-send-as-for-outside-addresses-but-ends-pop-in-ja.jpg",
+    "imageAlt": "An open laptop showing an email inbox on a wooden kitchen table next to a coffee mug",
+    "excerpt": "Google's Gmail Help page, updated Dec. 16, 2026, says Send as for non-Gmail addresses is staying. Gmailify and POP fetching on the web still end in January 2027.",
+    "keyTakeaways": [
+      "Gmail will no longer end Send as for third-party addresses and custom domains, including ones using an external SMTP server, per Google's Help page updated Dec. 16, 2026.",
+      "Gmailify and the web setting Check mail from other accounts (POP) are still removed in January 2027; new setups were closed in January 2026.",
+      "Mail already imported stays in Gmail; Google suggests auto-forwarding, IMAP desktop apps, or the Gmail mobile app (POP still works on Android) as replacements."
+    ],
+    "body": [
+      "Google has reversed part of its Gmail cleanup. Its Gmail Help article on third-party email account support, marked \"Last updated: Dec. 16, 2026,\" now says: \"After reviewing feedback from our customers, Gmail will no longer end support for the 'Send as' feature for non-Gmail addresses.\" Android Authority reported the change on December 17 after Google VP Chandu Thota announced it on X.",
+      "The reversal matters because Google had set a firm date. In August 2026 the same Help page told users: \"starting January 2027, you will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps on Android and iOS,\" according to text Android Authority quoted at the time. That would have cut off people who reply from Outlook, Yahoo or personal custom-domain addresses inside Gmail. Google now says Send as stays for personal Google Accounts and Google Workspace accounts, including \"custom domains that use an external outgoing mail server (SMTP).\" Existing setups need no changes.",
+      "The rest of the plan is unchanged. Google's page says \"Planned changes to Gmailify and importing mail with POP on the web are still moving forward in January 2027.\" Gmailify, which applied Gmail spam filtering and inbox categories to an outside account, goes away, and Gmail on the web will stop pulling mail from other providers through the Check mail from other accounts (POP) setting. Google says messages already imported will stay in your inbox; only new syncing stops.",
+      "What to do if you fetch mail with POP in Gmail on the web: Google lists four options. Turn on automatic forwarding at your other provider so new mail lands in Gmail, then keep replying from that address with Send as (Google notes reads and deletions will not sync back to the other provider). Or read that account on the provider's own site or app, connect it to a desktop app such as Outlook, Apple Mail or Thunderbird over IMAP, or add it as a separate account in the Gmail app for Android, iPhone or iPad. POP for outside accounts keeps working in the Gmail app on Android, but Gmailify features such as spam protection no longer apply there.",
+      "Nothing changes for people who read their Gmail in another app: Outlook, Apple Mail, Thunderbird and similar clients can still connect to a Gmail address with IMAP or POP, and developers can still use the Gmail API. Send as itself remains under Settings, Accounts and import, Send mail as, where Gmail allows up to 99 additional addresses. For more coverage of software changes that affect your devices, see /news/."
+    ],
+    "sources": [
+      {
+        "label": "Gmail Help: Learn about changes to third-party email account support in Gmail (updated Dec. 16, 2026)",
+        "url": "https://support.google.com/mail/answer/17101213?hl=en"
+      },
+      {
+        "label": "Gmail Help: Learn about upcoming changes to Gmailify and POP in Gmail",
+        "url": "https://support.google.com/mail/answer/16604719?hl=en"
+      },
+      {
+        "label": "Gmail Help: Send emails from a different address or alias",
+        "url": "https://support.google.com/mail/answer/22370?hl=en"
+      },
+      {
+        "label": "Android Authority: Google backtracks on plans to kill off Gmail's Send as feature",
+        "url": "https://www.androidauthority.com/gmail-send-as-3747746/"
+      },
+      {
+        "label": "Android Authority (Aug. 5, 2026): original Send as deprecation report",
+        "url": "https://www.androidauthority.com/gmail-killing-third-party-send-as-feature-3694659/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/ChanduThota/status/2133286073371677129",
+          "caption": "Google VP Chandu Thota announces that Gmail's Send as feature for outside addresses is staying."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Gmail third-party account changes, per Google's Help page",
+          "items": [
+            {
+              "date": "Sep 2025",
+              "title": "Gmail announces Gmailify and POP changes",
+              "detail": "Google Help timeline, answer 17101213"
+            },
+            {
+              "date": "Jan 2026",
+              "title": "New Gmailify and POP setups closed",
+              "detail": "In-product notices roll out; existing setups keep working"
+            },
+            {
+              "date": "Aug 2026",
+              "title": "Help page says Send as for outside addresses ends Jan 2027",
+              "detail": "Text quoted by Android Authority, Aug. 5, 2026"
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "Google confirms Send as stays",
+              "detail": "Help page updated; applies to personal and Workspace accounts"
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Gmailify and web POP import removed",
+              "detail": "Check mail from other accounts setting goes away on the web"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "google-search-now-asks-signed-out-users-to-sign-in-after-page-3",
     "title": "Google Search Now Asks Signed-Out Users to Sign In After Page 3",
     "category": "OS & Software",
@@ -6627,7 +6978,9 @@
       "The third issue is cosmetic but confusing. Since the November 19 non-security preview update KB5132057 (OS Build 26200.10075), some PCs show the wrong CPU speed in Task Manager: stuck at the processor's base frequency, or at \"a fixed low value\". Microsoft says \"this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance.\" Other monitoring tools still report frequency changes correctly. The issue is Confirmed for 26H2, 26H1, 25H2 and 24H2, with a fix \"planned for a future Windows update.\" No date has been given.",
       "What to do now. If KB5135566 keeps failing with 0x800f081f, there is no official fix yet. Do not try registry or component-store workarounds you find online until Microsoft publishes guidance. Your PC remains on November's patch level in the meantime, so check the release health page daily. The December update fixed actively exploited flaws, covered in our earlier /news/ story on the 1,329-flaw Patch Tuesday. If December's update did install and Bluetooth calling broke, run Windows Update again and confirm KB5143899 (or KB5143901 on 26H1) is listed in update history. If Task Manager shows a flat clock speed, ignore it or cross-check with another monitoring tool; nothing is wrong with your chip.",
       "Update, December 15, 2026: Microsoft has now added the same 0x800f081f install failure to the support page for KB5143579 (OS Builds 26300.10251, 26200.10251 and 26100.10251), the December 10 out-of-band update that patches IIS flaw CVE-2026-105519. CISA lists that flaw as exploited, and IIS servers are under active attack (/news/eset-finds-self-spreading-worm-hunting-microsoft-iis-servers-via-nemesiis/). Microsoft logged the issue on December 14 and says the update can download but fail to install, sometimes at 99%, on PCs that already have an update from October 28, 2026 or later (such as KB5127936). It is still investigating with no fix. Microsoft also notes that KB5143579 is separate from the December 8 .NET Framework update for CVE-2026-142748, so a PC running IIS needs both installed to be protected.",
-      "There are two more items worth knowing. KB5135566 itself fixed a boot loop on PCs with PxHlpa64.sys driver version 3.1.16 or earlier, installed by Adobe Photoshop Elements 9 and older Roxio, Corel or Sonic disc-burning software. Microsoft says machines that already cannot start can be recovered through Quick Machine Recovery update KB5143112 from the Windows Recovery Environment (BitLocker users may need their recovery key). Both the December update and the out-of-band releases also list an open Autodesk Desktop Connector issue: synced files that grow in size can be partly unreadable, causing corruption errors in Revit. Microsoft is still investigating, and enterprise customers can request mitigation KB5138279 through Microsoft Support for business. For exploited Microsoft flaws, see our /security/ KEV vendor hubs."
+      "There are two more items worth knowing. KB5135566 itself fixed a boot loop on PCs with PxHlpa64.sys driver version 3.1.16 or earlier, installed by Adobe Photoshop Elements 9 and older Roxio, Corel or Sonic disc-burning software. Microsoft says machines that already cannot start can be recovered through Quick Machine Recovery update KB5143112 from the Windows Recovery Environment (BitLocker users may need their recovery key). Both the December update and the out-of-band releases also list an open Autodesk Desktop Connector issue: synced files that grow in size can be partly unreadable, causing corruption errors in Revit. Microsoft is still investigating, and enterprise customers can request mitigation KB5138279 through Microsoft Support for business. For exploited Microsoft flaws, see our /security/ KEV vendor hubs.",
+      "Update, December 17, 2026: Microsoft has moved the 0x800f081f install failure from Investigating to Mitigated and published a workaround. The release health entry was updated December 16 at 21:44 PT, and the KB5143579 support page logged the same change on December 17. The issue is unchanged: PCs that installed the October 2026 preview KB5127936 can fail to install KB5135566, the December 10 out-of-band IIS fix KB5143579 and later updates, sometimes at 99%, on Windows 11 versions 26H2, 25H2 and 24H2. Microsoft says affected devices \"now initiate an automatic repair through Windows Update, allowing updates to be installed successfully.\"",
+      "If the automatic repair does not happen, Microsoft's manual fix is a repair reinstall, not a clean install. Go to Start > Settings > System > Recovery and, under \"Fix problems using Windows Update\", select Reinstall now. Microsoft says this \"reinstalls your current version of Windows, repairing system files and components while preserving your apps, files, and settings.\" Back up important files first anyway, and if the option is missing, Microsoft points to its guide on reinstalling the current version of Windows. A permanent fix is still pending: Microsoft \"plans to resolve the problem that is triggering the installation error in a future Windows update\", with no date given."
     ],
     "sources": [
       {
@@ -6649,6 +7002,18 @@
       {
         "label": "Microsoft Support: December 10, 2026, KB5143579 Out-of-band (known issues and change log)",
         "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
+      },
+      {
+        "label": "Microsoft: Windows 11, version 24H2 known issues and notifications",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+      },
+      {
+        "label": "Microsoft: Windows 11, version 26H2 known issues and notifications",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+      },
+      {
+        "label": "Microsoft: Fix issues by reinstalling the current version of Windows",
+        "url": "https://support.microsoft.com/windows/deployment/install-upgrade/fix-issues-by-reinstalling-the-current-version-of-windows"
       }
     ],
     "exhibits": [
