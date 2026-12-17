@@ -1,5 +1,405 @@
 [
   {
+    "slug": "google-search-now-asks-signed-out-users-to-sign-in-after-page-3",
+    "title": "Google Search Now Asks Signed-Out Users to Sign In After Page 3",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-17T14:42:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/google-search-now-asks-signed-out-users-to-sign-in-after-pag.jpg",
+    "imageAlt": "A laptop on a cafe table showing a search results page blocked by a grey overlay panel",
+    "excerpt": "Signed-out Google users who click past the third page of results, the top 30, now see a sign-in prompt. Google says it regularly acts against spam and abuse.",
+    "keyTakeaways": [
+      "Signed-out searchers can still see the first three pages of Google results (30 results); page four shows a \"Sign in to continue\" screen asking them to \"verify you're a human and see more results.\"",
+      "A Google spokesperson told Android Authority: \"We regularly take steps to protect our services from spam and abuse.\" Android Authority says Google tied the change to large-scale automated scraping.",
+      "Google has not said which countries are covered or whether the wall is permanent. Reports so far describe desktop browsers; Android Authority's tests on Android Chrome and Firefox loaded results normally."
+    ],
+    "body": [
+      "Google Search now stops signed-out users after three pages of results. Search Engine Roundtable reported on December 16, 2026 that anyone not signed in to a Google account who clicks through to page four, past the 30th result, gets a prompt reading \"Sign in to verify you're a human and see more results.\" Digital Trends describes the page-four screen as \"Sign in to continue\", shown in place of further results. Pages one to three still load normally for signed-out users.",
+      "Google has confirmed the change, though only in general terms. In an emailed response to Android Authority published at 7:17 a.m. ET on December 17, a Google spokesperson said: \"We regularly take steps to protect our services from spam and abuse.\" Android Authority reports that Google pointed to combating large-scale automated scraping, with people who page through many results asked to sign in to prove they are human. Earlier, Android Authority reported, Google executive Rajan Patel had suggested on X that the behavior might be unintended or a test; Google's later statement did not describe it as either. Google has published no help page or Search Central post on the wall, and has not said whether it is permanent.",
+      "What triggers it, as far as reports show: being signed out and requesting the fourth page of results. Search Engine Roundtable says it does not affect mobile Google Search, and Android Authority's staff saw it only on desktop browsers, with Android Chrome and Firefox in incognito mode loading results normally. Android Authority also cites one user who got a sign-in prompt immediately after searching with no results shown, a single report Google has not addressed. Neither Google nor the outlets say which countries are included, so treat the scope as unconfirmed outside the regions where it has been reproduced.",
+      "If you decline, you keep the first 30 results but cannot page further while signed out. The practical options: refine the query so the result you want lands in the top three pages, sign in, or use a different search engine for deep result digging. If you sign in, Google's Search Help says searches can be saved to your account under Web & App Activity, which you can switch off in your Web & App Activity settings, including a \"Turn off and delete activity\" option, and Google Account Help says past searches can be deleted at myactivity.google.com or removed automatically with Auto-delete. Google also warns that if you sign in inside a private browser window, \"your search activity may be stored in that account.\"",
+      "The people most affected are automated tools rather than casual searchers, who rarely reach page four. Search Engine Roundtable notes the change hits SEO rank-tracking tools that check where sites rank beyond the top 30 while signed out, which is consistent with Google's anti-scraping explanation. For other Google account and sign-in changes, see /news/nintendo-ends-google-and-apple-sign-in-for-accounts-on-january-26-2027/ and our wider coverage at /news/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "How Google's search sign-in wall surfaced, December 16 to 17, 2026",
+          "items": [
+            {
+              "date": "Dec 16",
+              "time": "",
+              "title": "Search Engine Roundtable reports login wall after 30 results",
+              "detail": "Signed-out users, page four and beyond"
+            },
+            {
+              "date": "Dec 17",
+              "time": "2:47 a.m. ET",
+              "title": "Android Authority reports the wall, desktop only in its tests",
+              "detail": "Android Authority"
+            },
+            {
+              "date": "Dec 17",
+              "time": "7:17 a.m. ET",
+              "title": "Google spokesperson cites spam and abuse",
+              "detail": "Emailed statement to Android Authority"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Android Authority: Google statement on search sign-in",
+        "url": "https://www.androidauthority.com/google-search-account-comment-3747661/"
+      },
+      {
+        "label": "Android Authority: Google Search requires login after page 3",
+        "url": "https://www.androidauthority.com/google-search-require-login-3747502/"
+      },
+      {
+        "label": "Search Engine Roundtable: login after 30 results",
+        "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+      },
+      {
+        "label": "Digital Trends: signed-out sign-in screen",
+        "url": "https://www.digitaltrends.com/computing/google-search-now-treats-you-like-a-bot-if-you-dig-too-deep-while-signed-out/"
+      },
+      {
+        "label": "Google Search Help: Web & App Activity",
+        "url": "https://support.google.com/websearch/answer/54068"
+      },
+      {
+        "label": "Google Account Help: Delete your activity",
+        "url": "https://support.google.com/websearch/answer/465"
+      }
+    ]
+  },
+  {
+    "slug": "foxconn-fires-staff-after-nearly-100-nvidia-chips-vanish-from-taiwan-plant",
+    "title": "Foxconn Fires Staff After Nearly 100 Nvidia Chips Vanish From Taiwan Plant",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-17T14:42:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/foxconn-fires-staff-after-nearly-100-nvidia-chips-vanish-fro.jpg",
+    "imageAlt": "A server rack filled with GPU accelerator boards on a factory assembly floor",
+    "excerpt": "Taiwanese media say nearly 100 Nvidia chips were taken from Ingrasys's Hukou plant over six months. Foxconn says it called police and fired those involved; 11 suspects are detained.",
+    "keyTakeaways": [
+      "Taiwan's Central News Agency (CNA), citing media reports, says nearly 100 Nvidia chips went missing from the Hukou, Hsinchu plant of Foxconn subsidiary Ingrasys, with an initial loss estimate above NT$20 million and at least 10 managers and employees suspected.",
+      "Foxconn (Hon Hai) told CNA it reported the case to police as soon as it found the irregularity, has dismissed the staff involved, and that operations are normal. SETN says a court approved Hsinchu prosecutors' request to detain 11 people.",
+      "Reports say the chips were sold on to Hong Kong and mainland China. Prosecutors have not named the chip models or confirmed where they went, and none of the reports we read carried a comment from Nvidia."
+    ],
+    "body": [
+      "Foxconn, formally Hon Hai Precision Industry, confirmed on December 17, 2026 that it has fired employees at its server subsidiary Ingrasys (鴻佰科技) over the reported theft of Nvidia chips. Taiwan's Central News Agency (CNA) reported, citing media reports, that nearly 100 Nvidia chips went missing from Ingrasys's plant in Hukou, Hsinchu County, that at least 10 managers and employees are suspected, and that the chips were sold to Hong Kong and mainland China. CNA said employees allegedly moved the chips out over about six months and put the initial loss estimate at more than NT$20 million. Foxconn told CNA it has \"zero tolerance\" for illegal conduct, reported the case to police as soon as it found the irregularity, has dismissed the staff involved and is tightening internal management and security controls.",
+      "Arrests are further along than Foxconn's short statement suggests. SETN, in a report carried by Yahoo News Taiwan, said the Hsinchu District Prosecutors Office arrested more than 10 people and that a court approved its request to detain 11 of them. The China Times said at least 10 had been detained, that the suspect list grew from 6 to at least 12 after investigators examined suspects' phones, and that the arrests came between last week and this week. Prosecutors' spokesperson Huang Chen-lun told CTi News that prosecutors are directing the Hsinchu County police and an investigation bureau station on the case and could say nothing more because investigations in Taiwan are confidential.",
+      "Which chips were taken is still unclear. No report we read named a model. The China Times, citing people familiar with the case, said most suspects were rank-and-file line workers who assemble server racks, that no senior executives were involved, that parts were removed from racks during assembly, and that some of the stolen items were only semi-finished chips. The same report said the parts were resold at 10 to 20 times their original price because buyers in Hong Kong and China cannot import them directly, and that relatives' bank accounts were allegedly used to launder the money. It put the loss at \"tens of millions\" of New Taiwan dollars, higher than CNA's figure. These details come from unnamed sources, not from prosecutors.",
+      "Foxconn said operations are normal and unaffected, and that it cannot say more because the case is now in judicial proceedings. Nvidia had not commented in any of the reports we read, and no report ties this case to the US Megaspeed investigation. Cnyes noted that Nvidia's latest 10-Q filing with the SEC flags export-control compliance risk on shipments from Taiwan, without naming customers or products. Investors following Nvidia's exposure can check our /companies/nvda/.",
+      "This is a different case from the California theft we covered in /news/nvidia-chips-worth-200-million-recovered-from-stolen-trailers-2-arrested/. That one involved more than $200 million in Nvidia chips found in two stolen trailers in San Bernardino County and two arrests by US police. The Ingrasys case is an alleged insider theft inside a Taiwanese server plant, with roughly 100 chips and a reported loss in the tens of millions of New Taiwan dollars, investigated by Hsinchu prosecutors. For buyers, the main question is where the chips went: prosecutors have not yet said whether any export-control charges will follow."
+    ],
+    "sources": [
+      {
+        "label": "Central News Agency (CNA): Foxconn statement on Ingrasys case",
+        "url": "https://www.cna.com.tw/news/afe/202612170280.aspx"
+      },
+      {
+        "label": "China Times: Hsinchu prosecutors detain at least 10",
+        "url": "https://www.chinatimes.com/realtimenews/20261217004744-260402"
+      },
+      {
+        "label": "CTi News: Hsinchu prosecutors' spokesperson statement",
+        "url": "https://ctinews.com/news/items/p5W9GN8Kxo"
+      },
+      {
+        "label": "SETN via Yahoo News Taiwan: court approves detention of 11",
+        "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%88%86%E5%85%A7%E9%AC%BC-%E5%81%B7%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87-%E5%AE%98%E6%96%B9%E9%9C%87%E6%80%92%E5%85%A8%E6%95%B8%E8%A7%A3%E5%83%B1-%E7%AB%B9%E6%AA%A2%E8%81%B2%E6%8A%BC11%E4%BA%BA%E7%8D%B2%E5%87%86-105800381.html"
+      },
+      {
+        "label": "Cnyes: Foxconn confirms dismissals, Nvidia 10-Q context",
+        "url": "https://news.cnyes.com/news/id/6697056"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Ingrasys Nvidia chip theft case, as reported by Taiwanese media",
+          "items": [
+            {
+              "date": "About 6 months",
+              "time": "",
+              "title": "Chips allegedly taken out of the Hukou plant in batches",
+              "detail": "CNA, CTi News"
+            },
+            {
+              "date": "Mid-Nov",
+              "time": "",
+              "title": "Ingrasys finds a shortfall and reports it to police",
+              "detail": "CTi News, Cnyes, China Times"
+            },
+            {
+              "date": "Past 2 weeks",
+              "time": "",
+              "title": "Suspects arrested; list grows from 6 to at least 12",
+              "detail": "China Times"
+            },
+            {
+              "date": "Dec 17",
+              "time": "03:58 UTC",
+              "title": "SETN reports court approved detention of 11",
+              "detail": "SETN via Yahoo News Taiwan"
+            },
+            {
+              "date": "Dec 17",
+              "time": "10:11 UTC",
+              "title": "Foxconn confirms dismissals, says operations normal",
+              "detail": "CNA"
+            },
+            {
+              "date": "Dec 17",
+              "time": "Evening",
+              "title": "Hsinchu prosecutors say the case is under active investigation",
+              "detail": "China Times, CTi News"
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Two separate Nvidia chip theft cases",
+          "headers": [
+            "",
+            "Ingrasys, Taiwan",
+            "California trailers"
+          ],
+          "rows": [
+            [
+              "Where",
+              "Hukou plant, Hsinchu County",
+              "San Bernardino County"
+            ],
+            [
+              "What",
+              "Nearly 100 Nvidia chips",
+              "Nvidia chips in 2 stolen trailers"
+            ],
+            [
+              "Reported value",
+              "Over NT$20 million",
+              "Over $200 million"
+            ],
+            [
+              "Suspects",
+              "11 detained",
+              "2 arrested"
+            ],
+            [
+              "Investigator",
+              "Hsinchu prosecutors",
+              "Fontana police"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "lg-ultragear-45gx950c-raises-peak-brightness-to-1700-nits-for-ces-2027",
+    "title": "LG UltraGear 45GX950C Raises Peak Brightness to 1,700 Nits for CES 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-17T14:42:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/lg-ultragear-45gx950c-raises-peak-brightness-to-1700-nits-fo.jpg",
+    "imageAlt": "A wide curved ultrawide gaming monitor on a dark desk showing a bright landscape scene",
+    "excerpt": "LG's third 45-inch 5K2K GX9 monitor, the 45GX950C, moves to a Tandem WOLED panel rated up to 1,700 nits, versus 1,300 on the 45GX950A. Price and release date are not announced.",
+    "keyTakeaways": [
+      "LG's 45GX950C uses a 45-inch 5K2K (5,120 x 2,160) Tandem WOLED panel rated up to 1,700 nits peak and VESA DisplayHDR True Black 600. LG's US page lists the 2025 45GX950A at 1,300 nits (1.5% APL) and True Black 400.",
+      "The new model keeps the 800R curve, 125 ppi, up to 165Hz, 0.03ms gray-to-gray and a built-in KVM switch, and adds LG AIbyME (an on-request AI helper) plus SideStage, which splits the screen into two workspaces.",
+      "AIbyME needs Windows 11 PC software and your own OpenAI or Google Gemini API key, which may cost extra, and can send screen content to that provider. LG has given no price or ship date; it shows the monitor at CES 2027, January 4 to 8."
+    ],
+    "body": [
+      "LG Electronics said on December 17, 2026 that it will unveil the third-generation UltraGear evo GX9 gaming monitor, model 45GX950C, at CES 2027. It is a 45-inch, 21:9, 800R curved 5K2K (5,120 x 2,160) OLED monitor, and the headline change is the panel: a Tandem WOLED panel that LG rates at up to 1,700 nits peak brightness, which LG calls the brightest GX9 monitor to date. The panel also carries VESA DisplayHDR True Black 600 certification and an Intertek Reflection Free Premium certification. LG did not give a price or a release date. Invited guests can see it at LG's The Preview event at Fontainebleau Las Vegas from January 4 to 8, 2027.",
+      "For comparison, LG's US product page for the first-generation 45GX950A lists peak brightness of 1300 cd/m2 at 1.5% APL (cd/m2 and nits are the same unit), DisplayHDR True Black 400 and an MLA+ OLED panel. So the 45GX950C's rated peak is about 31% higher, and its HDR certification moves up one tier. The rest of the core specs carry over: 125 pixels per inch, 0.03ms gray-to-gray response, a KVM switch to share one keyboard and mouse between a work laptop and a gaming PC, and up to 165Hz at full resolution. LG notes refresh rates may vary with usage conditions, including when SideStage is on. The 45GX950A also offers a 330Hz mode at a lower 2560 x 1080 (WFHD) resolution; LG's 45GX950C release does not mention such a dual mode.",
+      "The other addition is software. LG AIbyME is an on-request assistant that reads what is on the main screen and answers questions about it, such as where to go next in a game, how to apply an effect in a video editor or what a spreadsheet figure means. SideStage uses DisplayPort MST to split the panel into two independent workspaces: a 16:9 main area with a narrow 5:9 area on the left or right, or two equal 10.5:9 halves. SideStage works over DisplayPort, USB-C or Thunderbolt to a Windows 11 PC; LG says it is not supported over HDMI, which matters if you plan to connect a console.",
+      "Read the fine print before counting on the AI feature. LG says AIbyME runs through separately installed PC software on Windows 11 or later (not macOS), needs an internet connection, and uses a third-party AI service that requires an API key from OpenAI or Google Gemini and \"may incur additional charges.\" LG also says that when screen-based AI features are used, screen content may be shared with the selected AI provider under that provider's terms. Some features may be restricted with DRM-protected video, screen-capture blocking software and anti-cheat protected games, which covers many competitive online titles. LG lists the same software for the 2027 UltraFine evo 40U990C and a 44G900C.",
+      "For buyers, the timing is the main point. LG's US store listed the 45GX950A at $1,499.99 on December 17, 2026, with the same 45-inch size, resolution, curve and refresh rate. If peak HDR brightness is what you care about, waiting for 45GX950C pricing after CES makes sense. If you mostly play SDR games or use a console over HDMI (where SideStage does not work), the brightness gain and the AI features matter less, and the older model covers the same basics. LG says the GX9 line began in 2025 as the first 45-inch 5K2K OLED gaming monitor, and that it was the No. 1 OLED gaming monitor in the US that year by dollar sales, citing Circana retail tracking."
+    ],
+    "sources": [
+      {
+        "label": "LG Global Newsroom: LG Electronics to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet, With AI Sidekick, at CES 2027",
+        "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/"
+      },
+      {
+        "label": "LG USA: 45GX950A-B product page and specifications",
+        "url": "https://www.lg.com/us/monitors/lg-45gx950a-b-gaming-monitor"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "LG 45-inch 5K2K UltraGear: 2025 model vs 2027 model (LG figures)",
+          "headers": [
+            "Spec",
+            "45GX950A (2025)",
+            "45GX950C (2027)"
+          ],
+          "rows": [
+            [
+              "Panel",
+              "MLA+ OLED",
+              "Tandem WOLED"
+            ],
+            [
+              "Peak brightness",
+              "1,300 nits (1.5% APL)",
+              "Up to 1,700 nits"
+            ],
+            [
+              "VESA HDR",
+              "True Black 400",
+              "True Black 600"
+            ],
+            [
+              "Resolution, curve",
+              "5,120 x 2,160, 800R",
+              "5,120 x 2,160, 800R"
+            ],
+            [
+              "Refresh rate",
+              "165Hz (330Hz at 2560 x 1080)",
+              "Up to 165Hz"
+            ],
+            [
+              "Response (GtG)",
+              "0.03ms",
+              "0.03ms"
+            ],
+            [
+              "AIbyME, SideStage",
+              "Not listed",
+              "Yes"
+            ],
+            [
+              "US price",
+              "$1,499.99 on LG.com",
+              "Not announced"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "LG UltraGear 45GX950C curved monitor showing a game on the left and the LG AIbyME chat panel in a narrow SideStage area on the right",
+          "caption": "LG's press image shows the 45GX950C running a game in the 16:9 main area with LG AIbyME in the 5:9 SideStage panel on the right. LG labels the screen content as an AI-generated image.",
+          "source": "LG Electronics",
+          "sourceUrl": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
+          "src": "/images/news/fig/lg-ultragear-45gx950c-raises-peak-brightness-to-1700-nits-fo-1.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "wechat-android-zero-click-exploit-tied-to-candiru-was-fixed-in-8-0-80",
+    "title": "WeChat Android Zero-Click Exploit Tied to Candiru Was Fixed in 8.0.80",
+    "category": "Device Security",
+    "publishedAt": "2026-12-17T14:42:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/wechat-android-zero-click-exploit-tied-to-candiru-was-fixed-.jpg",
+    "imageAlt": "A smartphone on a dark table showing a green chat app under a red glow",
+    "excerpt": "Citizen Lab says spyware firm Candiru built a zero-click exploit for WeChat on Android that started with a friend request. Tencent fixed it in October; update to 8.0.80 or later.",
+    "keyTakeaways": [
+      "Citizen Lab's December 17 report says Candiru appears to have built a zero-click exploit for WeChat's Android app: a booby-trapped friend request, then the victim simply opening WeChat, gave the attacker code running with WeChat's full app privileges.",
+      "The chain used two WeChat server bugs and four Android app bugs, one of them in the SQLCipher library (CVE-2026-51936, fixed upstream in SQLCipher 4.15.0 on April 28, 2026). Citizen Lab tested it against WeChat 8.0.79 and 8.0.77.",
+      "Citizen Lab reported it to Tencent on October 1; servers were fixed by October 10 and the first mainline app release with the client fixes was 8.0.80 on October 28. Check that your WeChat for Android is 8.0.80 or newer."
+    ],
+    "body": [
+      "The Citizen Lab at the University of Toronto published a report on December 17, 2026, titled \"BADFRIEND,\" saying the Israeli spyware company Candiru appears to have produced a zero-click remote code execution exploit for WeChat's Android app. WeChat and its mainland China \"sister\" app Weixin are interoperable, and Citizen Lab notes Tencent says the two exceed 1.4 billion monthly active users. According to the report, \"The only action required from the victim was opening (or foregrounding) WeChat's app.\" Tencent has fixed the bugs.",
+      "Who was targeted is only partly known. Citizen Lab found the exploit by accident in late September 2026 while tracking Candiru servers: an Israeli IP address exposed a web page titled \"Panel - WeChat Server\" that, the researchers say, appeared to let any visitor fire the exploit at any WeChat number (they did not test that). The panel's public logs showed it had been used against phone numbers in Israel, Finland, China and Yemen. Citizen Lab assesses this particular server was likely not used by a Candiru customer and may have been for development, testing or product demonstrations, so the logs do not identify real-world victims. The researchers also say the panel's design and very verbose logging raise the possibility that the exploit was built with AI help, which they call the first public signal that well-known mercenary spyware firms are using large language models; they say they cannot be certain how much AI was involved.",
+      "In plain terms, the attack worked like this. The attacker set their own WeChat profile photo address to a string containing stray quote marks, which WeChat's server accepted. When the attacker then sent the victim a friend request, the server pasted that address into the message it pushed to the victim's phone without cleaning it, letting the attacker slip in a fake sender name. The victim's WeChat app plugged that name straight into a database query (a classic SQL injection), and a second injection through WeChat's bundled, out-of-date copy of the SQLCipher encryption library let the attacker write rows that queued file downloads. A path traversal bug and a hash-check bypass in WeChat's game-content downloader then dropped the attacker's files over WeChat's built-in web browser engine, XWeb. The next time the victim opened WeChat, the app loaded the malicious XWeb and ran the attacker's code with WeChat's permissions. Citizen Lab could not retrieve the later stages, which it says may have included further exploits to break out of the app.",
+      "Citizen Lab says it ran the full chain end to end against WeChat 8.0.79 downloaded from WeChat's website and 8.0.77 from Google Play. The Play Store version still contained the code that loads XWeb, so it was also vulnerable. The SQLCipher flaw is tracked as CVE-2026-51936; NVD lists SQLCipher before 4.15.0 as affected, and Citizen Lab says the upstream fix shipped on April 28, 2026, five months before WeChat's copy was found to be out of date. Citizen Lab did not list separate CVE numbers for the WeChat server and app bugs, and we found no Tencent advisory naming them.",
+      "What to do: update WeChat (or Weixin) on Android from the store you installed it from, then check the version number in the app's settings or the store listing; it should read 8.0.80 or higher. Citizen Lab says the client fixes first appeared in a special 8.0.79 re-release dated October 8, 2026, but the first mainline release with them was 8.0.80 on October 28, so treat anything older than 8.0.80 as out of date. Tencent told Citizen Lab that \"As of the evening of October 8, 2026, we had implemented the relevant server-side fixes and released client updates,\" and Citizen Lab verified the server-side fixes by October 10. Citizen Lab says the chain was mitigated server-side, but the four app bugs are only fixed by updating the app itself.",
+      "For other actively exploited phone and app flaws, see our /security/ hubs, and the /glossary/ for terms such as zero-click and SQL injection."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Citizen Lab diagram of the six-step BADFRIEND WeChat exploit showing two server bugs and four client bugs",
+          "caption": "Six steps, six bugs: two on WeChat's servers (unsanitized avatar URL, unescaped XML), four in the Android app (two SQL injections, a path traversal and a download hash bypass), ending in code execution when the victim opens WeChat.",
+          "source": "Citizen Lab",
+          "sourceUrl": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+          "src": "/images/news/fig/wechat-android-zero-click-exploit-tied-to-candiru-was-fixed--1.jpg"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "BADFRIEND disclosure and fix timeline, 2026",
+          "items": [
+            {
+              "date": "Apr 28",
+              "time": "",
+              "title": "SQLCipher 4.15.0 fixes the sqlcipher_export injection (CVE-2026-51936)",
+              "detail": "Citizen Lab; NVD"
+            },
+            {
+              "date": "Late Sep",
+              "time": "",
+              "title": "Citizen Lab finds Candiru's \"Panel - WeChat Server\"",
+              "detail": "Citizen Lab"
+            },
+            {
+              "date": "Oct 1",
+              "time": "",
+              "title": "Citizen Lab discloses the exploit chain to Tencent",
+              "detail": "Citizen Lab, Appendix A"
+            },
+            {
+              "date": "Oct 8",
+              "time": "",
+              "title": "Tencent says server fixes and client updates are live; special 8.0.79 re-release",
+              "detail": "Tencent email quoted by Citizen Lab"
+            },
+            {
+              "date": "Oct 10",
+              "time": "",
+              "title": "Citizen Lab verifies server-side fixes",
+              "detail": "Citizen Lab"
+            },
+            {
+              "date": "Oct 28",
+              "time": "",
+              "title": "WeChat 8.0.80, first mainline release with client fixes",
+              "detail": "Citizen Lab"
+            },
+            {
+              "date": "Dec 17",
+              "time": "",
+              "title": "Citizen Lab publishes the BADFRIEND report",
+              "detail": "Citizen Lab"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Citizen Lab: BADFRIEND, Candiru's zero-click exploit against Android WeChat users",
+        "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+      },
+      {
+        "label": "NVD: CVE-2026-51936 (SQLCipher)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-51936"
+      }
+    ]
+  },
+  {
     "slug": "microsoft-365-sign-in-loops-and-503-errors-lock-users-out-on-december-17",
     "title": "Microsoft 365 Sign-In Loops and 503 Errors Lock Users Out on December 17",
     "category": "OS & Software",
