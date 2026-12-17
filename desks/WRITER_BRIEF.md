@@ -39,7 +39,18 @@ reader cannot get from a rewrite of someone else's article.
 }
 
 ## Visuals (exhibits), only where the story calls for one
+Not every story needs one, but a table is NOT the default. Pick the form that matches the data (MLQ.ai standard):
+- Ranking or share (brands, vendors, top-N) -> chart hbar. Change over time (quarters, prices, versions) -> chart line.
+  Magnitudes side by side -> chart bar. A table only when readers compare several attributes per row (models x fixed
+  version, part x price).
+- Dates or steps in order (outage timeline, deadlines, rollout schedule, court dates) -> agenda, never a table.
+- Product launch/reveal, recall, facility: hunt for an official press image (newsroom media page, CPSC) -> figure.
+- The company or a named exec announced it on X or YouTube: look for that exact post/video -> embed.
+- A strong verbatim line from a named official on a page you read -> quote.
+Two exhibits are fine when they show different things (chart of YoY change + table of units). In your summary, say
+which visual you chose and why, or "none (why)".
 Each exhibit: {"after": <0-based body paragraph index>, <one of the types below>}
+- agenda: {"title": "...", "items": [{"date": "Dec 17", "time": "10:49 UTC", "title": "short event", "detail": "source or detail"}]}
 - chart: {"type": "bar|line|hbar", "title": "...", "categories": [...], "series": [{"name": "...", "data": [numbers]}], "y_axis_format": "%|$|", "footnote": "what was counted + source"}
 - table: {"caption": "...", "headers": [<=5], "rows": [[short cells]]}
 - quote: {"text": "verbatim", "attribution": "Name", "role": "Title, Org"}

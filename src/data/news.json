@@ -24,44 +24,45 @@
     "exhibits": [
       {
         "after": 4,
-        "table": {
-          "caption": "Microsoft cloud disruptions, December 13 to 17, 2026 (UTC)",
-          "headers": [
-            "Time (UTC)",
-            "Event",
-            "Source"
-          ],
-          "rows": [
-            [
-              "Dec 13, 17:20",
-              "Azure Storage failures begin in multiple regions (YG6T-SK8)",
-              "Azure status history"
-            ],
-            [
-              "Dec 14, 04:30",
-              "Azure Storage access over 99.9% restored",
-              "Azure status history"
-            ],
-            [
-              "Dec 14, 17:49",
-              "TechCrunch reports West Europe Front Door fault, MO1591835",
-              "TechCrunch"
-            ],
-            [
-              "Dec 17, 10:49",
-              "Sign-in loops and 503 errors reported, MO1596765",
-              "Android Authority"
-            ],
-            [
-              "Dec 17, 10:55",
-              "Microsoft says automatic retries easing impact",
-              "Android Authority"
-            ],
-            [
-              "Dec 17, 11:28",
-              "Public status site shows consumer services Operational",
-              "status.cloud.microsoft"
-            ]
+        "agenda": {
+          "title": "Microsoft cloud disruptions, December 13 to 17, 2026",
+          "items": [
+            {
+              "date": "Dec 13",
+              "time": "17:20 UTC",
+              "title": "Azure Storage failures begin in multiple regions (YG6T-SK8)",
+              "detail": "Azure status history"
+            },
+            {
+              "date": "Dec 14",
+              "time": "04:30 UTC",
+              "title": "Azure Storage access over 99.9% restored",
+              "detail": "Azure status history"
+            },
+            {
+              "date": "Dec 14",
+              "time": "17:49 UTC",
+              "title": "TechCrunch reports West Europe Front Door fault, MO1591835",
+              "detail": "TechCrunch"
+            },
+            {
+              "date": "Dec 17",
+              "time": "10:49 UTC",
+              "title": "Sign-in loops and 503 errors reported, MO1596765",
+              "detail": "Android Authority"
+            },
+            {
+              "date": "Dec 17",
+              "time": "10:55 UTC",
+              "title": "Microsoft says automatic retries easing impact",
+              "detail": "Android Authority"
+            },
+            {
+              "date": "Dec 17",
+              "time": "11:28 UTC",
+              "title": "Public status site shows consumer services Operational",
+              "detail": "status.cloud.microsoft"
+            }
           ]
         }
       }
@@ -118,6 +119,36 @@
       }
     ],
     "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Smartphone production change by brand, Q3 2026 vs Q3 2025",
+          "categories": [
+            "Apple",
+            "Samsung",
+            "Lenovo (Motorola)",
+            "Xiaomi",
+            "Vivo",
+            "OPPO"
+          ],
+          "series": [
+            {
+              "name": "YoY change",
+              "data": [
+                4,
+                -7,
+                -11,
+                -24,
+                -31,
+                -37
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Year-over-year change in units produced, top six brands. Source: TrendForce, Dec. 17, 2026."
+        }
+      },
       {
         "after": 2,
         "table": {
