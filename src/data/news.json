@@ -1,5 +1,275 @@
 [
   {
+    "slug": "microsoft-365-sign-in-loops-and-503-errors-lock-users-out-on-december-17",
+    "title": "Microsoft 365 Sign-In Loops and 503 Errors Lock Users Out on December 17",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-17T11:34:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/microsoft-365-sign-in-loops-and-503-errors-lock-users-out-on.jpg",
+    "imageAlt": "An open laptop on an office desk showing a blank window with a loading spinner",
+    "excerpt": "Microsoft is tracking a sign-in failure across multiple Microsoft 365 apps as MO1596765, with repeated login prompts and HTTP 503 errors. It is the third Microsoft cloud disruption since Sunday.",
+    "keyTakeaways": [
+      "Microsoft's status account, as quoted by Android Authority, said some users may be unable to access or sign in to multiple Microsoft 365 applications and may see repeated login prompts or HTTP 503 errors; admins can follow incident MO1596765 in the Microsoft 365 admin center.",
+      "By 5:55 a.m. ET (10:55 UTC), Android Authority reported Microsoft as saying its automatic retry mechanisms were working as intended and some users may no longer see the errors, while it kept analyzing the issue. No cause, affected regions or app list has been published.",
+      "It follows an Azure Storage failure from 17:20 UTC December 13 to 04:30 UTC December 14 and a West Europe Azure Front Door fault on December 14 (MO1591835) that hit Teams, SharePoint and OneDrive."
+    ],
+    "body": [
+      "Microsoft 365 users ran into sign-in failures on Thursday, December 17, 2026. In a post quoted by Android Authority at 5:49 a.m. ET (10:49 UTC), the Microsoft 365 Status account said: \"We're investigating an issue which may be preventing users from accessing, or signing-in to multiple Microsoft 365 applications. Affected users may encounter repeated login prompts, or HTTP 503 errors.\" Microsoft pointed IT administrators to incident MO1596765 in the Microsoft 365 admin center. An HTTP 503 error means a service is temporarily unavailable. Microsoft has not said when the problem started, which regions are affected, which apps beyond \"multiple Microsoft 365 applications\" are involved, or what caused it.",
+      "Recovery appears to be under way. Android Authority updated its report at 5:55 a.m. ET (10:55 UTC) to say Microsoft reported that its automatic retry mechanisms were working as intended, that some previously affected users may no longer get repeated login prompts or 503 errors, and that the company was still analyzing the issue to make sure services are fully restored. When we checked Microsoft's public status site at 11:28 UTC, it listed Outlook.com, OneDrive, Microsoft Teams Free, Office for the web (Consumer) and the other consumer services as Operational and the Microsoft 365 admin center as Available. That site only carries incidents that stop admins reaching Service health, so business tenants should rely on MO1596765 in the admin center for the authoritative status.",
+      "The pattern reported so far points to desktop apps. Android Authority cited a Reddit user who could not sign in through the desktop apps while the web versions kept working. That is a single user report, not a Microsoft statement, but it makes the browser the first thing to try.",
+      "What to do while it is down: try the web versions of the apps in a browser, which one affected user said kept working, and watch the incident before changing anything on your PC. In classic Outlook for Windows, Microsoft's support page says Cached Exchange Mode keeps a copy of your Microsoft 365 mailbox on your computer so you can work with items when the connection is unavailable; it is the default for Microsoft 365 accounts and can be checked under File > Account Settings > Account Settings. Microsoft notes Cached Exchange Mode is not available in the new Outlook for Windows. Admins should watch MO1596765 in the admin center; status.cloud.microsoft is the fallback if the admin center itself is unreachable.",
+      "This is Microsoft's third cloud disruption in five days. Microsoft's Azure status history says a subset of Azure Storage infrastructure across multiple regions failed between 17:20 UTC on December 13 and 04:30 UTC on December 14 (tracking ID YG6T-SK8). Later on Monday, December 14, TechCrunch reported a separate fault in the Azure Front Door routing layer in West Europe, tracked as MO1591835, that affected Teams, SharePoint Online, OneDrive for Business and Office for the web. We covered both in /news/azure-storage-failure-knocked-out-microsoft-cloud-services-for-11-hours/ and /news/microsoft-teams-and-onedrive-fail-in-west-europe-during-5-hour-azure-fault/. Microsoft has not linked today's sign-in problem to either incident."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Microsoft cloud disruptions, December 13 to 17, 2026 (UTC)",
+          "headers": [
+            "Time (UTC)",
+            "Event",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Dec 13, 17:20",
+              "Azure Storage failures begin in multiple regions (YG6T-SK8)",
+              "Azure status history"
+            ],
+            [
+              "Dec 14, 04:30",
+              "Azure Storage access over 99.9% restored",
+              "Azure status history"
+            ],
+            [
+              "Dec 14, 17:49",
+              "TechCrunch reports West Europe Front Door fault, MO1591835",
+              "TechCrunch"
+            ],
+            [
+              "Dec 17, 10:49",
+              "Sign-in loops and 503 errors reported, MO1596765",
+              "Android Authority"
+            ],
+            [
+              "Dec 17, 10:55",
+              "Microsoft says automatic retries easing impact",
+              "Android Authority"
+            ],
+            [
+              "Dec 17, 11:28",
+              "Public status site shows consumer services Operational",
+              "status.cloud.microsoft"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Android Authority: Microsoft 365 is down again (quotes Microsoft 365 Status, MO1596765)",
+        "url": "https://www.androidauthority.com/microsoft-365-outage-december-2026-3747641/"
+      },
+      {
+        "label": "Microsoft service health status",
+        "url": "https://status.cloud.microsoft/"
+      },
+      {
+        "label": "Azure status history (YG6T-SK8)",
+        "url": "https://azure.status.microsoft/en-us/status/history/"
+      },
+      {
+        "label": "TechCrunch: Microsoft investigating new outage affecting Teams (MO1591835)",
+        "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+      },
+      {
+        "label": "Microsoft Support: Turn on Cached Exchange Mode",
+        "url": "https://support.microsoft.com/en-us/outlook/turn-on-cached-exchange-mode"
+      }
+    ]
+  },
+  {
+    "slug": "apple-tops-samsung-as-global-phone-production-falls-19-9-percent-in-q3-2026",
+    "title": "Apple Tops Samsung as Global Phone Production Falls 19.9% in Q3 2026",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-17T11:34:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/apple-tops-samsung-as-global-phone-production-falls-19-9-per.jpg",
+    "imageAlt": "Workers in gloves handling unfinished smartphone bodies on a factory assembly line",
+    "excerpt": "TrendForce says 263 million phones were made in Q3 2026, down 19.9% year over year as memory prices climbed. Apple led with nearly 59 million, just ahead of Samsung's 58 million.",
+    "keyTakeaways": [
+      "TrendForce counts 263 million smartphones produced worldwide in Q3 2026, down about 4.5% from Q2 and 19.9% from Q3 2025, after cheap memory inventories ran out and memory contract prices kept rising.",
+      "Apple ranked first with nearly 59 million units (22% share, up 12% QoQ), Samsung second with 58 million (22%, down 6% QoQ), followed by Xiaomi (34M), OPPO (25M), Vivo (20M) and Lenovo/Motorola (14M).",
+      "TrendForce expects 2026 production of 1.06 to 1.08 billion phones and says possible DRAM price rises through the first half of 2027 will push phone prices up in every segment."
+    ],
+    "body": [
+      "Global smartphone production fell to 263 million units in the third quarter of 2026, according to a TrendForce press release dated December 17, 2026. That is down about 4.5% from the second quarter and 19.9% from a year earlier. TrendForce says stocks of low-cost memory were largely used up during the quarter while memory contract prices kept climbing, which it describes as an unusually weak peak season for phone makers.",
+      "Apple took the top spot with production of nearly 59 million iPhones, up 12% quarter over quarter and 4% year over year, as new models launched. TrendForce notes the 12% rise was smaller than in previous years because the standard iPhone and iPhone Air launches have been deferred to 2027. Samsung produced 58 million phones, down 6% QoQ and 7% YoY, after its flagship ramp-up ended; the Galaxy Fold and Flip launches helped but were made in smaller volumes. Both brands hold 22% share in TrendForce's ranking.",
+      "Xiaomi, OPPO and Vivo posted the steepest year-over-year drops in the top six. Xiaomi produced more than 34 million units (13% share, down 24% YoY), OPPO more than 25 million (10%, down 37% YoY) and Vivo close to 20 million (7%, down 31% YoY). TrendForce says the three focused on holding their positions and on profitability rather than on growing volume. Lenovo (Motorola) raised output 5% QoQ to more than 14 million units for sixth place, though that is still 11% below a year earlier.",
+      "For buyers, the forecast is the part to watch. TrendForce expects full-year 2026 production of 1.06 to 1.08 billion phones and says the quarterly downtrend has not changed, even with new iPhones supporting fourth-quarter output. For 2027 it expects people who bought phones early, plus DRAM prices that may keep rising through the first half of the year, to put \"upward pressure on smartphone prices across all segments.\" It adds that some budget-conscious consumers may turn to the secondhand market or keep their current phones longer.",
+      "TrendForce's release does not give price figures or say which specs might change; its warning is about prices in every segment, from budget to flagship. The same memory squeeze has already shown up in PC parts, covered in /news/desktop-gpu-shipments-drop-9-9-percent-in-q3-2026-as-ai-memory-costs-surge/ and /news/bls-cpi-us-computer-prices-up-10-5-percent-year-to-november-2026/. For Apple's audited financials, see our /companies/aapl/."
+    ],
+    "sources": [
+      {
+        "label": "TrendForce: Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices",
+        "url": "https://www.trendforce.com/presscenter/news/20261217-13359.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Global smartphone production by brand, Q3 2026 (million units). Source: TrendForce, Dec. 2026",
+          "headers": [
+            "Brand",
+            "Units (M)",
+            "QoQ",
+            "YoY",
+            "Share"
+          ],
+          "rows": [
+            [
+              "1. Apple",
+              "59",
+              "+12%",
+              "+4%",
+              "22%"
+            ],
+            [
+              "2. Samsung",
+              "58",
+              "-6%",
+              "-7%",
+              "22%"
+            ],
+            [
+              "3. Xiaomi",
+              "34",
+              "+19%",
+              "-24%",
+              "13%"
+            ],
+            [
+              "4. OPPO",
+              "25",
+              "-17%",
+              "-37%",
+              "10%"
+            ],
+            [
+              "5. Vivo",
+              "20",
+              "-8%",
+              "-31%",
+              "7%"
+            ],
+            [
+              "6. Lenovo (Motorola)",
+              "14",
+              "+5%",
+              "-11%",
+              "5%"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apple-opens-self-service-repair-in-india-with-iphone-batteries-from-9900-rupees",
+    "title": "Apple Opens Self Service Repair in India, iPhone Batteries From ₹9,900",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-17T11:34:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/apple-opens-self-service-repair-in-india-with-iphone-batteri.jpg",
+    "imageAlt": "Gloved hands lifting the battery out of an opened smartphone on a repair mat with tools",
+    "excerpt": "From December 17, iPhone, iPad, Mac and Studio Display owners in India can buy genuine Apple parts, tools and manuals through Servify's trustedspareparts.com.",
+    "keyTakeaways": [
+      "Apple said on December 17, 2026 that Self Service Repair and Genuine Parts Distributor are now available in India, both sold through Servify at trustedspareparts.com; India now appears on the country selector of Apple's Self Service Repair support page.",
+      "Servify's portal lists iPhone models from iPhone 11 to the iPhone 18 Pro, Pro Max and iPhone Duo, plus Macs back to the 2017 13-inch MacBook Pro; a genuine iPhone 16 battery costs ₹11,000 and an iPhone 16 display ₹28,000, including taxes.",
+      "Independent repair shops without a direct service relationship with Apple can open a business account with Servify to buy genuine parts; Apple says more than 70 percent of users in India are within a 45-minute drive of an authorised or independent repair location."
+    ],
+    "body": [
+      "Apple has launched two repair programmes in India. In a Newsroom post dated December 17, 2026, the company said its Self Service Repair and Genuine Parts Distributor programmes \"are now available in India,\" giving individuals and Independent Repair Providers access to the genuine parts, tools and manuals needed to repair Apple devices. Both are run through Servify, at trustedspareparts.com, rather than through the Self Service Repair Store that Apple's US support page points to. India now appears on the country selector of Apple's Self Service Repair support page, alongside the United States, Canada, the UK and countries across Europe.",
+      "For owners, Self Service Repair means you can order the same genuine parts and tools that Apple Stores and Apple Authorised Service Providers use, for repairs such as display and battery replacements on supported iPhone, iPad, Mac and Studio Display models. Apple's India support page describes the work as an out-of-warranty repair and says the programme is intended for people \"with the knowledge and experience to repair electronic devices.\" On the Servify portal, the iPhone list runs from iPhone 11 and iPhone SE (2nd generation) up to the iPhone 17 family, iPhone 18 Pro, iPhone 18 Pro Max and iPhone Duo. The Mac list goes from the 2017 13-inch MacBook Pro with two Thunderbolt 3 ports and Mac Pro (2019) up to the M6 MacBook Pro, iMac and Mac mini, and includes MacBook Neo.",
+      "Prices are in rupees and include taxes. A genuine battery is ₹9,900 for iPhone 13 and ₹11,000 for iPhone 15, iPhone 16 and iPhone 17 (the iPhone 16 battery comes with back glass adhesive). Displays cost ₹28,000 for iPhone 13, 15 and 16, and ₹37,000 for iPhone 17 and iPhone 17 Pro. Tools are sold individually: an iPhone adhesive removal tool is ₹700, an adjustable torque driver ₹8,700, and the tools catalogue tops out at ₹1,42,700 for an iPad Pro heated display pocket. We did not find a tool rental option on Servify's site, unlike the US store, where Apple's page says you can rent or buy tools.",
+      "How to order: open Apple's repair manual for your model at support.apple.com/en-in/docs and note the manual ID, which Apple says you need to buy parts and tools. Then pick your device and repair type on trustedspareparts.com, which matches the part with the tools listed for the job. For some parts you will need your device's serial number or IMEI. After the repair, the manual says whether to run Apple's Repair Assistant or System Configuration software to finish it. Apple says a distributor may take back the replaced part for refurbishment or recycling, and for certain repair types you may get a credit; check Servify's site for return instructions.",
+      "For repair shops, Genuine Parts Distributor is aimed at businesses with no direct service relationship with Apple. Independent repairers in India can set up an account with Servify, at business.trustedspareparts.com, to order parts. Apple says thousands of repair businesses have used the programme since its 2024 US launch, with later rollouts in Europe and Canada. It also says more than 70 percent of users in India are now within a 45-minute drive of an Apple Store, Apple Authorised Service Provider or Independent Repair Provider, and that Apple Kukatpally in Hyderabad, which opened last week, is its seventh store in India. For Apple's wider finances, see /companies/aapl/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Expanding Apple’s repair programs in India is another milestone in our mission to make repairs easier and more accessible around the globe.",
+          "attribution": "Brian Naumann",
+          "role": "Vice President of AppleCare Service and Repair, Apple"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Genuine iPhone parts on Servify's India Self Service Repair portal (INR, incl. taxes, checked Dec 17, 2026)",
+          "headers": [
+            "Model",
+            "Battery",
+            "Display"
+          ],
+          "rows": [
+            [
+              "iPhone 13",
+              "₹9,900",
+              "₹28,000"
+            ],
+            [
+              "iPhone 15",
+              "₹11,000",
+              "₹28,000"
+            ],
+            [
+              "iPhone 16",
+              "₹11,000",
+              "₹28,000"
+            ],
+            [
+              "iPhone 17",
+              "₹11,000",
+              "₹37,000"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Newsroom (India): Apple launches new repair options in India (Dec 17, 2026)",
+        "url": "https://www.apple.com/in/newsroom/2026/12/apple-launches-new-repair-options-in-india/"
+      },
+      {
+        "label": "Apple Support (India): Self Service Repair",
+        "url": "https://support.apple.com/en-in/self-service-repair"
+      },
+      {
+        "label": "Apple Support (India): Genuine Parts Distributor",
+        "url": "https://support.apple.com/en-in/genuine-parts-distributor"
+      },
+      {
+        "label": "Servify Trusted Spare Parts: iPhone models",
+        "url": "https://www.trustedspareparts.com/products/iphone"
+      },
+      {
+        "label": "Servify Trusted Spare Parts: Mac models",
+        "url": "https://www.trustedspareparts.com/products/mac"
+      },
+      {
+        "label": "Apple Support (US): Self Service Repair",
+        "url": "https://support.apple.com/self-service-repair"
+      }
+    ]
+  },
+  {
     "slug": "nintendo-ends-google-and-apple-sign-in-for-accounts-on-january-26-2027",
     "title": "Nintendo Ends Google and Apple Sign-In for Accounts on January 26, 2027",
     "category": "Devices & Gaming",
