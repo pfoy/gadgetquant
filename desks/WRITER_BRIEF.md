@@ -47,6 +47,12 @@ Not every story needs one, but a table is NOT the default. Pick the form that ma
 - Product launch/reveal, recall, facility: hunt for an official press image (newsroom media page, CPSC) -> figure.
 - The company or a named exec announced it on X or YouTube: look for that exact post/video -> embed.
 - A strong verbatim line from a named official on a page you read -> quote.
+SOURCE VISUALS (MLQ rule, blockdecode newsroom-batch "source visuals"): for every launch, product, update, data or
+earnings story, look on the primary source page for 1-3 official visuals that add substance: the company's product
+photo or screenshot of the new feature/setting, its benchmark or data chart, an investor-deck slide (PDF + "page"),
+the research firm's own chart. Put the direct image URL in a figure "fetch" (curl must return 200; no workarounds), with
+a fact-first caption and source link. Never decorative, never a logo, never cover/disclaimer pages, never a third-party
+outlet's image. Official launch video on the company's own YouTube -> embed. If none exists, say "no source visual".
 Two exhibits are fine when they show different things (chart of YoY change + table of units). In your summary, say
 which visual you chose and why, or "none (why)".
 Each exhibit: {"after": <0-based body paragraph index>, <one of the types below>}

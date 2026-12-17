@@ -698,6 +698,16 @@
     ],
     "exhibits": [
       {
+        "after": 0,
+        "figure": {
+          "alt": "Adobe promotional image showing a Settings panel with a checked box labeled Enable generative AI features",
+          "caption": "The new \"Enable generative AI features\" setting, as shown in Adobe's December 16 announcement. Clearing the box turns off generative tools in Photoshop and Lightroom.",
+          "source": "Adobe Blog",
+          "sourceUrl": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+          "src": "/images/news/fig/photoshop-28-1-and-lightroom-10-1-let-you-switch-off-generat-1.jpg"
+        }
+      },
+      {
         "after": 1,
         "table": {
           "caption": "Where Adobe's generative AI off switch is available, per Adobe's December 16, 2026 post",
