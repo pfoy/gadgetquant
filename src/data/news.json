@@ -1,5 +1,90 @@
 [
   {
+    "slug": "nintendo-ends-google-and-apple-sign-in-for-accounts-on-january-26-2027",
+    "title": "Nintendo Ends Google and Apple Sign-In for Accounts on January 26, 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-17T08:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/nintendo-ends-google-and-apple-sign-in-for-accounts-on-janua.jpg",
+    "imageAlt": "Person on a sofa holding a handheld game console and a phone showing a sign-in screen",
+    "excerpt": "From January 26, 2027, Google and Apple buttons stop working on the Nintendo Account login page. Owners who never set a password should set one, or a passkey, before then.",
+    "keyTakeaways": [
+      "Nintendo's support notice says that as of January 26, 2027 you cannot sign in to a Nintendo Account, or create a new one, with a Google or Apple account; Nintendo's Japanese notice puts the cutoff at 4 p.m. Japan time that day (07:00 UTC), and warns the exact end time may slip.",
+      "Only the Google and Apple login shortcut ends; Nintendo's notice says nothing about deleting accounts, games or Nintendo Switch Online memberships. After the cutoff you sign in with the account's email address or Sign-In ID and a password, or with a passkey.",
+      "If you only ever used Google or Apple, go to accounts.nintendo.com, choose \"Forgot your password?\" and set a password now; Apple users who picked Hide My Email should first check which relay address Nintendo has on file."
+    ],
+    "body": [
+      "Nintendo will switch off Google and Apple sign-in for Nintendo Accounts on January 26, 2027. Its support notice, posted on Nintendo's US, UK and Australian support sites, says that from that date you cannot use a Google or Apple account to log in to a Nintendo Account, cannot create a new Nintendo Account with one, and that the My Nintendo Platinum Points mission for linking a Google account is discontinued. According to Dengeki Online's report on the Japanese version of the notice, dated November 10, 2026, the cutoff is 4 p.m. on Tuesday, January 26 in Japan, which is 07:00 UTC, 2 a.m. Eastern on January 26 and 11 p.m. Pacific on January 25. The English pages give no time and add: \"The exact end time may be delayed depending on the progress of the system change work.\"",
+      "This is a change to the login method, not an account shutdown. Nothing in Nintendo's notice says accounts, purchased games, save data or Nintendo Switch Online memberships linked to Google or Apple will be deleted. Nintendo did not give a reason for the change. For most people the fix is setting one password, and Nintendo's notice explains how to log in after the cutoff, so the password reset route remains open.",
+      "Who is affected: anyone who opens the Nintendo Account website, the Nintendo Switch app or the eShop on the web by tapping a Google or Apple button. Nintendo says that if you are already logged in on a device you may not have to sign in again, so a Switch or Switch 2 that is already linked should keep working. The problem shows up the next time a sign-in page appears, for example on a new phone, a new console or a browser that has been logged out. At that point Nintendo asks for the email address or Sign-In ID and password for the Nintendo Account, or a passkey.",
+      "What to do before January 26: go to the Nintendo Account login page at accounts.nintendo.com, select \"Forgot your password?\" and follow the instructions to get a reset email, then set a password. Nintendo also recommends registering a passkey, which lets you sign in with your device's fingerprint or face recognition. If the reset email does not arrive, Nintendo says to wait, check spam, and add no-reply@accounts.nintendo.com to your address book and safe-sender list; if you no longer have access to the registered email address, you need to contact Nintendo support to update it.",
+      "Apple users have one extra check. If you chose Hide My Email when you first used Sign in with Apple, Nintendo may hold an Apple relay address, not your real email, and the password reset email will go there. Apple's support page says you can see what you shared with each app under Settings, then your name, then Sign in with Apple; make sure forwarding for Nintendo is still turned on so the reset email reaches your inbox before you change anything else."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Nintendo Account sign-in options before and after January 26, 2027 (Nintendo support notice)",
+          "headers": [
+            "Method",
+            "Before Jan 26, 2027",
+            "From Jan 26, 2027"
+          ],
+          "rows": [
+            [
+              "Google account",
+              "Sign in and create account",
+              "Not available"
+            ],
+            [
+              "Apple account",
+              "Sign in and create account",
+              "Not available"
+            ],
+            [
+              "Email or Sign-In ID + password",
+              "Available",
+              "Available"
+            ],
+            [
+              "Passkey (fingerprint or face)",
+              "Available",
+              "Available, recommended"
+            ],
+            [
+              "Already signed-in device",
+              "Works",
+              "May not need to sign in again"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nintendo Support (Americas): Discontinuation of Google and Apple accounts linking to Nintendo Accounts",
+        "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71943/~/discontinuation-of-google-and-apple-accounts-linking-to-nintendo-accounts"
+      },
+      {
+        "label": "Nintendo UK Support: Discontinuation of Google and Apple accounts linking to Nintendo Accounts",
+        "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Account/Discontinuation-of-Google-and-Apple-accounts-linking-to-Nintendo-Accounts-3239447.html"
+      },
+      {
+        "label": "Nintendo Australia Support: Discontinuation of Google and Apple accounts linking to Nintendo Accounts",
+        "url": "https://www.nintendo.com/au/support/articles/discontinuation-of-google-and-apple-accounts-linking-to-nintendo-accounts/"
+      },
+      {
+        "label": "Dengeki Online: report on Nintendo's Japanese notice, with 4 p.m. cutoff (Japanese, Nov 11, 2026)",
+        "url": "https://dengekionline.com/article/202611/93699"
+      },
+      {
+        "label": "Apple Support: Sign in with Apple settings and Hide My Email",
+        "url": "https://support.apple.com/en-us/102571"
+      }
+    ]
+  },
+  {
     "slug": "hong-kong-mtr-evacuates-over-100-people-after-suspected-power-bank-fire",
     "title": "Hong Kong MTR Evacuates Over 100 People After Suspected Power Bank Fire",
     "category": "Battery Safety",
