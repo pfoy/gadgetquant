@@ -1,5 +1,273 @@
 [
   {
+    "slug": "ios-27-2-fixed-a-flaw-that-let-iphone-apps-use-the-camera-after-you-said-no",
+    "title": "iOS 27.2 Fixed a Flaw That Let iPhone Apps Use the Camera After You Said No",
+    "category": "Device Security",
+    "publishedAt": "2026-12-17T02:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/ios-27-2-fixed-a-flaw-that-let-iphone-apps-use-the-camera-af.jpg",
+    "imageAlt": "Close-up of a smartphone rear camera lenses on a dark wooden table",
+    "excerpt": "Apple's iOS 27.2, 26.7.2 and 18.7.11 updates closed CVE-2026-86990, a CoreMedia bug that let an app denied camera access borrow live frames from Apple's Measure app.",
+    "keyTakeaways": [
+      "CVE-2026-86990 let an app that was refused camera access receive live camera frames by reusing a camera source token belonging to Apple's Measure app; Apple's impact line is \"A malicious app may be able to access the camera without user permission.\"",
+      "Apple fixed it on October 26, 2026 in iOS and iPadOS 27.2, 26.7.2 and 18.7.11, plus macOS Golden Gate 27.2, macOS Tahoe 26.7.2 and visionOS 27.2; any iPhone on iOS 27.3 (December 14) is also covered.",
+      "The researcher reported it on August 15 and published details on December 15 after a $20,000 Apple Security Bounty; Apple has not said it was exploited, and it is not in CISA's Known Exploited Vulnerabilities catalog."
+    ],
+    "body": [
+      "Tapping \"Don't Allow\" on an iPhone camera prompt did not fully stop an app from seeing through the camera until Apple's October updates, according to a write-up published December 15, 2026 by the researcher behind CVE-2026-86990. Apple lists the bug under CoreMedia with the impact \"A malicious app may be able to access the camera without user permission\" and the fix description \"An access issue was addressed with improved access restrictions.\" Apple's notes credit Mustafa Calap (@ordinal0, dbg.re). The fix shipped on October 26, 2026 in iOS 27.2 and iPadOS 27.2, with the same patch in iOS and iPadOS 26.7.2 and 18.7.11.",
+      "How it worked: the flaw sat in CMCapture, a private Apple camera framework. Every camera source gets a numeric sourceToken from a shared counter, and the camera daemon looked a source up by that token alone, without checking which app owned it. The researcher's proof-of-concept app, which had been denied camera permission, noted the counter, opened Apple's Measure app (which is allowed to use the camera), then tried the tokens in between. Plugging Measure's token into its own capture session made the daemon apply Measure's permission instead, and live frames arrived while the app's own permission still read denied. The test ran on iPadOS 27.0 beta 5.",
+      "The privacy indicator was not a reliable warning. In the researcher's recorded run, the green camera dot appeared while Measure was on screen and went off when the proof-of-concept app came back, \"though frames kept coming.\" A second recording shows Control Center with no camera indicator while the app kept receiving live frames. The attacking app also needed no special entitlements. Apple's fix makes the lookup check the requesting app's identity, so a token belonging to another app is treated as if it does not exist; the researcher says the check was missing in iOS 27.2 betas 3 and 4 and present in the release candidate and final build.",
+      "What it means for owners: there is no sign this was used against real people. Apple's notes make no exploitation claim, CISA's own enrichment on the CVE record marks exploitation as \"none\", and the bug is not in CISA's Known Exploited Vulnerabilities catalog. CISA's analysts rate it 5.1 (Medium) on CVSS 3.1. Still, a working version would have needed only a malicious app on your phone, which is why the fix is worth confirming now that the technique is public.",
+      "What to do: open Settings, General, Software Update and make sure you are on iOS 27.2 or later. iOS 27.3, released December 14, includes the fix too. iPhone 11 and later can install it; if you stayed on iOS 26, version 26.7.2 or later is patched, and iPhone XS, XS Max and XR owners need iOS 18.7.11. Apple also patched macOS Golden Gate 27.2, macOS Tahoe 26.7.2 and visionOS 27.2 for the same CVE. It is also worth checking Settings, Privacy & Security, Camera and switching off apps you do not recognize.",
+      "The timeline from the researcher's post: reported to Apple on August 15, 2026; fixed and credited on October 26; awarded $20,000 under the Apple Security Bounty on December 10; published December 15. With full details out about seven weeks after the patch, anyone who has not updated since October is now running a device with a publicly documented camera bypass."
+    ],
+    "sources": [
+      {
+        "label": "dbg.re: CVE-2026-86990 CMCapture camera permission bypass (Dec 15, 2026)",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      },
+      {
+        "label": "Apple: About the security content of iOS 27.2 and iPadOS 27.2",
+        "url": "https://support.apple.com/en-us/149230"
+      },
+      {
+        "label": "Apple: About the security content of iOS 26.7.2 and iPadOS 26.7.2",
+        "url": "https://support.apple.com/en-us/149227"
+      },
+      {
+        "label": "Apple: About the security content of iOS 18.7.11 and iPadOS 18.7.11",
+        "url": "https://support.apple.com/en-us/149225"
+      },
+      {
+        "label": "Apple security releases",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      {
+        "label": "CVE.org record: CVE-2026-86990",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-86990"
+      },
+      {
+        "label": "NVD: CVE-2026-86990",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86990"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Which update fixes CVE-2026-86990 (all released October 26, 2026)",
+          "headers": [
+            "Your device",
+            "Vulnerable before",
+            "Fixed in"
+          ],
+          "rows": [
+            [
+              "iPhone 11 and later, iPad (2020+ models) on iOS 27",
+              "iOS/iPadOS 27.2",
+              "iOS/iPadOS 27.2 or later"
+            ],
+            [
+              "iPhone 11 and later, older iPads on iOS 26",
+              "iOS/iPadOS 26.7.2",
+              "iOS/iPadOS 26.7.2 or later"
+            ],
+            [
+              "iPhone XS, XS Max, XR, iPad 7th gen",
+              "iOS/iPadOS 18.7.11",
+              "iOS/iPadOS 18.7.11"
+            ],
+            [
+              "Mac",
+              "macOS Golden Gate 27.2 / Tahoe 26.7.2",
+              "Those versions or later"
+            ],
+            [
+              "Apple Vision Pro",
+              "visionOS 27.2",
+              "visionOS 27.2 or later"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "steams-december-16-update-speeds-up-startup-and-remote-play-connections",
+    "title": "Steam's December 16 Update Speeds Up Startup and Remote Play Connections",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-17T02:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/steams-december-16-update-speeds-up-startup-and-remote-play-.jpg",
+    "imageAlt": "Hands holding a game controller in front of a living room TV showing a game library",
+    "excerpt": "Valve's stable Steam Client update of December 16 puts the UI on screen faster at launch, cuts Remote Play connection time and rebuilds how Steam Input detects controllers.",
+    "keyTakeaways": [
+      "Valve shipped a stable Steam Client update on December 16, 2026 that downloads automatically; it shows the UI sooner at launch and fixes a startup slowdown for users with very large libraries.",
+      "Remote Play gets faster initial connections, better \"Match Client\" resolution picking and hardware H.264/HEVC encoding on newer Intel GPUs; Steam Input's controller detection was \"completely revamped\".",
+      "HDMI 2.1 VRR, FRL and ALLM support on AMD graphics is not new this week: it first appeared in the SteamOS 3.10.0 Preview on November 14 and is still Preview-channel only in 3.10.2."
+    ],
+    "body": [
+      "Valve released a new stable Steam Client update on December 16, 2026, and it \"will be automatically downloaded\", with fixes listed for Windows, macOS, Linux and SteamOS. The headline change is startup: Valve says the client now gets its UI \"onscreen quickly during startup so it doesn't feel like 'nothing happened' for a few seconds after launch,\" adds further startup improvements \"for some scenarios,\" and fixes a startup performance regression from the previous public release that hit users \"with a very large number of installed or previously installed games\" on the machine.",
+      "Remote Play, Steam's feature for streaming games from one device to another, gets several changes. Valve says it reduced the time for the initial connection for both local and remote streams, and improved resolution matching when \"Match Client\" is selected in the host's advanced settings, so 16:9 clients get 16:9 resolutions where possible. Hosts with newer Intel GPUs gain hardware H.264 and HEVC encoding, along with a fix for framerate problems when using Intel hardware encoding. Valve also fixed the mouse cursor position in some games when streaming from a Steam Deck or Steam Machine, plus several VR streaming crashes.",
+      "Steam Input, the layer that maps controllers to games, has \"completely revamped\" controller detection, and Valve asks players to report any issues. The update adds trigger rumble for the Flydigi Vader 4 Pro and Vader 5 Pro, Bluetooth support for the Flydigi Vader 5S Pro, support for the 8BitDo M30 2.4G Gamepad, and rumble for wired Xbox controllers on macOS. It also improves GameCube adapter support and Nintendo Switch Pro controller detection, and fixes some Xbox controllers being detected twice. Offline play is better too: achievement icons and friend avatars are now saved to disk, and Big Picture mode, the interface Steam Deck uses, can now switch to offline mode when there is no internet connection.",
+      "Two less visible changes matter for owners. Valve says the client's persistent connections now support post-quantum ML-KEM key exchanges, \"part of ongoing work to update to post-quantum cryptography in Steam.\" On SteamOS, the \"Slow Charger\" pop-up is gone; that information now lives under Settings > Power. Valve also warns that an internal build tool change renamed \"nearly all CSS class names,\" so third-party Steam UI skins and plugins will need updates.",
+      "Some reports this week tied HDMI 2.1 support to the SteamOS 3.10.2 Preview, released December 14. Valve's notes for that build do list \"Added support for HDMI 2.1 VRR, FRL, and ALLM\" under AMD graphics, but only in the cumulative SteamOS 3.10 overview: the same line first appeared in the SteamOS 3.10.0 Preview notes on November 14. Valve's notes do not name specific devices or resolutions such as 4K at 120Hz for that feature. What 3.10.2 itself adds is fixes, including improved Steam Machine compatibility with some HDMI ARC and eARC setups, better DisplayPort stability on an un-powered Steam Deck Dock, a fix for 4096x2160 modes wrongly appearing in Game Mode, and a kernel update from Linux 7.3.1 to 7.3.5.",
+      "What to do: restart Steam to pick up the December 16 client if it has not already updated, and report controller detection problems to Valve if a pad stops working. The HDMI 2.1 support stays on the Preview channel for now; the current stable SteamOS is 3.9.8, released December 10. You can opt in under Settings > System > System Update Channel, but Valve calls 3.10 an early Preview that \"may contain unexpected bugs or stability issues.\""
+    ],
+    "sources": [
+      {
+        "label": "Valve: Steam Client Update, December 16th",
+        "url": "https://store.steampowered.com/news/app/593110/view/1852363463726342"
+      },
+      {
+        "label": "Valve: SteamOS 3.10.2 Preview release notes (Dec 14, 2026)",
+        "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131239"
+      },
+      {
+        "label": "Valve: SteamOS 3.10.0 Preview release notes (Nov 14, 2026)",
+        "url": "https://store.steampowered.com/news/app/1675200/view/1849458702682104"
+      },
+      {
+        "label": "Valve: SteamOS 3.9.8 stable release notes (Dec 10, 2026)",
+        "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "What changed in Valve's December 16 Steam Client update",
+          "headers": [
+            "Area",
+            "Change",
+            "Who benefits"
+          ],
+          "rows": [
+            [
+              "Startup",
+              "UI appears sooner; regression fix for huge libraries",
+              "All Steam users"
+            ],
+            [
+              "Remote Play",
+              "Faster initial connection; better Match Client resolutions",
+              "Streaming to Deck, TV, phone"
+            ],
+            [
+              "Remote Play",
+              "Hardware H.264/HEVC on newer Intel GPUs",
+              "Intel GPU hosts"
+            ],
+            [
+              "Steam Input",
+              "Detection revamped; new Flydigi, 8BitDo support",
+              "Third-party controller owners"
+            ],
+            [
+              "Offline",
+              "Icons and avatars cached; offline mode in Big Picture",
+              "Steam Deck travelers"
+            ],
+            [
+              "Security",
+              "Post-quantum ML-KEM key exchange",
+              "All Steam users"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "photoshop-28-1-and-lightroom-10-1-let-you-switch-off-generative-ai-tools",
+    "title": "Photoshop 28.1 and Lightroom 10.1 Let You Switch Off Generative AI Tools",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-17T02:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/photoshop-28-1-and-lightroom-10-1-let-you-switch-off-generat.jpg",
+    "imageAlt": "Photographer editing a mountain sunset photo on a laptop in a small studio",
+    "excerpt": "Adobe added an \"Enable generative AI features\" checkbox to Photoshop 28.1, Lightroom 10.1 and Lightroom Classic 16.1 preferences. Unchecking it grays out Generative Fill, Expand and Remove.",
+    "keyTakeaways": [
+      "Adobe said on December 16, 2026 that Photoshop 28.1 (desktop and web), Lightroom 10.1 (desktop and web) and Lightroom Classic 16.1 now have an \"Enable generative AI features\" checkbox in Preferences, on by default.",
+      "Unchecking it turns off every feature powered by generative AI models, such as Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom; Select Subject and Lightroom Masking keep working.",
+      "The switch does not strip existing AI metadata from files or block AI in third-party plugins; Illustrator and InDesign get it in January, Premiere and After Effects in spring, with mobile and enterprise admin controls still to come."
+    ],
+    "body": [
+      "Adobe now lets Photoshop and Lightroom users turn generative AI off. In a December 16, 2026 post on the Adobe Blog, Adobe said a new setting is live in \"Photoshop (desktop and web) and Lightroom (desktop, Classic and web)\", and that \"to access the new setting, update to Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1.\" Generative AI features stay on by default; to switch them off, open Preferences in each app and uncheck \"Enable generative AI features.\" Adobe already added a similar off switch to Adobe Camera Raw earlier in 2026.",
+      "What it covers: Adobe says \"the setting applies to all features powered by generative AI models\", naming Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom. With the box unchecked, Photoshop's generative tools \"remain visible but are grayed out\", while in Lightroom they are grayed out or hidden depending on where they sit in the interface. AI tools that do not generate pixels keep working, and Adobe gives Select Subject in Photoshop and Masking in Lightroom as examples. That means photographers who want automatic selections and masks without image generation no longer have to choose between all of Adobe's AI or none of it.",
+      "There are limits. Adobe says the setting does not remove generative AI metadata already attached to files or imported content, and it does not disable generative AI features inside third-party plugins, so a plugin that calls its own image model will still work. Adobe's post does not mention generative credits or any change to plan pricing, so do not expect a cheaper subscription for switching the tools off. The post also does not say whether the choice syncs across devices or has to be set on each computer.",
+      "Platforms matter here. The setting is listed for Photoshop on desktop and the web, and for Lightroom on desktop and the web plus Lightroom Classic. Adobe does not list Photoshop on iPad or the Lightroom phone and tablet apps; it says only that it will bring the setting to \"more flagship products and platforms, including web and mobile.\" Teams on business plans also cannot enforce it centrally yet: Adobe says it is \"working to extend the new generative AI setting to enterprise admins\", so for now each user flips the switch themselves.",
+      "What to do: update through the Creative Cloud desktop app to Photoshop 28.1, Lightroom 10.1 or Lightroom Classic 16.1, open Preferences, and clear the \"Enable generative AI features\" box. Next on Adobe's list are Illustrator and InDesign in January and Premiere and After Effects in the spring, followed by finer controls that let you pick which generative features stay on. Adobe is not retreating from AI: its post says Generative Fill \"is one of the five most-used features in Photoshop\" and that \"nearly a third\" of Lightroom users use its generative features."
+    ],
+    "sources": [
+      {
+        "label": "Adobe Blog: Expanding choice, control and transparency over Generative AI across Creative Cloud (Dec 16, 2026)",
+        "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Where Adobe's generative AI off switch is available, per Adobe's December 16, 2026 post",
+          "headers": [
+            "App",
+            "Version",
+            "Platforms",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Photoshop",
+              "28.1",
+              "Desktop, web",
+              "Available now"
+            ],
+            [
+              "Lightroom",
+              "10.1",
+              "Desktop, web",
+              "Available now"
+            ],
+            [
+              "Lightroom Classic",
+              "16.1",
+              "Desktop",
+              "Available now"
+            ],
+            [
+              "Adobe Camera Raw",
+              "n/a",
+              "Desktop",
+              "Added earlier in 2026"
+            ],
+            [
+              "Illustrator, InDesign",
+              "n/a",
+              "Not stated",
+              "January"
+            ],
+            [
+              "Premiere, After Effects",
+              "n/a",
+              "Not stated",
+              "Spring"
+            ],
+            [
+              "Mobile apps (incl. iPad)",
+              "n/a",
+              "Mobile",
+              "Planned, no date"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "gemini-live-gets-a-new-voice-model-just-14-days-after-its-last-upgrade",
     "title": "Gemini Live Gets a New Voice Model Just 14 Days After Its Last Upgrade",
     "category": "OS & Software",
