@@ -1,5 +1,90 @@
 [
   {
+    "slug": "apple-declares-iphone-xs-max-obsolete-ending-repairs-7-years-after-sales",
+    "title": "Apple Declares iPhone XS Max Obsolete, Ending Repairs 7 Years After Sales",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-17T20:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices Desk",
+    "image": "/images/apple-declares-iphone-xs-max-obsolete-ending-repairs-7-years.jpg",
+    "imageAlt": "A gold iPhone XS Max lying face down on a wooden table next to a cup of cappuccino",
+    "excerpt": "Apple moved the iPhone XS Max and iPhone 6s Plus to its obsolete list on December 17, 2026, so Apple and its service providers can no longer repair them or order parts.",
+    "keyTakeaways": [
+      "Apple's vintage and obsolete products page, updated December 17, 2026, moves two iPhones from vintage to obsolete: the iPhone XS Max and the iPhone 6s Plus. No other product changed.",
+      "Obsolete means Apple stopped selling the model more than 7 years ago; Apple discontinues all hardware service and service providers cannot order parts. The smaller iPhone XS stays on the vintage list for now.",
+      "The XS Max tops out at iOS 18. Its last security update was iOS 18.7.12 on November 9, 2026, and Apple's December 14 release round included no iOS 18 update."
+    ],
+    "body": [
+      "Apple updated its \"Vintage and obsolete products\" support page on December 17, 2026, and the iPhone XS Max now sits under \"iPhone products obsolete worldwide\". As 9to5Mac, which spotted the update, reports, two iPhone models moved from vintage to obsolete this time: the iPhone XS Max and the iPhone 6s Plus.",
+      "Apple's definitions are tied to when it last distributed a model for sale. A product is vintage when Apple stopped distributing it more than 5 and less than 7 years ago; vintage products can still be repaired, subject to parts availability. A product is obsolete after more than 7 years, and Apple says it \"discontinues all hardware service for obsolete products, and service providers cannot order parts for obsolete products.\" The extended battery-only repair window of up to 10 years applies only to Mac laptops, not iPhones. Oddly, the 5.8-inch iPhone XS, announced alongside the XS Max, is still listed as vintage, as are the 16GB, 64GB and 128GB iPhone 6s.",
+      "Apple announced the 6.5-inch iPhone XS Max on September 12, 2018, with preorders from September 14 and store availability from September 21, at a starting price of $1,099 in the US. It was the largest-screen iPhone Apple had made at that point, with the A12 Bionic chip and storage up to 512GB. For a sense of how far the lineup has moved since, see /iphone-comparison/.",
+      "Software support ended earlier than hardware service. Apple's security releases page lists every iOS 26 and iOS 27 update as available for \"iPhone 11 and later\", while the XS, XS Max and XR receive iOS 18 point releases only. The most recent was iOS 18.7.12 on November 9, 2026. When Apple shipped iOS 27.3 with 137 fixes on December 14, there was no matching iOS 18 build, as we noted in /news/ios-27-3-patches-137-iphone-flaws-one-already-under-attack-in-chrome/. You can check where any phone stands on updates at /security/phone-support/.",
+      "What owners should do: make sure the phone is on iOS 18.7.12 (Settings, General, Software Update), because that is the last patch it has received. Apple Stores and Apple Authorized Service Providers will no longer take it in, so a cracked screen or worn battery now means an independent repair shop using third-party parts. If you are ready to replace it, Apple Trade In's current value table starts at the iPhone 17 family and does not list the XS Max; Apple says devices not eligible for credit can still be recycled with it for free.",
+      "The practical takeaway: an XS Max still works, but it no longer has a guaranteed repair path from Apple and is stuck two major iOS versions behind newer iPhones (iOS 18 versus iOS 26 and 27). For anything holding banking, work or health data, that combination is the point to plan a replacement rather than another repair."
+    ],
+    "sources": [
+      {
+        "label": "Apple Support: Vintage and obsolete products",
+        "url": "https://support.apple.com/en-us/102772"
+      },
+      {
+        "label": "Apple security releases",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      {
+        "label": "Apple Newsroom: iPhone Xs and iPhone Xs Max announcement (Sept 12, 2018)",
+        "url": "https://www.apple.com/newsroom/2018/09/iphone-xs-and-iphone-xs-max-bring-the-best-and-biggest-displays-to-iphone/"
+      },
+      {
+        "label": "Apple Trade In",
+        "url": "https://www.apple.com/shop/trade-in"
+      },
+      {
+        "label": "9to5Mac: Apple says iPhone XS Max is now obsolete",
+        "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Apple products moved in the December 17, 2026 update to Apple's vintage and obsolete list",
+          "headers": [
+            "Product",
+            "Previous status",
+            "New status"
+          ],
+          "rows": [
+            [
+              "iPhone XS Max",
+              "Vintage",
+              "Obsolete worldwide"
+            ],
+            [
+              "iPhone 6s Plus",
+              "Vintage",
+              "Obsolete worldwide"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Gold iPhone XS Max seen from the back with a gold iPhone XS in front",
+          "caption": "The 6.5-inch iPhone XS Max (back) and 5.8-inch iPhone XS at their September 2018 launch. As of December 17, 2026, Apple lists the XS Max as obsolete and the XS as vintage.",
+          "source": "Apple Newsroom",
+          "sourceUrl": "https://www.apple.com/newsroom/2018/09/iphone-xs-and-iphone-xs-max-bring-the-best-and-biggest-displays-to-iphone/",
+          "src": "/images/news/fig/apple-declares-iphone-xs-max-obsolete-ending-repairs-7-years-1.jpg"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: GillyBerlin, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_XS_Max_gold_%26_Cappuccino_20180921.jpg"
+    }
+  },
+  {
     "slug": "lutnick-tells-senators-he-expects-megaspeed-chiefs-indictment-soon",
     "title": "Lutnick Tells Senators He Expects Megaspeed Chief's Indictment Soon",
     "category": "Silicon & Chips",
