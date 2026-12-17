@@ -1,5 +1,107 @@
 [
   {
+    "slug": "hong-kong-mtr-evacuates-over-100-people-after-suspected-power-bank-fire",
+    "title": "Hong Kong MTR Evacuates Over 100 People After Suspected Power Bank Fire",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-17T05:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Battery Safety Desk",
+    "image": "/images/hong-kong-mtr-evacuates-over-100-people-after-suspected-powe.jpg",
+    "imageAlt": "Platform at Wong Tai Sin MTR station in Hong Kong with yellow pillars and platform screen doors",
+    "excerpt": "Every passenger on a Kwun Tong line train was put off at Wong Tai Sin on December 16 after a power bank was reported smoking. Nobody was hurt; MTR is investigating.",
+    "keyTakeaways": [
+      "At about 9:45pm on December 16, 2026, a passenger on a Kwun Tong line train heading to Tiu Keng Leng reported smoke in the carriage; MTR's Operations Control Centre had everyone get off at Wong Tai Sin and sent the train to the depot for inspection.",
+      "Hong Kong Free Press, citing police, says over 100 people were evacuated from the train and platform and there were no injuries or property damage; MTR says station staff also received a report of a portable charger emitting smoke.",
+      "It is at least the fourth power bank smoke incident reported on the MTR in 2026, after Tsuen Wan West and Tin Hau on February 6 and Wong Tai Sin on October 5; MTR's own safety booklet tells riders to leave a smoking device, stay calm and get help from staff."
+    ],
+    "body": [
+      "More than 100 people were evacuated from a train and platform at Wong Tai Sin MTR station on the evening of Wednesday, December 16, 2026, after a suspected power bank fire, Hong Kong Free Press reported. According to MTR Corporation, as quoted by public broadcaster RTHK, a passenger on a Kwun Tong line train bound for Tiu Keng Leng reported smoke in the carriage at about 9:45pm. The Operations Control Centre arranged for all passengers to get off at Wong Tai Sin as a precaution, and the train was sent back to the depot for inspection. MTR said station staff had also received a passenger report that a portable charger was emitting smoke at the time.",
+      "Police told HKFP they responded to calls at 9:50pm about smoke and a strong burning smell, and that passengers had already left the train when officers arrived. Police said there were no injuries and no property damage. RTHK reported that police and fire services both attended. Accounts of the knock-on effect differ: HKFP said services were not affected, while RTHK said Kwun Tong line service was briefly affected. MTR said it is conducting a thorough investigation. Neither MTR nor the police has named the power bank's brand or capacity, and no official press release on the incident had been posted on the MTR, police or government press pages when we checked on December 17.",
+      "This is not an isolated event. On February 6, 2026, about 400 passengers were evacuated from a train at Tsuen Wan West after smoke filled a carriage, and police said a power bank had caught fire; about an hour earlier a separate power bank incident happened on the platform at Tin Hau station, RTHK reported. Nobody was hurt in either. Local outlet Dimsum Daily also reported a power bank emitting smoke on a Kwun Tong line train at the same Wong Tai Sin station on October 5, which caused a delay of about five minutes toward Tiu Keng Leng.",
+      "What MTR tells riders: carrying a power bank on the MTR is not banned. MTR's TravelSafely passenger booklet (January 2026 edition) has a section titled \"Charging mobile devices safely\" that says to use original or safety-certified chargers, avoid using a device while it is charging, and stop using a device that is damaged, overheated or swollen. Its instruction if something goes wrong: \"If the device emits smoke, leave the device, remain calm and immediately seek assistance from station staff.\" For a fire on a train, the booklet says to report it to MTR staff through the microphone after pulling the Emergency Call handle or pressing the Emergency Call button, and to follow staff instructions to leave the train.",
+      "Practical steps for anyone carrying a power bank on a train or bus: keep it where you can see or feel it rather than buried at the bottom of a bag, unplug it if it gets hot, swells, hisses or smells of burning, and do not try to grab a smoking pack. Move away and alert staff using the train's emergency call point. A pack that has been dropped, crushed or has a swollen case should be retired. Check whether your model has been recalled on our /recalls/ tracker; earlier this month we reported on /news/halo-power-bank-recall-tops-101k-units-as-batteries-drive-54-percent-of-2026-tech-recalls/.",
+      "Hong Kong's aviation rules are stricter than the railway's. The Civil Aviation Department banned using power banks to charge devices, recharging them in flight, and storing them in overhead bins on local airlines from April 7, 2025, citing \"recent safety incidents\" it suspected were caused by passengers' power banks. On March 28, 2026 it told all airlines at Hong Kong International Airport that each passenger may carry a maximum of two power banks and that recharging them during flight is \"strictly prohibited.\" There is no equivalent quantity limit for MTR passengers."
+    ],
+    "sources": [
+      {
+        "label": "Hong Kong Free Press: Over 100 evacuated from MTR train following suspected power bank fire (Dec 17, 2026)",
+        "url": "https://hongkongfp.com/2026/12/17/over-100-evacuated-from-mtr-train-following-suspected-power-bank-fire/"
+      },
+      {
+        "label": "RTHK: MTR says passenger reported smoke in Kwun Tong line carriage (Chinese, Dec 17, 2026)",
+        "url": "https://news.rthk.hk/rthk/ch/component/k2/1881814-20261217.htm"
+      },
+      {
+        "label": "MTR Corporation: TravelSafely passenger booklet (Jan 2026)",
+        "url": "https://www.mtr.com.hk/archive/corporate/en/publications/images/MTR-TravelSafely-Booklet-en.pdf"
+      },
+      {
+        "label": "Hong Kong Government: CAD advisory limiting power banks to two per passenger (Mar 28, 2026)",
+        "url": "https://www.info.gov.hk/gia/general/202603/28/P2026032800787.htm"
+      },
+      {
+        "label": "Hong Kong Government: CAD bans in-flight power bank use on local airlines (Mar 24, 2025)",
+        "url": "https://www.info.gov.hk/gia/general/202503/24/P2025032400518.htm"
+      },
+      {
+        "label": "RTHK: No injuries in power bank incidents on MTR system (Feb 6, 2026)",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1842893-20260206.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Power bank smoke incidents on Hong Kong's MTR reported in 2026",
+          "headers": [
+            "Date",
+            "Location",
+            "Reported outcome",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Feb 6",
+              "Tsuen Wan West, train",
+              "About 400 evacuated, no injuries",
+              "RTHK (police)"
+            ],
+            [
+              "Feb 6",
+              "Tin Hau, platform",
+              "No injuries",
+              "RTHK (police)"
+            ],
+            [
+              "Oct 5",
+              "Wong Tai Sin, Kwun Tong line train",
+              "Train cleared, about 5 min delay",
+              "Dimsum Daily"
+            ],
+            [
+              "Dec 16",
+              "Wong Tai Sin, Kwun Tong line train",
+              "Over 100 evacuated, no injuries",
+              "HKFP (police), RTHK (MTR)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "If the device emits smoke, leave the device, remain calm and immediately seek assistance from station staff",
+          "attribution": "MTR Corporation",
+          "role": "TravelSafely passenger booklet, January 2026"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Qwer132477, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wong_Tai_Sin_Station_platforms_2022_04_part1.jpg"
+    }
+  },
+  {
     "slug": "ios-27-2-fixed-a-flaw-that-let-iphone-apps-use-the-camera-after-you-said-no",
     "title": "iOS 27.2 Fixed a Flaw That Let iPhone Apps Use the Camera After You Said No",
     "category": "Device Security",
