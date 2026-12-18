@@ -1,5 +1,326 @@
 [
   {
+    "slug": "researcher-publishes-unpatched-hotd0g-ios-flaw-exposing-iphone-photos",
+    "title": "Researcher Publishes Unpatched Hotd0g iOS Flaw Exposing iPhone Photos",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T17:33:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/macos-ios-27-3-privacy.jpg",
+    "imageAlt": "Apple smartphone and aluminum laptop displaying dark-mode security interfaces",
+    "excerpt": "Security researcher Simon Muench released proof-of-concept code for Hotd0g after waiting nearly five months for Apple to patch a sandbox escape spanning iOS 15 through 27.3 RC.",
+    "keyTakeaways": [
+      "Security researcher Simon Muench (lostfnm) published technical details and proof-of-concept code for Hotd0g, an unpatched iOS sandbox escape affecting iOS 15.0 through iOS 27.3 RC.",
+      "The exploit chains a missing access check in Shortcuts daemon siriactionsd with a path traversal bug in PhotosFileProvider, letting an installed malicious app read and write private photos and other app containers.",
+      "Hotd0g requires a local malicious app and cannot access Keychain passwords, TCC databases, or Health data, though Muench went public after reporting it July 24, 2026 and seeing signs two outside parties obtained it."
+    ],
+    "body": [
+      "Security researcher Simon Muench, known online as lostfnm, has publicly released technical details and proof-of-concept code for an unpatched iOS sandbox escape dubbed Hotd0g that affects Apple devices from iOS 15.0 all the way through the iOS 27.3 Release Candidate. The vulnerability allows an already-installed malicious app to break out of Apple's app sandbox and read or modify private files and user photos stored outside its container.",
+      "According to Muench's disclosure, Hotd0g chains two distinct flaws inside core system services. First, the background Shortcuts daemon siriactionsd fails to properly verify whether a requesting app is authorized to use a given file bookmark. Chaining that missing check with a path traversal bug in PhotosFileProvider lets an unauthorized app step across storage boundaries into user photo libraries and other third-party app containers.",
+      "The flaw has important practical boundaries. Hotd0g is not a remote zero-click exploit triggered by a text message or web link; an attacker must still get a malicious binary running locally on the iPhone or iPad. It also cannot read Apple's system Keychain passwords, TCC privacy databases, or live Health data.",
+      "Muench stated that he responsibly reported the bug to Apple on July 24, 2026, only to encounter nearly five months of stalled bounty communications and an expected autumn patch that disappeared without explanation. After learning that at least two unauthorized outside parties had obtained the exploit, he published the write-up on GitHub in mid-December to force a fix.",
+      "Until Apple ships an official security update addressing siriactionsd and PhotosFileProvider, iPhone and iPad owners should avoid installing untrusted sideloaded apps or enterprise provisioning profiles and monitor Apple's security releases alongside GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Hotd0g iOS Sandbox Escape Technical Profile",
+          "headers": [
+            "Attribute",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Affected Versions",
+              "iOS 15.0 through iOS 27.3 Release Candidate"
+            ],
+            [
+              "Exploit Chain",
+              "siriactionsd missing access check + PhotosFileProvider path traversal"
+            ],
+            [
+              "Exposed Data",
+              "User photos and private third-party app containers (read/write)"
+            ],
+            [
+              "Protected / Safe Data",
+              "Keychain passwords, TCC privacy DB, live Health data"
+            ],
+            [
+              "Disclosure Timeline",
+              "Reported to Apple July 24, 2026; public PoC mid-December 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Security Releases Portal",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      {
+        "label": "Apple Security Research Program",
+        "url": "https://security.apple.com/"
+      }
+    ]
+  },
+  {
+    "slug": "openai-brings-dedicated-dots-app-to-apple-watch-on-watchos-26",
+    "title": "OpenAI Brings Dedicated Dots App to Apple Watch on watchOS 26",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-18T17:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/apple-watch-dots-nightstand.jpg",
+    "imageAlt": "Smartwatch worn on wrist for standalone voice and messaging access",
+    "imageCredit": {
+      "text": "Photo: Tyler Hendy, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Businessman_with_a_smartwatch_(Unsplash).jpg"
+    },
+    "excerpt": "OpenAI's first native Apple Watch app brings standalone Wi-Fi and cellular voice calls, three watch-face complications, and Apple Home and Reminders links for paid subscribers.",
+    "keyTakeaways": [
+      "OpenAI launched its first native Apple Watch app built exclusively around its always-on Dots AI agents, requiring watchOS 26 or later and a paid ChatGPT Plus, Pro, Business, or enabled Enterprise plan.",
+      "Once paired via iPhone, the watch app operates independently over Wi-Fi or cellular with typed replies, dictation, voice calls, and three dedicated watch-face complications.",
+      "Parallel updates let Dots connect natively to Apple Reminders, Home, Contacts, and Alarms on iPhone, plus pin directly into the macOS menu bar."
+    ],
+    "body": [
+      "OpenAI has released its first native Apple Watch application, bringing its proactive Dots personal AI agents directly to the wrist ahead of its delayed 2027 standalone hardware device. Rather than porting standard manual ChatGPT text threads to a small screen, the watch app focuses exclusively on background Dots notifications, quick dictated or typed replies, and direct in-app voice calls.",
+      "After initial sign-in through the latest ChatGPT iPhone app, the Apple Watch client connects independently over Wi-Fi or cellular, letting runners and commuters leave their phones behind while still issuing agent tasks. OpenAI also bundled three new watch-face complications that provide one-tap shortcuts to open Dot messages, launch a voice call, or dictate a quick command.",
+      "Alongside the watchOS release, OpenAI expanded system-level Apple ecosystem hooks on iPhone and Mac. Dots can now tie directly into Apple Reminders, Apple Home, Contacts, and Alarms so users can toggle smart-home lights, update shopping lists, or set timers through their agent, while macOS users can pin a persistent Dot shortcut to the menu bar.",
+      "Hardware and billing gates apply: the Apple Watch app requires watchOS 26 or newer and is restricted to paid ChatGPT Plus, Pro, Business, and enabled Enterprise subscribers, leaving free-tier users out at launch."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenAI Dots Apple Watch and Ecosystem Rollout",
+          "headers": [
+            "Platform / Requirement",
+            "Capabilities Included"
+          ],
+          "rows": [
+            [
+              "Apple Watch (watchOS 26+)",
+              "Standalone Wi-Fi/cellular Dots messaging, voice calls, 3 face complications"
+            ],
+            [
+              "iPhone Integrations",
+              "Native hooks for Apple Reminders, Home, Contacts, and Alarms"
+            ],
+            [
+              "macOS Integration",
+              "Persistent Show in Menu Bar pinning for quick agent access"
+            ],
+            [
+              "Eligible Plans",
+              "ChatGPT Plus, Pro, Business, and enabled Enterprise (no free tier)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Official Newsroom",
+        "url": "https://openai.com/news/"
+      },
+      {
+        "label": "OpenAI Help Center: ChatGPT Apps",
+        "url": "https://help.openai.com/"
+      }
+    ]
+  },
+  {
+    "slug": "huawei-asks-ai-chip-buyers-to-supply-own-hbm-memory-for-2027-orders",
+    "title": "Huawei Asks AI Chip Buyers to Supply Own HBM Memory for 2027 Orders",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T17:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/hbm-silicon-package-lab.jpg",
+    "imageAlt": "Stacked high-bandwidth memory silicon dies mounted on a dark-green AI accelerator substrate in a cleanroom",
+    "excerpt": "Domestic HBM3E shortages have prompted Huawei to ask clients to bring their own memory as it targets 2 million AI chips in 2027 while Nvidia pauses China shipments.",
+    "keyTakeaways": [
+      "Huawei has reportedly asked some AI accelerator buyers to procure and supply their own high-bandwidth memory (HBM) stacks to fulfill upcoming orders.",
+      "The unusual workaround highlights severe domestic HBM3E bottlenecks as Huawei targets doubling AI chip output from over 1 million units in 2026 to more than 2 million in 2027.",
+      "At the same time, Nvidia has suspended deliveries of several previously export-compliant AI chips to China amid heightened U.S. smuggling investigations."
+    ],
+    "body": [
+      "Huawei is confronting a severe high-bandwidth memory bottleneck as it tries to double AI accelerator output in 2027, reportedly asking select customers to source and supply their own HBM stacks for chip assembly. The move underscores how U.S. semiconductor export restrictions on advanced memory are constraining domestic Chinese AI hardware even when logic dies are available.",
+      "Huawei has set an internal planning target to push AI chip shipments past 2 million units in 2027, up from more than 1 million units in 2026. Yet domestic HBM3E production capacity still trails those volume ambitions by a wide margin, pushing customers either to source scarce memory stacks through secondary channels or fall back on older, lower-bandwidth HBM2 and HBM2E configurations.",
+      "The supply scramble coincides with a fresh freeze on foreign alternatives. Nvidia has paused deliveries to China for several AI processors that had previously cleared export rules as U.S. lawmakers and federal investigators examine regional diversion networks.",
+      "Across the global hardware market, the same HBM and server DRAM shortage is rippling down to consumer PCs, where Q3 2026 desktop GPU shipments dropped 9.9% as memory costs surged. Compare semiconductor R&D budgets and wafer-supply pressure across Nvidia, AMD, Intel, and Qualcomm on GadgetQuant's SEC Companies Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "China AI Accelerator and HBM Supply Crunch (Dec 2026)",
+          "headers": [
+            "Factor",
+            "Current Status"
+          ],
+          "rows": [
+            [
+              "Huawei 2026 Output",
+              ">1 million AI accelerator units"
+            ],
+            [
+              "Huawei 2027 Target",
+              ">2 million units (2x year-over-year goal)"
+            ],
+            [
+              "Primary Bottleneck",
+              "Domestic HBM3E shortfall; buyers asked to bring own HBM or use HBM2E"
+            ],
+            [
+              "Nvidia China Status",
+              "Deliveries paused on several export-compliant chips amid smuggling probes"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau of Industry and Security (BIS) Semiconductor Rules",
+        "url": "https://www.bis.gov/"
+      },
+      {
+        "label": "SEC EDGAR Semiconductor Filings",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
+    ]
+  },
+  {
+    "slug": "amd-adrenalin-26-12-1-breaks-hardware-video-playback-on-radeon-gpus",
+    "title": "AMD Adrenalin 26.12.1 Breaks Hardware Video Playback on Radeon GPUs",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-18T17:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/amd-radeon-pc-chassis.jpg",
+    "imageAlt": "AMD Radeon GPU silicon die and graphics hardware board",
+    "imageCredit": {
+      "text": "Photo: D-Kuru, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AMD_Radeon_HD_7970M_GPU-top_PNr%C2%B00813.jpg"
+    },
+    "excerpt": "Radeon RX 6000 and RX 7000 owners report 1 to 2 second video micro-loops in Chrome, Firefox, Edge, and VLC after installing Adrenalin 26.12.1; rolling back to 26.11.2 fixes it.",
+    "keyTakeaways": [
+      "AMD's December 16 Adrenalin Edition 26.12.1 driver introduces severe 1 to 2 second video stuttering and frame micro-loops during hardware-accelerated playback on Radeon GPUs.",
+      "Reports span RX 6000 and RX 7900 XTX cards across Chrome, Firefox, Edge, Brave, VLC, and PotPlayer while audio keeps playing normally.",
+      "Standard fixes like DDU clean installs, shader cache resets, and MPO tweaks do not resolve the bug; rolling back to Adrenalin 26.11.2 restores smooth playback."
+    ],
+    "body": [
+      "AMD Radeon owners are reporting widespread hardware-accelerated video playback corruption after installing the December 16 Adrenalin Edition 26.12.1 graphics driver. Affected users across RX 6000 and RX 7000 series GPUs, including flagship RX 7900 XTX cards, experience abrupt 1 to 2 second frame stutters and repetitive micro-loops while audio tracks continue uninterrupted.",
+      "The regression appears across both web browsers and local media players, including Google Chrome, Mozilla Firefox, Microsoft Edge, Brave, VLC, and PotPlayer, and intensifies on YouTube streams or when multiple hardware-decoded videos run simultaneously. As of December 18, AMD has not yet added the video decode bug to the official Known Issues list in its 26.12.1 release notes.",
+      "Community testing confirms that routine Windows troubleshooting steps, including Display Driver Uninstaller (DDU) clean sweeps, clearing AMD shader caches, and toggling Windows Multiplane Overlay (MPO), fail to eliminate the stutter. Two reliable workarounds are available until AMD ships a hotfix.",
+      "Rolling back to the previous stable driver, Adrenalin 26.11.2, immediately restores smooth hardware video decoding with no CPU penalty. Users who need 26.12.1 for recent game optimizations can alternatively disable hardware acceleration inside their browser and media-player settings, shifting video decoding onto the CPU."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Two Verified Workarounds for Adrenalin 26.12.1 Video Stutter",
+          "items": [
+            {
+              "date": "Option A",
+              "title": "Roll Back to AMD Adrenalin 26.11.2 (Recommended)",
+              "detail": "Download Adrenalin 26.11.2 from AMD's official driver archive to restore hardware-accelerated video decoding across browsers and VLC with full GPU offload."
+            },
+            {
+              "date": "Option B",
+              "title": "Disable Hardware Acceleration in Affected Apps",
+              "detail": "Turn off Graphics/Hardware Acceleration in Chrome, Edge, Firefox, or VLC settings if you must stay on 26.12.1 for new game support (increases CPU usage during playback)."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMD Software: Adrenalin Edition Drivers & Support",
+        "url": "https://www.amd.com/en/support/download/drivers.html"
+      },
+      {
+        "label": "AMD Official Release Notes Hub",
+        "url": "https://www.amd.com/en/resources/support-articles/release-notes.html"
+      }
+    ]
+  },
+  {
+    "slug": "arbor-scientific-recalls-2289-timers-and-calipers-over-coin-batteries",
+    "title": "Arbor Scientific Recalls 2,289 Timers and Calipers Over Coin Batteries",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-18T17:33:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/arbor-caliper-timer-battery-lab.jpg",
+    "imageAlt": "Recalled Arbor Scientific digital caliper with stainless-steel ruler",
+    "imageCredit": {
+      "text": "Photo: U.S. Consumer Product Safety Commission (Public Domain)",
+      "url": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries"
+    },
+    "excerpt": "US CPSC Recall #27138 pulls 2,289 Arbor Scientific Model 52-3200 timers and Model 01-1030 digital calipers for Reese's Law button-cell battery ingestion violations.",
+    "keyTakeaways": [
+      "The US CPSC and Arbor Scientific issued Recall #27138 on December 17, 2026 covering about 2,289 Digital Stopwatch Timers (Model 52-3200) and Digital Calipers (Model 01-1030).",
+      "Both devices violate federal Reese's Law button-cell standards because children can easily access the coin batteries and packaging lacks mandatory ingestion warnings.",
+      "Sold on Arborsci.com from March 2024 through July 2026 for about $9 (timers) and $35 (calipers), owners can contact Arbor Scientific at 800-367-6695 or helpdesk@arborsci.com."
+    ],
+    "body": [
+      "The U.S. Consumer Product Safety Commission (CPSC) and Saline, Michigan-based Arbor Scientific have issued Recall #27138 covering approximately 2,289 battery-powered digital stopwatch timers and digital calipers that violate federal button-cell safety standards. Posted on December 17, 2026, the recall pushes total 2026 US CPSC electronics and battery-related notices to 177 electronics recalls, 97 of which involve batteries.",
+      "Affected hardware includes Arbor Scientific Digital Stopwatch Timers (Model 52-3200), identifiable by a white housing, red buttons, and yellow neck cord, and 9.25-inch black Digital Calipers (Model 01-1030) with a stainless-steel ruler. Both products were sold online through Arborsci.com between March 2024 and July 2026 for roughly $9 for the timers and $35 for the calipers.",
+      "CPSC determined that the battery compartments allow children easy access to internal button-cell and coin batteries and that the devices and packaging lack mandatory warnings required under Reese's Law. Swallowed coin cells can cause severe internal chemical burns and fatal tissue damage within hours.",
+      "Schools, labs, and consumers holding Model 52-3200 timers or Model 01-1030 calipers should stop using them immediately and store them out of children's reach. Owners can reach Arbor Scientific at 800-367-6695 (Monday through Friday, 8:30 a.m. to 5 p.m. ET), via helpdesk@arborsci.com, or through the Recall Information portal at arborsci.com. Track all 177 active 2026 electronics notices on GadgetQuant's live CPSC Recall Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "US CPSC Recall #27138 (Arbor Scientific) Details",
+          "headers": [
+            "Field",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Recall Number / Date",
+              "#27138 (December 17, 2026)"
+            ],
+            [
+              "Affected Models",
+              "Stopwatch Timer Model 52-3200 (~$9); Digital Caliper Model 01-1030 (~$35)"
+            ],
+            [
+              "Units Affected",
+              "About 2,289 units sold Mar 2024 to Jul 2026 on Arborsci.com"
+            ],
+            [
+              "Hazard",
+              "Reese's Law violation: accessible button-cell/coin battery ingestion risk"
+            ],
+            [
+              "Recall Contact",
+              "800-367-6695 | helpdesk@arborsci.com | arborsci.com"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US CPSC Official Recall #27138",
+        "url": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries"
+      },
+      {
+        "label": "US CPSC Reese's Law Button Battery Compliance",
+        "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery"
+      }
+    ]
+  },
+  {
     "slug": "nvidia-proposes-5-dollar-gpu-hour-rental-tier-for-vera-rubin-ai-servers",
     "title": "Nvidia Proposes $5 GPU-Hour Rental Tier for Vera Rubin AI Servers",
     "category": "Silicon & Chips",
