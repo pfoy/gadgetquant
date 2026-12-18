@@ -1,5 +1,269 @@
 [
   {
+    "slug": "commerce-adds-47-entities-including-megaspeed-indonesia-to-export-list",
+    "title": "Commerce Adds 47 Entities Including Megaspeed Indonesia to Export List",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T20:29:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/us-commerce-bis-building.jpg",
+    "imageAlt": "United States Capitol in Washington, D.C., where lawmakers pressed Commerce officials over AI chip export controls",
+    "imageCredit": {
+      "text": "Photo: Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Capitol,_Washington,_D.C._USA13.jpg"
+    },
+    "excerpt": "One day after Secretary Howard Lutnick's Senate Banking hearing, BIS published a Federal Register notice blacklisting 47 entities tied to AI server and chip diversion.",
+    "keyTakeaways": [
+      "The U.S. Commerce Department's Bureau of Industry and Security (BIS) published a Federal Register notice on December 18, 2026 adding 47 entities to the federal Entity List.",
+      "The listings target networks accused of diverting advanced AI chips, servers, and remote compute to China, including PT Megaspeed International Indonesia.",
+      "The crackdown arrived one day after Commerce Secretary Howard Lutnick drew bipartisan criticism in the Senate for equating Nvidia's private no-sell list with the legally binding Entity List."
+    ],
+    "body": [
+      "The U.S. Commerce Department's Bureau of Industry and Security (BIS) has added 47 entities to the federal Entity List via a December 18, 2026 Federal Register notice, targeting intermediary networks suspected of funneling restricted AI semiconductors, servers, and remote compute to China. Prominent among the new additions is PT Megaspeed International Indonesia, an affiliate of the Singapore-based cloud firm at the center of federal Nvidia export-control investigations.",
+      "The enforcement burst landed less than 24 hours after Commerce Secretary Howard Lutnick endured more than three hours of bipartisan questioning before the Senate Banking Committee on December 17. Lawmakers pressed Lutnick over why BIS waited until late November 2026 to place Megaspeed's main entity on the federal blacklist even though probes began earlier.",
+      "During testimony, Lutnick argued that Nvidia placing Megaspeed on an internal corporate no-sell list in June 2025 carried effectively the same force as a government blacklist. Senators from both parties and export-control attorneys pushed back sharply, noting that a vendor's voluntary policy carries no criminal liability, whereas violating the federal Entity List triggers felony charges, civil fines, and denial of U.S. export privileges.",
+      "Adding 47 entities in a single notice immediately raises compliance checks for global server builders, GPU cloud operators, and regional distributors handling U.S.-origin accelerators. Companies shipping restricted silicon or leasing compute capacity across Southeast Asia now face stricter BIS licensing presumptions of denial ahead of January 2027 Senate testimony from Nvidia's board leadership."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "U.S. Export Enforcement Sequence on Megaspeed and AI Chip Diversion",
+          "items": [
+            {
+              "date": "June 2025",
+              "title": "Nvidia Internal No-Sell List",
+              "detail": "Nvidia adds Singapore-based Megaspeed to its private corporate restriction list, a voluntary measure without statutory criminal penalties."
+            },
+            {
+              "date": "Nov 2026",
+              "title": "Megaspeed Added to BIS Entity List",
+              "detail": "Commerce Department places Megaspeed on the federal Entity List, requiring formal BIS export licenses."
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "Lutnick Senate Banking Hearing",
+              "detail": "Senators grill Commerce Secretary Howard Lutnick for over three hours over enforcement delays and AI server diversion."
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "47 Entities Blacklisted in Federal Register",
+              "detail": "BIS expands the Entity List by 47 names, including PT Megaspeed International Indonesia, targeting AI hardware and remote compute diversion."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Bureau of Industry and Security (BIS)",
+        "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
+      },
+      {
+        "label": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+        "url": "https://www.banking.senate.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "nodejs-26-15-1-patches-9-8-json-parse-memory-flaw-that-ignores-try-catch",
+    "title": "Node.js 26.15.1 Patches 9.8 JSON.parse Memory Flaw That Ignores Try-Catch",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/nodejs-server-security.jpg",
+    "imageAlt": "Close-up of source code displayed on a dark developer monitor screen",
+    "imageCredit": {
+      "text": "Photo: Sai Kiran Anagani, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CSS_code_on_a_screen_(Unsplash).jpg"
+    },
+    "excerpt": "Node.js 26.15.1 fixes CVSS 9.8 V8 use-after-free bug CVE-2026-143945, where malformed JSON payloads corrupt memory even when wrapped in try/catch blocks.",
+    "keyTakeaways": [
+      "The Node.js project released Node.js 26.15.1 on December 17, 2026 to patch CVE-2026-143945, a CVSS 9.8 use-after-free flaw in the V8 14.6 iterative JSON parser.",
+      "Deeply nested malformed JSON payloads cause JSON.parse() to unwind HandleScopes out of order; wrapping calls in try/catch still leaves process memory corrupted.",
+      "Node.js 26.0.0 through 26.15.0 and early Node.js 27 alpha builds are vulnerable, while Node.js 24 and 22 LTS lines are unaffected."
+    ],
+    "body": [
+      "The Node.js project has shipped an urgent security release, Node.js 26.15.1, to patch CVE-2026-143945, a CVSS 9.8 critical memory-corruption vulnerability inside the V8 14.6 JavaScript engine's JSON.parse() implementation. Because nearly every Node.js API server, webhook receiver, and web framework parses untrusted JSON payloads from the network, unpatched Node.js 26 deployments face immediate remote crash and code-execution risk.",
+      "The bug occurs when V8's iterative JSON parser rejects specifically crafted, deeply nested malformed JSON input. On that syntax-error exit path, the parser returns early without properly unwinding its continuation stack, closing per-level HandleScopes out of order and freeing an active memory handle block still in use.",
+      "Crucially, standard defensive JavaScript coding does not block exploitation. Although JSON.parse() still throws an ordinary SyntaxError, catching that exception inside a try/catch block leaves the underlying runtime executing with corrupted heap memory, enabling reliable denial-of-service crashes and, under tested configurations, remote code execution.",
+      "All Node.js 26.x releases from 26.0.0 through 26.15.0, along with early Node.js 27 builds prior to 27.0.0-alpha.0.4.0, are affected. Node.js 24 and Node.js 22 are not vulnerable because they bundle older V8 branches without the affected iterative parser path. Engineering teams running Node.js 26 in production should upgrade to 26.15.1 and restart worker processes immediately."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Node.js CVE-2026-143945 Version Impact Matrix",
+          "headers": [
+            "Runtime Branch",
+            "Status",
+            "Action Required"
+          ],
+          "rows": [
+            [
+              "Node.js 26.0.0 to 26.15.0",
+              "Vulnerable (CVSS 9.8)",
+              "Upgrade immediately to 26.15.1 and restart"
+            ],
+            [
+              "Node.js 27 (< 27.0.0-alpha.0.4.0)",
+              "Vulnerable (CVSS 9.8)",
+              "Update to 27.0.0-alpha.0.4.0 or later"
+            ],
+            [
+              "Node.js 24.x / 22.x",
+              "Not Affected",
+              "Older V8 engine lacks affected JSON parser path"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Node.js Official Security Releases",
+        "url": "https://nodejs.org/en/blog/vulnerability"
+      },
+      {
+        "label": "CVE.org Official Record CVE-2026-143945",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-143945"
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-moves-post-quantum-encryption-goal-up-two-years-to-end-of-2027",
+    "title": "Microsoft Moves Post-Quantum Encryption Goal Up Two Years to End of 2027",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-18T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/microsoft-pqc-campus.jpg",
+    "imageAlt": "Microsoft Redmond campus grounds in Washington state",
+    "imageCredit": {
+      "text": "Photo: Maiacosis, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_small_treehouse_on_Microsoft_campus.jpg"
+    },
+    "excerpt": "Following an NSA, CISA, and ONCD warning that AI models could accelerate attacks on RSA and ECC, Azure CTO Mark Russinovich pulled Microsoft's hybrid PQC deadline forward from 2029 to 2027.",
+    "keyTakeaways": [
+      "Microsoft accelerated its target for migrating core products, cloud services, and infrastructure to hybrid post-quantum cryptography (PQC) by two full years, from 2029 to the end of 2027.",
+      "The shift follows a December 2026 advisory from the NSA, CISA, and ONCD warning that frontier AI models could discover new mathematical attacks on classical RSA and ECC encryption before fault-tolerant quantum hardware arrives.",
+      "Microsoft joined the Linux Foundation's Post-Quantum Cryptography Alliance and will publish a detailed roadmap in late January 2027 alongside cryptographic discovery tools."
+    ],
+    "body": [
+      "Microsoft has pulled its target deadline for transitioning core operating systems, cloud services, and enterprise infrastructure to post-quantum cryptography (PQC) forward by two years, moving completion from 2029 to the end of 2027. Azure CTO Mark Russinovich outlined the accelerated schedule after federal cybersecurity agencies warned that frontier AI systems could shorten the lifespan of classical public-key encryption.",
+      "In early December 2026, the National Security Agency (NSA), CISA, and the Office of the National Cyber Director (ONCD) issued an urgent joint advisory urging enterprises to speed up PQC migrations. The agencies disclosed that technology and AI labs had privately shared findings showing advanced models can probe the mathematics behind RSA and elliptic-curve cryptography (ECC) for novel attacks well before large-scale fault-tolerant quantum computers are built.",
+      "Intelligence officials also reiterated harvest-now, decrypt-later threats, in which state-backed adversaries archive encrypted traffic today to break it once stronger AI or quantum tooling matures. Under Microsoft's accelerated plan, core services will move to hybrid cryptography combining classical algorithms with NIST-standardized post-quantum schemes by late 2027.",
+      "To help IT teams prepare, Microsoft joined the Linux Foundation's Post-Quantum Cryptography Alliance (PQCA) to push cryptographic agility standards and announced a detailed transition roadmap for late January 2027. Early 2027 updates to Microsoft Security Exposure Management and Microsoft Perception will add automated source-code and certificate scanning so enterprises can locate legacy RSA and ECC dependencies."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Microsoft Accelerated Post-Quantum Cryptography Timeline",
+          "items": [
+            {
+              "date": "Dec 2026",
+              "title": "NSA, CISA, and ONCD Joint Warning",
+              "detail": "U.S. agencies urge faster PQC adoption after private lab disclosures on AI-assisted cryptanalysis of RSA and ECC."
+            },
+            {
+              "date": "Late Jan 2027",
+              "title": "Microsoft PQC Transition Roadmap",
+              "detail": "Publication of detailed service-by-service migration milestones and PQCA cryptographic-agility guidance."
+            },
+            {
+              "date": "Early 2027",
+              "title": "Enterprise Discovery Tools Rollout",
+              "detail": "Cryptographic inventory scanning arrives in Microsoft Security Exposure Management and Microsoft Perception."
+            },
+            {
+              "date": "End of 2027",
+              "title": "Hybrid PQC Target (Pulled Forward From 2029)",
+              "detail": "Core Microsoft products, Azure services, and infrastructure transition to hybrid classical plus NIST post-quantum algorithms."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/"
+      },
+      {
+        "label": "NIST Post-Quantum Cryptography Standardization",
+        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+      }
+    ]
+  },
+  {
+    "slug": "california-police-recover-200m-in-stolen-nvidia-chips-after-freeway-chase",
+    "title": "California Police Recover $200M in Stolen Nvidia Chips After Freeway Chase",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/california-cargo-freeway.jpg",
+    "imageAlt": "Commercial freight semi-trucks hauling cargo trailers on a highway",
+    "imageCredit": {
+      "text": "Photo: CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Colorful_Semi-Trucks.jpg"
+    },
+    "excerpt": "Inland Empire officers stopped a stolen big rig in Ontario and traced a second trailer to Palmdale, recovering over $200 million in Nvidia chips as the FBI reviews national security links.",
+    "keyTakeaways": [
+      "Southern California law enforcement recovered more than $200 million worth of stolen Nvidia computing chips across two hijacked tractor-trailers in Ontario and Palmdale and thwarted a third heist.",
+      "Two suspects, Amrinder Singh (25) and Bhanu Partap Rana (36), face felony grand theft charges in San Bernardino County Superior Court alongside DHS/ICE detainers.",
+      "The FBI is reviewing the cargo theft ring from a national security angle amid broader U.S. investigations into illicit AI semiconductor trafficking."
+    ],
+    "body": [
+      "Law enforcement officers in Southern California have recovered more than $200 million worth of stolen Nvidia computing chips and arrested two suspects after intercepting a hijacked tractor-trailer on an Ontario freeway. The multi-agency bust, led by the Ontario Police Department, Fontana Police Department, and the Inland Empire Cargo Theft Task Force, underscores how sky-high AI accelerator street values have turned domestic chip freight into a prime target for organized syndicates.",
+      "The recovery began on December 9, 2026 when officers pursued and halted a stolen big rig carrying high-value Nvidia processors in Ontario, California, arresting 25-year-old Amrinder Singh at the scene. Follow-up surveillance and task-force work traced a second stolen chip-laden trailer to Palmdale, prevented a third targeted load from being stolen, and led to the arrest of 36-year-old Bhanu Partap Rana in connection with vehicles used to track the freight.",
+      "Both suspects face felony grand theft charges in San Bernardino County Superior Court, and the U.S. Department of Homeland Security (DHS) confirmed immigration detainers were lodged against both men. Because advanced Nvidia AI silicon is subject to strict federal export controls, federal sources indicated the FBI is reviewing the case for potential national security and international trafficking ties.",
+      "Physical supply-chain theft adds another friction point for server OEMs and cloud operators already dealing with heightened BIS export checks and tightening GPU supply. Hardware logistics teams moving high-density server racks across U.S. corridors are increasingly adopting armored escorts, geofenced trailer locks, and real-time telemetry to protect shipments worth tens of millions of dollars per truck."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Southern California $200M Nvidia Chip Recovery Summary",
+          "headers": [
+            "Case Detail",
+            "Confirmed Information"
+          ],
+          "rows": [
+            [
+              "Recovered Cargo Value",
+              "More than $200 million in Nvidia computing chips"
+            ],
+            [
+              "Recovery Locations",
+              "Ontario, CA (freeway stop) and Palmdale, CA (second trailer); 3rd load prevented"
+            ],
+            [
+              "Arrested Suspects",
+              "Amrinder Singh (25) and Bhanu Partap Rana (36)"
+            ],
+            [
+              "Agencies Involved",
+              "Ontario PD, Fontana PD, Inland Empire Cargo Theft Task Force, DHS/ICE, FBI review"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of Homeland Security (DHS) Newsroom",
+        "url": "https://www.dhs.gov/news"
+      },
+      {
+        "label": "San Bernardino County Superior Court",
+        "url": "https://www.sb-court.org/"
+      }
+    ]
+  },
+  {
     "slug": "researcher-publishes-unpatched-hotd0g-ios-flaw-exposing-iphone-photos",
     "title": "Researcher Publishes Unpatched Hotd0g iOS Flaw Exposing iPhone Photos",
     "category": "Device Security",
