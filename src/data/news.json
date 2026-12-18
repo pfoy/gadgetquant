@@ -1,5 +1,334 @@
 [
   {
+    "slug": "nvidia-proposes-5-dollar-gpu-hour-rental-tier-for-vera-rubin-ai-servers",
+    "title": "Nvidia Proposes $5 GPU-Hour Rental Tier for Vera Rubin AI Servers",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T14:30:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/nvidia-vera-rubin-rack.jpg",
+    "imageAlt": "Liquid-cooled AI server rack with metallic cooling manifolds inside a regional cloud data center",
+    "excerpt": "Nvidia plans to retain ownership of overseas Vera Rubin 200 servers and take the first $5 per GPU-hour from regional cloud partners to curb chip smuggling.",
+    "keyTakeaways": [
+      "Nvidia has proposed keeping legal ownership of overseas Vera Rubin 200 AI server systems rather than selling hardware outright to regional cloud providers.",
+      "Under multi-year rental terms, Nvidia would collect roughly the first $5 per GPU-hour of end-user compute revenue, while cloud partners keep the $5 to $8 band and split revenue above $8.",
+      "Retaining title across the hardware lifecycle lets Nvidia track physical machine locations and end-user access as U.S. lawmakers scrutinize illicit AI chip diversion."
+    ],
+    "body": [
+      "Nvidia is proposing a structural shift in how it supplies international cloud operators, moving from outright hardware sales to retaining legal ownership of its upcoming Vera Rubin 200 AI server systems and collecting roughly the first $5 per GPU-hour in rental fees. The model, detailed in industry reports this week, aims to close the resale and diversion loopholes at the center of ongoing U.S. export-control investigations.",
+      "Under the proposed multi-year structure for overseas regional cloud providers, Nvidia acts as the permanent equipment owner and takes the initial $5 per GPU-hour generated when customers rent compute capacity. Regional operators keep the next slice between $5 and roughly $8 per GPU-hour, netting up to $3 per hour in that middle band, while Nvidia and the host cloud split any hourly rental revenue above $8.",
+      "Because Nvidia retains title to the integrated server racks across their entire service life, the company can enforce stricter physical custody, telemetry auditing, and know-your-customer checks than when systems are sold outright to intermediaries. That directly targets the compliance gap exposed by federal probes into overseas GPU clouds accused of routing restricted compute to barred Chinese entities.",
+      "The proposal arrives just as the U.S. Senate Banking Committee summoned Nvidia Board Chair Harvey Jones and General Counsel Tim Teter to testify in January 2027 over AI chip smuggling. Financially, operating as a global compute landlord would trade upfront hardware cash flow for recurring multi-year infrastructure revenue backed by Nvidia's $120.07 billion annual net income balance sheet.",
+      "Compare Nvidia's 55.6% net margin and $215.94 billion audited revenue against AMD, Intel, and Dell on GadgetQuant's SEC Companies Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Proposed Nvidia Vera Rubin 200 Overseas Rental Revenue Split",
+          "headers": [
+            "Hourly Rental Tier",
+            "Revenue Allocation",
+            "Operational Role"
+          ],
+          "rows": [
+            [
+              "First $5 / GPU-hr",
+              "Nvidia",
+              "Retains full legal ownership and lifecycle tracking"
+            ],
+            [
+              "$5 to ~$8 / GPU-hr",
+              "Regional Cloud Provider",
+              "Data center power, cooling, and customer operations"
+            ],
+            [
+              "Above $8 / GPU-hr",
+              "Split (Nvidia + Cloud)",
+              "Shared upside on high-demand compute pricing"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NVIDIA Newsroom & Investor Relations",
+        "url": "https://nvidianews.nvidia.com/"
+      },
+      {
+        "label": "Bureau of Industry and Security (BIS) Export Controls",
+        "url": "https://www.bis.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "qualcomm-confirms-global-job-cuts-and-5-percent-alphawave-trim-in-uk-filing",
+    "title": "Qualcomm Confirms Global Job Cuts and 5% Alphawave Trim in UK Filing",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-18T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/qualcomm-engineering-office.jpg",
+    "imageAlt": "Quiet modern semiconductor engineering office floor at dusk with empty desks and powered-off monitors",
+    "excerpt": "A London Stock Exchange disclosure confirms global performance-linked layoffs at Qualcomm, including 5% of former Alphawave staff, after handset chip sales fell 26%.",
+    "keyTakeaways": [
+      "Qualcomm formally confirmed global headcount reductions in a London Stock Exchange regulatory filing following an internal memo from CEO Cristiano Amon.",
+      "Filed under UK takeover rules one year after closing its Alphawave acquisition, the disclosure says Qualcomm expects to cut about 5% of former Alphawave staff in its data center group.",
+      "The cuts follow a 26% year-over-year drop in fourth-quarter handset chip revenue amid soaring memory prices and softer Apple modem demand."
+    ],
+    "body": [
+      "Qualcomm has formally confirmed a wave of global job cuts in a regulatory filing with the London Stock Exchange, acknowledging headcount reductions across its engineering and data center teams as smartphone chip demand weakens. The filing follows an internal memo from CEO Cristiano Amon describing a performance-focused workforce reduction tied to annual employee reviews.",
+      "Submitted under UK Takeover Code post-offer reporting rules one year after Qualcomm completed its acquisition of British interconnect specialist Alphawave, the disclosure states that Qualcomm expects to cut roughly 5% of former Alphawave employees now operating inside its data center unit. The move partially walks back prior acquisition commitments that Qualcomm did not anticipate material reductions to Alphawave's headcount.",
+      "Qualcomm did not publish a consolidated global layoff count, though notifications have affected engineering hubs in California, India, and China since November. The restructuring reflects acute pressure on Qualcomm's core mobile silicon division, where fourth-quarter handset chip revenue dropped 26% year-over-year as rising DRAM prices pinched smartphone OEM bills of materials and Apple continued transitioning away from Qualcomm modems.",
+      "In its audited FY2026 SEC Form 10-K (ended September 27, 2026), Qualcomm generated $43.12 billion in total revenue and $13.63 billion in net income while spending $10.21 billion (23.7% of sales) on R&D. Trimming overhead signals management is defending its 31.6% net margin while trying to scale automotive, PC, and data center silicon to offset slower smartphone shipments.",
+      "Track Qualcomm's audited R&D intensity and margin profile alongside Apple, AMD, and Intel on GadgetQuant's SEC Companies Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Qualcomm Restructuring and Audited FY2026 Financial Context",
+          "headers": [
+            "Metric",
+            "Figure",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Alphawave Data Center Cut",
+              "~5% of former staff",
+              "London Stock Exchange UK Takeover Filing"
+            ],
+            [
+              "Q4 Handset Chip Revenue",
+              "-26% year-over-year",
+              "Qualcomm Quarterly Results"
+            ],
+            [
+              "FY2026 Total Revenue",
+              "$43.12 billion",
+              "SEC Form 10-K (FY ended Sep 27, 2026)"
+            ],
+            [
+              "FY2026 Net Income / R&D",
+              "$13.63B NI / $10.21B R&D",
+              "SEC EDGAR XBRL CompanyFacts"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "London Stock Exchange Regulatory News Service (RNS)",
+        "url": "https://www.londonstockexchange.com/news"
+      },
+      {
+        "label": "SEC EDGAR Qualcomm Inc. (QCOM) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000804328"
+      }
+    ]
+  },
+  {
+    "slug": "google-ships-emergency-chrome-159-0-8154-112-fix-for-critical-fileapi-bug",
+    "title": "Google Ships Emergency Chrome 159.0.8154.112 Fix for Critical FileAPI Bug",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/chrome-desktop-security-update.jpg",
+    "imageAlt": "Silver laptop open on a clean desk displaying a minimalist browser security shield reflection",
+    "excerpt": "Google's second emergency Chrome release this week updates Windows, Mac, and Linux to 159.0.8154.112/.113 to patch Critical FileAPI use-after-free CVE-2026-155242.",
+    "keyTakeaways": [
+      "Google rolled out emergency Chrome Stable updates 159.0.8154.112/.113 for Windows and Mac, 159.0.8154.112 for Linux, and 156.0.8078.159 for Extended Stable.",
+      "The release fixes Critical FileAPI use-after-free flaw CVE-2026-155242 alongside FileSystem use-after-free bugs CVE-2026-155244, CVE-2026-155247, and CVE-2026-155248.",
+      "Desktop users should verify version 159.0.8154.112 or newer immediately via Settings > About Google Chrome and relaunch the browser."
+    ],
+    "body": [
+      "Google has issued its second emergency Chrome security update in a week, pushing Stable channel builds 159.0.8154.112 and 159.0.8154.113 for Windows and macOS alongside 159.0.8154.112 for Linux. Enterprise administrators on the Extended Stable channel also received a parallel patch in version 156.0.8078.159.",
+      "The urgent release centers on CVE-2026-155242, a Critical-severity use-after-free vulnerability inside Chrome's FileAPI component reported by external security researchers including Anthropic. The same advisory bundles additional high-severity memory-safety fixes in FileSystem (CVE-2026-155244, CVE-2026-155247, and CVE-2026-155248) plus CVE-2026-155250 through CVE-2026-155255.",
+      "Use-after-free flaws in core storage and file-handling subsystems are prized by browser exploit developers because a specially crafted HTML page can corrupt freed heap memory to escape renderer isolation, execute arbitrary code, or leak sensitive local data. Google restricts full technical bug details until a majority of desktop installations have updated.",
+      "Chrome downloads patches silently in the background, but the fix does not take effect until the browser fully restarts. Users on Windows, macOS, and Linux should open Settings > About Google Chrome right away to force the download and click Relaunch, and monitor active browser zero-days in GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "December 2026 Emergency Chrome Patch Matrix",
+          "headers": [
+            "Channel / OS",
+            "Patched Build",
+            "Highlighted CVEs"
+          ],
+          "rows": [
+            [
+              "Stable (Windows / macOS)",
+              "159.0.8154.112 / .113",
+              "CVE-2026-155242 (Critical FileAPI UAF)"
+            ],
+            [
+              "Stable (Linux)",
+              "159.0.8154.112",
+              "CVE-2026-155244 / 155247 / 155248 (FileSystem)"
+            ],
+            [
+              "Extended Stable (Win / Mac)",
+              "156.0.8078.159",
+              "CVE-2026-155250 through CVE-2026-155255"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chrome Releases Official Blog",
+        "url": "https://chromereleases.googleblog.com/"
+      },
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "sonicwall-urges-sma-1000-patch-for-9-8-auth-bypass-under-suspected-attack",
+    "title": "SonicWall Urges SMA 1000 Patch for 9.8 Auth Bypass Under Suspected Attack",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/sonicwall-vpn-appliance.jpg",
+    "imageAlt": "Matte-black 1U rack-mounted enterprise VPN security appliance with glowing green and orange fiber ports",
+    "excerpt": "SonicWall Advisory SNWLID-2026-0024 warns of suspected attacks against CVSS 9.8 SMA 1000 REST API auth bypass CVE-2026-152654, urging upgrade to 12.4.3-04052.",
+    "keyTakeaways": [
+      "SonicWall published Advisory SNWLID-2026-0024 for CVE-2026-152654, a CVSS 9.8 authentication bypass in the SMA 1000 Series management console REST API with suspected in-the-wild exploitation.",
+      "Affected hardware includes SMA 1000 models 6210, 7210, and 8200v running firmware 12.4.3-03670 (platform-hotfix) and older; SMA 100 Series and firmware 12.5.0-03082+ are unaffected.",
+      "Administrators must upgrade immediately to 12.4.3-04052 (platform-hotfix) or higher, restrict management and SSH access off the public internet, and audit SSH authorized_keys."
+    ],
+    "body": [
+      "SonicWall is urging enterprise network administrators to immediately patch Secure Mobile Access (SMA) 1000 Series appliances against CVE-2026-152654, a CVSS 9.8 authentication bypass in the management console REST API. In Advisory SNWLID-2026-0024, SonicWall warned that it has received reports of suspected real-world exploitation attempts targeting internet-exposed appliances.",
+      "Reported by security researcher Vlad Stolyarov of Anthropic, the vulnerability affects SMA 1000 models 6210, 7210, and 8200v running firmware 12.4.3-03670 (platform-hotfix) and earlier 12.4.x releases. A remote, unauthenticated attacker who can reach the management interface can bypass login controls to extract appliance configurations and alter security settings. When inbound SSH is also reachable, attackers can chain the access into full operating system takeover.",
+      "SonicWall confirmed that appliances running firmware 12.5.0-03082 (platform-hotfix) or newer, as well as the separate SMA 100 Series line, are not vulnerable. Affected operators should download and install hotfix 12.4.3-04052 or newer via MySonicWall immediately.",
+      "If maintenance windows delay patching, SonicWall advises isolating the management interface strictly to trusted internal subnets and blocking public inbound SSH. Because exploitation attempts are already suspected, IT teams with previously exposed consoles should inspect logs for unauthenticated management API calls, unexpected configuration exports, rogue user accounts, and unauthorized entries in SSH authorized_keys."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SonicWall SMA 1000 Advisory SNWLID-2026-0024 Summary",
+          "headers": [
+            "Field",
+            "Details"
+          ],
+          "rows": [
+            [
+              "CVE / CVSS",
+              "CVE-2026-152654 (CVSS 9.8 Critical)"
+            ],
+            [
+              "Affected Models",
+              "SMA 1000 Series (6210, 7210, 8200v)"
+            ],
+            [
+              "Vulnerable Firmware",
+              "12.4.3-03670 (platform-hotfix) and older 12.4.x"
+            ],
+            [
+              "Fixed / Safe Firmware",
+              "12.4.3-04052+ (12.4.x) or 12.5.0-03082+ (unaffected)"
+            ],
+            [
+              "Immediate Mitigation",
+              "Block public management & SSH; audit SSH authorized_keys"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SonicWall PSIRT Security Advisories",
+        "url": "https://psirt.global.sonicwall.com/"
+      },
+      {
+        "label": "CVE.org Official Record CVE-2026-152654",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152654"
+      }
+    ]
+  },
+  {
+    "slug": "retail-demo-leak-puts-tensor-g6-and-3300-nit-display-in-pixel-11a",
+    "title": "Retail Demo Leak Puts Tensor G6 and 3,300-Nit Display in Pixel 11a",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-18T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/pixel-11a-retail-pedestal.jpg",
+    "imageAlt": "Matte fog-gray and pastel-green smartphone with horizontal camera visor standing on a retail display pedestal",
+    "excerpt": "An in-store retail demo display leaked Google's Pixel 11a spec sheet ahead of early 2027 launch, listing Tensor G6 silicon, a 3,300-nit Actua panel, and 36-hour battery life.",
+    "keyTakeaways": [
+      "Unannounced Google Pixel 11a marketing specs surfaced prematurely on an interactive in-store retail demo unit at Australian retailer JB Hi-Fi.",
+      "The leaked spec sheet lists Google's Tensor G6 chip (skipping Tensor G5 for a touted 60% speed jump), 8 GB of RAM, an autofocus selfie camera, and 36+ hours of battery life.",
+      "Display peak brightness climbs to 3,300 nits on a 6.3-inch Actua panel (up from 3,000 nits on the prior model) ahead of an expected February or March 2027 release."
+    ],
+    "body": [
+      "Google's unannounced mid-range Pixel 11a has leaked via an interactive in-store retail demo display at Australian electronics chain JB Hi-Fi, revealing a bigger silicon and brightness jump than typical A-series refreshes. The premature promotional materials point to an early 2027 launch window, likely in February or March.",
+      "The biggest hardware surprise is the processor: the retail listing specifies Google's Tensor G6 chip rather than a carryover Tensor G5, marketing roughly a 60% processing speed improvement over prior A-series hardware. Memory remains set at 8 GB of RAM, paired with an upgraded front-facing camera that adds autofocus for sharper selfies and video calls.",
+      "On the display side, the Pixel 11a keeps a 6.3-inch Actua OLED panel while raising peak brightness to 3,300 nits, a 300-nit gain over the 3,000-nit ceiling of its predecessor. Battery endurance is marketed at 36+ hours per charge, and four colorways (green, pink, fog gray-blue, and black) match the broader Pixel 11 industrial design.",
+      "If Google holds its traditional sub-$500 to $549 A-series pricing tier despite rising smartphone DRAM costs across the industry, pairing Tensor G6 silicon with a 3,300-nit screen could make the Pixel 11a one of early 2027's strongest total-cost-of-ownership buys. Compare multi-year upgrade math in GadgetQuant's Device TCO Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Leaked Google Pixel 11a Retail Demo Specifications",
+          "headers": [
+            "Component",
+            "Leaked Specification"
+          ],
+          "rows": [
+            [
+              "SoC",
+              "Google Tensor G6 (~60% claimed speed gain)"
+            ],
+            [
+              "Display",
+              "6.3-inch Actua OLED, 3,300-nit peak brightness"
+            ],
+            [
+              "Memory",
+              "8 GB RAM"
+            ],
+            [
+              "Front Camera",
+              "Upgraded sensor with autofocus"
+            ],
+            [
+              "Battery Claim",
+              "36+ hours per charge"
+            ],
+            [
+              "Expected Launch",
+              "February to March 2027 (4 colorways)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Store Pixel Hardware Lineup",
+        "url": "https://store.google.com/category/phones"
+      },
+      {
+        "label": "Google Hardware Blog",
+        "url": "https://blog.google/products/pixel/"
+      }
+    ]
+  },
+  {
     "slug": "senate-banking-panel-calls-nvidia-board-chair-to-testify-on-smuggling",
     "title": "Senate Banking Panel Calls Nvidia Board Chair to Testify on Smuggling",
     "category": "Silicon & Chips",
