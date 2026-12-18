@@ -1,5 +1,347 @@
 [
   {
+    "slug": "senate-banking-panel-calls-nvidia-board-chair-to-testify-on-smuggling",
+    "title": "Senate Banking Panel Calls Nvidia Board Chair to Testify on Smuggling",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T12:59:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/senate-nvidia-hearing-room.jpg",
+    "imageAlt": "Formal US Senate committee hearing room with mahogany witness table and brass microphones",
+    "excerpt": "Senators Tim Scott and Elizabeth Warren set a December 31 response deadline for Nvidia Board Chair Harvey Jones and General Counsel Tim Teter ahead of a January 2027 hearing.",
+    "keyTakeaways": [
+      "U.S. Senate Banking Committee leaders called on Nvidia Board Chair Harvey Jones, General Counsel Tim Teter, and three export-oversight directors to testify publicly in January 2027.",
+      "Chairman Tim Scott (R-S.C.) and Ranking Member Elizabeth Warren (D-Mass.) set a December 31 response deadline and signaled readiness to issue subpoenas if invitees decline.",
+      "The committee also summoned Commerce Under Secretary Jeffrey Kessler and requested transcribed interviews with Nvidia's remaining board members over China AI chip diversion."
+    ],
+    "body": [
+      "The U.S. Senate Banking Committee has sharply escalated its investigation into how restricted American AI accelerators reached China, calling on Nvidia Board Chair Harvey Jones, General Counsel Tim Teter, and three board oversight directors to testify publicly in January 2027. Committee Chairman Tim Scott (R-S.C.) and Ranking Member Elizabeth Warren (D-Mass.) gave the invited witnesses until December 31 to confirm attendance.",
+      "Beyond Jones and Teter, the bipartisan summons targets Suzanne Johnson, Stephen Neal, and John Dabiri, the members of Nvidia's National Security and Export Control Oversight Committee, alongside transcribed interview requests for the remainder of Nvidia's board. Lawmakers also called U.S. Commerce Under Secretary Jeffrey Kessler, who oversees export control enforcement at the Bureau of Industry and Security (BIS).",
+      "Scott signaled that the panel is prepared to issue formal subpoenas if executives refuse to appear voluntarily. The escalation follows a tense December hearing with Commerce Secretary Howard Lutnick, where senators pressed administration officials over billions of dollars in high-end Nvidia server clusters allegedly diverted through intermediaries such as Singapore-based cloud operator Megaspeed.",
+      "For enterprise buyers, cloud builders, and semiconductor investors, the January hearing puts board-level export compliance and downstream server tracking under direct congressional scrutiny. Tighter BIS end-user verification rules on Dell, Supermicro, and third-party GPU cloud distributors could lengthen lead times and compliance overhead for international AI hardware shipments throughout 2027.",
+      "Track Nvidia's audited $215.94 billion revenue base and semiconductor margin profile on GadgetQuant's SEC Companies Scoreboard, and follow our ongoing coverage of the Megaspeed server diversion case."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Senate Banking Committee Nvidia Probe Timeline",
+          "items": [
+            {
+              "date": "Dec 31, 2026",
+              "title": "Witness Response Deadline",
+              "detail": "Deadline for Nvidia Board Chair Harvey Jones, General Counsel Tim Teter, and oversight directors Suzanne Johnson, Stephen Neal, and John Dabiri to confirm voluntary testimony."
+            },
+            {
+              "date": "January 2027",
+              "title": "Public Senate Banking Hearing",
+              "detail": "Scheduled testimony from Nvidia leadership and BIS Under Secretary Jeffrey Kessler on export controls and Megaspeed-linked AI chip diversion."
+            },
+            {
+              "date": "January 2027",
+              "title": "Transcribed Board Interviews",
+              "detail": "Requested closed-door transcribed interviews with remaining members of Nvidia's board of directors; subpoenas warned if voluntary appearances fail."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+        "url": "https://www.banking.senate.gov/"
+      },
+      {
+        "label": "Bureau of Industry and Security (BIS) Export Controls",
+        "url": "https://www.bis.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-mega-geometry-demo-renders-60-million-plants-in-6-gb-of-vram",
+    "title": "Nvidia Mega Geometry Demo Renders 60 Million Plants in 6 GB of VRAM",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T12:59:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/nvidia-mega-geometry-workstation.jpg",
+    "imageAlt": "High-end liquid-cooled PC workstation beside a 4K OLED monitor rendering a sunlit pine forest",
+    "excerpt": "Nvidia open-sourced its RTX Mega Geometry forest tech demo built with CD Projekt RED assets, path-tracing 5 trillion theoretical triangles above 60 FPS on an RTX 4090.",
+    "keyTakeaways": [
+      "Nvidia's open-source RTX Mega Geometry demo path-traces 60 million wind-animated plants across a 25 square kilometer forest using just 6.0 GB of VRAM.",
+      "Built with foliage assets from CD Projekt RED for The Witcher 4, the scene runs above 60 FPS on an RTX 4090 (1440p scaled to 4K with DLSS Ray Reconstruction) and roughly 80 FPS on an RTX 5090.",
+      "Cluster acceleration structures, opacity micromaps, and a partitioned TLAS cut total frame time by roughly 25% without foliage pop-in."
+    ],
+    "body": [
+      "Nvidia has released an open-source technical demo of RTX Mega Geometry that path-traces 60 million independently wind-animated plants across a 25 square kilometer forest while fitting the entire asset pool and ray-tracing acceleration structures inside 6.0 GB of VRAM. On an RTX 4090 paired with an Intel Core i9-14900K, the demo clears 60 FPS rendering at 2560x1440 internal resolution upscaled to 4K with DLSS Ray Reconstruction, and reaches roughly 80 FPS at 4K DLSS Quality on an RTX 5090.",
+      "Traditional game engines fake dense forests using flat alpha-tested cards and aggressive level-of-detail pop-in because storing billions of deformed triangles for ray tracing exhausts video memory. In Nvidia's 5x5 km scene, roughly 1 million trees and 200 plant species are modeled as full 3D geometry down to individual pine needles, representing more than 5 trillion triangles at full detail.",
+      "To keep memory usage at 6.0 GB, RTX Mega Geometry shares cluster-based acceleration structures across levels of detail and dynamically merges distant animated foliage clusters instead of instantiating 16 billion unique ray-tracing objects. Opacity micromaps accelerate dense leaf intersections, while a partitioned top-level acceleration structure (TLAS) rebuilds only regions with active visible motion, trimming overall frame time by about 25%.",
+      "The foliage asset library was supplied by CD Projekt RED, reflecting real production engineering underway for The Witcher 4 rather than a closed lab benchmark. For PC gamers facing elevated GDDR and DDR5 prices heading into 2027, demonstrating path-traced open-world foliage inside a 6 GB VRAM budget signals that architectural BVH compression can keep 12 GB and 16 GB GPUs viable longer.",
+      "Planning a GPU or power-supply upgrade for next-generation path-traced titles? Size your ATX 3.1 wattage headroom and annual electricity cost in GadgetQuant's PC Power Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Nvidia RTX Mega Geometry Open-Source Forest Demo Specs",
+          "headers": [
+            "Metric",
+            "Specification"
+          ],
+          "rows": [
+            [
+              "World Area",
+              "25 km² (5 x 5 km continuous forest)"
+            ],
+            [
+              "Animated Foliage",
+              "60 million plants (~1M trees, ~200 species)"
+            ],
+            [
+              "Theoretical Geometry",
+              ">5 trillion triangles at full detail"
+            ],
+            [
+              "VRAM Footprint",
+              "6.0 GB total (assets + BVH structures)"
+            ],
+            [
+              "RTX 4090 Performance",
+              ">60 FPS (1440p to 4K via DLSS Ray Reconstruction)"
+            ],
+            [
+              "RTX 5090 Performance",
+              "~80 FPS (4K DLSS Quality)"
+            ],
+            [
+              "Partitioned TLAS Gain",
+              "~25% total frame-time reduction"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NVIDIA Developer RTX Mega Geometry Technical Resources",
+        "url": "https://developer.nvidia.com/"
+      },
+      {
+        "label": "NVIDIA Technical Blog",
+        "url": "https://developer.nvidia.com/blog/"
+      }
+    ]
+  },
+  {
+    "slug": "cisa-adds-27-active-exploits-across-drupal-cisco-and-sap-in-3-days",
+    "title": "CISA Adds 27 Active Exploits Across Drupal, Cisco, and SAP in 3 Days",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T12:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/cisa-kev-firewall-rack.jpg",
+    "imageAlt": "Enterprise network firewall appliances with dense Ethernet patch cables and amber LEDs in a server rack",
+    "excerpt": "CISA KEV catalog 2026.12.17 climbs to 1,853 exploited CVEs, adding 27 fresh bugs between December 15 and 17 with mandatory patch deadlines on December 19 and 20.",
+    "keyTakeaways": [
+      "CISA updated its Known Exploited Vulnerabilities (KEV) catalog to version 2026.12.17 with 1,853 total entries, adding 27 actively exploited flaws between December 15 and December 17.",
+      "December 17 additions target Drupal Core (CVE-2026-154269), Barracuda Email Security Gateway (CVE-2026-151754), and Ping Identity PingAM (CVE-2026-133146), all due December 20.",
+      "December 16 additions include Cisco ASA/FTD (CVE-2026-131524), SAP NetWeaver (CVE-2026-120017), Fortinet FortiWeb (CVE-2026-142383), and Microsoft Windows (CVE-2026-145705), due December 19."
+    ],
+    "body": [
+      "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has logged one of its sharpest multi-day bursts of confirmed in-the-wild exploits in 2026, adding 27 vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog between December 15 and December 17. Catalog version 2026.12.17 now tracks 1,853 actively exploited CVEs across consumer operating systems, web platforms, and network edge appliances.",
+      "On December 17 alone, CISA flagged three high-impact flaws with a compressed 72-hour remediation deadline of December 20: a Drupal Core JSON:API missing authorization flaw (CVE-2026-154269), an OS command injection vulnerability in Barracuda Networks Email Security Gateway (CVE-2026-151754), and an input-validation bypass in Ping Identity PingAM (CVE-2026-133146).",
+      "Those warnings immediately followed a massive December 16 wave carrying a December 19 patch deadline across core enterprise and network infrastructure. Highlighted entries include a heap-based buffer overflow in Cisco Secure Firewall ASA and FTD software (CVE-2026-131524), a cryptographic signature verification flaw in SAP NetWeaver AS ABAP (CVE-2026-120017), a Fortinet FortiWeb path traversal bug (CVE-2026-142383), an F5 BIG-IP privileged API flaw (CVE-2026-41225), and a Microsoft Windows out-of-bounds read vulnerability (CVE-2026-145705).",
+      "Under federal Binding Operational Directives, civilian agencies must patch or isolate affected assets by the listed due dates, and private IT teams should treat three-day KEV deadlines as active incident-response triggers. Browse every vendor, CVE ID, and mandatory due date in GadgetQuant's live CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Selected CISA KEV Additions (Catalog 2026.12.17)",
+          "headers": [
+            "CVE ID",
+            "Vendor & Product",
+            "Weakness",
+            "Due Date"
+          ],
+          "rows": [
+            [
+              "CVE-2026-154269",
+              "Drupal Core",
+              "JSON:API Missing Authorization",
+              "2026-12-20"
+            ],
+            [
+              "CVE-2026-151754",
+              "Barracuda ESG",
+              "OS Command Injection",
+              "2026-12-20"
+            ],
+            [
+              "CVE-2026-133146",
+              "Ping Identity PingAM",
+              "Disallowed Inputs Bypass",
+              "2026-12-20"
+            ],
+            [
+              "CVE-2026-131524",
+              "Cisco ASA / FTD",
+              "Heap-Based Buffer Overflow",
+              "2026-12-19"
+            ],
+            [
+              "CVE-2026-120017",
+              "SAP NetWeaver ABAP",
+              "Improper Signature Verification",
+              "2026-12-19"
+            ],
+            [
+              "CVE-2026-142383",
+              "Fortinet FortiWeb",
+              "Path Traversal",
+              "2026-12-19"
+            ],
+            [
+              "CVE-2026-145705",
+              "Microsoft Windows",
+              "Out-of-Bounds Read",
+              "2026-12-19"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "android-18-beta-2-ships-for-pixel-7-through-11-with-11-stability-fixes",
+    "title": "Android 18 Beta 2 Ships for Pixel 7 Through 11 With 11 Stability Fixes",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-18T12:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/pixel-android-18-beta-lab.jpg",
+    "imageAlt": "Two matte-finish smartphones with horizontal camera bars on a hardware testing mat beside a USB-C cable",
+    "excerpt": "Google released Android 18 Beta 2 (build DP21.261204.009) with the December 5 security patch, resolving lock-screen PIN crashes, Pixel Launcher black screens, and Wi-Fi API bugs.",
+    "keyTakeaways": [
+      "Google rolled out Android 18 Beta 2 (build DP21.261204.009) on December 17, 2026 with the December 5, 2026 security patch level for Pixel 7 through Pixel 11, Pixel Fold, and Pixel Tablet.",
+      "The release resolves 11 major stability bugs from Beta 1, including lock-screen PIN crashes, Pixel Launcher black screens when moving app icons, and Microsoft Teams setup failures.",
+      "Google advises beta testers who plan to opt out later to reboot once before installing any downgrade OTA to avoid corrupted screen states."
+    ],
+    "body": [
+      "Google has released Android 18 Beta 2 (build DP21.261204.009) for eligible Pixel devices, shifting focus from Beta 1's platform architecture changes to resolving 11 high-visibility stability bugs. Shipping with the December 5, 2026 security patch level, the over-the-air update supports the Pixel 7, Pixel 8, Pixel 9, Pixel 10, and Pixel 11 lineups alongside the Pixel Fold and Pixel Tablet, while dropping the Pixel 6a and older models.",
+      "Top fixes target everyday breakages reported by early adopters. Beta 2 patches a lock-screen crash triggered when entering a device or SIM PIN, resolves a Pixel Launcher bug that crashed to a black screen when moving newly installed app icons across pages, and fixes Microsoft Teams onboarding crashes.",
+      "Google also cleaned up several UI and developer API regressions. Inline replies inside the notification shade no longer get covered by the keyboard or truncated when media controls are active, app bubbles no longer freeze the screen on tap, and Circle to Search stops firing accidentally during back swipes in apps without predictive back gestures. On the API side, Health Connect drops spurious SecurityException errors and ScanResult.getWifiStandard now reports accurate Wi-Fi generations.",
+      "Under the hood, code references in Beta 2 point to upcoming Wi-Fi hotspot device-blocking controls, numbered notification badges, expanded lock-screen shortcut customization, and group-chat support for rear HiLight notifications on newer Pixel hardware. Testers considering opting out of the Android Beta Program should note Google's explicit warning to reboot once before accepting a downgrade OTA to prevent display corruption."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Android 18 Beta 2 Release Snapshot",
+          "headers": [
+            "Attribute",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Build Number",
+              "DP21.261204.009"
+            ],
+            [
+              "Security Patch Level",
+              "December 5, 2026"
+            ],
+            [
+              "Eligible Hardware",
+              "Pixel 7, 8, 9, 10, 11 series, Pixel Fold, Pixel Tablet"
+            ],
+            [
+              "Resolved Bugs",
+              "11 major stability fixes (PIN crash, Launcher, Teams, Bubbles, Wi-Fi API)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Android Developers Release Notes",
+        "url": "https://developer.android.com/about/versions"
+      },
+      {
+        "label": "Android Beta Program for Pixel",
+        "url": "https://www.google.com/android/beta"
+      }
+    ]
+  },
+  {
+    "slug": "stuck-on-windows-11-error-0x800f081f-microsoft-says-run-reinstall-now",
+    "title": "Stuck on Windows 11 Error 0x800f081f? Microsoft Says Run Reinstall Now",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T12:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/windows-11-recovery-laptop.jpg",
+    "imageAlt": "Dark aluminum Windows laptop open on a wooden desk displaying a blue system recovery ring",
+    "excerpt": "Microsoft updated Windows Release Health guidance for PCs still blocked from December security update KB5135566, advising a non-destructive in-place repair reinstall.",
+    "keyTakeaways": [
+      "Windows 11 versions 24H2, 25H2, and 26H2 PCs that installed optional preview updates on or after October 28, 2026 (such as KB5127936) can stall at 99% with error 0x800f081f on December's KB5135566.",
+      "If Microsoft's automated Windows Update self-repair fails to clear the block, updated Windows Release Health guidance instructs users to run an in-place repair reinstall.",
+      "The built-in Recovery feature (Settings > System > Recovery > Fix problems using Windows Update > Reinstall now) refreshes OS files while keeping personal files, apps, and settings intact."
+    ],
+    "body": [
+      "Microsoft has updated its Windows Release Health guidance for Windows 11 PCs still stuck on error code 0x800f081f when attempting to install December 2026 security update KB5135566. While Microsoft pushed an automated Windows Update self-repair earlier in the month, users whose machines remain blocked from receiving December security patches are now advised to run Windows 11's built-in in-place repair reinstall.",
+      "The failure affects Windows 11 versions 24H2, 25H2, and 26H2 on systems that previously installed optional non-security preview updates released on or after October 28, 2026, including KB5127936. On affected machines, KB5135566 downloads normally before hanging at 99% and rolling back with error 0x800f081f, leaving systems exposed to the 1,300-plus vulnerabilities patched in Microsoft's December cycle.",
+      "Crucially, Microsoft's recommended fix is not a clean wipe or factory reset. The Fix problems using Windows Update tool downloads a matching repair image of the current Windows 11 build and refreshes corrupted servicing components in place while preserving user documents, installed desktop apps, and system settings.",
+      "Before starting the repair, back up critical files as standard precaution and ensure the laptop is plugged into AC power. Once the in-place refresh completes and reboots, re-run Windows Update to confirm KB5135566 installs cleanly."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How to Clear Windows 11 Error 0x800f081f Without Wiping Files",
+          "items": [
+            {
+              "date": "Step 1",
+              "title": "Retry Windows Update First",
+              "detail": "Open Settings > Windows Update and check for updates to trigger Microsoft's automated servicing self-repair."
+            },
+            {
+              "date": "Step 2",
+              "title": "Run Built-In In-Place Repair",
+              "detail": "If 0x800f081f persists, go to Start > Settings > System > Recovery, locate Fix problems using Windows Update, and click Reinstall now."
+            },
+            {
+              "date": "Step 3",
+              "title": "Verify KB5135566 Installation",
+              "detail": "After the non-destructive refresh reboots (files and apps stay intact), check Windows Update history to confirm December security update KB5135566 applied."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Windows 11 Release Health Dashboard",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/"
+      },
+      {
+        "label": "Microsoft Support: Fix Issues by Reinstalling Windows",
+        "url": "https://support.microsoft.com/en-us/windows/fix-issues-by-reinstalling-the-current-version-of-windows-497ac6da-7cac-4641-82a5-f50398d879a0"
+      }
+    ]
+  },
+  {
     "slug": "apple-declares-iphone-xs-max-obsolete-ending-repairs-7-years-after-sales",
     "title": "Apple Declares iPhone XS Max Obsolete, Ending Repairs 7 Years After Sales",
     "category": "Devices & Gaming",

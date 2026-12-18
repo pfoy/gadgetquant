@@ -1,11 +1,803 @@
 {
-  "fetchedAt": "2026-12-15T20:27:07Z",
+  "fetchedAt": "2026-12-18T12:57:07Z",
   "source": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2026-01-01",
   "start": "2026-01-01",
-  "totalCpsc": 558,
-  "electronicsCount": 170,
-  "batteryRecallCount": 92,
+  "totalCpsc": 576,
+  "electronicsCount": 177,
+  "batteryRecallCount": 97,
   "recalls": [
+    {
+      "recallNumber": "27138",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+      "title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+      "description": "This recall involves Arbor Scientific Digital Stopwatch Timers, Model 52-3200 and Digital Calipers, Model 01-1030.  The Digital Stopwatch Timers come in white and have red buttons and yellow cords. The digital calipers are approximately 9.25 in length and come in black with a stainless-steel ruler. ",
+      "hazard": "The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+      "batteryRelated": true,
+      "matches": {
+        "title": [
+          "batteries",
+          "battery",
+          "button cell"
+        ],
+        "hazard": [
+          "batteries",
+          "button cell"
+        ]
+      },
+      "categories": [],
+      "product": "Arbor Scientific Digital Stopwatch Timers and Digital Calipers",
+      "units": "About 2,289",
+      "company": "ASI Associate, Inc., dba Arbor Scientific, of Saline, Michigan / Sold Online At:\nArborsci.com from March 2024 through July 2026 for about $9 for the timers and about $35 for the calipers.",
+      "parties": {
+        "Manufacturers": [],
+        "Importers": [
+          "ASI Associate, Inc., dba Arbor Scientific, of Saline, Michigan"
+        ],
+        "Distributors": [],
+        "Retailers": [
+          "Sold Online At:\nArborsci.com from March 2024 through July 2026 for about $9 for the timers and about $35 for the calipers."
+        ]
+      },
+      "official": {
+        "RecallID": 11110,
+        "RecallNumber": "27138",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves Arbor Scientific Digital Stopwatch Timers, Model 52-3200 and Digital Calipers, Model 01-1030.  The Digital Stopwatch Timers come in white and have red buttons and yellow cords. The digital calipers are approximately 9.25 in length and come in black with a stainless-steel ruler. ",
+        "URL": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+        "Title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+        "ConsumerContact": "Arbor Scientific at 800-367.-6695 from 8:30 a.m. to 5 p.m. ET Monday through Friday, by email at helpdesk@arborsci.com or at www.arborsci.com and click “Recall Information” at the top of the page for more information.",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "Arbor Scientific Digital Stopwatch Timers and Digital Calipers",
+            "Description": "",
+            "Model": "",
+            "Type": "Timers",
+            "CategoryID": "2174",
+            "NumberOfUnits": "About 2,289"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Arbor1.jpg?VersionId=RZ42pw_faAI6o.iCBeskOnWiHJGxF0Rg",
+            "Caption": "Recalled Digital Stopwatch Timer (front view)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Arbor2.jpg?VersionId=74_9ZxnuOqEnnxL7l9Uc_n0NPRM5X9f8",
+            "Caption": "Recalled Digital Stopwatch Timer (back view showing battery compartment)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Arbor3.jpg?VersionId=YL7FjH0sOoRBxaVE8M1FbYJgdRSWmeyM",
+            "Caption": "Recalled Digital Caliper (front view)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Arbor4.jpg?VersionId=8lggsJOZwhZuRp9CoZj6cXrqa9Kyr9fp",
+            "Caption": "Recalled Digital Caliper (showing battery compartment)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Arbor5.jpg?VersionId=fSK.YA9yrIu1h5wpIFSbpxe6XQCTDLyc",
+            "Caption": "Recalled Digital Caliper (back view)"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "None reported"
+          }
+        ],
+        "Manufacturers": [],
+        "Retailers": [
+          {
+            "Name": "Sold Online At:\nArborsci.com from March 2024 through July 2026 for about $9 for the timers and about $35 for the calipers.",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [
+          {
+            "Name": "ASI Associate, Inc., dba Arbor Scientific, of Saline, Michigan",
+            "CompanyID": ""
+          }
+        ],
+        "Distributors": [],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "China"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the products immediately and contact Arbor Scientific for a replacement. Consumers will be asked to email helpdesk@arborsci.com with the subject line “Stopwatch Recall” or “Caliper Recall” and include a photograph showing the product being disposed of in the trash. \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Replace"
+          }
+        ]
+      }
+    },
+    {
+      "recallNumber": "27153",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+      "title": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+      "description": "This recall involves CLAM-branded rechargeable hand warmers. The gray with blue hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adjustable-heat hand warmers have LED indicator lights on the hard plastic shell and come with a silicone lanyard.  The white “CLAM” logo is printed on the top of the hand warmers and on the product packaging and model number “OC-H01” on the underside of the unit. ",
+      "hazard": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.",
+      "batteryRelated": true,
+      "matches": {
+        "description": [
+          "batteries",
+          "charging",
+          "led",
+          "lithium",
+          "usb"
+        ],
+        "hazard": [
+          "battery",
+          "lithium"
+        ]
+      },
+      "categories": [],
+      "product": "CLAM Rechargeable Hand Warmers",
+      "units": "About 3,000",
+      "company": "CLAM Outdoors, of Rogers, Minnesota / Sold At:\nScheels, Cabela’s, Dick’s Sporting Goods and other stores nationwide and online at https://clamoutdoors.com from September 2023 through March 2024 for about $50.",
+      "parties": {
+        "Manufacturers": [],
+        "Importers": [],
+        "Distributors": [
+          "CLAM Outdoors, of Rogers, Minnesota"
+        ],
+        "Retailers": [
+          "Sold At:\nScheels, Cabela’s, Dick’s Sporting Goods and other stores nationwide and online at https://clamoutdoors.com from September 2023 through March 2024 for about $50."
+        ]
+      },
+      "official": {
+        "RecallID": 11102,
+        "RecallNumber": "27153",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves CLAM-branded rechargeable hand warmers. The gray with blue hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adjustable-heat hand warmers have LED indicator lights on the hard plastic shell and come with a silicone lanyard.  The white “CLAM” logo is printed on the top of the hand warmers and on the product packaging and model number “OC-H01” on the underside of the unit. ",
+        "URL": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+        "Title": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+        "ConsumerContact": "CLAM Outdoors at 763-231-4120 from 8 a.m. to 5 p.m. ET Monday through Friday, by email at recall@clamoutdoors.com, or online at https://clamoutdoors.com/pages/hand-warmer-recall or https://clamoutdoors.com/ and click on “PRODUCT RECALLS” at the top of the page for more information.",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "CLAM Rechargeable Hand Warmers",
+            "Description": "",
+            "Model": "",
+            "Type": "Electric Blankets/Warmers",
+            "CategoryID": "1923",
+            "NumberOfUnits": "About 3,000"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/CLAM1.png?VersionId=JHC2gw6LvGxwCBWF.OBfrifxNNg4tsZ5",
+            "Caption": "Recalled CLAM Outdoors rechargeable hand warmer"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/CLAM2.jpg?VersionId=zS4mwRGBPz2ajmib1YD2H.tDlfqj5mDy",
+            "Caption": "Model number “OC-H01” is printed on the underside of the recalled CLAM Outdoors rechargeable hand warmers."
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/CLAM3.png?VersionId=p3q2PFXvIGsOI.fpU57kshy9c6DYpLlY",
+            "Caption": "Recalled CLAM Outdoors rechargeable hand warmer – in package"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "None reported"
+          }
+        ],
+        "Manufacturers": [],
+        "Retailers": [
+          {
+            "Name": "Sold At:\nScheels, Cabela’s, Dick’s Sporting Goods and other stores nationwide and online at https://clamoutdoors.com from September 2023 through March 2024 for about $50.",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [],
+        "Distributors": [
+          {
+            "Name": "CLAM Outdoors, of Rogers, Minnesota",
+            "CompanyID": ""
+          }
+        ],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "China"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the recalled hand warmers immediately and contact CLAM Outdoors for a full refund or a $50 store credit. Consumers will be asked to go to https://clamoutdoors.com/pages/hand-warmer-recall  to obtain a claim number and instructions to destroy the hand warmers by writing in permanent marker “Recalled” on the product and send a photo, showing the marked hand warmer and the product’s model to recall@clamoutdoors.com. Consumers should then dispose of the recalled product with the lithium-ion battery, in accordance with applicable local and state hazardous waste regulations. \n\nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Refund"
+          }
+        ]
+      }
+    },
+    {
+      "recallNumber": "27142",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+      "title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+      "description": "This recall involves the S1 Dry Flush Sealing Toilets and S1 Adapter Kits that use a rechargeable lithium-ion battery pack. The toilets and adapter kits are intended for use in RVs, vans, cabins, boats and tiny spaces. The toilets are colored white or gray (sold as “Noir”). The adapter kit components are black in color and are used to convert CompoCloset Cuddy or Cuddy Lite composting toilets into sealing toilets. S1 toilets sold as the 12V version, which have no battery and run directly from 12V power, are not included in this recall.",
+      "hazard": "The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal event, posing a risk of serious injury or death from a fire hazard.",
+      "batteryRelated": true,
+      "matches": {
+        "title": [
+          "adapter"
+        ],
+        "description": [
+          "adapter",
+          "battery",
+          "lithium"
+        ],
+        "hazard": [
+          "adapter",
+          "batteries",
+          "battery",
+          "charging",
+          "lithium"
+        ]
+      },
+      "categories": [],
+      "product": "S1 Dry Flush Sealing Toilets and S1 Adapter Kits",
+      "units": "About 451",
+      "company": "CompoCloset Ltd., of the United Kingdom / Sold Online At:\nCompoCloset.com and kickstarter.com from March 2026 through September 2026 for between $330 and $1,500.",
+      "parties": {
+        "Manufacturers": [
+          "CompoCloset Ltd., of the United Kingdom"
+        ],
+        "Importers": [],
+        "Distributors": [],
+        "Retailers": [
+          "Sold Online At:\nCompoCloset.com and kickstarter.com from March 2026 through September 2026 for between $330 and $1,500."
+        ]
+      },
+      "official": {
+        "RecallID": 11104,
+        "RecallNumber": "27142",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves the S1 Dry Flush Sealing Toilets and S1 Adapter Kits that use a rechargeable lithium-ion battery pack. The toilets and adapter kits are intended for use in RVs, vans, cabins, boats and tiny spaces. The toilets are colored white or gray (sold as “Noir”). The adapter kit components are black in color and are used to convert CompoCloset Cuddy or Cuddy Lite composting toilets into sealing toilets. S1 toilets sold as the 12V version, which have no battery and run directly from 12V power, are not included in this recall.",
+        "URL": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+        "Title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+        "ConsumerContact": "CompoCloset email at s1-support@compocloset.com or online at  https://compocloset.com/pages/recall and click on “Product Recalls” at the top of the page for more information.",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "S1 Dry Flush Sealing Toilets and S1 Adapter Kits",
+            "Description": "",
+            "Model": "",
+            "Type": "Toilets",
+            "CategoryID": "472",
+            "NumberOfUnits": "About 451"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/CompoCloset1.png?VersionId=thtbgpPxA0nwVQNy6xkmZrhJK5ydOLfJ",
+            "Caption": "Recalled CompoCloset S1 Dry Flush Sealing Toilets"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/CompoCloset2.png?VersionId=K7.mWJStZWs73Lh7MwgYcab0JyyQeUWa",
+            "Caption": "Recalled Battery Pack Location in the CompoCloset S1 Dry Flush Sealing Toilets"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/CompoCloset3.jpg?VersionId=G8Bx6ffP4BOMBsQoj87wrUMb6.mpjgVV",
+            "Caption": "Recalled CompoCloset S1 Adapter Kit"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "None reported"
+          }
+        ],
+        "Manufacturers": [
+          {
+            "Name": "CompoCloset Ltd., of the United Kingdom",
+            "CompanyID": ""
+          }
+        ],
+        "Retailers": [
+          {
+            "Name": "Sold Online At:\nCompoCloset.com and kickstarter.com from March 2026 through September 2026 for between $330 and $1,500.",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [],
+        "Distributors": [],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "United States"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal event, posing a risk of serious injury or death from a fire hazard.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the recalled toilets and adapters immediately, unplug them from all power sources and contact CompoCloset for a full refund or repair. Consumers will need to register with CompoCloset at https://compocloset.com/pages/recall.  For a full refund in the form of the original payment, consumers must have purchased the products directly from CompoCloset.com. Owners who received the products as Kickstarter rewards are eligible for a free repair. \n\nFor the repair, CompoCloset will mail consumers both a free 12V bypass cable with a 12V auxiliary plug (cigarette-lighter-style plug), a new battery and instruction manuals. The bypass cable allows the toilet to run on 12V power without the battery. Consumers should dispose of the recalled batteries in accordance with local and state regulations.   \n\nNote: Do not throw the recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Refund"
+          },
+          {
+            "Option": "Repair"
+          }
+        ]
+      }
+    },
+    {
+      "recallNumber": "27145",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+      "title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+      "description": "This recall involves LiCB-branded lithium button cell and coin batteries. The 3V batteries are silver. The CR1225 batteries were sold in a single pack of five batteries and the CR1632 batteries were sold as two packs, each with five batteries. The brand name, “LiCB” and either “CR1225” or “CR1632” are embossed on the battery and printed on the product packaging.\n\n",
+      "hazard": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+      "batteryRelated": true,
+      "matches": {
+        "title": [
+          "batteries",
+          "battery",
+          "button cell"
+        ],
+        "description": [
+          "batteries",
+          "battery",
+          "button cell",
+          "lithium"
+        ],
+        "hazard": [
+          "batteries",
+          "button cell",
+          "lithium"
+        ]
+      },
+      "categories": [],
+      "product": "LiCB Lithium CR1225 Button Cell and CR1632 Coin 3V Batteries",
+      "units": "About 107,701 (including about 94,000 that were previously recalled on May 14, 2026)",
+      "company": "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China / Sold Online At:\nAmazon.com from May 2026 through September 2026 for between $4 and $7.",
+      "parties": {
+        "Manufacturers": [
+          "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China"
+        ],
+        "Importers": [],
+        "Distributors": [],
+        "Retailers": [
+          "Sold Online At:\nAmazon.com from May 2026 through September 2026 for between $4 and $7."
+        ]
+      },
+      "official": {
+        "RecallID": 11105,
+        "RecallNumber": "27145",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves LiCB-branded lithium button cell and coin batteries. The 3V batteries are silver. The CR1225 batteries were sold in a single pack of five batteries and the CR1632 batteries were sold as two packs, each with five batteries. The brand name, “LiCB” and either “CR1225” or “CR1632” are embossed on the battery and printed on the product packaging.\n\n",
+        "URL": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+        "Title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+        "ConsumerContact": "LiCB by email at LiCBCoinBatteryrecall@outlook.com",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "LiCB Lithium CR1225 Button Cell and CR1632 Coin 3V Batteries",
+            "Description": "",
+            "Model": "",
+            "Type": "Adapter/Power Supply/Charger/Battery",
+            "CategoryID": "1808",
+            "NumberOfUnits": "About 107,701 (including about 94,000 that were previously recalled on May 14, 2026)"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/LiCB1.png?VersionId=Wo5pqzI9qtpj8BS0UJSjmu8R9VW9cCjP",
+            "Caption": "Recalled LiCB CR1225 and CR1632 3V Batteries"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "None reported"
+          }
+        ],
+        "Manufacturers": [
+          {
+            "Name": "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China",
+            "CompanyID": ""
+          }
+        ],
+        "Retailers": [
+          {
+            "Name": "Sold Online At:\nAmazon.com from May 2026 through September 2026 for between $4 and $7.",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [],
+        "Distributors": [],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "China"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the batteries immediately, place them in an area that children cannot access and contact LiCB for a full refund. Consumers should dispose of the batteries according to local hazardous waste guidelines.   \n\n\nNote: Button cell and coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Refund"
+          }
+        ]
+      }
+    },
+    {
+      "recallNumber": "27146",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "title": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+      "description": "This recall involves NIOIIKIT rocking chairs model number: RC-01, SKU: CZRC-001FN. The chairs come in black, dark gray, green, ivory, khaki, light blue, light gray, olive green, orange, pink and yellow. The rocking chairs have an upholstered seat and back with a black metal frame connecting the seat to two wooden rocking feet. The model number is located on the outer packaging on the chair. If the outer packaging has already been discarded, consumers can check if their chair is included in this recall by looking for the product label on the chair. Any chair without a product label is included in the recall.",
+      "hazard": "The chairs can collapse during use, posing a risk of serious injury or death from a fall.",
+      "batteryRelated": false,
+      "matches": {
+        "description": [
+          "light"
+        ]
+      },
+      "categories": [],
+      "product": "NIOIIKIT Rocking Chairs",
+      "units": "About 4,471",
+      "company": "Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China / Sold Online At:\nAmazon.com from July 2025 through November 2025 for between $100 and $230.",
+      "parties": {
+        "Manufacturers": [],
+        "Importers": [
+          "Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China"
+        ],
+        "Distributors": [],
+        "Retailers": [
+          "Sold Online At:\nAmazon.com from July 2025 through November 2025 for between $100 and $230."
+        ]
+      },
+      "official": {
+        "RecallID": 11111,
+        "RecallNumber": "27146",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves NIOIIKIT rocking chairs model number: RC-01, SKU: CZRC-001FN. The chairs come in black, dark gray, green, ivory, khaki, light blue, light gray, olive green, orange, pink and yellow. The rocking chairs have an upholstered seat and back with a black metal frame connecting the seat to two wooden rocking feet. The model number is located on the outer packaging on the chair. If the outer packaging has already been discarded, consumers can check if their chair is included in this recall by looking for the product label on the chair. Any chair without a product label is included in the recall.",
+        "URL": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+        "Title": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+        "ConsumerContact": "NIOIIKIT at NIOIIKIT-chair-recall@outlook.com ",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "NIOIIKIT Rocking Chairs",
+            "Description": "",
+            "Model": "",
+            "Type": "Rocking Chair",
+            "CategoryID": "239",
+            "NumberOfUnits": "About 4,471"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/NIOIIKIT1.jpg?VersionId=oSuJ0wi8jJy9yVlbqKhbbCYjDbwhLmAZ",
+            "Caption": "Recalled NIOIIKIT Rocking Chairs (Black, Ivory, Khaki and Light Blue)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/NIOIIKIT2.jpg?VersionId=ne6jF46r8mziRNANHCAYe21jDAEio5cS",
+            "Caption": "Recalled NIOIIKIT Rocking Chairs (Light Gray, Olive Green, Orange and Pink)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/NIOIIKIT3.jpg?VersionId=d5wsDRD38Qd44rksfRYLx_BEy0JTI7z8",
+            "Caption": "Recalled NIOIIKIT Rocking Chairs (Label)"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "Twenty-seven reports of the rocking chairs collapsing while in use. Four injuries have been reported including contusions to the head."
+          }
+        ],
+        "Manufacturers": [],
+        "Retailers": [
+          {
+            "Name": "Sold Online At:\nAmazon.com from July 2025 through November 2025 for between $100 and $230.",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [
+          {
+            "Name": "Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China",
+            "CompanyID": ""
+          }
+        ],
+        "Distributors": [],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "China"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The chairs can collapse during use, posing a risk of serious injury or death from a fall.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the recalled rocking chairs immediately, dispose of them and contact NIOIIKIT for a full refund."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Refund"
+          }
+        ]
+      }
+    },
+    {
+      "recallNumber": "27148",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+      "title": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+      "description": "This recall involves Funride 36V 500W Electric Youth All-Terrain Vehicles (ATVs), sold under Wayfair SKU FNOI1002. The youth ATVs come in blue, black, red, and red/black colors. The youth ATVs do not have any distinguishing labels. ",
+      "hazard": "The recalled youth ATVs violate the federal mandatory ATV safety standard, posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard.  \n\n\nAdditionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+      "batteryRelated": false,
+      "matches": {
+        "title": [
+          "light"
+        ]
+      },
+      "categories": [],
+      "product": "Funride Youth All-Terrain Vehicles (ATVs)",
+      "units": "About 150",
+      "company": "Right Way Light, LLC, of Denver, Colorado / Sold Online At:\nWayfair.com from September 2025 through May 2026 for about $560.",
+      "parties": {
+        "Manufacturers": [],
+        "Importers": [
+          "Right Way Light, LLC, of Denver, Colorado"
+        ],
+        "Distributors": [],
+        "Retailers": [
+          "Sold Online At:\nWayfair.com from September 2025 through May 2026 for about $560."
+        ]
+      },
+      "official": {
+        "RecallID": 11117,
+        "RecallNumber": "27148",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves Funride 36V 500W Electric Youth All-Terrain Vehicles (ATVs), sold under Wayfair SKU FNOI1002. The youth ATVs come in blue, black, red, and red/black colors. The youth ATVs do not have any distinguishing labels. ",
+        "URL": "https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+        "Title": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+        "ConsumerContact": "Right Way Light at 917-204-9896 from 9 a.m. to 5 p.m. ET Monday through Friday, or email joyracer@163.com.",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "Funride Youth All-Terrain Vehicles (ATVs)",
+            "Description": "",
+            "Model": "",
+            "Type": "All Terrain Vehicles (ATVs)",
+            "CategoryID": "1817",
+            "NumberOfUnits": "About 150"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Right1.png?VersionId=7tEkfKglXJJprlm1nfQNuG0QBpMevk5D",
+            "Caption": "Recalled Funride Youth ATV, SKU FNOI1002 (black)"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/Right2.png?VersionId=1F_sc5CTTRUWOgSxyQQBbvlCfIcYXUNF",
+            "Caption": "Recalled Funride Youth ATV, SKU FNOI1002 (blue)"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "None reported"
+          }
+        ],
+        "Manufacturers": [],
+        "Retailers": [
+          {
+            "Name": "Sold Online At:\nWayfair.com from September 2025 through May 2026 for about $560.",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [
+          {
+            "Name": "Right Way Light, LLC, of Denver, Colorado",
+            "CompanyID": ""
+          }
+        ],
+        "Distributors": [],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "China"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The recalled youth ATVs violate the federal mandatory ATV safety standard, posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard.  \n\n\nAdditionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the recalled youth ATVs immediately and contact Right Way Light for a full refund. Consumers will be asked to call 917-204-9896 or email joyracer@163.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up and transportation."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Refund"
+          }
+        ]
+      }
+    },
+    {
+      "recallNumber": "27149",
+      "date": "2026-12-17",
+      "url": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+      "title": "There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+      "description": "This recall involves OuMuaMua Luau Tiki Bar Banners with LED light strips. The banners have colorful tropical graphics, Tiki masks and the words \"TIKI BAR\" in large red letters. The LED light strips are attached along the top and bottom edges of the banners with two pre-installed CR2032 batteries. The banners do not have any brand identification or model numbers printed on them. The retail packaging bears an Amazon FNSKU barcode label “X0047OA3E9”.",
+      "hazard": "The banners violate the mandatory safety standard for consumer products with button cell and coin batteries because the lithium coin batteries for the LED light strips can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+      "batteryRelated": true,
+      "matches": {
+        "title": [
+          "batteries",
+          "battery",
+          "light"
+        ],
+        "description": [
+          "batteries",
+          "led",
+          "light"
+        ],
+        "hazard": [
+          "batteries",
+          "button cell",
+          "led",
+          "light",
+          "lithium"
+        ]
+      },
+      "categories": [],
+      "product": "OuMuaMua Luau Tiki Bar Banners with LED Light Strips",
+      "units": "About 4,596",
+      "company": "Sold Online At:\nAmazon.com from June 2024 through September 2025 for about $16. / Hangzhou Shuairun Technology Co., Ltd. dba There For You, of China",
+      "parties": {
+        "Manufacturers": [],
+        "Importers": [],
+        "Distributors": [],
+        "Retailers": [
+          "Sold Online At:\nAmazon.com from June 2024 through September 2025 for about $16.",
+          "Hangzhou Shuairun Technology Co., Ltd. dba There For You, of China"
+        ]
+      },
+      "official": {
+        "RecallID": 11114,
+        "RecallNumber": "27149",
+        "RecallDate": "2026-12-17T00:00:00",
+        "Description": "This recall involves OuMuaMua Luau Tiki Bar Banners with LED light strips. The banners have colorful tropical graphics, Tiki masks and the words \"TIKI BAR\" in large red letters. The LED light strips are attached along the top and bottom edges of the banners with two pre-installed CR2032 batteries. The banners do not have any brand identification or model numbers printed on them. The retail packaging bears an Amazon FNSKU barcode label “X0047OA3E9”.",
+        "URL": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+        "Title": "There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+        "ConsumerContact": "There For You at 888-370-6610 from 10 a.m. to 6 p.m. ET Monday through Friday, email at oumuamua.recall@guasslee.com or online at www.guasslee.com for more information.",
+        "LastPublishDate": "2026-12-17T00:00:00",
+        "Products": [
+          {
+            "Name": "OuMuaMua Luau Tiki Bar Banners with LED Light Strips",
+            "Description": "",
+            "Model": "",
+            "Type": "Electric holiday decorations (excl. Christmas tree lights)",
+            "CategoryID": "288",
+            "NumberOfUnits": "About 4,596"
+          }
+        ],
+        "Inconjunctions": [],
+        "Images": [
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/There1.jpg?VersionId=xdt8WiDEOUDluci7nmd21ArsRp0j5JQm",
+            "Caption": "Recalled OuMuaMua Luau Tiki Bar Banner with LED Light Strip - Front view"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/There2.jpg?VersionId=y4EDchdMlUl0TIG8qEriHheoNgJJsoMp",
+            "Caption": "Recalled OuMuaMua Luau Tiki Bar Banner with LED Light Strip - Close-up of the Amazon FNSKU label (X0047OA3E9) on the retail packaging, circled in red for identification"
+          },
+          {
+            "URL": "https://www.cpsc.gov/s3fs-public/There3.jpg?VersionId=TEzzJ2_dtPADXkd3E_EMduRS7J3fYY4M",
+            "Caption": "Recalled OuMuaMua Luau Tiki Bar Banner with LED Light Strip - battery compartment showing the two included CR2032 coin batteries"
+          }
+        ],
+        "Injuries": [
+          {
+            "Name": "None reported"
+          }
+        ],
+        "Manufacturers": [],
+        "Retailers": [
+          {
+            "Name": "Sold Online At:\nAmazon.com from June 2024 through September 2025 for about $16.",
+            "CompanyID": ""
+          },
+          {
+            "Name": "Hangzhou Shuairun Technology Co., Ltd. dba There For You, of China",
+            "CompanyID": ""
+          }
+        ],
+        "Importers": [],
+        "Distributors": [],
+        "SoldAtLabel": null,
+        "ManufacturerCountries": [
+          {
+            "Country": "China"
+          }
+        ],
+        "ProductUPCs": [],
+        "Hazards": [
+          {
+            "Name": "The banners violate the mandatory safety standard for consumer products with button cell and coin batteries because the lithium coin batteries for the LED light strips can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+            "HazardType": "",
+            "HazardTypeID": ""
+          }
+        ],
+        "Remedies": [
+          {
+            "Name": "Consumers should stop using the recalled banners immediately and contact There For You for a full refund. Consumers should write “RECALLED” in permanent marker on the banner, throw the product away and email a photo of the disposed product to oumuamua.recall@guasslee.com. \n\n\nNote: Coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+          }
+        ],
+        "RemedyOptions": [
+          {
+            "Option": "Refund"
+          }
+        ]
+      }
+    },
     {
       "recallNumber": "27131",
       "date": "2026-12-10",
