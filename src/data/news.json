@@ -1,5 +1,279 @@
 [
   {
+    "slug": "micron-posts-86-7-percent-gross-margin-as-ai-memory-demand-sells-out-2027",
+    "title": "Micron Posts 86.7% Gross Margin as AI Memory Demand Sells Out 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-18T23:29:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/micron-dram-memory-module.jpg",
+    "imageAlt": "Macro view of semiconductor DRAM memory silicon array",
+    "imageCredit": {
+      "text": "Photo: ArnoldReinhold, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:16K_DRAM_array.agr.jpg"
+    },
+    "excerpt": "Micron's Q1 FY2027 SEC filing reports $63.61 billion in revenue (+366% YoY), $47.21 billion in net income, and sold-out memory supply through calendar 2027.",
+    "keyTakeaways": [
+      "Micron Technology posted a historic 86.7% GAAP gross margin (87.0% non-GAAP) in Q1 FY2027 ended December 3, 2026, up from 56.0% a year earlier.",
+      "Quarterly revenue rose 366% year-over-year to $63.61 billion (from $13.64B) with $47.21 billion in net income and $68.0 billion Q2 guidance.",
+      "CEO Sanjay Mehrotra confirmed Micron is completely sold out for calendar year 2027 with roughly half of 2028 supply already booked and $172 billion in long-term obligations."
+    ],
+    "body": [
+      "Micron Technology has reported a historic 86.7% GAAP gross margin (87.0% non-GAAP) for its first fiscal quarter of 2027 ended December 3, 2026, illustrating why DRAM, HBM, and SSD prices have climbed sharply across consumer PCs and smartphones. Quarterly revenue jumped 366% year-over-year to $63.61 billion, up from $13.64 billion a year earlier, while net income reached $47.21 billion ($39.93 non-GAAP diluted EPS).",
+      "For Q2 FY2027, Micron guided revenue to roughly $68.0 billion (plus or minus $1.5 billion) with gross margins holding near 87%. CEO Sanjay Mehrotra confirmed that surging data-center high-bandwidth memory (HBM) and server DRAM orders have completely sold out Micron's wafer supply for all of calendar year 2027, with roughly half of 2028 capacity already committed.",
+      "Long-term customer agreements (LTAs) pushed Micron's remaining performance obligations to approximately $172 billion at minimum price floors. Even as sequential DRAM and NAND price increases began moderating into the low-double-digit to low-20% range, Micron's gross margins now rival top enterprise software companies.",
+      "For consumer PC builders and laptop buyers, Micron's sold-out 2027 book explains why desktop GPU shipments fell 9.9% in Q3 2026 and U.S. computer prices rose 10.5% over the past year. Compare semiconductor R&D and profit margins across Nvidia, Apple, AMD, Intel, and Qualcomm on GadgetQuant's SEC Companies Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Micron Technology Q1 FY2027 (Ended Dec 3, 2026) Financial Snapshot",
+          "headers": [
+            "Metric",
+            "Q1 FY2027",
+            "Prior Year / Context"
+          ],
+          "rows": [
+            [
+              "Revenue",
+              "$63.61 billion",
+              "$13.64B (+366% YoY)"
+            ],
+            [
+              "GAAP / Non-GAAP Gross Margin",
+              "86.7% / 87.0%",
+              "Up from 56.0% YoY"
+            ],
+            [
+              "Net Income / Non-GAAP EPS",
+              "$47.21B / $39.93",
+              "+801% YoY net income"
+            ],
+            [
+              "Q2 FY2027 Guidance",
+              "$68.0B (+/- $1.5B)",
+              "Gross margin ~87%"
+            ],
+            [
+              "Supply & Backlog",
+              "Sold out for 2027",
+              "$172B LTA obligations; ~50% of 2028 booked"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR Micron Technology (MU) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000723125"
+      },
+      {
+        "label": "Micron Investor Relations",
+        "url": "https://investors.micron.com/"
+      }
+    ]
+  },
+  {
+    "slug": "apple-patches-macos-27-3-flaw-that-let-apps-read-keychain-master-keys",
+    "title": "Apple Patches macOS 27.3 Flaw That Let Apps Read Keychain Master Keys",
+    "category": "Device Security",
+    "publishedAt": "2026-12-18T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/macos-keychain-macbook.jpg",
+    "imageAlt": "Apple MacBook aluminum laptop showing macOS hardware design",
+    "imageCredit": {
+      "text": "Photo: Maurizio Pesce, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_MacBook_(16746112464).jpg"
+    },
+    "excerpt": "Apple's macOS 27.3, Tahoe 26.7.4, and Sequoia 15.8.4 updates close a legacy CSSM API bug in securityd that exposed System Keychain VPN and Active Directory secrets without prompts.",
+    "keyTakeaways": [
+      "Apple patched a high-severity System Keychain flaw across macOS Golden Gate 27.3, macOS Tahoe 26.7.4, and macOS Sequoia 15.8.4 in its mid-December security release.",
+      "Publicly detailed by security engineer Nicolas Seriot, the bug let local processes query the legacy CSSM API in securityd to read the System Keychain master key without expected authorization prompts.",
+      "System-level secrets such as VPN passwords, Active Directory bindings, and machine certificates were at risk, while Apple's modern Passwords app and iCloud Keychain remained isolated."
+    ],
+    "body": [
+      "Apple has closed a high-severity macOS security flaw that allowed local processes to extract the System Keychain master key directly from the background securityd daemon without triggering expected authorization prompts. The fix ships across macOS Golden Gate 27.3, macOS Tahoe 26.7.4, and macOS Sequoia 15.8.4.",
+      "Detailed publicly by security engineer Nicolas Seriot, the weakness lived inside Apple's legacy Common Security Services Manager (CSSM) API. By abusing that older interface against securityd, an unauthorized local app or attacker with user-level execution could obtain the master key protecting the System Keychain.",
+      "With the System Keychain master key exposed, attackers could decrypt sensitive machine-level credentials including corporate VPN passwords, Active Directory binding credentials, Wi-Fi enterprise secrets, and system certificates. Apple's newer consumer-facing Passwords app and iCloud Keychain were largely shielded because they rely on separate sandboxed data-protection containers.",
+      "Mac owners and enterprise fleet administrators should install macOS 27.3, 26.7.4, or 15.8.4 immediately via System Settings > General > Software Update and verify active Apple security advisories on GadgetQuant's live CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "macOS System Keychain Master Key Patch Matrix",
+          "headers": [
+            "Attribute",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Patched macOS Builds",
+              "macOS 27.3, macOS Tahoe 26.7.4, macOS Sequoia 15.8.4"
+            ],
+            [
+              "Root Cause",
+              "Legacy CSSM API in securityd exposed System Keychain master key"
+            ],
+            [
+              "At-Risk Secrets",
+              "VPN passwords, Active Directory credentials, system certificates"
+            ],
+            [
+              "Isolated / Protected",
+              "Modern Apple Passwords app and iCloud Keychain containers"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Security Releases Portal",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      {
+        "label": "Apple Platform Security Guide",
+        "url": "https://support.apple.com/guide/security/welcome/web"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-and-nvidia-bring-hdr10-plus-gaming-to-geforce-now-in-early-2027",
+    "title": "Samsung and Nvidia Bring HDR10+ Gaming to GeForce NOW in Early 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-18T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/samsung-hdr10-gaming-tv.jpg",
+    "imageAlt": "Samsung flat-screen television display setup in a living room",
+    "imageCredit": {
+      "text": "Photo: Greg200906, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_photo_of_a_Samsung_TV_with_a_LG_DVD_player_playing_a_CD_Audio.jpg"
+    },
+    "excerpt": "GeForce NOW becomes the first cloud gaming platform to support HDR10+ GAMING and HDR10+ ADAPTIVE, bringing per-frame dynamic HDR to Samsung TVs without a local PC.",
+    "keyTakeaways": [
+      "Samsung and Nvidia announced on December 17-18, 2026 that HDR10+ GAMING and HDR10+ ADAPTIVE will roll out on GeForce NOW in the first half of 2027.",
+      "The integration makes Nvidia GeForce NOW the first cloud gaming service to support HDR10+ GAMING, eliminating the requirement for a local discrete gaming PC.",
+      "HDR10+ GAMING performs real-time per-frame dynamic tone mapping without manual sliders, while HDR10+ ADAPTIVE tunes picture brightness using the TV's ambient light sensor."
+    ],
+    "body": [
+      "Samsung Electronics and Nvidia have announced a partnership to bring HDR10+ GAMING and HDR10+ ADAPTIVE to Nvidia GeForce NOW in the first half of 2027, making GeForce NOW the first cloud gaming platform to support the dynamic HDR format. Previously, gamers needed a local Windows PC with a compatible discrete GPU to output HDR10+ GAMING metadata to supported televisions and monitors.",
+      "By moving HDR10+ encoding into GeForce NOW's cloud server stack, owners of compatible Samsung TVs using the built-in Samsung Gaming Hub will be able to stream supported PC titles with automatic per-frame tone mapping over a standard internet connection, bypassing local GPU hardware entirely.",
+      "HDR10+ GAMING analyzes scene brightness and contrast dynamically on every frame to preserve highlight and shadow detail without forcing players to tweak in-game HDR calibration sliders. Paired with HDR10+ ADAPTIVE, compatible TVs also read room lighting through their built-in ambient light sensors to keep dark scenes legible during daytime play.",
+      "The rollout arrives at a moment when surging memory and graphics card prices are pushing budget-conscious gamers toward cloud streaming and living-room TV hubs. Compare display pixel density and viewing distance math for 4K TVs and monitors in GadgetQuant's Display PPI Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung and Nvidia GeForce NOW HDR10+ Rollout Overview",
+          "headers": [
+            "Feature",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Launch Window",
+              "First half of 2027"
+            ],
+            [
+              "Supported Standards",
+              "HDR10+ GAMING and HDR10+ ADAPTIVE"
+            ],
+            [
+              "Hardware Requirement",
+              "Compatible Samsung TV via Gaming Hub (no local gaming PC needed)"
+            ],
+            [
+              "Dynamic Optimization",
+              "Real-time per-frame tone mapping + ambient room light sensor tuning"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Samsung Global Newsroom",
+        "url": "https://news.samsung.com/global/"
+      },
+      {
+        "label": "NVIDIA GeForce NOW Official Site",
+        "url": "https://www.nvidia.com/en-us/geforce-now/"
+      }
+    ]
+  },
+  {
+    "slug": "delaware-judge-slashes-110-7m-patent-verdict-against-apple-down-to-2-dollars",
+    "title": "Delaware Judge Slashes $110.7M Patent Verdict Against Apple Down to $2",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-18T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/delaware-federal-courthouse.jpg",
+    "imageAlt": "Wooden judicial gavel resting on a courtroom bench",
+    "imageCredit": {
+      "text": "Photo: Joe Gratz, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+    },
+    "excerpt": "U.S. District Judge Maryellen Noreika upheld infringement of TOT Power Control's 3G wireless patent but threw out the $110.7M jury award as guesswork, substituting $2 in nominal damages.",
+    "keyTakeaways": [
+      "U.S. District Judge Maryellen Noreika cut a mid-2025 Delaware federal jury's $110.7 million patent damages verdict against Apple down to $2 in nominal damages.",
+      "The original verdict awarded Spanish licensing firm TOT Power Control $0.25 per unit across hundreds of millions of iPhones, iPads, and Apple Watches using Qualcomm 3G baseband chips.",
+      "Judge Noreika left the infringement finding intact but ruled TOT's damages math relied on guesswork by bundling multi-patent portfolio value into a single infringed claim."
+    ],
+    "body": [
+      "U.S. District Judge Maryellen Noreika in Delaware has slashed a $110.7 million patent infringement verdict against Apple down to $2 in nominal damages, handing Apple a decisive post-trial victory in its long-running wireless dispute with Spanish licensing firm TOT Power Control. The ruling substitutes $1 in nominal compensatory damages and $1 in nominal supplemental damages while denying TOT's requests for ongoing royalties and interest.",
+      "In mid-2025, a federal jury concluded that Apple infringed a TOT Power Control patent covering 3G wireless power management inside hundreds of millions of iPhones, iPads, and Apple Watches equipped with Qualcomm baseband modems. Jurors had calculated the $110.7 million figure using a $0.25-per-unit running royalty.",
+      "While Judge Noreika declined to overturn the jury's underlying infringement finding, she threw out the monetary award entirely. In her order, the court found that TOT's damages calculation rested on speculation and guesswork because its licensing evidence failed to isolate the standalone economic value of the single infringed patent from broader multi-patent packages.",
+      "The decision reinforces strict federal apportionment rules in high-volume consumer electronics patent litigation, where plaintiffs claiming fractional per-device royalties across hundreds of millions of smartphones must prove the exact incremental value of a single claimed wireless feature."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TOT Power Control v. Apple Post-Trial Ruling Summary",
+          "headers": [
+            "Element",
+            "Jury Verdict (Mid-2025)",
+            "Judge Noreika Order (Dec 2026)"
+          ],
+          "rows": [
+            [
+              "Infringement Finding",
+              "Infringed 3G power-control patent",
+              "Upheld (left intact)"
+            ],
+            [
+              "Damages Award",
+              "$110.7 million ($0.25 / unit)",
+              "$2 nominal ($1 compensatory + $1 supplemental)"
+            ],
+            [
+              "Ongoing Royalties / Interest",
+              "Requested by TOT Power Control",
+              "Denied"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. District Court for the District of Delaware",
+        "url": "https://www.ded.uscourts.gov/"
+      },
+      {
+        "label": "SEC EDGAR Apple Inc. (AAPL) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000320193"
+      }
+    ]
+  },
+  {
     "slug": "commerce-adds-47-entities-including-megaspeed-indonesia-to-export-list",
     "title": "Commerce Adds 47 Entities Including Megaspeed Indonesia to Export List",
     "category": "Silicon & Chips",
