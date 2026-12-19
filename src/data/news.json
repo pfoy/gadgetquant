@@ -1,5 +1,207 @@
 [
   {
+    "slug": "jaguar-makes-i-pace-battery-charge-caps-permanent-over-lg-cell-fire-risk",
+    "title": "Jaguar Makes I-Pace Battery Charge Caps Permanent Over LG Cell Fire Risk",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-19T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/jaguar-ipace-ev-battery.jpg",
+    "imageAlt": "Electric vehicle fast-charging bay at a highway charging station",
+    "imageCredit": {
+      "text": "Photo: Cayambe, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Aire_de_Saverne_Eckartswiller,_station_de_recharge_%C3%A9lectrique.jpg"
+    },
+    "excerpt": "Jaguar is converting interim 90% and 70-80% software state-of-charge caps on 2019-2024 I-Pace EVs with LG Energy Solution cells into permanent limits instead of full pack swaps.",
+    "keyTakeaways": [
+      "Jaguar is notifying affected 2019-2024 I-Pace EV owners that interim software battery charge caps rolled out under recall campaigns H570, H571, and H441 are being made permanent.",
+      "High-voltage packs supplied by LG Energy Solution carry an internal short-circuit defect such as folded anode tabs that can trigger thermal overload, smoke, or vehicle fires.",
+      "Nearly 18,000 UK drivers and thousands of owners globally face permanent range reductions (capped at 90%, or 70-80% when cell anomalies are flagged) alongside outdoor parking advisories."
+    ],
+    "body": [
+      "Jaguar has begun notifying owners of recalled 2019 through 2024 I-Pace electric vehicles that software battery charge caps originally introduced as an interim safety measure are becoming permanent. Rather than performing physical high-voltage battery pack replacements across all affected vehicles, Jaguar is keeping state-of-charge restrictions locked in place to mitigate thermal runaway risks in cells built by LG Energy Solution.",
+      "Under recall campaigns tracked by regulators including the U.S. NHTSA and UK DVSA (including H570, H571, and H441), investigators traced sudden overheating and fire incidents to manufacturing defects inside LG Energy Solution lithium-ion cells, such as folded anode tabs capable of causing internal short circuits.",
+      "Jaguar's diagnostic software initially capped charging at 90% maximum capacity and automatically reduced ceilings further to roughly 70% to 80% on vehicles showing anomalous cell behavior. Making those restrictions permanent strips usable range from nearly 18,000 I-Pace owners in the UK alone plus thousands more globally, triggering owner petitions, legal scrutiny, and steep resale depreciation.",
+      "Affected drivers have also been advised to park outdoors and away from homes or garages while safety oversight continues. Explore lithium-ion thermal runaway physics and consumer battery recalls across electronics on GadgetQuant's live CPSC Recall Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Jaguar I-Pace Permanent Battery Capacity Cap Summary",
+          "headers": [
+            "Recall Element",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Affected Vehicles",
+              "2019-2024 Jaguar I-Pace EVs with LG Energy Solution packs"
+            ],
+            [
+              "Root Battery Defect",
+              "Manufacturing defects (e.g., folded anode tab) causing internal shorts"
+            ],
+            [
+              "Recall Campaigns",
+              "H570, H571, H441 (overseen by NHTSA / DVSA)"
+            ],
+            [
+              "Permanent Charge Limits",
+              "90% standard cap; drops to ~70-80% if cell anomalies are flagged"
+            ],
+            [
+              "Owner Impact",
+              "~18,000 UK vehicles + thousands globally; outdoor parking guidance"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHTSA Vehicle Recalls Portal",
+        "url": "https://www.nhtsa.gov/recalls"
+      },
+      {
+        "label": "UK DVSA Vehicle Recalls Database",
+        "url": "https://www.check-vehicle-recalls.service.gov.uk/"
+      }
+    ]
+  },
+  {
+    "slug": "soaring-ram-contracts-push-apple-lpddr5x-bills-to-2-dollars-per-gb-for-2027",
+    "title": "Soaring RAM Contracts Push Apple LPDDR5X Bills to $2 Per GB for 2027",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-19T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/apple-lpddr5x-memory-chip.jpg",
+    "imageAlt": "Close-up of a Samsung surface-mount DRAM memory chip on a circuit board",
+    "imageCredit": {
+      "text": "Photo: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_PowerShot_S45_-_main_board_-_Samsung_K4S283233F_-MN1L-4829.jpg"
+    },
+    "excerpt": "Apple's 2027 supplier deals reportedly lift LPDDR5X RAM to $2.00/GB and NAND flash to $0.33/GB, a 30% to 40% jump as AI data centers squeeze mobile memory supply.",
+    "keyTakeaways": [
+      "Reports indicate Apple agreed to early 2027 memory contracts with suppliers including Samsung that push LPDDR5X mobile RAM to roughly $2.00 per GB and NAND flash to about $0.33 per GB.",
+      "Those rates represent a 30% to 40% increase over prior baseline contracts as AI server HBM and DRAM demand absorbs global wafer capacity.",
+      "Apple CEO John Ternus described component cost surges as unprecedented, with baseline price adjustments hitting Macs, iPads, and select iPhone tiers heading into 2027."
+    ],
+    "body": [
+      "The global AI memory shortage is hitting flagship smartphone bills of materials directly, with supply-chain reports indicating Apple has signed early 2027 memory contracts with suppliers including Samsung that lift LPDDR5X RAM costs to roughly $2.00 per gigabyte and NAND flash to about $0.33 per gigabyte. That marks a 30% to 40% step-up from prior baseline pricing.",
+      "The spike reflects fierce competition for wafer starts across Samsung, SK Hynix, and Micron, which recently posted an 86.7% gross margin after selling out its 2027 memory supply to hyperscale AI data centers. Even Apple, historically insulated by multi-year volume prepayments, has felt the pinch.",
+      "Apple executives including CEO John Ternus have characterized recent component cost increases as unprecedented, noting that higher memory bills have pressured hardware margins and contributed to baseline price adjustments across select Mac, iPad, and iPhone configurations ahead of 2027 product refreshes.",
+      "Smaller smartphone and PC vendors face an even steeper squeeze: global smartphone average selling prices are climbing, and some budget hardware makers are reportedly testing recycled or reballed DRAM chips to protect retail price points. Model how higher launch prices affect multi-year upgrade math in GadgetQuant's Device TCO Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Reported Early 2027 Mobile Memory Contract Cost Shift",
+          "headers": [
+            "Component",
+            "Reported 2027 Contract Rate",
+            "Supply Context"
+          ],
+          "rows": [
+            [
+              "LPDDR5X Mobile RAM",
+              "~$2.00 per GB",
+              "+30% to 40% vs prior baseline contracts"
+            ],
+            [
+              "NAND Flash Storage",
+              "~$0.33 per GB",
+              "Tightened by enterprise AI SSD demand"
+            ],
+            [
+              "Primary Industry Driver",
+              "Hyperscale HBM & Server DRAM",
+              "Micron sold out for 2027; Samsung hiking 2027 rates"
+            ],
+            [
+              "Downstream Device Impact",
+              "Higher ASPs across phones/PCs",
+              "Select Apple tier hikes; budget OEMs testing reballed DRAM"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR Apple Inc. (AAPL) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000320193"
+      },
+      {
+        "label": "Samsung Semiconductor DRAM & NAND Solutions",
+        "url": "https://semiconductor.samsung.com/"
+      }
+    ]
+  },
+  {
+    "slug": "raskin-gives-doj-and-fbi-until-december-30-over-nvidia-smuggling-probe",
+    "title": "Raskin Gives DOJ and FBI Until December 30 Over Nvidia Smuggling Probe",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/fbi-hoover-building-dc.jpg",
+    "imageAlt": "United States Capitol in Washington, D.C., seat of the House Judiciary Committee",
+    "imageCredit": {
+      "text": "Photo: Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Capitol,_Washington,_D.C._USA13.jpg"
+    },
+    "excerpt": "House Judiciary Ranking Member Jamie Raskin demanded briefings and transcribed interviews from DOJ National Security and FBI Counterintelligence officials by December 30.",
+    "keyTakeaways": [
+      "Rep. Jamie Raskin (House Judiciary Ranking Member and incoming Chair) sent a four-page inquiry letter to Attorney General Todd Blanche and FBI Director Kash Patel.",
+      "Raskin demanded formal committee briefings, written explanations, and transcribed interviews with DOJ National Security Division and FBI Counterintelligence leaders by December 30, 2026.",
+      "The inquiry questions why neither the DOJ nor the FBI interviewed Nvidia CEO Jensen Huang or Nvidia staff over Megaspeed-linked China AI chip smuggling allegations."
+    ],
+    "body": [
+      "Representative Jamie Raskin, Ranking Member and incoming Chair of the House Judiciary Committee, has opened a formal congressional inquiry into whether the Department of Justice (DOJ) and FBI prematurely shut down scrutiny of Nvidia CEO Jensen Huang in connection with alleged AI chip smuggling to China. In a four-page letter sent to Attorney General Todd Blanche and FBI Director Kash Patel, Raskin set a December 30, 2026 response deadline.",
+      "Raskin demanded committee briefings, written records, and transcribed interviews with leadership from the DOJ National Security Division and the FBI Counterintelligence and Espionage Division. The letter challenges public statements describing Huang as exonerated, pointing out that Huang testified before Congress that neither the DOJ nor the FBI ever interviewed him or Nvidia personnel regarding diversion networks tied to Singapore cloud operator Megaspeed.",
+      "The inquiry also cites Singaporean investigations into former Megaspeed executive Alice Huang over suspected export-control violations and alleges federal officials declined Singapore's requests for law-enforcement assistance.",
+      "Raskin's December 30 deadline arrives one day before the U.S. Senate Banking Committee's December 31 deadline for Nvidia Board Chair Harvey Jones and General Counsel Tim Teter to confirm January 2027 public testimony, keeping federal export-control oversight squarely in focus for AI server suppliers heading into the new year."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Parallel Congressional Deadlines on Nvidia Chip Export Oversight",
+          "items": [
+            {
+              "date": "Dec 16-17, 2026",
+              "title": "House Judiciary Inquiry Letter Sent",
+              "detail": "Rep. Jamie Raskin demands DOJ National Security and FBI Counterintelligence briefings and records from AG Todd Blanche and FBI Director Kash Patel."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "DOJ & FBI Response Deadline",
+              "detail": "House Judiciary deadline for written explanations and scheduling of transcribed interviews over the stalled Megaspeed-linked probe."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Senate Banking Nvidia Board Deadline",
+              "detail": "Bipartisan deadline for Nvidia Board Chair Harvey Jones and General Counsel Tim Teter to confirm January 2027 public testimony."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "House Judiciary Committee Democrats Official Site",
+        "url": "https://democrats-judiciary.house.gov/"
+      },
+      {
+        "label": "U.S. Department of Justice National Security Division",
+        "url": "https://www.justice.gov/nsd"
+      }
+    ]
+  },
+  {
     "slug": "amd-22-core-medusa-point-zen-6-laptop-chip-hits-21277-on-geekbench-6",
     "title": "AMD 22-Core Medusa Point Zen 6 Laptop Chip Hits 21,277 on Geekbench 6",
     "category": "Silicon & Chips",
