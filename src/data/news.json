@@ -1,5 +1,215 @@
 [
   {
+    "slug": "amd-22-core-medusa-point-zen-6-laptop-chip-hits-21277-on-geekbench-6",
+    "title": "AMD 22-Core Medusa Point Zen 6 Laptop Chip Hits 21,277 on Geekbench 6",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/amd-medusa-point-cpu.jpg",
+    "imageAlt": "Macro silicon die photograph of an AMD Ryzen processor chiplet package",
+    "imageCredit": {
+      "text": "Photo: FritzchensFritz, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSC01868.jpg"
+    },
+    "excerpt": "An early 22-core, 44-thread AMD Medusa Point (Ryzen AI 500) engineering sample capped below 4 GHz scored 21,277 multi-core on Geekbench 6 ahead of CES 2027.",
+    "keyTakeaways": [
+      "An engineering sample of AMD's upcoming 22-core, 44-thread Zen 6 mobile APU codenamed Medusa Point (OPN 100-000001709-21_N_QQ) surfaced on Geekbench 6 scoring 3,105 single-core and 21,277 multi-core.",
+      "Even restricted to a 2.4 GHz base and ~3.95 GHz boost clock, the sample outperformed Intel's 16-core Core Ultra X9 388H (Panther Lake) by roughly 20% in multi-core.",
+      "Topology data points to a 10-core Medusa Point APU die paired with a 12-core Zen 6 CCD (~64 MB L3 cache) alongside integrated RDNA 3.5 Radeon 960M (gfx115E) graphics."
+    ],
+    "body": [
+      "An early engineering sample of AMD's next-generation Zen 6 mobile processor, codenamed Medusa Point and expected to anchor the Ryzen AI 500 lineup, has surfaced in the Geekbench 6 database with 22 cores and 44 threads. Tested on an MDS28 Windows 11 Home reference board under OPN string 100-000001709-21_N_QQ, the chip posted roughly 3,105 points in single-core and 21,277 points in multi-core.",
+      "What stands out is the clock ceiling: because it is an early pre-production sample, the processor ran at a conservative 2.4 GHz base clock and peaked near 3.95 GHz. Even below 4 GHz, its 21,277 multi-core mark landed roughly 20% ahead of Intel's 16-core Core Ultra X9 388H (Panther Lake) and well clear of AMD's outgoing 12-core Ryzen AI 9 HX 470.",
+      "Hardware trackers analyzing the 16-core plus 6-core cluster reporting indicate AMD is combining a base 10-core Medusa Point APU die with a dedicated 12-core Zen 6 compute chiplet (CCD), delivering an estimated 64 MB of total L3 cache (16 MB on the APU die plus 48 MB on the CCD) rather than Geekbench's misreported 192 MB figure. A companion OpenCL listing identifies integrated Radeon 960M graphics (gfx115E), sticking with the RDNA 3.5 architecture.",
+      "Landing weeks ahead of CES 2027, the leak signals AMD is pushing workstation-class core counts into high-end laptops and compact mini-PCs. Compare AMD's audited $8.09 billion R&D budget against Intel and Nvidia on GadgetQuant's SEC Companies Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Leaked AMD Medusa Point (Zen 6 Mobile) Geekbench 6 Snapshot",
+          "headers": [
+            "Parameter",
+            "Leaked Sample Value"
+          ],
+          "rows": [
+            [
+              "OPN / Platform",
+              "100-000001709-21_N_QQ (MDS28, Windows 11 Home)"
+            ],
+            [
+              "Core / Thread Count",
+              "22 cores / 44 threads (10C APU die + 12C Zen 6 CCD)"
+            ],
+            [
+              "Clocks (Early Sample)",
+              "2.4 GHz base / ~3.95 GHz peak boost"
+            ],
+            [
+              "Estimated L3 Cache",
+              "64 MB (16 MB APU + 48 MB CCD)"
+            ],
+            [
+              "Geekbench 6 Score",
+              "~3,105 Single-Core / 21,277 Multi-Core"
+            ],
+            [
+              "Integrated GPU",
+              "Radeon 960M (gfx115E, RDNA 3.5)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Geekbench 6 Browser Database",
+        "url": "https://browser.geekbench.com/"
+      },
+      {
+        "label": "AMD Ryzen Mobile Processors Hub",
+        "url": "https://www.amd.com/en/products/processors/laptop/ryzen.html"
+      }
+    ]
+  },
+  {
+    "slug": "google-litert-runs-gemma-4-up-to-1-6x-faster-on-rtx-apple-and-intel",
+    "title": "Google LiteRT Runs Gemma 4 Up to 1.6x Faster on RTX, Apple, and Intel",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-19T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/google-litert-desktop-ai.jpg",
+    "imageAlt": "Developers testing local AI models on desktop laptops in an engineering lab",
+    "imageCredit": {
+      "text": "Photo: Wikimedia Commons, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikidata_Lab_VIII_2018_051.jpg"
+    },
+    "excerpt": "Google's December 17 LiteRT update adds native NVIDIA TensorRT RTX, Apple Neural Engine, and Intel OpenVINO NPU backends for local Gemma 4 inference through one API.",
+    "keyTakeaways": [
+      "Google updated LiteRT (Google AI Edge's cross-platform runtime) on December 17, 2026 with co-engineered NVIDIA, Apple, and Intel accelerator backends for local Gemma 4 models.",
+      "On an NVIDIA GeForce RTX 5080, TensorRT RTX runs Gemma 4 26B-A4B 1.6x faster in prefill and 1.4x faster in decode than llama.cpp at 64k context, scaling up to 256k context.",
+      "On an Apple M4 Pro MacBook Pro, Apple Core AI runs Gemma 4 E2B on the Neural Engine 1.5x faster while using 13.2x less energy than GPU execution."
+    ],
+    "body": [
+      "Google has rolled out a major update to LiteRT, its cross-platform on-device AI runtime, adding hardware-specific GPU and NPU accelerator backends co-engineered with NVIDIA, Apple, and Intel for running local Gemma 4 models on desktop and laptop hardware. Developers can target all three silicon ecosystems through a single portable LiteRT API without maintaining separate vendor runtimes.",
+      "On Windows and Linux desktops with NVIDIA RTX graphics cards, the new TensorRT RTX backend accelerates long-context coding with Gemma 4 26B-A4B. Tested on a GeForce RTX 5080 at a 64k context window, Google reported 1.6x faster prompt prefill and 1.4x faster token decode compared to llama.cpp, with support scaling up to 256k context.",
+      "Efficiency gains are even sharper on laptop neural engines. On a MacBook Pro powered by Apple's M4 Pro, the Apple Core AI backend shifts Gemma 4 E2B onto the Apple Neural Engine, running document summarization 1.5x faster while consuming 13.2x less energy than running the same workload on the GPU. On Intel Core Ultra Series 3 laptops, the OpenVINO NPU backend runs Gemma 4 12B roughly 1.3x faster in decode at about half the SoC energy per token compared to integrated graphics.",
+      "For laptop buyers weighing local AI battery drain against cloud API fees, offloading inference to dedicated NPUs is becoming the clearest differentiator across 2027 PC silicon. Estimate desktop GPU wattage and operating costs in GadgetQuant's PC Power Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Official Google LiteRT Gemma 4 Hardware Benchmarks (Dec 2026)",
+          "headers": [
+            "Hardware & Backend",
+            "Model",
+            "Reported Gain"
+          ],
+          "rows": [
+            [
+              "NVIDIA RTX 5080 (TensorRT RTX)",
+              "Gemma 4 26B-A4B",
+              "1.6x prefill / 1.4x decode vs llama.cpp (64k ctx)"
+            ],
+            [
+              "Apple M4 Pro (Core AI ANE)",
+              "Gemma 4 E2B",
+              "1.5x faster and 13.2x less energy vs GPU"
+            ],
+            [
+              "Intel Core Ultra Series 3 (OpenVINO NPU)",
+              "Gemma 4 12B",
+              "1.3x faster decode at ~50% SoC decode energy vs iGPU"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/"
+      },
+      {
+        "label": "Google AI Edge LiteRT Documentation",
+        "url": "https://ai.google.dev/edge/litert"
+      }
+    ]
+  },
+  {
+    "slug": "missed-iphone-payments-trigger-restricted-mode-under-apple-financing",
+    "title": "Missed iPhone Payments Trigger Restricted Mode Under Apple Financing",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/apple-managed-financing-iphone.jpg",
+    "imageAlt": "Apple retail store interior showcasing iPhone hardware tables",
+    "imageCredit": {
+      "text": "Photo: Chris Olszewski, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Store,_Brisbane,_2025.jpg"
+    },
+    "excerpt": "Apple's Managed Financing framework for iPhone 15 and newer on iOS 27.2+ lets participating third-party lenders lock Safari, Camera, and Photos if monthly installments fall past due.",
+    "keyTakeaways": [
+      "Apple launched Managed Financing for participating authorized resellers and lending partners, initially rolling out in South Africa on iPhone 15 and newer running iOS 27.2 or later.",
+      "If a buyer misses a monthly installment, the lender can trigger Restricted Mode, dimming and blocking most apps including Safari, Camera, Photos, Mail, and Maps.",
+      "Essential apps (Phone, Messages, Settings, Wallet, Health, Passwords, App Store, Apple Support) stay accessible; erasing the phone requires a lender 6-digit passcode to reactivate."
+    ],
+    "body": [
+      "Apple has rolled out an official Managed Financing framework that ties iPhone software permissions directly to third-party installment repayment status. Initially launching through participating authorized resellers in South Africa, the system allows approved lending partners to finance an iPhone 15 or newer running iOS 27.2 or later while enforcing payment compliance at the operating-system level.",
+      "Apple does not issue the loans directly. Instead, participating resellers enroll the iPhone into Managed Financing before initial customer activation, and buyers must connect to Wi-Fi during setup and install a mandatory lender companion app that cannot be deleted until the installment contract is paid off. Factory resetting the phone mid-contract does not clear the lock; reactivating the device requires a one-time 6-digit passcode from the lender.",
+      "If a customer misses a scheduled payment, the lender can place the device into Restricted Mode. In that state, everyday apps including Safari, Camera, Photos, Mail, and Maps appear dimmed on the Home Screen and display an 'App Not Allowed' notice when tapped until the overdue balance is settled or temporary access is granted.",
+      "To avoid stranding borrowers in emergencies, Apple keeps baseline communication and utility apps working during Restricted Mode, including Phone, Messages, Settings, Wallet, Health, Home, Clock, Magnifier, Passwords, App Store, and Apple Support. Once the final installment clears, the lender unlinks the phone, sends a confirmation notice, and allows removal of the companion app."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple Managed Financing Requirements and Restricted Mode Rules",
+          "headers": [
+            "Policy Area",
+            "Official Apple Behavior"
+          ],
+          "rows": [
+            [
+              "Eligible Hardware & OS",
+              "iPhone 15 or later running iOS 27.2+ (Wi-Fi setup required)"
+            ],
+            [
+              "Initial Launch Market",
+              "Authorized resellers and lending partners in South Africa"
+            ],
+            [
+              "Blocked in Restricted Mode",
+              "Safari, Camera, Photos, Mail, Maps, and most third-party apps"
+            ],
+            [
+              "Always Accessible",
+              "Phone, Messages, Settings, Wallet, Health, Passwords, App Store"
+            ],
+            [
+              "Factory Reset Protection",
+              "Requires one-time 6-digit lender passcode to reactivate"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Support Official Documentation",
+        "url": "https://support.apple.com/"
+      },
+      {
+        "label": "Apple iPhone Technical Specifications",
+        "url": "https://www.apple.com/iphone/"
+      }
+    ]
+  },
+  {
     "slug": "hackers-using-artex-ai-breach-doj-alert-server-48-hours-after-iis-patch",
     "title": "Hackers Using ARTEX AI Breach DOJ Alert Server 48 Hours After IIS Patch",
     "category": "Device Security",
