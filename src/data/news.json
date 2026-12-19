@@ -1,5 +1,249 @@
 [
   {
+    "slug": "hp-lists-nova-lake-elitebook-x-laptops-with-85-tops-npus-for-march-2027",
+    "title": "HP Lists Nova Lake EliteBook X Laptops With 85 TOPS NPUs for March 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/hp-elitebook-x-nova-lake.jpg",
+    "imageAlt": "Ultra-thin matte silver business laptop open on a modern architectural desk in natural daylight",
+    "excerpt": "HP has previewed its 2027 commercial laptop fleet led by sub-1 kg EliteBook X G3i systems powered by Intel Core Ultra Series 4 Nova Lake chips with up to 85 TOPS NPUs and LPDDR5X-9600 memory, alongside AMD Ryzen AI 500 ZBook Ultra workstations.",
+    "keyTakeaways": [
+      "HP previewed its 2027 EliteBook X G3i and Flip G3i lineup powered by Intel Core Ultra Series 4 (Nova Lake) chips ahead of a March 2027 launch.",
+      "Ultraportable configurations drop below 1 kg (~958g) while pairing up to 64GB of LPDDR5X-9600 memory with 70 to 85 TOPS NPUs.",
+      "HP's next-gen ZBook Ultra workstations pair AMD Ryzen AI 500 and Max-series silicon with 128GB to 192GB of unified memory for local AI workloads."
+    ],
+    "body": [
+      "HP has pulled back the curtain on its 2027 commercial laptop lineup ahead of a planned March 2027 rollout, giving enterprise buyers the first concrete platform specs for both Intel's upcoming Core Ultra Series 4 (Nova Lake) mobile processors and AMD's next-generation Ryzen AI 500 workstation silicon.",
+      "Leading the ultraportable tier are the HP EliteBook X G3i clamshell and EliteBook X Flip G3i convertible, built around Intel Core Ultra Series 4 chips. HP lists configurations dropping below 1 kg (roughly 958 grams), paired with up to 64GB of high-bandwidth LPDDR5X-9600 memory and integrated neural processing units scaling between 70 and 85 TOPS.",
+      "Beyond raw NPU throughput, HP is highlighting closed-lid AI processing and Adaptive Compute power scheduling designed to keep local indexing and background inference running without draining battery life in transit. Moving memory speeds up to 9600 MT/s also narrows the bandwidth bottleneck that has limited integrated graphics and local small-language-model token speeds on thin-and-light x86 notebooks.",
+      "At the workstation tier, HP is expanding its ZBook Ultra lineup with AMD's next-generation Ryzen AI 500 and Ryzen AI Max-class processors. Targeted at developers, data scientists, and technical creators running local agentic workflows, the mobile workstation family emphasizes high-capacity unified LPDDR5X memory configurations scaling from 128GB up to 192GB so large parameter models can stay resident on-device.",
+      "With both Intel Nova Lake and AMD Ryzen AI 500 commercial platforms targeting March 2027 availability, IT procurement teams evaluating Q1 refresh cycles now have clear memory-speed and NPU-floor baselines. Buyers who do not need immediate Q4 2026 deployments may wait for full independent battery and thermal benchmarks once retail units ship in spring."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "HP 2027 Commercial Laptop Platform Specs (Previewed Dec 2026)",
+          "headers": [
+            "Lineup",
+            "Silicon Platform",
+            "Memory Ceiling",
+            "Key Highlight",
+            "Target Rollout"
+          ],
+          "rows": [
+            [
+              "EliteBook X G3i / Flip G3i",
+              "Intel Core Ultra Series 4 (Nova Lake)",
+              "Up to 64GB LPDDR5X-9600",
+              "70 to 85 TOPS NPU; sub-1 kg (~958g) chassis",
+              "March 2027"
+            ],
+            [
+              "ZBook Ultra Next-Gen",
+              "AMD Ryzen AI 500 / Max Series",
+              "128GB to 192GB unified LPDDR5X",
+              "High-capacity local LLM and multi-agent AI execution",
+              "March 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HP Commercial Laptops & Workstations",
+        "url": "https://www.hp.com/us-en/laptops/business/elitebooks.html"
+      },
+      {
+        "label": "Wccftech: HP EliteBook X & ZBook Ultra 2027 Preview",
+        "url": "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/"
+      }
+    ]
+  },
+  {
+    "slug": "amd-ryzen-ai-max-pro-495-runs-763b-deepseek-v4-1-flash-at-32-tok-s",
+    "title": "AMD Ryzen AI Max+ PRO 495 Runs 763B DeepSeek V4.1 Flash at 32 Tok/s",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/amd-ryzen-ai-max-495.jpg",
+    "imageAlt": "Compact dark-anodized aluminum mini workstation computer next to an NVMe SSD on an engineering bench",
+    "excerpt": "AMD published benchmarks showing a Ryzen AI Max+ PRO 495 system with 192GB of unified memory running the 763-billion-parameter DeepSeek V4.1 Flash model locally at up to 32 tokens per second via NVMe Engram offloading.",
+    "keyTakeaways": [
+      "AMD demonstrated a 192GB Ryzen AI Max+ PRO 495 workstation running the 763B-parameter DeepSeek V4.1 Flash model locally at up to 32 tokens per second.",
+      "Using Unsloth IQ2_XXS quantization, the 552B MoE backbone and 14B drafter fit inside >170GB of GPU-addressable unified memory.",
+      "Deterministic lookups allow the 196B Engram table (~135GB) to offload onto high-speed NVMe SSD storage without choking token generation."
+    ],
+    "body": [
+      "AMD has demonstrated that its Ryzen AI Max+ PRO 495 processor, configured with 192GB of unified system memory, can run the 763-billion-parameter DeepSeek V4.1 Flash model completely locally at speeds reaching up to 32 tokens per second.",
+      "Detailed in an official AMD engineering blog post, the benchmark relies on Unsloth's IQ2_XXS quantization paired with DeepSeek V4.1 Flash's sparse architecture. While the total parameter footprint spans 763 billion parameters, the model splits into a 552B Mixture-of-Experts backbone, a 196B Engram lookup table, and a 14B speculative drafter, activating only 8B parameters during reading and 16B during writing.",
+      "The critical enabler for running a frontier-scale model on a compact x86 workstation is how the Engram table interacts with local storage. Because DeepSeek's Engram lookups are deterministic, the 196B table can be offloaded to high-speed NVMe SSD storage (requiring roughly 135GB of fast flash space) while the quantized MoE backbone and drafter weights stay resident inside the GPU-addressable unified memory pool.",
+      "That split still demands more than 170GB of GPU-addressable memory, putting it out of reach for conventional discrete consumer GPUs with 16GB to 32GB of VRAM and even standard 128GB unified-memory desktops. AMD is positioning 192GB Ryzen AI Max PRO 400 series workstations as one of the few x86 hardware platforms capable of hosting 700B-class agentic models without cloud API costs or multi-GPU server racks.",
+      "For developers evaluating local inference rigs in 2027, the benchmark underscores a broader shift in workstation economics: unified memory capacity and NVMe read latency are rapidly becoming just as decisive as raw FP8 tensor throughput when running sparse, lookup-assisted models."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "DeepSeek V4.1 Flash Local Execution Breakdown on Ryzen AI Max+ PRO 495",
+          "headers": [
+            "Component",
+            "Specification / Requirement",
+            "Role in Local Inference"
+          ],
+          "rows": [
+            [
+              "Processor & Memory",
+              "AMD Ryzen AI Max+ PRO 495 (192GB unified RAM)",
+              "Provides >170GB GPU-addressable pool for core weights"
+            ],
+            [
+              "Model Backbone",
+              "552B MoE + 14B Drafter (Unsloth IQ2_XXS)",
+              "8B active read / 16B active write parameters in RAM"
+            ],
+            [
+              "Engram Lookup Table",
+              "196B parameters (~135GB NVMe SSD space)",
+              "Deterministic lookups offloaded to high-speed NVMe"
+            ],
+            [
+              "Measured Speed",
+              "Up to 32 tokens per second",
+              "Local single-workstation interactive agentic speed"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMD Official AI & Ryzen Blogs",
+        "url": "https://www.amd.com/en/blogs.html"
+      }
+    ]
+  },
+  {
+    "slug": "fake-github-fixes-hit-openai-codex-and-claude-code-with-powershell-malware",
+    "title": "Fake GitHub Fixes Hit OpenAI Codex and Claude Code With PowerShell Malware",
+    "category": "Device Security",
+    "publishedAt": "2026-12-19T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/github-fake-fixes-malware.jpg",
+    "imageAlt": "Angled close-up of a mechanical keyboard and dark-mode developer laptop screen with amber warning accent",
+    "excerpt": "Threat actors are posting automated, bug-tailored replies across 45 GitHub repositories, including OpenAI Codex and Anthropic Claude Code, tricking Windows developers into running obfuscated PowerShell malware.",
+    "keyTakeaways": [
+      "Attackers posted roughly 50 tailored fake-fix comments from 36 GitHub accounts across at least 45 repositories, including OpenAI Codex and Claude Code.",
+      "Automated replies arrive within seconds and mirror exact error logs from victim bug reports to trick Windows developers into running obfuscated PowerShell.",
+      "The one-liner dynamically assembles staging domains such as syslog[.]sbs to execute in-memory malware targeting API keys, SSH credentials, and repo secrets."
+    ],
+    "body": [
+      "A coordinated malware campaign is targeting developers in the issue trackers of major open-source and AI coding repositories, posting automated fake bug fixes that trick Windows users into executing obfuscated PowerShell payloads.",
+      "According to findings reported by BleepingComputer based on tracking from an independent security researcher, attackers have posted roughly 50 malicious comments using 36 distinct GitHub accounts across at least 45 repositories. High-traffic targets include OpenAI's Codex repository, Anthropic's Claude Code tracker, Bambu Studio, and Audacity.",
+      "Rather than spamming generic links, the attackers monitor newly opened GitHub issues and respond within seconds or minutes with tailored workarounds that reference the exact error strings, version numbers, or stack traces from the victim's original bug report. That context makes the comment look like a fast reply from an experienced community contributor.",
+      "Each fake workaround instructs Windows developers to copy and paste a one-line PowerShell command that dynamically assembles a remote staging domain such as syslog[.]sbs via string formatting to slip past basic keyword filters. Once executed, the script downloads and runs secondary infostealer or remote-access payloads directly in memory, putting local API keys, SSH credentials, browser sessions, and repository secrets at immediate risk. At least one bug reporter has already been tricked into running the command.",
+      "Developers troubleshooting CLI tools or desktop apps on GitHub should never execute one-liner PowerShell or shell commands posted by unverified commenters, even inside official vendor repositories. Any developer who ran a suggested snippet from an issue thread should immediately isolate the endpoint, rotate API tokens and GitHub personal access keys, and run a full endpoint malware scan."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Observed GitHub Issue Fake-Fix Malware Campaign Telemetry",
+          "headers": [
+            "Indicator",
+            "Observed Detail"
+          ],
+          "rows": [
+            [
+              "Targeted Repositories",
+              "At least 45 projects (including openai/codex, anthropics/claude-code, Bambu Studio, Audacity)"
+            ],
+            [
+              "Attacker Volume",
+              "Roughly 50 malicious comments posted from 36 separate GitHub accounts"
+            ],
+            [
+              "Social Engineering Tactic",
+              "Automated replies within seconds referencing victim's exact error logs and versions"
+            ],
+            [
+              "Delivery Mechanism",
+              "Obfuscated Windows PowerShell one-liner assembling staging domains such as syslog[.]sbs"
+            ],
+            [
+              "Primary Risk",
+              "In-memory payload execution targeting API keys, SSH keys, and local developer secrets"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "BleepingComputer: Fake Fixes in OpenAI Codex, Claude Code GitHub Issues",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      }
+    ]
+  },
+  {
+    "slug": "openai-ends-chatgpt-and-codex-support-on-intel-macs-on-january-15-2027",
+    "title": "OpenAI Ends ChatGPT and Codex Support on Intel Macs on January 15, 2027",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-19T20:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/openai-intel-mac-cutoff.jpg",
+    "imageAlt": "Older silver aluminum laptop resting beside a newer slim space-black laptop on a warm oak desk",
+    "excerpt": "OpenAI will end official support for the ChatGPT macOS desktop app, Codex CLI, and Codex IDE extension on Intel-based Macs on January 15, 2027, followed by the full retirement of ChatGPT Classic on January 30.",
+    "keyTakeaways": [
+      "OpenAI is ending official support for the ChatGPT macOS desktop app, Codex CLI, and Codex IDE extension on Intel-based Macs on January 15, 2027.",
+      "Existing Intel Mac installations will not be remotely disabled immediately, but they will stop receiving updates, fixes, and compatibility testing.",
+      "A separate sunset retires the legacy ChatGPT Classic Mac app for all users on January 30, 2027; Intel Mac owners can still use ChatGPT on the web."
+    ],
+    "body": [
+      "OpenAI has set a firm cutoff date for x86 macOS hardware: official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs ends on January 15, 2027.",
+      "According to OpenAI's Help Center notice, existing installations on Intel Macs will not be remotely bricked on January 15, meaning installed binaries may continue launching temporarily. However, OpenAI will stop shipping bug fixes, compatibility updates, and security patches for Intel macOS builds as engineering resources consolidate exclusively on Apple Silicon (M1 through M4 and newer).",
+      "Developers and everyday users should also check whether they accidentally installed an x86 build under Rosetta on an Apple Silicon Mac. Clicking the Apple menu and selecting About This Mac confirms the processor architecture; Apple Silicon owners running an Intel binary can swap directly to the native ARM64 build without losing workflows.",
+      "The Intel Mac cutoff arrives just two weeks before a separate macOS transition: OpenAI is retiring the older ChatGPT Classic Mac app across all desktop systems on January 30, 2027. Users remaining on physical Intel Mac hardware after mid-January can continue accessing ChatGPT through a web browser, though local terminal workflows relying on Codex CLI will require migrating to Apple Silicon, Linux, or Windows."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "OpenAI macOS & Intel Support Sunset Timeline",
+          "items": [
+            {
+              "date": "Dec 2026",
+              "title": "Deprecation Notice Published",
+              "detail": "OpenAI posts official Intel Mac end-of-support guidance in Help Center covering ChatGPT desktop and Codex tools."
+            },
+            {
+              "date": "Jan 15, 2027",
+              "title": "Intel Mac Support Ends",
+              "detail": "ChatGPT desktop app, Codex CLI (including codex exec), and Codex IDE extension lose updates and official support on Intel Macs."
+            },
+            {
+              "date": "Jan 30, 2027",
+              "title": "ChatGPT Classic Mac App Retired",
+              "detail": "Legacy ChatGPT Classic desktop app sunsets for all macOS users; web access remains available on Intel hardware."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/"
+      }
+    ]
+  },
+  {
     "slug": "tsmc-commits-22-6-billion-to-build-2nm-chip-fab-in-brazos-county-texas",
     "title": "TSMC Commits $22.6 Billion to Build 2nm Chip Fab in Brazos County, Texas",
     "category": "Silicon & Chips",
