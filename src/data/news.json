@@ -1,5 +1,211 @@
 [
   {
+    "slug": "open-source-tool-revives-nvidia-laptops-stuck-at-210-mhz-and-752w",
+    "title": "Open-Source Tool Revives Nvidia Laptops Stuck at 210 MHz and 752W",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/nvidia-laptop-210mhz-fix.jpg",
+    "imageAlt": "Close-up of a gaming laptop keyboard and aluminum chassis deck",
+    "imageCredit": {
+      "text": "Photo: D-Kuru, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:ASUS_ROG_Strix_G15_(G513QY-HQ012T)-top_keyboard_WASD_PNr%C2%B00888.jpg"
+    },
+    "excerpt": "A reversible GitHub utility fixes GTX 16 through RTX 40 gaming laptops locked at 210 MHz by corrupted EC and VBIOS telemetry reporting impossible 752W power draws.",
+    "keyTakeaways": [
+      "Developer SimphiweGithub released Nvidia-RTX-Mobile-210MHz-Fix, an open-source reversible software workaround for Nvidia gaming laptops stuck at a 210 MHz GPU clock.",
+      "Affecting GTX 16-series through RTX 40-series mobile GPUs, the bug occurs when broken EC or VBIOS sensor telemetry feeds fake 752W (or 624W/590W) readings, tripping Nvidia's software power cap.",
+      "The tool applies a registry and power-topology override without risky VBIOS flashing, restoring normal clocks while advising users to pair it with an 800-850 mV Afterburner curve cap."
+    ],
+    "body": [
+      "An open-source GitHub utility is rescuing Nvidia gaming laptops crippled by one of the most frustrating mobile GPU bugs of recent years: a sensor telemetry fault that locks graphics clocks at an idle 210 MHz and collapses frame rates from 100 FPS to slideshow speeds. Published by developer SimphiweGithub as Nvidia-RTX-Mobile-210MHz-Fix, the reversible software tool targets affected laptops spanning GeForce GTX 16-series through RTX 40-series mobile GPUs.",
+      "The root cause is a communication breakdown between a laptop motherboard's Embedded Controller (EC) or VBIOS power sensors and the Nvidia graphics driver. When telemetry corrupts, monitoring utilities report impossible, frozen GPU power readings, most famously around 752W (or 624W, 590W, and 169W), even while the GPU stays cool.",
+      "Because laptop GPUs enforce strict hardware power envelopes, Nvidia's protection logic interprets the phantom 752W reading as a severe overload, permanently flagging PerfCap Reason: Pwr (SW Power Cap: Active) and pinning the silicon at 210 MHz.",
+      "Rather than forcing owners into risky custom VBIOS flashing or costly motherboard replacements, the open-source tool injects a reversible driver and registry override that corrects or bypasses broken power-topology slopes. It supports both live telemetry restoration (preserving stock Dynamic Boost and TGP limits) and a static-cap fallback when NVVDD sensing is dead. Because bypassing default power limits removes a safety net, the project advises pairing the fix with a flat 800 to 850 mV MSI Afterburner voltage-frequency curve and monitoring GPU temperatures closely."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Nvidia Mobile 210 MHz Power-Cap Bug and Open-Source Fix",
+          "headers": [
+            "Attribute",
+            "Technical Details"
+          ],
+          "rows": [
+            [
+              "Affected GPUs",
+              "Nvidia GeForce GTX 16-series through RTX 40-series mobile"
+            ],
+            [
+              "Triggering Telemetry Bug",
+              "Frozen fake power draw (~752W / 624W / 590W) trips SW Power Cap"
+            ],
+            [
+              "Resulting Symptom",
+              "Core clock locked at 210 MHz; games drop from ~100 FPS to 15-27 FPS"
+            ],
+            [
+              "Open-Source Remedy",
+              "SimphiweGithub/Nvidia-RTX-Mobile-210MHz-Fix (no VBIOS flash)"
+            ],
+            [
+              "Recommended Safeguard",
+              "Pair with 800-850 mV Afterburner curve cap and monitor temps"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub: SimphiweGithub/Nvidia-RTX-Mobile-210MHz-Fix",
+        "url": "https://github.com/SimphiweGithub/Nvidia-RTX-Mobile-210MHz-Fix"
+      },
+      {
+        "label": "NVIDIA GeForce Mobile Drivers Support",
+        "url": "https://www.nvidia.com/en-us/drivers/"
+      }
+    ]
+  },
+  {
+    "slug": "turntag-ics-malware-targets-300-rockwell-controllers-in-us-water-attacks",
+    "title": "Turntag ICS Malware Targets 300 Rockwell Controllers in US Water Attacks",
+    "category": "Device Security",
+    "publishedAt": "2026-12-19T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/cisa-kev-firewall-rack.jpg",
+    "imageAlt": "Enterprise network firewall appliances with dense Ethernet patch cables and amber status LEDs",
+    "excerpt": "Dragos disclosed Turntag, the 10th known ICS malware strain, abusing credential-free CIP commands against internet-exposed Rockwell PLCs across U.S. water utilities.",
+    "keyTakeaways": [
+      "Industrial cybersecurity firm Dragos disclosed Turntag, the tenth known ICS-specific malware strain, used against roughly 300 internet-exposed Rockwell Automation CompactLogix controllers.",
+      "Turntag deploys lightweight Python scripts using native Common Industrial Protocol (CIP) commands to rewrite PLC settings without needing controller credentials.",
+      "CISA, the FBI, and the EPA warned under Advisory AA26-097A that broader 2026 water attacks targeted over 100 U.S. utilities across 12+ states, urging immediate removal of PLCs from public internet access."
+    ],
+    "body": [
+      "Industrial cybersecurity researchers at Dragos have disclosed a previously unseen operational-technology cyberweapon named Turntag, marking only the tenth known strain of dedicated industrial control system (ICS) malware ever documented. Deployed during waves of attacks against U.S. water and wastewater utilities, Turntag targeted approximately 300 internet-exposed Rockwell Automation CompactLogix programmable logic controllers (PLCs).",
+      "Unlike conventional enterprise ransomware, Turntag relies on compact Python scripts that speak native Common Industrial Protocol (CIP) commands directly to exposed controllers, rewriting operational configuration values without requiring prior administrative credentials. Broader 2026 campaigns also hit Rockwell MicroLogix 1100 and 1400 units reachable over cellular modems, changing IP addresses and passwords to lock out human plant operators and disable safety shutdowns.",
+      "CISA confirmed that more than 100 U.S. municipal water utilities across at least 12 states were targeted beginning in July 2026, causing localized pressure drops, sewer lift-station overflows, and temporary manual fallback operations while local staff preserved drinking-water safety.",
+      "In expanded joint alerts with the FBI and EPA (including CISA Advisory AA26-097A), federal defenders urged utilities and industrial operators to pull all PLCs and OT interfaces off the public internet immediately, isolate remote engineering behind MFA-protected VPNs or jump hosts, enforce strict IP allowlisting, and keep verified offline backups of PLC project logic."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Turntag ICS Malware and CISA Advisory AA26-097A Mitigations",
+          "headers": [
+            "Element",
+            "Confirmed Technical & Defensive Details"
+          ],
+          "rows": [
+            [
+              "Malware Strain",
+              "Turntag (10th known ICS malware family, disclosed by Dragos)"
+            ],
+            [
+              "Targeted Hardware",
+              "~300 Rockwell CompactLogix PLCs (plus MicroLogix 1100/1400 in wave)"
+            ],
+            [
+              "Attack Vector",
+              "Native CIP protocol commands via Python; no credentials needed"
+            ],
+            [
+              "Campaign Reach",
+              "100+ U.S. water systems targeted across 12+ states since July 2026"
+            ],
+            [
+              "CISA Mandated Fixes",
+              "Disconnect PLCs from public internet; MFA VPN; IP allowlist; offline backups"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CISA Industrial Control Systems Advisories",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories"
+      },
+      {
+        "label": "FBI Cyber Division Alerts",
+        "url": "https://www.fbi.gov/investigate/cyber"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-orders-neoclouds-to-vet-downstream-renters-and-report-violations",
+    "title": "Nvidia Orders Neoclouds to Vet Downstream Renters and Report Violations",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/nvidia-neocloud-datacenter.jpg",
+    "imageAlt": "Rows of high-density supercomputer server racks inside a computing facility",
+    "imageCredit": {
+      "text": "Photo: OLCF, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Novel_Method_for_Comparing_Plant_Genes_-_39829643744.jpg"
+    },
+    "excerpt": "Internal compliance rules require specialized AI cloud providers to screen their customers' customers, retain audit logs, and report suspected U.S. export violations to Nvidia.",
+    "keyTakeaways": [
+      "Nvidia expanded its export-control compliance rules for specialized AI cloud providers (neoclouds), requiring them to vet both direct buyers and downstream remote compute users.",
+      "Under the compliance framework, neoclouds must maintain audit records on demand and report any known or suspected U.S. export-control violations directly to Nvidia.",
+      "The clampdown follows the November 19, 2026 BIS remote-access rule and has already lengthened procurement checks and GPU server delivery timelines for regional clouds."
+    ],
+    "body": [
+      "Nvidia is shifting day-to-day export-control policing onto specialized AI cloud providers, known as neoclouds, under tightened compliance documents reviewed this week. Following the U.S. Commerce Department's November 19, 2026 remote-access rule targeting offshore compute loopholes, regional GPU clouds must now vet not only their direct enterprise tenants but also downstream customers' customers who rent remote AI compute capacity.",
+      "Under the expanded terms, neocloud operators are obligated to report any known or suspected U.S. export-control violations directly to Nvidia and retain detailed customer-screening audit logs ready for inspection on demand. The mandate complements Nvidia's separate proposal to retain legal ownership of overseas Vera Rubin 200 systems and collect the first $5 per GPU-hour in rental fees.",
+      "The compliance overhaul comes amid mounting federal pressure after congressional hearings in December where Nvidia CEO Jensen Huang acknowledged that tracking restricted accelerators grows difficult once hardware changes hands downstream.",
+      "For AI startups and regional cloud operators building clusters outside the United States, the extra know-your-customer checks and data-center inspections are already translating into longer server procurement cycles and shipment delays heading into Q1 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Nvidia Neocloud Export-Compliance Requirements (Dec 2026)",
+          "headers": [
+            "Compliance Requirement",
+            "Operational Impact on AI Clouds"
+          ],
+          "rows": [
+            [
+              "Downstream Vetting",
+              "Must screen direct clients plus downstream remote compute renters"
+            ],
+            [
+              "Mandatory Escalation",
+              "Must report known or suspected U.S. export violations directly to Nvidia"
+            ],
+            [
+              "Audit Record Retention",
+              "Screening logs must be maintained and produced to Nvidia on request"
+            ],
+            [
+              "Regulatory Trigger",
+              "Nov 19, 2026 BIS remote-access rule + Dec 2026 congressional probes"
+            ],
+            [
+              "Supply-Chain Effect",
+              "Longer customer vetting and GPU cluster shipment delays reported"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bureau of Industry and Security (BIS) Export Controls",
+        "url": "https://www.bis.gov/"
+      },
+      {
+        "label": "NVIDIA Newsroom & Investor Relations",
+        "url": "https://nvidianews.nvidia.com/"
+      }
+    ]
+  },
+  {
     "slug": "jaguar-makes-i-pace-battery-charge-caps-permanent-over-lg-cell-fire-risk",
     "title": "Jaguar Makes I-Pace Battery Charge Caps Permanent Over LG Cell Fire Risk",
     "category": "Battery Safety",
