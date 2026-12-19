@@ -1,5 +1,273 @@
 [
   {
+    "slug": "hackers-using-artex-ai-breach-doj-alert-server-48-hours-after-iis-patch",
+    "title": "Hackers Using ARTEX AI Breach DOJ Alert Server 48 Hours After IIS Patch",
+    "category": "Device Security",
+    "publishedAt": "2026-12-19T02:29:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/doj-headquarters-dc.jpg",
+    "imageAlt": "Robert F. Kennedy Department of Justice Building in Washington, D.C.",
+    "imageCredit": {
+      "text": "Photo: Gunnar Klack, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+    },
+    "excerpt": "The U.S. Justice Department confirmed a legacy AWS GovCloud emergency alert server was compromised within 48 hours of Microsoft's December 8 NemesIIS patch.",
+    "keyTakeaways": [
+      "The U.S. Department of Justice confirmed that threat actors breached a legacy Office of the Chief Information Officer (OCIO) emergency alert server hosted on AWS GovCloud.",
+      "Attackers using an AI-driven attack framework called ARTEX exploited Microsoft's NemesIIS remote-code-execution flaw around December 9-10, roughly 48 hours after Microsoft's December 8 patch.",
+      "Researchers at Gambit Security reported that database files containing text communications and federal personnel phone numbers were copied before the DOJ took the legacy server offline."
+    ],
+    "body": [
+      "The U.S. Department of Justice (DOJ) has confirmed that hackers breached a legacy crisis-communication and emergency alert server within roughly 48 hours of Microsoft releasing its December 8 patch for the critical NemesIIS vulnerability. Security researchers tracking the campaign say threat actors used an AI-assisted exploitation framework known as ARTEX to scan and compromise internet-facing Microsoft Internet Information Services (IIS) hosts faster than federal patching windows could close.",
+      "The targeted server belonged to the DOJ Office of the Chief Information Officer (OCIO) and ran inside Amazon Web Services (AWS) GovCloud to route emergency alerts to federal personnel. According to investigators and cybersecurity firm Gambit Security, intruders exploited the unauthenticated single-request RCE flaw on December 9 or 10 and copied database files believed to contain text messages and phone numbers belonging to federal law enforcement staff.",
+      "After researchers alerted federal officials, the DOJ verified the intrusion, noted that the compromised system was a legacy alert platform already scheduled for decommissioning, and took the host offline with no disruption to active department operations.",
+      "The DOJ server was part of a sweeping automated wave tied to NemesIIS that hit an estimated 80 U.S. federal and state government entities, including NASA and Department of Energy systems, alongside European government networks in Austria and Luxembourg. Administrators running internet-facing Windows Server IIS or .NET Framework workloads should confirm December cumulative and out-of-band IIS updates are installed and track active federal patch mandates in GadgetQuant's live CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "DOJ Emergency Alert System NemesIIS Breach Profile",
+          "headers": [
+            "Attribute",
+            "Confirmed Details"
+          ],
+          "rows": [
+            [
+              "Targeted System",
+              "Legacy DOJ OCIO emergency alert server (AWS GovCloud)"
+            ],
+            [
+              "Exploit & Tooling",
+              "Microsoft NemesIIS RCE via ARTEX AI-assisted attack framework"
+            ],
+            [
+              "Patch-to-Breach Window",
+              "~48 hours (patched Dec 8, breached Dec 9-10, 2026)"
+            ],
+            [
+              "Exposed Records",
+              "Database files with text comms and federal personnel phone numbers"
+            ],
+            [
+              "Broader Campaign Scope",
+              "~80 U.S. state/federal entities (incl. NASA, DOE) plus EU targets"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of Justice (DOJ) Office of Public Affairs",
+        "url": "https://www.justice.gov/news"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
+  },
+  {
+    "slug": "valve-engineer-brings-vulkan-sparse-resources-to-15-year-old-amd-gpus",
+    "title": "Valve Engineer Brings Vulkan Sparse Resources to 15-Year-Old AMD GPUs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/amd-radeon-gcn-gpu.jpg",
+    "imageAlt": "Macro silicon die photograph of an AMD 28nm Graphics Core Next Radeon GPU",
+    "imageCredit": {
+      "text": "Photo: Fritzchens Fritz, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AMD@28nm@GCN_2nd_gen@Hawaii@Radeon_R9_290@215-0852020@_DSCx2_polysilicon@5x_-_Flickr_-_FritzchensFritz.jpg"
+    },
+    "excerpt": "Valve developer Timur Kristof landed Mesa 27.0 RADV patches enabling default Vulkan sparse resources and stable compute queues on GCN 1.0 Radeon HD 7000 and R9 200 cards.",
+    "keyTakeaways": [
+      "Valve graphics developer Timur Kristof merged Mesa 27.0 RADV patches upgrading nearly 15-year-old AMD GCN 1.0 (GFX6) GPUs, including Radeon HD 7700-7900 and R9 280X cards.",
+      "The update enables Vulkan sparse resources by default on discrete GFX6 hardware, letting 1 GB to 3 GB VRAM cards dynamically map partial textures and reduce memory bottlenecks.",
+      "Kristof also resolved a long-standing cache-synchronization bug that caused extended gameplay freezes, safely re-enabling compute queues for Proton, DXVK, and VKD3D-Proton."
+    ],
+    "body": [
+      "Nearly 15-year-old AMD Radeon graphics cards are getting a major modern Vulkan upgrade on Linux thanks to open-source driver work merged by Valve developer Timur Kristof. Targeting Mesa 27.0's RADV Vulkan driver, the patches revive first-generation Graphics Core Next (GCN 1.0 / GFX6) silicon spanning the Radeon HD 7700 through HD 7900 lineups and rebranded Radeon R9/RX 200 series cards such as the R9 280X.",
+      "The headline addition enables Vulkan sparse resources by default across discrete GFX6 cards after fixing sparse mip-level handling. Because GCN 1.0 cards typically ship with just 1 GB to 3 GB of onboard VRAM, sparse texture mapping allows modern games and translation layers like DXVK and VKD3D-Proton to load only actively needed texture tiles into video memory, easing fragmentation and out-of-memory stutters.",
+      "In parallel, Kristof fixed a long-standing cache-synchronization bug that had triggered GPU hangs and freezes during long sessions, allowing RADV to safely re-enable hardware compute queues on GCN 1.0 silicon.",
+      "While AMD ended official Windows driver support for GCN 1.0 years ago, Valve's investment in Mesa keeps legacy Radeon cards running modern Steam Proton titles at a time when rising DRAM and GDDR costs have pushed new desktop GPUs out of reach for budget builders."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Mesa 27.0 RADV Upgrade for AMD GCN 1.0 (GFX6) GPUs",
+          "headers": [
+            "Driver Feature",
+            "Impact on Legacy Radeon Cards"
+          ],
+          "rows": [
+            [
+              "Target Silicon",
+              "AMD GCN 1.0 / GFX6 (Radeon HD 7700-7900, R9 280X / 200 series)"
+            ],
+            [
+              "Vulkan Sparse Resources",
+              "Enabled by default; cuts 1-3 GB VRAM texture bottlenecks"
+            ],
+            [
+              "Compute Queues",
+              "Re-enabled after fixing cache-synchronization hang bug"
+            ],
+            [
+              "Gaming Stack Benefit",
+              "Improves compatibility in Steam Proton, DXVK, and VKD3D-Proton"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mesa 3D Graphics Library Official Repository",
+        "url": "https://gitlab.freedesktop.org/mesa/mesa"
+      },
+      {
+        "label": "Valve SteamOS & Proton Hardware Documentation",
+        "url": "https://store.steampowered.com/steamos"
+      }
+    ]
+  },
+  {
+    "slug": "galaxy-store-4-6-14-5-blocks-unverified-android-apps-with-explicit-alerts",
+    "title": "Galaxy Store 4.6.14.5 Blocks Unverified Android Apps With Explicit Alerts",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/samsung-galaxy-store-phone.jpg",
+    "imageAlt": "Samsung Galaxy smartphones arranged side by side showing rear hardware finishes",
+    "imageCredit": {
+      "text": "Photo: Wikimedia Commons, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Back_of_Galaxy_Note_10,_Galaxy_Note_10%2B_and_Galaxy_Note_10_Lite_20200220b.jpg"
+    },
+    "excerpt": "Samsung's Galaxy Store 4.6.14.5 adds explicit install and update block prompts under Google's Android Developer Verification rules while leaving sideload overrides in Developer Options.",
+    "keyTakeaways": [
+      "Samsung updated Galaxy Store to version 4.6.14.5 to enforce Google's Android Developer Verification (ADV) rules with explicit install and update block prompts.",
+      "Unverified apps already installed on Galaxy phones keep running, but users can no longer update them or redownload them through Galaxy Store.",
+      "Power users who need unverified open-source or niche tools can still opt in via Android Developer Options (Allow apps from unverified developers) after clearing friction safeguards."
+    ],
+    "body": [
+      "Samsung has updated its Galaxy Store to version 4.6.14.5 to align with Google's Android Developer Verification (ADV) mandate, replacing vague installation errors with explicit warnings whenever an app comes from an unverified developer. Under Google's broader Android accountability framework, developers must verify their identities and register app signing certificates across both Google Play and OEM storefronts including Samsung Galaxy Store, Xiaomi GetApps, OPPO App Market, and HONOR App Market.",
+      "Previously, Galaxy users attempting to grab an unverified app encountered generic failures. Version 4.6.14.5 now spells out the exact block reason depending on the action: 'This app can't be installed because the developer isn't verified by Android' for fresh downloads, and 'This app can't be updated because the developer isn't verified by Android' for pending updates.",
+      "Existing apps from unverified developers that are already sitting on a Galaxy smartphone will continue launching normally. However, they are frozen out of Galaxy Store updates and cannot be redownloaded from the storefront if uninstalled.",
+      "For developers and power users relying on unsigned open-source utilities, Android preserves an advanced bypass toggle inside Developer Options labeled 'Allow apps from unverified developers.' Enabling it triggers deliberate friction safeguards and a waiting period intended to stop social-engineering scammers from talking victims through installing banking trojans over the phone."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Android Developer Verification Behavior in Galaxy Store 4.6.14.5",
+          "headers": [
+            "Scenario",
+            "Result on Galaxy Devices"
+          ],
+          "rows": [
+            [
+              "New Install (Unverified Dev)",
+              "Blocked with explicit Android verification error prompt"
+            ],
+            [
+              "Existing Installed App",
+              "Continues running, but updates and redownloads are blocked"
+            ],
+            [
+              "Storefront Visibility",
+              "Unverified apps hidden from standard store search results"
+            ],
+            [
+              "Power-User Override",
+              "Developer Options toggle with waiting-period security friction"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Android Developers: App Verification & Security",
+        "url": "https://developer.android.com/privacy-and-security"
+      },
+      {
+        "label": "Samsung Galaxy Store Developer Portal",
+        "url": "https://seller.samsungapps.com/"
+      }
+    ]
+  },
+  {
+    "slug": "eff-releases-just-the-links-extension-to-strip-ai-overviews-from-search",
+    "title": "EFF Releases Just the Links Extension to Strip AI Overviews From Search",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-19T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/eff-search-browser-laptop.jpg",
+    "imageAlt": "Desktop web browser open on Windows 11 displaying a clean search interface",
+    "imageCredit": {
+      "text": "Photo: Justauserboy, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Brave_On_Windows_11.jpg"
+    },
+    "excerpt": "The Electronic Frontier Foundation shipped its free open-source Just the Links extension for Chrome, Firefox, Safari, and Edge to append tbs=1 and noAI=1 URL parameters locally.",
+    "keyTakeaways": [
+      "The Electronic Frontier Foundation (EFF) launched Just the Links, a free open-source browser extension that removes AI Overviews and AI summaries from Google Search and Bing.",
+      "The tool works locally by appending the tbs=1 parameter on Google queries and noAI=1 on Bing queries, restoring classic blue-link search results with zero user telemetry.",
+      "Available for Chrome, Firefox, Safari, Edge, Brave, and Vivaldi, the release accompanies an EFF campaign urging Google to add a native opt-out switch for everyday users."
+    ],
+    "body": [
+      "The Electronic Frontier Foundation (EFF) has launched a free, open-source browser extension called Just the Links that strips AI Overviews and AI-generated summary panels out of Google Search and Microsoft Bing. Compatible with Chrome, Firefox, Safari, Microsoft Edge, Brave, and Vivaldi across desktop and mobile browsers, the tool runs entirely locally without collecting or sharing search history.",
+      "Instead of relying on fragile CSS hiding rules that break whenever search engines tweak page markup, Just the Links modifies outbound search URLs directly as users query. It appends Google's tbs=1 parameter and Bing's noAI=1 flag so both engines bypass their generative summary blocks and return standard web links.",
+      "The EFF timed the launch alongside a public push calling on Google to provide a built-in off switch for AI Search features. While Google recently agreed in an FTC settlement to let schools and family accounts disable AI features, general adult users still have no persistent native setting to turn off AI Overviews.",
+      "Digital rights advocates and independent publishers argue that default AI summaries siphon away organic web traffic while exposing readers to hallucinated medical, legal, and technical answers. Installing Just the Links gives desktop and mobile users a lightweight, auditable way to force classic link results without leaving their existing browser."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "EFF Just the Links Browser Extension Specifications",
+          "headers": [
+            "Attribute",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Google Search Mechanism",
+              "Appends tbs=1 URL parameter to bypass AI Overviews"
+            ],
+            [
+              "Microsoft Bing Mechanism",
+              "Appends noAI=1 URL parameter to restore classic links"
+            ],
+            [
+              "Supported Browsers",
+              "Chrome, Firefox, Safari, Edge, Brave, Vivaldi"
+            ],
+            [
+              "Privacy & License",
+              "Free, open-source, 100% local execution with zero data collection"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Electronic Frontier Foundation (EFF) Official Site",
+        "url": "https://www.eff.org/"
+      },
+      {
+        "label": "EFF Privacy & Browser Tools",
+        "url": "https://www.eff.org/pages/tools"
+      }
+    ]
+  },
+  {
     "slug": "micron-posts-86-7-percent-gross-margin-as-ai-memory-demand-sells-out-2027",
     "title": "Micron Posts 86.7% Gross Margin as AI Memory Demand Sells Out 2027",
     "category": "Silicon & Chips",
