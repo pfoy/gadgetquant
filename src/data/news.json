@@ -1,5 +1,295 @@
 [
   {
+    "slug": "mercedes-benz-faces-eqb-class-action-over-farasis-battery-fire-warnings",
+    "title": "Mercedes-Benz Faces EQB Class Action Over Farasis Battery Fire Warnings",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-19T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Battery Safety Desk",
+    "image": "/images/mercedes-eqb-park-outside.jpg",
+    "imageAlt": "Mercedes-Benz EQB electric crossover SUV",
+    "excerpt": "Mercedes-Benz USA is facing a federal class-action lawsuit in Delaware after NHTSA recall 26V073 instructed owners of roughly 12,000 US 2022-2024 EQB electric SUVs with Farasis Energy cells to cap charging at 80% and park outside.",
+    "keyTakeaways": [
+      "A Delaware federal class action (Mirit Rose Jackson v. Mercedes-Benz USA, LLC) challenges Mercedes-Benz over high-voltage battery fire defects in 2022 to 2024 EQB SUVs.",
+      "Under NHTSA Campaign No. 26V073, roughly 12,000 US EQB vehicles with Farasis Energy lithium-ion cells face internal short-circuit fire risks whether parked, charging, or driving.",
+      "After earlier software fixes proved insufficient, Mercedes-Benz scheduled full high-voltage battery replacements while advising owners to cap charging at 80% and park outdoors."
+    ],
+    "body": [
+      "Mercedes-Benz USA is facing a federal class-action lawsuit in Delaware over lithium-ion battery fire risks in 2022 through 2024 EQB electric SUVs, escalating legal pressure after the automaker told owners to park outdoors and cap charging at 80%.",
+      "Filed as Mirit Rose Jackson v. Mercedes-Benz USA, LLC, the complaint centers on defects detailed in National Highway Traffic Safety Administration Campaign No. 26V073. According to NHTSA recall filings, high-voltage battery cells supplied by Farasis Energy contain manufacturing flaws that reduce cell robustness under normal operating stresses, creating a risk of internal short circuits and thermal events whether the SUV is parked, charging, or being driven.",
+      "Mercedes-Benz initially attempted to mitigate the fire risk through diagnostic software updates, but subsequent incidents showed software monitoring alone was not a permanent remedy. The automaker subsequently moved to full high-voltage battery pack replacements covering approximately 12,000 affected EQB vehicles across the United States.",
+      "Until replacement packs are installed, affected owners have been advised to limit charging to 80% of capacity and park away from homes, attached garages, and other structures. Plaintiffs allege that Mercedes-Benz failed to disclose the defect prior to sale and that the 80% range restriction, outdoor parking warnings, and replacement wait times have materially reduced vehicle usability and resale value. As with any newly filed class action, the court has not yet certified the class or ruled on the allegations.",
+      "EQB owners can check whether their vehicle is covered under Campaign No. 26V073 by entering their 17-digit VIN on NHTSA's official recall lookup portal and scheduling a battery pack replacement through an authorized Mercedes-Benz dealer."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Mercedes-Benz EQB Battery Recall & Class Action Overview",
+          "headers": [
+            "Item",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "NHTSA Campaign",
+              "26V073 (roughly 12,000 US vehicles affected)"
+            ],
+            [
+              "Affected Models",
+              "2022 to 2024 Mercedes-Benz EQB electric SUVs"
+            ],
+            [
+              "Cell Supplier & Defect",
+              "Farasis Energy lithium-ion cells; internal short-circuit fire risk"
+            ],
+            [
+              "Interim Safety Directive",
+              "Limit charging to 80% maximum and park outdoors away from structures"
+            ],
+            [
+              "Permanent Remedy",
+              "Full high-voltage battery pack replacement (replacing earlier software fix)"
+            ],
+            [
+              "Federal Lawsuit",
+              "Mirit Rose Jackson v. Mercedes-Benz USA, LLC (filed in Delaware)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHTSA Official Recalls Database (Campaign 26V073)",
+        "url": "https://www.nhtsa.gov/recalls"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Dinkun Chen / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:MERCEDES-EQ_EQB_China.jpg"
+    }
+  },
+  {
+    "slug": "gigabyte-relaunches-rtx-3070-ti-gaming-oc-using-larger-ga102-silicon",
+    "title": "Gigabyte Relaunches RTX 3070 Ti Gaming OC Using Larger GA102 Silicon",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T23:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/gigabyte-rtx-3070-ti-ga102.jpg",
+    "imageAlt": "Triple-fan NVIDIA GeForce RTX 3070 graphics card",
+    "excerpt": "Gigabyte has officially launched the GeForce RTX 3070 Ti Gaming OC 8G Rev. 2.0, swapping the standard GA104 die for salvaged high-end GA102 silicon on an RTX 3080 Ti-derived PCB.",
+    "keyTakeaways": [
+      "Gigabyte's GeForce RTX 3070 Ti Gaming OC 8G (Rev. 2.0) replaces the original GA104 GPU die with cut-down GA102 silicon normally reserved for RTX 3080 Ti cards.",
+      "Core specifications remain locked to standard RTX 3070 Ti targets: 6,144 CUDA cores, 1,830 MHz boost clock, 8GB GDDR6X on a 256-bit bus, and dual 8-pin power connectors.",
+      "European distributor listings indicate NVIDIA and board partners are clearing leftover GA102 Ampere silicon outside China."
+    ],
+    "body": [
+      "Gigabyte has officially rolled out a revised GeForce RTX 3070 Ti Gaming OC 8G (Rev. 2.0) graphics card built around salvaged GA102 silicon instead of the smaller GA104 processor used on the original Rev. 1.0 board.",
+      "GA102 is the flagship Ampere die originally deployed in the GeForce RTX 3080, RTX 3080 Ti, and RTX 3090. To accommodate the larger physical package and pinout, Gigabyte adapted the Rev. 2.0 printed circuit board and metal backplate directly from its RTX 3080 Ti Gaming OC design rather than reusing the original GA104 layout.",
+      "Despite the flagship silicon underneath the cooler, buyers should not expect extra out-of-the-box frame rates. Gigabyte keeps the card fused and clocked identically to the original specification: 6,144 CUDA cores, a 1,830 MHz boost clock, 8GB of GDDR6X memory across a 256-bit bus, and dual 8-pin PCIe power connectors.",
+      "Earlier GA102-based RTX 3070 Ti refreshes from partners such as Gainward were largely confined to China. Gigabyte's Rev. 2.0 surfacing through European distributors points to a broader inventory-clearing push as NVIDIA and add-in-board partners monetize remaining Ampere silicon alongside tighter supply in current mid-range GPU tiers."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Gigabyte GeForce RTX 3070 Ti Gaming OC 8G: Rev. 1.0 vs. Rev. 2.0",
+          "headers": [
+            "Specification",
+            "Rev. 1.0 (Original)",
+            "Rev. 2.0 (GA102 Relaunch)"
+          ],
+          "rows": [
+            [
+              "GPU Silicon Die",
+              "NVIDIA GA104",
+              "NVIDIA GA102 (cut-down RTX 3080 Ti die)"
+            ],
+            [
+              "CUDA Cores",
+              "6,144",
+              "6,144"
+            ],
+            [
+              "Boost Clock",
+              "1,830 MHz",
+              "1,830 MHz"
+            ],
+            [
+              "Memory",
+              "8GB GDDR6X (256-bit)",
+              "8GB GDDR6X (256-bit)"
+            ],
+            [
+              "PCB & Backplate",
+              "Standard GA104 layout",
+              "Modified RTX 3080 Ti Gaming OC layout"
+            ],
+            [
+              "Power Connectors",
+              "Dual 8-pin PCIe",
+              "Dual 8-pin PCIe"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gigabyte Official Graphics Cards Catalog",
+        "url": "https://www.gigabyte.com/Graphics-Card"
+      },
+      {
+        "label": "TechPowerUp GPU Database & Coverage",
+        "url": "https://www.techpowerup.com/gpu-specs/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: TheStriker / Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg"
+    }
+  },
+  {
+    "slug": "cyberpowerpc-lists-849-99-best-buy-gaming-rig-with-4gb-radeon-rx-9050",
+    "title": "CyberPowerPC Lists $849.99 Best Buy Gaming Rig With 4GB Radeon RX 9050",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-19T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/cyberpowerpc-rx9050-rig.jpg",
+    "imageAlt": "Interior hardware layout of a desktop gaming PC",
+    "excerpt": "CyberPowerPC's Gamer Master GMA6600BST at Best Buy pairs an OEM-exclusive 4GB AMD Radeon RX 9050 GPU with 8GB DDR4 RAM and a Ryzen 5 5500 at an $849.99 list value as component inflation squeezes sub-$1,000 prebuilts.",
+    "keyTakeaways": [
+      "Best Buy is listing the CyberPowerPC Gamer Master GMA6600BST (SKU 6679889) at an $849.99 comparable value (frequently discounted near $779.99) with an OEM-only 4GB AMD Radeon RX 9050 GPU.",
+      "The rest of the bill of materials pairs an older AMD Ryzen 5 5500 CPU with just 8GB of DDR4 RAM and a 500GB PCIe 4.0 SSD running Windows 11 Home.",
+      "Rising DRAM and GPU bill-of-materials costs are pushing system integrators back toward 8GB RAM and 4GB VRAM configurations in sub-$1,000 retail desktops."
+    ],
+    "body": [
+      "Elevated DRAM and component costs are visibly eroding entry-level desktop specs, with CyberPowerPC listing a Best Buy prebuilt gaming PC featuring just 8GB of system memory and a 4GB AMD Radeon RX 9050 graphics card at an $849.99 comparable retail value.",
+      "Sold as the CyberPowerPC Gamer Master Gaming Desktop (model GMA6600BST, Best Buy SKU 6679889), the system pairs an AMD Ryzen 5 5500 processor with 8GB of DDR4 memory, a 500GB PCIe 4.0 NVMe SSD, and Windows 11 Home. While Best Buy periodically discounts the rig into the $779.99 range during promotions, its baseline spec sheet underscores how tightly system integrators are cutting memory allocations to hold sub-$1,000 shelf prices.",
+      "The Radeon RX 9050 4GB is an OEM-oriented entry-level tier rarely sold as a standalone retail card. In 2026 and 2027 AAA PC titles, a 4GB frame buffer combined with 8GB of single-channel system RAM creates severe texture-streaming and stuttering bottlenecks even at 1080p medium settings, leaving little headroom once Windows 11 background processes take their share.",
+      "For budget buyers, the listing highlights a growing trap in holiday and early-2027 prebuilts: headline price tags around $780 to $850 no longer guarantee 16GB of RAM or an 8GB GPU. Shoppers comparing sub-$1,000 towers should verify both VRAM capacity and dual-channel memory before buying, or budget an immediate RAM upgrade that adds further cost in a tight DRAM market."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CyberPowerPC Gamer Master GMA6600BST (Best Buy SKU 6679889) Spec Audit",
+          "headers": [
+            "Component",
+            "Included Spec",
+            "Buyer Impact"
+          ],
+          "rows": [
+            [
+              "Graphics Card",
+              "AMD Radeon RX 9050 (4GB VRAM, OEM tier)",
+              "4GB VRAM restricts modern 1080p textures"
+            ],
+            [
+              "System Memory",
+              "8GB DDR4 RAM",
+              "Tight headroom under Windows 11 + modern games"
+            ],
+            [
+              "Processor",
+              "AMD Ryzen 5 5500",
+              "Older AM4 budget 6-core chip"
+            ],
+            [
+              "Storage",
+              "500GB PCIe 4.0 SSD",
+              "Fits OS plus roughly 2 to 3 modern AAA titles"
+            ],
+            [
+              "Retail Pricing",
+              "$849.99 comparable value (~$779.99 promo)",
+              "Highlights rising component cost floor"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Best Buy CyberPowerPC Desktop Listings (SKU 6679889)",
+        "url": "https://www.bestbuy.com/site/searchpage.jsp?st=GMA6600BST"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Maximilian Schönherr / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_360_view_of_a_gaming_PC_%E2%80%93_1_of_2.jpg"
+    }
+  },
+  {
+    "slug": "corsair-adds-retention-springs-to-nautilus-ii-rs-brackets-after-leaks",
+    "title": "Corsair Adds Retention Springs to Nautilus II RS Brackets After Leaks",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/corsair-nautilus-bracket.jpg",
+    "imageAlt": "Desktop PC cooling and motherboard assembly on a workbench",
+    "excerpt": "Corsair has redesigned its Nautilus II RS liquid cooler mounting brackets with retention springs on every screw after excessive mounting pressure caused hairline pump-housing cracks and coolant leaks in about 0.05% of units.",
+    "keyTakeaways": [
+      "Corsair traced coolant leaks on its Nautilus II RS, RS ARGB, and RS LCD AIO liquid coolers to original mounting brackets applying excessive pressure to the pump housing.",
+      "Updated brackets add retention springs to every mounting screw to regulate clamping force; Corsair temporarily paused retail shipments to retrofit inventory.",
+      "Although Corsair estimates a 0.05% failure rate (roughly 1 in 2,000 units), all Nautilus II owners can request free replacement brackets immediately."
+    ],
+    "body": [
+      "Corsair has redesigned the mounting brackets for its Nautilus II RS series all-in-one liquid CPU coolers, adding retention springs to every screw to curb excessive clamping pressure linked to hairline pump-housing cracks and coolant leaks.",
+      "The revision follows user reports of coolant dripping onto motherboards, NVMe drives, and high-end GPUs. Internal testing by Corsair traced the defect to the original mounting bracket hardware across the Nautilus II RS, RS ARGB, and RS LCD models, which could transmit excessive tension into the pump housing and trigger cracks over time.",
+      "Corsair estimates that roughly 0.05% of sold units, or about 1 in 2,000 coolers, have experienced leaks. Even at that low incidence rate, Corsair temporarily paused retail shipments of the Nautilus II family so factory and channel stock could be updated with the spring-regulated brackets, while clarifying that first-generation Nautilus, Titan, and Titan II coolers use different housings and are unaffected.",
+      "Crucially, Corsair is offering free replacement brackets to every Nautilus II owner regardless of whether their cooler shows any sign of seepage. Owners who spot moisture, dried residue, or hairline cracks around the pump block should power down their PC immediately and file a Corsair support ticket titled NAUTILUS II Leak with photos of any affected components."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Corsair Nautilus II RS Owner Safety & Replacement Checklist",
+          "items": [
+            {
+              "date": "Step 1",
+              "title": "Confirm Model Family",
+              "detail": "Applies to Nautilus II RS, RS ARGB, and RS LCD coolers. First-gen Nautilus, Titan, and Titan II units are unaffected."
+            },
+            {
+              "date": "Step 2",
+              "title": "Inspect Pump Housing",
+              "detail": "Check around the pump block and mounting tabs for hairline cracks, liquid droplets, or dried coolant residue."
+            },
+            {
+              "date": "Step 3",
+              "title": "If Leaking: Power Down & File Ticket",
+              "detail": "Shut off the PC immediately, remove the cooler, and open a Corsair Support ticket titled 'NAUTILUS II Leak' with photos."
+            },
+            {
+              "date": "Step 4",
+              "title": "If Intact: Claim Free Spring Bracket",
+              "detail": "Request Corsair's free updated mounting bracket with screw retention springs to eliminate excess clamping force."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Corsair Official Support & Warranty Portal",
+        "url": "https://help.corsair.com/hc/en-us"
+      },
+      {
+        "label": "Wccftech: Corsair Adds Retention Springs to Updated Nautilus II RS Brackets",
+        "url": "https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Dave Dugdale from Superior, USA / Wikimedia Commons (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Assemble_a_Desktop_PC_-_Jan._2013.jpg"
+    }
+  },
+  {
     "slug": "hp-lists-nova-lake-elitebook-x-laptops-with-85-tops-npus-for-march-2027",
     "title": "HP Lists Nova Lake EliteBook X Laptops With 85 TOPS NPUs for March 2027",
     "category": "Devices & Gaming",
