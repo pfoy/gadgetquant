@@ -1,5 +1,244 @@
 [
   {
+    "slug": "tsmc-commits-22-6-billion-to-build-2nm-chip-fab-in-brazos-county-texas",
+    "title": "TSMC Commits $22.6 Billion to Build 2nm Chip Fab in Brazos County, Texas",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/tsmc-brazos-texas-fab.jpg",
+    "imageAlt": "Large semiconductor fabrication plant construction site with cleanroom steel trusses and cranes in Texas",
+    "excerpt": "TSMC announced a $22.6 billion 2-nanometer wafer fab in Brazos County, Texas on December 17, expanding its U.S. manufacturing footprint beyond Phoenix, Arizona.",
+    "keyTakeaways": [
+      "TSMC officially announced on December 17, 2026 that it will build and operate a new 2-nanometer semiconductor fabrication plant in Brazos County, Texas with estimated CapEx of $22.6 billion.",
+      "The Texas 2nm commitment expands TSMC's U.S. manufacturing footprint beyond its multi-fab Phoenix, Arizona complex, part of an overarching U.S. investment envelope scaling up to $265 billion.",
+      "One day earlier, on December 16, TSMC filed a Form 6-K with the SEC documenting routine board re-election resolutions at subsidiary TSMC Arizona Corporation."
+    ],
+    "body": [
+      "Taiwan Semiconductor Manufacturing Company (TSMC) has officially announced plans to build and operate an advanced 2-nanometer wafer fabrication plant in Brazos County, Texas, committing an estimated $22.6 billion in capital expenditure. Disclosed on December 17, 2026, the Texas site expands TSMC's domestic U.S. leading-edge foundry footprint beyond its established multi-fab campus in Phoenix, Arizona.",
+      "Adding a second U.S. state at the 2nm node places TSMC directly inside central Texas's growing semiconductor corridor alongside Samsung Foundry and Tesla's Austin chip prototyping hub. For fabless U.S. silicon leaders including Apple, Nvidia, AMD, and Qualcomm, domestic 2nm capacity reduces single-region geopolitical concentration for next-generation smartphone SoCs, laptop CPUs, and AI accelerators.",
+      "The $22.6 billion Brazos County project sits alongside TSMC's far larger Phoenix, Arizona multi-fab build-out within an overarching U.S. investment commitment scaling toward $265 billion. In a separate December 16 SEC Form 6-K filing, TSMC also logged written-consent governance resolutions re-electing directors at TSMC Arizona Corporation.",
+      "With global wafer demand for 2nm logic and HBM-linked AI packaging tightening heading into 2027, TSMC's Texas expansion underscores how aggressively chipmakers are racing to add domestic capacity. Track audited R&D budgets across TSMC's top fabless customers on GadgetQuant's SEC Companies Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TSMC U.S. Expansion Footprint (December 2026 Disclosures)",
+          "headers": [
+            "Location / Filing",
+            "Scale & Focus",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Brazos County, Texas",
+              "$22.6B estimated CapEx; new 2nm wafer fab",
+              "Dec 17, 2026"
+            ],
+            [
+              "Phoenix, Arizona",
+              "Multi-fab campus inside $265B overarching U.S. plan",
+              "Ongoing"
+            ],
+            [
+              "TSMC Arizona Corp. (Form 6-K)",
+              "Board director re-election governance resolutions",
+              "Dec 16, 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TSMC Official Press Center",
+        "url": "https://pr.tsmc.com/english/latest-news"
+      },
+      {
+        "label": "SEC EDGAR TSMC (TSM) Form 6-K Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001046179"
+      }
+    ]
+  },
+  {
+    "slug": "tesla-austin-terafab-rd-chip-plant-budget-jumps-167-percent-to-8-billion",
+    "title": "Tesla Austin Terafab R&D Chip Plant Budget Jumps 167% to $8 Billion",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-19T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/tesla-terafab-cleanroom.jpg",
+    "imageAlt": "Automated semiconductor cleanroom bay with yellow-filtered lighting and 300mm silicon wafer cassettes",
+    "excerpt": "A Texas Semiconductor Innovation Fund filing tied to a $40M state grant shows Tesla's 2-million-square-foot Austin pilot chip fab now carries an $8 billion budget.",
+    "keyTakeaways": [
+      "A state filing tied to a $40 million Texas Semiconductor Innovation Fund (TSIF) grant reveals Tesla's Austin R&D pilot chip fab now carries an $8 billion projected budget.",
+      "That marks a 167% cost jump in under eight months from CEO Elon Musk's earlier roughly $3 billion estimate for the Gigafactory Texas Terafab pilot hub.",
+      "Spanning 2 million square feet (larger than New York's Albany NanoTech Complex), the site targets H1 2027 equipment commissioning, mid-2027 test chips, and 2028 volume ramp."
+    ],
+    "body": [
+      "The projected cost of Tesla's semiconductor R&D pilot facility at Gigafactory Texas in Austin has jumped 167% to $8 billion, up from CEO Elon Musk's initial roughly $3 billion estimate less than eight months ago. The revised budget surfaced in state filings tied to a $40 million grant awarded by the Texas Governor's office through the Texas Semiconductor Innovation Fund (TSIF).",
+      "Designed as the prototyping and process-validation hub for Musk's broader Terafab chip initiative, the Austin facility spans 2 million square feet, making it larger than North America's largest existing semiconductor research complex, the Albany NanoTech Complex in New York.",
+      "According to project disclosures, Tesla aims to commission wafer equipment in the first half of 2027, run initial test chips around mid-2027, and scale toward volume production in 2028. Neither Tesla nor Texas officials specified how much of the $5 billion budget jump reflects expanded cleanroom scope versus soaring lithography and cleanroom tool costs.",
+      "The surging Terafab budget lands weeks after Musk disclosed a third-party IP defect that cut Tesla's legacy AI3 chip memory bandwidth to one-eighth of AI4, highlighting why Tesla is pouring billions into vertical silicon control."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Tesla Austin Terafab R&D Pilot Facility Profile",
+          "headers": [
+            "Metric",
+            "Confirmed Filing Details"
+          ],
+          "rows": [
+            [
+              "Updated Projected Cost",
+              "$8 billion (+167% vs ~$3B initial estimate <8 months ago)"
+            ],
+            [
+              "State Incentive",
+              "$40 million Texas Semiconductor Innovation Fund (TSIF) grant"
+            ],
+            [
+              "Facility Footprint",
+              "2 million square feet at Gigafactory Texas (Austin)"
+            ],
+            [
+              "Target Milestones",
+              "H1 2027 tool commissioning; mid-2027 test chips; 2028 ramp"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office of the Texas Governor: Texas Semiconductor Innovation Fund",
+        "url": "https://gov.texas.gov/business/page/texas-semiconductor-innovation-consortium"
+      },
+      {
+        "label": "SEC EDGAR Tesla Inc. (TSLA) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605"
+      }
+    ]
+  },
+  {
+    "slug": "unitcom-ships-new-gaming-pcs-with-used-ram-as-memory-shortage-deepens",
+    "title": "Unitcom Ships New Gaming PCs With Used RAM as Memory Shortage Deepens",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/unitcom-used-ram-pc.jpg",
+    "imageAlt": "Anti-static gloved hand holding a matte-black desktop RAM module above an open gaming PC motherboard",
+    "excerpt": "Japanese PC builder Unitcom's Memory Re desktops pair new Ryzen CPUs, GPUs, and SSDs with company-inspected refurbished RAM sticks to blunt surging DRAM prices.",
+    "keyTakeaways": [
+      "Japanese system integrator Unitcom launched Memory Re gaming desktop configurations (including LEVEL Infinity ZETA DIVISION rigs) that ship brand-new PCs with certified refurbished RAM.",
+      "The systems pair brand-new Ryzen CPUs, motherboards, GPUs, and storage with a single inspected used memory module backed by a standard 1-year system warranty.",
+      "The move underscores how AI data-center HBM and DRAM wafer diversion has inflated consumer DDR4 and DDR5 kit prices across prebuilt gaming PCs."
+    ],
+    "body": [
+      "The global memory shortage has crossed an unusual threshold in consumer PC hardware: Japanese gaming desktop builder Unitcom has begun shipping brand-new prebuilt PCs equipped with certified refurbished RAM. Launched under its Memory Re initiative, including configurations in its LEVEL Infinity ZETA DIVISION gaming series, the systems combine brand-new processors, motherboards, SSDs, and graphics cards with a single company-inspected used memory module.",
+      "Unitcom covers the refurbished RAM under the same 1-year full-system warranty as the rest of the desktop, targeting entry-to-mid-tier buyers priced out by runaway retail DDR4 and DDR5 kit costs. Major memory fabricators including Micron, Samsung, and SK Hynix have redirected wafer capacity aggressively toward high-margin AI server HBM and data-center DRAM, leaving consumer PC builders scrambling for affordable DIMMs.",
+      "While weekly spot trackers have shown tentative signs of memory price stabilization, contract and retail desktop RAM prices remain severely elevated heading into Q1 2027. Shipping a single refurbished memory stick also trims dual-channel bandwidth compared with matched two-stick kits, meaning budget buyers should factor a future second-stick upgrade into total build cost.",
+      "Planning a 2027 gaming rig amid elevated RAM and GPU prices? Size your wattage and annual power bill in GadgetQuant's PC Power Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Unitcom Memory Re Prebuilt Gaming PC Breakdown",
+          "headers": [
+            "Component",
+            "Condition & Policy"
+          ],
+          "rows": [
+            [
+              "CPU, GPU, Motherboard, SSD",
+              "Brand-new retail hardware (Ryzen gaming platforms)"
+            ],
+            [
+              "System Memory (RAM)",
+              "Single company-inspected certified refurbished module"
+            ],
+            [
+              "Warranty Coverage",
+              "Covered under standard 1-year full-system warranty"
+            ],
+            [
+              "Market Driver",
+              "Severe consumer DDR4/DDR5 inflation from AI HBM wafer diversion"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Unitcom / PC Koubou Official Site",
+        "url": "https://www.pc-koubou.jp/"
+      }
+    ]
+  },
+  {
+    "slug": "ios-27-apple-intelligence-eats-14gb-with-no-single-switch-to-free-it",
+    "title": "iOS 27 Apple Intelligence Eats 14GB With No Single Switch to Free It",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-19T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Consumer Desk",
+    "image": "/images/ios-27-storage-bar.jpg",
+    "imageAlt": "Titanium smartphone on a clean desk displaying a nearly full horizontal storage meter in dark mode",
+    "excerpt": "Apple removed the master Apple Intelligence off switch in iOS 27 while local AI models claim up to 14GB; a regional language mismatch workaround reclaims over 12GB.",
+    "keyTakeaways": [
+      "On-device generative AI models for Apple Intelligence in iOS 27 now occupy up to 14GB of local iPhone storage, squeezing 128GB models.",
+      "Apple removed the single master toggle to disable Apple Intelligence completely in iOS 27, leaving local model weights cached on disk even when individual features are turned off.",
+      "Users can reclaim over 12GB of storage by setting mismatched regional dialects for Device Language and Siri Language and restarting, which drops the offline AI package and restores classic Siri."
+    ],
+    "body": [
+      "iPhone owners upgrading to iOS 27 are discovering a steep local storage tax: Apple Intelligence's on-device generative AI models now claim up to 14GB of internal flash space. Worse for users on 128GB handsets, Apple removed the single master toggle switch to disable Apple Intelligence completely in iOS 27, scattering controls across individual feature menus while keeping the bulky model files cached on storage.",
+      "Even when users switch off individual writing tools or image-generation features, iOS 27 often retains the downloaded foundation weights in system storage. Combined with base iOS system files and cached app data, a 14GB AI footprint can push entry-tier phones into constant storage warnings during OS updates or 4K video shoots.",
+      "Users have documented a reliable workaround that forces iOS 27 to purge the offline AI package without erasing the phone. Setting the iPhone's primary Device Language and Siri Language to slightly different regional dialects (for example, English US paired with English UK or Canada) and rebooting triggers iOS to unload the incompatible Apple Intelligence bundle, freeing more than 12GB of space and reverting Siri to its classic lightweight interface.",
+      "Before paying for a higher-capacity 256GB or 512GB iPhone upgrade solely to escape AI storage bloat, check how binary OS formatting and 4K video bitrates consume real flash capacity in GadgetQuant's Storage Bitrate Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How to Reclaim 12GB+ of Apple Intelligence Storage on iOS 27",
+          "items": [
+            {
+              "date": "Step 1",
+              "title": "Check Current AI Footprint",
+              "detail": "Open Settings > General > iPhone Storage and scroll to iOS / Apple Intelligence to see how much of the up to 14GB allocation is occupied."
+            },
+            {
+              "date": "Step 2",
+              "title": "Set a Regional Dialect Mismatch",
+              "detail": "Set Device Language and Siri Language to different regional English variants (e.g., US vs UK/Australia) and restart the iPhone."
+            },
+            {
+              "date": "Step 3",
+              "title": "Verify 12GB+ Reclaimed",
+              "detail": "After reboot, iOS drops the offline AI model weights, freeing over 12GB of usable space and reverting Siri to its classic interface."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Support: Manage Storage on iPhone",
+        "url": "https://support.apple.com/en-us/108429"
+      },
+      {
+        "label": "Apple Intelligence Technical Overview",
+        "url": "https://www.apple.com/apple-intelligence/"
+      }
+    ]
+  },
+  {
     "slug": "unhobblex-unlocks-32-thread-cpu-physx-for-amd-and-intel-gaming-pcs",
     "title": "UnhobbleX Unlocks 32-Thread CPU PhysX for AMD and Intel Gaming PCs",
     "category": "Devices & Gaming",
