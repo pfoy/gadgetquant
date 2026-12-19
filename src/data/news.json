@@ -1,5 +1,192 @@
 [
   {
+    "slug": "unhobblex-unlocks-32-thread-cpu-physx-for-amd-and-intel-gaming-pcs",
+    "title": "UnhobbleX Unlocks 32-Thread CPU PhysX for AMD and Intel Gaming PCs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-19T14:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/unhobblex-physx-gaming-pc.jpg",
+    "imageAlt": "Custom gaming desktop PC showing multi-core CPU cooler and discrete graphics card",
+    "excerpt": "Open-source GitHub tool UnhobbleX spreads legacy 32-bit PhysX effects across up to 32 CPU threads, lifting Metro: Last Light from 16 FPS to 245 FPS on non-Nvidia GPUs.",
+    "keyTakeaways": [
+      "Developer villevu released UnhobbleX on GitHub, an open-source wrapper that spreads legacy 32-bit NVIDIA PhysX calculations across up to 32 CPU threads.",
+      "Previously, AMD Radeon, Intel Arc, integrated graphics, and newer GPUs without legacy 32-bit PhysX acceleration fell back to a single CPU core running legacy x87 instructions.",
+      "In demonstrations on Metro: Last Light (original), multi-threaded CPU PhysX jumped from 16 FPS to 245 FPS, with support also covering Borderlands 2, Mafia II Classic, Mirror's Edge, and Batman: Arkham Asylum and City."
+    ],
+    "body": [
+      "An open-source utility called UnhobbleX is eliminating a 15-year-old performance wall in classic PC games built around 32-bit NVIDIA PhysX. Published on GitHub by developer villevu, the hardware-agnostic tool distributes legacy PhysX cloth, particle, fluid, and debris physics across up to 32 modern CPU threads instead of leaving them trapped on a single core.",
+      "Historically, whenever hardware-accelerated 32-bit GPU PhysX was unavailable, whether on AMD Radeon, Intel Arc, integrated laptop graphics, or newer architectures that retired legacy 32-bit support, affected games fell back to single-threaded CPU execution using ancient x87 math instructions. Even high-end modern processors choked under that bottleneck, dragging frame rates into the teens.",
+      "In developer benchmarks running the original edition of Metro: Last Light, enabling UnhobbleX lifted performance from 16 FPS on single-core fallback to 245 FPS, occasionally outperforming legacy GPU PhysX offload because the graphics card stays dedicated entirely to rendering frames.",
+      "Confirmed compatible classics include the original versions of Metro: Last Light and Metro 2033 (Redux editions are not supported), Borderlands 2, Mafia II Classic, Mirror's Edge, and Batman: Arkham Asylum and Arkham City. For PC gamers running Radeon or Intel Arc rigs, UnhobbleX removes the need for a dedicated secondary Nvidia physics card."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UnhobbleX Multi-Threaded CPU PhysX Summary",
+          "headers": [
+            "Attribute",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Project & Author",
+              "villevu/UnhobbleX (open-source on GitHub)"
+            ],
+            [
+              "Threading Upgrade",
+              "Up to 32 CPU threads (replaces single-core legacy x87 fallback)"
+            ],
+            [
+              "Headline Demo Gain",
+              "Metro: Last Light (original): 16 FPS to 245 FPS"
+            ],
+            [
+              "Compatible GPUs",
+              "AMD Radeon, Intel Arc, integrated graphics, and newer GPUs"
+            ],
+            [
+              "Supported Titles",
+              "Metro 2033/Last Light (orig.), Borderlands 2, Mafia II Classic, Mirror's Edge, Arkham Asylum/City"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub: villevu/UnhobbleX Repository",
+        "url": "https://github.com/villevu/UnhobbleX"
+      }
+    ]
+  },
+  {
+    "slug": "hedgehogwsi-cuts-macos-gaming-input-lag-72-percent-and-unlocks-2094-fps",
+    "title": "HedgehogWSI Cuts macOS Gaming Input Lag 72% and Unlocks 2,094 FPS",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-19T14:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/hedgehogwsi-macos-gaming.jpg",
+    "imageAlt": "Space-black aluminum laptop paired with a wired gaming mouse on a minimalist desk",
+    "excerpt": "Open-source project HedgehogWSI decouples game frame delivery from the macOS display pipeline, cutting VSync post-input wait by 72% and pushing Quake3e to 2,094 FPS.",
+    "keyTakeaways": [
+      "Open-source project HedgehogWSI (masterhej/HedgehogWSI on GitHub) decouples game rendering from macOS's standard display compositor pipeline to slash latency.",
+      "Release benchmarks report 72% less post-input waiting with VSync enabled on Apple Silicon Macs.",
+      "Unthrottled frame rates climbed from 120 FPS to 2,094 FPS in Quake3e and from 120 FPS to 508 FPS in vkQuake, with upstream patches targeting MoltenVK and KosmicKrisp."
+    ],
+    "body": [
+      "An open-source macOS graphics project called HedgehogWSI is tackling one of the biggest technical complaints among Mac gamers: display-pipeline input lag and compositor frame pacing limits. Published on GitHub under masterhej/HedgehogWSI, the layer decouples game rendering from the standard macOS display queue so frames reach the screen with far less buffering delay.",
+      "According to release measurements on Apple Silicon hardware, HedgehogWSI cuts post-input waiting time by 72% even with VSync enabled. Removing display-pipeline bottlenecks also produced dramatic frame-rate ceilings in classic competitive engines, pushing Quake3e from a capped 120 FPS up to 2,094 FPS and lifting vkQuake from 120 FPS to 508 FPS.",
+      "Rather than existing only as a standalone hack, HedgehogWSI includes upstream patches aimed at MoltenVK and KosmicKrisp, two key Vulkan-on-Metal translation layers used across ported Mac titles and open-source emulators.",
+      "For Apple Silicon users running fast-paced shooters or high-refresh external OLED monitors, lower presentation latency makes macOS feel markedly closer to direct-presentation Windows full-screen gaming. Compare high-refresh display pixel density in GadgetQuant's Display PPI Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "HedgehogWSI macOS Presentation Latency Benchmarks",
+          "headers": [
+            "Test / Metric",
+            "Baseline macOS",
+            "With HedgehogWSI"
+          ],
+          "rows": [
+            [
+              "VSync Post-Input Wait",
+              "Standard macOS pipeline",
+              "72% lower latency"
+            ],
+            [
+              "Quake3e Frame Rate",
+              "120 FPS",
+              "2,094 FPS"
+            ],
+            [
+              "vkQuake Frame Rate",
+              "120 FPS",
+              "508 FPS"
+            ],
+            [
+              "Upstream Targets",
+              "N/A",
+              "MoltenVK and KosmicKrisp patches"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub: masterhej/HedgehogWSI Repository",
+        "url": "https://github.com/masterhej/HedgehogWSI"
+      }
+    ]
+  },
+  {
+    "slug": "prime-group-plans-to-convert-347-us-self-storage-sites-into-ai-hubs",
+    "title": "Prime Group Plans to Convert 347 US Self-Storage Sites Into AI Hubs",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-19T14:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/prime-storage-edge-ai.jpg",
+    "imageAlt": "Row of suburban self-storage metal doors with industrial electrical transformers and cooling conduit",
+    "excerpt": "The largest U.S. self-storage operator plans a 10-year rollout turning parts of 347 facilities into low-latency edge AI data centers, already sparking local zoning pushback.",
+    "keyTakeaways": [
+      "Prime Group Holdings, the largest U.S. self-storage operator (Prime Storage), announced plans to convert portions of 347 facilities into small, low-latency edge AI data centers over 10 years.",
+      "CEO Robert Moser framed the distributed footprint as a way to bring AI inference compute closer to suburban users without waiting for multi-gigawatt greenfield campuses.",
+      "Local residents and planning boards in towns across Georgia, South Carolina, and Massachusetts have already pushed back over generator noise, power-grid load, and zoning."
+    ],
+    "body": [
+      "Prime Group Holdings, the largest self-storage operator in the United States under the Prime Storage brand, has unveiled a 10-year plan to convert sections of 347 existing self-storage properties into compact, low-latency edge AI data centers. CEO Robert Moser outlined the strategy in December 2026 as hyperscalers and enterprise cloud builders look for distributed sites closer to population centers.",
+      "Unlike massive rural AI training campuses that require years of high-voltage substation construction, retrofitting commercial storage buildings near suburban fiber lines offers faster deployment for inference workloads and regional cloud caching. Initial reports linked the concept to broader edge-compute strategies alongside major cloud players, though municipal project filings vary by site.",
+      "Bringing AI racks into neighborhood commercial corridors has quickly triggered the same local resistance confronting mega-scale facilities. Residents and planning boards in Marietta and Holly Springs in Georgia, Surfside Beach in South Carolina, and Swansea, Massachusetts have raised objections over cooling-unit noise, local grid strain, and industrial zoning compatibility, prompting early withdrawals in some jurisdictions.",
+      "The clash highlights a growing physical bottleneck in 2027 AI hardware deployment: even when GPU clusters are available, securing local power interconnects and municipal zoning permits remains one of the hardest constraints in scaling compute."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Prime Group Holdings Self-Storage Edge AI Conversion Plan",
+          "headers": [
+            "Program Detail",
+            "Confirmed Scope"
+          ],
+          "rows": [
+            [
+              "Operator & Leadership",
+              "Prime Group Holdings (Prime Storage), CEO Robert Moser"
+            ],
+            [
+              "Target Footprint",
+              "Portions of 347 U.S. self-storage locations"
+            ],
+            [
+              "Rollout Horizon",
+              "10-year progressive conversion schedule"
+            ],
+            [
+              "Early Pushback Cities",
+              "Marietta & Holly Springs (GA), Surfside Beach (SC), Swansea (MA)"
+            ],
+            [
+              "Top Local Objections",
+              "Cooling/generator noise, neighborhood power grid load, zoning rules"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Prime Storage Official Site",
+        "url": "https://www.goprimegroup.com/"
+      }
+    ]
+  },
+  {
     "slug": "open-source-tool-revives-nvidia-laptops-stuck-at-210-mhz-and-752w",
     "title": "Open-Source Tool Revives Nvidia Laptops Stuck at 210 MHz and 752W",
     "category": "Devices & Gaming",
