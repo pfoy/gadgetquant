@@ -1,5 +1,245 @@
 [
   {
+    "slug": "canonical-patches-nine-lxd-host-root-and-project-escape-bugs-in-6-10-4",
+    "title": "Canonical Patches Nine LXD Host-Root and Project-Escape Bugs in 6.10.4",
+    "category": "Device Security",
+    "publishedAt": "2026-12-20T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/canonical-lxd-6-10-4.jpg",
+    "imageAlt": "Rack of Linux virtualization servers wired with orange and blue patch cables in a data center",
+    "excerpt": "Canonical shipped LXD 6.10.4 and LTS backports to patch nine multi-tenant host-root and project-escape vulnerabilities, including CVSS 9.9 flaws that let restricted project users execute code as root on the host.",
+    "keyTakeaways": [
+      "Canonical released LXD 6.10.4 alongside LTS updates (5.21.12, 5.0.14, and 4.0.18) fixing nine vulnerabilities enabling host root execution and restricted-project escapes.",
+      "Standout CVSS 9.9 bugs include CVE-2026-153056 (restricted project authorization race), CVE-2026-127164 (unrestricted profile propagation), and CVE-2026-153034 (xtables IPv6 OS command injection).",
+      "Multi-tenant LXD and MicroCloud operators should run 'sudo snap refresh lxd --channel=6/candidate' or apply their LTS channel patch immediately and audit profiles for raw.lxc changes."
+    ],
+    "body": [
+      "Canonical has released an urgent security update for LXD, shipping version 6.10.4 alongside Long-Term Support backports to close nine vulnerabilities that allow unprivileged container operators or restricted-project tenants to escape isolation and gain full root control over the underlying Linux host.",
+      "Multi-tenant cloud providers and enterprise teams rely on LXD's restricted projects feature to wall off individual users from privileged container flags, raw host block devices, and neighboring tenants' storage pools. Canonical's December 2026 disclosure revealed multiple CVSS 9.9 authorization bypasses, race conditions, and command-injection bugs that break those boundaries.",
+      "Among the highest-impact flaws, CVE-2026-153056 exploits an authorization race condition in restricted-project validation to attach unauthorized host devices and escalate to host root. CVE-2026-127164 allows profile updates from an unrestricted project to merge privileged flags or pre-start hooks into restricted instances without running restriction checks, while CVE-2026-153034 enables OS command injection through bridged NIC host_name settings on xtables-backed IPv6 hosts. Additional flaws (including CVE-2026-153054 and CVE-2026-153051) abuse backup imports, migrations, and UID mapping to read or overwrite host root files.",
+      "The patches cover LXD 6.10.4, 5.21.12, 5.0.14, and 4.0.18, and also apply to clustered MicroCloud deployments running LXD underneath. Snap users on the 6.x track can pull the fix via sudo snap refresh lxd --channel=6/candidate ahead of stable promotion; teams unable to patch immediately should suspend untrusted restricted-project API access and audit profiles for unexpected raw.lxc entries or host device mounts."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Canonical LXD December 2026 Critical Flaws & Fixed Releases",
+          "headers": [
+            "CVE / Branch",
+            "Technical Impact / Fixed Version"
+          ],
+          "rows": [
+            [
+              "CVE-2026-153056 (Critical)",
+              "Restricted project authorization race condition enabling host root escalation"
+            ],
+            [
+              "CVE-2026-127164 (Critical)",
+              "Profile propagation bypass injecting privileged flags into restricted projects"
+            ],
+            [
+              "CVE-2026-153034 (Critical)",
+              "OS command injection via bridged NIC host_name on xtables IPv6 hosts"
+            ],
+            [
+              "CVE-2026-153054 / 153051",
+              "Backup import, migration, and UID-mapping host file overwrite/read flaws"
+            ],
+            [
+              "Patched Versions",
+              "LXD 6.10.4, 5.21.12, 5.0.14 (LTS), and 4.0.18 (LTS); MicroCloud nodes"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ubuntu & Canonical Security Notices",
+        "url": "https://ubuntu.com/security/notices"
+      },
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "tsmc-pledges-guaranteed-auto-capacity-and-3nm-automotive-process-in-2027",
+    "title": "TSMC Pledges Guaranteed Auto Capacity and 3nm Automotive Process in 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-20T08:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/tsmc-3nm-automotive-wafer.jpg",
+    "imageAlt": "300mm semiconductor silicon wafer inside a cleanroom carrier beside an automotive circuit board",
+    "excerpt": "TSMC China general manager Luo Zhenqiu pledged guaranteed automotive-grade wafer capacity and confirmed TSMC will launch 3nm automotive process cooperation in 2027 despite extreme AI and HPC 3nm demand.",
+    "keyTakeaways": [
+      "Speaking at the Horizon Robotics Technology Ecosystem Conference, TSMC China GM Luo Zhenqiu pledged guaranteed automotive-grade foundry capacity.",
+      "TSMC confirmed it will launch 3nm automotive process cooperation in 2027 to support next-generation autonomous driving and central vehicle compute chips.",
+      "The commitment addresses automakers' fears of being crowded out as AI accelerators and HPC customers heavily book TSMC's 3nm lines across Taiwan, the US, and Japan."
+    ],
+    "body": [
+      "TSMC has pledged guaranteed automotive-grade wafer capacity and confirmed it will launch 3nm automotive process cooperation in 2027, seeking to reassure automakers and autonomous-driving chipmakers that surging AI accelerator orders will not starve vehicle silicon supply.",
+      "The commitment was outlined by Luo Zhenqiu, general manager of TSMC China, at the Horizon Robotics Technology Ecosystem Conference. As modern electric vehicles consolidate cockpit infotainment, ADAS perception, and autonomous driving onto high-wattage central compute SoCs, automotive designers increasingly need leading-edge 3nm density and power efficiency rather than legacy 28nm or 16nm microcontrollers.",
+      "Securing leading-edge wafers has grown fiercely competitive through late 2026 because Apple, Nvidia, AMD, and hyperscale cloud ASIC programs have heavily booked TSMC's 3nm capacity well into 2027. TSMC is leaning on its global 3nm footprint expansion across Taiwan, the United States, and Japan to ring-fence automotive-qualified production lines that meet strict zero-defect reliability and temperature standards.",
+      "For vehicle and ADAS silicon vendors planning 2028 and 2029 model-year platforms, formal 3nm automotive process cooperation in 2027 establishes a clearer tape-out schedule while insulating automakers from a repeat of earlier pandemic-era fab allocation crunches."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TSMC 3nm Automotive Foundry Commitment (December 2026)",
+          "headers": [
+            "Milestone",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Executive Announcement",
+              "Luo Zhenqiu (GM, TSMC China) at Horizon Robotics Ecosystem Conference"
+            ],
+            [
+              "New Process Launch",
+              "3nm automotive process cooperation beginning in 2027"
+            ],
+            [
+              "Supply Guarantee",
+              "Dedicated, guaranteed automotive-grade capacity amid tight AI/HPC 3nm demand"
+            ],
+            [
+              "Manufacturing Footprint",
+              "Backed by global 3nm capacity expansion across Taiwan, the US, and Japan"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TSMC Official Press Center",
+        "url": "https://pr.tsmc.com/english/latest-news"
+      }
+    ]
+  },
+  {
+    "slug": "sony-cancels-playstation-direct-pre-orders-ahead-of-2027-store-overhaul",
+    "title": "Sony Cancels PlayStation Direct Pre-Orders Ahead of 2027 Store Overhaul",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-20T08:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/playstation-direct-overhaul.jpg",
+    "imageAlt": "Modern home gaming console beside a wireless controller and an unopened matte-black collector's box",
+    "excerpt": "Sony is cancelling and refunding existing PlayStation Direct physical pre-orders, including collector's editions like the God of War: Laufey Collector's Box, because existing reservations are incompatible with its 2027 commerce platform.",
+    "keyTakeaways": [
+      "Sony has begun notifying PlayStation Direct customers that physical collector's edition pre-orders and bundles are being cancelled and automatically refunded.",
+      "Affected items include high-profile limited releases such as the God of War: Laufey Collector's Box.",
+      "Sony says existing pre-order data cannot migrate to an 'enhanced shopping experience' commerce system launching in 2027, forcing buyers to watch for re-listings."
+    ],
+    "body": [
+      "Sony has begun cancelling and automatically refunding physical pre-orders placed through PlayStation Direct, notifying buyers that existing reservation records cannot be carried over to a new online storefront launching in 2027.",
+      "In customer emails sent out in December 2026, Sony explained that PlayStation Direct is transitioning to an enhanced shopping experience built on a new commerce architecture. Because legacy pre-order data and physical reservations are incompatible with the upcoming backend, Sony is wiping existing open orders rather than migrating them.",
+      "The cancellations have hit coveted limited-run bundles and physical collector's editions, including the God of War: Laufey Collector's Box. While Sony is issuing automatic refunds for any pre-authorized or paid amounts, the move forces collectors who already secured scarce allocations to compete again once items are re-listed on the upgraded 2027 store.",
+      "Buyers with open hardware or collector's edition reservations on PlayStation Direct should check their email inbox and account order history to confirm whether their items were cancelled, verify refund posting on their payment method, and monitor PlayStation Direct announcements for new pre-order windows once the 2027 migration completes."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "PlayStation Direct 2027 Store Migration: What Buyers Should Expect",
+          "items": [
+            {
+              "date": "Dec 2026",
+              "title": "Pre-Order Cancellation Notices Sent",
+              "detail": "Sony emails affected customers cancelling incompatible physical reservations including collector's boxes."
+            },
+            {
+              "date": "Immediate",
+              "title": "Automatic Refunds Processed",
+              "detail": "Existing payment holds or charges are automatically refunded to the original payment method."
+            },
+            {
+              "date": "2027 Rollout",
+              "title": "New Commerce Platform Launches",
+              "detail": "PlayStation Direct transitions to its upgraded shopping system; affected buyers must watch for re-listings."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "PlayStation Direct Official Storefront",
+        "url": "https://direct.playstation.com/"
+      }
+    ]
+  },
+  {
+    "slug": "openai-ships-gpt-live-1-2-with-full-duplex-video-and-phone-screen-sharing",
+    "title": "OpenAI Ships GPT-Live-1.2 With Full-Duplex Video and Phone Screen Sharing",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/openai-gpt-live-1-2.jpg",
+    "imageAlt": "Hand holding a smartphone displaying a live camera viewfinder with a subtle blue voice-wave orb overlay",
+    "excerpt": "OpenAI released GPT-Live-1.2 on December 18, bringing simultaneous full-duplex live video, mobile screen sharing on iOS and Android, and 41 voices across 11 languages to paid ChatGPT Voice tiers and the OpenAI API.",
+    "keyTakeaways": [
+      "Released December 18, 2026, GPT-Live-1.2 processes live camera video, mobile screen sharing, audio input, and speech output simultaneously without turn-by-turn pauses.",
+      "GPT-Live-1.2 is the default voice model for Plus, Pro, Business, and Enterprise users on iOS and Android, while Free and Go tiers receive audio-only GPT-Live-1.2 Quip.",
+      "The update adds 15 new voices (41 total across 11 languages) and opens real-time audio-visual streaming via the OpenAI API with separate audio and video minute billing."
+    ],
+    "body": [
+      "OpenAI has rolled out GPT-Live-1.2, a real-time multimodal voice and vision model that brings continuous full-duplex live video and phone screen sharing directly into ChatGPT Voice on iOS and Android.",
+      "Unlike earlier voice-and-vision assistants that relied on turn-by-turn static snapshots, GPT-Live-1.2 sees, listens, and speaks simultaneously. Users can point a phone camera at an appliance repair, furniture assembly, or street sign, or share their live mobile screen to walk through confusing device settings and forms, interrupting the assistant mid-sentence as on-screen context changes.",
+      "OpenAI is splitting access across subscription tiers. Paid Plus, Pro, Business, and Enterprise subscribers get full audio-visual GPT-Live-1.2 as their default voice model, while Free and Go users default to GPT-Live-1.2 Quip, an audio-only sibling built for fast conversational latency.",
+      "The December 18 launch also adds 15 new voices, expanding ChatGPT Voice to 41 options across 11 languages including regional English accents (UK, Indian, Australian, and Irish), Spain Spanish, Mandarin Chinese, and Egyptian Arabic. Developers can tap the same real-time audio-visual model through the OpenAI API, billed by active audio and video session minutes."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "OpenAI GPT-Live-1.2 Tier & Feature Breakdown (Released Dec 18, 2026)",
+          "headers": [
+            "Tier / Platform",
+            "Default Model",
+            "Capabilities"
+          ],
+          "rows": [
+            [
+              "Plus, Pro, Business, Enterprise",
+              "GPT-Live-1.2",
+              "Full-duplex live camera video, phone screen sharing, 41 voices"
+            ],
+            [
+              "Free & Go Tiers",
+              "GPT-Live-1.2 Quip",
+              "Audio-only real-time voice conversations"
+            ],
+            [
+              "Mobile Apps",
+              "iOS & Android ChatGPT App",
+              "Live camera walkthroughs and mobile screen guidance"
+            ],
+            [
+              "OpenAI Developer API",
+              "GPT-Live-1.2 Realtime",
+              "Custom real-time audio-visual agents; per-minute audio/video billing"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Official News & Product Releases",
+        "url": "https://openai.com/news/"
+      }
+    ]
+  },
+  {
     "slug": "cisco-patches-exploited-cvss-10-0-firewall-vpn-bug-cve-2026-131524",
     "title": "Cisco Patches Exploited CVSS 10.0 Firewall VPN Bug CVE-2026-131524",
     "category": "Device Security",
