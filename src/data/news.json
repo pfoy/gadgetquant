@@ -1,5 +1,269 @@
 [
   {
+    "slug": "nintendo-patents-neural-compression-as-switch-2-64gb-card-costs-hit-20",
+    "title": "Nintendo Patents Neural Compression as Switch 2 64GB Card Costs Hit $20",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-20T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/nintendo-switch2-neural-compression.jpg",
+    "imageAlt": "Nintendo Switch handheld gaming console and cartridge hardware",
+    "excerpt": "A newly published USPTO patent details Nintendo's lossless neural compression method using 1KB to 40KB per-chunk AI models to shrink Switch 2 game assets as 64GB cartridge costs climb to $17 to $20 per copy.",
+    "keyTakeaways": [
+      "A USPTO patent application reveals Nintendo is developing a lossless neural data compression pipeline using a Grouped Separable Tensor Transform (GSTT) architecture.",
+      "Each game file segment gets its own tiny 1KB to 40KB AI model trained on development servers, letting consoles reconstruct assets byte-for-byte with fast playback decompression.",
+      "Soaring TLC NAND wafer prices have pushed 64GB Switch 2 cartridge production costs to an estimated $17 to $20 per copy, pushing some publishers toward Game-Key Cards."
+    ],
+    "body": [
+      "Nintendo is exploring custom AI-assisted lossless compression to shrink modern game file sizes, according to a newly published U.S. Patent and Trademark Office filing that arrives as soaring NAND flash prices push Switch 2 cartridge costs to historic highs.",
+      "Elevated TLC NAND wafer costs have turned high-capacity physical cartridges into a major margin squeeze for console publishers. Industry estimates place manufacturing costs for a 64GB Switch 2 game card between $17 and $20 per unit, prompting several third-party publishers to rely on Game-Key Cards that ship minimal local data and require full digital downloads.",
+      "Nintendo's patent outlines a technical workaround aimed at shrinking textures, meshes, and audio without sacrificing visual fidelity. Rather than applying general-purpose algorithms like Zstd or 7-Zip across an entire build, the pipeline splits game assets into small segments and trains a dedicated miniature neural network, built on a Grouped Separable Tensor Transform (GSTT) architecture, for each individual chunk.",
+      "Each trained network occupies just 1KB to 40KB (often under 20KB) and is stored right next to the entropy-encoded prediction errors. Because heavy model training happens offline on Nintendo's development servers, the retail console only runs lightweight, deterministic byte-for-byte decompression at load time. If deployed in production SDKs, higher compression ratios could let large titles fit onto smaller, cheaper flash tiers without degrading load speeds."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Nintendo Lossless Neural Compression Patent & Switch 2 NAND Economics",
+          "headers": [
+            "Technical / Cost Factor",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Architecture",
+              "Grouped Separable Tensor Transform (GSTT) lossless neural compression"
+            ],
+            [
+              "Per-Chunk Model Size",
+              "1KB to 40KB (frequently under 20KB) packaged alongside prediction errors"
+            ],
+            [
+              "Reconstruction Fidelity",
+              "100% lossless byte-for-byte asset reconstruction"
+            ],
+            [
+              "Compute Split",
+              "Heavy training on dev servers; lightweight, fast decode on console"
+            ],
+            [
+              "64GB Cartridge Pressure",
+              "Estimated $17 to $20 per unit due to elevated TLC NAND wafer prices"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "USPTO Patent Public Search Portal",
+        "url": "https://ppubs.uspto.gov/pubwebapp/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: PantheraLeo1359531 / Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Innenleben_der_Nintendo_Switch_20230405_HOF09139_RAW-Export.png"
+    }
+  },
+  {
+    "slug": "us-house-sets-fast-track-monday-vote-on-five-ai-chip-export-control-bills",
+    "title": "US House Sets Fast-Track Monday Vote on Five AI Chip Export Control Bills",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-20T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/us-house-chip-bills.jpg",
+    "imageAlt": "United States Capitol building in Washington, D.C.",
+    "excerpt": "House Foreign Affairs Chairman Brian Mast lined up fast-track Monday floor votes on five semiconductor export-control bills, including the Chip Security Act, AI OVERWATCH Act, MATCH Act, and quadrupled violation fines.",
+    "keyTakeaways": [
+      "The US House of Representatives scheduled fast-track suspension votes requiring a two-thirds majority on five semiconductor export-control bills led by Rep. Brian Mast.",
+      "The Chip Security Act would require Commerce to mandate hardware verification or tracking safeguards on exported data-center AI chips within one year.",
+      "Companion measures quadruple civil export-violation fines to $1.2 million (or 4x transaction value), extend the statute of limitations to 10 years, and pressure allies to match US lithography curbs."
+    ],
+    "body": [
+      "The U.S. House of Representatives has lined up fast-track Monday floor votes on five semiconductor export-control bills, translating weeks of heated congressional hearings over illicit Nvidia AI chip diversion into sweeping statutory proposals.",
+      "Advanced by House Foreign Affairs Committee Chairman Brian Mast, the package is slated for consideration under suspension of the rules, a fast-track procedure that bars floor amendments and requires a two-thirds supermajority for passage. The push follows contentious testimony from Commerce Secretary Howard Lutnick and intense scrutiny over overseas smuggling networks.",
+      "At the hardware level, the Chip Security Act directs the Department of Commerce to require exported data-center AI accelerators to incorporate verification or tracking mechanisms within one year to deter diversion to restricted countries. Alongside it, the AI OVERWATCH Act mandates explicit export licenses and 15-day congressional advance notice for advanced AI chip shipments to nations of concern while barring licenses for top-tier silicon.",
+      "Three additional bills widen enforcement reach: the MATCH Act presses allies including the Netherlands and Japan to align DUV lithography tool controls with U.S. rules; an export penalties bill raises civil fine caps from $300,000 to $1.2 million (or from 2x to 4x transaction value) with a 10-year statute of limitations; and a fifth measure targets illicit transfers or theft of U.S. AI-model capabilities."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Five Fast-Track US House Semiconductor Export-Control Bills",
+          "headers": [
+            "Legislation",
+            "Core Hardware / Enforcement Provision"
+          ],
+          "rows": [
+            [
+              "Chip Security Act",
+              "Mandates verification or tracking safeguards on exported data-center chips within 1 year"
+            ],
+            [
+              "AI OVERWATCH Act",
+              "Requires explicit licenses + 15-day Congress notice; blocks top-tier AI chip exports"
+            ],
+            [
+              "MATCH Act",
+              "Presses allies (Netherlands, Japan) to match US DUV lithography controls or face US reach"
+            ],
+            [
+              "Export Violation Penalties Bill",
+              "Raises civil fines from $300K to $1.2M (or 4x deal value); 10-year statute of limitations"
+            ],
+            [
+              "AI Model Transfer Measure",
+              "Tightens oversight and sanctions targeting illicit transfer or theft of US AI models"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US House Foreign Affairs Committee",
+        "url": "https://foreignaffairs.house.gov/"
+      },
+      {
+        "label": "Congress.gov Legislation Tracker",
+        "url": "https://www.congress.gov/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Architect of the Capitol / Wikimedia Commons (Public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg"
+    }
+  },
+  {
+    "slug": "microsoft-pitches-8gb-windows-11-pcs-as-40-percent-faster-after-memory-tweaks",
+    "title": "Microsoft Pitches 8GB Windows 11 PCs as 40% Faster After Memory Tweaks",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T14:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/windows-11-8gb-memory.jpg",
+    "imageAlt": "Modern Windows laptop computer on a desk",
+    "excerpt": "As soaring DRAM costs keep 8GB laptops on retail shelves, Microsoft is highlighting Windows 11 memory compression and footprint cuts that it claims deliver up to 40% faster multitasking and 20% better responsiveness on 8GB PCs.",
+    "keyTakeaways": [
+      "Microsoft claims recent Windows 11 memory optimizations make multitasking on 8GB RAM laptops up to 40% faster and general OS responsiveness up to 20% better than January 2026 builds.",
+      "The updates retain up to 2GB more active app data via memory compression while trimming up to 900MB from Edge, Windows shell components, and Microsoft 365.",
+      "PC enthusiasts remain skeptical as high DRAM prices push OEMs back toward 8GB configurations that still leave minimal headroom for modern browsers and local AI tools."
+    ],
+    "body": [
+      "Microsoft is mounting a fresh defense of 8GB Windows 11 laptops as elevated DRAM contract prices keep entry-level memory tiers alive on retail shelves, claiming system-level updates make multitasking on 8GB machines up to 40% faster than builds shipped in January 2026.",
+      "Outlined in Microsoft's Windows performance benchmarks, the gains stem from three core changes: more aggressive in-RAM memory compression that keeps up to 2GB more active application data out of slow SSD swap files, lower startup and widget background overhead, and up to 900MB in combined RAM reductions across Microsoft Edge, Windows system components, and Microsoft 365 apps.",
+      "To demonstrate the improvements, Microsoft ran a multitasking sequence on an 8GB Snapdragon-powered HP OmniBook, sequentially opening 20 Microsoft Edge tabs, a 4K video stream, large Word, Excel, and PowerPoint files, Outlook, and File Explorer. Alongside the 40% multitasking claim, Microsoft reported up to a 20% improvement in general day-to-day OS responsiveness.",
+      "While the efficiency work benefits owners of existing budget laptops, the pitch has drawn pushback from PC buyers who note that 8GB remains cramped for heavy browser sessions, photo editing, and on-device AI features heading into 2027. With OEMs actively cutting RAM allocations to protect sub-$900 price points, shoppers buying a new laptop for a four-year lifespan should still treat 16GB as the practical baseline."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Microsoft Windows 11 8GB RAM Optimization Claims (vs. Jan 2026 Builds)",
+          "headers": [
+            "Metric / Mechanism",
+            "Reported Improvement"
+          ],
+          "rows": [
+            [
+              "Multitasking Speed",
+              "Up to 40% faster on 8GB RAM laptops"
+            ],
+            [
+              "General OS Responsiveness",
+              "Up to 20% faster day-to-day UI interaction"
+            ],
+            [
+              "Memory Compression",
+              "Retains up to 2GB more active app data in RAM vs. SSD paging"
+            ],
+            [
+              "Core App Footprint",
+              "Up to 900MB lower combined RAM across Edge, Windows shell & Microsoft 365"
+            ],
+            [
+              "Reference Test Workload",
+              "8GB Snapdragon HP OmniBook: 20 Edge tabs, 4K video, Office, Outlook & Explorer"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Windows Experience Blog (Microsoft)",
+        "url": "https://blogs.windows.com/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: SuperBlobMonster / Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Desk_setup.jpg"
+    }
+  },
+  {
+    "slug": "study-finds-42-percent-of-sites-still-load-trackers-after-users-click-reject-all",
+    "title": "Study Finds 42% of Sites Still Load Trackers After Users Click Reject All",
+    "category": "Device Security",
+    "publishedAt": "2026-12-20T14:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/cookie-reject-all-tracking.jpg",
+    "imageAlt": "Laptop computer displaying web browsing session on a desk",
+    "excerpt": "An OpenDingo audit of over 40,000 European websites found that 42% of sites with a working Reject All cookie button still loaded third-party tracking scripts anyway, while 50% fired trackers before any click.",
+    "keyTakeaways": [
+      "Web research group OpenDingo audited over 40,000 EU websites and found 42% of sites with a functioning 'Reject all' button continued loading known tracking services after rejection.",
+      "Half of all tested websites (50%) began firing third-party trackers before users interacted with the cookie consent banner at all.",
+      "Generic .com domains showed slightly higher non-compliance (44%) than EU/EEA country-code domains, reinforcing the need for browser-level tracker blocking."
+    ],
+    "body": [
+      "Clicking 'Reject all' on a website's cookie consent banner often fails to stop third-party tracking, according to a large-scale audit by web research group OpenDingo covering more than 40,000 European websites.",
+      "Across sites where automated testing confirmed the 'Reject all' button actually registered a click and dismissed the banner, 42% still went on to load well-known advertising and analytics tracking services anyway. Non-compliance climbed slightly higher to 44% on generic .com domains compared with regional EU and EEA country-code domains.",
+      "The study also documented widespread pre-consent tracking: exactly half (50%) of all audited sites loaded third-party trackers immediately upon page load before a visitor made any choice on the consent prompt. Major analytics and ad-measurement scripts, including Google Analytics and Google advertising tags, were observed firing post-rejection on roughly 15% of confirmed-click sites.",
+      "For privacy-conscious users on desktop and mobile browsers, the gap between GDPR banner interfaces and underlying page code means consent clicks alone are unreliable. Pairing standard browsers with built-in strict tracking protection, DNS-level filtering, or open-source content blockers remains the only consistent way to block unwanted telemetry."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenDingo Cookie Consent Compliance Audit (40,000+ EU Websites)",
+          "headers": [
+            "Audited Behavior",
+            "Observed Rate"
+          ],
+          "rows": [
+            [
+              "Trackers loaded AFTER confirmed 'Reject all' click",
+              "42% of tested sites"
+            ],
+            [
+              "Post-rejection tracking on generic .com domains",
+              "44% of tested .com sites"
+            ],
+            [
+              "Trackers loaded BEFORE any banner interaction",
+              "50% of all audited sites"
+            ],
+            [
+              "Major Google analytics/ad tags firing post-rejection",
+              "~15% of confirmed-click sites"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenDingo Cookie Consent Research",
+        "url": "https://opendingo.com/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Hidden Lemon / Wikimedia Commons (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Brave_Browser_Welcome_Page.png"
+    }
+  },
+  {
     "slug": "google-project-zero-proves-linux-flaw-cve-2026-98432-works-without-mptcp",
     "title": "Google Project Zero Proves Linux Flaw CVE-2026-98432 Works Without MPTCP",
     "category": "Device Security",
