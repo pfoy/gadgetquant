@@ -1,5 +1,261 @@
 [
   {
+    "slug": "google-project-zero-proves-linux-flaw-cve-2026-98432-works-without-mptcp",
+    "title": "Google Project Zero Proves Linux Flaw CVE-2026-98432 Works Without MPTCP",
+    "category": "Device Security",
+    "publishedAt": "2026-12-20T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/linux-tcp-cve-2026-98432.jpg",
+    "imageAlt": "Fiber-optic network patch cables connected to a matte-black Linux server switch in a data center",
+    "excerpt": "Google Project Zero researcher Jann Horn and Red Hat confirmed that CVSS 9.8 Linux kernel use-after-free bug CVE-2026-98432 affects standard IPv4 TCP listeners even when Multipath TCP is disabled.",
+    "keyTakeaways": [
+      "CVE-2026-98432 is a CVSS 9.8 use-after-free race condition in Linux IPv4 TCP connection-request option handling (ireq_opt) that has existed since Linux 4.4 in January 2016.",
+      "Although Anthropic's Frontier Red Team first demonstrated an AI-authored remote root exploit against a Multipath TCP (MPTCP) listener, Google Project Zero's Jann Horn proved standard IPv4 TCP listeners are also reachable.",
+      "Disabling MPTCP does not eliminate the vulnerability; administrators must install patched distro kernels (Ubuntu, Red Hat, Debian, SUSE, AWS) and reboot."
+    ],
+    "body": [
+      "Security teams who relied on disabling Multipath TCP (MPTCP) to sidestep the critical CVSS 9.8 Linux kernel vulnerability CVE-2026-98432 are still exposed, after Google Project Zero researcher Jann Horn demonstrated the bug can be triggered over standard IPv4 TCP listeners.",
+      "CVE-2026-98432 is a use-after-free race condition in the Linux kernel's IPv4 TCP handshake path when processing incoming SYN packets carrying IPv4 options such as Record Route or Timestamp. Under concurrent or retransmitted SYN traffic, one CPU core can free option metadata (ireq_opt) while another core is still reading it, opening the door to kernel memory corruption, crashes, or unauthenticated remote root code execution.",
+      "The flaw has lurked in the kernel since Linux 4.4 shipped in January 2016. When the bug drew headlines in October 2026, attention centered on MPTCP because Anthropic's Frontier Red Team reported that an internal research AI model wrote a two-stage remote root exploit that defeated KASLR against an MPTCP listener.",
+      "Follow-up technical analysis by the Go Security Team, Red Hat, and Horn's public proof-of-concept clarified that MPTCP merely offered a convenient timing window rather than being a prerequisite. Because the root cause resides in core IPv4 TCP connection handling, any unpatched Linux host exposing an IPv4 TCP service remains at risk until administrators install upstream or vendor-patched kernels from Ubuntu, Red Hat, Debian, SUSE, or AWS and complete a full system reboot."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Linux Kernel CVE-2026-98432 Technical Risk & Patch Summary",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE & Severity",
+              "CVE-2026-98432 | CVSS 9.8 (Critical, IPv4 TCP Use-After-Free)"
+            ],
+            [
+              "Vulnerable Code Path",
+              "IPv4 TCP SYN handshake option handling (ireq_opt) since Linux 4.4 (2016)"
+            ],
+            [
+              "MPTCP Misconception",
+              "Disabling MPTCP is NOT a complete fix; standard IPv4 TCP listeners are reachable"
+            ],
+            [
+              "Key Disclosures",
+              "Anthropic Frontier Red Team AI exploit; Google Project Zero (Jann Horn) PoC"
+            ],
+            [
+              "Required Action",
+              "Install distro kernel security update and reboot into patched kernel"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      },
+      {
+        "label": "Red Hat Security Advisories",
+        "url": "https://access.redhat.com/security/security-updates/"
+      }
+    ]
+  },
+  {
+    "slug": "doj-subpoenas-nvidia-as-witness-in-super-micro-and-megaspeed-chip-probe",
+    "title": "DOJ Subpoenas Nvidia as Witness in Super Micro and Megaspeed Chip Probe",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-20T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/doj-nvidia-subpoena.jpg",
+    "imageAlt": "Classical limestone facade and columns of a federal courthouse in Washington under overcast skies",
+    "excerpt": "The US Justice Department served witness subpoenas to Nvidia seeking records tied to alleged AI chip diversion involving Super Micro Computer hardware and blacklisted Singapore cloud firm Megaspeed International.",
+    "keyTakeaways": [
+      "Federal prosecutors served subpoenas to Nvidia as a witness, not a target or subject, in ongoing criminal investigations into alleged AI chip smuggling to China.",
+      "DOJ inquiries seek information related to the alleged diversion of Super Micro Computer systems and transactions linked to blacklisted Singapore cloud operator Megaspeed International.",
+      "Nvidia said it cooperates with all government requests, while US Attorney General Todd Blanche confirmed the chipmaker is cooperative and not a criminal target."
+    ],
+    "body": [
+      "The U.S. Department of Justice has served subpoenas on Nvidia as part of expanding criminal investigations into the alleged illegal diversion of restricted AI accelerators to China, while emphasizing that the chipmaker is being treated strictly as a witness rather than a target.",
+      "According to reporting from ABC News and financial wire services, federal prosecutors are seeking transaction and supply-chain records from Nvidia connected to the alleged smuggling of AI server hardware built by Super Micro Computer Inc. as well as dealings involving Megaspeed International, a Singapore-based cloud firm whose regional arms were recently placed on the U.S. Commerce Department's Entity List.",
+      "Nvidia confirmed it is working with investigators, with a company spokesperson stating that Nvidia cooperates with all government requests for information. U.S. Attorney General Todd Blanche also publicly underscored that Nvidia is viewed as cooperative and is not the target of the criminal probe.",
+      "Even with Nvidia's witness status, the DOJ subpoenas add to an intense wave of federal oversight around AI hardware distribution channels, running alongside Senate Banking Committee hearings, SEC inquiries, and Nvidia's own newly tightened contractual rules requiring cloud partners to verify downstream GPU renters."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "DOJ Nvidia Chip-Smuggling Subpoena Overview (December 2026)",
+          "headers": [
+            "Dimension",
+            "Confirmed Status"
+          ],
+          "rows": [
+            [
+              "Nvidia Legal Standing",
+              "Witness only; NOT a target or subject of the criminal investigation"
+            ],
+            [
+              "Primary Entities Probed",
+              "Alleged diversion involving Super Micro Computer hardware & Megaspeed International"
+            ],
+            [
+              "Nvidia Statement",
+              "'We cooperate with all government requests for information.'"
+            ],
+            [
+              "DOJ Position",
+              "AG Todd Blanche confirmed Nvidia is cooperative and not a criminal target"
+            ],
+            [
+              "Parallel Oversight",
+              "Follows BIS Entity List additions, Senate hearings, and tighter cloud KYC rules"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US Department of Justice Press Releases",
+        "url": "https://www.justice.gov/news"
+      },
+      {
+        "label": "SEC EDGAR NVIDIA Corp. (NVDA) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+      }
+    ]
+  },
+  {
+    "slug": "japanese-retailer-slashes-16gb-radeon-rx-9060-xt-to-246-before-sellout",
+    "title": "Japanese Retailer Slashes 16GB Radeon RX 9060 XT to $246 Before Sellout",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-20T11:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/rx-9060-xt-246-deal.jpg",
+    "imageAlt": "Triple-fan matte-black desktop graphics card resting beside an opened plain retail box on a hardware counter",
+    "excerpt": "Japanese PC store Applied Nishi-Fukuoka marked down the ASUS Prime Radeon RX 9060 XT 16GB to ¥39,800 (~$246) for a Christmas promotion, undercutting typical ¥100,000 (~$600) local street pricing before selling out.",
+    "keyTakeaways": [
+      "Applied's Nishi-Fukuoka store in Japan discounted the ASUS Prime Radeon RX 9060 XT 16GB to ¥39,800 (roughly $246 to $247 USD) during a holiday promotion.",
+      "The markdown undercut prevailing Japanese retail pricing for 16GB RX 9060 XT models, which have hovered near ¥100,000 (~$600) amid rising memory costs, by roughly 60%.",
+      "Unsurprisingly, inventory sold out quickly, underscoring strong pent-up mainstream demand for 16GB graphics cards ahead of rumored January 2027 Radeon RX 9000 price increases."
+    ],
+    "body": [
+      "A Japanese PC retailer briefly defied one of the harshest GPU pricing markets of the year, slashing an ASUS Prime Radeon RX 9060 XT 16GB graphics card to ¥39,800 (roughly $246 to $247 USD) before selling out almost immediately.",
+      "Spotted at Applied's Nishi-Fukuoka storefront as a Christmas promotion, the doorbuster stood in stark contrast to standard Japanese retail shelves, where 16GB Radeon RX 9060 XT models have routinely traded near ¥100,000 (around $600 USD) due to elevated GDDR memory contract costs and currency pressures.",
+      "The timing made the markdown even more unusual: distribution sources have warned of potential across-the-board price adjustments on AMD's Radeon RX 9000 lineup starting in January 2027 as board partners pass along higher VRAM bills. Rather than holding stock for higher margins, the store manager opted for a steep one-off holiday clearance.",
+      "The instant sellout highlights how aggressively mainstream PC gamers respond whenever 16GB cards dip anywhere near traditional mid-range price tiers, even as global prebuilt and retail GPU listings drift upward."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ASUS Prime Radeon RX 9060 XT 16GB: Applied Promo vs. Japan Street Price",
+          "headers": [
+            "Pricing Tier",
+            "Price (JPY / USD)",
+            "Market Context"
+          ],
+          "rows": [
+            [
+              "Applied Nishi-Fukuoka Promo",
+              "¥39,800 (~$246-$247 USD)",
+              "Limited Christmas store markdown; sold out rapidly"
+            ],
+            [
+              "Typical Japan Street Price",
+              "Near ¥100,000 (~$600 USD)",
+              "Elevated by tight GDDR memory costs and local FX"
+            ],
+            [
+              "Near-Term Outlook",
+              "Potential Jan 2027 RX 9000 hikes",
+              "Board partners facing higher VRAM procurement costs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "VideoCardz GPU Pricing & Hardware Coverage",
+        "url": "https://videocardz.com/"
+      }
+    ]
+  },
+  {
+    "slug": "servicenow-patches-actively-exploited-ai-platform-flaw-cve-2026-138442",
+    "title": "ServiceNow Patches Actively Exploited AI Platform Flaw CVE-2026-138442",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T11:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/servicenow-cve-2026-138442.jpg",
+    "imageAlt": "Glass-walled enterprise cloud operations room with dark server blades and blurred workflow screens",
+    "excerpt": "ServiceNow patched CVE-2026-138442, a critical CVSS 9.3 unauthenticated sandbox-escape bug in its AI Platform across Zurich, Australia, and Brazil releases after detecting limited active exploitation.",
+    "keyTakeaways": [
+      "CVE-2026-138442 is a CVSS v4.0 9.3 unsafe reflection / sandbox escape flaw (CWE-470) allowing unauthenticated remote attackers to execute arbitrary code on the ServiceNow AI Platform.",
+      "ServiceNow confirmed limited active exploitation in the wild prior to disclosure and directly notified impacted customers.",
+      "Cloud-hosted ServiceNow instances received automatic patches, while self-hosted Zurich, Australia, and Brazil administrators must apply KB3241765 hotfixes immediately."
+    ],
+    "body": [
+      "ServiceNow has disclosed and patched CVE-2026-138442, a critical CVSS v4.0 9.3 vulnerability in the ServiceNow AI Platform that allows unauthenticated remote attackers to escape the script-execution sandbox and run arbitrary code.",
+      "Tracked under CWE-470 (unsafe reflection / protection mechanism failure), the flaw targets the sandboxed environment that isolates custom and automated scripts on enterprise ServiceNow instances. By bypassing those isolation guardrails without needing valid login credentials, an attacker can execute arbitrary code with elevated instance privileges.",
+      "ServiceNow confirmed it detected limited active exploitation of CVE-2026-138442 before rolling out fixes and notified directly affected customers. The vulnerability impacts the Zurich, Australia, and Brazil platform family releases.",
+      "ServiceNow automatically patched all cloud-hosted customer instances. Organizations running self-hosted or on-premises ServiceNow environments must review advisory KB3241765 and deploy the corresponding patched hotfixes or family upgrades immediately to close the remote code execution path."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ServiceNow AI Platform CVE-2026-138442 Advisory Summary",
+          "headers": [
+            "Field",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE & Severity",
+              "CVE-2026-138442 | CVSS v4.0 9.3 (Critical, CWE-470 Sandbox Escape)"
+            ],
+            [
+              "Attack Vector",
+              "Unauthenticated remote arbitrary code execution"
+            ],
+            [
+              "Affected Releases",
+              "ServiceNow AI Platform Zurich, Australia, and Brazil families"
+            ],
+            [
+              "Exploitation Status",
+              "Limited active exploitation confirmed prior to patch rollout"
+            ],
+            [
+              "Remediation",
+              "Cloud instances auto-patched; self-hosted admins apply KB3241765 immediately"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ServiceNow Security Advisories & Support",
+        "url": "https://support.servicenow.com/"
+      },
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      }
+    ]
+  },
+  {
     "slug": "canonical-patches-nine-lxd-host-root-and-project-escape-bugs-in-6-10-4",
     "title": "Canonical Patches Nine LXD Host-Root and Project-Escape Bugs in 6.10.4",
     "category": "Device Security",

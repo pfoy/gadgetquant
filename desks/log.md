@@ -56,3 +56,4 @@
 - 2026-12-20 02:29 UTC | FULL (Cron #13) | 4 enriched stories published (Anthropic $17B Nvidia chip loan, Linux 7.5 drops BIOS memory checker, SK hynix DRAM contracts vs 40% spot drop, ~60 Chromebooks 2027 AUE security cutoff) | 153 total
 - 2026-12-20 05:29 UTC | FULL (Cron #14) | 4 enriched stories published (Cisco CVSS 10.0 VPN CVE-2026-131524, CPSC LiCB 107,701 coin battery recall, Xiaomi Redmi Pad 2 Pro second monthly price hike, Apple testing iOS 27.3.1) | 157 total
 - 2026-12-20 08:29 UTC | FULL (Cron #15) | 4 enriched stories published (Canonical LXD 6.10.4 nine host-root flaws, TSMC 3nm automotive 2027 capacity pledge, Sony PlayStation Direct pre-order cancellations, OpenAI GPT-Live-1.2 full-duplex video) | 161 total
+- 2026-12-20 11:29 UTC | FULL (Cron #16) | 4 enriched stories published (Google Project Zero Linux CVE-2026-98432 without MPTCP, DOJ subpoenas Nvidia as witness, Japanese retailer $246 RX 9060 XT 16GB, ServiceNow CVE-2026-138442) | 165 total
