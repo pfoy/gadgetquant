@@ -1,5 +1,259 @@
 [
   {
+    "slug": "anthropic-weighs-17b-nvidia-chip-loan-backed-by-wall-street-lenders",
+    "title": "Anthropic Weighs $17B Nvidia Chip Loan Backed by Wall Street Lenders",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-20T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/anthropic-nvidia-17b-loan.jpg",
+    "imageAlt": "Rows of high-density matte-black AI GPU server racks inside a modern compute hall",
+    "excerpt": "Anthropic is in early talks with Goldman Sachs, Apollo Global Management, and Blackstone for roughly $17 billion in debt financing earmarked for Nvidia AI chips, featuring GPU collateral and limited residual-value support.",
+    "keyTakeaways": [
+      "Anthropic is reportedly negotiating roughly $17 billion in debt financing with Goldman Sachs, Apollo Global Management, and Blackstone to purchase Nvidia AI hardware.",
+      "The proposed tiered structure would use Nvidia GPUs as direct collateral alongside a tranche featuring up to 25% residual-value backstop support from Nvidia.",
+      "Wall Street analysts view the talks as an early test of Nvidia's broader $500 billion institutional financing framework for AI compute infrastructure."
+    ],
+    "body": [
+      "Anthropic is reportedly in early discussions with Wall Street banks and private credit giants to assemble a roughly $17 billion debt package dedicated to purchasing Nvidia AI chips, marking one of the largest hardware-backed financing deals ever contemplated for a single AI lab.",
+      "According to reporting from Bloomberg and Reuters, Goldman Sachs, Apollo Global Management, and Blackstone have been in talks to structure the facility. The proposed arrangement is widely viewed as the first marquee transaction tied to Nvidia's broader $500 billion financing framework designed to channel institutional credit into large-scale GPU deployments.",
+      "People familiar with the negotiations described a multi-tranche debt structure. Senior tranches would be collateralized directly by the underlying Nvidia GPU clusters, while a separate slice would carry limited residual-value support covering up to 25%, allowing Nvidia to partially backstop hardware value shortfalls if secondary GPU prices drop or a borrower defaults.",
+      "The reported terms immediately reignited debate across semiconductor and credit markets over circular vendor financing, where chipmakers help underwrite customer purchases to sustain hyperscale order velocity. At the same time, equity investors welcomed the prospect of institutional credit absorbing multi-billion-dollar capex loads, helping lift semiconductor shares following the mid-December disclosure.",
+      "Because negotiations remain at an early stage, final loan size, interest spreads, and collateral triggers have not been formally confirmed by Anthropic, Nvidia, or the arranging lenders."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Reported $17B Anthropic-Nvidia GPU Financing Framework",
+          "headers": [
+            "Deal Element",
+            "Reported Structure"
+          ],
+          "rows": [
+            [
+              "Target Financing Size",
+              "Approximately $17 billion in debt capital"
+            ],
+            [
+              "Lead Arrangers in Talks",
+              "Goldman Sachs, Apollo Global Management, Blackstone"
+            ],
+            [
+              "Use of Proceeds",
+              "Dedicated exclusively to purchasing Nvidia AI chips"
+            ],
+            [
+              "Collateral & Backstop",
+              "Tiered tranches backed by GPUs plus up to 25% Nvidia residual-value support"
+            ],
+            [
+              "Broader Context",
+              "First major test of Nvidia's $500B institutional AI financing platform"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR NVIDIA Corp. (NVDA) Filings",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+      },
+      {
+        "label": "Nvidia Official Newsroom",
+        "url": "https://nvidianews.nvidia.com/"
+      }
+    ]
+  },
+  {
+    "slug": "linux-7-5-drops-bios-memory-corruption-checker-broken-since-2021",
+    "title": "Linux 7.5 Drops BIOS Memory Corruption Checker Broken Since 2021",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T02:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/linux-75-bios-checker.jpg",
+    "imageAlt": "Close-up of a matte-black PC motherboard BIOS chip and memory DIMM slots on an engineering bench",
+    "excerpt": "Linux 7.5 is removing the x86 BIOS memory corruption checker (X86_CHECK_BIOS_CORRUPTION) after Red Hat's Luiz Capitulino found it had been silently broken since Linux 5.13 in mid-2021 with zero user bug reports.",
+    "keyTakeaways": [
+      "The upcoming Linux 7.5 kernel will remove X86_CHECK_BIOS_CORRUPTION and its boot-time memory_corruption_check tunables.",
+      "Submitted by Red Hat engineer Luiz Capitulino, the cleanup follows the discovery that the checker has been silently broken since Linux 5.13 in mid-2021.",
+      "Zero users or distro maintainers filed a bug report over more than five years, confirming the legacy 64KB low-memory scanner is obsolete on modern UEFI hardware."
+    ],
+    "body": [
+      "The upcoming Linux 7.5 kernel is dropping its legacy x86 BIOS memory corruption checker after maintainers discovered the diagnostic feature had been silently non-functional since mid-2021 without a single user noticing.",
+      "Originally built to catch buggy legacy BIOS firmware scribbling over the first 64KB of low system memory during events such as suspend and resume, the feature lived behind the X86_CHECK_BIOS_CORRUPTION kernel configuration option and runtime boot parameters including memory_corruption_check. When active, it was intended to scan low memory every 60 seconds and log unexpected bit flips.",
+      "As reported by Phoronix, Red Hat engineer Luiz Capitulino submitted the removal patch as part of x86 architecture cleanups queued for the Linux 7.5 merge window. Investigation showed the checker broke during the Linux 5.13 cycle in 2021 and sat inert for more than five years.",
+      "Because half a decade elapsed without a single upstream bug report or enterprise support ticket, x86 kernel maintainers concluded the legacy safeguard no longer serves a practical purpose on modern UEFI systems and opted to strip the dead code entirely rather than repair it."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Linux 7.5 X86_CHECK_BIOS_CORRUPTION Removal Summary",
+          "headers": [
+            "Attribute",
+            "Technical Detail"
+          ],
+          "rows": [
+            [
+              "Kernel Config / Tunable",
+              "X86_CHECK_BIOS_CORRUPTION (memory_corruption_check)"
+            ],
+            [
+              "Original Function",
+              "Scanned first 64KB of low RAM every 60s for legacy BIOS corruption"
+            ],
+            [
+              "Silently Broken Since",
+              "Mid-2021 (Linux 5.13 release cycle; 5+ years unnoticed)"
+            ],
+            [
+              "Cleanup Author",
+              "Luiz Capitulino (Red Hat) for Linux 7.5 x86 merge window"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Phoronix Linux Kernel Coverage",
+        "url": "https://www.phoronix.com/"
+      },
+      {
+        "label": "Linux Kernel Archives (kernel.org)",
+        "url": "https://www.kernel.org/"
+      }
+    ]
+  },
+  {
+    "slug": "sk-hynix-holds-dram-contract-prices-steady-despite-40-percent-server-spot-drop",
+    "title": "SK hynix Holds DRAM Contract Prices Steady Despite 40% Server Spot Drop",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-20T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/sk-hynix-dram-contract.jpg",
+    "imageAlt": "Dark-gray DDR5 DRAM memory modules aligned on an aluminum tray beside a reflective silicon wafer",
+    "excerpt": "SK hynix CEO Kwak Noh-jung said fixed-term DRAM contract prices and Long-Term Agreements have barely moved even as DDR5 16Gb spot prices slipped 12% to 15% and server DDR5 spot modules fell up to 40% from peak.",
+    "keyTakeaways": [
+      "SK hynix CEO Kwak Noh-jung told employees that DRAM contract prices tied to Long-Term Agreements (LTAs) remain steady despite weeks of falling spot prices.",
+      "DDR5 16Gb spot prices have retreated 12% to 15% from late-October highs (near $52 to $54), while server DDR5 spot modules dropped 38% to 40% from peak.",
+      "Major Chinese cloud buyers including Alibaba, Tencent, and ByteDance are reportedly pushing to adjust volumes or terms on shortage-era memory contracts."
+    ],
+    "body": [
+      "A sharp split is opening across the global memory market at year-end, with SK hynix CEO Kwak Noh-jung telling employees that the company's fixed-term DRAM contract prices have barely budged even as spot market prices slide steeply from their autumn peaks.",
+      "Spot trading, which reflects smaller distributor and channel transactions rather than direct hyperscaler allocations, has cooled for several consecutive weeks. Market tracking from TrendForce shows DDR5 16Gb DRAM spot pricing retreating roughly 12% to 15% from late-October highs toward the $52 to $54 range, while server DDR5 spot modules have dropped roughly 38% to 40% from peak levels alongside softer DDR4 spot quotes.",
+      "Addressing internal concerns over whether the AI-driven memory cycle has peaked, Kwak emphasized that the bulk of SK hynix's volume is governed by multi-year Long-Term Agreements and enterprise contracts that remained resilient through Q4. Because top suppliers commit most wafer output to locked-in corporate buyers, distributor spot corrections typically take quarters to flow into manufacturer average selling prices.",
+      "Even so, falling spot benchmarks are emboldening large buyers to push back. Industry reports indicate major Chinese cloud operators including Alibaba, Tencent, and ByteDance have explored trimming purchase volumes or renegotiating shortage-era contracts as U.S. AI chip export restrictions slow regional server deployments. For PC builders and OEMs, the gap means retail DDR5 kit prices may cool gradually in early 2027, while enterprise contract bills remain stubbornly high."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "December 2026 Memory Market Split: Spot vs. Contract Pricing",
+          "headers": [
+            "Segment",
+            "Observed December 2026 Trend",
+            "Primary Driver"
+          ],
+          "rows": [
+            [
+              "DDR5 16Gb Spot Market",
+              "Down 12% to 15% from Oct peak (~$52 to $54)",
+              "Year-end OEM inventory clearing & buyer resistance"
+            ],
+            [
+              "Server DDR5 Spot Modules",
+              "Down 38% to 40% from peak levels",
+              "Distribution overhang & export-curbed server demand"
+            ],
+            [
+              "SK hynix Contract / LTAs",
+              "Steady / barely moved per CEO Kwak Noh-jung",
+              "Multi-year fixed enterprise & AI infrastructure supply deals"
+            ],
+            [
+              "Chinese Cloud Renegotiations",
+              "Alibaba, Tencent, ByteDance seeking adjustments",
+              "Attempting to leverage lower spot quotes on legacy LTAs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SK hynix Official Newsroom",
+        "url": "https://news.skhynix.com/"
+      },
+      {
+        "label": "TrendForce DRAM & NAND Market Insights",
+        "url": "https://www.trendforce.com/price/dram/dram_spot"
+      }
+    ]
+  },
+  {
+    "slug": "roughly-60-older-chromebooks-lose-google-security-updates-in-2027",
+    "title": "Roughly 60 Older Chromebooks Lose Google Security Updates in 2027",
+    "category": "Device Security",
+    "publishedAt": "2026-12-20T02:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/chromebook-aue-2027.jpg",
+    "imageAlt": "Stack of silver and dark-gray education laptops on a wooden table with one open displaying an abstract security icon",
+    "excerpt": "Around 60 older Chromebook models, largely from the Intel Apollo Lake generation and extended-support tiers, reach Google's Auto Update Expiration (AUE) in 2027, ending ChromeOS security patches.",
+    "keyTakeaways": [
+      "Approximately 60 older Chromebook models, primarily Intel Apollo Lake systems and extended-update devices, hit their final Auto Update Expiration (AUE) in 2027, heavily clustered in June and August.",
+      "Google's 10-year ChromeOS update clock runs from a hardware platform's initial release date, not the date a consumer or school purchased the laptop.",
+      "Expired Chromebooks keep powering on, but they stop receiving Chrome browser and OS security patches, eventually risking compatibility blocks on banking and enterprise portals."
+    ],
+    "body": [
+      "Roughly 60 older Chromebook models are scheduled to reach Google's Auto Update Expiration (AUE) during 2027, cutting off official ChromeOS security patches and browser updates for a large wave of budget consumer and school laptops.",
+      "Rather than applying a single blanket cutoff across all laptops, Google ties each model's expiration date to its underlying hardware platform release date. Most models hitting the wall in 2027 belong to the Intel Apollo Lake era or older machines whose extended support windows conclude in June and August 2027.",
+      "Under Google's current 10-year support policy, Chromebooks launched from 2021 onward automatically receive a full decade of updates from platform debut. Earlier models granted optional extended updates often require manual opt-in by consumers or school IT administrators, and enabling extended support on older hardware can disable Android and Google Play Store app support.",
+      "Once a Chromebook passes its AUE date, it does not shut down immediately, but the built-in Chrome browser freezes on its final version. Over time, unpatched browser vulnerabilities accumulate and high-security sites such as online banking portals or exam platforms may reject outdated browser builds. Owners and school districts can verify their exact cutoff date in under 30 seconds directly inside ChromeOS Settings."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How to Check Your Chromebook's 2027 Security Cutoff Date",
+          "items": [
+            {
+              "date": "Step 1",
+              "title": "Open ChromeOS Settings",
+              "detail": "Click the clock in the bottom-right corner and select the Settings gear icon."
+            },
+            {
+              "date": "Step 2",
+              "title": "Navigate to About ChromeOS",
+              "detail": "Scroll down the left sidebar, select About ChromeOS, and click Additional details."
+            },
+            {
+              "date": "Step 3",
+              "title": "Check Update Schedule",
+              "detail": "Read the exact month and year listed under Update schedule (many expiring models show June or August 2027)."
+            },
+            {
+              "date": "Step 4",
+              "title": "Plan Migration Before Cutoff",
+              "detail": "Back up local Downloads to Google Drive and budget a replacement before banking or school sites block the frozen browser."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google ChromeOS Auto Update Policy",
+        "url": "https://support.google.com/chrome/a/answer/6220366"
+      }
+    ]
+  },
+  {
     "slug": "mercedes-benz-faces-eqb-class-action-over-farasis-battery-fire-warnings",
     "title": "Mercedes-Benz Faces EQB Class Action Over Farasis Battery Fire Warnings",
     "category": "Battery Safety",
