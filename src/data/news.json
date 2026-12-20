@@ -1,5 +1,269 @@
 [
   {
+    "slug": "cisa-flags-exploited-cvss-10-0-sap-netweaver-saml-bug-cve-2026-120017",
+    "title": "CISA Flags Exploited CVSS 10.0 SAP NetWeaver SAML Bug CVE-2026-120017",
+    "category": "Device Security",
+    "publishedAt": "2026-12-20T23:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/sap-netweaver-cve-2026-120017.jpg",
+    "imageAlt": "Enterprise application server racks with fiber-optic patch cables behind a glass data-center door",
+    "excerpt": "CISA added maximum-severity CVSS 10.0 SAP NetWeaver SAML 2.0 authentication bypass CVE-2026-120017 to its KEV catalog after active exploitation, urging enterprises to apply SAP Note 3849308 immediately.",
+    "keyTakeaways": [
+      "CVE-2026-120017 is a CVSS 10.0 cryptographic signature verification flaw (CWE-347) in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform.",
+      "Unauthenticated remote attackers can submit crafted SAML assertions to impersonate any user, including super-user administrators, enabling full compromise and RFC lateral movement.",
+      "Following active exploitation reported by Onapsis and threat trackers, CISA added the bug to its KEV catalog; administrators must deploy SAP Note 3849308 immediately and audit logs."
+    ],
+    "body": [
+      "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added CVE-2026-120017, a maximum-severity CVSS 10.0 authentication bypass in SAP NetWeaver AS ABAP and ABAP Platform, to its Known Exploited Vulnerabilities (KEV) catalog following confirmed in-the-wild attacks.",
+      "Tracked as CWE-347 (improper verification of cryptographic signatures), the vulnerability resides in SAP NetWeaver's SAML 2.0 Service Provider implementation. Under affected configurations, such as Fiori Launchpad or SAP GUI for HTML exposed behind a single sign-on identity provider, NetWeaver fails to properly validate incoming SAML assertions.",
+      "That lapse lets an unauthenticated remote attacker forge SAML payloads and log in as any arbitrary user on the system, including high-privileged super-user administrators. Once inside, attackers can pivot across integrated enterprise finance and supply-chain backends over trusted RFC connections. Vulnerable SAP_BASIS branches span releases 702, 731, 740, 750 through 758, 816, 920, 921, and 922.",
+      "Security researchers including Onapsis confirmed active exploitation against exposed SAP environments. Enterprise IT teams must apply SAP Note 3849308 immediately, restrict internet exposure of SAML and NetWeaver endpoints while patching, and conduct forensic log reviews for unauthorized administrative sessions or forged logons."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SAP NetWeaver CVE-2026-120017 CISA KEV Technical Advisory",
+          "headers": [
+            "Field",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE & Severity",
+              "CVE-2026-120017 | CVSS 10.0 (Critical, CWE-347 Signature Verification)"
+            ],
+            [
+              "Affected Software",
+              "SAP NetWeaver AS ABAP & ABAP Platform (SAP_BASIS 702 to 922)"
+            ],
+            [
+              "Attack Impact",
+              "Unauthenticated SAML 2.0 auth bypass; arbitrary admin impersonation"
+            ],
+            [
+              "Exploitation Status",
+              "Active exploitation confirmed (Onapsis); added to CISA KEV catalog"
+            ],
+            [
+              "Remediation",
+              "Apply SAP Note 3849308 immediately; isolate SAML endpoints & audit logs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "SAP Security Notes & Patch Day Portal",
+        "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html"
+      }
+    ]
+  },
+  {
+    "slug": "motorola-teases-1699-wide-foldable-razr-flex-for-january-6-ces-debut",
+    "title": "Motorola Teases $1,699 Wide Foldable Razr Flex for January 6 CES Debut",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-20T23:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/motorola-razr-flex-ces.jpg",
+    "imageAlt": "Compact wide passport-style book-foldable smartphone partially unfolded on a pale stone surface",
+    "excerpt": "Motorola teased its passport-style wide foldable Razr Flex for a January 6 CES unveiling, with leaks pointing to a $1,699 US starting price, Snapdragon 8 Gen 5 silicon, a 165Hz pOLED inner screen, and a 5,000 mAh silicon-carbon battery.",
+    "keyTakeaways": [
+      "Motorola officially teased its wide book-style foldable, the Razr Flex, for a January 6 CES debut with US retail availability expected shortly after at roughly $1,699.",
+      "Leaked specs list a compact 6.92-inch 165Hz inner pOLED display, a 4.97-inch cover screen rated up to 7,000 nits peak brightness, and Qualcomm's Snapdragon 8 Gen 5 processor.",
+      "Hardware highlights include 12GB RAM, dual 50MP rear cameras (Sony Lytia L910 main), a 5,000 mAh silicon-carbon battery with 60W wired / 30W wireless charging, and Android 17, though early sheets omit an IP rating."
+    ],
+    "body": [
+      "Motorola has officially teased a January 6 CES unveiling for the Razr Flex, its first wide passport-style book foldable aimed squarely at Samsung's Galaxy Z Fold lineup and Apple's iPhone Duo.",
+      "According to leaked retail listings and spec sheets reported by 9to5Google, Motorola is targeting an estimated $1,699 starting price in the United States (roughly $200 below flagship book-foldable rivals) and around €1,799 in Europe, with U.S. retail availability expected shortly after the January 6 launch event. Rather than adopting a tall candy-bar cover screen, the Razr Flex uses a shorter, wider pocketable footprint offered in woven green and leather-textured beige finishes.",
+      "Leaked internals pack serious flagship hardware into the compact chassis: Qualcomm's Snapdragon 8 Gen 5 processor, 12GB of RAM, 256GB or 512GB of storage, a 6.92-inch 165Hz pOLED inner display (2364 x 1728), and a 4.97-inch outer display (1736 x 1140) rated up to 7,000 nits peak brightness. Power comes from a dense 5,000 mAh silicon-carbon battery supporting 60W wired and 30W wireless charging.",
+      "Imaging centers on dual 50MP rear cameras led by a Sony Lytia L910 main sensor and a 50MP ultrawide with macro support, paired with dual 32MP selfie cameras, Bang & Olufsen audio tuning, Wi-Fi 7, Bluetooth 6.0, and Android 17 out of the box. The one notable omission on early spec sheets is an official IP dust-and-water resistance rating, which buyers will want confirmed at launch."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Motorola Razr Flex Leaked Specifications & Pricing (Jan 6 CES Debut)",
+          "headers": [
+            "Component",
+            "Expected Specification"
+          ],
+          "rows": [
+            [
+              "Launch & Est. Price",
+              "January 6, 2027 (CES) | ~$1,699 US / ~€1,799 Europe"
+            ],
+            [
+              "Displays",
+              "6.92-in 165Hz pOLED inner (2364x1728); 4.97-in 7,000-nit outer"
+            ],
+            [
+              "Chipset & Memory",
+              "Qualcomm Snapdragon 8 Gen 5 | 12GB RAM | 256GB / 512GB"
+            ],
+            [
+              "Cameras",
+              "Dual 50MP rear (Sony Lytia L910 + ultrawide/macro); dual 32MP selfie"
+            ],
+            [
+              "Battery & OS",
+              "5,000 mAh silicon-carbon (60W wired / 30W wireless) | Android 17"
+            ],
+            [
+              "Connectivity & Caveat",
+              "Wi-Fi 7, Bluetooth 6.0, Bang & Olufsen audio; no listed IP rating"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Motorola Official US Newsroom",
+        "url": "https://motorolanews.com/"
+      },
+      {
+        "label": "9to5Google Motorola Razr Flex Coverage",
+        "url": "https://9to5google.com/"
+      }
+    ]
+  },
+  {
+    "slug": "googlebook-apps-lab-brings-native-debian-13-linux-apps-without-a-vm",
+    "title": "Googlebook Apps Lab Brings Native Debian 13 Linux Apps Without a VM",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T23:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/googlebook-apps-lab-linux.jpg",
+    "imageAlt": "Modern aluminum laptop on a wooden desk running a dark-mode split-screen terminal and 3D wireframe app",
+    "excerpt": "Google's December 2026 Googlebook OS update introduces Apps Lab, running a GPU-accelerated Debian 13 user space directly on the host Android Linux kernel with over 100 curated desktop apps and .deb sideloading.",
+    "keyTakeaways": [
+      "Apps Lab in the December 2026 Googlebook OS update enables one-click Debian 13 desktop Linux app support directly on the host Android Linux kernel without a heavyweight VM.",
+      "It includes hardware GPU acceleration for Wayland and X11 apps, clipboard/file/webcam integration, a 100+ app catalog (GIMP, Blender, LibreOffice, Android Studio), and .deb sideloading.",
+      "Early preview caveats include no CPU translation layer (x86_64 or ARM64 binaries must match the chip), no Docker/KVM support, and broken Steam or Firefox tab stability."
+    ],
+    "body": [
+      "Google has rolled out an early preview of Apps Lab inside its December 2026 Googlebook OS update, bringing native, GPU-accelerated Debian 13 desktop Linux applications to its Android-based laptop lineup without booting a separate virtual machine.",
+      "Early Googlebook hardware drew criticism for feeling limited to mobile Android apps and web tabs. Apps Lab closes much of that productivity gap by layering a Debian 13 user space directly onto Googlebook OS's shared Android Linux kernel, enabling out-of-the-box hardware GPU acceleration for Wayland and X11 windows alongside clipboard sharing, drag-and-drop, local file access, audio, and webcam passthrough.",
+      "The built-in catalog offers more than 100 curated desktop applications spanning development, CAD, 3D printing, and creative suites, including GIMP, Blender, Inkscape, LibreOffice, and Android Studio on Intel x86 models. Power users also get a tabbed terminal with apt and sudo plus external .deb sideloading, allowing reviewers to install full desktop Google Chrome with multi-profile support, Slack, Discord, Heroic, and Lutris.",
+      "Because Apps Lab runs natively without a CPU translation layer, binaries must match the laptop's architecture (x86_64 for Intel or ARM64 for Snapdragon models). Early rough edges remain: Steam fails to launch out of the box, Firefox-based browsers crash on new tabs, Docker and KVM workloads are unsupported, and managed work accounts cannot yet toggle the feature on under Settings, System, Advanced, and Googlebook Labs."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Googlebook Apps Lab Architecture, Capabilities & Preview Limits",
+          "headers": [
+            "Area",
+            "December 2026 Preview Detail"
+          ],
+          "rows": [
+            [
+              "Runtime Architecture",
+              "Debian 13 user space on shared host Android Linux kernel (no separate VM)"
+            ],
+            [
+              "Graphics & I/O",
+              "GPU-accelerated Wayland/X11, clipboard, drag-and-drop, audio & webcam"
+            ],
+            [
+              "App Catalog & CLI",
+              "100+ curated apps (GIMP, Blender, LibreOffice) + .deb sideloading & apt/sudo"
+            ],
+            [
+              "Architecture Rule",
+              "Native execution only (no translation layer: x86_64 or ARM64 must match)"
+            ],
+            [
+              "Current Limitations",
+              "No Docker/KVM; Steam & Firefox unstable; unavailable on managed work accounts"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Android & ChromeOS Developer Updates",
+        "url": "https://blog.google/products/android/"
+      }
+    ]
+  },
+  {
+    "slug": "mit-satellite-study-finds-colossus-2-ai-hub-emits-19x-expected-nox",
+    "title": "MIT Satellite Study Finds Colossus 2 AI Hub Emits 19x Expected NOx",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-20T23:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/mit-colossus-2-turbines.jpg",
+    "imageAlt": "Rows of industrial trailer-mounted natural-gas power generators lined up beside a modern hyperscale data center",
+    "excerpt": "A peer-reviewed MIT study in PNAS using NASA's TEMPO satellite found the SpaceX Colossus 2 AI data center emitted an average of 870 kg of NOx per hour, roughly 19 times the rate of turbines with standard permanent pollution controls.",
+    "keyTakeaways": [
+      "MIT aerospace engineers published a PNAS study using NASA's TEMPO satellite and Carbon Mapper data to measure air pollution from an AI data center from orbit for the first time.",
+      "The SpaceX Colossus 2 AI facility near Memphis and Southaven averaged roughly 870 kg of nitrogen oxide (NOx) per hour, peaking near 1,250 kg/hour in August 2026.",
+      "Researchers calculated those emissions were roughly 19 times higher than expected from turbines equipped with standard permanent emissions-control systems, driven by rapid deployment of trailer-mounted gas turbines."
+    ],
+    "body": [
+      "A peer-reviewed study by MIT aerospace engineers published in the Proceedings of the National Academy of Sciences (PNAS) has quantified air pollution from an artificial intelligence supercomputing hub directly from space for the first time, finding nitrogen oxide emissions roughly 19 times higher than expected for permanently controlled power turbines.",
+      "Drawing on orbital observations from NASA's TEMPO (Tropospheric Emissions: Monitoring Pollution) satellite alongside Carbon Mapper measurements, the MIT team tracked emissions above the SpaceX Colossus 2 AI data center site straddling the Memphis, Tennessee and Southaven, Mississippi border.",
+      "Researchers estimated that the gigawatt-scale compute hub emitted an average of 870 kilograms of nitrogen oxides (NOx) per hour, climbing to a peak of roughly 1,250 kilograms per hour in August 2026. Because the facility rushed online in January 2026 ahead of permanent utility grid interconnections, it relied heavily on fleets of temporary, trailer-mounted natural-gas turbines, only a small fraction of which initially carried advanced emissions-reduction hardware.",
+      "Beyond the immediate environmental scrutiny surrounding rapid AI buildouts, the study establishes a new regulatory reality for hyperscalers: public orbital instruments like NASA TEMPO can now independently audit behind-the-meter data-center power generation in near real time."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "MIT PNAS / NASA TEMPO Satellite Audit of SpaceX Colossus 2",
+          "headers": [
+            "Metric",
+            "Published Finding"
+          ],
+          "rows": [
+            [
+              "Publication & Tools",
+              "MIT aerospace engineers in PNAS; NASA TEMPO satellite & Carbon Mapper"
+            ],
+            [
+              "Monitored Facility",
+              "SpaceX Colossus 2 AI hub (Memphis, TN / Southaven, MS area)"
+            ],
+            [
+              "Average NOx Emissions",
+              "Approximately 870 kg per hour"
+            ],
+            [
+              "Peak NOx Emissions",
+              "Approximately 1,250 kg per hour (August 2026)"
+            ],
+            [
+              "Benchmark Multiple",
+              "Roughly 19x expected rate of turbines with standard permanent controls"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "MIT News Official Research Portal",
+        "url": "https://news.mit.edu/"
+      },
+      {
+        "label": "Proceedings of the National Academy of Sciences (PNAS)",
+        "url": "https://www.pnas.org/"
+      }
+    ]
+  },
+  {
     "slug": "intel-backed-svt-av2-encoder-opens-for-testing-at-35x-reference-speed",
     "title": "Intel-Backed SVT-AV2 Encoder Opens for Testing at 35x Reference Speed",
     "category": "Silicon & Chips",
