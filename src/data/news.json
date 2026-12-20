@@ -1,5 +1,262 @@
 [
   {
+    "slug": "intel-backed-svt-av2-encoder-opens-for-testing-at-35x-reference-speed",
+    "title": "Intel-Backed SVT-AV2 Encoder Opens for Testing at 35x Reference Speed",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-20T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/intel-svt-av2-encoder.jpg",
+    "imageAlt": "Video-editing workstation monitor displaying a color-graded timeline beside a desktop tower",
+    "excerpt": "The Alliance for Open Media released the Intel-backed SVT-AV2 v0.1-rc2 open-source encoder for public testing, delivering 25x to 35x faster speeds than AOMedia's AVM reference software as AV2 targets 20% to 30% better compression than AV1.",
+    "keyTakeaways": [
+      "AOMedia released the open-source SVT-AV2 (v0.1-rc2) encoder backed by Intel, bringing multithreaded x86-64 and AArch64 SIMD optimization to the finalized AV2 v1.0.0 bitstream.",
+      "Early benchmarks show SVT-AV2 runs roughly 25x to 35x faster than the ultra-slow AVM reference encoder while targeting 20% to 30% bitrate savings over AV1 at equal visual quality.",
+      "Version 0.1-rc2 remains CPU-only and exhibits early multi-threading limits (averaging under 3 threads during 4K 16-thread runs), ahead of planned 2027 YouTube AV2 tests and future hardware encoders."
+    ],
+    "body": [
+      "The Alliance for Open Media (AOMedia) has opened public testing for SVT-AV2 (v0.1-rc2), an Intel-backed open-source software encoder that brings the next-generation AV2 video codec out of academic reference labs and onto standard x86-64 and ARM CPUs.",
+      "Following the finalization of the AV2 v1.0.0 bitstream specification earlier this year, engineers previously had to rely on AOMedia's AVM reference software, which was far too slow for practical evaluation. SVT-AV2 ports core AV2 coding advances, including larger superblocks, upgraded transforms, and new in-loop filters, into a speed-focused pipeline with SIMD acceleration. Early community benchmarks measure SVT-AV2 at roughly 25x to 35x faster than AVM at comparable quality presets.",
+      "AV2 is engineered to trim video bitrates by roughly 20% to 30% compared with AV1 at equivalent VMAF and SSIMULACRA2 perceptual quality. At low thread counts, SVT-AV2's fastest presets (such as M5) can already edge past slow SVT-AV1 presets, though early multi-threading scaling remains immature: during 4K encodes allocated 16 CPU threads, v0.1-rc2 frequently averages fewer than 3 active threads, keeping mature SVT-AV1 ahead on high-core-count servers for now.",
+      "Developers can compile SVT-AV2 from source on Windows, Linux, and macOS using CMake and NASM strictly for pipeline evaluation rather than production streaming. With Google eyeing early YouTube AV2 experiments in 2027 and IP vendors including Allegro DVT, Chips&Media, and VeriSilicon developing initial AV2 hardware decoders, SVT-AV2 gives encoding engineers their first practical testbed."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "SVT-AV2 v0.1-rc2 Early Testing & Ecosystem Snapshot",
+          "headers": [
+            "Metric / Area",
+            "Current Status (Dec 2026)"
+          ],
+          "rows": [
+            [
+              "Release & Backing",
+              "SVT-AV2 v0.1-rc2 via AOMedia with major Intel engineering backing"
+            ],
+            [
+              "Speed vs. AVM Reference",
+              "Roughly 25x to 35x faster at comparable presets"
+            ],
+            [
+              "Target Bitrate Savings",
+              "20% to 30% better compression efficiency than AV1 at equal quality"
+            ],
+            [
+              "Current Bottlenecks",
+              "CPU-only (no GPU encode yet); 4K runs average <3 threads on 16-thread rigs"
+            ],
+            [
+              "2027 Industry Horizon",
+              "Google eyeing early YouTube AV2 rollouts; silicon decoder IP emerging"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alliance for Open Media (AOMedia)",
+        "url": "https://aomedia.org/"
+      },
+      {
+        "label": "Tom's Hardware SVT-AV2 Coverage",
+        "url": "https://www.tomshardware.com/"
+      }
+    ]
+  },
+  {
+    "slug": "japan-rules-push-apple-to-open-three-iphone-smartwatch-features-in-2027",
+    "title": "Japan Rules Push Apple to Open Three iPhone Smartwatch Features in 2027",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-20T20:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/japan-iphone-smartwatch-rules.jpg",
+    "imageAlt": "Titanium smartphone resting on a wooden desk beside two round third-party smartwatches",
+    "excerpt": "A Japan Fair Trade Commission monitoring report confirms Apple will open rich notification replies, proximity pairing, and Wi-Fi credential sharing on iPhone to third-party smartwatches in Japan in 2027.",
+    "keyTakeaways": [
+      "Under Japan's Mobile Software Competition Act, Apple plans to unlock three iPhone interoperability features for third-party smartwatches in Japan during 2027.",
+      "The changes cover rich notifications with inline message replies, AirPods-style proximity pairing, and automatic Wi-Fi credential sharing from iPhone to paired accessories.",
+      "Garmin, Samsung Galaxy Watch, and Google Pixel Watch owners in Japan will gain the same iOS accessory capabilities Apple previously opened in the EU under the Digital Markets Act."
+    ],
+    "body": [
+      "Apple plans to unlock three previously guarded iPhone hardware and notification features for third-party smartwatches in Japan in 2027, according to the Japan Fair Trade Commission's December 2026 annual monitoring report on the Mobile Software Competition Act.",
+      "For years, non-Apple wearables paired with an iPhone have been limited to basic read-only alerts and manual Bluetooth pairing, reserving deep iOS integration exclusively for Apple Watch and AirPods. Under Japan's smartphone competition framework, Apple is bringing the same three interoperability APIs it rolled out in the European Union under the Digital Markets Act.",
+      "First, third-party watches from brands such as Garmin, Samsung, and Google will be able to render rich notifications with images and icons and trigger interactive actions, including replying directly to incoming messages from the wrist. Second, proximity pairing will let iPhones automatically detect nearby third-party accessories for streamlined one-tap setup. Third, iOS will allow sharing saved Wi-Fi network credentials directly with paired accessories.",
+      "While the expansion applies specifically to Japan in 2027 alongside the EU, regulatory pressure across two of Apple's largest iPhone markets makes it increasingly difficult for Apple to keep third-party wearable interoperability locked down elsewhere over the long term."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Three iPhone Interoperability Features Opening in Japan (2027)",
+          "headers": [
+            "Feature",
+            "What Changes for Third-Party Smartwatches"
+          ],
+          "rows": [
+            [
+              "Rich Notifications & Actions",
+              "Display images/icons and reply to messages directly from non-Apple watches"
+            ],
+            [
+              "Proximity Pairing",
+              "Automatic detection and seamless setup for nearby third-party accessories"
+            ],
+            [
+              "Wi-Fi Credential Sharing",
+              "iPhone shares saved Wi-Fi passwords directly with paired wearables"
+            ],
+            [
+              "Regulatory Driver",
+              "Japan Mobile Software Competition Act (mirroring EU Digital Markets Act)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Japan Fair Trade Commission (JFTC)",
+        "url": "https://www.jftc.go.jp/en/"
+      },
+      {
+        "label": "9to5Mac Coverage of Apple Japan Smartwatch Changes",
+        "url": "https://9to5mac.com/"
+      }
+    ]
+  },
+  {
+    "slug": "2nd-gen-nest-cam-with-floodlight-leaks-with-2k-hdr-video-and-matter",
+    "title": "2nd-Gen Nest Cam With Floodlight Leaks With 2K HDR Video and Matter",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-20T20:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/nest-cam-floodlight-2k.jpg",
+    "imageAlt": "Minimalist matte-white outdoor smart security camera with twin LED floodlights mounted above a garage door",
+    "excerpt": "Five years after Google's original 2021 Nest Cam with Floodlight launched, December 2026 leaks point to a wired 2nd-generation refresh adding 2K HDR video, native Matter support, and Gemini for Home AI.",
+    "keyTakeaways": [
+      "Leaks indicate Google is preparing a wired 2nd-generation Nest Cam with Floodlight, its first hardware update to the fixture in roughly five years.",
+      "Key expected upgrades include 2K HDR video resolution, native Matter smart-home compatibility, and Gemini for Home AI event understanding.",
+      "The refresh aligns the floodlight model with Google's broader 2K transition across its newer indoor cameras, outdoor wired cameras, and video doorbells."
+    ],
+    "body": [
+      "Google is finally preparing a hardware successor to its five-year-old Nest Cam with Floodlight, with December 2026 leaks pointing to a wired second-generation model featuring 2K HDR video, native Matter support, and Gemini for Home integration.",
+      "Originally released in 2021 at 1080p resolution, the Nest Cam with Floodlight had become the oldest unrefreshed fixture in Google's smart security lineup after Google upgraded its standalone indoor cameras, wired outdoor units, and video doorbells to 2K sensors and wider fields of view.",
+      "Moving the wired floodlight camera to 2K HDR closes a clear image-clarity gap against competing outdoor floodlight cameras from Ring, Arlo, and Reolink, improving license-plate and facial detail across driveways at night. Adding native Matter support should also simplify local smart-home automation alongside Apple Home, Alexa, and Home Assistant ecosystems, while Gemini for Home brings natural-language clip search and richer event summaries.",
+      "Google has not yet announced an official release date or retail price for the 2nd-generation Nest Cam with Floodlight, though the leak suggests smart-home buyers planning exterior camera upgrades in early 2027 may want to hold off on buying discounted 2021 1080p stock."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Nest Cam With Floodlight: 2021 1st-Gen vs. Leaked 2nd-Gen Refresh",
+          "headers": [
+            "Feature",
+            "1st-Gen (2021)",
+            "2nd-Gen Wired (Leaked)"
+          ],
+          "rows": [
+            [
+              "Video Resolution",
+              "1080p HDR",
+              "2K HDR"
+            ],
+            [
+              "Smart-Home Standard",
+              "Google Home ecosystem",
+              "Native Matter support"
+            ],
+            [
+              "AI Capabilities",
+              "Basic person/animal/vehicle alerts",
+              "Gemini for Home AI summaries & search"
+            ],
+            [
+              "Power Setup",
+              "Hardwired floodlight fixture",
+              "Hardwired floodlight fixture"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Store Nest Cameras",
+        "url": "https://store.google.com/category/connected_home"
+      },
+      {
+        "label": "9to5Google Nest Hardware Coverage",
+        "url": "https://9to5google.com/"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-and-google-ship-fix-for-one-ui-9-android-auto-connection-drops",
+    "title": "Samsung and Google Ship Fix for One UI 9 Android Auto Connection Drops",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T20:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/samsung-one-ui-9-android-auto.jpg",
+    "imageAlt": "Car dashboard infotainment display connected via USB-C cable to a smartphone showing a minimalist navigation route",
+    "excerpt": "Google and Samsung rolled out staged app and server-side fixes for Android Auto dropouts, audio stuttering, and 'Phone is not responding' errors triggered by Samsung's One UI 9 (Android 17) update.",
+    "keyTakeaways": [
+      "A staged fix is rolling out via Android Auto app updates and server-side adjustments to resolve connection failures, audio stuttering, and voice lock-ups on Samsung Galaxy phones running One UI 9 (Android 17).",
+      "Affected drivers who still see 'Phone is not responding' errors should update Android Auto, Google Play Services, and Samsung system patches, then clear Android Auto cache.",
+      "Setting Android Auto battery usage to Unrestricted, resetting saved Bluetooth profiles on both phone and car, and using a certified high-speed USB data cable resolve lingering pairing bugs."
+    ],
+    "body": [
+      "Google and Samsung have begun rolling out fixes for a wave of Android Auto failures that hit Galaxy smartphones after upgrading to Samsung's One UI 9 (Android 17) release.",
+      "Following the One UI 9 rollout, Galaxy drivers reported random head-unit disconnections, audio stuttering, failed handshakes, and voice-command lock-ups displaying a 'Phone is not responding' error. Because the repair is deploying in stages through Google Play app updates and server-side configuration changes, not every affected vehicle and handset combination will recover automatically without a quick manual refresh.",
+      "Drivers still hitting dropouts should first open the Google Play Store to install the latest updates for Android Auto, Google Play Services, and the Google app, then check Settings and Software update for the newest Samsung maintenance patch.",
+      "If pairing remains unstable after updating, clearing Android Auto's storage cache, switching its battery policy to Unrestricted so One UI 9 stops suspending background sessions, and re-pairing the vehicle from scratch after rebooting both the phone and car head unit resolves most leftover One UI 9 upgrade glitches."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How to Apply the One UI 9 Android Auto Fix on Galaxy Phones",
+          "items": [
+            {
+              "date": "Step 1",
+              "title": "Update Core Google & Samsung Packages",
+              "detail": "Install pending updates for Android Auto and Google Play Services in the Play Store, plus the latest Samsung system patch."
+            },
+            {
+              "date": "Step 2",
+              "title": "Clear Cache & Lift Battery Limits",
+              "detail": "Go to Settings > Apps > Android Auto > Storage > Clear Cache, then set Battery to Unrestricted."
+            },
+            {
+              "date": "Step 3",
+              "title": "Reset Phone & Car Pairing",
+              "detail": "Forget the car in Bluetooth and Android Auto settings, delete the phone on the car head unit, reboot both, and re-pair."
+            },
+            {
+              "date": "Step 4",
+              "title": "Verify Wired USB Data Cable",
+              "detail": "For wired Android Auto, swap to a certified high-speed USB data cable; One UI 9 is stricter with worn or charge-only cables."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Samsung Support & Galaxy Software Updates",
+        "url": "https://www.samsung.com/us/support/"
+      },
+      {
+        "label": "Google Android Auto Help Center",
+        "url": "https://support.google.com/androidauto/"
+      }
+    ]
+  },
+  {
     "slug": "apple-250m-siri-settlement-closes-monday-with-up-to-95-per-iphone",
     "title": "Apple $250M Siri Settlement Closes Monday With Up to $95 Per iPhone",
     "category": "OS & Software",
