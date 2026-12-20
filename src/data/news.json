@@ -1,5 +1,274 @@
 [
   {
+    "slug": "cisco-patches-exploited-cvss-10-0-firewall-vpn-bug-cve-2026-131524",
+    "title": "Cisco Patches Exploited CVSS 10.0 Firewall VPN Bug CVE-2026-131524",
+    "category": "Device Security",
+    "publishedAt": "2026-12-20T05:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/cisco-vpn-cve-2026-131524.jpg",
+    "imageAlt": "Cisco enterprise firewall rackmount appliance",
+    "excerpt": "Cisco disclosed and patched CVE-2026-131524, a maximum-severity CVSS 10.0 heap buffer overflow in ASA and FTD VPN web servers actively exploited since November 2026 with zero configuration workarounds.",
+    "keyTakeaways": [
+      "CVE-2026-131524 is a CVSS 10.0 heap-based buffer overflow (CWE-122) in the VPN web server of Cisco Secure Firewall ASA and FTD software.",
+      "Unauthenticated remote attackers can send crafted HTTP requests to crash exposed devices or execute arbitrary code with root privileges on systems running SSL VPN (webvpn) or IKEv2 remote access VPN.",
+      "Active exploitation began in November 2026; CISA added the flaw to its KEV catalog on December 16, and Cisco confirmed no workarounds exist outside installing fixed releases."
+    ],
+    "body": [
+      "Cisco has urged network administrators to apply emergency firmware updates for CVE-2026-131524, a maximum-severity CVSS 10.0 vulnerability in Cisco Secure Firewall Adaptive Security Appliance (ASA) and Threat Defense (FTD) software that attackers have been actively exploiting since November 2026.",
+      "Tracked as a heap-based buffer overflow (CWE-122) in the firewall VPN web server, the flaw allows an unauthenticated remote attacker to send crafted HTTP requests to an exposed appliance. Successful exploitation triggers either a Denial of Service crash or remote code execution with root privileges, handing attackers complete control over perimeter network hardware.",
+      "Devices are exposed when running vulnerable ASA or FTD builds with either SSL VPN enabled on an interface (webvpn) or IKEv2 Remote Access VPN client services active. Cisco's Product Security Incident Response Team (PSIRT) confirmed it first observed in-the-wild exploitation in November 2026 before publishing its formal advisory on December 16, the same day CISA added CVE-2026-131524 to the Known Exploited Vulnerabilities (KEV) catalog.",
+      "Cisco confirmed there are no configuration workarounds to block the exploit, making immediate upgrades via the Cisco Software Checker mandatory. Because exploitation predated public disclosure by weeks, security teams are advised to audit firewall logs for unexpected reboots, rogue local administrator accounts, or unauthorized configuration changes even after patching, since a firmware update alone will not remove an already established foothold."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Cisco Secure Firewall CVE-2026-131524 Technical Advisory Summary",
+          "headers": [
+            "Field",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE ID & Severity",
+              "CVE-2026-131524 | CVSS 10.0 (Critical, CWE-122 Heap Buffer Overflow)"
+            ],
+            [
+              "Affected Software",
+              "Cisco Secure Firewall ASA and FTD Software"
+            ],
+            [
+              "Vulnerable Features",
+              "SSL VPN (webvpn) or IKEv2 Remote Access VPN with client services enabled"
+            ],
+            [
+              "Exploitation Impact",
+              "Unauthenticated remote root code execution or Denial of Service crash"
+            ],
+            [
+              "Active Exploitation",
+              "Observed by Cisco PSIRT since Nov 2026; added to CISA KEV Dec 16, 2026"
+            ],
+            [
+              "Remediation",
+              "No workarounds; install fixed release immediately and hunt for persistence"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cisco Security Advisories Portal",
+        "url": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Cisco-PIX-515-hdr-0a.jpg"
+    }
+  },
+  {
+    "slug": "cpsc-expands-licb-coin-battery-recall-to-107701-amazon-packs",
+    "title": "CPSC Expands LiCB Coin Battery Recall to 107,701 Amazon Packs",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-20T05:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Battery Safety Desk",
+    "image": "/images/licb-coin-battery-recall.jpg",
+    "imageAlt": "3V lithium CR2032 coin cell battery",
+    "excerpt": "The US CPSC expanded its LiCB lithium CR1225 and CR1632 3V coin battery recall to 107,701 units sold exclusively on Amazon after finding packs violated Reese's Law child-resistant packaging rules.",
+    "keyTakeaways": [
+      "On December 17, 2026, the US CPSC expanded a May 2026 recall of LiCB Lithium CR1225 button cell and CR1632 3V coin batteries to approximately 107,701 units.",
+      "The recalled packs violate federal Reese's Law standards by lacking child-resistant packaging and mandatory ingestion warning labels.",
+      "Sold exclusively on Amazon between May and September 2026 for $4 to $7, affected packs qualify for a full refund by emailing LiCBCoinBatteryrecall@outlook.com."
+    ],
+    "body": [
+      "The U.S. Consumer Product Safety Commission (CPSC) has expanded its recall of LiCB lithium button cell and coin batteries to roughly 107,701 units after identifying additional Amazon packs that fail federal child-safety packaging rules.",
+      "Announced on December 17, 2026, the expansion builds on an initial May 14, 2026 recall that covered about 94,000 units. The notice applies to LiCB 3V Lithium CR1225 button cells sold in 5-packs and CR1632 coin batteries sold in twin 5-pack bundles, all distributed exclusively on Amazon.com between May and September 2026 for roughly $4 to $7.",
+      "According to the CPSC, the packaging violates Reese's Law because it lacks child-resistant closures and required safety warnings. If swallowed by a young child, 3V lithium coin cells can generate an electrical current inside tissue and cause severe internal chemical burns within hours. No injuries have been reported in connection with the recalled packs so far.",
+      "Consumers should immediately stop using the recalled batteries, store them out of children's reach, and contact LiCB at LiCBCoinBatteryrecall@outlook.com for a full refund before disposing of the cells through local hazardous waste or battery recycling channels."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "US CPSC Expanded LiCB Coin Battery Recall (Dec 17, 2026)",
+          "headers": [
+            "Recall Detail",
+            "Verified Information"
+          ],
+          "rows": [
+            [
+              "Affected Products",
+              "LiCB Lithium CR1225 (5-packs) & CR1632 3V Coin Batteries (2x 5-packs)"
+            ],
+            [
+              "Total Units Affected",
+              "Approximately 107,701 units (expanded from ~94,000 in May 2026)"
+            ],
+            [
+              "Retail Channel & Dates",
+              "Amazon.com exclusively, May 2026 through September 2026 ($4 to $7)"
+            ],
+            [
+              "Safety Violation",
+              "Violates Reese's Law: missing child-resistant packaging & warning labels"
+            ],
+            [
+              "Consumer Remedy",
+              "Stop use immediately; email LiCBCoinBatteryrecall@outlook.com for full refund"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US CPSC Official Recalls Portal",
+        "url": "https://www.cpsc.gov/Recalls"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Acer_TravelMate_P253-M-32344G50Maks_-_motherboard_Q5WV1_LA-7912P_-_DBV_CR2032-0231.jpg"
+    }
+  },
+  {
+    "slug": "xiaomi-raises-redmi-pad-2-pro-prices-a-second-month-as-ram-costs-climb",
+    "title": "Xiaomi Raises Redmi Pad 2 Pro Prices a Second Month as RAM Costs Climb",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-20T05:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/redmi-pad-2-pro-price-hike.jpg",
+    "imageAlt": "Consumer tablet computer hardware",
+    "excerpt": "Xiaomi hiked Redmi Pad 2 Pro and Redmi Pad 2 Pro 5G prices in India for the second consecutive month on December 16, adding up to ₹2,000 and pushing cumulative post-launch increases to 30% to 36%.",
+    "keyTakeaways": [
+      "Effective December 16, 2026, Xiaomi raised India retail prices across the Redmi Pad 2 Pro lineup by ₹1,000 on Wi-Fi models and ₹2,000 on all 5G configurations.",
+      "It marks the second consecutive monthly price increase on the tablet line, lifting cumulative post-launch hikes to between 30% and 36%.",
+      "Hardware analysts attribute the back-to-back retail increases to elevated DRAM and NAND flash contract costs driven by AI data-center demand."
+    ],
+    "body": [
+      "Xiaomi has raised prices across its Redmi Pad 2 Pro and Redmi Pad 2 Pro 5G tablet lineup in India for the second consecutive month, offering a clear consumer-level snapshot of how elevated memory costs are squeezing mid-range mobile hardware.",
+      "Effective December 16, 2026, the Wi-Fi-only Redmi Pad 2 Pro (8GB RAM, 128GB storage) climbed by ₹1,000 to ₹30,999, while every 5G tier and stylus bundle increased by ₹2,000. The 5G 8GB + 128GB model now lists at ₹34,999, the 8GB + 256GB edition rose to ₹37,999, and the 256GB bundle with the Redmi Smart Pen 1S reached ₹41,499.",
+      "Back-to-back monthly adjustments have pushed cumulative prices on the Redmi Pad 2 Pro series roughly 30% to 36% above their initial launch tiers. Because mid-range tablets operate on far thinner gross margins than flagship smartphones, sustained hikes in LPDDR RAM and NAND flash procurement leave OEMs little room to absorb bill-of-materials inflation.",
+      "For shoppers in price-sensitive markets, the move signals that component-driven price creep is no longer confined to DIY PC memory kits or flagship phones. Even established tablets already on retail shelves are seeing repeated upward repricing heading into Q1 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Redmi Pad 2 Pro Series India Pricing Revision (Effective Dec 16, 2026)",
+          "headers": [
+            "Configuration",
+            "Prior Price",
+            "New Price",
+            "Increase"
+          ],
+          "rows": [
+            [
+              "Redmi Pad 2 Pro Wi-Fi (8GB + 128GB)",
+              "₹29,999",
+              "₹30,999",
+              "+₹1,000"
+            ],
+            [
+              "Redmi Pad 2 Pro 5G (8GB + 128GB)",
+              "₹32,999",
+              "₹34,999",
+              "+₹2,000"
+            ],
+            [
+              "Redmi Pad 2 Pro 5G (8GB + 256GB)",
+              "₹35,999",
+              "₹37,999",
+              "+₹2,000"
+            ],
+            [
+              "Redmi Pad 2 Pro 5G (8GB + 256GB + Smart Pen 1S)",
+              "₹39,499",
+              "₹41,499",
+              "+₹2,000"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Xiaomi India Official Tablets Catalog",
+        "url": "https://www.mi.com/in/tablet/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Windmemories / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:20211212_Xiaomi_store_at_MixC_Zhengzhou.jpg"
+    }
+  },
+  {
+    "slug": "apple-tests-ios-27-3-1-bug-fix-patch-ahead-of-holiday-break",
+    "title": "Apple Tests iOS 27.3.1 Bug-Fix Patch Ahead of Holiday Break",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-20T05:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/ios-27-3-1-testing.jpg",
+    "imageAlt": "Apple iPhone display hardware",
+    "excerpt": "Server analytics logs show Apple internally testing iOS 27.3.1 following the December 14 release of iOS 27.3, pointing to a targeted bug-fix and security maintenance patch arriving either before year-end or in early January 2027.",
+    "keyTakeaways": [
+      "Web analytics logs confirm Apple engineers are internally testing iOS 27.3.1 less than a week after shipping iOS 27.3 on December 14, 2026.",
+      "As a third-decimal point release, iOS 27.3.1 is expected to focus strictly on bug fixes, post-launch stability, and potential security patches rather than new features.",
+      "With Apple's holiday corporate break approaching, the patch could land either in late December or immediately in early January 2027."
+    ],
+    "body": [
+      "Apple is internally testing iOS 27.3.1 for iPhone, according to visitor analytics logs tracked by Apple watchers, signaling a targeted maintenance update is queued to follow the December 14 public release of iOS 27.3.",
+      "iOS 27.3 delivered substantial user-facing changes, including Safari's Adaptive Dark Mode and Vertical Tabs, a redesigned Health app, expanded Siri AI features, and iPhone Duo Face Unlock enhancements. Whenever Apple ships a feature-heavy point release, a quick x.x.1 follow-up typically addresses edge-case regressions, battery or stability bugs, and urgent security fixes.",
+      "Because iOS 27.3.1 is a minor maintenance build, iPhone owners should not expect new features or interface redesigns. Release timing hinges on Apple's annual year-end corporate break: if the build contains an urgent security or stability fix, Apple could push it out before year-end, otherwise it is likely to ship in early January 2027.",
+      "Users who want to verify whether the update has gone live can check Settings, General, and Software Update on their iPhone, while developers testing upcoming spring features remain on the separate iOS 27.4 beta track."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "iOS 27.3 to 27.3.1 Update & Release Timeline",
+          "items": [
+            {
+              "date": "Dec 14, 2026",
+              "title": "iOS 27.3 Ships Publicly",
+              "detail": "Introduced Safari Adaptive Dark Mode, Vertical Tabs, redesigned Health app, and expanded Siri AI tools."
+            },
+            {
+              "date": "Dec 19-20, 2026",
+              "title": "iOS 27.3.1 Spotted in Internal Logs",
+              "detail": "Analytics trackers detect Apple engineers actively testing the targeted maintenance build."
+            },
+            {
+              "date": "Late Dec / Early Jan",
+              "title": "Expected Public Rollout Window",
+              "detail": "Targeted bug-fix and security patch expected either ahead of year-end or right after Apple's holiday break."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Official iOS Security & Software Releases",
+        "url": "https://support.apple.com/en-us/100100"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Chris Olszewski / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Store,_Brisbane,_2025.jpg"
+    }
+  },
+  {
     "slug": "anthropic-weighs-17b-nvidia-chip-loan-backed-by-wall-street-lenders",
     "title": "Anthropic Weighs $17B Nvidia Chip Loan Backed by Wall Street Lenders",
     "category": "Tech Economics",
