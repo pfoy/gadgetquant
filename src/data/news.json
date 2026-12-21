@@ -1,5 +1,342 @@
 [
   {
+    "slug": "us-house-passes-chip-smuggling-crackdown-331-0-sending-it-to-trump",
+    "title": "US House Passes Chip Smuggling Crackdown 331-0, Sending It to Trump",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T22:04:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/us-house-passes-chip-smuggling-crackdown-331-0-sending-it-to.jpg",
+    "imageAlt": "The US Capitol in Washington, D.C., seen from the west lawn under a clear blue sky",
+    "excerpt": "The House passed S. 6088, the Export Controls Modernization Act, 331-0 on Dec 21, clearing the Senate-passed chip export package that requires anti-smuggling checks on exported AI data-center chips.",
+    "keyTakeaways": [
+      "House roll call 382 on Dec 21, 2026 (4:33 PM ET) passed S. 6088 by 331-0 with 101 members not voting: 166 Republicans and 165 Democrats voted yes.",
+      "The chip measures went through as one Senate-passed package, which the House passed without amendment, so it now goes to President Trump.",
+      "The Chip Security section gives Commerce one year to require that exported data-center AI chips carry a security mechanism that can verify they were not diverted, such as ping-based location checks."
+    ],
+    "body": [
+      "The US House on Monday, December 21, 2026, passed S. 6088, the Export Controls Modernization Act of 2026, by 331 to 0. The House Clerk's roll call 382, taken at 4:33 PM Eastern under a motion to suspend the rules (which needs a two-thirds majority), recorded 166 Republican and 165 Democratic yes votes, no no votes and 101 members not voting. House Foreign Affairs Chairman Brian Mast called it \"the most comprehensive export controls package in Congressional history.\"",
+      "This settles how the chip bills moved. The Senate passed S. 6088 as a single package on December 20, which Mast said it did unanimously, and the House took its recorded vote on that Senate bill (see /news/us-house-sets-fast-track-monday-vote-on-five-ai-chip-export-control-bills/ and /news/us-senate-unanimously-passes-three-ai-chip-export-control-bills-overnight/). The motion was to pass the bill as is, not as amended, and Mast said after the Senate vote that the House vote would send it \"to President Trump to sign into law.\" Mast's summary lists six parts: the OVERWATCH Act, the Remote Access Security Act, the Chip Security Act, the MATCH Act, the BLADE Act and higher export penalties.",
+      "For AI chips, the Chip Security section is the main change. Within one year of enactment, the Commerce Department's Under Secretary for Industry and Security must require any covered data-center chip product exported, reexported or transferred abroad to be secured by a \"chip security mechanism\" that can verify whether it was illegally diverted. The Senate-passed text lists options including periodic on-site audits, attestations by a US-headquartered operator and \"ping-based location verification through a trusted landmark server.\" Commerce owes Congress an assessment within 210 days and proposed rules within 270 days.",
+      "The text also sets limits. It does not direct Commerce to require a kill switch or geofencing, to mandate location checks that need physical hardware changes, or to apply the rules to chips inside the United States. Covered products are data-center items under export classifications 3A090, 4A090 and 5A002.z. Ordinary CPUs, network switch chips and chips not made or marketed for data centers are excluded, so gaming GPUs and laptops are outside these chip-security rules.",
+      "Penalties rise too. The maximum civil fine per export violation goes from $300,000 to $1,200,000, or from twice to four times the transaction value, for violations committed after enactment, and the time limit to bring cases grows to 10 years. A separate section requires a license, with no general license allowed, for exports of covered AI chips to entities in or owned from countries of concern, plus 15 days' notice to Congress before any such license is approved. Rep. John Moolenaar, chair of the House China select committee, tied the vote to \"the Megaspeed scandal\" and smuggled Nvidia chips in his floor remarks. For Nvidia's exposure to China sales, see /companies/nvda/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We will not let China steal, smuggle, or access our most advanced technology that great American companies make better than anywhere else.",
+          "attribution": "Brian Mast",
+          "role": "Chairman, House Foreign Affairs Committee"
+        }
+      },
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Path of S. 6088, the Export Controls Modernization Act",
+          "items": [
+            {
+              "date": "Dec 20, 2026",
+              "title": "Senate passes S. 6088",
+              "detail": "Mast statement: the Senate \"unanimously passed our export control package\""
+            },
+            {
+              "date": "Dec 21, 2026",
+              "time": "4:33 PM ET",
+              "title": "House passes S. 6088, 331-0",
+              "detail": "Roll call 382, motion to suspend the rules and pass (two-thirds needed); 101 not voting"
+            },
+            {
+              "date": "Next",
+              "title": "To President Trump",
+              "detail": "Passed by both chambers in the same text; awaits signature"
+            },
+            {
+              "date": "Enactment + 210 days",
+              "title": "Chip security report due",
+              "detail": "Commerce reports which chip security mechanisms it plans to propose"
+            },
+            {
+              "date": "Enactment + 270 days",
+              "title": "Proposed rules due",
+              "detail": "Commerce must propose rules for chip security mechanisms"
+            },
+            {
+              "date": "Enactment + 1 year",
+              "title": "Chip security requirement",
+              "detail": "Exported covered data-center chips must carry a verification mechanism"
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "What is in S. 6088, per the House Foreign Affairs Committee summary",
+          "headers": [
+            "Part",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "OVERWATCH Act",
+              "Keeps top AI chips such as Nvidia Blackwell out of China; congressional review of chip licenses"
+            ],
+            [
+              "Remote Access Security Act",
+              "Codifies remote access restrictions on AI chips"
+            ],
+            [
+              "Chip Security Act",
+              "Security measures so US AI chips are not smuggled to China"
+            ],
+            [
+              "MATCH Act",
+              "Stops chokepoint chipmaking tool sales to China; allies get 150 days to align"
+            ],
+            [
+              "BLADE Act",
+              "Names foreign actors that steal US AI models; sanctions authority"
+            ],
+            [
+              "Penalties",
+              "Civil fines up to 4x transaction value; 10-year statute of limitations"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "House Clerk, Roll Call 382 (S. 6088)",
+        "url": "https://clerk.house.gov/Votes/2026382"
+      },
+      {
+        "label": "House Foreign Affairs Committee: Chairman Mast on House passage",
+        "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+      },
+      {
+        "label": "House Foreign Affairs Committee: Chairman Mast on Senate passage",
+        "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-senate-passage-of-landmark-chip-export-control-legislation"
+      },
+      {
+        "label": "GovInfo: S. 6088 as engrossed in the Senate",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+      },
+      {
+        "label": "House Select Committee on the CCP: Moolenaar floor remarks",
+        "url": "https://selectcommitteeontheccp.house.gov/media/press-releases/chairman-moolenaar-s-floor-remarks-on-the-export-control-legislation-debated-today"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Noclip, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg"
+    }
+  },
+  {
+    "slug": "google-paid-31337-for-gemini-bug-that-leaked-chat-titles-to-strangers",
+    "title": "Google Paid $31,337 for a Gemini Bug That Leaked Chat Titles to Strangers",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T22:04:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/google-paid-31337-for-gemini-bug-that-leaked-chat-titles-to-.jpg",
+    "imageAlt": "An open laptop showing a blurred chat app beside a smartphone and coffee cup on a cafe table",
+    "excerpt": "A researcher found Gemini's task-update feed streamed other users' chat titles to anyone, even signed out. Google fixed it on Nov 19 and paid $31,337.",
+    "keyTakeaways": [
+      "Researcher Paul Koeck found that gemini.google.com task updates, sent through Google's Punctual notification service, were marked public, so a signed-out client could watch chat titles from other accounts.",
+      "Leaked events carried the AI-generated chat title, chat and turn IDs, task status and a stable pseudonymous user ID, but not full prompts or Gemini's replies.",
+      "Reported Sep 7, 2026, marked fixed by Google on Nov 19 and confirmed by the researcher on Nov 28; the fix was server-side and the reward was $31,337."
+    ],
+    "body": [
+      "Google has fixed a Gemini flaw that let anyone subscribe to a live feed of other people's chat titles, according to a Dec 19 write-up by Vienna-based security researcher Paul Koeck. The bug sat in how gemini.google.com delivers updates for long-running tasks: the browser opens a subscription, which Google calls a watch, on an internal service called Punctual. Koeck found that if he left out the part of the watch that named his own account, the subscription still opened and began streaming updates for chats that were not his. It worked signed out too, with \"No cookies, no OAuth token,\" he wrote.",
+      "The access check existed but was not applied. Punctual gives each object an owner, and Koeck's requests for private objects while signed out were rejected with an UNAUTHENTICATED error. Gemini's per-user notifications, however, had their owner set to is_public, so the user ID in the request path only filtered results rather than protecting them. His proof of concept needed four HTTP requests and no Google account, and he says he only counted events with a script rather than reading other people's titles.",
+      "What leaked was the chat title Gemini generates from your prompt, which appeared in the event while the task was still in progress, plus the chat ID, turn ID, task status and timing data. The events did not include full prompts or Gemini's answers. The bigger issue was the first field of each event: a stable pseudonymous identifier. It carried no name, but it let an observer group a single account's titles over time. Koeck's made-up demo titles for one user, \"Vienna to Zurich by Train\", \"Zurich Salary After Tax\" and \"Notice Period in Austria\", show how much a run of titles can reveal.",
+      "Koeck reported the issue on Sep 7, 2026, Google accepted it three days later, and the company marked it fixed on Nov 19, 70 days after acceptance. When he reran his original signed-out test on Nov 28, Punctual still accepted the watch, but no conversation events arrived. Google's Vulnerability Reward Program confirmed a $31,337 reward on Dec 3, and the write-up rates the bug critical. Google has not published a separate advisory that we could find, and the fix was made on Google's servers, so there is no app version to install.",
+      "For Gemini users there is nothing to patch, but the case is a reminder that chat titles are content: they exist so you can tell what a conversation was about without opening it. Anyone who discussed sensitive topics in Gemini on the web before Nov 19 should assume the titles, not the conversations, could have been visible to someone running this kind of watch. Koeck's write-up does not say whether anyone other than him used the technique. For more device and app security coverage, see /security/ and /news/."
+    ],
+    "sources": [
+      {
+        "label": "Paul Koeck: How I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      },
+      {
+        "label": "Android Authority",
+        "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn't need your user ID, a link to your chat, or even a Google account.",
+          "attribution": "Paul Koeck",
+          "role": "Security researcher"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Gemini chat-title leak: disclosure timeline",
+          "items": [
+            {
+              "date": "Sep 7, 2026",
+              "title": "Reported to Google",
+              "detail": "Koeck reports the leak (researcher write-up)"
+            },
+            {
+              "date": "Sep 10, 2026",
+              "title": "Report accepted",
+              "detail": "Google files a bug with the product team"
+            },
+            {
+              "date": "Nov 19, 2026",
+              "title": "Marked fixed",
+              "detail": "Google marks the issue as fixed"
+            },
+            {
+              "date": "Nov 28, 2026",
+              "title": "Fix confirmed",
+              "detail": "Signed-out retest returns no conversation events"
+            },
+            {
+              "date": "Dec 3, 2026",
+              "title": "Reward confirmed",
+              "detail": "Google VRP confirms $31,337"
+            },
+            {
+              "date": "Dec 19, 2026",
+              "title": "Write-up published",
+              "detail": "paul.koeck.dev"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "google-antigravity-agent-app-hits-android-and-iphone-skips-eu-and-uk",
+    "title": "Google's Antigravity Agent App Hits Android and iPhone, Skips EU and UK",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-21T22:04:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/google-antigravity-agent-app-hits-android-and-iphone-skips-e.jpg",
+    "imageAlt": "A smartphone showing a dark-mode task list next to a closed laptop and a coffee mug on a desk",
+    "excerpt": "Google's Antigravity app for managing AI coding agents is out on Android 14+ and iOS 26+, free with paid tiers, but Google excludes the EEA, UK and Switzerland.",
+    "keyTakeaways": [
+      "Google released Antigravity Mobile on December 21, 2026: it needs Android 14 or later, or iOS and iPadOS 26 or later, and is free to download.",
+      "Remote Agents run tasks in Google-managed cloud environments with the laptop closed, on every personal plan from Free up to Google AI Ultra; Pro ($19.99 a month) and Ultra (from $99.99) get higher limits.",
+      "The app is not offered in the European Economic Area, the UK or Switzerland, and Gemini Enterprise work accounts cannot sign in; Google's pages give no reason for the regional exclusion."
+    ],
+    "body": [
+      "Google released Google Antigravity as a native app for Android and iOS on December 21, 2026. Google's launch post calls it \"mission control for managing agents\": a phone dashboard for starting, watching and approving the work of AI coding agents that run either on your own computer or on Google's servers.",
+      "The app has two modes. Remote Control pairs the phone with the Antigravity desktop app (version 2.11.0 or later) or the Antigravity CLI (1.1.18 or later) on macOS, Windows or Linux \"over an encrypted connection\", so heavy builds stay on your workstation. Remote Agents need no computer at all: tasks run \"in isolated, Google-managed environments\" and keep going with the laptop closed. Push notifications fire only when an agent is blocked or finished, and you can approve or deny terminal commands, read code diffs and answer an agent's questions from the run's thread.",
+      "Requirements are specific. Google's product page lists Android 14+ and iOS 26+ and iPadOS 26+, and the App Store listing says \"Requires iOS 26.0 or later.\" The app is free on both stores. You sign in with a personal Google Account or an eligible Google Workspace account on a Gemini Team plan or Workspace pay-as-you-go; Gemini Enterprise accounts are not supported. Google's docs say Remote Agents are available across Free, Google AI Plus, Google AI Pro and Google AI Ultra, with higher limits on Pro and Ultra. Google's pricing page lists AI Pro at $19.99 a month and Ultra from $99.99 a month. For work accounts, an administrator has to switch Remote Control and Remote Agents on (they are off by default).",
+      "The biggest catch is geography. Google's FAQ says both apps are available in every Antigravity country \"except the European Economic Area (EEA), the United Kingdom (UK), and Switzerland\". That rules out readers in Germany, France, Ireland, Norway, the UK and the rest of the EEA even though desktop Antigravity is offered there. None of Google's launch, product, FAQ or store pages we read gives a reason for the exclusion, and Google has not said when or whether the app will reach those markets.",
+      "What to do: if you already use Antigravity on a desktop, update the desktop app to 2.11.0+ or the CLI to 1.1.18+ before pairing, then install the app from Google Play or the App Store and scan the pairing QR code. Free-tier users can try Remote Agents without paying, a change Google's Varun Mohan announced on X on December 20, a day before the mobile launch. Remember that agents can run terminal commands and push code; review the approval prompts rather than tapping through them, and check what an agent has access to before connecting GitHub repositories or Workspace plugins.",
+      "Antigravity has drawn scrutiny before: see /news/one-user-says-googles-antigravity-wrote-210-tb-to-their-mac-ssd/. For definitions of terms like agent and CLI, see our /glossary/."
+    ],
+    "sources": [
+      {
+        "label": "Google Antigravity blog: Introducing Google Antigravity on Android and iOS",
+        "url": "https://antigravity.google/blog/antigravity-mobile/"
+      },
+      {
+        "label": "Google Antigravity: Antigravity Mobile product page",
+        "url": "https://antigravity.google/product/antigravity-mobile/"
+      },
+      {
+        "label": "Google Antigravity docs: FAQ (mobile availability and devices)",
+        "url": "https://antigravity.google/docs/faq/"
+      },
+      {
+        "label": "Google Antigravity docs: Antigravity Mobile overview",
+        "url": "https://antigravity.google/docs/mobile/overview/"
+      },
+      {
+        "label": "Google Antigravity pricing",
+        "url": "https://antigravity.google/pricing/"
+      },
+      {
+        "label": "Google Play: Google Antigravity",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity"
+      },
+      {
+        "label": "Apple App Store: Google Antigravity",
+        "url": "https://apps.apple.com/us/app/google-antigravity/id6825611661"
+      },
+      {
+        "label": "Android Authority: Google rolls out Antigravity mobile app",
+        "url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
+      },
+      {
+        "label": "9to5Google: Google releases Antigravity app on Android and iPhone",
+        "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Google Antigravity is mission control for managing agents: build locally or remotely, watch live progress, and guide agents in real time on mobile devices.",
+          "attribution": "The Antigravity Team",
+          "role": "Google"
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Antigravity Mobile dashboard on an iPhone filtered to tasks that need input, beside a Pixel phone approving an agent action",
+          "caption": "The app opens to a dashboard of agent runs; a \"Needs you\" filter surfaces tasks waiting for an approval or answer.",
+          "source": "Google",
+          "sourceUrl": "https://antigravity.google/blog/antigravity-mobile/",
+          "src": "/images/news/fig/google-antigravity-agent-app-hits-android-and-iphone-skips-e-1.jpg"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Antigravity Mobile requirements (Google docs and store listings)",
+          "headers": [
+            "Item",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Android",
+              "Android 14 or later (Google Play)"
+            ],
+            [
+              "iPhone / iPad",
+              "iOS 26 / iPadOS 26 or later (App Store)"
+            ],
+            [
+              "Accounts",
+              "Personal Google Account or eligible Workspace; not Gemini Enterprise"
+            ],
+            [
+              "Remote Control host",
+              "Desktop app 2.11.0+ or CLI 1.1.18+"
+            ],
+            [
+              "Regions",
+              "Not available in EEA, UK, Switzerland"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/_mohansolo/status/2134686491343569189",
+          "caption": "Google's Varun Mohan announced on December 20 that remote agents were open to free, Plus and Pro trial users."
+        }
+      }
+    ]
+  },
+  {
     "slug": "apple-ships-ios-27-3-1-to-patch-exploited-mobilebackup-zero-day-flaw",
     "title": "Apple Ships iOS 27.3.1 to Patch Exploited MobileBackup Zero-Day Flaw",
     "category": "Device Security",
@@ -13601,7 +13938,9 @@
       "This is not a CPSC recall, at least not yet. HP describes the action as a precautionary program and says it has notified the US Consumer Product Safety Commission and will work with it. As of December 13 there is no CPSC recall notice for the Fortis G1m, and HP's own US recalls page still lists only its 2017 and 2019 notebook battery programs. The Fortis notice is also not in our /recalls/ tracker for that reason. HP says a broader physical screening program for US units is being developed: once a device is screened and cleared, its battery charging capacity returns to 100%. HP has not announced timing or how screening will work.",
       "What to do if you or your school has one: turn the Chromebook on only to connect it to Wi-Fi and install the update, then leave it unused until the update is in place. Until then, HP says not to stack the devices or put heavy objects on them, and not to open, repair or modify them. After the update, HP suggests running on AC power where possible, lowering screen brightness, turning on Battery Saver, shortening the screen timeout, turning off the keyboard backlight and charging overnight. Owners can reach HP Support at +1-800-544-9976. HP Japan's notice says a Japanese device that shows ChromeOS version 158.0.8127.104 under Settings > About ChromeOS has the update. HP's US statement does not give a version number, so US schools should confirm with HP or in the Google Admin console that automatic updates are allowed and applied.",
       "Schools are where the program is landing. The Daily Hampshire Gazette reported on December 12 that Easthampton Public Schools in Massachusetts collected about 230 Fortis G1m Chromebooks from 9th and 11th graders. The district learned of HP's notice on December 7 from a school committee member, not from HP, and is holding the laptops until it can confirm the update is installed. Superintendent Michelle Balch told the paper \"We don't know which ones are actually impacted.\" In Japan, HP's notice says about 74,000 devices in one municipality were temporarily taken out of use after the October 27 incident, and the same 50% cap began rolling out nationwide there on December 1, with a voluntary inspection program under discussion with authorities.",
-      "The Fortis G1m's battery is built in, so the fix has to come from HP's firmware and screening program rather than a battery swap in the school IT room. A 50% cap roughly halves runtime on a device designed to last a school day, which is why HP's own guidance focuses on keeping the machines plugged in. For a refresher on why damaged lithium-ion cells overheat, see our /guides/."
+      "The Fortis G1m's battery is built in, so the fix has to come from HP's firmware and screening program rather than a battery swap in the school IT room. A 50% cap roughly halves runtime on a device designed to last a school day, which is why HP's own guidance focuses on keeping the machines plugged in. For a refresher on why damaged lithium-ion cells overheat, see our /guides/.",
+      "Update, December 21, 2026: The UK Office for Product Safety and Standards published a recall notice for both models (2612-0077) on December 21. It says the affected units were made between December 2024 and May 2026, and that sustained pressure on the wrist rest could push a loose screw into the lithium-ion battery, \"resulting in a thermal event, fire and burns injuries.\" HP's UK recalls page says the same 50% firmware cap began rolling out in Europe and the UK on Friday, December 18. HP also gave Gizmodo its first unit count: about 2.9 million of the Chromebooks were sold worldwide, 1.8 million of them in the US.",
+      "There is still no CPSC recall notice. HP told Gizmodo the agency \"could ultimately classify HP's program as a formal recall, but no formal decision has been made,\" and HP has not yet published timing for the US screening program that restores full charging. The advice to owners is unchanged: do not use the laptop until the update is installed."
     ],
     "sources": [
       {
@@ -13615,6 +13954,18 @@
       {
         "label": "Daily Hampshire Gazette: Easthampton schools pull 230 HP Chromebooks",
         "url": "https://gazettenet.com/2026/12/12/easthampton-schools-pull-230-hp-chromebooks-over-battery-fire-risk/"
+      },
+      {
+        "label": "UK Office for Product Safety and Standards: Product Recall 2612-0077",
+        "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-hp-fortis-g1m-11-inch-chromebook-and-hp-fortis-flip-g1m-11-inch-chromebook-2612-0077"
+      },
+      {
+        "label": "HP UK: Product recalls and safety notices",
+        "url": "https://www.hp.com/gb-en/hp-information/recalls.html"
+      },
+      {
+        "label": "Gizmodo: HP cuts battery life of school Chromebooks in half",
+        "url": "https://gizmodo.com/hp-cuts-battery-life-of-school-chromebooks-in-half-because-they-might-catch-fire-2000854742"
       }
     ],
     "exhibits": [
