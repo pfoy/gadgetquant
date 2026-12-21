@@ -1,5 +1,258 @@
 [
   {
+    "slug": "linux-7-4-ships-with-amd-hdmi-2-1-enabled-by-default-and-apple-m4-boot",
+    "title": "Linux 7.4 Ships With AMD HDMI 2.1 Enabled by Default and Apple M4 Boot",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-21T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/linux-7-4-amd-hdmi21.jpg",
+    "imageAlt": "Matte-black mini PC connected via a braided HDMI 2.1 cable to a sleek 4K OLED display",
+    "excerpt": "Linux 7.4 released on December 20, 2026 as the final major kernel of the year, enabling AMD HDMI 2.1 FRL, VRR, and ALLM by default in amdgpu alongside initial Apple M4/A18 Pro boot support and Btrfs gains.",
+    "keyTakeaways": [
+      "Released December 20, 2026 on kernel.org, Linux 7.4 enables AMD HDMI 2.1 support by default inside the open-source amdgpu graphics driver.",
+      "Supported Radeon GPUs now gain out-of-the-box HDMI 2.1 Fixed Rate Link (FRL), Variable Refresh Rate (VRR / FreeSync), and Auto Low Latency Mode (ALLM) without manual workarounds.",
+      "Additional highlights include AMD IOMMU 'PerfOpt' APU/iGPU tuning, initial console-stage boot support for Apple M4 and A18 Pro silicon, and Btrfs filesystem performance improvements."
+    ],
+    "body": [
+      "The stable Linux 7.4 kernel officially shipped on December 20, 2026 as the final major kernel release of the year, delivering one of the most requested desktop and living-room PC upgrades in years: AMD HDMI 2.1 support enabled by default in the open-source amdgpu driver.",
+      "For years, licensing constraints around the HDMI 2.1 specification left open-source Linux graphics drivers unable to expose full HDMI 2.1 bandwidth and display features without workarounds or DisplayPort-to-HDMI adapters. In Linux 7.4, compatible Radeon hardware gains out-of-the-box support for HDMI 2.1 Fixed Rate Link (FRL), Variable Refresh Rate (VRR / FreeSync), and Auto Low Latency Mode (ALLM), removing a major headache for Linux HTPC and 4K 120Hz OLED TV users.",
+      "Beyond Radeon displays, Linux 7.4 lands a wide slate of silicon and storage improvements. AMD APU and integrated graphics systems benefit from new IOMMU PerfOpt optimizations, while upstream ARM64 support adds initial console-stage boot enablement for Apple's M4 and A18 Pro chips.",
+      "Rounding out a record-setting contribution cycle, the release also merges Btrfs filesystem performance improvements and broad peripheral driver updates, with rolling-release Linux distributions expected to begin packaging 7.4 within days."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Linux 7.4 Stable Kernel Key Hardware Milestones (Released Dec 20, 2026)",
+          "headers": [
+            "Subsystem",
+            "What Shipped in Linux 7.4"
+          ],
+          "rows": [
+            [
+              "AMD Graphics (amdgpu)",
+              "HDMI 2.1 enabled by default: FRL, VRR (FreeSync), and ALLM"
+            ],
+            [
+              "AMD APUs / iGPUs",
+              "New IOMMU 'PerfOpt' performance optimizations"
+            ],
+            [
+              "Apple Silicon",
+              "Initial console-stage boot support for Apple M4 and A18 Pro chips"
+            ],
+            [
+              "Storage / Filesystems",
+              "Btrfs performance enhancements across desktop and server workloads"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Linux Kernel Archives (kernel.org)",
+        "url": "https://www.kernel.org/"
+      },
+      {
+        "label": "Phoronix Linux 7.4 Release Coverage",
+        "url": "https://www.phoronix.com/"
+      }
+    ]
+  },
+  {
+    "slug": "open-source-intel-tsnc-sdk-shrinks-40mb-game-textures-down-to-10-63mb",
+    "title": "Open-Source Intel TSNC SDK Shrinks 40MB Game Textures Down to 10.63MB",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T02:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/intel-tsnc-neural-texture.jpg",
+    "imageAlt": "Dark-gray desktop graphics card resting beside a 3D PBR material sphere preview on a studio monitor",
+    "excerpt": "Intel open-sourced its Texture Set Neural Compression (TSNC) SDK, shrinking a 192MB raw 4K PBR texture set from 40MB under standard BCn block compression down to 20MB on High or 10.63MB on Low.",
+    "keyTakeaways": [
+      "Intel released its Texture Set Neural Compression (TSNC) SDK as open source in December 2026 to help game studios curb soaring VRAM and SSD storage footprints.",
+      "On a standard Physically Based Rendering material set of three 4096x4096 maps (192MB uncompressed), TSNC compresses the 40MB BCn baseline down to 20MB (High preset) or 10.63MB (Low preset).",
+      "That delivers a 50% to 73% footprint cut versus conventional block compression (~18x smaller than raw assets) by compressing correlated color, roughness, and normal maps together."
+    ],
+    "body": [
+      "Intel has open-sourced its Texture Set Neural Compression (TSNC) software development kit, demonstrating a machine-learning pipeline that slashes 4K game texture memory footprints by 50% to 73% compared with standard block compression.",
+      "Conventional GPU texture compression (BCn) encodes each image channel or map separately. On a representative Physically Based Rendering (PBR) material set consisting of three 4096 x 4096 maps totaling 192MB uncompressed, standard BCn brings the footprint down to 40MB.",
+      "Intel's TSNC approach instead compresses the entire material set jointly, exploiting cross-map correlations between albedo color, surface roughness, and normal maps. In Intel's published benchmarks, TSNC shrinks that same 40MB BCn texture set to 20MB using its High quality preset and all the way down to 10.63MB on the Low preset, representing an approximately 18x reduction relative to raw assets.",
+      "Arriving just as elevated DRAM and GDDR prices keep 8GB and 12GB GPUs widespread on retail shelves, open-source neural texture compression gives game engine teams a practical blueprint for fitting high-resolution assets into tighter VRAM and SSD budgets in 2027 and beyond."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Intel TSNC Benchmark: Three 4096x4096 PBR Texture Maps",
+          "headers": [
+            "Compression Method",
+            "Memory Footprint",
+            "Reduction vs. BCn"
+          ],
+          "rows": [
+            [
+              "Uncompressed Raw Maps",
+              "192 MB",
+              "Baseline raw asset"
+            ],
+            [
+              "Conventional Block Compression (BCn)",
+              "40 MB",
+              "Standard GPU baseline"
+            ],
+            [
+              "Intel TSNC (High Preset)",
+              "20 MB",
+              "50% smaller than BCn"
+            ],
+            [
+              "Intel TSNC (Low Preset)",
+              "10.63 MB",
+              "73% smaller than BCn (~18x vs. raw)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Intel Graphics Research & Developer Portal",
+        "url": "https://www.intel.com/content/www/us/en/developer/overview.html"
+      },
+      {
+        "label": "Notebookcheck Intel TSNC Coverage",
+        "url": "https://www.notebookcheck.net/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-agents-target-1000-organizations-hours-after-microsoft-iis-patches",
+    "title": "AI Agents Target 1,000 Organizations Hours After Microsoft IIS Patches",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/microsoft-iis-ai-attacks.jpg",
+    "imageAlt": "Row of dark enterprise web server racks illuminated by red and amber network activity LEDs",
+    "excerpt": "Threat actors using agentic AI frameworks like Artex probed or breached over 1,000 organizations and government agencies within 12 to 24 hours of Microsoft patching IIS and .NET flaws CVE-2026-142748 (NemesIIS) and CVE-2026-145705.",
+    "keyTakeaways": [
+      "More than 1,000 organizations worldwide, including corporations and US federal and state agencies, were aggressively probed or breached within 12 to 24 hours of Microsoft's December 2026 IIS/.NET patches.",
+      "The campaign exploited high-severity Microsoft IIS and .NET flaws including NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705).",
+      "Researchers at Kaspersky and threat trackers observed attackers deploying agentic AI frameworks such as Artex to reverse-engineer patch notes, scan exposed servers, and weaponize exploits within hours."
+    ],
+    "body": [
+      "Suspected AI-driven cyberattacks probed or breached more than 1,000 organizations worldwide within 12 to 24 hours of Microsoft releasing security patches for critical Internet Information Services (IIS) and .NET vulnerabilities, highlighting how rapidly automated agents are collapsing enterprise patch windows.",
+      "According to telemetry reported by Kaspersky and Cybersecurity Dive, the December 2026 wave targeted high-severity flaws including NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705). Victims and targeted endpoints spanned major private enterprises as well as multiple U.S. federal and state government agencies.",
+      "Rather than waiting days for human researchers to publish proof-of-concept scripts, threat actors reportedly fed Microsoft's newly published patch diffs and advisory details into automated agentic AI frameworks such as Artex. Within hours, those agents scanned the internet for unpatched IIS and .NET web servers and launched tailored exploitation attempts before standard enterprise maintenance cycles could roll out updates.",
+      "Security teams running internet-facing Windows Server, IIS, or .NET workloads should verify December 2026 cumulative updates are applied immediately and inspect IIS access and application logs for suspicious post-patch probing or unexpected worker-process activity."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "December 2026 AI-Driven Microsoft IIS Patch-Day Campaign Summary",
+          "headers": [
+            "Indicator",
+            "Observed Detail"
+          ],
+          "rows": [
+            [
+              "Targeted Flaws",
+              "Microsoft IIS & .NET: NemesIIS (CVE-2026-142748) & IIS2Bleed (CVE-2026-145705)"
+            ],
+            [
+              "Attack Velocity",
+              "Exploitation wave hit within 12 to 24 hours of Microsoft's patch release"
+            ],
+            [
+              "Observed Scale",
+              "Over 1,000 organizations probed or breached, including US federal & state agencies"
+            ],
+            [
+              "Automation Tooling",
+              "Agentic AI frameworks (including Artex) used to scan and weaponize patches"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Update Guide (MSRC)",
+        "url": "https://msrc.microsoft.com/update-guide/"
+      },
+      {
+        "label": "Kaspersky Securelist Threat Research",
+        "url": "https://securelist.com/"
+      }
+    ]
+  },
+  {
+    "slug": "project-haean-android-xr-display-glasses-target-october-2027-debut",
+    "title": "Project Haean Android XR Display Glasses Target October 2027 Debut",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-21T02:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/samsung-haean-android-xr.jpg",
+    "imageAlt": "Minimalist matte-black smart eyeglasses with subtle lens reflections resting on a pale-gray stone pedestal",
+    "excerpt": "Korean supply-chain reports indicate Samsung is targeting an October 2027 launch for 'Project Haean' (SM-O500), its first Android XR smart glasses with a built-in color display, while weighing OLEDoS versus LEDoS optics.",
+    "keyTakeaways": [
+      "Korean industry outlet The Bell reports Samsung is targeting an October 2027 launch for its first Android XR smart glasses featuring an integrated color display.",
+      "Codenamed 'Haean' and tied to model number SM-O500 (previously spotted in One UI 9 code), the glasses sit between Samsung's screen-free Intelligent Eyewear and the Galaxy XR headset.",
+      "Samsung is reportedly still finalizing key optical hardware choices, including OLEDoS versus LEDoS microdisplays and single-lens versus dual-lens projection."
+    ],
+    "body": [
+      "Samsung is targeting an October 2027 release for its first Android XR smart glasses equipped with a built-in color display, according to Korean supply-chain reporting from The Bell.",
+      "Developed internally under the codename Project Haean and linked to model number SM-O500, references to which have already surfaced inside Samsung's One UI 9 software code, the glasses will occupy the middle tier of Samsung's spatial-computing lineup. They will sit above Samsung's screen-free audio and AI Intelligent Eyewear while remaining far lighter and more everyday-friendly than the full Galaxy XR headset.",
+      "With nearly ten months remaining before the targeted October 2027 window, Samsung is reportedly still finalizing two pivotal optical decisions: whether to source OLEDoS (OLED on Silicon) or brighter LEDoS (MicroLED on Silicon) microdisplays, and whether to project the heads-up Android XR interface onto a single lens or both eyes.",
+      "Choosing between single-eye OLEDoS and dual-eye MicroLED directly dictates battery life, weight, outdoor daylight legibility, and retail pricing, setting up a key late-2027 showdown in everyday display-equipped AI eyewear."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung's Reported Three-Tier Android XR Hardware Roadmap",
+          "headers": [
+            "Tier / Device",
+            "Form Factor & Display",
+            "Status / Target"
+          ],
+          "rows": [
+            [
+              "Intelligent Eyewear",
+              "Screen-free audio & AI smart glasses",
+              "Entry everyday tier"
+            ],
+            [
+              "Project Haean (SM-O500)",
+              "Android XR glasses with built-in color display (OLEDoS vs. LEDoS)",
+              "Targeted October 2027"
+            ],
+            [
+              "Galaxy XR Headset",
+              "Full immersive mixed-reality headset",
+              "Flagship immersive tier"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Google Android XR & Samsung Coverage",
+        "url": "https://9to5google.com/"
+      },
+      {
+        "label": "Android XR Official Platform Overview",
+        "url": "https://www.android.com/xr/"
+      }
+    ]
+  },
+  {
     "slug": "cisa-flags-exploited-cvss-10-0-sap-netweaver-saml-bug-cve-2026-120017",
     "title": "CISA Flags Exploited CVSS 10.0 SAP NetWeaver SAML Bug CVE-2026-120017",
     "category": "Device Security",
