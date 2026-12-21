@@ -1,5 +1,279 @@
 [
   {
+    "slug": "macos-syslogd-flaw-cve-2026-113929-lets-local-apps-escalate-to-root",
+    "title": "macOS syslogd Flaw CVE-2026-113929 Lets Local Apps Escalate to Root",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T17:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/macos-syslogd-cve-2026-113929.jpg",
+    "imageAlt": "Silver aluminum laptop with dark terminal interface and brushed steel padlock on a walnut desk",
+    "excerpt": "Apple patched CVE-2026-113929 across macOS Sequoia 15.8.4, Tahoe 26.7.4, and Golden Gate 27.3 after a logic error in syslogd allowed local apps to gain root privileges.",
+    "keyTakeaways": [
+      "CVE-2026-113929 is a local privilege management flaw (CWE-269) inside macOS's core syslogd system logging daemon.",
+      "A malicious or compromised local app can exploit weak validation checks to escalate execution to full root privileges without remote network access.",
+      "Apple shipped fixes across three active branches: macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and macOS Golden Gate 27.3."
+    ],
+    "body": [
+      "Apple has patched a high-impact local privilege escalation vulnerability tracked as CVE-2026-113929 in macOS's built-in syslogd system logging daemon. Because syslogd runs continuously with elevated system permissions to capture and route diagnostic logs across the operating system, a logic error in its privilege checks allowed unprivileged local applications to break out of standard user boundaries and execute with full root privileges.",
+      "Classified under CWE-269 (Improper Privilege Management), CVE-2026-113929 requires local code execution rather than a remote network trigger. In practice, that makes it a prime post-exploitation link in macOS attack chains: once an infostealer, trojanized installer, or compromised browser extension lands on a Mac under a normal user account, escalating through syslogd gives the payload unrestricted access to system files, keychain workflows, and persistence mechanisms.",
+      "Apple addressed the flaw by tightening validation logic inside the daemon and backporting the fix simultaneously across all three supported macOS release trains: macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and macOS Golden Gate 27.3. Mac owners and fleet administrators should verify their build version in System Settings > General > Software Update and apply the December security update promptly.",
+      "Enterprise security teams managing mixed Mac fleets should also audit local login items and launch agents alongside patching, since local privilege escalation bugs are frequently paired with social-engineered DMG installers that prompt users to bypass Gatekeeper manually."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-113929 Advisory Summary and Patched macOS Builds",
+          "headers": [
+            "Field",
+            "Details"
+          ],
+          "rows": [
+            [
+              "CVE Identifier",
+              "CVE-2026-113929 (CWE-269: Improper Privilege Management)"
+            ],
+            [
+              "Affected Component",
+              "macOS syslogd system logging daemon"
+            ],
+            [
+              "Impact",
+              "Local application privilege escalation to root"
+            ],
+            [
+              "Patched Releases",
+              "macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, macOS Golden Gate 27.3"
+            ],
+            [
+              "Recommended Action",
+              "Install December 2026 macOS security update immediately"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tenable CVE Database: CVE-2026-113929",
+        "url": "https://www.tenable.com/cve/CVE-2026-113929"
+      },
+      {
+        "label": "Cyber Security News: macOS syslogd Vulnerability Report",
+        "url": "https://cybersecuritynews.com/macos-syslogd-vulnerability/"
+      }
+    ]
+  },
+  {
+    "slug": "huawei-ascend-960-ai-chip-leaks-in-vllm-with-288gb-hbm-and-9-6tb-s",
+    "title": "Huawei Ascend 960 AI Chip Leaks in vLLM With 288GB HBM and 9.6TB/s",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/huawei-ascend-960-hbm.jpg",
+    "imageAlt": "Multi-chiplet AI accelerator module surrounded by stacked high-bandwidth memory dies on a dark server PCB",
+    "excerpt": "Open-source vLLM inference code revealed specifications for Huawei's next-generation Ascend 960DT accelerator, pairing 288GB of HBM with 9.6TB/s memory bandwidth.",
+    "keyTakeaways": [
+      "Code commits in the open-source vLLM inference framework exposed hardware profiles for Huawei's upcoming Ascend 960 series, including the flagship Ascend 960DT.",
+      "The Ascend 960DT packs 288GB of high-bandwidth memory and 9.6TB/s of memory bandwidth alongside targets of 2 PFLOPS FP8 and 4 PFLOPS FP4 compute.",
+      "Huawei is pairing the chip with its CANN software stack and UnifiedBus interconnect inside Atlas 960E SuperPoD clusters to serve multi-trillion-parameter models."
+    ],
+    "body": [
+      "Specifications for Huawei's next-generation Ascend 960 AI accelerator lineup have surfaced directly inside open-source code for the vLLM inference engine, offering the clearest technical look yet at China's domestic answer to top-tier Western data-center GPUs. The leaked hardware definitions highlight the flagship Ascend 960DT (Decode/Training) configuration, engineered with 288GB of high-bandwidth memory and a standout 9.6TB/s of memory bandwidth.",
+      "On paper, that memory subsystem puts Huawei's upcoming silicon in the same capacity bracket as Nvidia's 288GB Blackwell Ultra B300 while pushing roughly 20 percent higher raw memory bandwidth through custom high-pin-density HBM integration. Compute targets listed alongside the memory spec reach approximately 2 Petaflops of FP8 performance and 4 Petaflops of FP4 performance, trailing Nvidia's highest-clocked frontier accelerators in raw FLOPS while prioritizing the memory-bandwidth bottleneck that dominates large-model token decoding.",
+      "Surfacing inside vLLM rather than a closed corporate slide deck is equally telling. Huawei has been aggressively upstreaming support for its CANN software stack into mainstream open-source serving frameworks so cloud operators and Chinese AI labs can deploy massive models without rewriting inference pipelines from scratch.",
+      "At the cluster level, Huawei plans to deploy Ascend 960 accelerators inside Atlas 960E SuperPoD racks linked via its proprietary UnifiedBus interconnect, pooling thousands of NPUs into shared memory domains built to train and serve 10-trillion-parameter foundation models despite ongoing US export controls on Western EUV lithography and Nvidia accelerators."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Leaked Huawei Ascend 960DT Specifications vs. Flagship Inference Benchmarks",
+          "headers": [
+            "Specification",
+            "Huawei Ascend 960DT (vLLM Leak)",
+            "Strategic Significance"
+          ],
+          "rows": [
+            [
+              "Memory Capacity",
+              "288GB HBM",
+              "Matches Nvidia Blackwell Ultra B300 capacity tier"
+            ],
+            [
+              "Memory Bandwidth",
+              "9.6 TB/s",
+              "Roughly 20% higher bandwidth for memory-bound LLM decoding"
+            ],
+            [
+              "FP8 Compute",
+              "~2 PFLOPS",
+              "Targets domestic training and high-throughput serving"
+            ],
+            [
+              "FP4 Compute",
+              "~4 PFLOPS",
+              "Low-precision inference scaling for trillion-parameter models"
+            ],
+            [
+              "Cluster Fabric",
+              "UnifiedBus (Atlas 960E SuperPoD)",
+              "Links thousands of NPUs into a unified memory pool"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EE Times: Huawei's Next Big AI Move and HBM Workaround",
+        "url": "https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/"
+      },
+      {
+        "label": "BigGo Finance: Huawei Ascend 960DT vLLM Specs Report",
+        "url": "https://finance.biggo.com/news/2e91594e-3a68-4b0a-ae66-a04123b7295d"
+      }
+    ]
+  },
+  {
+    "slug": "att-pays-59m-to-43-us-states-over-dual-breaches-exposing-70m-users",
+    "title": "AT&T Pays $59M to 43 US States Over Dual Breaches Exposing 70M Users",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-21T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/att-59m-state-settlement.jpg",
+    "imageAlt": "Steel telecommunications cell tower rising against a clear late-afternoon sky above a modern glass courthouse",
+    "excerpt": "A bipartisan coalition of 43 US state attorneys general secured a $59 million settlement and mandatory security overhauls from AT&T over two massive customer data breaches.",
+    "keyTakeaways": [
+      "43 US state attorneys general finalized a $59 million multistate settlement with AT&T over two major customer data breaches.",
+      "The incidents exposed personal data and roughly 39 million Social Security numbers for over 70 million customers plus call and text logs for nearly all wireless subscribers.",
+      "AT&T must also implement a binding Information Security Program, stricter third-party vendor controls, and annual anti-phishing training."
+    ],
+    "body": [
+      "AT&T has agreed to pay $59 million to a bipartisan coalition of 43 US state attorneys general to resolve multistate investigations into two sprawling security breaches that compromised tens of millions of wireless and wireline subscribers. State shares include $3.7 million for Illinois, $2.5 million for New York, and more than $1 million for Massachusetts, alongside binding injunctive terms that overhaul how the carrier safeguards customer records.",
+      "The first incident stemmed from a massive cache of customer records affecting more than 70 million current and former AT&T subscribers, including roughly 39 million Social Security numbers, birth dates, home addresses, and account passcodes. State regulators faulted AT&T for initially denying the leaked dataset originated from its systems and delaying formal breach notifications until the data surfaced publicly.",
+      "The second breach occurred in April 2024, when attackers used stolen credentials to infiltrate an AT&T workspace hosted on a third-party cloud platform and exfiltrated call and text interaction logs covering nearly all of the company's wireless customer base. Together, the two disclosures turned carrier data retention and cloud vendor access controls into a national regulatory flashpoint.",
+      "Beyond the $59 million payout, the consent judgment forces AT&T to maintain a comprehensive Information Security Program with upgraded data-loss prevention, documented incident-response timelines, tighter third-party cloud vendor oversight, and mandatory annual employee training on phishing and Social Security number protections."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AT&T $59M Multistate Data Breach Settlement Breakdown",
+          "headers": [
+            "Component",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Total Monetary Penalty",
+              "$59 million divided across 43 participating US states"
+            ],
+            [
+              "Notable State Shares",
+              "Illinois $3.7M; New York $2.5M; Massachusetts $1M+"
+            ],
+            [
+              "Breach #1 Scope",
+              "70M+ current/former customers (~39M SSNs, addresses, passcodes)"
+            ],
+            [
+              "Breach #2 Scope (Apr 2024)",
+              "Call and text logs of nearly all AT&T wireless customers via 3rd-party cloud"
+            ],
+            [
+              "Mandatory Remedies",
+              "Information Security Program, DLP, vendor oversight, annual phishing training"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "California AG: $59M Settlement With AT&T Over Data Breaches",
+        "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-59-million-settlement-att-over-data-breaches"
+      },
+      {
+        "label": "New York AG: $59M Settlement With AT&T Press Release",
+        "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-59-million-att-failing-protect-customers-two"
+      },
+      {
+        "label": "TechCrunch: US States Secure $59M From AT&T",
+        "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+      }
+    ]
+  },
+  {
+    "slug": "switch-2-homebrew-runs-ps4-exclusive-infamous-second-son-at-40-fps",
+    "title": "Switch 2 Homebrew Runs PS4 Exclusive inFAMOUS Second Son at 40 FPS",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-21T17:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/switch2-homebrew-infamous.jpg",
+    "imageAlt": "Matte-black handheld gaming console with detachable controllers displaying a rainy neon city scene on a wooden desk",
+    "excerpt": "Homebrew developers have demonstrated PlayStation 4 exclusive inFAMOUS Second Son running at roughly 40 frames per second on modified Nintendo Switch 2 hardware.",
+    "keyTakeaways": [
+      "Community developers booted Sucker Punch's PS4 exclusive inFAMOUS Second Son on a modified Nintendo Switch 2 using custom homebrew compatibility layers.",
+      "Early footage shows the open-world title reaching around 40 FPS in playable sections using work-in-progress renderers adapted from PC translation projects like iss_pc.",
+      "Running early Switch 2 homebrew requires unpatched initial firmware exploits such as kaiHEN, carrying bricking and permanent online ban risks."
+    ],
+    "body": [
+      "Homebrew developers have reached a surprising cross-platform milestone on Nintendo's latest handheld, getting Sucker Punch Productions' 2014 PlayStation 4 exclusive inFAMOUS Second Son running on a modified Nintendo Switch 2 at roughly 40 frames per second. The technical showcase underscores how quickly early Switch 2 firmware exploits and custom graphics translation layers are unlocking eighth-generation console titles on portable ARM silicon.",
+      "Rather than relying on brute-force full-system emulation, the effort builds on community translation and recompilation work originally developed for PC, including the open-source iss_pc project and earlier PlayStation 4 compatibility layers pioneered around Bloodborne. By pairing user-supplied game dumps with a work-in-progress Switch 2 renderer inside custom homebrew environments such as kaiHEN, developers bypassed traditional console-architecture bottlenecks enough to make Seattle's open-world traversal playable.",
+      "Performance remains uneven across dense particle effects and streaming zones, and visual glitches persist as shader translation matures. Still, hitting 40 FPS on a handheld power envelope highlights both the raw GPU headroom inside Nintendo's Tegra-based Switch 2 hardware and the growing maturity of community PS4 API wrappers.",
+      "For everyday Switch 2 owners, the demo remains strictly a developer proof of concept. Early hardware and firmware exploits require unpatched system builds, void warranties, risk bricking consoles, and trigger permanent Nintendo online account bans, meaning mainstream players are far better off waiting for official third-party ports than risking a retail system."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Switch 2 PS4 Homebrew Proof-of-Concept Snapshot",
+          "headers": [
+            "Attribute",
+            "Observed Detail"
+          ],
+          "rows": [
+            [
+              "Title Demonstrated",
+              "inFAMOUS Second Son (2014 PS4 exclusive by Sucker Punch)"
+            ],
+            [
+              "Target Hardware",
+              "Modified Nintendo Switch 2 running early firmware exploits (kaiHEN)"
+            ],
+            [
+              "Translation Stack",
+              "Community PS4 compatibility layer adapted from iss_pc + custom renderer"
+            ],
+            [
+              "Measured Performance",
+              "~40 FPS in playable early showcase sections"
+            ],
+            [
+              "Caveats",
+              "Requires user game dumps; high risk of console bricking or online bans"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tech4Gamers: Nintendo Switch 2 Runs inFAMOUS Second Son",
+        "url": "https://tech4gamers.com/nintendo-switch-2-runs-infamous-second-son/"
+      },
+      {
+        "label": "GitHub: iss_pc Compatibility Project",
+        "url": "https://github.com/hayatog/iss_pc"
+      }
+    ]
+  },
+  {
     "slug": "voyager-preview-gives-amd-and-epic-early-access-to-openai-gpt-ada-model",
     "title": "Voyager Preview Gives AMD and Epic Early Access to OpenAI GPT-Ada Model",
     "category": "Tech Economics",
