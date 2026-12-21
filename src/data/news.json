@@ -1,5 +1,267 @@
 [
   {
+    "slug": "voyager-preview-gives-amd-and-epic-early-access-to-openai-gpt-ada-model",
+    "title": "Voyager Preview Gives AMD and Epic Early Access to OpenAI GPT-Ada Model",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-21T14:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/openai-voyager-gpt-ada.jpg",
+    "imageAlt": "Silicon wafer and circuit board under an optical inspection microscope on a semiconductor engineering bench",
+    "excerpt": "OpenAI launched Voyager, an invitation-only enterprise program giving AMD, Epic Games, Shopify, and Mazda controlled access to its unreleased GPT-Ada frontier model.",
+    "keyTakeaways": [
+      "OpenAI Voyager bypasses a broad public launch to place its unreleased GPT-Ada model inside vetted corporate engineering teams.",
+      "AMD used GPT-Ada to draft a 64-bit RISC-V CPU core from a written specification that booted Linux in simulation, while Epic Games tested 3D production asset workflows.",
+      "OpenAI says GPT-Ada crosses high cybersecurity and biological-chemical safety thresholds under its Preparedness Framework, requiring gated deployment."
+    ],
+    "body": [
+      "OpenAI has introduced Voyager, an invitation-only partner preview that gives select hardware, gaming, and enterprise teams early access to its unreleased GPT-Ada frontier model before any consumer rollout. Rather than shipping GPT-Ada to general API tiers, OpenAI is matching vetted companies with project-specific deployments via Codex, controlled API endpoints, or joint research runs.",
+      "Semiconductor design is one of the first public proving grounds. Alex Starr, Corporate Fellow for Applied AI at AMD, said GPT-Ada tackled complex silicon engineering workflows that earlier models could not complete, including drafting a 64-bit RISC-V processor core from a written specification that successfully booted Linux in simulation. Independent analysts at SemiAnalysis also pointed to automated GPU kernel rewrites as a prime near-term use case capable of compressing inference compute budgets across nine-figure server fleets.",
+      "Beyond silicon, OpenAI named Epic Games, Shopify, Mazda, and Datadog among early Voyager participants. Epic Games COO Daniel Vogel described GPT-Ada as a major shift for prototyping and generating large-scale 3D production assets, while commerce and automotive partners are testing long-horizon code and engineering pipelines under bespoke commercial agreements.",
+      "OpenAI tied the gated structure directly to risk controls under its Preparedness Framework, noting that GPT-Ada meets elevated thresholds for cybersecurity and biological-chemical capabilities. Keeping initial access inside audited enterprise environments gives OpenAI a live testbed for high-stakes hardware and software engineering while signaling a clearer split between consumer chatbots and bespoke industrial AI tiers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenAI Voyager Early Access Program: Named Partners and Reported Scope",
+          "headers": [
+            "Partner",
+            "Sector",
+            "Reported Voyager / GPT-Ada Focus"
+          ],
+          "rows": [
+            [
+              "AMD",
+              "Semiconductors",
+              "Drafted a 64-bit RISC-V CPU core from spec that booted Linux in simulation"
+            ],
+            [
+              "Epic Games",
+              "Gaming & 3D Tools",
+              "Large-scale 3D world prototyping and production asset generation"
+            ],
+            [
+              "Shopify",
+              "E-Commerce Infra",
+              "Enterprise engineering and software workflow evaluation"
+            ],
+            [
+              "Mazda",
+              "Automotive",
+              "Industrial R&D and engineering pipeline testing"
+            ],
+            [
+              "Datadog",
+              "Cloud Observability",
+              "Automated systems analysis and infrastructure engineering"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI: Introducing Voyager",
+        "url": "https://openai.com/index/voyager/"
+      }
+    ]
+  },
+  {
+    "slug": "radeon-modders-bring-6x-multi-frame-generation-to-rx-6000-and-rx-7000",
+    "title": "Radeon Modders Bring 6X Multi-Frame Generation to RX 6000 and RX 7000",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T14:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/radeon-fsr4-mfg-6x.jpg",
+    "imageAlt": "Open desktop gaming PC chassis displaying a triple-fan brushed aluminum graphics card beside a curved monitor",
+    "excerpt": "Community wrappers like OptiScaler and driver-level ADLX hooks are bringing experimental 4x and 6x frame-generation multipliers to older RDNA 2 and RDNA 3 Radeon cards.",
+    "keyTakeaways": [
+      "Official AMD FSR 4 INT8 upscaling now reaches RX 6000 and RX 7000 cards, while native AI Multi-Frame Generation remains gated to newer RDNA 4 hardware.",
+      "Driver code references inside AMD's ADLX SDK point toward variable 4x and 6x frame-generation ratios beyond standard 2x interpolation.",
+      "Enthusiasts are pairing OptiScaler with DLL injection mods to test multi-frame pipelines on RDNA 2 and RDNA 3 GPUs, trading extra latency for higher refresh-rate output."
+    ],
+    "body": [
+      "AMD Radeon owners running older RX 6000 and RX 7000 graphics cards are pushing past official feature locks by pairing community translation wrappers with emerging multi-frame generation mods. While AMD officially broadened optimized INT8 FSR 4 upscaling back to RDNA 2 and RDNA 3 silicon using hardware DP4a and WMMA instructions, native machine-learning Multi-Frame Generation remains tied to newer RDNA 4 accelerators.",
+      "Interest surged after enthusiasts spotted variable frame-multiplier hooks inside AMD's ADLX driver abstraction SDK and experimental driver packages, pointing toward 4x and 6x frame-generation ratios well above standard 2x interpolation. Those hooks signal how AMD's software stack tracks high-refresh OLED monitors that demand 240Hz to 480Hz output without proportional raw rasterization gains.",
+      "On unsupported cards, modders are bridging the gap with OptiScaler, an open-source middleware wrapper that intercepts DirectX 12 and Vulkan upscaling calls and swaps in custom FidelityFX DLLs alongside frame-generation unlockers. In demanding titles such as Cyberpunk 2077, community builds demonstrate that older RDNA 2 and RDNA 3 cards can combine FSR 4 upscaling with multi-frame pacing pipelines, though frame-time variance and input latency remain higher than on native RDNA 4 hardware.",
+      "For PC builders holding onto RX 6800 XT or RX 7900 XTX cards amid elevated GPU pricing, the takeaway is pragmatic: official AMD driver updates already deliver the bulk of the image-quality jump through INT8 FSR 4 upscaling, while experimental 4x and 6x frame multipliers remain best suited to single-player games with a stable 60 fps baseline and zero anti-cheat conflicts."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AMD FSR 4 and Multi-Frame Generation Support Across Radeon Architectures",
+          "headers": [
+            "Architecture (Series)",
+            "Official FSR 4 Upscaling",
+            "Official AI Frame Gen",
+            "Community OptiScaler Path"
+          ],
+          "rows": [
+            [
+              "RDNA 4 (RX 9000)",
+              "Native ML FSR 4",
+              "Native AI Frame Gen",
+              "Optional API override per title"
+            ],
+            [
+              "RDNA 3 (RX 7000)",
+              "Official INT8 (WMMA)",
+              "Standard FSR Frame Gen",
+              "DLL swap + experimental 4x/6x unlockers"
+            ],
+            [
+              "RDNA 2 (RX 6000)",
+              "Official INT8 (DP4a)",
+              "Standard FSR Frame Gen",
+              "DLL swap + experimental 4x/6x unlockers"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMD Newsroom: FSR Upscaling 4.1",
+        "url": "https://newsroom.amd.com/news/amd-fsr-upscaling-4-1-boosts-frames-image-quality/"
+      },
+      {
+        "label": "AMD GPUOpen: FidelityFX Super Resolution",
+        "url": "https://gpuopen.com/amd-fsr-upscaling/"
+      },
+      {
+        "label": "OptiScaler GitHub Repository",
+        "url": "https://github.com/optiscaler/OptiScaler"
+      }
+    ]
+  },
+  {
+    "slug": "asus-teases-ces-2027-rog-zephyrus-laptops-ahead-of-jan-5-virtual-event",
+    "title": "ASUS Teases CES 2027 ROG Zephyrus Laptops Ahead of Jan 5 Virtual Event",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-21T14:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asus-rog-zephyrus-ces2027.jpg",
+    "imageAlt": "Ultra-thin matte dark-gray CNC-milled aluminum gaming laptop slightly opened on a dark slate surface",
+    "excerpt": "ASUS Republic of Gamers scheduled its Explore the ROG Lab virtual keynote for January 5, 2027 at 7:00 PM PST, teasing refreshed Zephyrus laptops, OLED monitors, and new GPUs.",
+    "keyTakeaways": [
+      "ASUS ROG will stream its Explore the ROG Lab CES 2027 keynote on January 5 at 7:00 PM PST on YouTube, with press demos at The Venetian Expo.",
+      "Teasers confirm an updated ROG Zephyrus thin-and-light gaming laptop lineup as the series approaches its 10th anniversary.",
+      "The showcase will also introduce next-generation graphics cards, power delivery hardware, ROG Swift OLED displays, and XR peripherals."
+    ],
+    "body": [
+      "ASUS Republic of Gamers has set its CES 2027 virtual launch event, titled Explore the ROG Lab, for January 5, 2027 at 7:00 PM PST, confirming a major refresh of its flagship ROG Zephyrus gaming laptop series. The keynote will stream globally on the official ROG YouTube channel, paired with in-person hardware demonstrations at ASUS's Media Showroom in The Venetian Expo in Las Vegas.",
+      "Early teaser footage highlights the ultra-slim CNC-milled Zephyrus chassis as the lineup approaches its tenth anniversary. While ASUS has not published final silicon specs ahead of the keynote, the January 5 slot aligns directly with next-generation mobile processor launches from Intel and AMD, putting Intel's Core Ultra Series 4 mobile chips and AMD's Zen 6 laptop silicon squarely in the frame for 2027 thin-and-light gaming systems.",
+      "Laptops are only part of the ROG Lab slate. In its official announcement, ASUS also previewed next-generation graphics cards, upgraded power solutions, new ROG Swift OLED gaming monitors, and extended-reality (XR) accessories. High-refresh tandem OLED panels and refined thermal modules remain central battlegrounds for thin gaming notebooks trying to sustain higher GPU wattages without louder fan acoustics.",
+      "For buyers weighing holiday discounts on current-generation RTX 50-series Zephyrus models, the two-week countdown offers a clean decision point: wait for January 5 to inspect 2027 platform efficiency, port layouts, and launch pricing, especially as rising memory and NAND component costs continue to pressure flagship laptop MSRPs."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "ASUS ROG CES 2027 Launch Schedule",
+          "items": [
+            {
+              "date": "Dec 21, 2026",
+              "title": "Official Teaser Campaign Opens",
+              "detail": "ASUS ROG publishes Explore the ROG Lab announcement and Zephyrus silhouette teasers."
+            },
+            {
+              "date": "Jan 5, 2027 · 7:00 PM PST",
+              "title": "Explore the ROG Lab Virtual Keynote",
+              "detail": "Global YouTube stream unveiling 2027 ROG Zephyrus laptops, GPUs, power solutions, and ROG Swift OLED monitors."
+            },
+            {
+              "date": "Jan 5-8, 2027",
+              "title": "Venetian Expo Hands-On Showroom",
+              "detail": "Press and attendee demos at The Venetian Expo Level 3, San Polo #3405-3506 in Las Vegas."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASUS ROG: Explore the ROG Lab CES 2027 Announcement",
+        "url": "https://www.asus.com/nz/news/asus-republic-of-gamers-announces-explore-the-rog-lab-virtual-launch-event-for-ces-2027/"
+      },
+      {
+        "label": "VideoCardz: ASUS Teases New ROG Zephyrus Laptops for CES 2027",
+        "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027"
+      }
+    ]
+  },
+  {
+    "slug": "google-messages-removes-per-contact-sms-only-toggle-to-push-universal-rcs",
+    "title": "Google Messages Removes Per-Contact SMS-Only Toggle to Push Universal RCS",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-21T14:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-messages-rcs-toggle.jpg",
+    "imageAlt": "Minimalist Android smartphone resting on a light-oak desk displaying clean abstract chat bubbles",
+    "excerpt": "Google Messages is displaying an in-chat notice warning users that the per-conversation 'Only send SMS & MMS messages' toggle is being retired in favor of automatic RCS.",
+    "keyTakeaways": [
+      "Recent Google Messages builds show a banner stating that the per-contact 'Only send SMS & MMS messages' setting is going away.",
+      "Threads previously locked to SMS will automatically migrate back to RCS unless users disable RCS globally across the entire app.",
+      "Users still retain automatic SMS fallback when an RCS message fails to deliver over mobile data or Wi-Fi."
+    ],
+    "body": [
+      "Google Messages is phasing out the per-conversation toggle that let Android users force individual chats to stay on legacy SMS and MMS. Users on recent builds of the app are now seeing an in-thread warning banner stating that the 'Only send SMS & MMS messages' option inside chat Details is going away and inviting them to switch back to RCS immediately or let the thread update automatically.",
+      "Previously, the per-contact override served as a practical troubleshooting switch for contacts with unreliable carrier RCS provisioning, dual-SIM quirks, or older devices switching between iOS and Android. Once the deprecation finishes rolling out, individual threads will no longer hold a permanent SMS lock, leaving users with only two remaining controls: rely on Google Messages' automatic SMS resend fallback when a message fails to deliver, or turn off RCS Chats globally across every conversation.",
+      "The cleanup reflects Google's broader push to make Rich Communication Services the non-negotiable default transport across Android and cross-platform iPhone threads. With Apple supporting RCS in iOS and carriers retiring older messaging infrastructure, Google has steadily trimmed legacy SMS toggles to reduce fragmented group chats, compressed media, and missing read receipts.",
+      "For Android users who still encounter stuck RCS messages with a specific contact, the fallback path is now app-wide settings rather than per-thread pinning. Turning on 'Automatically resend as text (SMS/MMS)' in Google Messages settings keeps RCS active for high-resolution photos and typing indicators while letting undelivered messages drop down to carrier SMS without manual intervention."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Google Messages Messaging Transport Controls: Before vs. After Deprecation",
+          "headers": [
+            "Control",
+            "Previous Behavior",
+            "New Behavior"
+          ],
+          "rows": [
+            [
+              "Per-Contact SMS Toggle",
+              "Available inside Chat Details ('Only send SMS & MMS')",
+              "Removed; warning banner prompts switch to RCS"
+            ],
+            [
+              "Existing SMS-Locked Threads",
+              "Stayed on SMS/MMS indefinitely",
+              "Automatically migrated back to RCS"
+            ],
+            [
+              "Failed Delivery Fallback",
+              "Optional auto-resend as SMS/MMS",
+              "Retained in global RCS settings"
+            ],
+            [
+              "Disabling RCS Completely",
+              "Available globally in RCS Chats settings",
+              "Only remaining way to force SMS-only sending"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Google: Google Messages Warns Only Send SMS Toggle Is Going Away",
+        "url": "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      },
+      {
+        "label": "Google Messages Help: Turn On RCS Chats",
+        "url": "https://support.google.com/messages/answer/7189714"
+      }
+    ]
+  },
+  {
     "slug": "modder-uses-5-dollar-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-cores",
     "title": "Modder Uses $5 Raspberry Pi Pico to Nearly Double Nvidia A30X GPU Cores",
     "category": "Silicon & Chips",
