@@ -1,5 +1,256 @@
 [
   {
+    "slug": "apple-ships-ios-27-3-1-to-patch-exploited-mobilebackup-zero-day-flaw",
+    "title": "Apple Ships iOS 27.3.1 to Patch Exploited MobileBackup Zero-Day Flaw",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T20:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ios-27-3-1-zeroday-patch.jpg",
+    "imageAlt": "Titanium smartphone on a dark slate desk displaying a minimalist update progress ring beside a brushed steel security key",
+    "excerpt": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21 to patch CVE-2026-145459 in MobileBackup, warning the bug may have been used in targeted spyware attacks.",
+    "keyTakeaways": [
+      "Apple's iOS 27.3.1 and iPadOS 27.3.1 security release patches CVE-2026-145459, a MobileBackup flaw allowing arbitrary code execution via crafted SQLite databases.",
+      "Apple warned the vulnerability may have been exploited in an extremely sophisticated attack targeting specific individuals on builds prior to iOS 27.3.",
+      "The update also fixes a BoringSSL certificate validation bug (CVE-2026-114015) that could let a privileged network attacker intercept traffic."
+    ],
+    "body": [
+      "Apple released emergency security updates for iPhone and iPad on December 21, shipping iOS 27.3.1 and iPadOS 27.3.1 to close an actively targeted zero-day vulnerability in MobileBackup. Tracked as CVE-2026-145459, the flaw allowed a maliciously crafted SQLite database processed during a backup routine to trigger arbitrary code execution.",
+      "In its official security advisory, Apple said it is aware of reports that CVE-2026-145459 may have been exploited in an extremely sophisticated attack against specific targeted individuals running versions of iOS earlier than 27.3. The vulnerability was jointly reported by Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto's Munk School, a pairing that typically signals commercial spyware telemetry. Apple resolved the issue by restricting which folders can process SQLite databases during backup operations.",
+      "Alongside the MobileBackup patch, iOS 27.3.1 closes CVE-2026-114015 in BoringSSL, a certificate validation flaw that could allow a privileged network attacker to intercept encrypted connections, plus state-management fixes affecting WebKit and Private Relay privacy controls.",
+      "iPhone and iPad owners should install iOS 27.3.1 immediately via Settings > General > Software Update. Because Apple also pushed companion macOS 27.3.1 updates on the same day, multi-device households and enterprise MDM fleets should roll out patches across both mobile and desktop hardware together."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple iOS 27.3.1 and iPadOS 27.3.1 Security Fixes (Dec 21, 2026)",
+          "headers": [
+            "CVE / Component",
+            "Impact",
+            "Status & Fix"
+          ],
+          "rows": [
+            [
+              "CVE-2026-145459 (MobileBackup)",
+              "Arbitrary code execution via crafted SQLite backup database",
+              "Reportedly exploited in targeted attacks; folder processing restricted"
+            ],
+            [
+              "CVE-2026-114015 (BoringSSL)",
+              "Privileged network attacker could intercept encrypted traffic",
+              "Certificate validation logic tightened"
+            ],
+            [
+              "WebKit / Private Relay",
+              "State-management privacy issue",
+              "Fixed in iOS 27.3.1 and iPadOS 27.3.1"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Support: About the Security Content of iOS 27.3.1",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "label": "Macworld: Apple Patches Serious Flaws Across iPhone and Mac Updates",
+        "url": "https://www.macworld.com/article/3319163/apple-patches-serious-network-flaw-with-slew-of-iphone-mac-software-updates.html"
+      }
+    ]
+  },
+  {
+    "slug": "amd-epyc-9006-sp8-cpus-enter-production-with-up-to-128-zen-6c-cores",
+    "title": "AMD EPYC 9006 SP8 CPUs Enter Production With Up to 128 Zen 6c Cores",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/amd-epyc-9006-sp8-cpu.jpg",
+    "imageAlt": "Large rectangular server processor seated in a stainless steel socket surrounded by eight DDR5 memory slots",
+    "excerpt": "AMD's mainstream SP8-socket EPYC 9006 Venice server processors have entered full production, scaling to 128 Zen 6c cores, 8-channel DDR5, and 128 PCIe Gen 6 lanes.",
+    "keyTakeaways": [
+      "AMD's EPYC 9006 'Venice' processors for the mainstream SP8 socket are entering full production for enterprise, storage, edge, and telco deployments.",
+      "SP8 configurations scale up to 128 compact Zen 6c cores or 96 full-size Zen 6 cores in a lower-cost platform footprint than flagship dual-socket racks.",
+      "Every SP8 processor pairs 8 channels of DDR5 memory with 128 PCIe Gen 6 lanes for high-density NVMe storage and accelerator I/O."
+    ],
+    "body": [
+      "AMD's next-generation EPYC 9006 'Venice' server processors built for the mainstream SP8 socket have moved into full production, bringing up to 128 Zen 6c cores to cost-sensitive enterprise, storage, edge, and telecom servers. While hyperscale AI clusters dominate headlines with mega-socket parts, the SP8 platform targets the high-volume 1U and 2U rack segment where power envelopes, motherboard layer counts, and DIMM budgets dictate buying decisions.",
+      "Technical specifications documented in Zen 6 platform deep dives show SP8 EPYC 9006 chips splitting into two core configurations: dense cloud-native SKUs packing up to 128 Zen 6c cores and general-purpose enterprise models featuring up to 96 classic Zen 6 cores. Both variants feed those cores through 8 channels of DDR5 memory, trimming board complexity compared to 12-channel or 16-channel flagship sockets while keeping memory-per-dollar manageable amid historic DDR5 contract inflation.",
+      "On the I/O side, the jump to 128 lanes of PCIe Gen 6 doubles per-lane bandwidth over PCIe Gen 5, allowing single-socket SP8 storage servers and telco appliances to drive dense Gen 6 NVMe flash arrays, 400GbE/800GbE NICs, and inference cards without needing costly PCIe retimer switches.",
+      "Moving SP8 into volume production gives OEMs such as Dell, HPE, Supermicro, and Lenovo a timely Zen 6 refresh heading into 2027 refresh cycles, putting fresh margin pressure on Intel's mainstream Xeon lineup where core density and PCIe Gen 6 readiness remain decisive procurement benchmarks."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AMD EPYC 9006 'Venice' SP8 Platform Specification Snapshot",
+          "headers": [
+            "Platform Feature",
+            "SP8 Mainstream Specification"
+          ],
+          "rows": [
+            [
+              "Max Dense Core Count",
+              "Up to 128 Zen 6c cores"
+            ],
+            [
+              "Max Standard Core Count",
+              "Up to 96 Zen 6 cores"
+            ],
+            [
+              "Memory Architecture",
+              "8-channel DDR5"
+            ],
+            [
+              "PCIe Connectivity",
+              "128 PCIe Gen 6 lanes"
+            ],
+            [
+              "Primary Target Workloads",
+              "Mainstream enterprise, NVMe storage, edge, and telco servers"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: AMD Zen 6 Technical Deep Dive",
+        "url": "https://www.techpowerup.com/review/amd-zen-6-technical-deep-dive/2.html"
+      }
+    ]
+  },
+  {
+    "slug": "anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-3d-builds",
+    "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With 3D Builds",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-21T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/anthropic-claude-5-6-3d.jpg",
+    "imageAlt": "Minimalist designer workstation displaying a clean geometric 3D architectural wireframe and polygon sculpture",
+    "excerpt": "Anthropic rolled out Claude Opus 5.6 and Claude Sonnet 5.6 across claude.ai and major clouds, adding interactive 3D Builds while holding API token pricing steady.",
+    "keyTakeaways": [
+      "Anthropic launched Claude Opus 5.6 ($4/$20 per million tokens) and Claude Sonnet 5.6 ($2/$10 per million tokens), making Sonnet 5.6 the new Free plan default.",
+      "Both releases introduce Claude 3D Builds, letting users generate and iteratively refine interactive 3D models directly from natural-language prompts.",
+      "Anthropic is offering up to 2x temporary usage limits for eligible paid subscribers through early January 2027 while rolling the models out to Bedrock, Vertex AI, and Microsoft Foundry."
+    ],
+    "body": [
+      "Anthropic has launched two new flagship models, Claude Opus 5.6 and Claude Sonnet 5.6, expanding its lineup with sharper spatial reasoning, upgraded coding accuracy, and a new interactive artifact format called Claude 3D Builds. Both models are live immediately on claude.ai and rolling out across Amazon Bedrock, Google Cloud, and Microsoft Foundry, with Anthropic holding API pricing unchanged from the prior generation.",
+      "Claude Opus 5.6 targets heavy engineering, simulation building, multi-step agentic workflows, and spatial analysis at $4 per million input tokens and $20 per million output tokens. Claude Sonnet 5.6 handles high-volume coding, bug fixing, and everyday queries at $2 per million input tokens and $10 per million output tokens, and replaces older defaults on the Free tier of claude.ai. Both models also feed into Claude Duet, Anthropic's workplace agent.",
+      "The headline consumer and creator feature is Claude 3D Builds, which extends Anthropic's Artifacts pane beyond 2D React apps and SVG diagrams into editable 3D geometry that users can prompt, inspect, and iterate on in real time. To drive holiday adoption, Anthropic temporarily boosted usage caps by up to 2x for eligible paid plans through early January 2027.",
+      "Alongside the capability bump, Anthropic designated Opus 5.6 as a Covered Model with heightened data-retention and review safeguards aimed at mitigating cybersecurity misuse and autonomous agent risks as frontier models move deeper into production engineering pipelines."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Anthropic Claude 5.6 Release Lineup and API Pricing",
+          "headers": [
+            "Model",
+            "Input / Output (per 1M tokens)",
+            "Primary Focus",
+            "Availability"
+          ],
+          "rows": [
+            [
+              "Claude Opus 5.6",
+              "$4 / $20",
+              "Deep reasoning, spatial/3D design, complex agentic coding",
+              "Paid tiers, API, Bedrock, Google Cloud, Foundry"
+            ],
+            [
+              "Claude Sonnet 5.6",
+              "$2 / $10",
+              "High-volume coding, bug fixing, everyday tasks",
+              "New Free tier default, Paid tiers, API, major clouds"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic: Introducing Claude Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "label": "Anthropic: Claude Opus Overview",
+        "url": "https://www.anthropic.com/claude/opus"
+      }
+    ]
+  },
+  {
+    "slug": "ddr5-ram-prices-in-germany-hit-614-percent-of-july-2025-levels-amid-hbm-crunch",
+    "title": "DDR5 RAM Prices in Germany Hit 614% of July 2025 Levels Amid HBM Crunch",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-21T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ddr5-germany-614-prices.jpg",
+    "imageAlt": "Row of black-anodized DDR5 desktop memory modules with gold contact pins standing upright on an anti-static lab bench",
+    "excerpt": "German retail tracking shows aggregate DDR5 memory prices reaching 614% of July 2025 baseline levels in December, even as monthly inflation slowed to 1.3%.",
+    "keyTakeaways": [
+      "Retail price tracking across German hardware stores via 3DCenter and Geizhals shows DDR5 memory hitting a record 614% of its July 2025 baseline in December 2026.",
+      "Although December brought only a 1.3% month-over-month increase, aggregate retail DDR5 kits remain more than six times pricier than 17 months ago.",
+      "High-capacity enthusiast 96GB (2x48GB) DDR5-6400 kits have seen the steepest inflation, climbing from roughly EUR 304 in July 2025 to EUR 2,779."
+    ],
+    "body": [
+      "Desktop PC builders in Europe are closing out 2026 with the steepest retail RAM prices on record. According to German hardware price tracking compiled by 3DCenter from Geizhals retail listings, aggregate DDR5 street prices hit 614 percent of their July 2025 baseline in December, meaning everyday desktop memory kits now cost more than six times what buyers paid 17 months ago.",
+      "Even a modest slowdown in monthly momentum offers little immediate relief. December's 1.3 percent uptick follows November's surge past the 607 percent mark, signaling that retail DDR5 pricing has plateaued at an extraordinarily elevated floor rather than correcting back toward normal seasonal levels. High-capacity kits have taken the heaviest blow: 96GB (2x48GB) DDR5-6400 kits that retailed near EUR 304 in July 2025 climbed to EUR 2,779 in late 2026, an 814 percent jump.",
+      "The root cause sits upstream in DRAM wafer allocation. Memory makers including SK Hynix, Samsung, and Micron have shifted huge shares of advanced DRAM capacity toward high-margin High Bandwidth Memory (HBM) stacks for AI data-center accelerators, starving standard consumer DDR5 UDIMM and laptop LPDDR5X supply across retail channels.",
+      "For DIY upgraders and boutique system integrators, the 614 percent index underscores why 32GB and 64GB builds now consume a disproportionate slice of total PC budgets, pushing buyers to reuse existing kits or wait for 2027 fab expansions before committing to new DDR5 platforms."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "German Retail DDR5 Price Inflation Snapshot (3DCenter / Geizhals Index)",
+          "headers": [
+            "Period / Metric",
+            "Observed Level",
+            "Change vs. July 2025 Baseline"
+          ],
+          "rows": [
+            [
+              "July 2025 Baseline Index",
+              "100% (1.0x)",
+              "Pre-crunch reference point"
+            ],
+            [
+              "November 2026 Aggregate Index",
+              "607% (6.07x)",
+              "+507% above baseline"
+            ],
+            [
+              "December 2026 Aggregate Index",
+              "614% (6.14x)",
+              "+514% above baseline (+1.3% MoM)"
+            ],
+            [
+              "96GB (2x48GB) DDR5-6400 Kit",
+              "EUR 2,779 (from ~EUR 304)",
+              "+814% retail surge"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechRadar: RAM Price Crisis Sends DDR5 to Record High",
+        "url": "https://www.techradar.com/computing/memory/ram-price-crisis-gets-worse-again-as-ddr5-hits-a-new-painful-high-and-a-worrying-trend-is-creeping-in"
+      },
+      {
+        "label": "ExtremeTech: DDR5 RAM Prices Level Off in Germany at Record Highs",
+        "url": "https://www.extremetech.com/computing/ddr5-ram-prices-level-off-in-germany-but-this-isnt-the-end"
+      }
+    ]
+  },
+  {
     "slug": "macos-syslogd-flaw-cve-2026-113929-lets-local-apps-escalate-to-root",
     "title": "macOS syslogd Flaw CVE-2026-113929 Lets Local Apps Escalate to Root",
     "category": "Device Security",
