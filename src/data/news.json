@@ -1,5 +1,270 @@
 [
   {
+    "slug": "intel-ceo-reveals-nearly-2-2b-customer-order-for-crescent-island-ai-gpus",
+    "title": "Intel CEO Reveals Nearly $2.2B Customer Order for Crescent Island AI GPUs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/intel-crescent-island-gpu.jpg",
+    "imageAlt": "Air-cooled AI inference server chassis slid out of a data-center rack showing rows of accelerator cards",
+    "excerpt": "Intel CEO Lip-Bu Tan disclosed at the SGLang Summit that a single major customer has committed nearly $2.2 billion for Intel's LPDDR5X-based Crescent Island AI inference GPUs, with a second hyperscaler potentially following.",
+    "keyTakeaways": [
+      "Speaking at the SGLang Summit, Intel CEO Lip-Bu Tan revealed that a single large buyer has committed nearly $2.2 billion for Intel's Crescent Island data-center AI GPUs.",
+      "Built on the Xe3P architecture for real-time inference and agentic workloads, Crescent Island pairs 160GB to 480GB of LPDDR5X memory in standard air-cooled server racks to sidestep HBM bottlenecks.",
+      "Tan said a second major cloud infrastructure customer could follow, though Intel executives flagged potential supply constraints as volume production ramps heading into 2027."
+    ],
+    "body": [
+      "Intel CEO Lip-Bu Tan has disclosed that a single major customer has committed nearly $2.2 billion in orders for Crescent Island, Intel's upcoming data-center AI inference GPU, marking the chipmaker's biggest commercial validation yet in the AI accelerator market.",
+      "Speaking in an interview at the SGLang Summit, Tan did not publicly identify the buyer or disclose binding delivery milestones, but noted that a second large-scale hyperscale cloud operator could soon follow with a comparable commitment.",
+      "Rather than competing head-on with Nvidia's liquid-cooled, HBM-heavy training clusters, Intel designed Crescent Island around the Xe3P architecture specifically for cost- and power-sensitive AI inference and agentic workloads. By equipping cards with 160GB to 480GB of high-capacity LPDDR5X memory instead of scarce High Bandwidth Memory, Crescent Island avoids HBM packaging bottlenecks while fitting directly into standard air-cooled enterprise server racks.",
+      "The nearly $2.2 billion order signals growing hyperscaler appetite for lower-TCO inference silicon, though Intel executives cautioned that supply constraints could test the company as it ramps Crescent Island into volume production in 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Intel Crescent Island AI GPU Commitment & Architecture Snapshot",
+          "headers": [
+            "Attribute",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Disclosed Order",
+              "Nearly $2.2 billion from one major customer (2nd hyperscaler in talks)"
+            ],
+            [
+              "Architecture & Role",
+              "Intel Xe3P GPU tailored for real-time AI inference & agentic workloads"
+            ],
+            [
+              "Memory Design",
+              "160GB to 480GB LPDDR5X (bypasses high-cost HBM supply bottlenecks)"
+            ],
+            [
+              "Thermal Envelope",
+              "Designed for standard air-cooled data-center server racks"
+            ],
+            [
+              "Production Outlook",
+              "Volume ramp heading into 2027; Intel flagged potential supply constraints"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Intel Official Newsroom & Data Center AI",
+        "url": "https://newsroom.intel.com/"
+      }
+    ]
+  },
+  {
+    "slug": "apple-macbook-neo-2-tipped-for-a19-pro-chip-and-12gb-ram-in-early-2027",
+    "title": "Apple MacBook Neo 2 Tipped for A19 Pro Chip and 12GB RAM in Early 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-21T08:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/apple-macbook-neo-2.jpg",
+    "imageAlt": "Slim anodized-aluminum 13-inch student ultrabook laptop open on a light birch desk",
+    "excerpt": "Supply-chain reports indicate Apple is fast-tracking a MacBook Neo 2 refresh for February or March 2027, upgrading its budget 13-inch laptop from the A18 Pro and 8GB RAM to the A19 Pro and 12GB of unified memory.",
+    "keyTakeaways": [
+      "Following strong demand for the original $699 MacBook Neo launched in early 2026, Apple is reportedly fast-tracking the MacBook Neo 2 for a February or March 2027 debut.",
+      "Key hardware upgrades move the entry laptop from the A18 Pro chip and 8GB of RAM up to Apple's A19 Pro silicon and 12GB of unified memory.",
+      "The 13-inch LED-backlit display and chassis are expected to carry over with refreshed colors, though surging DRAM costs could pressure Apple's ability to hold the $699 base price."
+    ],
+    "body": [
+      "Apple is reportedly preparing a fast-tracked second-generation MacBook Neo for February or March 2027, upgrading its budget-friendly 13-inch laptop with the A19 Pro chip and 12GB of unified memory.",
+      "The original MacBook Neo debuted in early 2026 at $699 powered by the smartphone-derived A18 Pro processor and 8GB of RAM, quickly becoming a hit with students and everyday buyers looking for macOS below MacBook Air pricing. Its biggest limitation, however, was the 8GB memory ceiling as Apple Intelligence and modern browser workloads grew heavier.",
+      "Supply-chain reporting and coverage from Bloomberg's Mark Gurman indicate the MacBook Neo 2 will address that bottleneck directly by stepping up to 12GB of unified memory alongside the A19 Pro processor, arriving in the spring 2027 cycle potentially alongside an M6 MacBook Air. Externally, Apple is expected to retain the existing 13-inch LED-backlit panel and chassis while introducing refreshed color finishes.",
+      "The open question for budget shoppers is price: with industry-wide LPDDR5X contract rates climbing sharply for 2027, analysts caution that bumping base RAM by 50% could make it harder for Apple to keep the MacBook Neo 2 pinned tightly to its original $699 starting price."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Apple MacBook Neo (2026) vs. Rumored MacBook Neo 2 (Early 2027)",
+          "headers": [
+            "Feature",
+            "MacBook Neo (1st Gen)",
+            "MacBook Neo 2 (Rumored)"
+          ],
+          "rows": [
+            [
+              "Processor",
+              "Apple A18 Pro",
+              "Apple A19 Pro"
+            ],
+            [
+              "Unified Memory",
+              "8GB RAM",
+              "12GB RAM (+50% capacity)"
+            ],
+            [
+              "Display & Chassis",
+              "13-inch LED-backlit",
+              "Same 13-inch chassis; refreshed colors"
+            ],
+            [
+              "Launch & Pricing",
+              "Early 2026 ($699 start)",
+              "Feb/Mar 2027 target; $699 under RAM cost pressure"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Mac MacBook Neo Coverage",
+        "url": "https://9to5mac.com/"
+      },
+      {
+        "label": "Macworld Apple Hardware Roadmap",
+        "url": "https://www.macworld.com/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Paul Hudson from United Kingdom / Wikimedia Commons (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:11%22_MacBook_Air_compared_to_13%22_MacBook.jpg"
+    }
+  },
+  {
+    "slug": "php-patches-15-flaws-across-five-branches-including-five-critical-bugs",
+    "title": "PHP Patches 15 Flaws Across Five Branches Including Five Critical Bugs",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/php-15-cves-security.jpg",
+    "imageAlt": "Dark rackmount web application servers wired with green and amber network patch cables",
+    "excerpt": "The PHP team shipped versions 8.6.1, 8.5.14, 8.4.29, 8.3.38, and 8.2.37 to patch 15 vulnerabilities, including five Critical CVSS 9.2 to 9.3 bugs spanning mod_php, mysqlnd, escapeshellcmd, and OPcache JIT.",
+    "keyTakeaways": [
+      "Released December 17, 2026, PHP's coordinated security update patches 15 CVEs across five active branches: PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, and 8.2.37.",
+      "Five vulnerabilities carry Critical CVSS v4 scores of 9.2 to 9.3, enabling remote code execution, SQL injection, or OS command injection under specific non-default configurations.",
+      "No active exploitation has been reported yet, and administrators still on PHP 8.2 should note the branch reaches official end-of-life on December 31, 2026."
+    ],
+    "body": [
+      "The PHP development team has released coordinated security updates across all five supported active branches, patching 15 vulnerabilities including five rated Critical with CVSS v4 scores ranging from 9.2 to 9.3.",
+      "Published on December 17, 2026, the fixes ship in PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, and 8.2.37. While the PHP project reported no evidence of active in-the-wild exploitation at release time, the severity of the top five flaws makes rapid patching essential for web hosts and enterprise Linux servers running affected modules.",
+      "Two critical bugs hit PHP's Apache module (mod_php): CVE-2026-151113 (CVSS 9.2) triggers a use-after-free via internal redirects such as PHP-backed ErrorDocument 400 handlers, while CVE-2026-150630 (CVSS 9.2) causes memory corruption through virtual() or server-side includes. Database and shell helpers are also affected, with CVE-2026-151070 (CVSS 9.3) allowing SQL injection in mysqlnd under the gb18030 charset and CVE-2026-128988 (CVSS 9.2) enabling OS command injection in escapeshellcmd() or mail() under legacy multibyte encodings like GBK, Big5, or Shift_JIS. A fifth critical bug, CVE-2026-150691 (CVSS 9.2), causes memory corruption in OPcache JIT when explicitly enabled.",
+      "Ten additional high and medium bugs address denial-of-service flaws in upload cleanups, SOAP, and date parsing plus XSS in the sample PHP-FPM status page. Teams running PHP 8.2.37 must also plan immediate upgrades to PHP 8.3 or newer before PHP 8.2 hits end-of-life on December 31, 2026."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Five Critical CVEs in PHP's December 17, 2026 Security Release",
+          "headers": [
+            "CVE & CVSS v4",
+            "Component & Vector"
+          ],
+          "rows": [
+            [
+              "CVE-2026-151070 (9.3)",
+              "SQL injection in mysqlnd when using the gb18030 character set"
+            ],
+            [
+              "CVE-2026-151113 (9.2)",
+              "Use-after-free in Apache mod_php via internal redirects (ErrorDocument 400)"
+            ],
+            [
+              "CVE-2026-150630 (9.2)",
+              "Memory corruption in mod_php via virtual() or server-side includes"
+            ],
+            [
+              "CVE-2026-128988 (9.2)",
+              "OS command injection via escapeshellcmd()/mail() on legacy multibyte sets"
+            ],
+            [
+              "CVE-2026-150691 (9.2)",
+              "OPcache JIT memory corruption after terminated compilation (when enabled)"
+            ],
+            [
+              "Fixed Releases",
+              "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, and 8.2.37 (8.2 EOL Dec 31, 2026)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "PHP Official Releases & ChangeLog",
+        "url": "https://www.php.net/releases/"
+      },
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "singapore-appoints-inspector-to-probe-megaspeed-over-nvidia-ai-chips",
+    "title": "Singapore Appoints Inspector to Probe Megaspeed Over Nvidia AI Chips",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-21T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/singapore-megaspeed-probe.jpg",
+    "imageAlt": "Modern glass financial district skyline and civic buildings of downtown Singapore in daylight",
+    "excerpt": "Singapore's Ministry of Finance invoked the Companies Act on December 21 to appoint chartered accountant Nicky Tan Ng Kuang as statutory inspector probing Megaspeed and three linked firms over Nvidia AI chip diversion allegations.",
+    "keyTakeaways": [
+      "On December 21, 2026, Singapore's Ministry of Finance invoked the Companies Act to appoint restructuring specialist Nicky Tan Ng Kuang as a statutory inspector probing Megaspeed.",
+      "Announced by Senior Minister K. Shanmugam, the inquiry covers Megaspeed plus three associated firms (Monster Investment, Aurica, and Luxuriate Your Life) with powers to question witnesses under oath and inspect bank accounts.",
+      "The move escalates Singapore's response to allegations that restricted Nvidia AI chips were diverted to China, protecting Singapore's standing as a trusted semiconductor trade hub."
+    ],
+    "body": [
+      "Singapore escalated its investigation into cloud operator Megaspeed on December 21, 2026, invoking the Companies Act to appoint an independent statutory inspector with sweeping powers to examine the firm's Nvidia AI chip transactions and corporate network.",
+      "Announced by Senior Minister and Coordinating Minister for National Security K. Shanmugam, the Ministry of Finance appointed corporate restructuring specialist and chartered accountant Nicky Tan Ng Kuang to investigate Megaspeed alongside three associated entities: Monster Investment, Aurica, and Luxuriate Your Life.",
+      "Unlike routine police inquiries, a Companies Act inspectorate grants broad statutory authority to summon individuals for questioning under oath, compel production of corporate books and server purchase records, and examine bank accounts across linked transactions. The escalation follows surging FY2025 revenue and asset disclosures, intensifying U.S. Congressional hearings, and earlier Singapore police charges over false server declarations.",
+      "Singapore officials stressed that the inspectorate is a matter of national public interest aimed at safeguarding the city-state's reputation as a transparent international trade and AI infrastructure hub amid mounting U.S. export-control scrutiny across Southeast Asia."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Singapore Companies Act Inspectorate Into Megaspeed (Dec 21, 2026)",
+          "headers": [
+            "Element",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Appointed Inspector",
+              "Nicky Tan Ng Kuang (chartered accountant & restructuring specialist)"
+            ],
+            [
+              "Legal Authority",
+              "Singapore Companies Act (invoked by Ministry of Finance; announced by K. Shanmugam)"
+            ],
+            [
+              "Probed Entities",
+              "Megaspeed plus Monster Investment, Aurica, and Luxuriate Your Life"
+            ],
+            [
+              "Statutory Powers",
+              "Questioning under oath, compelling books/records, inspecting bank accounts"
+            ],
+            [
+              "Core Focus",
+              "Alleged diversion of restricted Nvidia AI chips & server declaration accuracy"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Singapore Ministry of Finance Official Portal",
+        "url": "https://www.mof.gov.sg/"
+      }
+    ]
+  },
+  {
     "slug": "us-senate-unanimously-passes-three-ai-chip-export-control-bills-overnight",
     "title": "US Senate Unanimously Passes Three AI Chip Export Control Bills Overnight",
     "category": "Tech Economics",
