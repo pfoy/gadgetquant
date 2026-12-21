@@ -1,5 +1,258 @@
 [
   {
+    "slug": "modder-uses-5-dollar-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-cores",
+    "title": "Modder Uses $5 Raspberry Pi Pico to Nearly Double Nvidia A30X GPU Cores",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T11:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/pico-nvidia-a30x-mod.jpg",
+    "imageAlt": "Tiny green microcontroller board wired with jumper leads to a matte-black GPU circuit board on an anti-static mat",
+    "excerpt": "Hardware modders used a $5 Raspberry Pi Pico to run voltage fault injection on an Nvidia A30X data-center GPU, unlocking roughly 50 fused-off Streaming Multiprocessors to jump from 3,584 to ~6,784 CUDA cores.",
+    "keyTakeaways": [
+      "GPU hardware specialist Greg Sky, highlighted by Jeff Geerling, used a $5 Raspberry Pi Pico for voltage fault injection on an Ampere-based Nvidia A30X accelerator.",
+      "The modification bypassed factory hardware fuses to unlock roughly 50 disabled Streaming Multiprocessors (SMs), boosting active counts from 56 SMs (3,584 CUDA cores) to ~106 SMs (~6,784 CUDA cores).",
+      "That brings the A30X close to a full Nvidia A100 (108 SMs / 6,912 CUDA cores), though the A30X's stock board power limit prevents full linear 2x performance scaling."
+    ],
+    "body": [
+      "Hardware modders have demonstrated that a $5 Raspberry Pi Pico can nearly double the active core count of an enterprise Nvidia A30X data-center GPU, unlocking dozens of factory-disabled compute blocks via voltage fault injection.",
+      "Showcased by GPU specialist Greg Sky and highlighted by hardware creator Jeff Geerling, the hack targets Ampere GA100-based accelerators that ship heavily binned down from the full flagship silicon. Out of the box, the Nvidia A30X exposes 56 active Streaming Multiprocessors (SMs), delivering 3,584 CUDA cores.",
+      "By wiring a Raspberry Pi Pico to inject precisely timed voltage glitches during initialization, the mod bypasses Nvidia's factory fuse locks and activates roughly 50 additional SMs. That lifts the card to approximately 106 active SMs, or around 6,784 CUDA cores, putting its silicon configuration within striking distance of a full enterprise Nvidia A100 (108 SMs and 6,912 CUDA cores).",
+      "While the unlocked A30X posts substantial compute gains over stock configurations, modders noted that the card's native board power ceiling keeps it from scaling a full 100% linearly across sustained heavy workloads. Even so, the demonstration offers a vivid look at how much dormant silicon sits inside binned data-center accelerators."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Nvidia A30X Core Unlock Comparison (GA100 Silicon)",
+          "headers": [
+            "Configuration",
+            "Active SMs",
+            "CUDA Cores",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Stock Nvidia A30X",
+              "56 SMs",
+              "3,584",
+              "Factory-binned GA100 data-center card"
+            ],
+            [
+              "Pico-Unlocked A30X",
+              "~106 SMs",
+              "~6,784",
+              "+50 SMs via $5 Pico voltage fault injection; board power-limited"
+            ],
+            [
+              "Full Nvidia A100",
+              "108 SMs",
+              "6,912",
+              "Full flagship Ampere GA100 reference configuration"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "VideoCardz: Raspberry Pi Pico Nvidia A30X Core Unlock Coverage",
+        "url": "https://videocardz.com/"
+      }
+    ]
+  },
+  {
+    "slug": "federal-judge-dismisses-playstation-lawsuit-over-sony-508m-tariff-refunds",
+    "title": "Federal Judge Dismisses PlayStation Lawsuit Over Sony $508M Tariff Refunds",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-21T11:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/sony-tariff-refund-ruling.jpg",
+    "imageAlt": "White-and-black home gaming console and controller beside a wooden courtroom gavel on a walnut desk",
+    "excerpt": "US District Judge Charles R. Breyer dismissed a consumer class action seeking a share of Sony's expected $508 million US tariff refunds after PlayStation 5 price hikes, while giving plaintiffs 45 days to amend.",
+    "keyTakeaways": [
+      "US District Judge Charles R. Breyer (Northern District of California) granted Sony's motion to dismiss In re Sony Interactive Entertainment Tariff Litigation.",
+      "After the Supreme Court struck down sweeping import tariffs, Sony became eligible for roughly $508 million in federal refunds, prompting PlayStation 5 buyers to sue for a share after earlier console price hikes.",
+      "Judge Breyer rejected claims of unjust enrichment and economic injury, warning that forcing companies to share input-cost rebates would create an unworkable precedent, though plaintiffs received 45 days to refile."
+    ],
+    "body": [
+      "A U.S. federal judge has dismissed a consumer class-action lawsuit attempting to force Sony to share an estimated $508 million in federal tariff refunds with PlayStation 5 buyers who paid higher console prices during the tariff era.",
+      "Ruling in In re Sony Interactive Entertainment Tariff Litigation in the Northern District of California, U.S. District Judge Charles R. Breyer held that retail consumers have no legal entitlement to government duty refunds owed directly to corporate importers.",
+      "The dispute stemmed from multiple U.S. PlayStation 5 price increases Sony enacted after sweeping import tariffs took effect. When the U.S. Supreme Court later invalidated those tariffs as unlawful, importers including Sony qualified for massive federal reimbursement, with Sony's expected refund estimated near $508 million. Plaintiffs argued that because shoppers bore the brunt of higher shelf prices, letting Sony keep the entire windfall constituted unjust enrichment.",
+      "Judge Breyer rejected that theory, agreeing with Sony that compelling retailers to pass back retroactive input-cost rebates would open the door to endless consumer suits over tax credits, currency fluctuations, or supplier contract renegotiations. The court granted plaintiffs a 45-day window to file an amended complaint if they can overcome those legal defects."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "In re Sony Interactive Entertainment Tariff Litigation Ruling Summary",
+          "headers": [
+            "Case Element",
+            "Court Outcome"
+          ],
+          "rows": [
+            [
+              "Court & Judge",
+              "US District Court (N.D. Cal.), Judge Charles R. Breyer"
+            ],
+            [
+              "Estimated Sony Tariff Refund",
+              "Approximately $508 million following Supreme Court tariff invalidation"
+            ],
+            [
+              "Core Ruling",
+              "Motion to dismiss granted; consumers not legally owed importer tariff refunds"
+            ],
+            [
+              "Next Legal Step",
+              "Plaintiffs granted 45 days to submit an amended complaint"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurogamer: Judge Dismisses Sony PlayStation Tariff Refund Lawsuit",
+        "url": "https://www.eurogamer.net/"
+      },
+      {
+        "label": "US District Court Northern District of California",
+        "url": "https://www.cand.uscourts.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "openai-brings-skydive-pc-control-to-windows-free-for-plus-until-jan-2",
+    "title": "OpenAI Brings Skydive PC Control to Windows Free for Plus Until Jan 2",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-21T11:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/openai-skydive-windows.jpg",
+    "imageAlt": "Dark-gray Windows laptop displaying an abstract desktop workspace with a glowing cyan cursor highlight ring",
+    "excerpt": "OpenAI expanded its Skydive desktop computer-use mode to the ChatGPT Windows app on December 18 and opened a free 60-minute weekly trial for ChatGPT Plus and Business Standard users through January 2, 2027.",
+    "keyTakeaways": [
+      "OpenAI launched its Skydive voice- and text-controlled PC-use mode inside the ChatGPT desktop app for Windows on December 18, 2026, following its initial macOS debut.",
+      "Normally restricted to ChatGPT Pro and Business Premium tiers, Skydive is temporarily unlocked for ChatGPT Plus and Business Standard subscribers at up to 60 minutes per week.",
+      "The free holiday trial ends globally on January 2, 2027 at 10:00 a.m. PT and excludes users in the EEA, United Kingdom, and Switzerland."
+    ],
+    "body": [
+      "OpenAI has expanded Skydive, its real-time desktop computer-use mode, to the ChatGPT desktop app for Windows while opening a temporary holiday trial for ChatGPT Plus subscribers that runs through January 2, 2027.",
+      "Originally introduced on macOS for top-tier ChatGPT Pro and Business Premium subscribers, Skydive lets ChatGPT view a user's live desktop screen, click interface controls, type text, and navigate multi-step Windows applications via voice or text prompts.",
+      "Alongside the December 18 Windows rollout, OpenAI unlocked Skydive for eligible ChatGPT Plus and Business Standard users outside the European Economic Area (EEA), the United Kingdom, and Switzerland. Trial users receive up to 60 minutes of default-speed computer-use sessions per week at no extra charge.",
+      "OpenAI confirmed the promotional window closes globally on January 2, 2027 at 10:00 a.m. PT, at which point trial access shuts off even if unused weekly minutes remain unless users upgrade to Pro or Business Premium."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenAI Skydive Windows Rollout & ChatGPT Plus Trial Terms",
+          "headers": [
+            "Parameter",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Windows Launch Date",
+              "December 18, 2026 (inside ChatGPT desktop app for Windows)"
+            ],
+            [
+              "Holiday Trial Tiers",
+              "ChatGPT Plus & Business Standard (normally Pro / Business Premium only)"
+            ],
+            [
+              "Weekly Usage Cap",
+              "Up to 60 minutes per week at default speed"
+            ],
+            [
+              "Trial Cutoff",
+              "January 2, 2027 at 10:00 a.m. PT (unused minutes expire)"
+            ],
+            [
+              "Regional Exclusion",
+              "Available outside the EEA, United Kingdom, and Switzerland"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Help Center & Product Releases",
+        "url": "https://help.openai.com/en/"
+      }
+    ]
+  },
+  {
+    "slug": "chromeos-16868-42-0-patches-34-security-bugs-including-two-critical-flaws",
+    "title": "ChromeOS 16868.42.0 Patches 34 Security Bugs Including Two Critical Flaws",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T11:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/chromeos-16868-update.jpg",
+    "imageAlt": "Slim silver-gray Chromebook laptop displaying a clean dark-mode security update progress ring",
+    "excerpt": "Google rolled out ChromeOS Stable update 16868.42.0 (browser 158.0.8127.138) for Chromebooks and ChromeOS Flex, fixing 34 vulnerabilities including Critical FileAPI flaw CVE-2026-155242 and Critical CSS bug CVE-2026-147984.",
+    "keyTakeaways": [
+      "ChromeOS Stable build 16868.42.0 (paired with Chrome 158.0.8127.138) patches 34 security vulnerabilities across ChromeOS and ChromeOS Flex devices.",
+      "Two flaws are rated Critical: CVE-2026-155242 (a FileAPI use-after-free enabling potential remote code execution or sandbox escape) and CVE-2026-147984 (a CSS out-of-bounds read).",
+      "The release also fixes 30 High-severity bugs across WebUI, FileSystem, Downloads, and the Omnibox, plus 1 Medium and 1 Low flaw; a reboot is required to apply the patch."
+    ],
+    "body": [
+      "Google has rolled out ChromeOS Stable build 16868.42.0 for Chromebooks and ChromeOS Flex systems, patching 34 security vulnerabilities including two Critical browser-engine flaws that risk memory corruption and data disclosure.",
+      "Paired with browser version 158.0.8127.138, the December 2026 security release resolves CVE-2026-155242, a Critical use-after-free vulnerability in FileAPI that could allow crafted web pages to trigger arbitrary code execution or sandbox escapes, alongside CVE-2026-147984, a Critical out-of-bounds read in CSS capable of leaking memory contents or aiding exploit chains.",
+      "Beyond the two headline bugs, ChromeOS 16868.42.0 closes 30 High-severity vulnerabilities spanning WebUI, FileSystem, Downloads, and the Omnibox, along with one Medium-severity Animation UI misdisplay bug and one Low-severity issue.",
+      "Because ChromeOS downloads system images silently in the background, Chromebook owners and school IT admins should open Settings and About ChromeOS to confirm build 16868.42.0 is staged and click Restart to activate the patched image."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ChromeOS 16868.42.0 (Browser 158.0.8127.138) Security Patch Breakdown",
+          "headers": [
+            "Severity Tier",
+            "Count",
+            "Key Affected Components / CVEs"
+          ],
+          "rows": [
+            [
+              "Critical",
+              "2",
+              "CVE-2026-155242 (FileAPI use-after-free); CVE-2026-147984 (CSS OOB read)"
+            ],
+            [
+              "High",
+              "30",
+              "WebUI, FileSystem, Downloads, Omnibox authorization & state bugs"
+            ],
+            [
+              "Medium / Low",
+              "2",
+              "1 Medium (Animation UI misdisplay) + 1 Low-severity flaw"
+            ],
+            [
+              "Required Action",
+              "Reboot",
+              "Verify build 16868.42.0 under About ChromeOS and restart device"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Chrome Releases Official Blog (ChromeOS)",
+        "url": "https://chromereleases.googleblog.com/"
+      },
+      {
+        "label": "NIST National Vulnerability Database (NVD)",
+        "url": "https://nvd.nist.gov/"
+      }
+    ]
+  },
+  {
     "slug": "intel-ceo-reveals-nearly-2-2b-customer-order-for-crescent-island-ai-gpus",
     "title": "Intel CEO Reveals Nearly $2.2B Customer Order for Crescent Island AI GPUs",
     "category": "Silicon & Chips",
