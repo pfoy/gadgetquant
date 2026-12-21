@@ -1,5 +1,245 @@
 [
   {
+    "slug": "us-senate-unanimously-passes-three-ai-chip-export-control-bills-overnight",
+    "title": "US Senate Unanimously Passes Three AI Chip Export Control Bills Overnight",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-21T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/us-senate-chip-bills-night.jpg",
+    "imageAlt": "Illuminated United States Capitol Senate wing columns at twilight",
+    "excerpt": "In an overnight December 20 session, the US Senate unanimously passed a bipartisan chip export-control package bundling the AI Overwatch Act, Chip Security Act, and MATCH Act, sending the measures to a fast-track House vote.",
+    "keyTakeaways": [
+      "The US Senate passed a sweeping bipartisan export-control package by unanimous consent in an overnight December 20 session following hearings with Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick.",
+      "The legislation bundles three major measures: the AI Overwatch Act, the Chip Security Act (mandating post-delivery tracking), and the MATCH Act targeting allied lithography toolmakers such as ASML and Tokyo Electron.",
+      "The package now moves to the House under fast-track suspension rules requiring a two-thirds majority before the holiday recess, alongside potential friction with the White House."
+    ],
+    "body": [
+      "The U.S. Senate unanimously passed a sweeping bipartisan semiconductor export-control package during an overnight session on December 20, 2026, advancing strict new hardware tracking and allied equipment curbs directly into the House of Representatives.",
+      "Cleared by unanimous consent, the legislation incorporates the Export Controls Modernization Act alongside three high-impact chip bills forged in the wake of tense Senate hearings with Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick over diverted AI accelerators reaching China.",
+      "Under the Senate-passed text, the AI Overwatch Act expands congressional oversight over advanced AI chip export licenses and restricts top-tier shipments to nations of concern. The Chip Security Act imposes mandatory post-delivery tracking, inventory monitoring, and anti-smuggling safeguards on exported silicon from vendors such as Nvidia and AMD. Meanwhile, the MATCH Act (Multilateral Alignment of Technology Controls on Hardware) pressures U.S. allies to curb sales and servicing of advanced DUV immersion lithography tools, placing European giant ASML and Japan's Tokyo Electron squarely in the spotlight.",
+      "The package now faces a tight pre-Christmas House floor vote under suspension of the rules, which requires a two-thirds supermajority, as well as potential White House pushback after President Trump previously defended Nvidia's leadership and expressed skepticism toward overly broad curbs."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Three Key Bills in the Overnight Senate Export-Control Package",
+          "headers": [
+            "Measure",
+            "Primary Target & Requirement"
+          ],
+          "rows": [
+            [
+              "AI Overwatch Act",
+              "Expands congressional oversight over AI chip licenses; restricts top-tier China shipments"
+            ],
+            [
+              "Chip Security Act",
+              "Requires post-delivery tracking & anti-smuggling monitoring on exported Nvidia/AMD chips"
+            ],
+            [
+              "MATCH Act",
+              "Presses allies to restrict DUV lithography sales & maintenance (ASML, Tokyo Electron)"
+            ],
+            [
+              "Legislative Status",
+              "Passed Senate unanimously Dec 20; moves to fast-track House 2/3 vote"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US Senate Legislative Activity (Congress.gov)",
+        "url": "https://www.congress.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "critical-keycloak-flaw-cve-2026-127227-lets-attackers-bypass-broker-mfa",
+    "title": "Critical Keycloak Flaw CVE-2026-127227 Lets Attackers Bypass Broker MFA",
+    "category": "Device Security",
+    "publishedAt": "2026-12-21T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/keycloak-cve-2026-127227.jpg",
+    "imageAlt": "Developer laptop beside a hardware security key displaying an abstract identity-access lock diagram",
+    "excerpt": "Red Hat patched CVSS 9.6 Keycloak authentication bypass CVE-2026-127227 in version 26.8.3, fixing an external identity-broker workflow bug that lets attackers impersonate realm administrators without passwords or MFA.",
+    "keyTakeaways": [
+      "CVE-2026-127227 is a CVSS 9.6 authentication bypass (CWE-841) in Keycloak's external identity provider (IdP) brokering workflow, disclosed and patched by Red Hat on December 15, 2026.",
+      "An attacker with any valid account at a trusted external IdP (such as Google, GitHub, or Microsoft Entra ID) can manipulate /realms/{realm}/broker/after-post-broker-login to hijack any local user, including realm admins, with zero victim interaction.",
+      "Only realms using external identity brokering are affected; administrators should upgrade immediately to Keycloak 26.8.3, Red Hat Build of Keycloak 26.4.19, or Red Hat SSO 7.6.15."
+    ],
+    "body": [
+      "Enterprise identity teams running Keycloak with external single sign-on brokers face an urgent patch mandate for CVE-2026-127227, a CVSS 9.6 authentication bypass that allows attackers to impersonate any user in a realm, including realm administrators, without triggering victim passwords or multi-factor prompts.",
+      "Tracked as CWE-841 (improper enforcement of behavioral workflow), the vulnerability affects Keycloak's external identity provider (IdP) brokering handoff. When a user signs in via a federated provider such as Google, GitHub, Microsoft Entra ID, or a partner SAML/OIDC service, Keycloak records completion of the post-broker login flow inside the active authentication session without cryptographically binding that completed state to the specific user who initiated it.",
+      "An attacker who holds a valid account at any external IdP trusted by the target realm and knows a target username can manipulate endpoints such as /realms/{realm}/broker/after-post-broker-login to apply their legitimate broker login to another local account. Because the trust failure occurs inside Keycloak after the external IdP handoff, IdP-enforced MFA does not block the takeover and the victim sees no approval prompt.",
+      "Deployments relying exclusively on local database logins without external identity brokering are unaffected. Following urgent alerts from CERT-EU and Red Hat, organizations using federated Keycloak logins should upgrade immediately to Keycloak 26.8.3, Red Hat Build of Keycloak 26.4.19, or Red Hat Single Sign-On 7.6.15."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Keycloak CVE-2026-127227 Advisory & Fixed Versions",
+          "headers": [
+            "Field",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE & Severity",
+              "CVE-2026-127227 | CVSS 9.6 (Critical, CWE-841 Workflow Enforcement)"
+            ],
+            [
+              "Vulnerable Scope",
+              "Keycloak realms configured with external IdP brokering (social / enterprise SSO)"
+            ],
+            [
+              "Attack Mechanism",
+              "Session-state manipulation on /broker/after-post-broker-login bypasses MFA"
+            ],
+            [
+              "Fixed Releases",
+              "Keycloak 26.8.3 | Red Hat Build of Keycloak 26.4.19 | Red Hat SSO 7.6.15"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Keycloak Official Security & Releases",
+        "url": "https://www.keycloak.org/"
+      },
+      {
+        "label": "Red Hat Security Advisories",
+        "url": "https://access.redhat.com/security/security-updates/"
+      }
+    ]
+  },
+  {
+    "slug": "tsmc-pushes-back-on-nvidia-3d-dram-reports-while-expanding-3d-packaging",
+    "title": "TSMC Pushes Back on Nvidia 3D DRAM Reports While Expanding 3D Packaging",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-21T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/tsmc-3d-packaging-interposer.jpg",
+    "imageAlt": "Multi-chip AI accelerator package with stacked memory dies on a glossy silicon interposer in cleanroom light",
+    "excerpt": "Following reports that Nvidia approached TSMC about manufacturing vertically stacked 3D DRAM, TSMC reiterated its pure-play logic foundry focus while advancing CoWoS, 3D-stacked SRAM, and N3/N12 HBM base dies.",
+    "keyTakeaways": [
+      "Reports from The Information said Nvidia approached TSMC to explore vertically stacked 3D DRAM fabrication as Blackwell and Vera Rubin AI inference workloads hit memory-bandwidth limits.",
+      "TSMC publicly pushed back, reiterating that it remains a pure-play logic foundry rather than entering commodity or direct DRAM manufacturing dominated by Samsung, SK hynix, and Micron.",
+      "Instead, TSMC's roadmap through 2029 focuses on 3D-stacked SRAM, expanded CoWoS advanced packaging, and custom N3/N12 logic base dies that sit beneath partner HBM stacks."
+    ],
+    "body": [
+      "TSMC has pushed back against reports that it could begin manufacturing vertically stacked 3D DRAM at Nvidia's request, underscoring a sharp boundary between pure-play logic fabrication and the capital-intensive memory business even as AI accelerators hit a severe memory-bandwidth wall.",
+      "The debate sparked after The Information reported that Nvidia, confronting soaring memory bottlenecks across Blackwell and upcoming Vera Rubin inference clusters, sounded out TSMC about producing vertically stacked 3D DRAM. Unlike conventional 2D DRAM or side-by-side High Bandwidth Memory (HBM) stacks routed across silicon interposers, true 3D DRAM stacks memory cells vertically to pack far higher capacity and bandwidth into a smaller footprint.",
+      "TSMC quickly reaffirmed that its mission remains strictly pure-play logic manufacturing rather than competing head-on with memory giants Samsung, SK hynix, and Micron. Entering direct DRAM fabrication would demand tens of billions in specialized memory tooling and risk alienating key HBM packaging partners.",
+      "Rather than fabricating DRAM cells itself, TSMC's public roadmap through 2029 leans heavily into 3D integration around memory: scaling Chip-on-Wafer-on-Substrate (CoWoS) interposers, advancing 3D-stacked SRAM directly onto compute dies, and fabricating custom N3 and N12 logic base dies that sit underneath next-generation HBM stacks built by memory suppliers."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "3D DRAM Fabrication vs. TSMC's Confirmed 3D AI Memory Roadmap",
+          "headers": [
+            "Technology Track",
+            "TSMC Position & Role"
+          ],
+          "rows": [
+            [
+              "Direct 3D DRAM Fabrication",
+              "TSMC pushed back; remains pure-play logic foundry (left to Samsung/SK hynix/Micron)"
+            ],
+            [
+              "Custom HBM Base Dies",
+              "Confirmed focus: moving HBM logic base dies to TSMC N3 and N12 processes"
+            ],
+            [
+              "3D-Stacked SRAM",
+              "Core TSMC roadmap target through 2029 for ultra-low-latency AI inference"
+            ],
+            [
+              "CoWoS Advanced Packaging",
+              "Continued expansion linking GPU compute dies with high-stack HBM"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TSMC Official Technology & Press Center",
+        "url": "https://pr.tsmc.com/english/latest-news"
+      },
+      {
+        "label": "Tom's Hardware Silicon & Packaging Coverage",
+        "url": "https://www.tomshardware.com/"
+      }
+    ]
+  },
+  {
+    "slug": "galaxy-s27-ultra-reportedly-skips-lpddr6-and-ufs-5-0-as-memory-costs-bite",
+    "title": "Galaxy S27 Ultra Reportedly Skips LPDDR6 and UFS 5.0 as Memory Costs Bite",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-21T05:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/galaxy-s27-ultra-memory.jpg",
+    "imageAlt": "Titanium flagship Android smartphone resting face-down beside an exposed mobile memory chip on slate",
+    "excerpt": "Counter-leaks from Ice Universe indicate Samsung's entire Galaxy S27 lineup, including the S27 Ultra, will skip LPDDR6 RAM and UFS 5.0 storage and stick with LPDDR5X and UFS 4.0 amid surging memory costs.",
+    "keyTakeaways": [
+      "Early flagship rumors suggested top 16GB/1TB Galaxy S27 Ultra tiers would debut next-generation LPDDR6 RAM and UFS 5.0 flash storage for faster on-device AI.",
+      "Veteran Samsung leaker Ice Universe countered those claims, reporting that the entire Galaxy S27 family, including the S27 Ultra, will retain LPDDR5X RAM and UFS 4.0 storage.",
+      "Holding onto mature LPDDR5X and UFS 4.0 standards reflects mounting mobile bill-of-materials pressure as AI data centers absorb advanced DRAM and NAND wafer capacity."
+    ],
+    "body": [
+      "Samsung's upcoming Galaxy S27 Ultra may skip next-generation LPDDR6 memory and UFS 5.0 storage altogether, according to fresh counter-leaks pointing to rising component costs across the mobile supply chain.",
+      "Earlier speculation had tipped top-end 16GB RAM and 1TB storage configurations of the Galaxy S27 Ultra to introduce LPDDR6 and UFS 5.0, delivering higher memory bandwidth for local multimodal AI models and faster app loading. However, well-known Samsung tipster Ice Universe pushed back on those reports, stating that the entire Galaxy S27 series, including the flagship Ultra, is set to stick with LPDDR5X RAM and UFS 4.0 flash.",
+      "The reported pullback mirrors a wider bill-of-materials squeeze hitting smartphone makers heading into 2027. With hyperscale AI data centers commanding premium pricing for advanced DRAM and NAND wafers, adopting brand-new mobile memory standards carries steep early-yield premiums that threaten flagship retail price points.",
+      "For everyday buyers, LPDDR5X and UFS 4.0 remain fast enough for 4K video capture and standard multitasking, though enthusiasts upgrading specifically for faster on-device AI token throughput may see smaller memory-bandwidth leaps than originally hoped."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung Galaxy S27 Ultra Memory & Storage: Early Rumors vs. Revised Leaks",
+          "headers": [
+            "Subsystem",
+            "Early Speculation",
+            "Revised Leak (Ice Universe)"
+          ],
+          "rows": [
+            [
+              "System Memory (RAM)",
+              "LPDDR6 (on top 16GB tiers)",
+              "LPDDR5X across entire S27 lineup"
+            ],
+            [
+              "Flash Storage",
+              "UFS 5.0 (on 1TB Ultra tiers)",
+              "UFS 4.0 across entire S27 lineup"
+            ],
+            [
+              "Primary Cost Driver",
+              "On-device AI bandwidth push",
+              "Surging DRAM/NAND wafer costs from AI demand"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Samsung Mobile Official Newsroom",
+        "url": "https://news.samsung.com/global/"
+      }
+    ]
+  },
+  {
     "slug": "linux-7-4-ships-with-amd-hdmi-2-1-enabled-by-default-and-apple-m4-boot",
     "title": "Linux 7.4 Ships With AMD HDMI 2.1 Enabled by Default and Apple M4 Boot",
     "category": "OS & Software",
