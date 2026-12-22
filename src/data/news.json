@@ -1,5 +1,74 @@
 [
   {
+    "slug": "italy-investigates-gemini-usage-caps-and-xbox-cloud-gaming-hour-limits",
+    "title": "Italy investigates Gemini usage caps and Xbox cloud gaming hour limits",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-22T16:00:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/italy-investigates-gemini-usage-caps-and-xbox-cloud-gaming-h.jpg",
+    "imageAlt": "A smartphone clipped to a wireless game controller streaming a game, held in two hands on a sofa",
+    "excerpt": "Italy's competition authority has opened consumer-protection probes into Google over Gemini's compute-based usage limits and into Microsoft over new monthly hour caps on Xbox Cloud Gaming for Game Pass subscribers.",
+    "keyTakeaways": [
+      "The Italian Competition Authority (AGCM) opened two investigations on December 21, 2026: one into Google Ireland over its paid Gemini AI plans and one into Microsoft Ireland over Xbox Game Pass.",
+      "For Google, the regulator says information on Gemini usage limits may be incomplete and unclear, and that switching to compute-based limits may have hurt paying users without proper notice or a way out.",
+      "For Microsoft, it is examining new caps on how many hours Game Pass members can use Xbox Cloud Gaming, which it says may significantly limit their ability to play.",
+      "These are the first cases under Article 135-vicies semel of Italy's Consumer Code, which covers changes to digital services; no wrongdoing has been found yet."
+    ],
+    "body": [
+      "Italy's competition and consumer watchdog is questioning whether Google and Microsoft quietly gave paying subscribers less than they signed up for. The Italian Competition Authority (AGCM) said on December 21, 2026 that it has opened two investigations into possible unfair commercial practices, one covering Google's paid Gemini AI plans and the other Microsoft's Xbox Game Pass.",
+      "The Google case, against Google Ireland Ltd., has two parts. The AGCM says the information Google gives about Gemini usage limits may be \"incomplete and insufficiently clear and transparent,\" making it hard for consumers to understand what each subscription plan includes. It is also examining Google's switch to a new way of calculating those limits, based on the computing resources each request uses. The regulator says that change may have hurt users without adequate notice, a chance to cancel, or the option to keep the service on the original terms.",
+      "Google's own help page now describes Gemini's limits as compute-based, factoring in the complexity of a prompt, the models and features used and the length of the chat. Limits refresh every five hours until a user hits a weekly cap, and the page notes that limits may change without notice. Google announced the new system at its I/O conference in May, The Register reported.",
+      "The Microsoft case, against Microsoft Ireland Operations Ltd., focuses on new restrictions on the number of hours Game Pass subscribers can use Xbox Cloud Gaming. The AGCM says these limits \"may significantly limit\" subscribers' ability to play online. According to The Register, Microsoft announced in September that it would end unlimited cloud gaming from November, with monthly allowances of 15 hours on Game Pass Ultimate, 10 hours on Premium and five on Essential, plus the option to buy more time.",
+      "The two cases are the first in which the AGCM has used Article 135-vicies semel of Italy's Consumer Code, a rule covering changes to digital content and services and what protections customers get when a provider changes what it agreed to supply. Opening an investigation is not a finding of wrongdoing, and neither company had responded publicly at the time of writing.",
+      "For subscribers anywhere, the practical lesson is the same: AI and game-streaming plans increasingly sell metered access rather than unlimited use, and the meter can change. If you pay for Gemini or Game Pass, check the current limits on each provider's help pages before renewing an annual plan."
+    ],
+    "sources": [
+      {
+        "label": "AGCM press release PS13224-PS13238 (Dec 21, 2026)",
+        "url": "https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238"
+      },
+      {
+        "label": "Google: Gemini Apps limits & feature availability",
+        "url": "https://support.google.com/gemini/answer/16275805"
+      },
+      {
+        "label": "The Register: Italy probes Google and Microsoft over moving subscription goalposts",
+        "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "How the subscription changes reached Italy's regulator",
+          "items": [
+            {
+              "date": "May 2026",
+              "title": "Google changes Gemini limits",
+              "detail": "Compute-based usage limits announced at I/O, refreshing every five hours up to a weekly cap."
+            },
+            {
+              "date": "Sep 2026",
+              "title": "Microsoft announces cloud gaming caps",
+              "detail": "Monthly Xbox Cloud Gaming hours: 15 Ultimate, 10 Premium, 5 Essential (per The Register)."
+            },
+            {
+              "date": "Nov 2026",
+              "title": "Xbox caps take effect",
+              "detail": "Unlimited cloud gaming ends for Game Pass members."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "AGCM opens two probes",
+              "detail": "First cases under Consumer Code Article 135-vicies semel."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "xbox-sign-in-outage-blocks-most-games-on-consoles-pc-and-cloud",
     "title": "Xbox sign-in outage blocks most games on consoles, PC and cloud",
     "category": "Devices & Gaming",
@@ -13,13 +82,14 @@
       "Xbox's official status feed lists account sign-in as Impacted, with a High level of impact, starting at 10:30 UTC (5:30 a.m. ET) on December 22.",
       "Microsoft says features that require sign-in, including most games, apps and social activity, won't be available.",
       "The incident covers Xbox Series X and S, Xbox One, Xbox 360 backward compatibility, Xbox on Windows, cloud gaming, mobile apps and web services.",
-      "As of 13:04 UTC the status was still Impacted, with Microsoft saying only that it is working on the issue."
+      "As of 16:00 UTC the status was still Impacted, and Microsoft's message had changed to \"It's taking longer than anticipated.\""
     ],
     "body": [
       "Xbox players are having trouble signing in to their profiles on December 22, and that is enough to lock them out of most of their games. Microsoft's official Xbox status feed lists the Sign-in service under Account & profile as Impacted, with a High level of impact, beginning at 10:30 UTC (5:30 a.m. ET).",
       "The status page warns that players may not be able to sign in, may be disconnected while signed in or may hit related problems, and that features which require sign-in, \"like most games, apps and social activity, won't be available,\" according to Engadget, which quoted the page. Digital games that check a player's license at launch are the most exposed, since they cannot start without a signed-in profile.",
       "The incident is not limited to consoles. The status feed tags Xbox Series X, Xbox Series S, Xbox One X, Xbox One S, the original Xbox One, Xbox 360, backward-compatible games, Xbox on Windows, cloud gaming, Xbox apps on Android and Apple devices, and Xbox web services as affected.",
       "When GadgetQuant checked the feed at 13:04 UTC, more than two and a half hours after the start, the incident was still listed as Impacted and Microsoft's only message was \"We're working on the issue.\" Other services on the page, such as profile creation, account settings and Microsoft Rewards, showed no problems. Microsoft has not said what caused the outage.",
+      "Update, December 22, 16:00 UTC: The outage is still unresolved about five and a half hours after it began. Microsoft's Xbox status feed still lists sign-in as Impacted with a High level of impact, and the status message has changed from \"We're working on the issue\" to \"It's taking longer than anticipated.\" Microsoft has still not given a cause or an estimated fix time.",
       "It is the second large Xbox outage this year. In July, a major outage took Xbox services down for most of a day and even blocked some disc-based games, which Microsoft later blamed on an external licensing service, Engadget reported. Timing makes this one worse: it lands in the last days before Christmas, when many new consoles and games are being set up.",
       "Until the fix arrives, there is little players can do besides wait. Restarting a console or reinstalling a game will not help with a server-side sign-in fault. Players can follow progress on Microsoft's Xbox status page, which updates as engineers move the incident through its stages."
     ],
@@ -57,6 +127,11 @@
               "date": "13:04",
               "title": "Still Impacted",
               "detail": "Microsoft's message: \"We're working on the issue.\" No cause given."
+            },
+            {
+              "date": "16:00",
+              "title": "Taking longer than anticipated",
+              "detail": "Sign-in still Impacted, level High, more than five hours in."
             }
           ]
         }
