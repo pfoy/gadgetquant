@@ -1,5 +1,76 @@
 [
   {
+    "slug": "att-verizon-and-t-mobile-pick-ast-satellites-to-fill-dead-zones",
+    "title": "AT&T, Verizon and T-Mobile Pick AST Satellites to Fill Dead Zones",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-22T06:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/att-verizon-and-t-mobile-pick-ast-satellites-to-fill-dead-zo.jpg",
+    "imageAlt": "A Falcon 9 rocket lifts off at night from Cape Canaveral carrying AST SpaceMobile BlueBird satellites, its flame reflected in the water",
+    "excerpt": "The joint venture of the three big US carriers chose AST SpaceMobile as its first satellite partner, promising coverage beyond the towers on phones people already own, with service expected in 2027.",
+    "keyTakeaways": [
+      "The AT&T, T-Mobile and Verizon joint venture has agreed in principle to make AST SpaceMobile its first direct-to-device satellite partner.",
+      "The service will use the carriers' own spectrum and is expected to work with existing phones, with no new handset or accessory needed.",
+      "AST has 13 satellites in orbit and expects commercial service in 2027, subject to launches, regulators and final contracts."
+    ],
+    "body": [
+      "The joint venture that AT&T, T-Mobile and Verizon formed to get rid of mobile dead zones in the US has picked its first satellite partner. In an announcement on December 21, 2026, the venture said it has agreed in principle to make AST SpaceMobile its first strategic direct-to-device (D2D) satellite partner, meaning ordinary phones would connect straight to satellites when no cell tower is in reach.",
+      "The practical promise for phone owners is that nothing changes on their end. According to the announcement, the service will use portions of the carriers' own terrestrial spectrum and is expected to work with the devices customers already own: \"no new phone, no special accessory, and no change to how customers use their devices today.\" AST says its design hands connections off between towers and satellites, and that its gateways plug directly into each carrier's core network, so satellite service runs as an extension of your own carrier rather than a separate app or plan.",
+      "The satellites are meant to fill gaps, not replace towers. The carriers say their land networks already cover more than 99% of the US population; the satellite layer is aimed at places towers do not reach, which the release lists as rural highways, national parks, open water, and areas hit by natural disasters, where it can also act as a backup path when ground networks go down.",
+      "AST SpaceMobile currently has 13 satellites in orbit with more launches planned, and says they have shown peak speeds of nearly 100 Mbps to standard, unmodified smartphones. Its next-generation Block 2 satellites are designed to go faster. The company expects to begin commercial service in 2027, subject to satellite launches and regulatory approvals.",
+      "There are caveats. The deal is an agreement in principle and remains subject to definitive agreements among the parties, and the release names no prices, plans or launch dates for customers. Existing carrier satellite deals stay in place, and each carrier can keep pursuing its own satellite efforts; Android Authority notes that T-Mobile's T-Satellite service with Starlink is not going anywhere.",
+      "For now there is nothing to sign up for. If you regularly lose signal on highways or in parks, the takeaway is that all three major US carriers are lining up behind one satellite network that should work with the phone in your pocket, with 2027 as the earliest target."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "The partnership with AST SpaceMobile will be the first step toward delivering on the JV's vision of connecting customers everywhere, and paving the way for a new era of innovative data services and applications.",
+          "attribution": "Paul Roth",
+          "role": "Interim CEO of the AT&T, T-Mobile and Verizon joint venture"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "What happens next with carrier satellite service",
+          "items": [
+            {
+              "date": "Dec 21, 2026",
+              "title": "AST picked as first D2D satellite partner",
+              "detail": "Agreement in principle with the AT&T, T-Mobile and Verizon joint venture"
+            },
+            {
+              "date": "Next step",
+              "title": "Definitive agreements",
+              "detail": "The partnership is subject to negotiating and signing final contracts"
+            },
+            {
+              "date": "2027",
+              "title": "Commercial service expected",
+              "detail": "AST's target, subject to satellite launches and regulatory approvals"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AST SpaceMobile: AT&T, T-Mobile, and Verizon joint venture selects AST SpaceMobile as first strategic D2D satellite partner",
+        "url": "https://investors.ast-science.com/press-releases/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones"
+      },
+      {
+        "label": "Android Authority: AT&T, T-Mobile, and Verizon pick their first satellite partner",
+        "url": "https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: U.S. Space Force photo by Gwendolyn Kurzen, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:BlueBird_11-13_Launches_from_Cape_Canaveral_Space_Force_Station_(9862280).jpg"
+    }
+  },
+  {
     "slug": "exynos-2700-enters-mass-production-on-2nm-gaa-with-33-percent-faster-gpu",
     "title": "Exynos 2700 Enters Mass Production on 2nm GAA With 33% Faster GPU",
     "category": "Silicon & Chips",
