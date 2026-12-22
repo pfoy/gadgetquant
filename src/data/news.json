@@ -1,5 +1,256 @@
 [
   {
+    "slug": "exynos-2700-enters-mass-production-on-2nm-gaa-with-33-percent-faster-gpu",
+    "title": "Exynos 2700 Enters Mass Production on 2nm GAA With 33% Faster GPU",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-22T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/exynos-2700-2nm-gaa.jpg",
+    "imageAlt": "2nm mobile processor silicon die mounted side by side with an LPDDR5X memory package on an emerald semiconductor board",
+    "excerpt": "Samsung officially announced the 2nm GAA Exynos 2700 flagship SoC for global Galaxy S27 models, pairing a 10-core Arm CPU with a 33% faster Xclipse 970 GPU and side-by-side packaging.",
+    "keyTakeaways": [
+      "Samsung's Exynos 2700 is built on second-generation 2nm GAA silicon and has entered mass production for global Galaxy S27, S27+, and S27 Pro models.",
+      "Its 10-core CPU delivers up to 19% higher performance and 38% better efficiency, while the Xclipse 970 GPU jumps 33% in performance and 40% in power efficiency.",
+      "Side-by-side processor and LPDDR5X memory packaging trims thermal resistance by up to 20% compared to stacked layouts, alongside ENSS 2.0 AI upscaling."
+    ],
+    "body": [
+      "Samsung has officially unveiled its flagship Exynos 2700 mobile processor, confirming that the second-generation 2nm Gate-All-Around (GAA) chip has entered mass production ahead of early 2027 Galaxy S27 series launches. Slated to power international variants of the Galaxy S27, S27+, and S27 Pro outside North America and China, the silicon targets both sustained thermal efficiency and on-device AI throughput.",
+      "The Exynos 2700 pairs a 10-core Arm CPU cluster with Samsung's new Xclipse 970 graphics engine. On the CPU side, two C2-Ultra cores (clocked up to 4.24 GHz and 3.36 GHz), four C2-Pro cores at 3.74 GHz, and four C1-Pro cores at 2.88 GHz deliver up to 19 percent faster compute and 38 percent better power efficiency than the Exynos 2600, backed by doubled matrix arithmetic units supporting Arm Scalable Matrix Extension 2 (SME2).",
+      "Graphics take an even larger leap: Samsung claims the Xclipse 970 GPU runs up to 33 percent faster with up to 40 percent lower power draw, aided by a dedicated WMMA matrix accelerator offering up to 4x higher computational throughput and Exynos Neural Super Sampling 2.0 (ENSS 2.0) for AI-assisted mobile frame upscaling.",
+      "Just as notable is a physical packaging shift. Instead of stacking DRAM directly atop the SoC die, Samsung positioned the Exynos 2700 and its LPDDR5X memory side-by-side, reducing thermal resistance by up to 20 percent so phones can sustain higher boost clocks during extended gaming and camera workloads."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung Exynos 2700 Official Architecture and Gains vs. Exynos 2600",
+          "headers": [
+            "Subsystem",
+            "Exynos 2700 Specification",
+            "Claimed Gain vs. Exynos 2600"
+          ],
+          "rows": [
+            [
+              "Process & Packaging",
+              "2nm GAA (2nd-gen), side-by-side LPDDR5X",
+              "Up to 20% lower thermal resistance"
+            ],
+            [
+              "CPU Cluster (10-core)",
+              "2x C2-Ultra (4.24/3.36 GHz) + 4x C2-Pro + 4x C1-Pro",
+              "+19% CPU performance, +38% efficiency"
+            ],
+            [
+              "GPU & Upscaling",
+              "Xclipse 970 + WMMA + ENSS 2.0",
+              "+33% GPU performance, +40% efficiency"
+            ],
+            [
+              "AI Compute",
+              "2x Arm SME2 matrix units + 4x WMMA throughput",
+              "Faster on-device generative and vision workloads"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Android Authority: Samsung Announces Exynos 2700",
+        "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/"
+      },
+      {
+        "label": "Notebookcheck: Exynos 2700 Official Specs and GPU Gains",
+        "url": "https://www.notebookcheck.net/Exynos-2700-goes-official-Samsung-claims-up-to-33-higher-GPU-performance.1485887.0.html"
+      },
+      {
+        "label": "SamMobile: Galaxy S27 Exynos 2700 Official Breakdown",
+        "url": "https://www.sammobile.com/news/galaxy-s27-exynos-2700-chip-official-33-percent-more-powerful-gpu/"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-rtx-5070-takes-steam-gpu-survey-crown-from-rtx-3060-at-3-91-percent",
+    "title": "Nvidia RTX 5070 Takes Steam GPU Survey Crown From RTX 3060 at 3.91%",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-22T05:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/rtx-5070-steam-crown.jpg",
+    "imageAlt": "Matte-charcoal and titanium dual-fan desktop graphics card on a walnut workbench beside a glowing gaming monitor",
+    "excerpt": "Nvidia's $549 GeForce RTX 5070 has overtaken the longtime budget leader RTX 3060 on Valve's Steam Hardware Survey, climbing to a 3.91% share versus 3.74%.",
+    "keyTakeaways": [
+      "Nvidia's GeForce RTX 5070 captured the #1 GPU spot on Valve's Steam Hardware & Software Survey with a 3.91% share, edging past the RTX 3060 at 3.74%.",
+      "The shift breaks a multi-year streak in which budget xx60-class GPUs dominated the top of Steam's charts.",
+      "After volatile mid-2026 swings tied to regional Chinese survey participation, the RTX 5070's lead has stabilized heading into 2027."
+    ],
+    "body": [
+      "Nvidia's GeForce RTX 5070 has claimed the top spot on Valve's Steam Hardware & Software Survey, overtaking the longtime budget champion RTX 3060 to become the most widely used graphics card on PC gaming's largest storefront. Latest survey figures put the Blackwell-based RTX 5070 at a 3.91 percent share, pulling cleanly ahead of the RTX 3060's 3.74 percent.",
+      "What makes the milestone unusual is price tier. For nearly a decade, the #1 slot on Steam belonged almost exclusively to affordable xx60-class cards such as the GTX 1060, GTX 1650, and RTX 3060. Seeing a current-generation 70-class GPU carrying a $549 base MSRP take the crown reflects both higher mainstream PC upgrade budgets and a sluggish value proposition in sub-$350 graphics cards over the past two generations.",
+      "Earlier in 2026, sudden spikes in RTX 5070 share drew skepticism from hardware analysts after sharp swings in Simplified Chinese survey participation distorted monthly totals. Subsequent readings, however, have smoothed out those regional oscillations, confirming steady organic adoption across both DIY builders and prebuilt gaming desktops.",
+      "For game developers setting baseline rendering targets for 2027 releases, the RTX 5070's ascent signals that hardware-accelerated DLSS frame generation and higher-bandwidth Blackwell features are rapidly shifting from enthusiast perks to mainstream PC expectations."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Steam Hardware Survey GPU Lead Change (Late 2026 Snapshot)",
+          "headers": [
+            "Rank",
+            "Graphics Card",
+            "Steam Survey Share",
+            "Base Launch MSRP"
+          ],
+          "rows": [
+            [
+              "#1",
+              "Nvidia GeForce RTX 5070",
+              "3.91%",
+              "$549 (Blackwell 70-class)"
+            ],
+            [
+              "#2",
+              "Nvidia GeForce RTX 3060",
+              "3.74%",
+              "$329 (Ampere 60-class)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HotHardware: Nvidia RTX 5070 Topples RTX 3060 on Steam Survey",
+        "url": "https://hothardware.com/news/nvidia-rtx-5070-topples-budget-rtx-3060-steam-no-fluke"
+      }
+    ]
+  },
+  {
+    "slug": "china-fines-tansun-technology-4m-yuan-over-wechat-nvidia-gpu-post",
+    "title": "China Fines Tansun Technology 4M Yuan Over WeChat Nvidia GPU Post",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-22T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/csrc-tansun-nvidia-fine.jpg",
+    "imageAlt": "Modern glass financial district skyline at twilight with server GPU trays reflected in foreground architectural glass",
+    "excerpt": "China's securities regulator moved to fine fintech firm Tansun Technology and two executives 4 million yuan after a WeChat post hyped a 20,000-unit Nvidia RTX PRO 5500 deal.",
+    "keyTakeaways": [
+      "China's CSRC issued advance penalty notices totaling 4 million yuan (~$600,000) against Tansun Technology (2M yuan) and two top executives (1M yuan each).",
+      "Regulators faulted Tansun for breaking news of a 20,000-unit Nvidia RTX PRO 5500 Blackwell GPU agreement on WeChat instead of statutory stock-exchange channels.",
+      "Although the purchase agreement was real, the CSRC ruled the social post misled investors by omitting export-control, supply-chain, and financial risk disclosures."
+    ],
+    "body": [
+      "China's securities regulator is moving to fine listed fintech software vendor Tansun Technology and two of its top executives a combined 4 million yuan (roughly $600,000) over how the company publicized a major Nvidia GPU purchase. In a stock exchange filing on December 21, Tansun disclosed that the Tibet bureau of the China Securities Regulatory Commission (CSRC) plans to levy a 2-million-yuan penalty on the company alongside 1-million-yuan personal fines on Chairman Ouyang Jianping and Board Secretary Gan Quan.",
+      "The enforcement action stems from an October 9, 2026 post on Tansun's official WeChat account titled 'Tansun Technology buys 20,000 Nvidia GPUs,' which touted an agreement to acquire 20,000 Nvidia RTX PRO 5500 Blackwell graphics processors. While investigators acknowledged the underlying purchase contract was genuine, the CSRC concluded that Tansun deliberately bypassed mandatory stock-exchange disclosure channels to chase retail investor attention with buzzwords such as 'Nvidia' and 'large AI models.'",
+      "Regulators specifically cited the omission of material risk factors, including export-control constraints, supply-chain delivery uncertainties, intended commercial deployment, and projected financial impact on company earnings. Tansun shares slipped roughly 2 percent following the filing.",
+      "The penalty underscores Beijing's tightening grip on AI hardware hype across domestic equity markets, putting listed Chinese tech firms on notice that off-channel social media announcements around Nvidia silicon will draw swift regulatory sanctions even when supply agreements exist on paper."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CSRC Penalty Breakdown Against Tansun Technology (Dec 21, 2026 Filing)",
+          "headers": [
+            "Party",
+            "Proposed CSRC Fine",
+            "Regulatory Finding"
+          ],
+          "rows": [
+            [
+              "Tansun Technology (Company)",
+              "2 million yuan (~$298,000)",
+              "Bypassed exchange filings via WeChat; omitted risk and financial impact"
+            ],
+            [
+              "Ouyang Jianping (Chairman & GM)",
+              "1 million yuan (~$150,000)",
+              "Executive responsibility for misleading social-media disclosure"
+            ],
+            [
+              "Gan Quan (Board Secretary)",
+              "1 million yuan (~$150,000)",
+              "Disclosure compliance failure over 20,000 Nvidia RTX PRO 5500 GPU deal"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Investing.com: China Fines Tansun Over Nvidia Chip Purchase Disclosure",
+        "url": "https://www.investing.com/news/stock-market-news/china-fines-fintech-firm-tansun-over-nvidia-chip-purchase-disclosure-5099464"
+      },
+      {
+        "label": "BigGo Finance: CSRC Penalties on Tansun Technology GPU Announcement",
+        "url": "https://finance.biggo.com/news/d7f07982-f763-4815-a81c-cf14fdd9cf93"
+      }
+    ]
+  },
+  {
+    "slug": "whatsapp-tests-opt-in-email-reminders-for-missed-messages-and-calls",
+    "title": "WhatsApp Tests Opt-In Email Reminders for Missed Messages and Calls",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-22T05:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/whatsapp-email-reminders.jpg",
+    "imageAlt": "Modern smartphone with emerald notification badges resting beside a silver laptop displaying a minimalist inbox icon",
+    "excerpt": "WhatsApp is rolling out optional email reminders to Android and iOS beta testers, summarizing counts of missed chats, calls, and new group adds when a phone stays offline.",
+    "keyTakeaways": [
+      "WhatsApp beta builds on Android and iOS are testing opt-in email reminders for users whose devices stay offline or miss push notifications for extended periods.",
+      "The digests report only aggregate counts of unread chats, missed calls, and new group additions without exposing message text, contact names, or profile photos.",
+      "Email reminders are disabled by default and require a linked email address plus manual activation inside WhatsApp notification settings."
+    ],
+    "body": [
+      "WhatsApp is testing a new fallback notification system on Android and iOS that emails users a summary of missed messages and calls whenever their phone goes offline or fails to receive push alerts for an extended stretch. Spotted by WABetaInfo in staged December beta rollouts, the opt-in email reminders act as a safety net for travelers, secondary-device owners, and users who mute mobile notifications during workdays.",
+      "To preserve WhatsApp's end-to-end privacy posture, the reminder emails intentionally strip out identifying details. Rather than forwarding message previews, sender names, or profile pictures, each digest displays only aggregate counts: how many individual and group chats hold unread messages, how many calls were missed, and how many new groups added the account while it was unreachable.",
+      "The feature is switched off by default. Beta testers who want the backup alerts must link an email address to their WhatsApp account and manually enable email reminders inside the app's notification settings, with one-tap opt-out controls available inside WhatsApp or directly from the email footer.",
+      "As WhatsApp expands beyond smartphones into linked desktops, tablets, and web browsers, lightweight email digests give users a low-noise way to spot urgent missed activity without weakening message confidentiality."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "WhatsApp Beta Email Reminders: Privacy and Control Overview",
+          "headers": [
+            "Attribute",
+            "Observed Beta Behavior"
+          ],
+          "rows": [
+            [
+              "Default State",
+              "Disabled by default (manual opt-in required)"
+            ],
+            [
+              "Included Data",
+              "Counts of unread personal/group chats, missed calls, and new group adds"
+            ],
+            [
+              "Excluded Data",
+              "No message contents, no sender names, no profile photos"
+            ],
+            [
+              "Availability",
+              "Staged beta rollout on Android and iOS; requires linked email address"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "WABetaInfo: WhatsApp Rolls Out Email Reminders on Android and iOS",
+        "url": "https://wabetainfo.com/whatsapp-is-rolling-out-email-reminders-on-android-and-ios/"
+      },
+      {
+        "label": "9to5Mac: WhatsApp Testing Email Alerts for Incoming Messages and Calls",
+        "url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/"
+      }
+    ]
+  },
+  {
     "slug": "coinbase-warns-id-photos-and-selfies-exposed-in-au10tix-vendor-hack",
     "title": "Coinbase Warns ID Photos and Selfies Were Exposed in AU10TIX Vendor Hack",
     "category": "Device Security",
