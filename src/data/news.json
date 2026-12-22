@@ -1,5 +1,153 @@
 [
   {
+    "slug": "xbox-sign-in-outage-blocks-most-games-on-consoles-pc-and-cloud",
+    "title": "Xbox sign-in outage blocks most games on consoles, PC and cloud",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-22T13:04:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/xbox-sign-in-outage-blocks-most-games-on-consoles-pc-and-clo.jpg",
+    "imageAlt": "A black tower game console beside a TV showing a loading spinner in a dim living room",
+    "excerpt": "Microsoft's Xbox status page has flagged a high-impact sign-in outage since 10:30 UTC on December 22, cutting players off from most games, apps and social features on every Xbox platform.",
+    "keyTakeaways": [
+      "Xbox's official status feed lists account sign-in as Impacted, with a High level of impact, starting at 10:30 UTC (5:30 a.m. ET) on December 22.",
+      "Microsoft says features that require sign-in, including most games, apps and social activity, won't be available.",
+      "The incident covers Xbox Series X and S, Xbox One, Xbox 360 backward compatibility, Xbox on Windows, cloud gaming, mobile apps and web services.",
+      "As of 13:04 UTC the status was still Impacted, with Microsoft saying only that it is working on the issue."
+    ],
+    "body": [
+      "Xbox players are having trouble signing in to their profiles on December 22, and that is enough to lock them out of most of their games. Microsoft's official Xbox status feed lists the Sign-in service under Account & profile as Impacted, with a High level of impact, beginning at 10:30 UTC (5:30 a.m. ET).",
+      "The status page warns that players may not be able to sign in, may be disconnected while signed in or may hit related problems, and that features which require sign-in, \"like most games, apps and social activity, won't be available,\" according to Engadget, which quoted the page. Digital games that check a player's license at launch are the most exposed, since they cannot start without a signed-in profile.",
+      "The incident is not limited to consoles. The status feed tags Xbox Series X, Xbox Series S, Xbox One X, Xbox One S, the original Xbox One, Xbox 360, backward-compatible games, Xbox on Windows, cloud gaming, Xbox apps on Android and Apple devices, and Xbox web services as affected.",
+      "When GadgetQuant checked the feed at 13:04 UTC, more than two and a half hours after the start, the incident was still listed as Impacted and Microsoft's only message was \"We're working on the issue.\" Other services on the page, such as profile creation, account settings and Microsoft Rewards, showed no problems. Microsoft has not said what caused the outage.",
+      "It is the second large Xbox outage this year. In July, a major outage took Xbox services down for most of a day and even blocked some disc-based games, which Microsoft later blamed on an external licensing service, Engadget reported. Timing makes this one worse: it lands in the last days before Christmas, when many new consoles and games are being set up.",
+      "Until the fix arrives, there is little players can do besides wait. Restarting a console or reinstalling a game will not help with a server-side sign-in fault. Players can follow progress on Microsoft's Xbox status page, which updates as engineers move the incident through its stages."
+    ],
+    "sources": [
+      {
+        "label": "Xbox Status (official service status page)",
+        "url": "https://support.xbox.com/en-US/xbox-live-status"
+      },
+      {
+        "label": "Engadget: An Xbox outage is stopping users from playing 'most games'",
+        "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+      },
+      {
+        "label": "Engadget: Xbox explains what caused July's major outage",
+        "url": "https://www.engadget.com/2225136/xbox-explains-what-caused-this-weeks-unaceeptable-major-outage/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Xbox sign-in outage, December 22 (UTC)",
+          "items": [
+            {
+              "date": "10:30",
+              "title": "Sign-in incident begins",
+              "detail": "Xbox status lists Account & profile sign-in as Impacted, level of impact High."
+            },
+            {
+              "date": "12:21",
+              "title": "Engadget reports the outage",
+              "detail": "Status page says most games, apps and social features won't work without sign-in."
+            },
+            {
+              "date": "13:04",
+              "title": "Still Impacted",
+              "detail": "Microsoft's message: \"We're working on the issue.\" No cause given."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "uk-tax-office-left-6-year-old-flaw-unpatched-before-8-5m-records-stolen",
+    "title": "UK tax office left 6-year-old flaw unpatched before 8.5M records stolen",
+    "category": "Device Security",
+    "publishedAt": "2026-12-22T13:04:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/uk-tax-office-left-6-year-old-flaw-unpatched-before-8-5m-rec.jpg",
+    "imageAlt": "Rows of aging server racks with blinking status lights in a dim data centre aisle",
+    "excerpt": "Britain's data regulator has reprimanded HMRC after an attacker used a 2017 Oracle WebLogic flaw the tax office knew about, but chose not to patch, to steal call-centre records on 8.5 million people in 2023.",
+    "keyTakeaways": [
+      "The UK Information Commissioner's Office reprimanded HM Revenue and Customs over a 2023 breach of contact data on 8,500,001 people, The Register reported.",
+      "The attacker used CVE-2017-10271 in Oracle WebLogic Server, patched since October 2017; HMRC learned of the exposure in March 2023 but delayed fixing it because of a planned data-centre move.",
+      "Stolen data included names, addresses and the dates and times people contacted HMRC; one person's National Insurance number was also taken.",
+      "No one was individually notified and no fine was issued; HMRC says no tax accounts were accessed and it has found no evidence of fraud."
+    ],
+    "body": [
+      "Britain's tax collector knew a server was exposed to a nearly six-year-old security hole and decided to leave it unpatched, a choice that let an attacker walk off with call-centre records on 8.5 million people. The UK Information Commissioner's Office (ICO) has issued HM Revenue and Customs (HMRC) a formal reprimand over the 2023 intrusion, The Register reported on December 22.",
+      "The flaw was CVE-2017-10271 in Oracle's WebLogic Server, rated 7.5 on the CVSS severity scale, with a fix available since October 2017. HMRC only learned it was exposed when a third party warned it in March 2023. It still chose not to patch, telling the regulator the risk was judged acceptable because it planned to move off the legacy data centre by December 2023. HMRC's own policy called for high-risk flaws to be fixed within 30 days, and the UK government's Cyber Essentials scheme allows 14.",
+      "The migration ran late, and the attacker got in on September 1, 2023. Once inside, the intruder tried to move further into the network using CVE-2020-2555, a second Oracle flaw rated 9.8 and fixed in January 2020, which HMRC had also missed; that attempt failed. HMRC told the ICO it had neither scanned the affected systems for vulnerabilities nor penetration-tested them before the attack.",
+      "The attacker copied data several times in October 2023, and HMRC did not notice until the UK's National Cyber Security Centre alerted it on January 19, 2024. The stolen call-centre records held names, addresses and the dates and times people had contacted HMRC. For one person, the attacker also took a date of birth, sex, phone numbers and National Insurance number. HMRC patched both flaws starting February 9, 2024.",
+      "None of the 8,500,001 people affected were told individually; HMRC argued that given the age and type of data there was little to gain, and the ICO agreed notification was not required under UK GDPR. The regulator found HMRC had been in breach of data protection law since May 2018 but chose not to fine it, citing the low sensitivity of most of the data, no evidence of harm and HMRC's legacy technology problems. In its response, HMRC said no personal or business tax accounts were accessed and it has found no evidence of fraud or financial loss.",
+      "For UK taxpayers, the practical risk is phishing: a scammer who knows your address and when you last called HMRC can craft a convincing fake. Be wary of any call, text or email claiming to be from HMRC that asks for personal or bank details, and check it against the contact details on GOV.UK before responding. HMRC says it expects to close all its remaining legacy data centres by the end of 2028."
+    ],
+    "sources": [
+      {
+        "label": "The Register: UK tax collector gambled on delaying 6-year-old patch and lost 8.5M customer records",
+        "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960"
+      },
+      {
+        "label": "ICO reprimand to HMRC (PDF)",
+        "url": "https://ico.org.uk/media2/wsuewlip/hmrc-reprimand.pdf"
+      },
+      {
+        "label": "NVD: CVE-2017-10271",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-10271"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "How the HMRC breach unfolded",
+          "items": [
+            {
+              "date": "Oct 2017",
+              "title": "Oracle ships the fix",
+              "detail": "Patch for WebLogic flaw CVE-2017-10271 becomes available."
+            },
+            {
+              "date": "Mar 2023",
+              "title": "HMRC is warned",
+              "detail": "A third party flags the exposure; HMRC delays patching pending a data-centre move."
+            },
+            {
+              "date": "Sep 1, 2023",
+              "title": "Attacker gets in",
+              "detail": "Intrusion through the unpatched WebLogic server."
+            },
+            {
+              "date": "Oct 2023",
+              "title": "Data copied",
+              "detail": "Call-centre records on 8,500,001 people taken on several occasions."
+            },
+            {
+              "date": "Jan 19, 2024",
+              "title": "NCSC alerts HMRC",
+              "detail": "HMRC begins investigating, about three months after the last activity."
+            },
+            {
+              "date": "Feb 9, 2024",
+              "title": "Patching starts",
+              "detail": "HMRC begins fixing both Oracle flaws."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "ICO reprimand",
+              "detail": "Reprimand made public: breach of data protection law since May 2018, no fine."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "asus-unveils-1800-nit-rog-swift-oled-pg32ucdn-with-680hz-triple-mode",
     "title": "ASUS Unveils 1,800-Nit ROG Swift OLED PG32UCDN With 680Hz Triple Mode",
     "category": "Devices & Gaming",
