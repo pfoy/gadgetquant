@@ -1,5 +1,246 @@
 [
   {
+    "slug": "asus-unveils-1800-nit-rog-swift-oled-pg32ucdn-with-680hz-triple-mode",
+    "title": "ASUS Unveils 1,800-Nit ROG Swift OLED PG32UCDN With 680Hz Triple Mode",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-22T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asus-rog-oled-pg32ucdn.jpg",
+    "imageAlt": "Ultra-thin 32-inch matte-black OLED gaming monitor displaying a vivid high-HDR sunset mountain lake reflection",
+    "excerpt": "ASUS unveiled its CES 2027 ROG OLED monitor lineup led by the 31.5-inch PG32UCDN, pairing a 1,800-nit Tandem RGB QD-OLED panel with 4K 360Hz and FHD 680Hz Triple Mode.",
+    "keyTakeaways": [
+      "ASUS announced its CES 2027 ROG OLED gaming monitors on December 22, pushing HDR peak brightness to 1,800 nits (1.5% APL) via Tandem RGB QD-OLED panels.",
+      "The flagship 31.5-inch ROG Swift OLED PG32UCDN introduces Triple Mode switching between 4K at 360Hz, QHD at 520Hz, and FHD at 680Hz, plus DisplayPort 2.1 and 98W USB-C.",
+      "A companion ROG Strix OLED XG32UCDMG brings the same 1,800-nit panel in a 240Hz/360Hz/480Hz tier, cooled by ASUS's new ROG ThermalBridge heat spreader."
+    ],
+    "body": [
+      "ASUS Republic of Gamers has unveiled its CES 2027 OLED gaming monitor lineup ahead of next month's show, led by the flagship 31.5-inch ROG Swift OLED PG32UCDN. Built around a next-generation Tandem RGB QD-OLED panel with an RGB stripe subpixel layout for sharper text clarity, the monitor lifts HDR peak brightness to 1,800 nits at a 1.5 percent window, closing the long-standing brightness gap between desktop OLEDs and Mini-LED displays.",
+      "Beyond brightness, the PG32UCDN expands dual-mode switching into a new Triple Mode architecture that lets players toggle dynamically between 4K at 360Hz for single-player fidelity, QHD at 520Hz, and 1080p at 680Hz for competitive esports. Connectivity keeps pace with DisplayPort 2.1, HDMI 2.1, and USB-C delivering 98W of laptop charging power.",
+      "For buyers who want the 1,800-nit Tandem RGB QD-OLED panel at a lower price bracket, ASUS also previewed the 31.5-inch ROG Strix OLED XG32UCDMG, which pairs the same peak luminance and Triple Mode framework with 4K 240Hz, QHD 360Hz, and FHD 480Hz refresh ceilings.",
+      "To manage the added thermal load of 1,800-nit highlights without accelerating pixel wear, ASUS introduced ROG ThermalBridge cooling combining a thermal pad with a large aluminum heat spreader to boost heat dissipation by up to 20 percent, backed by OLED Care Pro and a Neo Proximity Sensor. ASUS targets early Q1 2027 retail availability for the flagship PG32UCDN."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ASUS CES 2027 31.5-Inch Tandem RGB QD-OLED Gaming Monitor Lineup",
+          "headers": [
+            "Model",
+            "Peak HDR Brightness",
+            "Triple Mode Refresh Rates",
+            "Key Hardware"
+          ],
+          "rows": [
+            [
+              "ROG Swift OLED PG32UCDN",
+              "1,800 nits (1.5% APL)",
+              "4K 360Hz / QHD 520Hz / FHD 680Hz",
+              "DP 2.1, HDMI 2.1, 98W USB-C, ROG ThermalBridge"
+            ],
+            [
+              "ROG Strix OLED XG32UCDMG",
+              "1,800 nits (1.5% APL)",
+              "4K 240Hz / QHD 360Hz / FHD 480Hz",
+              "Tandem RGB QD-OLED, OLED Care Pro, Neo Proximity Sensor"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASUS Pressroom: ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
+        "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/"
+      },
+      {
+        "label": "TFTCentral: ASUS ROG Announces New 1,800-Nit OLED Monitors for CES 2027",
+        "url": "https://tftcentral.co.uk/articles/asus-rog-announce-a-range-of-exciting-new-oled-monitors-for-ces-2027"
+      }
+    ]
+  },
+  {
+    "slug": "arc-browser-shuts-down-on-mac-and-windows-as-users-migrate-to-dia",
+    "title": "Arc Browser Shuts Down on Mac and Windows as Users Migrate to Dia",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-22T11:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/arc-browser-shutdown-cover.jpg",
+    "imageAlt": "Silver aluminum laptop on an oak desk showing a dark-blue sidebar browser window illuminated by late-afternoon window light",
+    "excerpt": "The Browser Company officially deactivated all desktop Arc accounts on December 22, ending the macOS and Windows browser while shifting users to its AI-first Dia browser.",
+    "keyTakeaways": [
+      "The Browser Company permanently deactivated all desktop Arc browser accounts for macOS and Windows on December 22, 2026.",
+      "Associated Arc personal account data is scheduled for permanent deletion within 30 days, while migration tools carry passwords, bookmarks, extensions, and spaces into Dia.",
+      "Arc Search on iOS remains usable only as a stripped-down basic browser without AI features or tab syncing, while the Android app has been pulled from Google Play."
+    ],
+    "body": [
+      "The Browser Company has officially shut down its cult-favorite Arc web browser on macOS and Windows, deactivating all desktop Arc accounts on December 22, 2026 and bringing the curtain down on one of the most influential desktop browser experiments of the past five years. Because desktop Arc requires an active account session, the deactivation renders existing Mac and Windows installations unusable.",
+      "In its sunset notice, The Browser Company said maintaining enterprise-grade browser security across two parallel Chromium codebases was no longer sustainable as the company consolidated engineering around Dia, its newer AI-first browser. Personal account data tied to discontinued Arc profiles is slated for permanent deletion within 30 days.",
+      "For longtime Arc users who built workflows around vertical tabs, Spaces, and split views, The Browser Company provided migration importers to transfer bookmarks, saved passwords, extensions, browsing history, and Spaces directly into Dia. Users who prefer traditional browsers without an AI-first shell can export standard bookmarks and credentials into Chrome, Safari, Firefox, or Brave.",
+      "On mobile, the wind-down is nearly as complete: Arc Search for Android has been deprecated and removed from the Google Play Store, while Arc Search on iOS survives only as a bare-bones mobile browser after losing account sign-in, tab sync, and AI summaries earlier in the transition."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Arc Browser Shutdown Status Across Platforms (December 22, 2026)",
+          "headers": [
+            "Platform",
+            "Current Status",
+            "Data & Migration Impact"
+          ],
+          "rows": [
+            [
+              "Arc for macOS & Windows",
+              "Shut down; accounts deactivated Dec 22",
+              "Account data deleted within 30 days; migrate to Dia or export"
+            ],
+            [
+              "Arc Search (iOS)",
+              "Basic browser only",
+              "Sign-in, tab syncing, and AI features removed"
+            ],
+            [
+              "Arc Search (Android)",
+              "Discontinued",
+              "Deprecated and removed from Google Play Store"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Arc Support: Arc Sunset Key Dates and What to Expect",
+        "url": "https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect"
+      },
+      {
+        "label": "MacRumors: Arc Browser for Mac and Windows Shuts Down Today",
+        "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/"
+      }
+    ]
+  },
+  {
+    "slug": "intel-eyes-up-to-22b-in-china-ai-chip-orders-after-nvidia-pullback",
+    "title": "Intel Eyes Up to $22B in China AI Chip Orders After Nvidia Pullback",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-22T11:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/intel-china-22b-crescent.jpg",
+    "imageAlt": "Rows of enterprise AI accelerator server blades with brushed aluminum heatsinks inside a modern data center aisle",
+    "excerpt": "Intel has lined up non-binding commitments for over 2 million Crescent Island AI chips worth $16B to $22B from ByteDance, Alibaba, and Tencent after Nvidia paused China shipments.",
+    "keyTakeaways": [
+      "Intel has secured tentative purchase commitments for more than 2 million upcoming Crescent Island AI chips from Chinese hyperscalers including ByteDance, Alibaba, and Tencent.",
+      "Priced between $8,000 and $11,000 per accelerator, the potential volume represents a $16 billion to $22 billion revenue opportunity for Intel.",
+      "The opening emerged after Nvidia suspended export-compliant China GPU shipments under intensifying US export-control scrutiny, though Intel's orders remain non-binding and exposed to the same policy risks."
+    ],
+    "body": [
+      "Intel is positioning itself to capture a massive windfall in China's AI accelerator market after Nvidia suspended shipments of several export-compliant GPUs, including the RTX Pro 5500, amid intensifying US export-control investigations. Industry reports indicate Intel's sales teams have secured preliminary commitments for more than 2 million upcoming Crescent Island AI chips from major Chinese cloud buyers including ByteDance, Alibaba, and Tencent.",
+      "With Crescent Island accelerators reportedly priced between $8,000 and $11,000 per unit to undercut Nvidia's comparable export-compliant parts, fulfilling over 2 million units would represent a $16 billion to $22 billion sales opportunity. For a chipmaker still working to rebuild data-center momentum alongside its $52.85 billion annual revenue base, converting even a fraction of that pipeline would meaningfully alter Intel's 2027 AI revenue trajectory.",
+      "There is a major caveat, however: none of the Chinese hyperscaler commitments are locked into binding, prepaid purchase orders yet. Furthermore, with Congress sending the strict Export Controls Modernization Act of 2026 (S. 6088) to the White House this week, analysts caution that Intel's Crescent Island shipments could quickly run into the same Washington export-licensing headwinds that sidelined Nvidia.",
+      "Even with regulatory uncertainty hanging over final deliveries, the sheer scale of Chinese hyperscaler interest signals that major buyers are actively qualifying non-Nvidia inference silicon wherever export rules leave an opening."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Intel Crescent Island China Pipeline vs. Regulatory Risk Profile",
+          "headers": [
+            "Metric",
+            "Reported Figure / Status"
+          ],
+          "rows": [
+            [
+              "Target Accelerator",
+              "Intel Crescent Island AI GPU ($8,000 to $11,000 est. unit price)"
+            ],
+            [
+              "Named Chinese Buyers",
+              "ByteDance, Alibaba, and Tencent"
+            ],
+            [
+              "Tentative Volume & Value",
+              "2M+ units ($16B to $22B potential revenue)"
+            ],
+            [
+              "Order Status & Risk",
+              "Non-binding commitments; exposed to US S. 6088 export rules"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Taipei Times: US Export Scrutiny Reshapes China AI Chip Market",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+      },
+      {
+        "label": "BigGo Finance: Intel Lines Up $16B to $22B Crescent Island Commitments",
+        "url": "https://finance.biggo.com/news/9a4bdb8e-4ff3-4448-a4b8-a77c1da2b4f4"
+      }
+    ]
+  },
+  {
+    "slug": "sk-hynix-spends-49-5m-on-san-jose-lab-to-test-ai-memory-with-gpus",
+    "title": "SK Hynix Spends $49.5M on San Jose Lab to Test AI Memory With GPUs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-22T11:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/sk-hynix-sanjose-ai-testbed.jpg",
+    "imageAlt": "Hardware testing laboratory bench with stacked high-bandwidth memory modules mounted on a liquid-cooled GPU test board",
+    "excerpt": "SK Hynix bought a $49.5 million San Jose facility to build the SK AI Testbed, a 1MW to 5MW proof-of-concept data center validating custom HBM alongside Nvidia and AMD GPUs.",
+    "keyTakeaways": [
+      "SK Hynix purchased a $49.5 million building in San Jose, California to establish the SK AI Testbed for real-world AI memory validation.",
+      "Designed as a proof-of-concept data center scaling from 1 megawatt to 5 megawatts, the lab will test next-generation HBM and custom memory directly on Nvidia and AMD GPU platforms.",
+      "The investment reflects a shift from commodity DRAM toward customer-specific AI memory tuned for inference latency, bandwidth, and system-level power efficiency."
+    ],
+    "body": [
+      "SK Hynix is planting a dedicated AI memory validation flag in Silicon Valley, acquiring a San Jose, California building for $49.5 million to construct a proof-of-concept data center tentatively named the SK AI Testbed. Rather than testing High Bandwidth Memory (HBM) stacks solely on isolated wafer benches in South Korea, the facility will validate next-generation memory directly inside full-scale server racks powered by Nvidia and AMD GPUs.",
+      "According to industry reporting in The Chosun Ilbo, the San Jose testbed will scale in phases from 1 megawatt to 5 megawatts of data-center power, giving SK Hynix engineers a live hyperscale-grade environment minutes away from its largest US silicon and cloud customers. Running custom memory alongside production Nvidia and AMD accelerators lets engineers measure real-world token latency, query throughput, and thermal stability before mass production.",
+      "The move underscores how deeply AI workloads have transformed the memory industry from standardized commodity sticks into bespoke, co-designed subsystems. As HBM4 and custom base-die memory architectures tightly couple memory logic with customer GPUs, co-locating system-level testbeds next to US chip designers reduces qualification cycles and helps lock in multi-year hyperscaler supply contracts."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SK Hynix 'SK AI Testbed' Silicon Valley Facility Overview",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Location & Acquisition",
+              "San Jose, California ($49.5 million building purchase)"
+            ],
+            [
+              "Power Scale",
+              "Phased 1 MW to 5 MW proof-of-concept AI data center"
+            ],
+            [
+              "Test Hardware",
+              "Nvidia and AMD GPU server platforms"
+            ],
+            [
+              "Engineering Goal",
+              "Validate next-gen HBM and custom AI memory for real-world inference"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Chosun Daily: SK Hynix Builds $49.5M San Jose AI Memory Testbed",
+        "url": "https://www.chosun.com/english/industry-en/2026/12/22/GPONYPOT75BHRFMI3FZTHAUSZY/"
+      }
+    ]
+  },
+  {
     "slug": "us-charges-two-alleged-shinyhunters-hackers-over-6-9m-ransom-spree",
     "title": "US Charges Two Alleged ShinyHunters Hackers Over $6.9M Ransom Spree",
     "category": "Device Security",
