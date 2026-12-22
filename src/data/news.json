@@ -1,5 +1,268 @@
 [
   {
+    "slug": "longsys-launches-pluggable-lpdimm-sticks-cutting-ram-power-by-60-percent",
+    "title": "Longsys Launches Pluggable LPDIMM Sticks Cutting RAM Power by 60%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-22T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/longsys-lpdimm-sodimm.jpg",
+    "imageAlt": "Compact pluggable LPDIMM memory module with two matte-black LPDDR5 packages resting beside an open aluminum laptop",
+    "excerpt": "Memory maker Longsys launched LPDIMM, putting LPDDR5/5X DRAM onto replaceable SODIMM sticks that cut operating power by 60% and system costs by over 20%.",
+    "keyTakeaways": [
+      "Longsys unveiled LPDIMM, a socketable memory module that packs LPDDR5/5X DRAM onto a pluggable SODIMM-style stick for laptops, mini PCs, and edge AI devices.",
+      "Replacing eight standard DDR5 chips with one (x64) or two (x32) LPDDR packages cuts module operating power by roughly 60% and trims system costs by more than 20%.",
+      "LPDIMM delivers 5,600 to 7,500 MT/s transfer speeds (~20% higher performance than standard DDR5 SODIMMs) without forcing manufacturers to solder RAM permanently."
+    ],
+    "body": [
+      "Memory vendor Longsys has launched LPDIMM, a pluggable laptop memory module designed to solve one of modern PC hardware's sharpest trade-offs: choosing between power-efficient soldered LPDDR5X or upgradeable, power-hungry DDR5 SODIMM sticks. Built for thin laptops, mini PCs, and compact edge AI systems, LPDIMM mounts low-power LPDDR5/5X packages directly onto a replaceable SODIMM-compatible PCB.",
+      "According to Longsys's internal engineering benchmarks, consolidating memory from eight discrete DDR5 dies down to just one (x64) or two (x32) LPDDR packages slashes operating power consumption by roughly 60 percent, running at about 40 percent of a standard DDR5 SODIMM's draw. That simplified chip count and cleaner board routing also cut equivalent-capacity system memory costs by more than 20 percent, a welcome break amid elevated late-2026 DRAM prices.",
+      "Performance climbs alongside efficiency. Longsys rates its initial LPDIMM modules between 5,600 and 7,500 MT/s, translating to roughly 20 percent higher memory throughput than mainstream DDR5 SODIMM kits while preserving end-user repairability and post-purchase capacity upgrades.",
+      "With CAMM2 still fighting for broad motherboard adoption, a SODIMM-sized pluggable LPDDR5 module gives OEMs and mini-PC builders a lower-friction path to longer battery life, cooler thermals, and modular memory repairs heading into 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Longsys LPDIMM vs. Standard DDR5 SODIMM Key Metrics",
+          "headers": [
+            "Metric",
+            "Longsys LPDIMM",
+            "Advantage vs. DDR5 SODIMM"
+          ],
+          "rows": [
+            [
+              "DRAM Packages per Stick",
+              "1x (x64) or 2x (x32) LPDDR5/5X",
+              "Down from 8 discrete DDR5 chips"
+            ],
+            [
+              "Operating Power Draw",
+              "~40% of standard DDR5 SODIMM",
+              "~60% lower power consumption"
+            ],
+            [
+              "System Cost Impact",
+              "Simplified PCB & routing",
+              ">20% lower equivalent-capacity cost"
+            ],
+            [
+              "Transfer Rate",
+              "5,600 to 7,500 MT/s",
+              "~20% higher memory performance"
+            ],
+            [
+              "Serviceability",
+              "Pluggable / replaceable socket",
+              "Avoids permanently soldered motherboard RAM"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: Longsys Launches First LPDIMM for Laptops and Edge AI",
+        "url": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices"
+      },
+      {
+        "label": "Notebookcheck: Longsys Presents Pluggable LPDIMM Standard",
+        "url": "https://www.notebookcheck.net/Longsys-presents-new-LPDIMM-DDR5-RAM-standard-for-laptops-mini-PCs-and-Edge-AI-systems.1485444.0.html"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-unveils-224-gbps-silicon-photonics-engine-to-challenge-tsmc",
+    "title": "Samsung Unveils 224 Gbps Silicon Photonics Engine to Challenge TSMC",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-22T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/samsung-cpo-photonics-engine.jpg",
+    "imageAlt": "Silicon photonics co-packaged optics die aligned with glowing optical fiber ribbons on a semiconductor test stage",
+    "excerpt": "Samsung Electronics and SAIT demonstrated a 4nm-bonded silicon photonics optical engine hitting 224 Gbps at 3.85 pJ/bit, targeting TSMC's COUPE lead in AI data centers.",
+    "keyTakeaways": [
+      "Samsung Electronics and SAIT unveiled a Co-Packaged Optics (CPO) prototype bonding a 300mm photonic die to a 4nm electronic logic chip via thermal compression.",
+      "The optical engine achieved 224 Gbps aggregate throughput across seven 32 Gbps data channels (plus one sync channel) at 3.85 picojoules per bit including external laser power.",
+      "Samsung is pitching turnkey HBM + logic + 3D packaging + photonics foundry services, targeting 2027-2028 engine launches and full turnkey CPO production by 2029."
+    ],
+    "body": [
+      "Samsung Electronics is stepping up its foundry challenge to TSMC in next-generation AI interconnects, unveiling a working silicon photonics and Co-Packaged Optics (CPO) prototype developed with the Samsung Advanced Institute of Technology (SAIT). Presented following IEDM 2026 disclosures, the optical engine bonds a 12-inch (300mm) photonic wafer die directly to a 4nm Samsung logic chip using thermal compression bonding.",
+      "In lab demonstrations, the prototype delivered 224 Gbps of aggregate optical bandwidth across seven 32 Gbps data channels plus an eighth timing synchronization channel, operating at an energy efficiency of 3.85 picojoules per bit (pJ/bit) inclusive of estimated external laser power. Replacing copper electrical traces with light inside or directly beside accelerator packages dramatically cuts signal loss and heat as hyperscalers wire tens of thousands of AI GPUs together.",
+      "Strategically, the breakthrough targets TSMC's early lead with its Compact Universal Photonic Engine (COUPE) platform. Samsung's pitch to cloud and AI chipmakers rests on vertical integration: unlike pure-play foundries, Samsung can bundle HBM memory stacks, advanced logic nodes, 2.5D/3D packaging, and silicon photonics under a single manufacturing roof.",
+      "Samsung's roadmap calls for customer validation and commercial optical engine rollouts across 2027 and 2028, scaling to full turnkey CPO foundry and advanced packaging services in 2029 as copper interconnects hit physical bandwidth ceilings."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung 4nm Silicon Photonics Optical Engine Prototype and Roadmap",
+          "headers": [
+            "Parameter",
+            "Verified Specification / Milestone"
+          ],
+          "rows": [
+            [
+              "Integration Architecture",
+              "300mm photonic die bonded to 4nm logic chip (thermal compression)"
+            ],
+            [
+              "Aggregate Bandwidth",
+              "224 Gbps (7x 32 Gbps data channels + 1 synchronization channel)"
+            ],
+            [
+              "Power Efficiency",
+              "3.85 pJ/bit (including estimated external laser power)"
+            ],
+            [
+              "Primary Competitor",
+              "TSMC COUPE (Compact Universal Photonic Engine)"
+            ],
+            [
+              "Commercial Timeline",
+              "2027-2028 optical engine launches; 2029 full turnkey CPO foundry"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Korea Herald: Samsung Unveils Silicon Photonics Optical Engine",
+        "url": "https://www.koreaherald.com/article/10967037"
+      },
+      {
+        "label": "SamMobile: Samsung Develops 4nm Optical Engine for AI Data Centers",
+        "url": "https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/"
+      }
+    ]
+  },
+  {
+    "slug": "passkey-sign-ins-roll-out-to-google-built-in-cars-via-play-services",
+    "title": "Passkey Sign-Ins Roll Out to Google Built-In Cars via Play Services",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-22T08:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-builtin-car-passkey.jpg",
+    "imageAlt": "Modern car dashboard infotainment display showing a minimalist padlock silhouette beside a driver's smartphone",
+    "excerpt": "Google Play Services v26.51 adds phone passkey authentication for vehicles with Google built-in, eliminating awkward dashboard password typing including for Advanced Protection accounts.",
+    "keyTakeaways": [
+      "Google is rolling out phone passkey sign-in support for vehicles equipped with native Google built-in infotainment via Google Play Services v26.51.",
+      "Drivers can authenticate their Google Account in the car using a fingerprint, face scan, or screen lock on their smartphone instead of typing passwords on a dashboard screen.",
+      "The upgrade supports Google's high-security Advanced Protection Program, which previously complicated in-vehicle account logins."
+    ],
+    "body": [
+      "Google is eliminating one of the clunkiest setup steps in modern connected cars by rolling out smartphone passkey sign-ins for vehicles running Google built-in. Delivered via Google Play Services v26.51, the update lets drivers sign into their Google Account on a car's native dashboard display using a passkey already stored on their phone rather than pecking out long passwords on a touchscreen.",
+      "Because cars with Google built-in run Google Maps, Google Play, Assistant, and Gemini natively on the vehicle's Android Automotive OS hardware rather than projecting from Android Auto, drivers previously had to authenticate directly on the dash when setting up a new car, rental vehicle, or shared family profile. Approving that login with a phone fingerprint or face scan cuts setup time to seconds while keeping passwords off shared cabin screens.",
+      "Crucially, Google confirmed the passkey workflow also works for users enrolled in Google's strict Advanced Protection Program, closing a long-standing friction point for security-conscious drivers who previously struggled to pair hardware-key-protected accounts with automotive infotainment systems.",
+      "Because the capability arrives through Google Play Services rather than an automaker firmware recall, supported vehicles from brands such as Volvo, Polestar, Honda, Renault, and General Motors will pick up passkey sign-ins automatically as v26.51 propagates."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Google Built-In Automotive Passkey Rollout Summary",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Required Update",
+              "Google Play Services v26.51"
+            ],
+            [
+              "Supported Platform",
+              "Vehicles with native Google built-in (Android Automotive OS)"
+            ],
+            [
+              "Authentication Method",
+              "Phone-stored passkey (fingerprint, face scan, or screen lock)"
+            ],
+            [
+              "High-Security Support",
+              "Compatible with Google's Advanced Protection Program"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Android Authority: Google Brings Phone Passkey Sign-Ins to Google Built-In Cars",
+        "url": "https://www.androidauthority.com/phone-passkey-sign-in-cars-google-built-in-3749019/"
+      }
+    ]
+  },
+  {
+    "slug": "gta-6-sets-us-game-launch-record-as-november-spending-hits-7-14b",
+    "title": "GTA 6 Sets US Game Launch Record as November Spending Hits $7.14B",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-22T08:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/gta6-us-launch-record.jpg",
+    "imageAlt": "Living room gaming console and wireless controller beneath a large OLED TV glowing with a neon coastal sunset city scene",
+    "excerpt": "Circana reports Grand Theft Auto VI delivered the largest US video game launch in history, propelling November 2026 industry spending up 31% to a record $7.14 billion.",
+    "keyTakeaways": [
+      "Circana confirmed Grand Theft Auto VI achieved the biggest video game launch in US history by dollar sales after debuting on November 19, 2026.",
+      "In roughly ten days of tracking, GTA 6 became the #1 game of November, #1 of 2026 year-to-date, and the top life-to-date dollar seller on both PS5 and Xbox Series X/S.",
+      "Total US video game spending jumped 31% YoY to an all-time November record of $7.14 billion, with console hardware spending surging 56% alongside Zelda's Switch 2 debut."
+    ],
+    "body": [
+      "Grand Theft Auto VI has officially delivered the biggest video game launch in US history by dollar sales, according to November 2026 market tracking released by Circana advisor Mat Piscatella. Despite going on sale on November 19 and capturing only about ten days of the monthly tracking window, Rockstar's blockbuster swept past every prior console launch on record.",
+      "The velocity of GTA 6's debut reshaped platform charts overnight. Within its opening stretch, the title claimed #1 for November 2026, #1 for all of 2026 year-to-date, and immediately vaulted to the #1 life-to-date US dollar seller on both PlayStation 5 and Xbox Series X/S.",
+      "Paired with Nintendo's remake of The Legend of Zelda: Ocarina of Time debuting at #2 overall and instantly becoming the best-selling Nintendo Switch 2 release to date, the holiday slate lifted total US video game spending 31 percent year-over-year to an all-time November record of $7.14 billion, surpassing the pandemic-era November 2020 peak.",
+      "Hardware makers felt the tailwind directly: US console hardware spending surged 56 percent year-over-year in November as holdout players upgraded to PS5, PS5 Pro, Xbox Series X/S, and Switch 2 systems ahead of the holiday rush."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Circana US Video Game Market Snapshot (November 2026)",
+          "headers": [
+            "Metric",
+            "November 2026 Result",
+            "Context"
+          ],
+          "rows": [
+            [
+              "#1 Software Title",
+              "Grand Theft Auto VI (launched Nov 19)",
+              "Biggest US launch in history; #1 LTD on PS5 & Xbox Series X/S"
+            ],
+            [
+              "#2 Software Title",
+              "The Legend of Zelda: Ocarina of Time",
+              "Top-selling Nintendo Switch 2 title to date"
+            ],
+            [
+              "Total US Game Spending",
+              "$7.14 billion (+31% YoY)",
+              "All-time November record, beating Nov 2020 peak"
+            ],
+            [
+              "US Hardware Spending",
+              "+56% YoY",
+              "Driven by PS5, Xbox Series X/S, and Switch 2 upgrades"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eurogamer: GTA 6 Delivers Biggest Launch in US History (Circana)",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+      },
+      {
+        "label": "Seeking Alpha: GTA VI Leads Record $7.14B Month for US Game Spending",
+        "url": "https://seekingalpha.com/news/4683945-gta-vi-leads-record-month-for-us-video-game-spending-circana-reports"
+      }
+    ]
+  },
+  {
     "slug": "att-verizon-and-t-mobile-pick-ast-satellites-to-fill-dead-zones",
     "title": "AT&T, Verizon and T-Mobile Pick AST Satellites to Fill Dead Zones",
     "category": "Devices & Gaming",
