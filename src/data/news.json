@@ -1,5 +1,245 @@
 [
   {
+    "slug": "intel-merges-native-fp8-support-in-mesa-27-0-for-nova-lake-p-xe35-gpus",
+    "title": "Intel Merges Native FP8 Support in Mesa 27.0 for Nova Lake-P Xe35 GPUs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-22T02:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/intel-mesa-fp8-novalake.jpg",
+    "imageAlt": "Semiconductor silicon wafer die on a matte-blue optical testing stage beside an open Linux workstation motherboard",
+    "excerpt": "Intel merged native FP8 shader-compiler support into Mesa 27.0 for Xe35 (Xe3P) graphics, building the open-source Linux baseline for Nova Lake-P and Crescent Island GPUs.",
+    "keyTakeaways": [
+      "Intel's open-source graphics team merged patches targeting Mesa 27.0 to enable native FP8 support on Xe35 (Xe3P) GPU IP.",
+      "The shader-compiler plumbing adds HF8 and BF8 floating-point types for upcoming Nova Lake-P integrated graphics and Crescent Island (GPU D Series) accelerators.",
+      "Mesa 27.0 pairs with Linux 7.5 kernel enablement to deliver day-one open-source driver support ahead of Intel's 2027 hardware rollouts."
+    ],
+    "body": [
+      "Intel's open-source Linux graphics engineers have merged native FP8 floating-point support into the Mesa user-space driver stack ahead of Mesa 27.0, marking the first time Intel's open-source shader compiler exposes FP8 math for its upcoming Xe35 (Xe3P) graphics architecture. The patches lay core compute plumbing for both client Nova Lake-P processors and Intel's data-center Crescent Island (GPU D Series) accelerators.",
+      "As documented in Phoronix's review of the Mesa commits, the update wires in support for both HF8 and BF8 8-bit floating-point formats across Intel's compiler infrastructure. Native FP8 execution is critical for running local quantized AI models, neural rendering passes, and inference workloads directly on integrated laptop GPUs and discrete accelerators without falling back to slower 16-bit paths.",
+      "The user-space Mesa 27.0 milestone aligns tightly with kernel-side patches slated for Linux 7.5, which turn on default hardware support for Nova Lake-P graphics and Intel GPU D Series silicon. Together, Mesa 27.0 and Linux 7.5 establish a complete upstream open-source baseline months before retail systems reach developers and Linux workstations in 2027.",
+      "For Linux workstation builders and enterprise AI teams evaluating Intel's 2027 silicon roadmap, early upstream FP8 enablement reduces the risk of launch-day driver gaps and confirms that Intel is treating open-source Vulkan and compute stacks as first-class targets alongside Windows drivers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Intel Xe35 (Xe3P) Open-Source Linux Enablement Stack",
+          "headers": [
+            "Layer",
+            "Target Release",
+            "Key Capability Added"
+          ],
+          "rows": [
+            [
+              "User-Space Graphics (Mesa)",
+              "Mesa 27.0",
+              "Native FP8 shader compiler support (HF8 and BF8 formats) for Xe35 / Xe3P"
+            ],
+            [
+              "Linux Kernel DRM Driver",
+              "Linux 7.5",
+              "Default hardware enablement for Nova Lake-P and Intel GPU D Series"
+            ],
+            [
+              "Target Silicon",
+              "2027 Rollout",
+              "Client Nova Lake-P integrated GPUs and Crescent Island inference GPUs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Phoronix: Intel Mesa Graphics Driver Enables FP8 for Xe35",
+        "url": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8"
+      }
+    ]
+  },
+  {
+    "slug": "meta-launches-muse-network-for-agent-to-agent-planning-with-whatsapp",
+    "title": "Meta Launches Muse Network for Agent-to-Agent Planning With WhatsApp",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-22T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/meta-muse-network-whatsapp.jpg",
+    "imageAlt": "Two frameless smartphones resting side by side on a sunlit travertine table displaying minimalist calendar time blocks",
+    "excerpt": "Meta launched Muse Network on December 21, letting personal Muse AI agents negotiate schedules and group plans directly across encrypted channels with WhatsApp support rolling out.",
+    "keyTakeaways": [
+      "Meta's Muse Network allows one user's personal Muse AI agent to message a trusted friend's Muse agent directly to coordinate dinners, trips, and calendars.",
+      "Launched in the standalone Muse app's Network tab on December 21, agent-to-agent collaboration is also rolling out directly inside WhatsApp.",
+      "Agents communicate inside encrypted virtual-machine channels with real-time user visibility and granular per-person data-sharing permissions."
+    ],
+    "body": [
+      "Meta has introduced Muse Network, a new agent-to-agent collaboration feature that lets personal Muse AI assistants talk directly to each other to coordinate schedules, group dinners, and travel plans without forcing humans through endless back-and-forth texts. Debuting inside a new Network tab in the standalone Muse app on December 21, Meta confirmed the capability is also rolling out directly into WhatsApp.",
+      "Instead of manually polling friends across group chats, a user can instruct their Muse assistant to find an open evening for dinner. Their Muse queries a mutually approved contact's Muse, cross-checks both calendars privately, and surfaces a mutually available slot without exposing full calendar details to the other party. Alongside Muse Network, Meta also launched Shared Spaces, interactive AI-generated planning pages for itineraries, concert schedules, and shared shopping lists.",
+      "Because connecting autonomous agents to personal calendars and inboxes raises obvious privacy concerns, Meta built Muse Network around sandboxed virtual-machine boundaries and encrypted agent-to-agent channels. Users must explicitly approve each connection, typically through existing Facebook or Instagram links, can watch agent conversations unfold in real time, and set per-contact rules limiting what each peer agent can read or propose.",
+      "Bringing agent-to-agent coordination into WhatsApp gives Meta a distribution advantage over standalone AI assistants, turning everyday social graphs into a live testing ground for delegated consumer software."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Meta Muse Network Key Features and Privacy Controls",
+          "headers": [
+            "Feature",
+            "How It Works"
+          ],
+          "rows": [
+            [
+              "Agent-to-Agent Sync",
+              "Personal Muse agents negotiate mutual times and logistics on users' behalf"
+            ],
+            [
+              "App Availability",
+              "Live in Muse app Network tab; rolling out to WhatsApp"
+            ],
+            [
+              "Shared Spaces",
+              "Interactive Muse-generated pages for trips, events, and shopping lists"
+            ],
+            [
+              "Security & Privacy",
+              "Encrypted VM-to-VM channels, mutual opt-in, live transcript visibility, per-person sharing rules"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Mac: Meta Launches Muse Network for AI Agent Planning",
+        "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      },
+      {
+        "label": "MacRumors: Meta Announces Muse Network and Shared Spaces",
+        "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+      }
+    ]
+  },
+  {
+    "slug": "chip-export-package-s-6088-hits-kla-applied-materials-and-lam-stock",
+    "title": "Chip Export Package S. 6088 Hits KLA, Applied Materials, and Lam Stock",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-22T02:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/chip-toolmakers-s6088-fab.jpg",
+    "imageAlt": "Semiconductor fabrication cleanroom with gleaming stainless steel wafer inspection and lithography chambers",
+    "excerpt": "Shares of KLA, Applied Materials, and Lam Research fell 3% to 5% as Congress cleared S. 6088, targeting $6.95B in quarterly China revenue and aftermarket tool servicing.",
+    "keyTakeaways": [
+      "Shares of US wafer-fab equipment leaders KLA, Applied Materials, and Lam Research slid roughly 3% to 5% after Congress advanced S. 6088 to the White House.",
+      "The three toolmakers generated approximately $6.95 billion in combined recent quarterly revenue from China, up 26% year-over-year.",
+      "Beyond new hardware shipments, the package requires US licenses for aftermarket repairs, calibration, and remote software updates while pressing allies under a 150-day MATCH Act window."
+    ],
+    "body": [
+      "While lawmakers framed the Export Controls Modernization Act of 2026 (S. 6088) around curbing AI GPU smuggling, US semiconductor equipment makers absorbed the sharpest immediate stock hit. Shares of KLA, Applied Materials, and Lam Research dropped roughly 3 percent to 5 percent after the Senate and House cleared the sweeping bipartisan package for President Donald Trump's signature.",
+      "Investors zeroed in on the trio's heavy commercial exposure to Chinese fabs. Combined recent quarterly revenue from China across KLA, Applied Materials, and Lam Research reached roughly $6.95 billion, up 26 percent year-over-year as Chinese chipmakers rushed to expand domestic capacity ahead of tighter rules.",
+      "Crucially, S. 6088 extends well beyond new machine deliveries. Bundling the AI OVERWATCH Act, Chip Security Act, and MATCH Act, the legislation targets lucrative recurring aftermarket services by requiring explicit US export licenses for equipment repairs, calibration, and remote software updates at covered Chinese facilities. The MATCH Act also gives allied governments and foreign lithography suppliers such as ASML and Tokyo Electron a 150-day window to align with US-level tool controls.",
+      "For hardware supply chains heading into 2027, restricting both fresh tool shipments and ongoing maintenance threatens a high-margin recurring revenue stream for US wafer-fab vendors while accelerating China's push to qualify domestic etch, deposition, and metrology replacements."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "S. 6088 Semiconductor Toolmaker Exposure and Regulatory Provisions",
+          "headers": [
+            "Dimension",
+            "Verified Impact"
+          ],
+          "rows": [
+            [
+              "Most Exposed US Toolmakers",
+              "KLA, Applied Materials, and Lam Research (shares down ~3% to 5%)"
+            ],
+            [
+              "Combined China Revenue",
+              "~$6.95 billion in recent quarterly sales (+26% YoY)"
+            ],
+            [
+              "Aftermarket Servicing Rule",
+              "Requires US licenses for repairs, calibration, and remote software updates"
+            ],
+            [
+              "Allied Alignment (MATCH Act)",
+              "150-day window pressing foreign peers (ASML, Tokyo Electron) to match US controls"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "IBTimes: US Chip Equipment Stocks Slide on China Export Controls",
+        "url": "https://mx.ibtimes.com/us-chip-stocks-china-export-controls-8066"
+      },
+      {
+        "label": "BigGo Finance: S. 6088 Export Controls Package and MATCH Act Breakdown",
+        "url": "https://finance.biggo.com/news/d281b557-29ea-4102-8775-2e7f764e41fc"
+      }
+    ]
+  },
+  {
+    "slug": "android-adds-transitive-pairing-to-bridge-earbuds-to-airline-screens",
+    "title": "Android Adds Transitive Pairing to Bridge Earbuds to Airline Screens",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-22T02:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/android-transitive-pairing-ife.jpg",
+    "imageAlt": "Matte-white wireless earbuds in an open charging case beside a smartphone on an airplane tray table facing a seatback screen",
+    "excerpt": "Google's December 2026 Google System Updates introduce Transitive Pairing, letting Android phones seamlessly connect personal Bluetooth earbuds to airplane seatback screens.",
+    "keyTakeaways": [
+      "Google's December 2026 Google System Updates (Google Play services v26.50/v26.51) add a new Device Connectivity feature called Transitive Pairing.",
+      "Transitive Pairing uses an Android phone as a seamless bridge to connect personal Bluetooth earbuds or headphones directly to in-flight entertainment (IFE) systems.",
+      "The feature removes the clunky manual Bluetooth pairing menus found on modern aircraft seatback screens without needing a 3.5mm dongle."
+    ],
+    "body": [
+      "Google is taking aim at one of modern air travel's most frustrating wireless headaches with a new Android connectivity feature called Transitive Pairing. Detailed in the December 2026 Google System Updates changelog for Google Play services v26.50 and v26.51, the capability lets an Android smartphone seamlessly link a traveler's personal Bluetooth earbuds or headphones to airplane in-flight entertainment (IFE) screens.",
+      "Although newer aircraft cabins increasingly include Bluetooth radios inside seatback displays, pairing wireless earbuds to them still requires putting headphones into manual discovery mode, hunting through sluggish seatback menus, and re-pairing them back to a phone after landing. Transitive Pairing streamlines that handoff by letting the Android phone act as a trusted intermediary that transfers the pairing credentials between the user's already-paired earbuds and the cabin screen.",
+      "Because Transitive Pairing ships through Google Play services rather than waiting for a full Android OS version upgrade, Google can roll it out across a broad base of existing Android phones once airline cabin hardware supports the handshake.",
+      "For frequent flyers who still pack battery-powered 3.5mm Bluetooth transmitters solely for seatback movies, native Android-to-IFE bridging represents a practical quality-of-life upgrade that keeps personal noise-canceling earbuds seamlessly tied to both cabin audio and personal devices."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Android Transitive Pairing Rollout Summary (December 2026 System Updates)",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Feature Name",
+              "Transitive Pairing (Device Connectivity)"
+            ],
+            [
+              "Delivery Channel",
+              "December 2026 Google System Updates (Google Play services v26.50 / v26.51)"
+            ],
+            [
+              "Primary Use Case",
+              "Bridges personal Bluetooth earbuds/headphones to airplane in-flight entertainment screens"
+            ],
+            [
+              "User Benefit",
+              "Eliminates manual seatback Bluetooth pairing menus and 3.5mm dongles on supported cabins"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Google: December 2026 Google System Updates (Transitive Pairing)",
+        "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/"
+      }
+    ]
+  },
+  {
     "slug": "yazio-breach-exposes-weight-and-diet-data-of-26-5-million-app-users",
     "title": "Yazio Breach Exposes Weight and Diet Data of 26.5 Million App Users",
     "category": "Device Security",
