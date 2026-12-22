@@ -1,5 +1,203 @@
 [
   {
+    "slug": "us-charges-two-alleged-shinyhunters-hackers-over-6-9m-ransom-spree",
+    "title": "US Charges Two Alleged ShinyHunters Hackers Over $6.9M Ransom Spree",
+    "category": "Device Security",
+    "publishedAt": "2026-12-22T10:02:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/us-charges-two-alleged-shinyhunters-hackers-over-6-9m-ransom.jpg",
+    "imageAlt": "A laptop glowing on a desk in a dark room at night, its screen showing a generic online forum layout",
+    "excerpt": "An indictment unsealed in Seattle names two French men as ShinyHunters members and BreachForums founders, alleging data theft from 60+ companies and $6.9 million in ransoms.",
+    "keyTakeaways": [
+      "Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, both of France, are charged in an indictment unsealed December 21, 2026 in the Western District of Washington.",
+      "Prosecutors say El Mainy extorted at least 30 victims from July 2023 to June 2025, demanding more than $30 million and collecting more than $6.9 million.",
+      "Both men are in French custody and face prosecution in France; BreachForums had more than 292,000 members by March 2025."
+    ],
+    "body": [
+      "The US Justice Department has put names to two members of ShinyHunters, the hacking crew behind years of data thefts and extortion. A grand jury indictment unsealed on December 21, 2026 in federal court in Seattle charges Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud. El Mainy also faces two counts of aggravated identity theft and five counts of wire fraud. The indictment was returned in December 2025 and kept sealed until now.",
+      "According to the Justice Department, the two were key participants in a scheme that hacked and stole data from more than 60 companies, many of them American, in 2020 and 2021. ShinyHunters, which prosecutors say formed in France by January 2020, broke into company systems and sold the stolen data on underground forums such as RaidForums. A 2021 indictment charged three other members; one, Sebastien Raoult, was extradited and sentenced to three years in US prison in 2024, when the court put losses from the group's 2020 to 2021 hacks at more than $6 million.",
+      "The newer allegations center on El Mainy. Prosecutors say that no later than 2023 he took the ShinyHunters name for his own operation and, between July 2023 and June 2025, extorted at least 30 victim organizations, demanding more than $30 million and collecting more than $6.9 million. He allegedly promised to destroy stolen data once paid but at times did not, sometimes handled extortion for hacks other criminals carried out, and lied to his partners about ransom amounts to keep a bigger share.",
+      "Prosecutors also say El Mainy and Lenoir set up BreachForums in June 2023 and ran it until June 2025. It grew into one of the largest English-language hacking forums, with more than 292,000 members by March 2025. In January 2024, El Mainy allegedly sold a database of 70 million customer records, including Social Security numbers, stolen from a telecommunications company the department does not name. The indictment also claims he shared access to ShinyHunters accounts so others could keep operating under the name if he were arrested.",
+      "Both men are already in custody in France, El Mainy since June 2025 and Lenoir since September 2025, and they face prosecution there. In the US, the conspiracy counts carry up to 10 years each, conspiracy to commit wire fraud up to 27 years, wire fraud up to 20 years per count, and aggravated identity theft a mandatory two years. An indictment is only an allegation, and both men are presumed innocent.",
+      "For ordinary people, the case is a reminder of where breached data ends up. Records from company hacks are resold for years, which is why notices like the recent Coinbase and Yazio letters warn about targeted phishing long after a breach. Use unique passwords with a password manager, turn on passkeys or app-based two-factor sign-in, and treat unexpected emails or calls that quote your real account details with suspicion."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Cybercriminals may hide behind aliases and operate across borders, but neither will shield them from American justice.",
+          "attribution": "A. Tysen Duva",
+          "role": "Assistant Attorney General, Justice Department Criminal Division"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "The ShinyHunters case, according to the Justice Department",
+          "items": [
+            {
+              "date": "By Jan 2020",
+              "title": "ShinyHunters active in France",
+              "detail": "Group hacks and sells company data; 60+ companies hit in 2020 and 2021"
+            },
+            {
+              "date": "Jun 2023",
+              "title": "BreachForums set up",
+              "detail": "El Mainy and Lenoir allegedly establish and run the forum until June 2025"
+            },
+            {
+              "date": "Jul 2023 to Jun 2025",
+              "title": "Extortion run",
+              "detail": "At least 30 victims, more than $30 million demanded, more than $6.9 million paid"
+            },
+            {
+              "date": "Jan 2024",
+              "title": "70 million records sold",
+              "detail": "Telecom customer database, including Social Security numbers"
+            },
+            {
+              "date": "Mar 2025",
+              "title": "292,000+ forum members",
+              "detail": "BreachForums among the largest English-language hacking forums"
+            },
+            {
+              "date": "Jun and Sep 2025",
+              "title": "Arrests in France",
+              "detail": "El Mainy in June, Lenoir in September"
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "US indictment unsealed",
+              "detail": "Western District of Washington; returned in December 2025"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US Justice Department: Two members of ShinyHunters hacking group and founders of BreachForums indicted",
+        "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted"
+      },
+      {
+        "label": "CyberScoop: Unsealed indictment names 2 more members of ShinyHunters hacking group",
+        "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/"
+      }
+    ]
+  },
+  {
+    "slug": "verizon-raises-older-unlimited-plans-up-to-5-a-line-from-january-7",
+    "title": "Verizon Raises Older Unlimited Plans Up to $5 a Line From January 7",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-22T10:02:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/verizon-raises-older-unlimited-plans-up-to-5-a-line-from-jan.jpg",
+    "imageAlt": "A smartphone showing a generic monthly phone bill rests on a kitchen table next to a coffee mug and a paper envelope",
+    "excerpt": "Verizon will add $1 or $5 per line a month to 11 retired unlimited plans starting with the January 7, 2027 bill cycle. Current plans are not affected.",
+    "keyTakeaways": [
+      "Five retired plans, including Get More and Play More Unlimited 3.0 and 4.0 and One Unlimited for iPhone, rise $5 per line a month ($60 a year per line).",
+      "Six older plans, including Beyond Unlimited 1.0 and 2.0 and Above Unlimited, rise $1 per line a month; all affected plans get extra hotspot data (50GB or 100GB).",
+      "The change starts with the 1/7/27 bill cycle; Verizon's current Unlimited and Simplicity plans, tablets and smartwatches are not affected, and existing discounts stay."
+    ],
+    "body": [
+      "Verizon is raising prices on several of its retired unlimited phone plans. According to the company's own support FAQ on legacy plan price adjustments, the increase goes into effect starting with the 1/7/27 bill cycle, so most affected customers will see it on their first bill of 2027. The extra charge shows up as \"an adjustment of $1 and/or $5 on your plan price in the Plan section of your bill,\" plus applicable taxes and fees.",
+      "The larger $5 per line monthly increase hits Get More Unlimited 3.0 and 4.0, Play More Unlimited 3.0 and 4.0, and One Unlimited for iPhone. A $1 per line increase applies to the original Get More Unlimited and Play More Unlimited, Beyond Unlimited 1.0 and 2.0, 5G Beyond/Above and Above Unlimited. In return, Verizon says $5 tier plans get Mobile Hotspot raised to 100GB of high-speed data, and $1 tier plans get 50GB of high-speed hotspot data.",
+      "For a household on a $5 tier plan, that works out to $60 more per line per year before taxes and fees, or $240 a year for four lines. On the $1 tier, the cost is $12 per line per year. Verizon says the money goes toward continuing to improve its network and that partner entertainment bundled in some plans, such as Disney and Apple content, has gone up in price across the industry.",
+      "Not everyone is affected. Verizon states that \"Our current Unlimited and Simplicity plans are not impacted by these changes,\" which covers Unlimited Welcome, Unlimited Plus and Unlimited Ultimate. Tablets, smartwatches and other connected devices are also excluded, and the FAQ says any discount a customer received before the change \"will remain the same\" and that existing plan benefits are not changing.",
+      "What to do: open My Verizon and check which plan each line is on, then compare your next-bill estimate after January 7. Verizon says customers can keep their plan with no action needed, or move to a current plan (Unlimited Welcome, Unlimited Plus, Unlimited Ultimate or Simplicity) in My Verizon. As general advice, compare the full monthly total for your number of lines, including perks and any device promotions tied to your current plan, before switching, since moving off a retired plan usually cannot be undone."
+    ],
+    "sources": [
+      {
+        "label": "Verizon support: Legacy plan price adjustments FAQs",
+        "url": "https://www.verizon.com/support/legacy-plan-price-adjustments-faqs/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Verizon retired unlimited plan increases from the 1/7/27 bill cycle (per line, before taxes and fees). Source: Verizon support FAQ",
+          "headers": [
+            "Plan",
+            "Monthly change",
+            "Yearly change",
+            "Hotspot data"
+          ],
+          "rows": [
+            [
+              "Get More Unlimited 3.0",
+              "+$5",
+              "+$60",
+              "100GB"
+            ],
+            [
+              "Get More Unlimited 4.0",
+              "+$5",
+              "+$60",
+              "100GB"
+            ],
+            [
+              "Play More Unlimited 3.0",
+              "+$5",
+              "+$60",
+              "100GB"
+            ],
+            [
+              "Play More Unlimited 4.0",
+              "+$5",
+              "+$60",
+              "100GB"
+            ],
+            [
+              "One Unlimited for iPhone",
+              "+$5",
+              "+$60",
+              "100GB"
+            ],
+            [
+              "Get More Unlimited",
+              "+$1",
+              "+$12",
+              "50GB"
+            ],
+            [
+              "Play More Unlimited",
+              "+$1",
+              "+$12",
+              "50GB"
+            ],
+            [
+              "Beyond Unlimited 1.0",
+              "+$1",
+              "+$12",
+              "50GB"
+            ],
+            [
+              "Beyond Unlimited 2.0",
+              "+$1",
+              "+$12",
+              "50GB"
+            ],
+            [
+              "5G Beyond/Above",
+              "+$1",
+              "+$12",
+              "50GB"
+            ],
+            [
+              "Above Unlimited",
+              "+$1",
+              "+$12",
+              "50GB"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "longsys-launches-pluggable-lpdimm-sticks-cutting-ram-power-by-60-percent",
     "title": "Longsys Launches Pluggable LPDIMM Sticks Cutting RAM Power by 60%",
     "category": "Silicon & Chips",
