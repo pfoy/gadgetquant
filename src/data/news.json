@@ -1,5 +1,213 @@
 [
   {
+    "slug": "coinbase-warns-id-photos-and-selfies-exposed-in-au10tix-vendor-hack",
+    "title": "Coinbase Warns ID Photos and Selfies Were Exposed in AU10TIX Vendor Hack",
+    "category": "Device Security",
+    "publishedAt": "2026-12-22T04:05:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/coinbase-warns-id-photos-and-selfies-exposed-in-au10tix-vend.jpg",
+    "imageAlt": "A smartphone showing a generic cryptocurrency app login screen lying next to a passport and an ID card on a wooden table",
+    "excerpt": "Coinbase is mailing breach notices after AU10TIX, its former ID-check vendor, was hacked. Names, ID numbers, birth dates and links to ID and selfie images were accessed.",
+    "keyTakeaways": [
+      "AU10TIX found the intrusion on Nov 25, 2026; Coinbase's filings put the access window at Oct 19 to Nov 25, 2026.",
+      "Coinbase's Texas AG filing lists 17,382 Texans affected; data includes names, driver's license or government ID numbers, birth dates and links to ID and selfie images.",
+      "No SSNs, card or bank numbers, usernames or passwords were involved, per Coinbase; it offers free IDX credit monitoring (enroll by March 18, 2027) and has dropped AU10TIX."
+    ],
+    "body": [
+      "Coinbase has started mailing breach notices to customers whose identity-verification records were taken from AU10TIX, the ID-check company Coinbase used to confirm customers' identities. In a notice letter dated December 18, 2026 and filed with California's attorney general, Coinbase says an unauthorized party exploited a vulnerability in one of AU10TIX's systems and accessed identity-verification records belonging to several AU10TIX clients, including Coinbase customers. Coinbase stresses that the access happened entirely on AU10TIX systems, not its own, and that funds and accounts are unaffected.",
+      "The exposed records include customers' names and details from government-issued IDs, such as ID numbers and dates of birth. They also held links to the images of the ID and the selfie photo each customer submitted, which Coinbase says could have been used to view those images. Coinbase's filing with the Texas attorney general, published December 18, lists 17,382 Texans affected, with notice sent by U.S. mail, and names driver's license numbers and passport or state ID numbers among the data types. The same filing and California's listing put the breach window at October 19 to November 25, 2026, and the Texas record says Coinbase discovered the breach on December 2. Coinbase has not published a nationwide total.",
+      "AU10TIX's own notice, last updated December 5, says it identified the unauthorized access on November 25. Its forensic investigation found the attack began with legitimate verification links issued through one of its customer accounts; the attacker then used a platform flaw to reach data tied to a limited number of other customer organizations. AU10TIX says it fixed the flaw within hours, brought in an independent cybersecurity firm, and has reported the incident to the authorities it must notify. It has not named the other affected customers.",
+      "Coinbase says there is no evidence that Social Security numbers, credit card or bank account numbers, usernames or passwords were accessed, and it is not aware of any misuse. The risk is impersonation: the data could be used to open accounts in a customer's name or to make scam emails, calls and texts more convincing. Coinbase says it immediately stopped sending data to AU10TIX, moved verifications to other providers and has since terminated the relationship.",
+      "What to do if you use Coinbase: treat any call, text or email claiming to be Coinbase with suspicion. Coinbase's letter says it will never call or text to ask for login credentials, API keys, seed phrases or two-factor codes, to tell you to move funds to a specific destination, or to ask you to call an unknown number. It recommends hardware-key 2FA, turning on withdrawal allow-listing, and locking the account in the app and emailing security@coinbase.com if something feels off. Notified customers get free IDX credit monitoring, identity protection and a $1 million identity theft insurance policy; the enrollment deadline is March 18, 2027 (1-877-201-1405). Because ID numbers and birth dates were exposed, a free credit freeze at Equifax, Experian and TransUnion is a sensible extra step.",
+      "ID checks are spreading well beyond crypto exchanges, which means more copies of passports and selfies sitting with third-party vendors. For more account-protection basics, see our /guides/ and our /security/ hub for actively exploited flaws."
+    ],
+    "sources": [
+      {
+        "label": "Coinbase notice letter filed with the California Attorney General (Dec 18, 2026)",
+        "url": "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf"
+      },
+      {
+        "label": "California AG breach listing: Coinbase, Inc.",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634701"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports (Coinbase, Inc., BR-0005638)",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      },
+      {
+        "label": "AU10TIX: Security Incident Update",
+        "url": "https://www.au10tix.com/blog/security-incident-update/"
+      },
+      {
+        "label": "Coinbase Support on X",
+        "url": "https://x.com/CoinbaseSupport/status/2133959752283492512"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/CoinbaseSupport/status/2133959752283492512",
+          "caption": "Coinbase Support said on Dec 18, 2026 that it had notified a small group of customers about a security incident at ID-verification vendor AU10TIX."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How the AU10TIX breach reached Coinbase customers",
+          "items": [
+            {
+              "date": "Oct 19, 2026",
+              "title": "Breach window opens",
+              "detail": "Start date in Coinbase's California and Texas AG filings"
+            },
+            {
+              "date": "Nov 25, 2026",
+              "title": "AU10TIX detects unauthorized access",
+              "detail": "Also the end of the breach window in Coinbase's filings; AU10TIX says the flaw was fixed within hours"
+            },
+            {
+              "date": "Dec 2, 2026",
+              "title": "Coinbase discovers its customers were affected",
+              "detail": "Discovery date in Coinbase's Texas AG filing"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "title": "AU10TIX updates its public incident notice",
+              "detail": "au10tix.com security incident update"
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "Coinbase notifies customers and regulators",
+              "detail": "Letters by U.S. mail; Texas AG lists 17,382 Texans; Coinbase Support posts on X"
+            },
+            {
+              "date": "Mar 18, 2027",
+              "title": "Deadline to enroll in free IDX monitoring",
+              "detail": "Per Coinbase's notice letter"
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The unauthorized access happened entirely on systems that Au10tix owns and runs, and this incident was not on or related to any Coinbase system.",
+          "attribution": "Coinbase",
+          "role": "Customer notice letter, Dec 18, 2026"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "google-home-app-now-answers-weather-and-calendar-questions-with-gemini",
+    "title": "Google Home App Now Answers Weather and Calendar Questions With Gemini",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-22T04:05:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/google-home-app-now-answers-weather-and-calendar-questions-w.jpg",
+    "imageAlt": "A fabric-covered smart speaker and a smart display on a kitchen counter next to a phone showing a home control app",
+    "excerpt": "Google's December 21 release notes add weather, news, calendar and list answers to Ask Home in the Google Home app, plus chat-built automations for Premium subscribers.",
+    "keyTakeaways": [
+      "Ask Home in the Google Home app now answers general questions (weather, sports, local info, news) with source links and handles Google Calendar, reminders, notes and lists.",
+      "That Ask Home expansion rolls out over the coming weeks in English in the US, only to people who switched to the Gemini for Home voice assistant on a speaker or display.",
+      "Tapping \"Help me create\" in the automation editor now opens Ask Home on Android and iOS for Google Home Premium subscribers ($10 a month Standard, $20 Advanced)."
+    ],
+    "body": [
+      "Google published its December 21, 2026 Google Home release notes, and the headline change is that Ask Home, the Gemini chat bar inside the Google Home app, now goes beyond smart home control. According to Google's notes, Ask Home in the app \"can now answer general knowledge questions beyond your smart home, including weather, sports, local info, and news, with links to the websites behind each answer.\" It can also check your Google Calendar, set reminders and update notes and lists, the same jobs Gemini already does on speakers and displays. Google's own example prompts are \"What's on my calendar tomorrow?\" and \"Add milk to my shopping list.\"",
+      "Availability is narrow. Google says the Ask Home expansion is \"Rolling out over the coming weeks in English in the US, available only to people who have upgraded to the Gemini for Home voice assistant on their speakers or displays.\" If your home still runs the older Google Assistant on its Nest speakers, or you are outside the US, you will not see the new answers in the app yet. The feature sits under Google's \"Gemini for Home (Early Access)\" heading, so expect behavior to change as it rolls out.",
+      "Automations get a conversational editor. Tapping \"Help me create\" in the Google Home app's automation editor now opens Ask Home on Android and iOS, so you can describe a routine and then refine it in follow-ups instead of editing every trigger by hand. Google says it supports \"more smart home devices and capabilities\" but does not list them, and it is \"Available to Google Home Premium subscribers.\" On the Google Store, Premium costs $10 a month or $100 a year for Standard and $20 a month or $200 a year for Advanced.",
+      "The Gemini for Home voice assistant also picks up fixes. Google says it improved how Gemini finds and plays songs on Apple Music, Amazon Music and Pandora, \"reducing failed plays and retries.\" Broad requests such as \"Hey Google, play Christmas music\" now start playing right away instead of prompting a follow-up question. Google fixed a bug where Gemini could refuse to start a Gemini Live conversation (\"Hey Google, let's chat\") even for Standard or Advanced Premium subscribers on supported devices, and Gemini can now handle a command and a question in one sentence, such as turning off the lights and asking for a game time.",
+      "Camera owners get a long list of app fixes. Live video should start more reliably when waking a battery Nest Cam (indoor or outdoor) or Nest Doorbell (battery) from sleep. On Android, Google fixed \"Video isn't available yet\" errors caused by brief gaps in recorded clips and a black loading screen on some third-party cameras after leaving settings. On iOS, a QR-code setup loop on the Nest Cam Indoor (wired, 3rd gen), Nest Cam Outdoor (wired, 2nd gen) and Nest Doorbell (wired, 3rd gen) is fixed, and cameras with built-in spotlights now appear on the Lights screen.",
+      "What to do: update the Google Home app on Android or iOS from your app store, and if you want the new Ask Home answers, switch your speakers and displays to Gemini for Home in the app's voice assistant settings (US, English only). Matter users also benefit: Android 13 and newer now hide copied pairing codes from clipboard previews, and Matter devices reconnect faster after a power cycle in homes with a Google TV Streamer (4K) or another compatible Google TV hub. Nest Wifi routers and points get unspecified security, stability and performance improvements."
+    ],
+    "sources": [
+      {
+        "label": "Google Home Help: Google Home release notes (December 21, 2026)",
+        "url": "https://support.google.com/googlehome/answer/15962877?hl=en"
+      },
+      {
+        "label": "Google Store: Google Home Premium plans and pricing",
+        "url": "https://store.google.com/us/product/google_home_premium?hl=en-US"
+      },
+      {
+        "label": "Android Authority: Ask Home in the Google Home app",
+        "url": "https://www.androidauthority.com/gemini-for-home-update-3748908/"
+      },
+      {
+        "label": "Android Authority: conversational automation setup",
+        "url": "https://www.androidauthority.com/google-home-update-conversational-automation-setup-3748917/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Who gets what in Google's December 21, 2026 Google Home update (source: Google Home release notes)",
+          "headers": [
+            "Feature",
+            "Where",
+            "Who can use it",
+            "Availability"
+          ],
+          "rows": [
+            [
+              "Ask Home general answers with source links",
+              "Google Home app",
+              "Users upgraded to Gemini for Home voice assistant",
+              "Rolling out over coming weeks, English, US only"
+            ],
+            [
+              "Calendar, reminders, notes and lists in Ask Home",
+              "Google Home app",
+              "Users upgraded to Gemini for Home voice assistant",
+              "Rolling out over coming weeks, English, US only"
+            ],
+            [
+              "\"Help me create\" opens Ask Home for automations",
+              "Google Home app, Android and iOS",
+              "Google Home Premium subscribers",
+              "Listed in Dec 21 notes"
+            ],
+            [
+              "Gemini Live start fix",
+              "Supported speakers and displays",
+              "Premium Standard or Advanced",
+              "Listed in Dec 21 notes"
+            ],
+            [
+              "Music playback and command-plus-question fixes",
+              "Speakers and displays",
+              "Gemini for Home voice assistant users",
+              "Listed in Dec 21 notes"
+            ],
+            [
+              "Battery Nest Cam and Doorbell live video fix",
+              "Google Home app",
+              "Nest Cam (battery) and Nest Doorbell (battery) owners",
+              "Listed in Dec 21 notes"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "quote": {
+          "text": "Ask Home is expanding beyond just your smart home devices. You can now ask the same everyday questions and manage your day right in the Google Home app, just like you do on your speakers and displays",
+          "attribution": "Google",
+          "role": "Google Home release notes, December 21, 2026"
+        }
+      }
+    ]
+  },
+  {
     "slug": "intel-merges-native-fp8-support-in-mesa-27-0-for-nova-lake-p-xe35-gpus",
     "title": "Intel Merges Native FP8 Support in Mesa 27.0 for Nova Lake-P Xe35 GPUs",
     "category": "Silicon & Chips",
