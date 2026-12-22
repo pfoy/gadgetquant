@@ -1,5 +1,73 @@
 [
   {
+    "slug": "gms-new-onstar-ai-assistant-runs-on-gemini-and-works-in-dead-zones",
+    "title": "GM's new OnStar AI assistant runs on Gemini and works in dead zones",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-22T21:59:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/gms-new-onstar-ai-assistant-runs-on-gemini-and-works-in-dead.jpg",
+    "imageAlt": "A white 2026 Cadillac LYRIQ electric SUV parked in a lot",
+    "excerpt": "GM is rolling out OnStar AI Assistant, built with Google Cloud's Gemini models, to the 2027 Cadillac LYRIQ by over-the-air update. It controls car features by voice, keeps working offline and comes at no extra cost with OnStar Basics.",
+    "keyTakeaways": [
+      "OnStar AI Assistant is rolling out in phases to eligible 2027 Cadillac LYRIQ vehicles through an over-the-air update, GM said on December 22, 2026.",
+      "It is included with OnStar Basics, standard on every new GM vehicle, so no extra subscription is needed.",
+      "Google says the assistant uses a hybrid AI design, so conversations can continue when the car passes through connectivity dead zones.",
+      "The 2027 Chevrolet Silverado and GMC Sierra light-duty pickups get it next year, alongside a new OnStar mobile app."
+    ],
+    "body": [
+      "General Motors has started rolling out a new voice assistant that answers to \"Hey OnStar\" and is built on Google's Gemini models. OnStar AI Assistant is arriving first on the 2027 Cadillac LYRIQ electric SUV through a phased over-the-air update, GM said on December 22, 2026, and it is included with OnStar Basics, the service that comes standard on every new GM vehicle.",
+      "Google Cloud said GM built the assistant with its Automotive agent in Gemini for customer experience (GCX), using Gemini frontier models for natural conversation and general knowledge. GM's engineers then wired it into the car's systems. GM says it is trained on proprietary GM vehicle information, so it can explain how a feature such as One-Pedal Driving works, report tire pressure or range, and check whether a setting like lane change warning is on.",
+      "The bigger change is control. Drivers can ask in plain language and the assistant adjusts cabin temperature, airflow, fan speed, defrost, heated or ventilated seats and the heated steering wheel, opens the charge-port door, switches to the camera view, locks the rear windows or turns on the dome lights. GM's example: \"Hey OnStar, my hands are cold\" switches on the heated steering wheel. It can also send texts, find chargers or errands along the route, open a garage door and hand the driver to a live OnStar Advisor.",
+      "Google says the assistant is built on a hybrid AI architecture, so conversations can continue \"whether the vehicle is online or traveling through connectivity dead zones.\" That is a step beyond the Gemini assistant GM began adding to cars with Google built-in earlier this year, which Android Authority notes has only the same limited offline features as Google Assistant.",
+      "Setup is opt-in. When the update arrives, a prompt appears on the car's screen; drivers tap Get Started to make OnStar AI Assistant the default, choose which permissions to grant (microphone, location, contacts, phone and messages) and sign in to Google Maps for navigation features. The previous assistant stays available in an app and can be set back as the default at any time. The assistant can be started by voice, with the steering-wheel push-to-talk button or from an on-screen icon.",
+      "GM says the 2027 Chevrolet Silverado and GMC Sierra light-duty pickups will get the assistant next year, along with a new OnStar mobile app, and Google says more GM vehicles will follow in 2027. GM has not said whether older models will be added."
+    ],
+    "sources": [
+      {
+        "label": "GM: OnStar AI Assistant in the 2027 LYRIQ",
+        "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html"
+      },
+      {
+        "label": "Google: GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
+      },
+      {
+        "label": "Android Authority: Google and GM launch a new Gemini-powered in-car assistant",
+        "url": "https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "agenda": {
+          "title": "OnStar AI Assistant rollout",
+          "items": [
+            {
+              "date": "Dec 22, 2026",
+              "title": "2027 Cadillac LYRIQ",
+              "detail": "Phased over-the-air rollout begins; included with OnStar Basics."
+            },
+            {
+              "date": "2027",
+              "title": "2027 Chevrolet Silverado and GMC Sierra light-duty",
+              "detail": "Assistant arrives alongside a new OnStar mobile app."
+            },
+            {
+              "date": "2027",
+              "title": "More GM vehicles",
+              "detail": "Google says more of GM's fleet will follow."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: BuickCentury04, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Lyriq_Luxury.jpg"
+    }
+  },
+  {
     "slug": "iphones-on-ios-26-miss-apples-latest-security-fixes-for-a-second-week",
     "title": "iPhones on iOS 26 miss Apple's latest security fixes for a second week",
     "category": "Device Security",
@@ -172,7 +240,7 @@
       "Xbox's official status feed lists account sign-in as Impacted, with a High level of impact, starting at 10:30 UTC (5:30 a.m. ET) on December 22.",
       "Microsoft says features that require sign-in, including most games, apps and social activity, won't be available.",
       "The incident covers Xbox Series X and S, Xbox One, Xbox 360 backward compatibility, Xbox on Windows, cloud gaming, mobile apps and web services.",
-      "Sign-in was restored by about 17:24 UTC, roughly seven hours after the outage began; Microsoft has not said what caused it."
+      "Sign-in was restored by about 17:24 UTC; Xbox CTO Scott Van Vliet said cloud servers running Xbox services had fallen out of sync."
     ],
     "body": [
       "Xbox players are having trouble signing in to their profiles on December 22, and that is enough to lock them out of most of their games. Microsoft's official Xbox status feed lists the Sign-in service under Account & profile as Impacted, with a High level of impact, beginning at 10:30 UTC (5:30 a.m. ET).",
@@ -181,6 +249,7 @@
       "When GadgetQuant checked the feed at 13:04 UTC, more than two and a half hours after the start, the incident was still listed as Impacted and Microsoft's only message was \"We're working on the issue.\" Other services on the page, such as profile creation, account settings and Microsoft Rewards, showed no problems. Microsoft has not said what caused the outage.",
       "Update, December 22, 16:00 UTC: The outage is still unresolved about five and a half hours after it began. Microsoft's Xbox status feed still lists sign-in as Impacted with a High level of impact, and the status message has changed from \"We're working on the issue\" to \"It's taking longer than anticipated.\" Microsoft has still not given a cause or an estimated fix time.",
       "Update, December 22, 19:00 UTC: Xbox services are back. Android Authority reported at 12:24 p.m. ET (17:24 UTC) that the Xbox status page showed all services operational, about seven hours after the incident began, and the official status feed showed no active issues when GadgetQuant checked at 18:57 UTC. Microsoft has not yet explained what caused the outage.",
+      "Update, December 22, 22:00 UTC: Microsoft has explained the outage. Xbox CTO Scott Van Vliet apologised on X and said some of the cloud servers that run Xbox services fell out of sync with each other, affecting many players' ability to sign in or play online. He said the team identified the problem and built a fix, but because it had to reach each affected service individually, recovery was gradual, The Verge reported.",
       "It is the second large Xbox outage this year. In July, a major outage took Xbox services down for most of a day and even blocked some disc-based games, which Microsoft later blamed on an external licensing service, Engadget reported. Timing makes this one worse: it lands in the last days before Christmas, when many new consoles and games are being set up.",
       "Until the fix arrives, there is little players can do besides wait. Restarting a console or reinstalling a game will not help with a server-side sign-in fault. Players can follow progress on Microsoft's Xbox status page, which updates as engineers move the incident through its stages."
     ],
@@ -200,6 +269,10 @@
       {
         "label": "Android Authority: Xbox suffers major outage (Update: Back online)",
         "url": "https://www.androidauthority.com/xbox-outage-dec-2026-3749285/"
+      },
+      {
+        "label": "The Verge: Xbox service is 'back to normal' after this morning's outage",
+        "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
       }
     ],
     "exhibits": [
@@ -234,6 +307,14 @@
               "detail": "Status page shows all services operational (per Android Authority)."
             }
           ]
+        }
+      },
+      {
+        "after": 6,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/scottvanvliet/status/2135423216298713274",
+          "caption": "Xbox CTO Scott Van Vliet apologises and explains the December 22 outage."
         }
       }
     ]
