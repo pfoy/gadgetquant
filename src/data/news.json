@@ -1,5 +1,238 @@
 [
   {
+    "slug": "yazio-breach-exposes-weight-and-diet-data-of-26-5-million-app-users",
+    "title": "Yazio Breach Exposes Weight and Diet Data of 26.5 Million App Users",
+    "category": "Device Security",
+    "publishedAt": "2026-12-22T01:05:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/yazio-breach-exposes-weight-and-diet-data-of-26-5-million-ap.jpg",
+    "imageAlt": "A smartphone showing a food-logging app beside a bowl of salad and a kitchen scale on a counter",
+    "excerpt": "Calorie app Yazio says an attacker used stolen technical credentials in mid-November to copy user emails, birth dates, weight, height and dietary goals. Passwords were not taken.",
+    "keyTakeaways": [
+      "An attacker used compromised technical credentials to reach a Yazio internal data analytics environment on November 15 and 16, 2026, per Yazio's notice filed with the California Attorney General.",
+      "Exposed data can include email, name, date of birth, weight, height, dietary goals and subscription and invoice details; a filing with the Texas Attorney General puts the count at 26.5 million users, CyberInsider reports.",
+      "Yazio says passwords, full card numbers and bank account numbers were not accessed, so no password reset is needed; the real risk is phishing that quotes genuine invoice details."
+    ],
+    "body": [
+      "Yazio, the German calorie-counting and nutrition app, is emailing users about a breach of one of its internal data analytics environments. In a sample notice filed with the California Attorney General (posted December 17, 2026), the company says that \"in mid-November an unauthorized third party accessed certain user data from our internal systems using compromised technical credentials.\" The California filing lists the breach dates as November 15 and 16, 2026. Yazio's notice gives no user count, but CyberInsider reports that a filing published by the Texas Attorney General's office on December 18 puts the number affected at 26.5 million.",
+      "The reader angle is health data. Depending on what each person entered, Yazio says the affected information may include an email address, basic profile details such as name and date of birth, and \"nutrition and fitness profile information (such as weight, height, and dietary goals)\", plus certain subscription and invoice information. For a small number of users, city or postal code and data from connected services such as Polar may also be involved.",
+      "What was not taken matters too. Yazio says the attacker did not get access to Yazio passwords, full credit card numbers or bank account numbers, and that no data in user accounts was changed or deleted. The company says it blocked the access, replaced all compromised credentials and keys, notified the responsible data protection authority, revoked Polar connection tokens and added more security monitoring.",
+      "What to do: you do not need to change your Yazio password, according to the company. Treat any unexpected message that claims to come from Yazio with suspicion, even if it mentions your real transaction or invoice details, because that is exactly the information the attacker may hold. Yazio says it will never ask for your password or payment details by email. If you linked a Polar account, reconnect it in the app settings to resume syncing. Our /guides/ cover spotting phishing that reuses leaked account details.",
+      "Yazio says it currently has no indication the data has been published or misused. The breach is not yet listed on Have I Been Pwned (its API returned no Yazio entry on December 22), so the company's email is the main way to learn whether you are affected. For data protection requests, Yazio points users to its external Data Protection Officer at yazio.dpo@lex.tm; general questions go to help@yazio.com."
+    ],
+    "sources": [
+      {
+        "label": "California Attorney General: YAZIO GmbH breach filing",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+      },
+      {
+        "label": "Yazio notice to users (sample filed with California AG)",
+        "url": "https://oag.ca.gov/system/files/YAZIO_English_Notice_Sample.pdf"
+      },
+      {
+        "label": "CyberInsider: Texas AG filing puts count at 26.5 million",
+        "url": "https://cyberinsider.com/yazio-data-breach-26-million-users/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What Yazio says may have been exposed, and what was not",
+          "headers": [
+            "Data",
+            "Exposed?",
+            "Who"
+          ],
+          "rows": [
+            [
+              "Email address",
+              "Yes",
+              "Users who provided it"
+            ],
+            [
+              "Name, date of birth",
+              "Yes",
+              "Users who provided it"
+            ],
+            [
+              "Weight, height, dietary goals",
+              "Yes",
+              "Users who provided it"
+            ],
+            [
+              "Subscription and invoice details",
+              "Yes, certain fields",
+              "Users who provided it"
+            ],
+            [
+              "City or postal code",
+              "Yes",
+              "Small number of users"
+            ],
+            [
+              "Connected service data (Polar)",
+              "Yes",
+              "Small number of users"
+            ],
+            [
+              "Yazio password",
+              "No",
+              "All users"
+            ],
+            [
+              "Full card or bank account numbers",
+              "No",
+              "All users"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Be careful with any unexpected message that claims to come from Yazio, even if it mentions your real transaction or invoice details. Yazio will never ask for your password or payment details by email.",
+          "attribution": "Yazio",
+          "role": "Notice to users filed with the California Attorney General"
+        }
+      },
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Yazio breach timeline",
+          "items": [
+            {
+              "date": "Nov 15-16",
+              "title": "Unauthorized access",
+              "detail": "Breach dates listed in California AG filing"
+            },
+            {
+              "date": "Nov 18",
+              "title": "Breach discovered",
+              "detail": "Per regulatory filings, as reported by CyberInsider"
+            },
+            {
+              "date": "Dec 17",
+              "title": "California AG posts Yazio notice",
+              "detail": "oag.ca.gov breach list"
+            },
+            {
+              "date": "Dec 18",
+              "title": "Texas AG filing: 26.5 million users",
+              "detail": "As reported by CyberInsider"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "playstation-support-handed-hacker-15-year-psn-account-despite-passkey",
+    "title": "PlayStation Support Handed a Hacker a 15-Year PSN Account Despite Passkey",
+    "category": "Device Security",
+    "publishedAt": "2026-12-22T01:05:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/playstation-support-handed-hacker-15-year-psn-account-despit.jpg",
+    "imageAlt": "A dim living room with a TV showing a blurred account sign-in screen and a phone on the sofa armrest",
+    "excerpt": "YouTuber SpawnPoiint lost his 15-year PSN account on Dec 17 despite 2FA and a passkey, after support changed his email for an attacker. Sony is said to be investigating.",
+    "keyTakeaways": [
+      "On Dec 17, 2026, YouTuber SpawnPoiint (over 1 million subscribers) said he got 'email changed' and 'new account' emails within about 60 seconds, despite having 2FA and a passkey.",
+      "The attacker convinced PlayStation support to change the account email using a transaction ID he says he never shared; a Sony representative reportedly said it may have come from another agent.",
+      "Passkeys and 2-step verification do not stop a support-led email change; Sony tells owners to report any unrecognized sign-in ID change through its Online Assistant immediately."
+    ],
+    "body": [
+      "PlayStation YouTuber SpawnPoiint, whose channel has more than 1 million subscribers, lost control of his 15-year-old PlayStation Network account on December 17, 2026. In a post on X he wrote that within about 60 seconds he received 'email changed' and 'new account' emails, and that the takeover went through even though he had two-factor authentication and a passkey set up. He published a video account of the incident on his YouTube channel the next day, December 18.",
+      "According to his account, as reported by Push Square and Niche Gamer, the attacker did not break his password or passkey at all. Instead they convinced PlayStation support to change the email on the account using a transaction ID from a previous purchase. The attacker then 'purchased' hundreds of free games and DLC packs, which made every transaction ID the real owner could offer look too old for support to accept, blocking his own recovery attempts through live chat.",
+      "The more serious claim is where that transaction ID came from. SpawnPoiint says he never shared it publicly. When a PlayStation representative called him after he went public on X, he says he was told: 'It's possible it has come from another agent, an issue that we are currently investigating.' PlayStation LifeStyle notes that the support agents involved are third-party contractors. Sony restored the account and refunded the unauthorized purchases, per Niche Gamer, but has not publicly confirmed whether any agent supplied customer data to attackers.",
+      "It is not an isolated case. Push Square lists podcaster Colin Moriarty, targeted in the summer, and other prominent users such as Radec as earlier victims, and PlayStation LifeStyle reports a significant increase in players losing accounts this way in recent months. No figures on how many accounts are affected have been published, and smaller accounts without public reach may struggle to get the escalation SpawnPoiint received.",
+      "What PSN owners can do is limited, because this route bypasses the account's own security. Sony's security guide still recommends adding a passkey, setting a console login passcode, and using a strong, unique password on the email address tied to the account, since that inbox is the gateway to resets. Never post order numbers, receipts or transaction IDs publicly. If you see a sign-in ID (email), online ID or password change you did not make, Sony says to contact it through its Online Assistant at once; acting within minutes matters, as the attacker here flooded the account with purchases quickly. More device account guidance is in /security/ and /guides/."
+    ],
+    "sources": [
+      {
+        "label": "SpawnPoiint on X (first-hand account, Dec 17, 2026)",
+        "url": "https://x.com/SpawnPoiint/status/2133563880605716720"
+      },
+      {
+        "label": "SpawnPoiint on YouTube: My PlayStation Account Was Hacked! (Dec 18, 2026)",
+        "url": "https://www.youtube.com/watch?v=OA6N2rmYF5U"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/games/1059751/a-concerning-story-about-a-playstation-account-hack"
+      },
+      {
+        "label": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day"
+      },
+      {
+        "label": "PlayStation LifeStyle",
+        "url": "https://www.playstationlifestyle.net/2026/12/21/playstation-support-agents-allegedly-aid-hackers"
+      },
+      {
+        "label": "Niche Gamer",
+        "url": "https://nichegamer.com/playstation-support-agent-may-have-leaked-information-used-to-steal-youtubers-psn-account/"
+      },
+      {
+        "label": "PlayStation Support: security best practices",
+        "url": "https://www.playstation.com/en-us/support/account/security-best-practice/"
+      },
+      {
+        "label": "PlayStation Support: recover your account",
+        "url": "https://www.playstation.com/en-us/support/account/recover-account/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpawnPoiint/status/2133563880605716720",
+          "caption": "SpawnPoiint's first post about the takeover, December 17, 2026."
+        }
+      },
+      {
+        "after": 1,
+        "agenda": {
+          "title": "How the SpawnPoiint PSN takeover unfolded",
+          "items": [
+            {
+              "date": "Dec 17",
+              "title": "Account taken over",
+              "detail": "SpawnPoiint posts on X that 2FA and his passkey were bypassed"
+            },
+            {
+              "date": "Dec 18",
+              "time": "15:55 UTC",
+              "title": "Video account published",
+              "detail": "'My PlayStation Account Was Hacked!' on SpawnPoiint's YouTube channel"
+            },
+            {
+              "date": "Dec 18",
+              "time": "23:47 UTC",
+              "title": "The Verge reports insider claim",
+              "detail": "Order ID possibly passed to the hacker by another support agent"
+            },
+            {
+              "date": "Dec 19",
+              "title": "Push Square details recovery block",
+              "detail": "Free-game purchases made his transaction IDs look too old"
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "It’s possible it has come from another agent, an issue that we are currently investigating.",
+          "attribution": "PlayStation representative",
+          "role": "as recounted by SpawnPoiint, reported by Niche Gamer"
+        }
+      }
+    ]
+  },
+  {
     "slug": "samsung-unveils-2027-hw-q1000j-soundbar-with-13-2-4-bottom-audio-channels",
     "title": "Samsung Unveils 2027 HW-Q1000J Soundbar With 13.2.4 Bottom Audio Channels",
     "category": "Devices & Gaming",
