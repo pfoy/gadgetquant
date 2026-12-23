@@ -18673,5 +18673,72 @@
       "text": "Photo: SparklesTrainNerd, CC BY-SA 4.0, via Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg"
     }
+  },
+  {
+    "slug": "apple-says-dont-put-a-screen-protector-on-the-iphone-duos-inner-display",
+    "title": "Apple says don't put a screen protector on the iPhone Duo's inner display",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-23T18:59:00Z",
+    "readTime": "2 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-says-dont-put-a-screen-protector-on-the-iphone-duos-in.jpg",
+    "imageAlt": "iPhone Duo unfolded, with Maps and Safari side by side across its inner display",
+    "excerpt": "A new Apple support page tells iPhone Duo owners not to put a screen protector or film on the folding inner display, because the extra thickness and stiffness could damage it as the phone opens and closes.",
+    "keyTakeaways": [
+      "Apple's December 22 care guide says a screen protector or film on the iPhone Duo's inner display could damage it when the phone opens and closes.",
+      "The nano-texture cover layer is part of the display and protects it from scratches and dents. Owners should not remove it; Apple or an authorized provider replaces it.",
+      "Apple also warns against closing the phone on cloths, cards or metal bits stuck to its magnets, and against poking anything into the hinge gaps."
+    ],
+    "body": [
+      "Apple has told iPhone Duo owners to keep screen protectors off the phone's folding inner display. In a support page titled \"How to take care of your iPhone Duo,\" published on December 22, Apple says not to apply a screen protector or film on top of the inner display's nano-texture cover layer, because \"the added thickness and stiffness could damage the inner display when you open and close your device.\" MacRumors, which spotted the page, notes that Apple's iPhone User Guide already warned that a protector could affect the display's performance.",
+      "The page explains that the cover layer is an integral part of the inner display. It cuts glare and reflections and protects the screen from scratches and dents. Apple says owners should not remove it, and that a damaged layer should be replaced by Apple or an Apple Authorized Service Provider.",
+      "Most of the rest is about what not to trap inside the fold. Apple says to make sure the screen is clear before closing the phone, including cleaning cloths, cards, debris and metal objects picked up by the phone's magnets. It also warns against pressing on the inner display with sharp objects, or with fingernails or other objects using excessive force.",
+      "The hinge gets its own rules. Open the iPhone Duo like a book, only as far as it will lie flat, and don't apply force in any other direction. Don't put fingernails, pins, SIM tools, toothpicks or cleaning tools into the gaps around the hinge. The phone is rated IP68 for water and dust, but Apple says sand and similar particles can stop the hinge from working properly, so owners should not set it down on sandy surfaces and should check the hinge is clean before opening it.",
+      "The guide arrives two months after launch. MacRumors reports that some owners found cracks along the fold of the inner display after the iPhone Duo went on sale in October, and that Apple called it an issue affecting a \"small number\" of devices. The new support page does not mention those reports."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Apple's main care rules for the iPhone Duo. Source: Apple Support, December 22, 2026.",
+          "headers": [
+            "Part",
+            "Do",
+            "Don't"
+          ],
+          "rows": [
+            [
+              "Inner display",
+              "Check it is clear of cloths, cards and metal bits before closing",
+              "Add a screen protector or film, remove the cover layer, or press hard on it"
+            ],
+            [
+              "Hinge",
+              "Open it like a book, up to flat, and keep it free of sand",
+              "Force it past flat or poke pins, SIM tools or toothpicks into the gaps"
+            ],
+            [
+              "Whole phone",
+              "Wipe off liquid, sand or grit with a soft, lint-free cloth",
+              "Set it down on sand or expose it to harsh chemicals and solvents"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Support: How to take care of your iPhone Duo",
+        "url": "https://support.apple.com/en-us/149898"
+      },
+      {
+        "label": "MacRumors: Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
+        "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Kyu3a, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_Apple_Maps_and_Safari.jpg"
+    }
   }
 ]
