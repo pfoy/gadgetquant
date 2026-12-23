@@ -18740,5 +18740,81 @@
       "text": "Photo: Kyu3a, CC BY-SA 4.0, via Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_Apple_Maps_and_Safari.jpg"
     }
+  },
+  {
+    "slug": "logitech-says-options-wont-read-your-mac-data-despite-macos-27-3-warning",
+    "title": "Logitech says Options+ won't read your Mac data despite macOS 27.3 warning",
+    "category": "Device Security",
+    "publishedAt": "2026-12-23T21:59:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/logitech-says-options-wont-read-your-mac-data-despite-macos-.jpg",
+    "imageAlt": "Logitech MX Master wireless mouse beside its USB receiver",
+    "excerpt": "Mac owners installing or updating Logi Options+ on macOS 27.3 now see a warning that their Mac can't protect their data from the app. Logitech says the app doesn't touch photos, messages or browsing history, and that basic mouse and keyboard use doesn't need the permission at all.",
+    "keyTakeaways": [
+      "On macOS 27.3, Logi Options+ asks for a new permission called System & App Protection Override, and macOS warns: \"Your Mac will not be able to protect your data from 'Logi Options+.app'.\"",
+      "Logitech says Options+ does not read, edit or export photos, messages, emails, browsing history or personal files.",
+      "The permission powers custom buttons, gestures, smooth scrolling, Smart Actions and app-specific profiles. Basic pointing, clicking and typing work without it.",
+      "Apple's new prompt lets you pick which apps a utility may control, and you can change or revoke access in System Settings under Privacy & Security."
+    ],
+    "body": [
+      "Mac owners who install or update Logitech's Logi Options+ software on macOS 27.3 are seeing an alarming new prompt: \"Your Mac will not be able to protect your data from 'Logi Options+.app'.\" Logitech published a support page on the warning this week, saying the app does not access the photos, messages, emails or browsing history the prompt lists.",
+      "The warning comes from a permission Apple reworked in macOS 27.3, called System & App Protection Override. It replaces the Device Control and Data Access setting from macOS 27.0 to 27.2. In its own support document, Apple says an app given this override without limits \"can fully control your Mac and apps,\" see every window and capture every keystroke. Apple now also lets you choose specific apps a utility may control, and set each one to Ask First or At Any Time.",
+      "Logitech says macOS bundles low-level input controls into the same tier as those broader powers, so the prompt lists everything the tier covers. Options+ uses it to carry out the shortcuts and button mappings you assign, and to see which app is in focus so the right profile applies. A separate Input Monitoring permission lets it detect button presses, gestures and scrolling.",
+      "You don't have to grant it. Logitech says its mice and keyboards still work for basic pointing, clicking and typing without the override. Custom button and key shortcuts, gestures, smooth scrolling, Smart Actions, the Actions Ring and app-specific profiles all need it. Logitech says it has shared feedback with Apple and wants users to grant only what each feature needs.",
+      "Logitech isn't the only developer explaining the prompt. 9to5Mac notes that Many Tricks, which makes the window manager Moom, says macOS has no separate permission just for moving and resizing other apps' windows. You can review or revoke any app's access in System Settings, under Privacy & Security, then System & App Protection Override."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "What the macOS 27.3 prompt lists, and what Logitech says Options+ does with it. Source: Logitech Support, December 2026.",
+          "headers": [
+            "macOS prompt says the app can",
+            "Logitech's answer"
+          ],
+          "rows": [
+            [
+              "Read, change, delete and export your data (Messages, Mail, Photos)",
+              "Not accessed"
+            ],
+            [
+              "View hidden and recently deleted photos",
+              "Not accessed; no photo-library access"
+            ],
+            [
+              "View history and browse as you",
+              "Not accessed; doesn't capture what you type"
+            ],
+            [
+              "Control your Mac, apps and settings",
+              "Used only to run the shortcuts and mappings you set"
+            ],
+            [
+              "Read and monitor everything",
+              "Used to detect your device's input and the app in focus"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Logitech Support: How to proceed with macOS 27.3 permission prompts for Logi Options+",
+        "url": "https://support.logi.com/hc/en-us/articles/45853627680023-How-to-proceed-with-macOS-27-3-permission-prompts-for-Logi-Options"
+      },
+      {
+        "label": "Apple Support: If an app asks for Full Disk Access or System & App Protection Override on your Mac",
+        "url": "https://support.apple.com/en-us/149699"
+      },
+      {
+        "label": "9to5Mac: Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+        "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Mysz_komputerowa_Logitech_MX_Master.jpg"
+    }
   }
 ]
