@@ -1,5 +1,164 @@
 [
   {
+    "slug": "nvidia-robot-chips-turned-up-in-iranian-drones-that-attacked-us-forces",
+    "title": "Nvidia robot chips turned up in Iranian drones that attacked US forces",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-23T01:04:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nvidia-robot-chips-turned-up-in-iranian-drones-that-attacked.jpg",
+    "imageAlt": "An Nvidia Jetson Orin NX compute module mounted on a green carrier board",
+    "excerpt": "US intelligence officials found Nvidia Jetson Orin and Jetson Thor modules inside Iranian drones used against US troops, the New York Times reported, despite a US chip ban on Iran dating to 1995.",
+    "keyTakeaways": [
+      "US officials found Nvidia Jetson Orin and Jetson Thor modules, compact AI computers built for robots, in Iranian drones used against US forces, the New York Times reported on December 22.",
+      "Iran got the chips through middlemen moving them from China and Southeast Asia, according to unnamed US intelligence officials; the US has banned chip sales to Iran since 1995.",
+      "Nvidia said it opposes use of its products by any adverse military, and AMD said any shipment of its products to Iran violates its policies.",
+      "The report lands days after Congress passed the Export Controls Modernization Act 331-0 in the House, a package aimed at keeping advanced AI chips out of China."
+    ],
+    "body": [
+      "US intelligence officials found Nvidia chips inside Iranian drones used to target American forces in the Middle East, The New York Times reported on December 22, according to a summary of the report by Seeking Alpha. The parts were Nvidia's Jetson Orin and Jetson Thor, compact AI computers that Nvidia launched in 2022 and 2025 for robots and other machines that have to see and react on their own. The United States has banned the sale of semiconductors to Iran since 1995.",
+      "Iran obtained the modules through a network of middlemen who moved them from China and Southeast Asia, the report said, citing unnamed US intelligence officials. Nothing in the reporting says Nvidia sold anything to Iran directly. The same report said Russia and China have also obtained AMD chips, likely smuggled through Southeast Asia.",
+      "Jetson boards are not the data center GPUs at the centre of the export fight in Washington. Nvidia sells the Jetson Orin family as seven modules with up to 275 trillion operations per second of AI performance, aimed at robotics and edge devices, and it sells Jetson Thor through partners as its platform for physical AI and robotics.",
+      "Both chipmakers distanced themselves from the finding. Nvidia said it opposes use of its products by any adverse military and supports efforts to combat diversion, and AMD called any shipment of its products to Iran or another restricted region a direct violation of its policies, adding that it works with government agencies and law enforcement to fight illicit diversion.",
+      "The report adds pressure on a smuggling debate that has already reached Congress. The House passed the Export Controls Modernization Act of 2026 by 331 to 0 on December 21, after unanimous Senate passage, sending it to President Trump. Its Chip Security Act requires security measures so advanced US AI chips are not smuggled to China, and its OVERWATCH Act targets chips like Nvidia's Blackwell. The committee's summary of the package does not mention edge modules such as Jetson."
+    ],
+    "sources": [
+      {
+        "label": "Seeking Alpha via TradingView: Nvidia chips found in Iranian drones (summarising The New York Times)",
+        "url": "https://www.tradingview.com/news/seekingalpha:daf9ef96e094b:0-nvidia-chips-found-in-iranian-drones-demonstrating-extent-of-smuggling-report/"
+      },
+      {
+        "label": "NVIDIA: Jetson Orin modules",
+        "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/"
+      },
+      {
+        "label": "NVIDIA: Jetson Thor",
+        "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
+      },
+      {
+        "label": "House Foreign Affairs Committee: House passage of the Export Controls Modernization Act of 2026",
+        "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "We oppose use of our products by any adverse military and support efforts to combat diversion and misuse.",
+          "attribution": "Nvidia spokesperson",
+          "role": "Statement to The New York Times"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "From chip ban to drone find",
+          "items": [
+            {
+              "date": "1995",
+              "title": "US bans chip sales to Iran",
+              "detail": "Semiconductor sales to Iran barred."
+            },
+            {
+              "date": "2022",
+              "title": "Jetson Orin released",
+              "detail": "Nvidia's robotics and edge AI module family."
+            },
+            {
+              "date": "2025",
+              "title": "Jetson Thor released",
+              "detail": "Nvidia's newer platform for physical AI and robotics."
+            },
+            {
+              "date": "Dec 20, 2026",
+              "title": "Senate passes export package",
+              "detail": "Unanimous passage of the Export Controls Modernization Act."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "House passes it 331-0",
+              "detail": "Package goes to President Trump."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Drone chips reported",
+              "detail": "New York Times reports Jetson modules found in Iranian drones."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nvidia_Jetson_Orin_NX_on_a_motherboard_Computex_2025.jpg"
+    }
+  },
+  {
+    "slug": "next-years-qd-oled-tvs-get-16-brighter-with-samsungs-5200-nit-panel",
+    "title": "Next year's QD-OLED TVs get 16% brighter with Samsung's 5,200-nit panel",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-23T01:04:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/next-years-qd-oled-tvs-get-16-brighter-with-samsungs-5200-ni.jpg",
+    "imageAlt": "A large wall-mounted OLED TV glowing in a dark living room",
+    "excerpt": "Samsung Display's 2027 QD-OLED TV panels peak at 5,200 nits, up from 4,500, and add an 83-inch size. Mass production starts in January, with TVs expected in the first half of 2027.",
+    "keyTakeaways": [
+      "Samsung Display's 2027 QD-OLED TV panels reach a peak of 5,200 nits, about 16% brighter than the 4,500-nit 2026 panels.",
+      "A new 83-inch panel joins the 55, 65 and 77-inch sizes, taking the TV lineup to four.",
+      "A Nano Gap structure shrinks the space between the blue OLED and quantum dot layers, raising light efficiency by up to 20%.",
+      "Mass production starts in January, with TVs using the panels expected in the first half of 2027; the panels debut at CES 2027."
+    ],
+    "body": [
+      "Samsung Display says its 2027 QD-OLED panels for TVs will reach a peak brightness of 5,200 nits, about 16% higher than the 4,500 nits of this year's panels, which it calls the brightest OLED panel for TVs. The company will show them for the first time at CES 2027 in Las Vegas in January, it said in a release dated December 23.",
+      "It is also adding a bigger size. An 83-inch QD-OLED panel joins the existing 55, 65 and 77-inch panels, taking Samsung Display's TV lineup from three sizes to four in response to demand for very large TVs.",
+      "The brightness gain comes from what Samsung Display calls Nano Gap. In a QD-OLED panel, light from a blue OLED layer has to reach a quantum dot layer, and some is lost on the way. Nano Gap shrinks the distance between the two layers, which Samsung Display says raises light efficiency by up to 20%. To get there it merged the OLED and quantum dot manufacturing steps, previously separate, into one continuous process.",
+      "Mass production of the 2027 panels starts in January, and TVs using them are expected to go on sale in the first half of 2027. Samsung Display makes the panels rather than finished TVs and did not name which TV makers will use them. Yoon Jae-nam, a vice president in its large display business, said Nano Gap builds on the Penta Tandem design it showed in February, which stacks five organic light-emitting layers to boost efficiency.",
+      "Samsung Display plans to demonstrate the 83-inch panel at its CES booth with high-resolution video artworks by artist Roman De Giuli, using the extra brightness to show fine colour and texture detail."
+    ],
+    "sources": [
+      {
+        "label": "Samsung Display Newsroom: 5,200-nit QD-OLED for TVs to debut at CES 2027 (Korean)",
+        "url": "https://news.samsungdisplay.com/34560"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung Display QD-OLED TV panels, 2026 vs 2027. Source: Samsung Display.",
+          "headers": [
+            "",
+            "2026 panels",
+            "2027 panels"
+          ],
+          "rows": [
+            [
+              "Peak brightness",
+              "4,500 nits",
+              "5,200 nits"
+            ],
+            [
+              "Sizes",
+              "55, 65, 77 inches",
+              "55, 65, 77, 83 inches"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Two Samsung Display staff beside an 83-inch QD-OLED TV showing an aurora landscape",
+          "caption": "Samsung Display's 83-inch, 5,200-nit QD-OLED TV panel, which debuts at CES 2027.",
+          "source": "Samsung Display",
+          "sourceUrl": "https://news.samsungdisplay.com/34560",
+          "src": "/images/news/fig/next-years-qd-oled-tvs-get-16-brighter-with-samsungs-5200-ni-1.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "gms-new-onstar-ai-assistant-runs-on-gemini-and-works-in-dead-zones",
     "title": "GM's new OnStar AI assistant runs on Gemini and works in dead zones",
     "category": "OS & Software",
