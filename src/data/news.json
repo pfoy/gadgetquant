@@ -18454,5 +18454,88 @@
       "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_Retina_001.jpg"
     }
+  },
+  {
+    "slug": "leaked-iphone-spy-tools-now-drain-crypto-wallets-kaspersky-warns",
+    "title": "Leaked iPhone spy tools now drain crypto wallets, Kaspersky warns",
+    "category": "Device Security",
+    "publishedAt": "2026-12-23T13:03:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/leaked-iphone-spy-tools-now-drain-crypto-wallets-kaspersky-w.jpg",
+    "imageAlt": "Smartphone on a dark slate desk with a red glitch pattern across its screen, next to a small hardware wallet",
+    "excerpt": "Kaspersky says criminals are pairing the Coruna and DarkSword exploit kits to infect iPhones on iOS 13 through 18 from a web page, then steal crypto wallets and take over Instagram and Telegram accounts.",
+    "keyTakeaways": [
+      "Kaspersky's GReAT team found a campaign, spotted in early December, that uses the Coruna and DarkSword exploit kits against ordinary iPhone owners.",
+      "Loading a malicious page is enough on a vulnerable iPhone. Kaspersky saw the exploits launch from inside the Instagram app.",
+      "Targets include Coinbase Wallet, MetaMask, imToken, TokenPocket, TronLink and Trust Wallet, plus Instagram and Telegram accounts.",
+      "Apple has patched the flaws. Phones on current iOS are protected; owners still on iOS 18 or older should restart and update."
+    ],
+    "body": [
+      "Two iPhone exploit kits that began life as espionage tools are now being used to empty ordinary people's crypto wallets. Kaspersky's Global Research and Analysis Team (GReAT) said on December 21 that a campaign it discovered in early December pairs the Coruna and DarkSword kits to infect iPhones and steal wallet data, and that the attackers have also taken over victims' Instagram and Telegram accounts.",
+      "No tap is needed. On a vulnerable iPhone, malicious web content can start the infection as soon as it loads. The kits break in through WebKit, Apple's browser engine, then chain further iOS flaws to escape the browser's sandbox. Because many apps show web pages through WebKit, Safari does not have to be involved: Kaspersky saw the exploits launch from inside the Instagram app. It suspects victims reached the pages through social media ads or shared links, but says the delivery route is not confirmed.",
+      "The two kits split the work by iOS version. Coruna covers iOS 13 through 17, and DarkSword covers iOS 18. In March, Kaspersky tied Coruna to the kernel exploitation framework used in Operation Triangulation, the zero-click campaign that hit the iPhones of dozens of Kaspersky employees and was disclosed in 2023. Google's Threat Intelligence Group described DarkSword the same month as a six-vulnerability chain for iOS 18.4 through 18.7, used by commercial spyware vendors and suspected state-backed groups in Saudi Arabia, Turkey, Malaysia and Ukraine.",
+      "Crypto theft looks like the main goal. Kaspersky said the operation targets Coinbase Wallet, MetaMask, imToken, TokenPocket, TronLink and Trust Wallet, with dormant support for Tonkeeper. But the implants keep collecting until the phone is rebooted, and they can take audio, screenshots, photos, clipboard contents, files, keychain passwords and device details. Kaspersky said some builds looked unfinished: the malware wipes crash logs to hide itself but leaves plaintext wallet records and debug logs on the phone.",
+      "Apple has already fixed the flaws. Google said every DarkSword vulnerability was patched by iOS 26.3, and Kaspersky said phones on current iOS releases are protected against both kits. The current release is iOS 27.3.1, which Apple shipped on December 21 for an unrelated exploited flaw. The exposed group is anyone still running iOS 18 or older.",
+      "Kaspersky's advice is to restart the iPhone, which stops the in-memory implant, and then install the latest update, which closes the holes it came through. It also says to avoid unfamiliar links and promotional pages inside social media apps. Anyone on an older version who thinks they were exposed should move crypto to new wallets created on a clean device and end unknown sessions in Telegram and Instagram security settings. People at higher risk can turn on Lockdown Mode, which restricts the browser features these chains rely on."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "The two exploit kits in Kaspersky's December campaign. Sources: Kaspersky, Google Threat Intelligence Group.",
+          "headers": [
+            "Kit",
+            "iPhones it targets",
+            "Background",
+            "Fixed"
+          ],
+          "rows": [
+            [
+              "Coruna",
+              "iOS 13 through 17",
+              "Updated version of the Operation Triangulation kernel framework, per Kaspersky",
+              "Patched in recent iOS updates, per Kaspersky"
+            ],
+            [
+              "DarkSword",
+              "iOS 18 (Google: 18.4 to 18.7)",
+              "Six-flaw chain Google documented in March 2026",
+              "All flaws patched by iOS 26.3, per Google"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "A framework we first uncovered in Operation Triangulation is now paired with DarkSword to hit everyday iPhone users.",
+          "attribution": "Yaroslav Kikel",
+          "role": "Security expert, Kaspersky GReAT"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kaspersky: Press release on Coruna and DarkSword iPhone attacks (Dec 21, 2026)",
+        "url": "https://kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts"
+      },
+      {
+        "label": "Kaspersky blog: How Coruna and DarkSword hijack iPhone users' social media accounts",
+        "url": "https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/"
+      },
+      {
+        "label": "Google Threat Intelligence Group: The Proliferation of DarkSword",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain"
+      },
+      {
+        "label": "Help Net Security: iPhone exploit kits Coruna and DarkSword used for crypto theft",
+        "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/"
+      },
+      {
+        "label": "Apple Support: About the Security Content of iOS 27.3.1",
+        "url": "https://support.apple.com/en-us/150281"
+      }
+    ]
   }
 ]
