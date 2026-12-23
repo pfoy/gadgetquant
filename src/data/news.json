@@ -18537,5 +18537,141 @@
         "url": "https://support.apple.com/en-us/150281"
       }
     ]
+  },
+  {
+    "slug": "friends-ai-companion-pendant-now-costs-999-a-month-or-11988-a-year",
+    "title": "Friend's AI companion pendant now costs $999 a month, or $11,988 a year",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-23T16:03:00Z",
+    "readTime": "2 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/friends-ai-companion-pendant-now-costs-999-a-month-or-11988-.jpg",
+    "imageAlt": "Small round white pendant on a thin cord lying on a wooden table beside a cup of coffee",
+    "excerpt": "Friend founder Avi Schiffmann has relaunched the AI companion pendant with rebuilt software, and The Verge reports the pendant-plus-service package now costs $999 a month.",
+    "keyTakeaways": [
+      "Friend's pendant and AI service now cost $999 a month as a package, according to The Verge, up from $249. Existing pendant owners get the first three months free.",
+      "The web-only chatbot jumps from $9.99 to $199 a month once users pass 50 free messages a month.",
+      "Founder Avi Schiffmann says inference costs Friend about $500 to $900 a month for each active user."
+    ],
+    "body": [
+      "Friend, the startup behind the AI companion pendant that covered the New York subway in ads, has relaunched its product at a price few gadgets have tried. The Verge reported on December 23 that the pendant hardware and AI service package now costs $999 a month, or $11,988 a year. The Verge puts the previous price at $249. The pendant first sold for $129, or $99 on preorder, two years ago. Existing pendant owners get the first three months of the new plan free.",
+      "Founder Avi Schiffmann announced the relaunch on X on December 22. He said he had taken over engineering himself in recent months and rebuilt Friend's software from the ground up. The web portal version, which lets people talk to the chatbot without the pendant, has gone up too: past the 50 free messages a month, it now costs $199 a month instead of $9.99.",
+      "According to Schiffmann, the service can now browse the web, make purchases for the user and send the first text, and it has \"greater intelligence and emotion than before.\" The pendant itself gets 40 hours of battery life, better speaker recognition and onboarding, five colored accessories, and free replacements and upgrades when needed.",
+      "Schiffmann's reason is cost. In posts on X quoted by The Verge, he said running the AI models needed to make the pendant \"actually work properly\" costs the company about $500 to $900 a month for each active user. \"I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today,\" he wrote, adding that he believes it is \"the most advanced 'AI wearable' on the market.\""
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Friend pricing before and after the relaunch. Source: The Verge.",
+          "headers": [
+            "Plan",
+            "Before",
+            "Now"
+          ],
+          "rows": [
+            [
+              "Pendant plus AI service",
+              "$249",
+              "$999 a month"
+            ],
+            [
+              "Web chatbot beyond 50 free messages a month",
+              "$9.99 a month",
+              "$199 a month"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/AviSchiffmann/status/2135452843842863379",
+          "caption": "Avi Schiffmann announcing the rebuilt Friend on December 22."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Verge: Friend's AI pendant is now $999 per month",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+      },
+      {
+        "label": "Avi Schiffmann on X (Dec 22, 2026)",
+        "url": "https://x.com/AviSchiffmann/status/2135452843842863379"
+      }
+    ]
+  },
+  {
+    "slug": "steamos-3-10-beta-adds-hdmi-2-1-vrr-for-amd-and-better-nvidia-support",
+    "title": "SteamOS 3.10 beta adds HDMI 2.1 VRR for AMD and better Nvidia support",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-23T16:03:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/steamos-3-10-beta-adds-hdmi-2-1-vrr-for-amd-and-better-nvidi.jpg",
+    "imageAlt": "Steam Deck OLED handheld showing the SteamOS home screen on a table",
+    "excerpt": "Valve has moved SteamOS 3.10 to the Beta channel. It adds HDMI 2.1 variable refresh rate on AMD graphics, mesh shaders on Nvidia Turing and newer, a Linux 7.3 kernel and Plasma 6.8 on the desktop.",
+    "keyTakeaways": [
+      "SteamOS 3.10.3 reached the Beta channel on December 21, after a Preview build on December 18. The stable channel got 3.9.10 the same day.",
+      "AMD graphics gain HDMI 2.1 VRR, FRL and ALLM support. Nvidia GPUs get mesh shaders on Turing and newer, plus stability fixes.",
+      "The update also rebases on Linux 7.3, moves Desktop Mode to KDE Plasma 6.8.2, smooths VRR in Game Mode and adds ROG Xbox Ally X20 HDR support."
+    ],
+    "body": [
+      "Valve has pushed SteamOS 3.10 to its Beta channel. SteamOS 3.10.3 Beta went out on December 21, three days after the same version reached the earlier Preview channel. On the same day, the stable channel got SteamOS 3.9.10, a small fix for unnecessary \"slow charger\" warnings. Anyone can opt into the beta under Settings, System, System Update Channel.",
+      "The biggest change for people who plug a SteamOS machine into a TV is on AMD graphics. Valve lists new support for HDMI 2.1 variable refresh rate (VRR), Fixed Rate Link (FRL) and Auto Low Latency Mode (ALLM). FRL is the signalling mode HDMI 2.1 uses for its highest bandwidths, and ALLM lets a TV switch to game mode by itself. The notes also improve Steam Machine compatibility with some HDMI ARC and eARC audio setups.",
+      "Nvidia owners get attention too. The beta adds mesh shader support on Turing (GeForce RTX 20 series) and newer GPUs, makes general stability and performance improvements, and fixes rendering corruption in Shadow of the Tomb Raider and The Surge 2.",
+      "Game Mode gets several VRR fixes. Frame timing with the frame rate limiter improves, flicker in the Steam UI is reduced, and the cursor now matches the game's frame rate above 30 fps instead of pushing the panel to its maximum refresh rate. The ASUS ROG Xbox Ally X20 gains HDR and brightness controls and gets an audio output fix. The MSI Claw A8's built-in microphone now works, and AMD APU devices with IOMMU enabled, including the Legion Go 2, get better GPU performance.",
+      "Under the hood, SteamOS moves to a Linux 7.3 kernel and an updated Arch Linux base. Desktop Mode jumps from KDE Plasma 6.7.3 to 6.8.2. The older ntfs-3g driver is gone in favor of the kernel's newer NTFS support, and Valve lists fixes for eight security advisories, not counting kernel CVEs. Steam Frame owners get better wireless region detection, throughput and latency."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "SteamOS releases this month",
+          "items": [
+            {
+              "date": "Dec 18",
+              "title": "SteamOS 3.10.3 Preview",
+              "detail": "Early 3.10 build for the Steam Deck Preview channel."
+            },
+            {
+              "date": "Dec 18",
+              "title": "SteamOS 3.9.10 Beta",
+              "detail": "Slow-charger warning fixes, security and stability updates."
+            },
+            {
+              "date": "Dec 21",
+              "title": "SteamOS 3.10.3 Beta",
+              "detail": "3.10 moves to the Beta channel."
+            },
+            {
+              "date": "Dec 21",
+              "title": "SteamOS 3.9.10 stable",
+              "detail": "Released to all users."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Steam: SteamOS 3.10.3 Beta release notes",
+        "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749327"
+      },
+      {
+        "label": "Steam: SteamOS 3.10.3 Preview release notes",
+        "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734590"
+      },
+      {
+        "label": "Steam: SteamOS 3.9.10 release notes",
+        "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749329"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: SparklesTrainNerd, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg"
+    }
   }
 ]
