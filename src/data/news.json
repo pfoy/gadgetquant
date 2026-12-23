@@ -247,7 +247,8 @@
       "The most recent iOS 26 release covering iPhones on Apple's page is iOS 26.7.3, released November 9. Apple did ship iPadOS 26.7.4 on December 14 and iPadOS 26.7.5 on December 21, but both are listed only for five iPad models that cannot run iPadOS 27: the 12.9-inch iPad Pro (3rd generation), 11-inch iPad Pro (1st generation), iPad Air (3rd generation), iPad (8th generation) and iPad mini (5th generation). MacRumors reports that Apple's original December 14 advisory listed iOS 26.7.4 for the iPhone 11 and later, but the update did not appear for iPhone owners and Apple removed the iPhone references on December 16.",
       "The gap matters because of what iOS 27.3.1 fixes. Apple's notes list three fixes. One, in BoringSSL (CVE-2026-114015), could let an attacker on the same network intercept traffic; Apple also shipped that fix to iOS 18 and to the older iPads. Another, in MobileBackup (CVE-2026-145459), could let a maliciously crafted SQLite database run code. Apple says it is aware of a report that this issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.\" That fix shipped only in iOS 27.3.1, not in iOS 18.7.13 or iPadOS 26.7.5.",
       "Apple has not announced an end to iOS 26 support, and its notes do not say whether the MobileBackup flaw affects iOS 26. But the pattern matches what Apple did a year ago: it stopped offering iOS 18 security updates on iPhones that could run iOS 26, then made an exception in April to protect users against the DarkSword exploit, according to MacRumors. Apple did not drop any iPhone models with iOS 27, so every iPhone that runs iOS 26 can move to iOS 27.",
-      "What to do: open Settings, then General, then Software Update, and install iOS 27.3.1. If you held off on iOS 27 to avoid a redesign or a bug, the trade-off has changed, since staying on iOS 26 now means missing security fixes. Owners of the iPhone XS, XS Max and XR, which cannot run iOS 27, should install iOS 18.7.13. You can check your model's support status in GadgetQuant's phone security support tracker."
+      "What to do: open Settings, then General, then Software Update, and install iOS 27.3.1. If you held off on iOS 27 to avoid a redesign or a bug, the trade-off has changed, since staying on iOS 26 now means missing security fixes. Owners of the iPhone XS, XS Max and XR, which cannot run iOS 27, should install iOS 18.7.13. You can check your model's support status in GadgetQuant's phone security support tracker.",
+      "Update, December 23, 04:00 UTC: CISA added the MobileBackup flaw (CVE-2026-145459) to its Known Exploited Vulnerabilities catalog on December 22 and ordered federal agencies to patch by December 25. Its entry lists the affected product as iOS and iPadOS and points only to Apple's iOS 27.3.1 notes. As of this update, Apple's security releases page still lists no new iOS 26 release for iPhones, so updating to iOS 27.3.1 remains the only documented fix."
     ],
     "sources": [
       {
@@ -273,6 +274,10 @@
       {
         "label": "MacRumors: Apple Appears to Have Ended iOS 26 Security Updates for iPhones",
         "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/"
+      },
+      {
+        "label": "CISA: Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ],
     "exhibits": [
@@ -2879,7 +2884,8 @@
       "Apple released emergency security updates for iPhone and iPad on December 21, shipping iOS 27.3.1 and iPadOS 27.3.1 to close an actively targeted zero-day vulnerability in MobileBackup. Tracked as CVE-2026-145459, the flaw allowed a maliciously crafted SQLite database processed during a backup routine to trigger arbitrary code execution.",
       "In its official security advisory, Apple said it is aware of reports that CVE-2026-145459 may have been exploited in an extremely sophisticated attack against specific targeted individuals running versions of iOS earlier than 27.3. The vulnerability was jointly reported by Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto's Munk School, a pairing that typically signals commercial spyware telemetry. Apple resolved the issue by restricting which folders can process SQLite databases during backup operations.",
       "Alongside the MobileBackup patch, iOS 27.3.1 closes CVE-2026-114015 in BoringSSL, a certificate validation flaw that could allow a privileged network attacker to intercept encrypted connections, plus state-management fixes affecting WebKit and Private Relay privacy controls.",
-      "iPhone and iPad owners should install iOS 27.3.1 immediately via Settings > General > Software Update. Because Apple also pushed companion macOS 27.3.1 updates on the same day, multi-device households and enterprise MDM fleets should roll out patches across both mobile and desktop hardware together."
+      "iPhone and iPad owners should install iOS 27.3.1 immediately via Settings > General > Software Update. Because Apple also pushed companion macOS 27.3.1 updates on the same day, multi-device households and enterprise MDM fleets should roll out patches across both mobile and desktop hardware together.",
+      "Update, December 23, 04:00 UTC: The US Cybersecurity and Infrastructure Security Agency added the MobileBackup flaw, CVE-2026-145459, to its Known Exploited Vulnerabilities catalog on December 22. CISA describes it as a SQL injection flaw in which processing a maliciously crafted SQLite database during a backup may lead to arbitrary code execution, and it gave federal civilian agencies until December 25 to patch, a three-day deadline. CISA's entry points to Apple's iOS 27.3.1 notes as the fix. For everyone else the advice is unchanged: install iOS 27.3.1 or iPadOS 27.3.1 now."
     ],
     "exhibits": [
       {
@@ -2909,6 +2915,28 @@
             ]
           ]
         }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "CISA Known Exploited Vulnerabilities entry for the MobileBackup flaw. Source: CISA KEV catalog.",
+          "headers": [
+            "CVE",
+            "Product",
+            "Added",
+            "Federal deadline",
+            "Ransomware use"
+          ],
+          "rows": [
+            [
+              "CVE-2026-145459",
+              "Apple iOS and iPadOS",
+              "Dec 22, 2026",
+              "Dec 25, 2026",
+              "Unknown"
+            ]
+          ]
+        }
       }
     ],
     "sources": [
@@ -2919,6 +2947,10 @@
       {
         "label": "Macworld: Apple Patches Serious Flaws Across iPhone and Mac Updates",
         "url": "https://www.macworld.com/article/3319163/apple-patches-serious-network-flaw-with-slew-of-iphone-mac-software-updates.html"
+      },
+      {
+        "label": "CISA: Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       }
     ]
   },
