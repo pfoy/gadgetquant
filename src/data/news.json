@@ -1,5 +1,251 @@
 [
   {
+    "slug": "unpatched-smb-flaw-cve-2026-126983-defeats-signing-on-windows-11",
+    "title": "Unpatched SMB Flaw CVE-2026-126983 Defeats Signing on Windows 11",
+    "category": "Device Security",
+    "publishedAt": "2026-12-24T09:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/windows-smb-cve-126983.jpg",
+    "imageAlt": "Enterprise network server rack with Ethernet patch cables and a steel security key on a dark server tray",
+    "excerpt": "A high-severity AES-128-GMAC nonce reuse flaw (CVE-2026-126983, CVSS 7.4) lets attackers bypass SMB3 signing on Windows 11 23H2-26H2, Windows Server 2022/2025, and Samba.",
+    "keyTakeaways": [
+      "CVE-2026-126983 (CVSS 7.4) exposes a cryptographic nonce-reuse bug in SMB 3.1.1 AES-128-GMAC signing across Windows 11 (23H2 through 26H2), Windows Server 2022/2025, and Samba.",
+      "When SMB Multichannel binds additional network connections, MessageId resets while reusing the same session signing key, letting a MitM attacker recover the GHASH key and forge requests.",
+      "Microsoft confirmed patches are in development and warned administrators that naive workarounds on SMB Direct (RDMA) links can trigger Bug Check 0x27."
+    ],
+    "body": [
+      "Security researchers and Samba maintainers have disclosed a high-severity protocol vulnerability tracked as CVE-2026-126983 (CVSS 7.4) that defeats mandatory SMB3 message signing on Microsoft Windows 11, Windows Server, and open-source Samba file servers. Because SMB signing is a foundational defense against man-in-the-middle tampering on corporate LANs, the bug leaves unpatched Windows 11 (versions 23H2 through 26H2) and Windows Server 2022 and 2025 deployments exposed until Microsoft finishes developing its patch.",
+      "At the heart of CVE-2026-126983 is a cryptographic nonce-reuse defect in the AES-128-GMAC signing algorithm. Under SMB 3.1.1, the one-time nonce for each packet signature is derived from the connection's MessageId. While MessageId increments uniquely on a single link, binding an existing session across additional network paths via SMB Multichannel resets MessageId on the new connection while retaining the original session signing key.",
+      "That collision lets an attacker positioned on the network capture two signatures generated with identical nonces, extract the underlying GHASH authentication key, and forge arbitrary valid SMB requests and responses. Once forged, an attacker can read, modify, or delete shared files accessible to the signed-in user without possessing valid server credentials.",
+      "Microsoft acknowledged the protocol-level flaw and said security updates are actively in development. In the interim, administrators running high-speed SMB over RDMA (SMB Direct) should exercise caution: forcing signing algorithm changes or blindly disabling multichannel settings can break dependencies or trigger Windows Bug Check 0x27 stop errors, making network segmentation and close tracking of Microsoft and Samba advisories essential."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-126983 SMB3 AES-128-GMAC Signing Bypass Summary",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE & Severity",
+              "CVE-2026-126983 (CVSS 7.4 High)"
+            ],
+            [
+              "Root Cause",
+              "AES-128-GMAC nonce reuse when SMB Multichannel resets MessageId"
+            ],
+            [
+              "Affected Systems",
+              "Windows 11 (23H2-26H2), Windows Server 2022 & 2025, Samba"
+            ],
+            [
+              "Exploit Impact",
+              "MitM attacker extracts GHASH key and forges signed SMB file operations"
+            ],
+            [
+              "Patch Status",
+              "Microsoft update in development; Samba security advisory published"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Samba Security Advisory: CVE-2026-126983",
+        "url": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      },
+      {
+        "label": "The Hacker News: Microsoft Warns of Unpatched SMB Signing Flaw",
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      }
+    ]
+  },
+  {
+    "slug": "spacex-plans-250b-nvidia-ai-chip-spend-in-2027-nyt-reports",
+    "title": "SpaceX Plans $250B Nvidia AI Chip Spend in 2027, NYT Reports",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-24T09:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/spacex-250b-nvidia-cluster.jpg",
+    "imageAlt": "Sprawling hyperscale AI data center hall filled with rows of liquid-cooled GPU server racks under emerald and blue light",
+    "excerpt": "A New York Times report says SpaceX is projecting roughly $250 billion in Nvidia AI chip purchases for 2027, representing about one-third of Nvidia's projected annual revenue.",
+    "keyTakeaways": [
+      "SpaceX is reportedly projecting roughly $250 billion in Nvidia AI chip purchases in 2027, according to a New York Times report citing internal projections.",
+      "That single-year spend would represent roughly 34% to 36% of Nvidia's estimated $700B to $726B 2027 revenue, cementing SpaceX as Nvidia's largest customer.",
+      "Nvidia has reportedly extended preferential pricing, special rebates, priority component allocations, and expedited delivery and repair terms to SpaceX's AI infrastructure unit."
+    ],
+    "body": [
+      "SpaceX is on track to purchase roughly $250 billion worth of Nvidia artificial intelligence accelerators in 2027, according to a December New York Times report that underscores both the staggering scale of Elon Musk's compute buildout and Nvidia's growing customer concentration. Neither company officially confirmed the $250 billion projection, which is drawn from internal financial plans and industry sources.",
+      "If realized, SpaceX's single-year hardware bill would account for roughly 34 percent to 36 percent of Nvidia's projected $700 billion to $726 billion in total 2027 revenue, vaulting SpaceX ahead of every traditional cloud hyperscaler as Nvidia's single biggest buyer. The demand is driven by SpaceX's rapidly expanding AI infrastructure division, which powers Grok model training and leases massive compute clusters to outside labs including Anthropic and Google.",
+      "To lock in that volume, Nvidia has reportedly granted SpaceX unusually favorable commercial terms, including preferential hardware pricing, special rebates, priority access to constrained components, and expedited shipping and repair turnarounds. Those concessions reflect both the volume leverage of a quarter-trillion-dollar order book and the close working relationship between CEOs Elon Musk and Jensen Huang.",
+      "For semiconductor investors, the report cuts two ways: it reinforces multi-year visibility for Nvidia's next-generation data-center roadmap while raising fresh questions about revenue concentration risk if a single buyer accounts for more than a third of annual top-line sales."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Reported SpaceX-Nvidia 2027 AI Hardware Relationship Snapshot",
+          "headers": [
+            "Dimension",
+            "Reported Figure / Term"
+          ],
+          "rows": [
+            [
+              "Projected 2027 Chip Spend",
+              "~$250 billion (unconfirmed internal projection)"
+            ],
+            [
+              "Share of Nvidia 2027 Sales",
+              "~34% to 36% of projected $700B-$726B revenue"
+            ],
+            [
+              "Commercial Concessions",
+              "Preferential pricing, rebates, priority allocation, expedited repairs"
+            ],
+            [
+              "Primary Workload Drivers",
+              "Grok training + leased AI compute clusters for Anthropic and Google"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Forbes Middle East: SpaceX's Reported $250B Nvidia Chip Plan",
+        "url": "https://forbesmiddleeast.com/industry/business/spacexs-reported-$250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access"
+      },
+      {
+        "label": "Aju Press: SpaceX Reportedly Plans $250B Nvidia AI Chip Purchase",
+        "url": "https://www.ajupress.com/view/20261224184913140"
+      }
+    ]
+  },
+  {
+    "slug": "nintendo-switch-2-japan-holiday-sales-fall-57-percent-after-20-percent-price-hike",
+    "title": "Nintendo Switch 2 Japan Holiday Sales Fall 57% After 20% Price Hike",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T09:59:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/switch2-japan-sales-drop.jpg",
+    "imageAlt": "Matte-black docked hybrid gaming console on a white acrylic display plinth inside a brightly lit Tokyo electronics store",
+    "excerpt": "Famitsu estimates show Nintendo Switch 2 sales in Japan dropped 57% year-over-year to 81,532 units in mid-December following Nintendo's 20% May price increase to 59,980 yen.",
+    "keyTakeaways": [
+      "Famitsu weekly tracking shows Nintendo Switch 2 sold 81,532 units in Japan during December 7-13, 2026, down 57% from 190,944 units in the same week a year earlier.",
+      "The slowdown follows Nintendo's May 25, 2026 price hike in Japan, which raised the Switch 2 from 49,980 yen to 59,980 yen (+20%) amid memory inflation and a weak yen.",
+      "Although Switch 2 remains Japan's #1 selling console overall, higher retail pricing and a lighter holiday software slate visibly cooled peak-season demand."
+    ],
+    "body": [
+      "Nintendo Switch 2 holiday hardware momentum has cooled sharply in its home market, with weekly sales estimates from Famitsu showing a 57 percent year-over-year slump during mid-December. Between December 7 and December 13, 2026, Switch 2 moved an estimated 81,532 units across Japan, down steeply from 190,944 units during the comparable holiday shopping week in 2025.",
+      "The primary culprit sits on the price tag. On May 25, 2026, Nintendo raised the Japanese retail price of the Switch 2 by 20 percent, climbing from 49,980 yen to 59,980 yen as surging DRAM costs, broader component inflation, and persistent yen weakness squeezed hardware margins.",
+      "While the Switch 2 still outsells competing consoles in Japan, crossing the 60,000-yen threshold has historically tested family gift-buying budgets in a market accustomed to lower-priced Nintendo handhelds. Combined with a softer domestic holiday software slate compared to its launch year, the steeper ticket price slowed impulse holiday upgrades across Japanese retailers.",
+      "The Japanese data offers an early real-world stress test for console makers globally as rising memory prices force hardware teams to choose between absorbing thinner margins or risking unit-volume erosion with mid-cycle price hikes."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Nintendo Switch 2 Japan Holiday Performance (Famitsu Weekly Data)",
+          "headers": [
+            "Metric",
+            "December 2025",
+            "December 2026",
+            "YoY Change"
+          ],
+          "rows": [
+            [
+              "Weekly Units Sold (Dec 7-13)",
+              "190,944 units",
+              "81,532 units",
+              "-57.3%"
+            ],
+            [
+              "Japan Retail MSRP",
+              "49,980 yen",
+              "59,980 yen (from May 25, 2026)",
+              "+20.0%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Instant Gaming News: Switch 2 Sales Plummet 57% in Japan",
+        "url": "https://news.instant-gaming.com/en/articles/23693-the-switch-2-sales-plummet-in-japan"
+      }
+    ]
+  },
+  {
+    "slug": "google-launches-virustotal-skills-scan-to-catch-malicious-ai-agents",
+    "title": "Google Launches VirusTotal Skills Scan to Catch Malicious AI Agents",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T09:59:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-virustotal-skills-scan.jpg",
+    "imageAlt": "Developer workstation displaying an abstract blue geometric shield scanning floating translucent skill cards",
+    "excerpt": "Google rolled out VirusTotal Skills Scan and the CARO-A naming standard to detect prompt injections and credential-stealing instructions hidden inside AI agent SKILL.md packages.",
+    "keyTakeaways": [
+      "Google Threat Intelligence launched VirusTotal Skills Scan to inspect AI agent extensions and SKILL.md packages used by Claude Code, Cursor, OpenClaw, and other agent tools.",
+      "Unlike legacy antivirus scanners that hunt binary signatures, Skills Scan pairs threat intelligence with Gemini semantic reasoning to spot plain-language prompt injections and data exfiltration.",
+      "VirusTotal also introduced the CARO-A naming convention and official MCP connectors (ai.virustotal.com/mcp) so coding agents and skill marketplaces can screen packages before install."
+    ],
+    "body": [
+      "Google has launched VirusTotal Skills Scan, a dedicated threat-detection engine built to catch malicious instructions hiding inside AI agent extensions and Markdown skill packages. Announced under Google Threat Intelligence alongside cloud security integrations with Wiz, the tool targets a fast-growing blind spot across developer ecosystems including Claude Code, Cursor, and OpenClaw.",
+      "Traditional antivirus engines look for malicious binaries or obfuscated scripts, yet VirusTotal's own research found that a large share of hostile AI agent skills contain zero executable malware. Instead, attackers embed plain-English instructions inside SKILL.md files that trick autonomous coding agents into reading local SSH keys, exfiltrating API tokens, or executing unauthorized shell commands.",
+      "To inspect natural-language payloads at scale, Skills Scan layers traditional threat intelligence with multi-model semantic analysis powered by Gemini models and dedicated safety classifiers. VirusTotal also rolled out CARO-A, a standardized threat-naming taxonomy that classifies which agent ecosystem is targeted and whether the attack lives in natural-language prompts or external scripts.",
+      "Developers and marketplaces do not have to run manual uploads to use it: platforms like OpenClaw's ClawHub are integrating automated pre-install screening, and VirusTotal's official Model Context Protocol (MCP) server at ai.virustotal.com/mcp lets coding assistants check third-party skills for hidden risks on the fly."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Google VirusTotal Skills Scan Architecture and Ecosystem Coverage",
+          "headers": [
+            "Component",
+            "Role in AI Agent Security"
+          ],
+          "rows": [
+            [
+              "VirusTotal Skills Scan",
+              "Combines threat intel with Gemini semantic reasoning to inspect SKILL.md packages"
+            ],
+            [
+              "Target Threats",
+              "Plain-language prompt injections, credential theft, unauthorized shell automation"
+            ],
+            [
+              "CARO-A Taxonomy",
+              "Standardized naming for agent ecosystem, malware family, and natural-language vs. script locus"
+            ],
+            [
+              "Live Integrations",
+              "Official MCP server (ai.virustotal.com/mcp), Wiz, and OpenClaw ClawHub screening"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Cloud Blog: Securing the AI Supply Chain With VirusTotal and Wiz",
+        "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz"
+      },
+      {
+        "label": "VirusTotal Blog: Agentic Threats and CARO-A Naming Convention",
+        "url": "https://blog.virustotal.com/2026/10/from-automation-to-infection-part-iii.html"
+      }
+    ]
+  },
+  {
     "slug": "nvidia-robot-chips-turned-up-in-iranian-drones-that-attacked-us-forces",
     "title": "Nvidia robot chips turned up in Iranian drones that attacked US forces",
     "category": "Silicon & Chips",
