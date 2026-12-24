@@ -93,4 +93,4 @@ def validate_refresh(old, new):
 
 
 def install(path, data):
-    replace(Path(path),json.dumps(data,ensure_ascii=False,indent=2).encode(),validate=validate_refresh)
+    replace(Path(path),json.dumps(data,ensure_ascii=False,indent=2).replace('—',r'\u2014').encode(),validate=validate_refresh)

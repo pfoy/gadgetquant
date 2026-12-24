@@ -121,3 +121,131 @@ Both generators now lock the destination, validate against the current data and 
 ### Remaining M1 gate
 
 The browser skill reported no available browser. HTML parsing and simulated controls do not establish actual layout, keyboard focus or screen-reader behavior. With a browser connected, test widths 320, 360 and 1280, zoom, focus visibility, live result announcements, all filters, the chart table, disabled scripts, and return from CPSC. Use E33A with Casely and Flaunt, Apple A1061, ESR 2G505 and 2G505B, HAL-PBK-0065 and a conflicting brand. Verify that Enter and View results move to the timeline, more notices place focus on the next heading link and reset returns to the model field. Check the general board too. M1 remains open.
+
+## Label coverage · December 15, 2026
+
+Rechecked the CPSC [AmazonBasics product IDs](https://www.cpsc.gov/Recalls/2018/Amazon-Recalls-Portable-Power-Banks-Due-to-Fire-and-Chemical-Burn-Hazards-Recall-Alert), [Tumi packaging style number](https://www.cpsc.gov/Recalls/2010/mobile-power-packs-recalled-by-tumi-due-to-fire-hazard) and [Spare PO number](https://www.cpsc.gov/Recalls/2020/PCNA-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards). The eight label codes are a separate editorial supplement to the December 14 source snapshot. The generator checks the brand, identifier type and complete codes against the preserved directory descriptions. The model-only ledger remains at 83 distinct codes in 52 notices.
+
+The finder now supports exact identifiers in 55 of 112 notices. The other 57 still require name or notice lookup. The standalone saved catalog includes the label type and location. A partial product ID or a letter O substituted for the final zero in B00LRK8IV0 must fail. A five-digit style number can look like a compact recall ID, so a recognized notice number takes precedence in the browse field. Use the exact field for the style number. Do not collect serials.
+
+## Paired codes and battery parts
+
+December 15, 2026 · Added 17 searchable identifiers across six more cases from the December 14 snapshot. This is an editorial review. The CPSC feed date stays unchanged.
+
+| CPSC source | Indexed identifiers | What to check |
+|---|---|---|
+| [Bead Landing](https://www.cpsc.gov/Recalls/2020/Michaels-Recalls-Tassel-Keychain-Mobile-Power-Banks-Due-to-Fire-and-Burn-Hazards) | Four SKUs and four UPCs | Keep each pair with its color. Verify all four rows against both agency exports and check the UPC check digits. |
+| [Re-fuel by Digipower](https://www.cpsc.gov/Recalls/2018/Mizco-International-Recalls-Power-Bank-Charging-Stations-Due-to-Fire-and-Burn-Hazards-Sold-at-The-Container-Store) | RF-TRIP | Look under the charging station. |
+| [Fujitsu](https://www.cpsc.gov/Recalls/2018/Fujitsu-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers-and-Workstations-Due-to-Fire-and-Burn-Hazards) | CP556150-03, CP579060-01, CP629458-03 | Use the serial table privately. Keep CP556150-03 separate from CP556150-1 and CP556150-2. |
+| [Gateway](https://www.cpsc.gov/Recalls/2007/Gateway-Inc-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard) | 6500760, 6500761 | Check the SMP marking and computer series. |
+| [Lenovo](https://www.cpsc.gov/Recalls/2007/Lenovo-Recalls-ThinkPad-Notebook-PC-Extended-Life-Batteries-Due-to-Fire-Hazard) | 92P1131 | Confirm the nine-cell pack and ThinkPad model. |
+| [JAKKS Pacific](https://www.cpsc.gov/Recalls/2007/Battery-Packs-for-Toy-Vehicles-Recalled-by-JAKKS-Pacific-Due-to-Fire-Hazard) | 73904, 73906 | Packaging identifies the charger or toy bundle. The exchange covers the battery. |
+
+Coverage now includes 83 model codes and 25 other identifiers across 61 of 112 notices. The other 51 retain name and notice lookup. Next, review the [Hi-Capacity part, lot and date combinations](https://www.cpsc.gov/Recalls/2005/CPSC-Battery-Biz-Announce-Recall-of-Notebook-Computer-Batteries) as a table. Do not infer recall coverage from an isolated lot or date code.
+
+## Hi-Capacity combination lookup
+
+December 15, 2026 · [CPSC 05-204](https://www.cpsc.gov/Recalls/2005/CPSC-Battery-Biz-Announce-Recall-of-Notebook-Computer-Batteries) covers battery labels with three identifiers. Checked the [CPSC table](https://www.cpsc.gov/es/Noticias/2005/cpsc-battery-biz-announce-recall-of-notebook-computer-batteries) against both archived agency exports. The generator compares the complete ordered source table before collapsing the repeated B-5346 / 10098 row and carrying forward the two blank part cells. A changed table requires review. This editorial addition leaves the December 14 feed date intact.
+
+The 13 table parts have 15 part and lot rows and 72 distinct combinations. Keep 040 exactly as printed for B-5942/LI. The B5461 spelling in the summary opens the notice without preselecting B-5461. B-5933 is in the table alone. Check uncertain labels directly with CPSC. A missing match gives no assurance of safety. The 2005 replacement program’s current availability has not been confirmed.
+
+Directory and online saved links can preselect a reviewed public part. Lot and date choices stay in the current page. The static table and offline saved details preserve the rows. A change to one part’s dates changes that part’s saved fingerprint. Reordering the same dates does not. In the next browser review, open B-5333, compare 04O for lots 10098 and 10198, change parts, check that the selections clear and try the B-5942/LI link with scripts disabled.
+
+## Acer notebook battery lookup
+
+December 15, 2026 · [CPSC 07-167](https://www.cpsc.gov/Recalls/2007/Acer-America-Corporation-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires) links seven battery part numbers to 14 TravelMate and Aspire notebook series prefixes. Check the printed week code in the specified location for that part. The three columns distinguish a code within the barcode, one in front of it and one on a red sticker. The directory preserves empty cells that the API text omits. The generator compares both exports with the reviewed rows and stops on a moved column or changed interval. The December 14 feed date stays unchanged.
+
+The finder compares codes of the same length and character pattern to the printed bounds, including endpoints. Separate ranges stay separate. A match does not establish that a code was issued, that a particular battery qualifies or that the original replacement program is still available. No calendar conversion is assumed. The checker requests only the short code. Links and saved selections carry the public part alone. The table remains readable without JavaScript.
+
+For the live review, follow BT00604002 from the directory. Choose TravelMate C20x and the code in front of the barcode. Compare 619, 620 and 621. Switch to BT00604001 and check that all other fields clear. Compare 0521 against 521 for TravelMate 321x on the red sticker. Verify the table, status announcements and return path at narrow widths.
+
+## Sony notebook manufacturer lists
+
+December 15, 2026 · [CPSC 07-011](https://www.cpsc.gov/Recalls/2007/Sony-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires) was published October 23, 2006. Use 2006 in the notice year filter. The agency groups computers and batteries by manufacturer. A shared row is a reason to check with the notebook manufacturer. It cannot establish an exact pairing, hardware compatibility or current remedy availability.
+
+| Computer manufacturer | Notebook identifiers | Battery models | Same-row comparisons |
+|---|---:|---:|---:|
+| Fujitsu | 9 | 10 | 90 |
+| Gateway | 18 | 5 | 90 |
+| Sony | 12 | 2 | 24 |
+| Toshiba | 14 | 6 | 84 |
+| Total | 53 | 23 | 288 |
+
+The generator compares the complete ordered table against both preserved exports before splitting the Toshiba slash pairs into separately searchable names within the same family. All 23 public battery keys are distinct. Notebook names stay inside the manufacturer groups. The aggregate counts represent search combinations only. This review leaves the December 14 feed date unchanged.
+
+For the next browser pass, enter Fujitsu P1510 and compare CP229720-01 with W230. Check the different-row warning and the manufacturer link. Confirm that P1510D stays distinct. Search Toshiba M405 and confirm Portege M405 is selected. Verify keyboard reset, static lists with scripts disabled, saved W230 and an offline copy without a saved notebook choice.
+
+## Rowenta vacuum and battery lookup
+
+December 16, 2026 · Compared [CPSC 26-595](https://www.cpsc.gov/Recalls/2026/Rowenta-Recalls-Cordless-Vacuum-Cleaners-Due-to-Risk-of-Serious-Injury-from-fire-and-Burn-Hazards) with the [Rowenta US campaign](https://www.rowentausa.com/recall-campaign-xforce) and both archived CPSC descriptions. The editorial review leaves the December 14 feed date unchanged.
+
+| Identifier | Scope |
+|---|---|
+| RH99A2U1 | X-Force Flex 14.60 Animal vacuum |
+| RH99F2U1 | X-Force Flex 15.60 Animal vacuum |
+| ZR0097U2 | Battery included with the vacuum or sold separately |
+
+A vacuum lookup leaves the battery and date fields empty. A battery lookup preselects only the battery. Both sources identify date prefixes 23 and 24. CPSC’s photo caption also specifies manufacture before December 2024. The prefix screens candidates only. Rowenta reviews the full label photograph to establish eligibility. The finder links directly to the campaign and CPSC disposal guidance. No submission, photograph, full date code or serial number enters GadgetQuant.
+
+For the live review, open RH99A2U1, compare prefixes 23 and 24 with Other and Unreadable, then switch to RH99F2U1 and verify the selections clear. Follow a saved ZR0097U2 link and verify the prefix remains empty. Check the static instructions without scripts. No registration is needed for testing.
+
+## VIVI e-bike battery lookup
+
+December 17, 2026 · Compared the complete [CPSC 25-391 table](https://www.cpsc.gov/Recalls/2025/VIVI-E-Bikes-Lithium-ion-Batteries-Sold-with-VIVI-E-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-or-Death-Sold-by-VIVI) with the two preserved exports. [VIVI’s recall instructions](https://viviebikes.com/pages/recall) direct owners to get manufacturer confirmation before disposal and retain disposal proof for a replacement battery and charger. The finder collects neither orders nor photos. The December 14 historical snapshot date is unchanged.
+
+The table contains 15 e-bikes, 34 distinct battery labels and 59 listed combinations. Compare both labels. Case folds only after checking the original rows. Keep punctuation, spacing and suffixes intact. Store a public bike or battery key independently. The offline detail lists the other side of the pairing. An unlisted combination cannot establish safety.
+
+For browser review, select WT0261. Compare C26 and MT20 with H7, then select an unreadable label. Check the reset button and static table. Follow a saved ZBL-36V8AH ZK link and check the suffix. In the browse field confirm that Tecra S3 still finds the notebook notice. Use the exact field for the VIVI S3.
+
+## DR Power LiPRO lookup
+
+December 17, 2026 · Compared [CPSC 25-355](https://www.cpsc.gov/Recalls/2025/DR-Power-Recalls-Lithium-Ion-Battery-Packs-Due-to-Fire-and-Burn-Hazards) with [DR Power’s recall and refund schedule](https://www.drpower.com/5AHB-recall). The reviewed feed snapshot remains December 14.
+
+The standalone model 414240 and CPSC label marking 41424 open the same notice. Six equipment identifiers lead to the pack check with both fields empty. The manufacturer excludes the 2.5 Ah pack. Only a listed battery marking plus the 5.0 Ah selection returns an initial match. Never infer the installed pack from the equipment alone.
+
+CPSC’s photo caption uses T4X3062XEN. The written descriptions from both sources give T4X3062XENR. The shorter spelling opens a caption warning and has no separate save key. The refund schedule preserves the manufacturer’s overlapping age boundaries. Refer anniversary and bundled-price questions to DR Power. The site accepts no claims or photos.
+
+For live review, follow 524340, check that the capacity starts blank and try each pack marking. Compare 2.5 Ah with 5.0 Ah and clear the filters. Compare the two trimmer spellings, the offline schedule and the no-script instructions. Do not submit a claim.
+
+## Victory Innovations and Protexus sprayer batteries
+
+December 17, 2026 · Compared [CPSC 21-073](https://www.cpsc.gov/Recalls/2021/Victory-Innovations-Recalls-Electrostatic-Sprayers-with-Lithium-ion-Battery-Packs-Due-to-Fire-and-Explosion-Hazards) with both archived descriptions and the agency photo captions. The December 14 feed date is unchanged. The generator rejects a changed model assignment or physical description. All three linked CPSC images returned PNG files.
+
+| Logo | Sprayer exterior | Battery label |
+|---|---|---|
+| Victory Innovations | Green and white | [VP-20A or VP-20B](https://www.cpsc.gov/s3fs-public/6-85203AM.png) |
+| Protexus | Black and white | [PX20A or PX20B](https://www.cpsc.gov/s3fs-public/10-85236AM.png) |
+
+Compare the [CPSC battery case photo](https://www.cpsc.gov/s3fs-public/7-85213AM.png). A positive screen requires the corresponding brand and battery code, visible screw heads and no case parting lines. Exterior color helps identify the sprayer. Unclear or conflicting evidence requires confirmation. CPSC describes a replacement program. Current fulfillment has not been independently verified with Victory Innovations.
+
+For browser review, open PX20B, compare both logos, toggle each case feature and change to VP-20A. Check that the old observations clear. Review the static instructions, photo links, live announcements and offline detail. Only the public battery identifier and record fingerprints are saved.
+
+## Anker speaker and speakerphone lookup
+
+Reviewed December 17, 2026 against [CPSC 25-056](https://www.cpsc.gov/Recalls/2025/Anker-Soundcore-Lithium-Ion-Battery-Powered-Bluetooth-Speakers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-Anker-Innovations) and both manufacturer checkers. The historical snapshot remains December 14. The December 5, 2024 notice covers battery packs in specified speakers. Use the underside model to find the appropriate checker. Only Anker can confirm an individual unit from its SN Code.
+
+| Device | Family on underside | Full models in CPSC description | Official verification |
+|---|---|---|---|
+| Soundcore speaker (black) | A3102 | A3102016 | [Soundcore](https://us.soundcore.com/pages/a3102-recall) |
+| PowerConf S3 speakerphone | A3302 | A3302011, A3302031 | [AnkerWork](https://us.ankerwork.com/pages/a3302-recall) |
+
+CPSC reports US Amazon sales from March through October 2023. Soundcore describes outreach for purchases from March 1, 2023 through June 6, 2024. Neither window is used to screen owners out. CPSC directs owners to stop using recalled units immediately, power them off, disconnect external power and contact Anker for a free replacement. No serial was submitted and fulfillment remains unverified.
+
+For browser review, search PowerConf S3, then S3 alone. Verify the second search returns the VIVI bike. Follow each of the five public code links, listen for family versus model guidance, change the selection and check that clearing filters resets it. Verify the two manufacturer links without JavaScript and inspect saved details offline. GadgetQuant stores no serial or eligibility result.
+
+## Bose S1 battery prefix lookup
+
+Reviewed December 18, 2026 against [CPSC 27-065](https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0) and [Bose’s US recall instructions](https://www.bose.com/support/s1-battery-recall). The historical finder snapshot remains December 14. Both sources list the same seven six-digit prefixes for S1 Pro and S1 Pro+ battery packs, including accessory and replacement packs.
+
+| Where to look | What to compare |
+|---|---|
+| Bottom of the battery pack, below the barcode | First six digits of the 17-digit battery serial |
+| Listed prefixes, preserving leading zeros | 083723, 078352, 084105, 078591, 078592, 084106, 086409 |
+
+A search selects a public prefix. The owner must confirm the pack label before the checker reports a match. Choosing the speaker housing clears and disables the prefix. Each battery requires its own check. Follow Bose’s illustrated removal directions after switching off and unplugging the speaker. Stop using recalled packs immediately and retain the serial for Bose’s free replacement request. Follow local recalled lithium-ion battery disposal procedures. No replacement was requested or fulfillment tested.
+
+For browser review, open 078352 from the directory and confirm the battery label. Switch to the speaker housing and back, then try an unreadable label and a different prefix. Verify keyboard focus and status announcements, the static seven-code list, and offline guidance. Saved records use only public prefix identifiers and record fingerprints. The checker has no full serial field.
+
+## Quad Lock MAG Battery Pack
+
+December 24, 2026 · [CPSC 25-035](https://www.cpsc.gov/Recalls/2025/Quad-Lock-MAG-Battery-Pack-Recalled-Due-to-Fire-Hazard-Imported-by-Quad-Lock) identifies the front logo and rear model stamp. The [rear photograph](https://www.cpsc.gov/s3fs-public/MAG-2.png) does not establish a reliable exact model for indexing. Search by product name or notice number. [Quad Lock](https://support.quadlockcase.com/hc/en-us/articles/11186788258191-MAG-Battery-Pack-Product-Recall) directs owners to stop use, photograph the pack, file for a refund or store credit and follow local disposal instructions.

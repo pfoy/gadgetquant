@@ -1,4 +1,4 @@
-"""Run offline Phase 1 gates in an isolated site. Never fetch or publish."""
+"""Run offline flagship gates in an isolated site. Never fetch or publish."""
 import argparse
 from pathlib import Path
 import tempfile
@@ -8,7 +8,7 @@ from time import monotonic
 
 root=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--refresh-fixtures',action='store_true',help='Also rebuild archive, rollover and saved-model fixtures')
+parser.add_argument('--refresh-fixtures',action='store_true',help='Also rebuild archive and rollover fixtures')
 args=parser.parse_args()
 started=monotonic()
 with tempfile.TemporaryDirectory() as work:
@@ -28,11 +28,10 @@ with tempfile.TemporaryDirectory() as work:
     run('python3','-B','scripts/power_bank_data.py','--check')
     for test in ['recall_history','recall_recovery','kev','companies','company_render','desk_links','feed_restore']:
         run('python3','-B','scripts/test_'+test+'.py')
-    for test in ['power_bank_finder','devices','support_render','ownership','ownership_render','iphone','saved','flagship_markup']:
+    for test in ['catalog','directory','power_bank_finder','devices','support_render','ownership','ownership_render','iphone','flagship_markup']:
         run('node','scripts/test_'+test+'.mjs')
     run('node','scripts/test_recall_render.mjs','current')
     run('python3','-B','desks/qa_news.py','--dist')
     if args.refresh_fixtures:
-        for test in ['recall_board','saved_refresh']:
-            run('python3','-B','scripts/test_'+test+'.py')
+        run('python3','-B','scripts/test_recall_board.py')
 print(f'Offline checks passed in {monotonic()-started:.1f} seconds.')

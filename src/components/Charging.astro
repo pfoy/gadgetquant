@@ -1,0 +1,42 @@
+---
+import {charging} from '../lib/charging.mjs';
+const {d}=Astro.props;
+const profile=charging(d);
+---
+<section id="charging">
+  <h2>Will my cable fit?</h2>
+  <p>{d.name} uses <strong>{profile.port}</strong>. With a USB-C wall adapter, look for a USB-C to {profile.port} cable. <a href={profile.guide}>{d.maker} charging guide</a> · Checked December 15, 2026.</p>
+  <div id="kit" hidden data-port={profile.port} data-maker={profile.maker}>
+    <label>Adapter socket <select id="socket"><option>USB-C</option><option>USB-A</option></select></label>
+    <label>Cable from adapter to phone <select id="cable">
+      {['USB-C','USB-A'].map(from=>['USB-C','Lightning'].map(to=><option value={from+'/'+to} selected={from==='USB-C'&&to===profile.port}>{from} to {to}</option>))}
+    </select></label>
+    <label>Adapter label <select id="mode">
+      <option value="other">Other or unknown</option>
+      <option value="pd">20W USB PD</option>
+      <option value="pps">30W PPS</option>
+    </select></label>
+    <p role="status" id="fit"></p>
+  </div>
+  <p>These examples cover direct wired connections. The adapter rating alone cannot predict charging time, data speed, display support or accessory condition.</p>
+</section>
+<script>
+  import {checkKit} from '../lib/charging.mjs';
+  const kit=document.querySelector<HTMLElement>('#kit')!;
+  const choice=(id:string)=>kit.querySelector<HTMLSelectElement>('#'+id)!.value;
+  function show(){
+    const socket=choice('socket');
+    const mode=kit.querySelector<HTMLSelectElement>('#mode')!;
+    mode.disabled=socket==='USB-A';
+    if(mode.disabled) mode.value='other';
+    document.getElementById('fit')!.textContent=checkKit(kit.dataset,socket,choice('cable'),mode.value);
+  }
+  kit.hidden=false;
+  kit.onchange=show;
+  show();
+</script>
+<style>
+  label{display:inline-block;margin:4px 12px 4px 0;max-width:100%}
+  select{display:block;font:inherit;padding:.5rem;max-width:100%}
+  #fit{font-weight:700}
+</style>

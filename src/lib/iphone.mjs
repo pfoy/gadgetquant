@@ -50,3 +50,28 @@ export const priceHistory=launches.map(event=>({
     'gq-0003':null,
   }[event.id],
 }));
+
+// Older announcements have different storage tiers. Keep comparison cohorts separate.
+export const profilePrices=[
+  ...priceHistory,
+  ...[
+    ['gq-0008','2019-09-10',64,699,'apple-introduces-dual-camera-iphone-11',null],
+    ['gq-0007','2020-10-13',64,799,'apple-announces-iphone-12-and-iphone-12-mini-a-new-era-for-iphone-with-5g','Includes a $30 AT&T or Verizon activation discount.'],
+    ['gq-0006','2021-09-14',128,799,'apple-introduces-iphone-13-and-iphone-13-mini','Includes a $30 carrier activation discount.']
+  ].map(([id,date,gb,amount,slug,activation])=>({
+    id,date,gb,amount,activation,seller:'Apple',market:'US',condition:'New',currency:'USD',
+    checked:'2026-12-15',tax:null,bundle:null,
+    source:'https://www.apple.com/newsroom/'+date.slice(0,7).replace('-','/')+'/'+slug+'/'
+  }))
+];
+
+export const profileSpecs=[
+  ...phones,
+  ...[
+    ['gq-0008',111865,828,1792,17],
+    ['gq-0007',111876,1170,2532,17],
+    ['gq-0006',111872,1170,2532,19],
+  ].map(([id,page,width,height,playback])=>({
+    id,width,height,playback,diagonal:6.06,specs:'https://support.apple.com/en-us/'+page,
+  }))
+];

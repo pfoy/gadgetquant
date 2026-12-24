@@ -1,6 +1,6 @@
 import { byId } from './devices.mjs';
 
-export const checked = '2026-12-14';
+export const checked = '2026-12-15';
 export const sources = {
   ios:'https://support.apple.com/en-us/100100',
   pixelPolicy:'https://support.google.com/pixelphone/answer/4457705?hl=en',
@@ -38,6 +38,12 @@ export const observations = [
     releases:[{date:'2026-10-21',version:'S921U1UEU6EZIF',scope:'SM-S921U1 only. The retail SKU above has no confirmed firmware match.',source:'galaxyRelease'}],
   },
 ];
+
+observations.push({
+  ...observations[0], ids:['gq-0001','gq-0002','gq-0003','gq-0006','gq-0007','gq-0008'],
+  checked:'2026-12-15',
+  releases:[{date:'2026-12-14',version:'iOS 27.3',scope:'iPhone 11 and later',source:'ios'}, ...observations[0].releases],
+});
 
 export const galaxyHistory = [
   {year:2023, model:'Galaxy S23 series',os:4,security:5,source:'s23'},

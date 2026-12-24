@@ -1,0 +1,47 @@
+---
+import DevicePlan from '../../components/DevicePlan.astro';
+import Charging from '../../components/Charging.astro';
+import Offer from '../../components/Offer.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {devices} from '../../lib/devices.mjs';
+import {profileSpecs,profilePrices} from '../../lib/iphone.mjs';
+import {supportFor,sources} from '../../lib/support.mjs';
+export function getStaticPaths(){
+  return devices.map(d=>({params:{id:d.id},props:{d}}));
+}
+const {d}=Astro.props;
+const policy=supportFor(d.id)!;
+const release=policy.releases[0];
+const specs=profileSpecs.find(p=>p.id===d.id);
+const price=profilePrices.find(p=>p.id===d.id);
+const code=d.model??d.sku;
+---
+<BaseLayout title={d.name+' '+code+' ownership guide'} description={'Check '+d.name+' '+code+' US support evidence, charging equipment and repair costs before buying or upgrading.'}>
+  <header class="page-header">
+    <p class="eyebrow"><a href="/devices/">Device directory</a> / US / {d.maker}</p>
+    <h1>{d.name}</h1>
+    <p class="lead">{d.model?'Model':'Retail SKU'} <strong>{code}</strong> · {d.variant}</p>
+    <a href={d.source}>Verify the identifier</a> · Reviewed {d.checked}
+  </header>
+  {specs && <p>{specs.diagonal}″ full rectangle · {specs.width} × {specs.height} · up to {specs.playback} hours of video playback · <a href={specs.specs}>Apple specifications</a> {specs.port && <a href={'/iphone-comparison/#'+d.id}>Compare generations</a>}</p>}
+  {d.id==='gq-0004' && <p>6.3″ OLED · 1080 × 2400 · up to 90 Hz · <a href={d.source}>Google specifications</a></p>}
+  {d.id==='gq-0005' && <p>6.2″ FHD+ full rectangle · 6.0″ accounting for rounded corners · <a href="https://news.samsung.com/global/enter-the-new-era-of-mobile-ai-with-samsung-galaxy-s24-series">Samsung base model specifications</a></p>}
+  <nav aria-label="On this page"><a href="#support">Support</a> · <a href="#charging">Charging</a> · <a href="#plan">Repair or replace</a> · <a href="#buy">Buying costs</a></nav>
+  <section id="support">
+    <h2>How long could I keep it?</h2>
+    <p>{policy.promise} {policy.basis}</p>
+    <p><a href={sources[release.source]}>{release.version}</a> · {release.date} · {release.scope}</p>
+    <p>This release is an example. Check your installed version and carrier separately. <a href={'/security/phone-support/#'+d.id}>Policy sources and release history</a> · Reviewed {policy.checked}</p>
+  </section>
+  <Charging d={d}/>
+  <DevicePlan d={d}/>
+  <h2 id="buy">Before you buy</h2>
+  {price ? <p><a href={price.source}>Apple’s US announcement on {price.date}</a> listed a starting price of <strong>${price.amount}</strong> for a new {price.gb} GB {d.name}. {price.activation??'Activation terms unverified.'} Tax and bundle details are unknown. This historical figure cannot establish today’s used value. Reviewed {price.checked}.</p> : <p>No reviewed launch price for this variant. Use an actual seller quote.</p>}
+  <Offer d={d}/>
+  <p>Phone recalls are outside our model index. Check <a href="https://www.cpsc.gov/Recalls">CPSC</a> and the manufacturer for notices.</p>
+</BaseLayout>
+<style>
+  section{margin:1.6rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid var(--border);border-radius:16px}
+  section h2{margin-top:0}
+  strong{overflow-wrap:anywhere}
+</style>

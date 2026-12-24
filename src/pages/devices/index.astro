@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {devices} from '../../lib/devices.mjs';
+import {batteryIndex,speakerFamily,labelDetail,manufacturerGroup,ageLabel} from '../../lib/catalog.mjs';
+import {notices,asOf} from '../../data/power_bank_notices.json';
+const banks=batteryIndex(notices);
+---
+<BaseLayout title="Device directory" description="Look up a US phone model or a battery pack code to check support, charging and official notices.">
+  <header class="page-header">
+    <p class="eyebrow">Ownership desk / United States</p>
+    <h1>Find your device</h1>
+    <p class="lead">Start with the model printed on the product or listed in Settings. Leave out serial numbers and personal details.</p>
+  </header>
+  <div id="filters" hidden>
+    <label>Brand, model or code <input type="search" id="lookup" autocomplete="off" maxlength="60" placeholder="Pixel 7, A2482 or E33A"/></label>
+    <label>Show <select id="category"><option value="">All devices</option><option value="phone">Phones</option><option value="pack">Batteries, speakers, equipment and e-bikes</option></select></label>
+    <p role="status" id="count"></p>
+  </div>
+  <p>Coverage is limited. A missing code gives no assurance of safety. Check <a href="https://www.cpsc.gov/Recalls">CPSC</a> and the manufacturer directly.</p>
+  <h2>US phones</h2>
+  <div class="grid">
+    {devices.map(d=><a data-kind="phone" href={'/devices/'+d.id+'/'}><small>{d.maker}</small> <strong>{d.name}</strong> {d.model??d.sku} · {d.variant}</a>)}
+  </div>
+  <h2>Battery, speaker, equipment and e-bike codes in CPSC notices</h2>
+  <p>Snapshot {asOf} · {ageLabel(asOf,new Date().toISOString())} Open a code to check brand and scope. Notebook searches can return a manufacturer’s entire list. Confirm the battery label separately. For other cases use the <a href="/recalls/power-bank-recalls/">full finder</a>.</p>
+  {banks.map(b=><details data-kind="pack" data-notebooks={b.rows.map(n=>manufacturerGroup(n,b.code)?.notebooks.join(' ')).join(' ')||undefined}>
+    <summary>{b.kind} {b.code} · {b.brands.join(' / ')} {b.rows.map(n=>n.label?.bose?.systems)} {b.rows.map(n=>speakerFamily(n.label,b.code)?.[1].name)} {b.rows.map(n=>n.label?.applianceCheck?.appliances[b.code])}{b.rows.map(n=>n.label?.weeks?.[b.code] && ' · '+n.label.weeks[b.code].series.join(', '))}</summary>
+    {b.brands.length>1 && <strong>Shared code. Match the brand before checking each notice.</strong>}
+    {b.rows.map(n=><p><a href={n.url}>{n.number} · {n.brand} · {n.product}</a> ({n.date}) {labelDetail(n,b.code)}<br/>{n.action} {n.note}</p>)}
+    {b.linked.size>0 && <aside><strong>Related cases with separate coverage</strong>
+      {[...b.linked.values()].map(n=><p><a href={n.url}>{n.number} · {n.product}</a> · {n.models.join(', ')||'No indexed code'}</p>)}
+    </aside>}
+    {b.rows.some(n=>n.label?.bose) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check the Bose battery prefix</a></p>}
+    {b.rows.some(n=>n.label?.audio) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Find the Anker serial checker</a></p>}
+    {b.rows.some(n=>n.label?.sprayers) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check the sprayer and battery case</a></p>}
+    {b.rows.some(n=>n.label?.drPower) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check the LiPRO pack and refund schedule</a></p>}
+    {b.rows.some(n=>n.label?.bikes) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code.replaceAll(' ','_')}>Compare e-bike and battery models</a></p>}
+    {b.rows.some(n=>n.label?.applianceCheck) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check the battery date prefix</a></p>}
+    {b.rows.some(n=>n.label?.groups) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Compare this manufacturer’s notebook and battery lists</a></p>}
+    {b.rows.some(n=>n.label?.weeks) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check this pack’s notebook series and week code</a></p>}
+    {b.rows.some(n=>n.label?.lots) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check this part’s lot and date codes</a></p>}
+  </details>)}
+</BaseLayout>
+<script>
+  const query=document.querySelector<HTMLInputElement>('#lookup')!;
+  const category=document.querySelector<HTMLSelectElement>('#category')!;
+  const rows=Array.from(document.querySelectorAll<HTMLElement>('[data-kind]'));
+  function filter(){
+    const term=query.value.trim().toLowerCase();
+    let count=0;
+    for(const row of rows){
+      const label=row.querySelector('summary')??row;
+      row.hidden=!!(category.value && category.value!==row.dataset.kind) || !(label.textContent+' '+(row.dataset.notebooks??'')).toLowerCase().includes(term);
+      if(!row.hidden) count++;
+    }
+    document.getElementById('count')!.textContent=count?count+' results · Confirm the full identifier.':'No match. Try a shorter name or check the official directory.';
+  }
+  query.oninput=category.onchange=filter;
+  document.getElementById('filters')!.hidden=false;
+  filter();
+</script>
+<style>
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:12px}
+  .grid a,details,#filters{padding:1rem;border:1px solid var(--border);border-radius:12px;overflow-wrap:anywhere}
+  strong,small{display:block}
+  strong{font-size:1.25rem}
+  summary{cursor:pointer;font-weight:600}
+  details{margin-bottom:8px}
+  label{display:inline-block;margin-right:12px;max-width:100%}
+  input,select{display:block;font:inherit;max-width:100%;padding:.65rem}
+  [hidden]{display:none!important}
+</style>

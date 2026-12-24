@@ -1,9 +1,10 @@
+import {devices} from '../src/lib/devices.mjs';
 // Static structure only. Assistive technology, layout and focus require a browser.
 import {readFileSync} from 'node:fs';
 import {parse} from 'parse5';
 import {strict as assert} from 'node:assert';
-const routes=['recalls','recalls/power-bank-recalls','security/kev-stats','security/kev-due-dates',
-  'security/phone-support','iphone-comparison','my-devices','my-devices/offline','calculators/device-tco','companies/aapl'];
+const routes=['devices',...devices.map(d=>'devices/'+d.id),'recalls','recalls/power-bank-recalls','security/kev-stats','security/kev-due-dates',
+  'security/phone-support','iphone-comparison','calculators/device-tco','companies/aapl'];
 for(const route of routes){
   const html=readFileSync('dist/'+route+'/index.html','utf8');
   const nodes=[];

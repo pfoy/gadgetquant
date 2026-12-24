@@ -1,3 +1,4 @@
+import {devices} from '../lib/devices.mjs';
 import type { APIRoute } from 'astro';
 import { CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
@@ -9,9 +10,11 @@ import { GLOSSARY_TERMS } from '../data/glossary';
 export const GET: APIRoute = () => {
   const byVendor = (kevData as any).byVendor || {};
   const items = [
+    {type:'Directory',title:'Device directory',url:'/devices/',excerpt:'Find US phone models and battery codes in recall notices.'},
+    ...devices.map(d=>({type:'Device',title:d.name+' '+(d.model??d.sku),url:'/devices/'+d.id+'/',excerpt:d.maker+' · '+d.variant+' · US support, charging and repair decisions.'})),
     { type: 'Tracker', title: 'CISA Known Exploited Vulnerabilities (KEV) Tracker', url: '/security/', excerpt: `Live federal catalog of ${kevData.totalCount.toLocaleString()} actively exploited CVEs across Apple, Microsoft, Google, Cisco, and Fortinet.` },
     { type: 'Comparison', title: 'iPhone 14, 15 and 16 compared', url: '/iphone-comparison/', excerpt: 'Compare US connectors, storage, battery playback and support.' },
-    { type: 'Tracker', title: 'Phone software support comparison', url: '/security/phone-support/', excerpt: 'Compare iPhone 14, 15, 16, Pixel 7 and Galaxy S24 security update windows and release history.' },
+    { type: 'Tracker', title: 'Phone software support comparison', url: '/security/phone-support/', excerpt: 'Compare iPhone 11 through 16, Pixel 7 and Galaxy S24 security update windows and release history.' },
     { type: 'Tracker', title: 'CISA KEV federal due dates', url: '/security/kev-due-dates/', excerpt: 'Check the next 30 days of federal deadlines and vendor update guidance.' },
     { type: 'Tracker', title: 'CISA KEV statistics by month', url: '/security/kev-stats/', excerpt: 'Track monthly catalog additions, median federal deadline intervals, product labels and known ransomware campaign use.' },
     { type: 'Tracker', title: 'US CPSC Electronics & Battery Recall Tracker', url: '/recalls/', excerpt: 'Search indexed CPSC notices by product, brand or recall number and check the official source.' },

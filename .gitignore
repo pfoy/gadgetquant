@@ -6,3 +6,6 @@ dist/
 
 # Local one-generation rollback copies for recall feeds
 src/data/.recall-backups/
+
+.wrangler/
+__pycache__/

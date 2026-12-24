@@ -13,10 +13,8 @@ assert.deepEqual(Object.keys(inputs).sort(),Object.keys(sample).sort());
 assert(body.includes('$70.00') && body.includes('$230.00'));
 const output={},listeners={};
 const form={elements:{namedItem:key=>inputs[key]},querySelector:()=>output,addEventListener:(event,fn)=>listeners[event]=fn};
-const script=[...html.matchAll(/<script type="module"([^>]*)>(.*?)<\/script>/gs)].map(([,attrs,code])=>{
-  const src=attrs.match(/src="([^"]+)"/);
-  return src?readFileSync('dist'+src[1],'utf8'):code;
-}).find(code=>code.includes('cost-choice'));
+import {renderedModule} from './rendered_module.mjs';
+const script=renderedModule(html,'cost-choice');
 assert(script);
 runInNewContext(script,{document:{querySelector:()=>form},queueMicrotask});
 assert(output.textContent.includes('$160.00'));

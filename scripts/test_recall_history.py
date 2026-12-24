@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import recall_history as ledger
+from power_bank_data import acer_label, sony_label, rowenta_label, vivi_label, dr_power_label, sprayer_label, speaker_label, bose_label
 
 
 def run():
@@ -48,6 +49,90 @@ def run():
         for model in review['models']:
             codes[model].append(n)
     assert {k:v for k,v in codes.items() if len(v)>1} == manifest['collisions']
+    for feed in ('api','directory'):
+        for old,new in [('23 or 24','23 only'),('RH99F2U1','RH99A2U1'),('ZR0097U2','ZR0097U5')]:
+            revised=deepcopy(records['26595']['source'])
+            revised[feed]['Description']=revised[feed]['Description'].replace(old,new)
+            try:
+                rowenta_label(revised)
+            except ValueError as error:
+                assert 'Rowenta' in str(error)
+            else:
+                raise AssertionError('Changed Rowenta scope needs review')
+    for feed in ('api','directory'):
+        revised=deepcopy(records['25391']['source'])
+        revised[feed]['Description']=revised[feed]['Description'].replace('SKD015','SKD014')
+        try:
+            vivi_label(revised)
+        except ValueError as error:
+            assert 'VIVI' in str(error)
+        else:
+            raise AssertionError('Changed battery pairing must be reviewed')
+    for feed in ('api','directory'):
+        for old,new in [('414240','41424'),('T4X3062XENR','T4X3062XEN'),('5.0 Ah','2.5 Ah')]:
+            revised=deepcopy(records['25355']['source'])
+            revised[feed]['Description']=revised[feed]['Description'].replace(old,new)
+            try:
+                dr_power_label(revised)
+            except ValueError as error:
+                assert 'DR Power' in str(error)
+            else:
+                raise AssertionError('Changed DR Power scope must be reviewed')
+    for feed in ('api','directory'):
+        for token in ['083723','086409','17-digit','sold separately','bottom of the battery pack']:
+            revised=deepcopy(records['27065']['source'])
+            revised[feed]['Description']=revised[feed]['Description'].replace(token,'changed')
+            try:
+                bose_label(revised)
+            except ValueError as error:
+                assert 'Bose' in str(error)
+            else:
+                raise AssertionError('Changed Bose evidence needs review')
+        for token in ['A3302031', 'SN Code'] + (['a3102-recall','a3302-recall'] if feed=='directory' else []):
+            revised=deepcopy(records['25056']['source'])
+            revised[feed]['Description']=revised[feed]['Description'].replace(token,'changed')
+            try:
+                speaker_label(revised)
+            except ValueError as error:
+                assert 'speaker' in str(error)
+            else:
+                raise AssertionError('Changed Anker evidence needs review')
+        for old,new in [('VP-20A','PX20A'),('no parting lines','parting lines'),('visible screw heads','hidden screws')]:
+            revised=deepcopy(records['21073']['source'])
+            revised[feed]['Description']=revised[feed]['Description'].replace(old,new)
+            try:
+                sprayer_label(revised)
+            except ValueError as error:
+                assert 'sprayer' in str(error)
+            else:
+                raise AssertionError('Changed sprayer evidence needs review')
+    sony = records['07011']['source']
+    assert len(sony_label(sony)['codes'])==23
+    for feed in ('api','directory'):
+        revised = deepcopy(sony)
+        revised[feed]['Description'] = revised[feed]['Description'].replace('M400/M405','M400')
+        try:
+            sony_label(revised)
+        except ValueError as error:
+            assert 'Sony manufacturer groups' in str(error)
+        else:
+            raise AssertionError('Changed Sony lists must be reviewed')
+    acer = records['07167']['source']
+    assert len(acer_label(acer)['weeks']) == 7
+    # An empty-column shift changes where a reader must look, even if the
+    # part and range text survive intact in the flattened API response.
+    for source, old, new in [
+        ('directory','&nbsp;&nbsp;0521-0545','&nbsp;0521-0545&nbsp;'),
+        ('api','611-619; 621-629','611-629'),
+    ]:
+        revised = deepcopy(acer)
+        revised[source]['Description'] = revised[source]['Description'].replace(old,new)
+        try:
+            acer_label(revised)
+        except ValueError as error:
+            assert 'Review Acer' in str(error)
+        else:
+            raise AssertionError('Changed Acer table must be reviewed')
     assert codes['A1647'] == codes['A1652'] == ['25011','25466']
     assert [records[n]['source']['directory']['Remedy Type'] for n in codes['A1647']] == ['Replace','Refund']
     assert codes['E33A'] == ['25227','26418','26610']

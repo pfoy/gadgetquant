@@ -1,0 +1,48 @@
+---
+const {d}=Astro.props;
+const fields={repair:'Repair total',purchase:'Replacement total before trade',sale:'Current phone sale or trade today',keepResale:'Final resale if kept',newResale:'Final resale if replaced'};
+---
+<section id="plan" data-phone={d.id}>
+  <h2>Plan your next upgrade</h2>
+  {d.id==='gq-0005' && <p><a href="https://www.samsung.com/us/support/cracked-screen-repair/">Samsung US</a> listed $174 for base S24 front-screen repair before tax and fees on December 15, 2026. A damaged frame or other faults can change eligibility. Check warranty coverage and ask for an inspected total.</p>}
+  {d.maker==='Apple' && <p><a href="https://support.apple.com/en-us/106348">Apple’s battery design target</a> for {d.name} is 80% of original capacity after {Number(d.generation)>=15?'1,000':'500'} complete cycles under ideal conditions. Check battery health and service recommendations in Settings. Actual wear varies and the cycle count alone cannot predict when to replace a battery.</p>}
+  <div class="inputs" hidden>
+    <label>Months to keep the phone <input id="months" type="number" value="24" min="1" max="120" required/></label>
+    {Object.entries(fields).map(([id,label])=><label>{label} ($)<input type="text" inputmode="decimal" data-cost={id} value={['repair','purchase'].includes(id)?'':'0'} autocomplete="off"/></label>)}
+  </div>
+  <p>Use all-in US dollar amounts including taxes, fees and financing. Count sale proceeds once. Final resale means what you expect to receive at the end of the selected period. Leave it at zero to ignore resale.</p>
+  <p role="status" id="projection"></p>
+  <a href="/calculators/device-tco/#decision">Compare insurance, financing and taxes separately</a>
+  <noscript>Use the policy evidence above and compare the month you plan to upgrade with the published window.</noscript>
+</section>
+<script>
+  import {supportFor} from '../lib/support.mjs';
+  import {horizon,repairPlan,describePlan} from '../lib/decision.mjs';
+  const root=document.querySelector<HTMLElement>('#plan')!;
+  const controls=root.querySelector<HTMLElement>('.inputs')!;
+  const costs=Array.from(controls.querySelectorAll<HTMLInputElement>('[data-cost]'));
+  const policy=supportFor(root.dataset.phone)!;
+  function refresh(){
+    const out=document.getElementById('projection')!;
+    try{
+      const months=(document.getElementById('months') as HTMLInputElement).valueAsNumber;
+      const today=new Date().toISOString().slice(0,10);
+      out.textContent=horizon(policy,months,today);
+      try{
+        const values=Object.fromEntries(costs.map(field=>[field.dataset.cost,field.value.trim()]));
+        out.textContent+='\n'+describePlan(repairPlan(months,values));
+      }catch{out.textContent+='\nEnter both quotes and all resale values from $0 to $1,000,000 with up to two decimals.'}
+    }catch{out.textContent='Enter whole months from 1 to 120.'}
+  }
+  controls.oninput=refresh;
+  controls.hidden=false;
+  refresh();
+</script>
+<style>
+  #plan{background:#f3f5ff;color:#191d3a;padding:clamp(16px,4vw,36px);border-radius:16px;margin-block:24px}
+  h2{margin-top:0;color:inherit}
+  .inputs:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+  input{font:inherit;width:100%;padding:.55rem;border-radius:6px;border:1px solid #676d88;box-sizing:border-box}
+  label{font-weight:600}
+  #projection{white-space:pre-line;font-weight:600}
+</style>

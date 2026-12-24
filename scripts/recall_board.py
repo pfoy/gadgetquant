@@ -81,4 +81,4 @@ def install(path, data):
         from .recall_snapshots import replace
     else:
         from recall_snapshots import replace
-    replace(path, json.dumps(data, ensure_ascii=False, indent=2).encode(), validate=validate_refresh)
+    replace(path, json.dumps(data, ensure_ascii=False, indent=2).replace('—',r'\u2014').encode(), validate=validate_refresh)

@@ -13,7 +13,7 @@ Use one relevant GadgetQuant link when it helps the reader act on a story. Check
 | OS | A phone is included in a software rollout | Compare [phone support windows](/security/phone-support/) and check whether the manufacturer has committed to another year. |
 | Earnings | A quarterly report cites R&D spending | Review [Apple’s annual investment history](/companies/aapl/#annual-history) for the fiscal periods and filed amounts. |
 
-For a story specifically about following future changes, [My devices](/my-devices/) can replace the example link. Remind readers to return for updates. Selections stay in their browser. The tool cannot monitor in the background. Avoid putting a reader’s identifiers into a URL.
+For model identification, link to the [device directory](/devices/). Keep serial numbers out of URLs.
 
 For safety reporting, lead with the official instructions and verification route. A search result cannot establish an individual unit’s eligibility. For security reporting, identify the software branch and distinguish federal timing from personal advice. Keep prices and affiliate links away from both decisions.
 

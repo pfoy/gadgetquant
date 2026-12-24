@@ -1,0 +1,44 @@
+---
+const {d}=Astro.props;
+const entries={price:'Full device price',extras:'Tax, fees, interest and repairs',trade:'Immediate trade credit',plan:'Extra plan cost per month',credit:'Monthly bill credit',exit:'Early exit fees'};
+---
+<details>
+  <summary>What would a carrier offer actually cost?</summary>
+  <p>Count the entire phone price even if paid over time. Add only the plan premium over what you would otherwise spend. Keep instant trade value separate from future bill credits. Assume equal monthly credits that stop when you leave. Check your contract for payoff terms and clawbacks.</p>
+  <div id="quote" hidden>
+    {Object.entries(entries).map(([key,title])=><label>{title} ($)<input inputmode="decimal" data-key={key} autocomplete="off" value={key==='price'?'':'0'}/></label>)}
+    <label>Credit term in months <input id="term" type="number" min="1" max="120" value="24"/></label>
+    <label>Months before leaving <input id="stay" type="number" min="0" max="120" value="12"/></label>
+  </div>
+  <p role="status" id="totals"></p>
+  <noscript>Add extra monthly costs and subtract earned credits for each month you stay.</noscript>
+</details>
+ {d.maker==='Apple' && <details>
+  <summary>Inspect a used {d.name}</summary>
+  <p>Skip the purchase if Activation Lock is on. Have the seller clear it before paying. This checklist stays on this page.</p>
+  {['Confirm the seller’s return policy and inspection period.','Verify the phone can be activated without the previous owner.','Check carrier restrictions and Parts and Service History under Settings → General → About.','Review battery health and any service messages.','Inspect the screen and connector. Test charging, cameras, buttons, microphone and speakers.'].map(item=><p><label><input type="checkbox" autocomplete="off"/> {item}</label></p>)}
+  <a href="https://support.apple.com/en-us/104999">Apple’s preowned inspection guide</a>
+</details>}
+<script>
+  import {offer} from '../lib/decision.mjs';
+  import {money} from '../lib/ownership.mjs';
+  const form=document.querySelector<HTMLElement>('#quote')!;
+  const totals=document.getElementById('totals')!;
+  const months=(id:string)=>form.querySelector<HTMLInputElement>('#'+id)!.valueAsNumber;
+  function update(){
+    try{
+      const data=Object.fromEntries(Array.from(form.querySelectorAll<HTMLInputElement>('[data-key]'),n=>[n.dataset.key,n.value.trim()]));
+      const v=offer(data,months('term'),months('stay'));
+      totals.textContent='Before monthly adjustments '+money(v.base)+' · Full term '+money(v.full)+' · Leaving after '+months('stay')+' months '+money(v.early)+' (includes exit fees). Credits forgone '+money(v.lost)+'.';
+    }catch{totals.textContent='Enter nonnegative dollar amounts up to $1,000,000 with at most two decimals. Choose a term of 1–120 whole months and a departure within that term.'}
+  }
+  form.oninput=update;
+  form.hidden=false;
+  update();
+</script>
+<style>
+  details{padding:1rem 0;border-top:1px solid var(--border)}
+  summary{cursor:pointer;font-weight:700}
+  #quote:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+  #quote input{font:inherit;padding:.45rem;box-sizing:border-box;width:100%}
+</style>

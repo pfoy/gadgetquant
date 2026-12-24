@@ -1,3 +1,4 @@
+import {devices} from '../lib/devices.mjs';
 import type { APIRoute } from 'astro';
 import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
@@ -8,6 +9,8 @@ import { GLOSSARY_TERMS } from '../data/glossary';
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
   const staticUrls = [
+    '/devices/',
+    ...devices.map(d=>'/devices/'+d.id+'/'),
     '/',
     '/security/',
     '/iphone-comparison/',

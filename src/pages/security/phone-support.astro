@@ -20,7 +20,7 @@ function duration(month:string|null) {
     <h1>{title}</h1>
     <p class="lead">Buying a used phone does not restart its update clock. Compare the time left under each documented security commitment, then check the exact model and release history below.</p>
   </header>
-  <p><a href="/my-devices/">Save a model in this browser and review changes</a></p>
+  <p><a href="/devices/">Browse device guides</a></p>
   <table>
     <caption>Security commitments as of {checked}</caption>
     <thead><tr><th>Phone</th><th>Policy month</th><th>Time left</th></tr></thead>
@@ -36,12 +36,13 @@ function duration(month:string|null) {
   <p>Match the public model number or retail code before using these details. The pilot covers selected US configurations. Hardware revisions are unknown. A different radio, carrier or regional version can have a different rollout. Keep your serial number and IMEI private.</p>
   <div class="cards">
     {rows.map(d=><article id={d.id}>
+      <a href={'/devices/'+d.id+'/'}>Open ownership guide</a>
       <h3>{d.name}</h3>
       <p>{d.variant} · <a href={d.source}>{d.model?'Model':'SKU'} {d.model ?? d.sku}</a></p>
       <p>{d.policy.promise} {d.policy.basis}</p>
       <p><strong>Cadence</strong> · {d.policy.cadence}</p>
       <p><strong>Confirmed end of service</strong> · {d.policy.end ?? 'Unknown'}</p>
-      <h4>Last release we verified</h4>
+      <h4>Verified release examples</h4>
       {d.policy.releases.map(r=><p><time datetime={r.date}>{r.date}</time> · <a href={sources[r.source]}>{r.version}</a><br/>{r.scope}</p>)}
       <footer>{d.policy.policySources.map(k=><a href={sources[k]}>{labels[k]}</a>)}</footer>
     </article>)}

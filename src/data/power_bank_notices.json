@@ -75,9 +75,9 @@
       "company": "Bose Corporation, of Framingham, Massachusetts",
       "url": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Bose",
       "models": [],
-      "note": "Serial prefix restrictions apply. Check the complete list.",
+      "note": "Check the first six digits of the 17-digit battery serial, including on separately purchased packs. Stop using affected packs immediately. Follow Bose removal instructions and request a free replacement.",
       "dateCodes": {},
       "units": "About 634,759 (In addition, about 35,400 were sold in Canada)",
       "hazard": "The recalled lithium-ion battery packs can overheat and ignite, posing a risk of injury from fire and overheating hazards.",
@@ -86,7 +86,25 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Battery serial prefix",
+        "location": "Below the barcode on the bottom of the battery pack",
+        "codes": [
+          "083723",
+          "078352",
+          "084105",
+          "078591",
+          "078592",
+          "084106",
+          "086409"
+        ],
+        "bose": {
+          "systems": "S1 Pro and S1 Pro+",
+          "url": "https://www.bose.com/support/s1-battery-recall"
+        },
+        "reviewed": "2026-12-18"
+      }
     },
     {
       "number": "27-056",
@@ -229,9 +247,9 @@
       "company": "Groupe SEB USA dba Rowenta USA, of Parsippany, New Jersey",
       "url": "https://www.cpsc.gov/Recalls/2026/Rowenta-Recalls-Cordless-Vacuum-Cleaners-Due-to-Risk-of-Serious-Injury-from-fire-and-Burn-Hazards",
       "scope": "bundled pack",
-      "brand": "",
+      "brand": "Rowenta",
       "models": [],
-      "note": "",
+      "note": "Stop using the recalled vacuum immediately. Batteries were also sold separately. Rowenta verifies the battery label before providing a free replacement.",
       "dateCodes": {},
       "units": "About 3,660",
       "hazard": "The recalled lithium-ion battery in the vacuum cleaner can overheat and ignite, posing a risk of serious injury from fire and burn hazards.",
@@ -240,7 +258,29 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Vacuum or battery model",
+        "location": "Check the back of the battery",
+        "codes": [
+          "RH99A2U1",
+          "RH99F2U1",
+          "ZR0097U2"
+        ],
+        "applianceCheck": {
+          "appliances": {
+            "RH99A2U1": "X-Force Flex 14.60 Animal",
+            "RH99F2U1": "X-Force Flex 15.60 Animal"
+          },
+          "battery": "ZR0097U2",
+          "prefixes": [
+            "23",
+            "24"
+          ],
+          "campaign": "https://www.rowentausa.com/recall-campaign-xforce"
+        },
+        "reviewed": "2026-12-16"
+      }
     },
     {
       "number": "26-575",
@@ -600,9 +640,9 @@
       "company": "Guangzhou Plenty Bicycle Co., Ltd., of China  Shenzhen Binxin Household Co., Ltd., d/b/a VIVI E-bikes, of China",
       "url": "https://www.cpsc.gov/Recalls/2025/VIVI-E-Bikes-Lithium-ion-Batteries-Sold-with-VIVI-E-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-or-Death-Sold-by-VIVI",
       "scope": "bundled pack",
-      "brand": "",
+      "brand": "VIVI",
       "models": [],
-      "note": "",
+      "note": "Stop using e-bikes with recalled batteries immediately. Contact VIVI before disposal to confirm eligibility and learn what disposal proof you need for a free battery and charger.",
       "dateCodes": {},
       "units": "About 24,000",
       "hazard": "The recalled lithium-ion batteries can overheat, posing fire and burn hazards.",
@@ -611,7 +651,154 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "E-bike or battery model",
+        "location": "Check the sales order or frame and the label on the battery",
+        "codes": [
+          "C26",
+          "MT20",
+          "Z3",
+          "M026SH",
+          "H6",
+          "H7",
+          "MT26H",
+          "26LGB",
+          "M026TGB",
+          "MT26G",
+          "FM20",
+          "F20",
+          "S3",
+          "Z1",
+          "Z2",
+          "36V-10.4AH-374.4WH",
+          "36V-8AH-288WH",
+          "36V-8AH-300WH",
+          "EB360808L",
+          "EB360817E",
+          "EB3608B2S",
+          "EB3608B4S",
+          "EB3608C0B",
+          "EB3610C5B",
+          "EB3610D0B",
+          "SKD011",
+          "SKD014",
+          "SKD015",
+          "SKD036008009A",
+          "SKD036008016A",
+          "SKD036010003A",
+          "TC-TT011005B",
+          "TCRFD011004JB",
+          "TCRFD021004006",
+          "TCRFD031004006",
+          "TCRFD111005YY",
+          "TCRFD181004JB",
+          "TT09F01",
+          "TTTT07F01",
+          "WT0260",
+          "WT0261",
+          "WT0289",
+          "ZBL-36V10.4AH LH",
+          "ZBL-36V10AH",
+          "ZBL-36V8AH",
+          "ZBL-36V8AH ZK",
+          "ZBL-36V8AH288WH",
+          "ZBL-36V8AH288WH ZK",
+          "ZBL10SP36V8AH"
+        ],
+        "bikes": {
+          "C26": [
+            "WT0261",
+            "36V-8AH-288WH",
+            "ZBL-36V8AH ZK",
+            "SKD015",
+            "EB3608C0B"
+          ],
+          "MT20": [
+            "WT0261",
+            "SKD014",
+            "ZBL-36V10.4AH LH"
+          ],
+          "Z3": [
+            "TCRFD111005YY"
+          ],
+          "M026SH": [
+            "36V-8AH-288WH",
+            "ZBL-36V8AH288WH",
+            "ZBL-36V8AH288WH ZK",
+            "EB360817E",
+            "SKD036008016A"
+          ],
+          "H6": [
+            "EB3610D0B",
+            "ZBL-36V10AH",
+            "SKD011",
+            "36V-10.4AH-374.4WH",
+            "SKD036010003A"
+          ],
+          "H7": [
+            "EB3610C5B",
+            "36V-10.4AH-374.4WH"
+          ],
+          "MT26H": [
+            "ZBL-36V8AH ZK"
+          ],
+          "26LGB": [
+            "EB360808L",
+            "36V-8AH-300WH",
+            "36V-8AH-288WH",
+            "WT0260",
+            "SKD036008009A",
+            "ZBL-36V8AH",
+            "ZBL-36V8AH ZK",
+            "ZBL10SP36V8AH"
+          ],
+          "M026TGB": [
+            "EB360808L",
+            "36V-8AH-300WH",
+            "36V-8AH-288WH",
+            "WT0260",
+            "SKD036008009A",
+            "ZBL-36V8AH",
+            "ZBL-36V8AH ZK",
+            "ZBL10SP36V8AH"
+          ],
+          "MT26G": [
+            "EB360808L",
+            "36V-8AH-300WH",
+            "36V-8AH-288WH",
+            "WT0260",
+            "SKD036008009A",
+            "ZBL-36V8AH",
+            "ZBL-36V8AH ZK",
+            "ZBL10SP36V8AH"
+          ],
+          "FM20": [
+            "WT0289",
+            "EB3608B2S",
+            "36V-8AH-288WH"
+          ],
+          "F20": [
+            "36V-8AH-288WH",
+            "EB3608B4S"
+          ],
+          "S3": [
+            "TCRFD021004006",
+            "TCRFD031004006",
+            "TTTT07F01",
+            "TCRFD181004JB",
+            "TCRFD011004JB",
+            "TC-TT011005B"
+          ],
+          "Z1": [
+            "TT09F01"
+          ],
+          "Z2": [
+            "TT09F01"
+          ]
+        },
+        "reviewed": "2026-12-17"
+      }
     },
     {
       "number": "25-390",
@@ -644,9 +831,9 @@
       "company": "Ningbo New Team Import & Export Co. Ltd. (\"Lera\"), of China Generac Power Systems Inc., of Waukesha, Wisconsin",
       "url": "https://www.cpsc.gov/Recalls/2025/DR-Power-Recalls-Lithium-Ion-Battery-Packs-Due-to-Fire-and-Burn-Hazards",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "DR Power",
       "models": [],
-      "note": "The notice lists both 414240 and 41424. Check the label and equipment details with DR Power.",
+      "note": "Stop using recalled packs immediately. The 62 V LiPRO recall covers 5.0 Ah packs and excludes 2.5 Ah packs. DR Power offers an age-based refund for the battery only.",
       "dateCodes": {},
       "units": "About 13,200",
       "hazard": "The recalled battery packs can short-circuit and ignite, posing fire and burn hazards to consumers.",
@@ -655,7 +842,68 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "DR Power identifiers",
+        "location": "Check the capacity on the battery pack",
+        "codes": [
+          "414240",
+          "41424",
+          "524340",
+          "SB11022XEN",
+          "T4X3026XEN",
+          "T4X3062XENR",
+          "CE75021XEN0",
+          "CE77021XEN0"
+        ],
+        "proseCode": "T4X3062XEN",
+        "reviewed": "2026-12-17",
+        "drPower": {
+          "kinds": {
+            "414240": "Standalone pack",
+            "41424": "Battery label",
+            "524340": "Equipment model",
+            "SB11022XEN": "Equipment model",
+            "T4X3026XEN": "Equipment model",
+            "T4X3062XENR": "Equipment model",
+            "CE75021XEN0": "Equipment model",
+            "CE77021XEN0": "Equipment model"
+          },
+          "campaign": "https://www.drpower.com/5AHB-recall",
+          "standalone": "414240",
+          "marking": "41424",
+          "equipment": [
+            "524340",
+            "SB11022XEN",
+            "T4X3026XEN",
+            "T4X3062XENR",
+            "CE75021XEN0",
+            "CE77021XEN0"
+          ],
+          "rates": [
+            [
+              "0–2",
+              100
+            ],
+            [
+              "2–3",
+              75
+            ],
+            [
+              "3–4",
+              60
+            ],
+            [
+              "4–5",
+              40
+            ],
+            [
+              "5+",
+              25
+            ]
+          ]
+        }
+      }
     },
     {
       "number": "25-338",
@@ -943,9 +1191,9 @@
       "company": "Anker Innovations Limited, of Hong Kong",
       "url": "https://www.cpsc.gov/Recalls/2025/Anker-Soundcore-Lithium-Ion-Battery-Powered-Bluetooth-Speakers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-Anker-Innovations",
       "scope": "bundled pack",
-      "brand": "",
+      "brand": "Anker",
       "models": [],
-      "note": "The listed speaker models are hosts. Check the SN Code with Anker.",
+      "note": "Stop using recalled speakers immediately. Power them off and disconnect all chargers and external power. Confirm the SN Code with Anker for a free replacement.",
       "dateCodes": {},
       "units": "About 69,000 (In addition, about 9,764 were sold in Canada)",
       "hazard": "The lithium-ion batteries in the recalled A3102 Anker Soundcore (black) and A3302 PowerConf S3 Bluetooth Speakers can overheat, posing a fire hazard.",
@@ -954,7 +1202,36 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Speaker model",
+        "location": "On the underside of the device",
+        "codes": [
+          "A3102",
+          "A3302",
+          "A3102016",
+          "A3302011",
+          "A3302031"
+        ],
+        "audio": {
+          "A3102": {
+            "name": "Soundcore speaker (black)",
+            "models": [
+              "A3102016"
+            ],
+            "url": "https://us.soundcore.com/pages/a3102-recall"
+          },
+          "A3302": {
+            "name": "PowerConf S3 speakerphone",
+            "models": [
+              "A3302011",
+              "A3302031"
+            ],
+            "url": "https://us.ankerwork.com/pages/a3302-recall"
+          }
+        },
+        "reviewed": "2026-12-17"
+      }
     },
     {
       "number": "25-035",
@@ -964,9 +1241,9 @@
       "company": "Annex Products Pty Ltd., dba Quad Lock, of Australia",
       "url": "https://www.cpsc.gov/Recalls/2025/Quad-Lock-MAG-Battery-Pack-Recalled-Due-to-Fire-Hazard-Imported-by-Quad-Lock",
       "scope": "power bank",
-      "brand": "",
+      "brand": "Quad Lock",
       "models": [],
-      "note": "",
+      "note": "Look for the Quad Lock logo on the front and a model stamp on the back of the black MAG Battery Pack. Stop using it immediately. Photograph the pack for your claim before arranging local disposal for recalled lithium-ion batteries.",
       "dateCodes": {},
       "units": "About 13,700 (In addition, about 1,580 were sold in Canada)",
       "hazard": "The battery pack in the chargers can overheat, posing a fire hazard.",
@@ -975,7 +1252,11 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "identification": [
+        "https://www.cpsc.gov/s3fs-public/MAG-1.png",
+        "https://www.cpsc.gov/s3fs-public/MAG-2.png"
+      ]
     },
     {
       "number": "25-011",
@@ -1433,9 +1714,9 @@
       "company": "Victory Innovations, of Twinsburg, Ohio",
       "url": "https://www.cpsc.gov/Recalls/2021/Victory-Innovations-Recalls-Electrostatic-Sprayers-with-Lithium-ion-Battery-Packs-Due-to-Fire-and-Explosion-Hazards",
       "scope": "bundled pack",
-      "brand": "",
+      "brand": "Victory Innovations and Protexus",
       "models": [],
-      "note": "",
+      "note": "Recalled packs have exposed screw heads and no parting lines on the case. Stop using recalled sprayers immediately and contact Victory Innovations about a replacement.",
       "dateCodes": {},
       "units": "About 405,000 (In addition, 27,000 in Canada)",
       "hazard": "The sprayer’s rechargeable lithium-ion battery pack can overheat and melt, posing a risk of the product catching fire and/or exploding.",
@@ -1444,7 +1725,41 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Battery model",
+        "location": "On the sprayer battery label",
+        "codes": [
+          "VP-20A",
+          "VP-20B",
+          "PX20A",
+          "PX20B"
+        ],
+        "sprayers": {
+          "VP-20A": {
+            "brand": "Victory Innovations",
+            "color": "green and white",
+            "photo": "https://www.cpsc.gov/s3fs-public/6-85203AM.png"
+          },
+          "VP-20B": {
+            "brand": "Victory Innovations",
+            "color": "green and white",
+            "photo": "https://www.cpsc.gov/s3fs-public/6-85203AM.png"
+          },
+          "PX20A": {
+            "brand": "Protexus",
+            "color": "black and white",
+            "photo": "https://www.cpsc.gov/s3fs-public/10-85236AM.png"
+          },
+          "PX20B": {
+            "brand": "Protexus",
+            "color": "black and white",
+            "photo": "https://www.cpsc.gov/s3fs-public/10-85236AM.png"
+          }
+        },
+        "casePhoto": "https://www.cpsc.gov/s3fs-public/7-85213AM.png",
+        "reviewed": "2026-12-17"
+      }
     },
     {
       "number": "21-066",
@@ -1517,7 +1832,7 @@
       "company": "PCNA of New Kensington, Pa., owner of Leedsworld Inc.",
       "url": "https://www.cpsc.gov/Recalls/2020/PCNA-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards",
       "scope": "power bank",
-      "brand": "",
+      "brand": "Spare",
       "models": [],
       "note": "Check PO marking 1813582.",
       "dateCodes": {},
@@ -1528,7 +1843,15 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "PO number",
+        "location": "On the back of the power bank",
+        "codes": [
+          "1813582"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "20-013",
@@ -1538,7 +1861,7 @@
       "company": "Michaels Stores Procurement Co. Inc. (MSPCI), a subsidiary of The Michaels Companies Inc., of Irving, Texas",
       "url": "https://www.cpsc.gov/Recalls/2020/Michaels-Recalls-Tassel-Keychain-Mobile-Power-Banks-Due-to-Fire-and-Burn-Hazards",
       "scope": "power bank",
-      "brand": "",
+      "brand": "Bead Landing",
       "models": [],
       "note": "",
       "dateCodes": {},
@@ -1549,7 +1872,64 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "SKU and UPC",
+        "location": "Match the color and both codes in the CPSC table",
+        "codes": [
+          "545929",
+          "191518582543",
+          "545930",
+          "191518582550",
+          "545931",
+          "191518582567",
+          "545932",
+          "191518582574"
+        ],
+        "pairs": {
+          "545929": {
+            "kind": "SKU",
+            "color": "Black",
+            "other": "191518582543"
+          },
+          "191518582543": {
+            "kind": "UPC",
+            "color": "Black",
+            "other": "545929"
+          },
+          "545930": {
+            "kind": "SKU",
+            "color": "Cream",
+            "other": "191518582550"
+          },
+          "191518582550": {
+            "kind": "UPC",
+            "color": "Cream",
+            "other": "545930"
+          },
+          "545931": {
+            "kind": "SKU",
+            "color": "Blush Pink",
+            "other": "191518582567"
+          },
+          "191518582567": {
+            "kind": "UPC",
+            "color": "Blush Pink",
+            "other": "545931"
+          },
+          "545932": {
+            "kind": "SKU",
+            "color": "Iridescent Blue",
+            "other": "191518582574"
+          },
+          "191518582574": {
+            "kind": "UPC",
+            "color": "Iridescent Blue",
+            "other": "545932"
+          }
+        },
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "19-096",
@@ -1650,7 +2030,7 @@
       "company": "Mizco International Inc., of Avenel, N.J",
       "url": "https://www.cpsc.gov/Recalls/2018/Mizco-International-Recalls-Power-Bank-Charging-Stations-Due-to-Fire-and-Burn-Hazards-Sold-at-The-Container-Store",
       "scope": "mixed power bank notice",
-      "brand": "",
+      "brand": "Digipower",
       "models": [],
       "note": "",
       "dateCodes": {},
@@ -1661,7 +2041,15 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Item number",
+        "location": "On the bottom of the charging station",
+        "codes": [
+          "RF-TRIP"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "18-728",
@@ -1671,7 +2059,7 @@
       "company": "Guoguang Electric Company Limited, of China  Amazon, of Seattle, Wash.",
       "url": "https://www.cpsc.gov/Recalls/2018/Amazon-Recalls-Portable-Power-Banks-Due-to-Fire-and-Chemical-Burn-Hazards-Recall-Alert",
       "scope": "power bank",
-      "brand": "",
+      "brand": "AmazonBasics",
       "models": [],
       "note": "",
       "dateCodes": {},
@@ -1682,7 +2070,20 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Product ID",
+        "location": "On the back of the unit",
+        "codes": [
+          "B00LRK8EVO",
+          "B00LRK8HJ8",
+          "B00LRK8I7O",
+          "B00LRK8IV0",
+          "B00LRK8JDC",
+          "B00ZQ4JQAA"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "18-096",
@@ -1692,9 +2093,9 @@
       "company": "Fujitsu Limited (Computers) Panasonic Corporation (Battery Packs) Fujitsu America Inc., of Sunnyvale, Calif. Fujitsu America Inc., of Sunnyvale, Calif.",
       "url": "https://www.cpsc.gov/Recalls/2018/Fujitsu-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers-and-Workstations-Due-to-Fire-and-Burn-Hazards",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Fujitsu",
       "models": [],
-      "note": "",
+      "note": "Only selected serial ranges qualify. Compare the first and last seven characters privately against the CPSC table for this product number.",
       "dateCodes": {},
       "units": "About 5,800 in the U.S. and 606 in Canada",
       "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards to consumers.",
@@ -1703,7 +2104,17 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Product number",
+        "location": "On the white battery sticker",
+        "codes": [
+          "CP556150-03",
+          "CP579060-01",
+          "CP629458-03"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "18-077",
@@ -2437,7 +2848,7 @@
       "company": "Tumi, of South Plainfield, N.J.",
       "url": "https://www.cpsc.gov/Recalls/2010/Mobile-Power-Packs-Recalled-By-Tumi-Due-to-Fire-Hazard",
       "scope": "power bank",
-      "brand": "",
+      "brand": "Tumi",
       "models": [],
       "note": "",
       "dateCodes": {},
@@ -2448,7 +2859,15 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Style number",
+        "location": "On the packaging",
+        "codes": [
+          "14362"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "09-221",
@@ -2576,9 +2995,9 @@
       "company": "Gateway Inc., of Irvine, Calif.",
       "url": "https://www.cpsc.gov/Recalls/2007/Gateway-Inc-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Gateway",
       "models": [],
-      "note": "",
+      "note": "Check the SMP marking and Gateway 400VTX or 450ROG series in the notice.",
       "dateCodes": {},
       "units": "About 14,000",
       "hazard": "These lithium-ion battery packs can overheat, which could pose a fire hazard to consumers. This is not an internal battery cell defect.",
@@ -2587,7 +3006,16 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Part number",
+        "location": "On the underside of the battery pack, alongside “made by SMP”",
+        "codes": [
+          "6500760",
+          "6500761"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "07-167",
@@ -2597,9 +3025,9 @@
       "company": "Acer Inc., of Taiwan (computers) Sony Energy Devices Corp., of Japan (battery cells) Acer America Corporation, of San Jose, Calif.",
       "url": "https://www.cpsc.gov/Recalls/2007/Acer-America-Corporation-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Acer",
       "models": [],
-      "note": "",
+      "note": "Check the notebook series, pack number and week code together. Use the code location in the CPSC table. Confirm current remedy availability with Acer.",
       "dateCodes": {},
       "units": "About 27,000",
       "hazard": "The lithium-ion batteries can overheat, posing a fire hazard to consumers.",
@@ -2608,7 +3036,79 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Part number",
+        "location": "Battery pack number in the barcode",
+        "codes": [
+          "BT00604001",
+          "BT00804016",
+          "BT00604005",
+          "BT00807010",
+          "BT00604002",
+          "BT00804011",
+          "BTT4807001"
+        ],
+        "weeks": {
+          "BT00604001": {
+            "series": [
+              "TravelMate 321x"
+            ],
+            "position": "On the red sticker",
+            "printed": "0521-0545"
+          },
+          "BT00804016": {
+            "series": [
+              "Aspire 980x"
+            ],
+            "position": "In front of the barcode",
+            "printed": "63V, 63W, 63X, 63Y"
+          },
+          "BT00604005": {
+            "series": [
+              "TravelMate 242x",
+              "TravelMate 330x",
+              "Aspire 556x"
+            ],
+            "position": "Within the barcode",
+            "printed": "601-626"
+          },
+          "BT00807010": {
+            "series": [
+              "TravelMate 561x",
+              "Aspire 930x",
+              "Aspire 941x"
+            ],
+            "position": "Within the barcode",
+            "printed": "614-630"
+          },
+          "BT00604002": {
+            "series": [
+              "TravelMate C20x"
+            ],
+            "position": "In front of the barcode",
+            "printed": "5BR-5BZ; 5C1-5C9; 5CA-5CZ; 611-619; 621-629; 62A"
+          },
+          "BT00804011": {
+            "series": [
+              "TravelMate 422x",
+              "TravelMate 467x",
+              "Aspire 560x",
+              "Aspire 567x"
+            ],
+            "position": "On the red sticker",
+            "printed": "0551-0626"
+          },
+          "BTT4807001": {
+            "series": [
+              "TravelMate 320x"
+            ],
+            "position": "Within the barcode",
+            "printed": "418-552"
+          }
+        },
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "07-118",
@@ -2618,9 +3118,9 @@
       "company": "Sanyo Electric Co. Ltd., of Japan  Lenovo (United States) Inc., of Research Triangle Park, N.C.",
       "url": "https://www.cpsc.gov/Recalls/2007/Lenovo-Recalls-ThinkPad-Notebook-PC-Extended-Life-Batteries-Due-to-Fire-Hazard",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Lenovo",
       "models": [],
-      "note": "",
+      "note": "Check the nine-cell extended-life pack against the ThinkPad models listed by CPSC.",
       "dateCodes": {},
       "units": "About 100,000 battery packs (an additional 105,000 battery packs were sold worldwide)",
       "hazard": "If the battery in the laptop is struck forcefully on the corner, such as from a direct fall to the ground, the battery pack can overheat and pose a fire hazard to users. This is not an internal battery cell defect.",
@@ -2629,7 +3129,15 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Part number",
+        "location": "On the nine-cell battery label, next to FRU P/N",
+        "codes": [
+          "92P1131"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "07-101",
@@ -2639,9 +3147,9 @@
       "company": "JAKKS Pacific Inc., of Malibu, Calif.",
       "url": "https://www.cpsc.gov/Recalls/2007/Battery-Packs-for-Toy-Vehicles-Recalled-by-JAKKS-Pacific-Due-to-Fire-Hazard",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "JAKKS Pacific",
       "models": [],
-      "note": "",
+      "note": "73904 identifies the pack with charger and 73906 the bundle with the XPV toy. The exchange covers the battery pack only.",
       "dateCodes": {},
       "units": "About 245,000",
       "hazard": "The lithium-ion polymer batteries used to charge the toy vehicles can ignite while charging, posing a fire hazard.",
@@ -2650,7 +3158,16 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Item number",
+        "location": "Above the barcode on the packaging",
+        "codes": [
+          "73904",
+          "73906"
+        ],
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "07-011",
@@ -2660,9 +3177,9 @@
       "company": "Sony Energy Devices Corp., of Japan",
       "url": "https://www.cpsc.gov/Recalls/2007/Sony-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Sony cells",
       "models": [],
-      "note": "",
+      "note": "CPSC groups notebooks and batteries by manufacturer without pairing individual models. Ask the notebook manufacturer to confirm coverage and current remedy availability.",
       "dateCodes": {},
       "units": "About 340,000 batteries (an additional 3,080,000 battery packs were sold worldwide)",
       "hazard": "These lithium ion batteries can overheat, posing a fire hazard to consumers.",
@@ -2671,7 +3188,139 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Battery model",
+        "location": "On the battery label",
+        "codes": [
+          "CP229720-01",
+          "CP229725-01",
+          "CP234003-01",
+          "CP234019-01",
+          "CP255100-01",
+          "CP255108-01",
+          "CP267910-01",
+          "CP267915-01",
+          "CP283030-01",
+          "CP293420-01",
+          "916C4610F",
+          "916C4720F",
+          "916C4730F",
+          "916C5010F",
+          "W230",
+          "VGP-BPS3A",
+          "VGP-BPS2B",
+          "PA3191U-4BRS",
+          "PA3356U-2BRS",
+          "PA3475U-1BRS",
+          "PA3191U-5BRS",
+          "PA3356U-3BRS",
+          "PA3476U-1BRS"
+        ],
+        "groups": {
+          "Fujitsu": {
+            "notebooks": [
+              "LifeBook P1510",
+              "LifeBook P1510D",
+              "LifeBook P7120",
+              "LifeBook P7120D",
+              "LifeBook S7020",
+              "LifeBook S7020D",
+              "LifeBook C1320D",
+              "LifeBook Q2010",
+              "LifeBook T4210"
+            ],
+            "batteries": [
+              "CP229720-01",
+              "CP229725-01",
+              "CP234003-01",
+              "CP234019-01",
+              "CP255100-01",
+              "CP255108-01",
+              "CP267910-01",
+              "CP267915-01",
+              "CP283030-01",
+              "CP293420-01"
+            ]
+          },
+          "Gateway": {
+            "notebooks": [
+              "Gateway CX200",
+              "Gateway CX210",
+              "Gateway E100M",
+              "Gateway M250",
+              "Gateway M255",
+              "Gateway M280",
+              "Gateway M285",
+              "Gateway M465",
+              "Gateway M685",
+              "Gateway MP8708",
+              "Gateway NX260",
+              "Gateway NX510",
+              "Gateway NX560",
+              "Gateway NX860",
+              "Gateway NX100",
+              "Gateway MX1025",
+              "Gateway MX6918b",
+              "Gateway MX1020j"
+            ],
+            "batteries": [
+              "916C4610F",
+              "916C4720F",
+              "916C4730F",
+              "916C5010F",
+              "W230"
+            ]
+          },
+          "Sony": {
+            "notebooks": [
+              "Sony VAIO VGN-FE550G",
+              "Sony VAIO VGN-FE570G",
+              "Sony VAIO VGN-T240P",
+              "Sony VAIO VGN-T250",
+              "Sony VAIO VGN-T250P",
+              "Sony VAIO VGN-T260P",
+              "Sony VAIO VGN-T270P",
+              "Sony VAIO VGN-T340P",
+              "Sony VAIO VGN-T350",
+              "Sony VAIO VGN-T350P",
+              "Sony VAIO VGN-T360P",
+              "Sony VAIO VGN-T370P"
+            ],
+            "batteries": [
+              "VGP-BPS3A",
+              "VGP-BPS2B"
+            ]
+          },
+          "Toshiba": {
+            "notebooks": [
+              "Portege M300",
+              "Portege M400",
+              "Portege M405",
+              "Portege S100",
+              "Portege S105",
+              "Qosmio G35",
+              "Satellite R10",
+              "Satellite R15",
+              "Tecra A2",
+              "Tecra M3",
+              "Tecra M4",
+              "Tecra M5",
+              "Tecra M6",
+              "Tecra S3"
+            ],
+            "batteries": [
+              "PA3191U-4BRS",
+              "PA3356U-2BRS",
+              "PA3475U-1BRS",
+              "PA3191U-5BRS",
+              "PA3356U-3BRS",
+              "PA3476U-1BRS"
+            ]
+          }
+        },
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "06-270",
@@ -2842,9 +3491,9 @@
       "company": "Battery-Biz® Inc., of Newbury Park, Calif.",
       "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Battery-Biz-Announce-Recall-of-Notebook-Computer-Batteries",
       "scope": "battery pack",
-      "brand": "",
+      "brand": "Hi-Capacity",
       "models": [],
-      "note": "",
+      "note": "Check all three codes. CPSC lists B-5461 in the table and B5461 in the summary. B-5933 appears only in the table. The B-5942/LI row prints 040 with a final zero. Confirm unclear markings and current remedy availability with CPSC.",
       "dateCodes": {},
       "units": "About 10,000",
       "hazard": "An internal short can cause the battery cells to overheat, posing a fire hazard to consumers.",
@@ -2853,7 +3502,158 @@
       "fields": {},
       "photos": [],
       "related": [],
-      "action": "Recall"
+      "action": "Recall",
+      "label": {
+        "kind": "Part number",
+        "location": "On the main battery label",
+        "codes": [
+          "B-5301",
+          "B-5333",
+          "B-5340",
+          "B-5341",
+          "B-5342",
+          "B-5344",
+          "B-5345",
+          "B-5346",
+          "B-5461",
+          "B-5615",
+          "B-5896",
+          "B-5933",
+          "B-5942/LI"
+        ],
+        "lots": {
+          "B-5301": {
+            "10198": [
+              "04O"
+            ]
+          },
+          "B-5333": {
+            "10098": [
+              "07N",
+              "08N",
+              "09N",
+              "10N",
+              "11N",
+              "12N",
+              "01O",
+              "02O",
+              "03O",
+              "04O"
+            ],
+            "10198": [
+              "07N",
+              "08N",
+              "09N",
+              "10N",
+              "11N"
+            ]
+          },
+          "B-5340": {
+            "10198": [
+              "07N",
+              "08N",
+              "09N",
+              "10N",
+              "11N",
+              "12N",
+              "01O"
+            ]
+          },
+          "B-5341": {
+            "10198": [
+              "04O"
+            ]
+          },
+          "B-5342": {
+            "10098": [
+              "01O",
+              "02O",
+              "03O",
+              "04O"
+            ]
+          },
+          "B-5344": {
+            "10198": [
+              "11N",
+              "12N",
+              "01O",
+              "02O"
+            ]
+          },
+          "B-5345": {
+            "10198": [
+              "08N",
+              "09N",
+              "03O"
+            ]
+          },
+          "B-5346": {
+            "10098": [
+              "01O",
+              "02O",
+              "03O",
+              "04O"
+            ],
+            "10198": [
+              "08N",
+              "09N",
+              "10N"
+            ]
+          },
+          "B-5461": {
+            "10230": [
+              "01N",
+              "02N",
+              "03N",
+              "04N",
+              "05N",
+              "06N",
+              "07N",
+              "08N",
+              "09N",
+              "10N",
+              "11N",
+              "12N"
+            ]
+          },
+          "B-5615": {
+            "10198": [
+              "10N",
+              "11N",
+              "12N",
+              "01O",
+              "02O"
+            ]
+          },
+          "B-5896": {
+            "10198": [
+              "02O"
+            ]
+          },
+          "B-5933": {
+            "10230": [
+              "01N",
+              "02N",
+              "03N",
+              "04N",
+              "05N",
+              "06N",
+              "07N",
+              "08N",
+              "09N"
+            ]
+          },
+          "B-5942/LI": {
+            "10198": [
+              "03O",
+              "040",
+              "05O"
+            ]
+          }
+        },
+        "proseCode": "B5461",
+        "reviewed": "2026-12-15"
+      }
     },
     {
       "number": "05-582",

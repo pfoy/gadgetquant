@@ -12,7 +12,7 @@ const dataset = {
   isBasedOn: directory, dateModified: board.fetchedAt,
   temporalCoverage: `${board.start}/${board.through}`,
 };
-const display = (s?: string) => s?.replaceAll('—', '–');
+const display = (s?: string) => s?.replaceAll('\u2014', '–');
 ---
 <BaseLayout title={title} description={description} jsonLd={dataset}>
   <header class="page-header">

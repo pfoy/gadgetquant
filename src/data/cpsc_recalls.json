@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T14:27:22Z",
+  "fetchedAt": "2026-12-24T11:27:40Z",
   "source": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2026-01-01",
   "start": "2026-01-01",
   "totalCpsc": 576,
@@ -5230,11 +5230,11 @@
         "Images": [
           {
             "URL": "https://www.cpsc.gov/s3fs-public/LANCHEZ1.png",
-            "Caption": "Recalled LANCHEZ electric pressure washer — model KLC-BULL-135C (red)"
+            "Caption": "Recalled LANCHEZ electric pressure washer \u2014 model KLC-BULL-135C (red)"
           },
           {
             "URL": "https://www.cpsc.gov/s3fs-public/LANCHEZ2.jpg",
-            "Caption": "Recalled LANCHEZ electric pressure washer — model KLC-BULL-135C (blue)"
+            "Caption": "Recalled LANCHEZ electric pressure washer \u2014 model KLC-BULL-135C (blue)"
           },
           {
             "URL": "https://www.cpsc.gov/s3fs-public/LANCHEZ3.jpg",
@@ -6470,7 +6470,7 @@
         "Images": [
           {
             "URL": "https://www.cpsc.gov/s3fs-public/yeryork.png",
-            "Caption": "Recalled YERYORK electric pressure washer — model YE-006"
+            "Caption": "Recalled YERYORK electric pressure washer \u2014 model YE-006"
           }
         ],
         "Injuries": [
@@ -15635,7 +15635,7 @@
           },
           {
             "URL": "https://www.cpsc.gov/s3fs-public/Picture16_3.jpg",
-            "Caption": "Recalled Wybot S1 (Front with top cover open—after the filter box has been taken out (to show consumers the location of the serial number label))"
+            "Caption": "Recalled Wybot S1 (Front with top cover open\u2014after the filter box has been taken out (to show consumers the location of the serial number label))"
           },
           {
             "URL": "https://www.cpsc.gov/s3fs-public/Picture17_3.jpg",
