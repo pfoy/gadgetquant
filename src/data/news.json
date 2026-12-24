@@ -1,5 +1,278 @@
 [
   {
+    "slug": "android-handhelds-ship-with-up-to-60-percent-flash-wear-from-reused-ufs",
+    "title": "Android Handhelds Ship With Up to 60% Flash Wear From Reused UFS",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T20:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/android-handheld-ufs-wear.jpg",
+    "imageAlt": "Close-up macro photograph of a surface-mounted flash memory chip on a circuit board",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:1%261_NetXXL_powered_by_FRITZ!_-_Hyundai_HY29F400TT-90_on_mainboard-1830.jpg"
+    },
+    "excerpt": "FlashScope UFS health scans show brand-new Anbernic and Mangmi Android handhelds shipping with 30% to 60% flash wear and 2021-2022 Samsung NAND chips.",
+    "keyTakeaways": [
+      "Using the FlashScope UFS diagnostic tool, buyers discovered brand-new Anbernic and Mangmi Android gaming handhelds reporting 30% to 60% storage lifespan wear out of the box.",
+      "Scanned Anbernic RG 476H units reported 50% to 60% wear on UFS 2.2 chips manufactured in April 2021, while December's RG DDS showed 40% to 50% wear on 2022 Samsung flash.",
+      "Competing Retroid and AYN handhelds tested cleanly at 0% to 10% wear, pointing to salvaged smartphone NAND entering budget supply chains amid the 2026 memory crunch."
+    ],
+    "body": [
+      "Retro gaming enthusiasts have uncovered widespread evidence that several newly released Android emulation handhelds are shipping from the factory with heavily worn, recycled flash storage. Using FlashScope, a non-root diagnostic utility that reads internal UFS health descriptors and SMART counters directly from the storage controller, buyers on r/SBCGaming logged wear levels between 30 percent and 60 percent on unopened units where fresh NAND should report 0 percent to 10 percent.",
+      "The sharpest outliers surfaced across recent Anbernic and Mangmi models. Brand-new Anbernic RG 476H handhelds reported 50 percent to 60 percent flash wear on UFS 2.2 packages carrying April 2021 manufacturing date codes, while the December-released Anbernic RG DDS logged 40 percent to 50 percent wear on November 2022 Samsung UFS silicon. Buyers of the Mangmi Air Y Pro similarly reported 30 percent to 50 percent out-of-the-box wear.",
+      "To rule out a software bug in FlashScope, community testers ran identical scans on rival devices such as the Retroid Pocket Duo and AYN Odin 3 Portal, which consistently reported healthy 0 percent to 10 percent wear levels. That contrast points directly to component suppliers pulling salvaged NAND chips from discarded smartphones to protect margins during late 2026's severe DRAM and flash price spike.",
+      "Because UFS controllers track remaining endurance by program-erase cycles, starting life at 50 percent to 60 percent wear effectively halves a handheld's expected storage longevity before a player installs a single ROM, making post-purchase FlashScope checks a smart first step for budget Android handheld buyers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Community FlashScope UFS Storage Wear Findings Across Android Handhelds",
+          "headers": [
+            "Handheld Model",
+            "Reported Flash Wear",
+            "Observed Storage Notes"
+          ],
+          "rows": [
+            [
+              "Anbernic RG 476H",
+              "50% to 60%",
+              "UFS 2.2 chips dated as far back as April 2021"
+            ],
+            [
+              "Anbernic RG DDS (Dec 2026)",
+              "40% to 50%",
+              "Samsung UFS chips dated November 2022"
+            ],
+            [
+              "Mangmi Air Y Pro",
+              "30% to 50%",
+              "Varies by unit configuration"
+            ],
+            [
+              "Retroid Pocket Duo / AYN Odin 3 Portal",
+              "0% to 10% (Normal)",
+              "Control baseline confirming fresh factory NAND"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: Brand-New Android Handhelds Ship With Up to 60% Flash Wear",
+        "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices"
+      },
+      {
+        "label": "Notebookcheck: User Scans Flag Heavily Worn Storage in New Retro Handhelds",
+        "url": "https://www.notebookcheck.net/User-scans-flag-heavily-worn-storage-in-new-retro-gaming-handhelds-from-popular-brands.1487750.0.html"
+      }
+    ]
+  },
+  {
+    "slug": "scarlett-brings-free-xbox-style-quick-resume-to-windows-handhelds",
+    "title": "Scarlett Brings Free Xbox-Style Quick Resume to Windows Handhelds",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T20:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/scarlett-windows-quick-resume.jpg",
+    "imageAlt": "Windows portable PC gaming handheld photographed from the front",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:AOKZOE_A1.jpg"
+    },
+    "excerpt": "Open-source Windows launcher Scarlett brings automated Xbox-style Quick Resume game suspension, page-file memory offloading, and unified Steam/Epic/Xbox libraries to PC handhelds.",
+    "keyTakeaways": [
+      "Scarlett is a free, open-source, controller-first Windows gaming launcher designed for handheld PCs like the ASUS ROG Ally and Lenovo Legion Go.",
+      "Its headline Quick Resume engine freezes background games and shifts their memory footprint into the Windows page file so players can switch titles without RAM bottlenecks.",
+      "Enhanced Sleep and Adaptive Hibernate features suspend active titles before sleep to curb Windows handheld battery drain, though anti-cheat games and full reboots remain outside its scope."
+    ],
+    "body": [
+      "Windows gaming handhelds have long trailed SteamOS and Xbox consoles in one everyday area: pausing a game mid-level, switching apps or putting the system to sleep, and jumping right back in without crashes or dead batteries. A free, open-source launcher called Scarlett is closing that gap by bringing an automated Xbox-style Quick Resume workflow to Windows handhelds such as the ROG Ally, Legion Go, and living-room PCs.",
+      "Under the hood, Scarlett automates process suspension whenever a player switches away from an active title, freezing the game's execution threads and offloading its working set from active RAM into the Windows page file. That clears system memory for a second game or desktop app without forcing a full save-and-quit cycle.",
+      "Scarlett pairs that suspension engine with a console-style home screen that aggregates Steam, Epic Games, and Xbox libraries alongside Enhanced Sleep and Adaptive Hibernate routines tailored to portable PCs. Safely suspending a running game before entering low-power hibernate cuts overnight sleep drain down to near zero while keeping progress intact upon wake.",
+      "Because Scarlett runs inside standard Windows rather than Xbox's hardware hypervisor, suspended states cannot survive a full Windows reboot, and titles protected by strict kernel anti-cheat or always-online DRM remain incompatible. Still, for single-player backlogs on Windows handhelds, Scarlett delivers one of the cleanest quality-of-life upgrades yet."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Scarlett Open-Source Windows Launcher: Capabilities vs. Known Limits",
+          "headers": [
+            "Feature",
+            "How Scarlett Handles It"
+          ],
+          "rows": [
+            [
+              "Quick Resume",
+              "Freezes inactive game processes and offloads RAM to the Windows page file"
+            ],
+            [
+              "Library Support",
+              "Unified controller-first dashboard for Steam, Epic Games, and Xbox titles"
+            ],
+            [
+              "Handheld Power",
+              "Enhanced Sleep & Adaptive Hibernate freeze games before low-power sleep"
+            ],
+            [
+              "Known Caveats",
+              "Does not survive full Windows reboots; incompatible with strict anti-cheat/live-service games"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Windows Central: Free Windows Launcher Scarlett Brings Xbox-Style Quick Resume",
+        "url": "https://www.windowscentral.com/gaming/pc-gaming/this-free-windows-gaming-launcher-brings-xbox-style-quick-resume-to-pc-handhelds-and-its-just-getting-started"
+      },
+      {
+        "label": "GitHub: Scarlett Open-Source Windows Gaming Launcher",
+        "url": "https://github.com/Eltarras/scarlett"
+      }
+    ]
+  },
+  {
+    "slug": "sk-hynix-commits-10b-to-external-ai-fund-across-2027-installments",
+    "title": "SK Hynix Commits $10B to External AI Fund Across 2027 Installments",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-24T20:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/sk-hynix-10b-ai-fund.jpg",
+    "imageAlt": "SK Hynix DDR5 memory module photographed against a clean neutral surface",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:SK_hynix_16GB_DDR5-5600_UDIMM_HMCG78AGBUA084N_BA.jpg"
+    },
+    "excerpt": "SK Hynix's board approved a $10 billion (13.4 trillion won) surplus-cash commitment to an externally managed AI and semiconductor fund, payable quarterly across 2027.",
+    "keyTakeaways": [
+      "SK Hynix's board approved a $10 billion (~13.4 trillion won) capital commitment on December 23, 2026 to an externally managed AI and semiconductor investment fund.",
+      "The outlay will be funded from record HBM profit surpluses in quarterly cash installments from January through December 2027 without disrupting fab capex or shareholder returns.",
+      "It marks SK Hynix's second $10 billion AI commitment of 2026, targeting adjacent AI data centers, robotics, and autonomous-driving ecosystems."
+    ],
+    "body": [
+      "Flush with record cash flows from surging High Bandwidth Memory (HBM) sales, SK Hynix's board of directors has approved a $10 billion (roughly 13.4 trillion won) commitment to a new externally managed AI and semiconductor investment fund. Approved on December 23, the capital will be deployed in quarterly cash installments spanning January through December 2027 under an independent professional asset manager.",
+      "Rather than pursuing headline M&A directly on its own balance sheet, SK Hynix is channeling surplus cash into a structured fund targeting long-term growth across the broader AI hardware ecosystem, including data-center infrastructure, robotics, and autonomous driving. The commitment marks SK Hynix's second $10 billion AI initiative in 2026, following a US-based AI subsidiary push unveiled in January.",
+      "Crucially for memory buyers and equity holders watching tight global DRAM supply, SK Hynix emphasized that the $10 billion allocation comes strictly out of surplus cash reserves and will not reduce planned factory capacity expansions or alter existing shareholder return programs.",
+      "Paired with its $49.5 million San Jose AI memory testbed announced earlier this week, the fund illustrates how HBM's windfall margins are turning South Korea's memory leader into an active financier of the downstream AI hardware stack."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SK Hynix $10B External AI Fund Structure (Dec 23, 2026 Board Approval)",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Total Commitment",
+              "$10 billion (~13.4 trillion won) from surplus cash"
+            ],
+            [
+              "Disbursement Schedule",
+              "Quarterly cash installments from January to December 2027"
+            ],
+            [
+              "Management Model",
+              "Externally managed by an independent asset manager"
+            ],
+            [
+              "Target Sectors",
+              "AI semiconductors, data centers, robotics, and autonomous driving"
+            ],
+            [
+              "Capex & Dividend Impact",
+              "No disruption to planned fab expansions or shareholder returns"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "KED Global: SK Hynix Commits $10B to External AI Investment Fund",
+        "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612240001"
+      },
+      {
+        "label": "Chosun Biz: SK Hynix Earmarks $10B for AI Ecosystem Expansion in 2027",
+        "url": "https://biz.chosun.com/en/en-it/2026/12/24/GPCOAU4GVZAWBKUCMX4WBJBZCA/"
+      }
+    ]
+  },
+  {
+    "slug": "arm-hackintosh-gains-custom-metal-driver-for-amd-rdna-3-pcie-gpus",
+    "title": "Arm Hackintosh Gains Custom Metal Driver for AMD RDNA 3 PCIe GPUs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-24T20:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/arm-hackintosh-rdna3-metal.jpg",
+    "imageAlt": "Discrete PCIe graphics card circuit board photographed in sharp studio detail",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:ABC1600_Grafikkort.jpg"
+    },
+    "excerpt": "A custom Arm Metal driver called Windfall brings hardware-accelerated AMD Polaris, RDNA 2, and RDNA 3 PCIe GPU support to macOS running on 128-core Ampere Arm workstations.",
+    "keyTakeaways": [
+      "Open-source developers behind Pectin, Project Malum, and the custom 'Windfall' driver demonstrated macOS running on non-Apple Arm workstations with discrete AMD PCIe GPUs.",
+      "Demonstrated by Jeff Geerling on a 128-core Ampere Altra Max System76 Thelio Astra, Windfall unlocks native Metal acceleration across AMD Polaris, RDNA 2, and RDNA 3 cards like the Radeon PRO W7700.",
+      "While certain Metal compute benchmarks outpace native Apple Silicon, the experimental Arm Hackintosh requires disabling SIP and lacks full Safari acceleration and Apple services like iMessage."
+    ],
+    "body": [
+      "Just as Apple's transition away from x86 appeared to spell the final chapter for classic Hackintosh builds, open-source hardware hackers have unlocked a genuine 'Hackintosh 2.0' milestone: running macOS natively on non-Apple Arm workstations with hardware-accelerated discrete AMD RDNA 3 PCIe graphics cards. Demonstrated by hardware creator Jeff Geerling on a 128-core Ampere Altra Max System76 Thelio Astra (alongside earlier Raspberry Pi 5 experiments), the setup relies on community projects including Pectin, Project Malum, and a new native Arm Metal driver named Windfall.",
+      "Since Apple never shipped Arm-native Metal drivers for third-party PCIe GPUs, discrete Radeon cards on Apple Silicon and Arm Linux boards were previously unusable under macOS. Windfall bridges that gap across standard PCIe slots, enabling Metal acceleration for AMD Polaris, RDNA 2 (such as the RX 6700 XT), and RDNA 3 workstation cards including the Radeon PRO W7700.",
+      "In early testing, pairing a 128-core Arm workstation with a full-wattage discrete AMD PCIe GPU delivered Metal compute scores surpassing native Apple Silicon chips in targeted workloads, offering a tantalizing glimpse of what a modular, PCIe-GPU-enabled Mac Pro could have looked like.",
+      "The breakthrough remains strictly experimental: booting Windfall requires disabling System Integrity Protection (SIP), exhibits rendering glitches in apps like Safari, and lacks full support for Apple ecosystem services such as iMessage and Apple Music."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Arm Hackintosh 'Windfall' Metal Driver Technical Snapshot",
+          "headers": [
+            "Component",
+            "Demonstrated Configuration"
+          ],
+          "rows": [
+            [
+              "Host Arm Hardware",
+              "128-core Ampere Altra Max (System76 Thelio Astra) & Raspberry Pi 5"
+            ],
+            [
+              "Custom Graphics Stack",
+              "Windfall native Arm Metal driver + Pectin / Project Malum"
+            ],
+            [
+              "Supported AMD GPUs",
+              "Polaris, RDNA 2 (e.g., RX 6700 XT), and RDNA 3 (e.g., Radeon PRO W7700)"
+            ],
+            [
+              "Current Limitations",
+              "Requires disabling SIP; Safari acceleration glitches; no iMessage/Apple Music"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jeff Geerling: Thelio Astra Arm Hackintosh With AMD GPU and Metal Driver",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+      },
+      {
+        "label": "AppleInsider: 128-Core Arm Hackintosh With AMD RDNA 3 GPU Demonstrated",
+        "url": "https://appleinsider.com/articles/26/12/24/arm-hackintosh-with-128-cores-hints-at-what-mac-pro-could-have-been"
+      }
+    ]
+  },
+  {
     "slug": "ps5-runs-windows-11-natively-with-amd-gpu-drivers-via-pswloader-1-4",
     "title": "PS5 Runs Windows 11 Natively With AMD GPU Drivers via PSWloader 1.4",
     "category": "Devices & Gaming",
