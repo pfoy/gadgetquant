@@ -1,5 +1,278 @@
 [
   {
+    "slug": "microsoft-brings-native-nvme-to-windows-11-cutting-cpu-load-by-45-percent",
+    "title": "Microsoft Brings Native NVMe to Windows 11, Cutting CPU Load by 45%",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T14:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/windows11-native-nvme-ssd.jpg",
+    "imageAlt": "Matte-black M.2 NVMe SSD with copper thermal fins being installed into a dark PC motherboard slot",
+    "excerpt": "Microsoft confirmed its Native NVMe storage stack (nvmedisk.sys) is coming to consumer Windows 11, bypassing legacy SCSI translation to boost IOPS and cut CPU overhead up to 45%.",
+    "keyTakeaways": [
+      "Microsoft confirmed that Windows Server 2025's Native NVMe storage architecture (nvmedisk.sys + StorMQ) is officially heading to consumer Windows 11 builds.",
+      "Eliminating Windows' decades-old SCSI-to-NVMe translation layer slashes storage CPU utilization by up to 45% under heavy I/O and boosts random 4K read performance by 34% to 65%+.",
+      "After blocking unofficial ViveTool registry overrides to protect third-party antivirus and backup filters, Microsoft is rolling out official support via Windows Insider channels."
+    ],
+    "body": [
+      "Microsoft has confirmed it is bringing its Native NVMe storage architecture from Windows Server 2025 to consumer Windows 11 PCs, retiring a decades-old software translation bottleneck that has held back modern PCIe 4.0 and PCIe 5.0 solid-state drives. Historically, Windows routed NVMe commands through a legacy SCSI-emulation disk layer built for mechanical hard drives and SAS arrays, adding lock contention and wasted processor cycles on every random read or write.",
+      "The new stack replaces that detour with a native disk driver (nvmedisk.sys) paired with a multi-queue framework known internally as StorMQ. By letting individual CPU cores manage independent NVMe submission and completion queues directly, Microsoft's benchmarks show storage CPU utilization dropping by up to 45 percent under heavy workloads while peak random IOPS climb by as much as 80 percent on server hardware and 34 percent to 65 percent on client PCIe 4.0/5.0 SSDs.",
+      "Power users briefly unlocked early versions of the native stack on Windows 11 24H2 and 25H2 via ViveTool feature flags, before Microsoft blocked those registry workarounds so third-party endpoint security, encryption, and backup filter drivers could be validated safely against nvmedisk.sys.",
+      "With official client enablement now progressing through Insider testing ahead of wider Windows 11 deployment, gamers, video editors, and laptop owners stand to gain snappier app launches, lower background CPU usage, and improved battery efficiency without buying new storage hardware."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Windows 11 Legacy SCSI Storage Stack vs. Native NVMe (nvmedisk.sys)",
+          "headers": [
+            "Dimension",
+            "Legacy Windows Stack",
+            "Native NVMe (StorMQ)"
+          ],
+          "rows": [
+            [
+              "Disk-Layer Architecture",
+              "SCSI-to-NVMe translation layer",
+              "Direct native driver (nvmedisk.sys)"
+            ],
+            [
+              "Queue Handling",
+              "Shared lock-contended paths",
+              "Per-core independent submission/completion queues"
+            ],
+            [
+              "CPU Utilization (High I/O)",
+              "Baseline",
+              "Up to 45% lower CPU overhead"
+            ],
+            [
+              "Random IOPS Gains",
+              "Baseline",
+              "Up to +80% (server) / +34% to +65% 4K random (client)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "VideoCardz: Microsoft Confirms Native NVMe Driver for Windows 11",
+        "url": "https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11"
+      },
+      {
+        "label": "Tom's Hardware: Windows 11 Native NVMe Performance and Driver Rollout",
+        "url": "https://www.tomshardware.com/software/windows/microsoft-blocks-the-registry-hack-trick-that-unlocked-native-nvme-performance-on-windows-11"
+      }
+    ],
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_review_product.jpg"
+    }
+  },
+  {
+    "slug": "amd-piledriver-and-excavator-cpus-gain-up-to-6-5x-from-ai-gcc-fix",
+    "title": "AMD Piledriver and Excavator CPUs Gain Up to 6.5X From AI GCC Fix",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-24T14:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/amd-piledriver-gcc-patch.jpg",
+    "imageAlt": "Vintage square PGA desktop CPU with gold pins beside a matte-black Linux workstation motherboard",
+    "excerpt": "Four pending AI-assisted GCC patches fix decades-old AVX and vectorization bottlenecks on AMD Piledriver and Excavator CPUs, delivering up to 6.5x speedups in targeted loops.",
+    "keyTakeaways": [
+      "Open-source developer Laurent Wandrebeck submitted four AI-assisted patches to the GCC mailing list targeting AMD's decade-old Piledriver (bdver2) and Excavator (bdver4) CPUs.",
+      "The patches disable costly gather vectorization, split aligned 256-bit stores, adjust vector reassociation width, and reject harmful masked-store loops.",
+      "Benchmarks show store loops jumping 3.1x to 5.4x, Excavator -O3 workloads rising up to 2.0x, and the TSVC vif kernel surging 6.5x without hardware changes."
+    ],
+    "body": [
+      "AMD's decade-old Piledriver and Excavator processors are getting an unexpected software second wind after an open-source developer used an AI assistant to uncover four long-overlooked compiler tuning bugs in the GNU Compiler Collection (GCC). Submitted to the GCC mailing list by developer Laurent Wandrebeck, the four pending patches target AMD's Family 15h Bulldozer-derived microarchitectures (bdver2 and bdver4), unlocking targeted benchmark gains up to 6.5x.",
+      "For years, AMD FX-series desktops and older Excavator APUs suffered steep penalties in modern Linux binaries because their early 256-bit AVX execution units stalled heavily on certain vectorized patterns. By combing through legacy GCC cost models with AI assistance, Wandrebeck pinpointed four counterproductive heuristics that repeatedly fed slow machine-code sequences to those chips.",
+      "The results across synthetic vector suites are striking: disabling gather vectorization on Excavator (bdver4) lifted a 38-case test suite by 1.47x at -O2 and up to 2.0x at -O3; splitting aligned 256-bit stores on Piledriver (bdver2) accelerated store loops by 3.1x to 5.4x while cutting YMM register spills; and rejecting harmful masked-store loops delivered a 6.5x jump on the TSVC vif kernel.",
+      "While Bulldozer-era silicon has long vanished from new retail shelves, thousands of FX-8370E and Excavator boxes still run Linux home servers, lab routers, and budget workstations, showing how AI-aided compiler audits can squeeze measurable free performance out of legacy hardware."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Four Pending AI-Assisted GCC Patches for AMD Family 15h CPUs",
+          "headers": [
+            "Patch",
+            "Target Architecture",
+            "Compiler Change",
+            "Measured Uplift"
+          ],
+          "rows": [
+            [
+              "1/4",
+              "Excavator (bdver4)",
+              "Disable gather vectorization",
+              "1.47x (-O2) to 2.00x (-O3) across 38 tests"
+            ],
+            [
+              "2/4",
+              "Bulldozer base (bdver)",
+              "Set vector FP reassociation width to 2",
+              "Up to 2.2x TSVC reductions; +20% to +33% Durbin"
+            ],
+            [
+              "3/4",
+              "Piledriver (bdver2)",
+              "Split aligned 256-bit AVX stores",
+              "3.1x to 5.4x faster store loops"
+            ],
+            [
+              "4/4",
+              "Piledriver (bdver2)",
+              "Reject counterproductive masked-store loops",
+              "Up to 6.5x on TSVC vif kernel"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: AMD Piledriver and Excavator Gain Up to 6.5X From AI GCC Patches",
+        "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations"
+      }
+    ],
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:220W_(16490492092).jpg"
+    }
+  },
+  {
+    "slug": "entergy-sues-14-landowners-for-power-line-to-meta-50b-ai-complex",
+    "title": "Entergy Sues 14 Landowners for Power Line to Meta $50B AI Complex",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-24T14:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/entergy-meta-hyperion-powerline.jpg",
+    "imageAlt": "Towering 500kV steel electrical transmission pylons crossing green rural Louisiana farmland toward a distant data center",
+    "excerpt": "Louisiana utility Entergy filed eminent domain lawsuits against 14 Lincoln Parish landowners to build a 58-mile, 500kV power line serving Meta's $50B Hyperion AI data center.",
+    "keyTakeaways": [
+      "Utility Entergy filed eminent domain expropriation lawsuits against 14 landowners in Lincoln Parish, Louisiana to route a nearly 58-mile, 500kV transmission line.",
+      "The high-voltage line is designed to feed Meta's massive $50 billion Hyperion AI data-center complex in Richland Parish, whose power draw will dwarf peak demand in New Orleans.",
+      "Families who rejected initial sub-$2,000 easement offers are challenging the takings in court, arguing private AI infrastructure does not qualify as constitutional public use."
+    ],
+    "body": [
+      "Energy utility Entergy has filed eminent domain lawsuits against 14 landowners in Lincoln Parish, Louisiana, seeking to force right-of-way easements across private farms for a nearly 58-mile, 500-kilovolt high-voltage transmission line built to power Meta's $50 billion Hyperion AI data-center complex in neighboring Richland Parish. The dispute is quickly becoming a national flashpoint over how far utilities can stretch eminent domain to feed hyperscale AI electricity demand.",
+      "Court filings show Entergy turned to expropriation after affected families, including six-generation farmland owners, rejected initial easement offers that in some cases came in under $2,000. Property owners and legal advocates are fighting back in court, arguing that seizing private agricultural land to wire power directly to a single private tech giant's AI campus fails the constitutional requirement of serving a genuine public use.",
+      "Entergy and state utility regulators contend the 500kV corridor has been certified in the public interest, arguing it strengthens regional transmission reliability for broader Louisiana ratepayers even as Meta's Hyperion campus is projected to consume more electricity than the peak summer demand of New Orleans.",
+      "As hyperscalers race to deploy multi-gigawatt AI clusters across rural US counties in 2027, the Louisiana court battle will serve as an early legal bellwether for grid permitting, easement payouts, and local resistance to private AI energy infrastructure."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Entergy vs. Lincoln Parish Landowners: Meta Hyperion Transmission Dispute",
+          "headers": [
+            "Element",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Utility & Legal Action",
+              "Entergy expropriation (eminent domain) lawsuits against 14 landowners"
+            ],
+            [
+              "Transmission Project",
+              "Nearly 58-mile, 500kV high-voltage power line in north Louisiana"
+            ],
+            [
+              "Primary Beneficiary",
+              "Meta's $50 billion Hyperion AI data-center complex (Richland Parish)"
+            ],
+            [
+              "Core Legal Dispute",
+              "Whether private AI data-center power qualifies as 'public use'"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Independent: Utility Sues Louisiana Landowners Over Meta AI Power Line",
+        "url": "https://www.independent.co.uk/bulletin/news/data-center-power-lines-eminent-domain-lawsuits-louisiana-b3107291.html"
+      },
+      {
+        "label": "Moneywise: Entergy Sues 14 Families Over Meta $50B Hyperion Power Corridor",
+        "url": "https://moneywise.com/news/top-stories/louisiana-farm-entergy-meta-data-center-power-lines-lawsuit"
+      }
+    ],
+    "imageCredit": {
+      "text": "USDA via Wikimedia Commons (Public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:20111110-OC-AMW-0030_-_Flickr_-_USDAgov.jpg"
+    }
+  },
+  {
+    "slug": "asrock-launches-117-b760-motherboards-pairing-ddr4-with-pcie-5-0",
+    "title": "ASRock Launches $117 B760 Motherboards Pairing DDR4 With PCIe 5.0",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T14:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asrock-b760-ddr4-pcie5.jpg",
+    "imageAlt": "Silver-and-black micro-ATX PC motherboard displaying four DDR4 memory slots and a steel-reinforced PCIe 5.0 x16 slot",
+    "excerpt": "ASRock rolled out two budget LGA1700 B760 motherboards starting at $117 that let PC builders dodge record DDR5 prices with DDR4 sticks while keeping a PCIe 5.0 x16 GPU slot.",
+    "keyTakeaways": [
+      "ASRock launched the micro-ATX B760M Pro RS/D4 Gen5 WiFi (~$117 / 18,980 yen) and full-ATX B760 Pro RS/D4 Gen5 WiFi (~$124 / 19,980 yen) via Japanese retailer Dospara.",
+      "Both LGA1700 boards pair four DDR4 memory slots with a full-speed PCIe 5.0 x16 graphics slot, letting builders avoid record late-2026 DDR5 prices without sacrificing modern GPU bandwidth.",
+      "Specs include an 8+1+1 phase VRM, Wi-Fi 6E, 2.5 GbE LAN, and support for Intel 12th, 13th, and 14th Gen Core CPUs ahead of wider 2027 global availability."
+    ],
+    "body": [
+      "With retail DDR5 memory kits sitting at multi-year highs across global DIY channels, ASRock is giving budget PC builders an escape hatch: two new Intel LGA1700 B760 motherboards that pair affordable DDR4 RAM slots with a full-bandwidth PCIe 5.0 x16 graphics slot. Launching first in Japan through retailer Dospara, the micro-ATX B760M Pro RS/D4 Gen5 WiFi starts at 18,980 yen (about $117), while the full-ATX B760 Pro RS/D4 Gen5 WiFi sells for 19,980 yen (about $124).",
+      "Pairing DDR4 with PCIe 5.0 x16 was rare on mid-range B760 boards during the initial DDR5 transition, when motherboard makers pushed buyers onto newer memory platforms. Today's AI-driven DRAM shortage has flipped that math: reusing an existing 32GB DDR4 kit or picking up lower-cost DDR4 sticks can save DIY builders hundreds of dollars while still feeding current-generation RTX 50-series and Radeon RX 9000 GPUs at native PCIe 5.0 speeds.",
+      "Despite the $117 entry price, ASRock kept modern platform essentials intact, equipping the boards with an 8+1+1 phase VRM, Wi-Fi 6E wireless networking, and 2.5 GbE wired Ethernet, alongside full compatibility with Intel 12th, 13th, and 14th Gen Core processors on the LGA1700 socket.",
+      "Wider international distribution is expected in early 2027, signaling that motherboard vendors are actively engineering around record DDR5 street prices to keep sub-$1,000 gaming PC builds viable."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ASRock B760 DDR4 + PCIe 5.0 Motherboard Lineup",
+          "headers": [
+            "Model",
+            "Form Factor",
+            "Japan Launch Price",
+            "Key Specifications"
+          ],
+          "rows": [
+            [
+              "B760M Pro RS/D4 Gen5 WiFi",
+              "Micro-ATX",
+              "18,980 yen (~$117)",
+              "LGA1700, DDR4, PCIe 5.0 x16, 8+1+1 VRM, Wi-Fi 6E, 2.5GbE"
+            ],
+            [
+              "B760 Pro RS/D4 Gen5 WiFi",
+              "Full ATX",
+              "19,980 yen (~$124)",
+              "LGA1700, DDR4, PCIe 5.0 x16, 8+1+1 VRM, Wi-Fi 6E, 2.5GbE"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: New ASRock B760 Boards Keep DDR4 Alive on LGA1700",
+        "url": "https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700"
+      },
+      {
+        "label": "HotHardware: ASRock Brings Back DDR4 on B760 Boards to Dodge High DDR5 Costs",
+        "url": "https://hothardware.com/news/asrock-brings-back-ddr4-on-b760-boards-to-help-dodge-high-ddr5-costs"
+      }
+    ],
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_32GB_DDR4-2133_ECC_LRDIMM_M386A4G40DM0-CPB_-_front_view.jpg"
+    }
+  },
+  {
     "slug": "mongodb-ops-manager-flaw-cve-2026-155101-lets-attackers-reset-admin",
     "title": "MongoDB Ops Manager Flaw CVE-2026-155101 Lets Attackers Reset Admin",
     "category": "Device Security",
