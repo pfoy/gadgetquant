@@ -18816,5 +18816,73 @@
       "text": "Photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:2017_Mysz_komputerowa_Logitech_MX_Master.jpg"
     }
+  },
+  {
+    "slug": "apple-will-make-parents-confirm-ages-on-new-california-kids-accounts-jan-1",
+    "title": "Apple will make parents confirm ages on new California kids' accounts Jan 1",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T01:00:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-will-make-parents-confirm-ages-on-new-california-kids-.jpg",
+    "imageAlt": "Tablet showing a glowing shield and padlock on a kitchen table beside a smartphone",
+    "excerpt": "Starting January 1, 2027, every new Apple Account in California for someone under 18 will need a parent or guardian to confirm the child's age, and apps that ask will automatically get the account's age category. Apple has also paused its Alabama rollout while that state's rules are still being written.",
+    "keyTakeaways": [
+      "From January 1, 2027, Apple will require all new Apple Accounts for users under 18 in California to have their age confirmed by a parent or guardian.",
+      "For California accounts created on or after that date, apps that request it through Apple's Declared Age Range API will automatically receive the user's age category, not their birthdate. It needs iOS, iPadOS or macOS 27.3 or later.",
+      "Alabama's HB161 also takes effect January 1, but Apple says it is pausing its compliance rollout there because the state's rule-making is pending.",
+      "Existing accounts are not affected by the California change. Utah and Louisiana are listed as coming soon, and new requirements will soon apply in Indonesia and the UAE."
+    ],
+    "body": [
+      "Apple will start requiring parents to confirm the age of children who sign up for a new Apple Account in California on January 1, 2027. In a developer update posted December 23, Apple said all new accounts for users under 18 in the state will need their age confirmed by a parent or guardian.",
+      "The change follows California's new age assurance law. For accounts created on or after January 1, apps that ask through Apple's Declared Age Range API will automatically receive the user's age category, so an app can tell a child from a teen or an adult without seeing a birthdate. Apple says the actual birthdate is never shared. The automatic sharing needs iOS, iPadOS or macOS 27.3 or later, and it covers only accounts created from that date.",
+      "California follows Texas, where the same automatic sharing began on June 4, 2026. There, Apple requires minors with new accounts to join a Family Sharing group, and parents approve downloads, purchases and \"significant changes\" to apps, with the power to revoke consent later. Apple lets developers use a Significant Change API to pause a minor's access to an app until a parent approves an update that the law treats as significant.",
+      "Alabama is the exception. Its HB161 law also takes effect January 1, but Apple says rule-making there is still pending and may change what is required, so it is pausing its Alabama rollout for now. Utah and Louisiana are listed as coming soon, and Apple says new age assurance requirements for Apple Accounts will soon apply in Indonesia and the United Arab Emirates.",
+      "Outside regions where the law requires automatic sharing, parents can still choose whether a child's age category is shared with apps: Always, Ask First or Never. Apple says existing accounts on iOS 18 and iPadOS 18 or earlier, including child accounts, are not affected."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Where Apple's age checks for new accounts stand",
+          "items": [
+            {
+              "date": "June 4, 2026",
+              "title": "Texas",
+              "detail": "Live. Age categories shared automatically for new accounts; minors join Family Sharing and parents approve significant app changes."
+            },
+            {
+              "date": "January 1, 2027",
+              "title": "California",
+              "detail": "New accounts for under-18s need a parent or guardian to confirm the age; age categories shared automatically."
+            },
+            {
+              "date": "January 1, 2027",
+              "title": "Alabama",
+              "detail": "HB161 takes effect, but Apple has paused its rollout while state rule-making is pending."
+            },
+            {
+              "date": "Coming soon",
+              "title": "Utah, Louisiana, Indonesia, UAE",
+              "detail": "Apple lists these as next, with details still to come."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Developer: Age assurance frameworks and updates",
+        "url": "https://developer.apple.com/support/age-assurance/"
+      },
+      {
+        "label": "Apple Developer News: Age assurance frameworks and updates (December 23, 2026)",
+        "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates"
+      },
+      {
+        "label": "Apple Support: Region-specific rules for managing an Apple Account",
+        "url": "https://support.apple.com/125666"
+      }
+    ]
   }
 ]
