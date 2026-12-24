@@ -18884,5 +18884,78 @@
         "url": "https://support.apple.com/125666"
       }
     ]
+  },
+  {
+    "slug": "take-two-pulls-gta-vi-pc-port-vodka-and-2441-github-repos-in-new-takedown",
+    "title": "Take-Two pulls GTA VI PC port Vodka and 2,441 GitHub repos in new takedown",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T04:00:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/take-two-pulls-gta-vi-pc-port-vodka-and-2441-github-repos-in.jpg",
+    "imageAlt": "Gaming PC desk at night with a controller and a monitor showing a neon palm-lined city breaking into red glitch blocks",
+    "excerpt": "GitHub has taken down Vodka, an unofficial PC port of GTA VI built from leaked console code, along with 2,441 forks and several fan multiplayer projects. Take-Two's notice, published by GitHub, says leaked Xbox and PS5 builds have been circulating since around November 20.",
+    "keyTakeaways": [
+      "GitHub disabled the Vodka repository and its entire network of 2,441 repositories after a DMCA notice from Take-Two, the owner of Rockstar Games.",
+      "Take-Two says leaked Xbox and PlayStation 5 builds of GTA VI have circulated since about November 20, 2026, and that projects on GitHub decompile and recompile them into an unofficial PC version.",
+      "The same notice also targets fan multiplayer launchers for the leaked PC builds, including VIMP, ReVIved-MP and ViceM.",
+      "It is Take-Two's 23rd GTA VI-related takedown notice published by GitHub this month. Rockstar has not released GTA VI on PC."
+    ],
+    "body": [
+      "Take-Two Interactive has had GitHub take down Vodka, an unofficial PC port of Grand Theft Auto VI, along with every fork of it. GitHub published the Rockstar owner's notice in its public DMCA archive on December 23, noting that it disabled the entire network of 2,441 repositories because Take-Two said the forks infringed to the same extent as the original.",
+      "In the notice, Take-Two's IP enforcement team says that beginning on or about November 20, 2026, \"unauthorized third parties have unlawfully obtained and distributed online\" Xbox and PlayStation 5 builds of GTA VI. It says people are using GitHub to decompile, translate and recompile those leaked console binaries into a working PC build \"prior to any official, authorized commercial release for the platform.\" Rockstar has released the game only on consoles so far.",
+      "Vodka asks users to supply their own game files. Take-Two calls that framing \"intentionally misleading,\" arguing that the files users would need are the leaked builds. It also says a related Vodka variant credits VIctory, an earlier compatibility-layer project that was already removed, which ties it back to repositories Take-Two reported at the start of the month.",
+      "The notice goes beyond the port itself. Take-Two says the projects \"have now expanded\" into unofficial multiplayer frameworks for the leaked PC builds, and it lists launchers and mods including VIMP, FasterMP, ReVIved-MP and ViceM, one of which includes instructions for porting resources from FiveM, the popular GTA V roleplay platform. It also cites Rockstar's terms of service, which bar decompiling, reverse engineering or modifying the game.",
+      "GitHub's archive shows a steady campaign. Take-Two filed 11 GTA VI-related notices dated December 1, 10 more on December 3, one on December 15 and this one dated December 22. Several of the earlier notices also took down networks of more than 100 forks. Take-Two says its investigation is ongoing and that it reserves all its legal rights."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Take-Two's December GTA VI takedowns on GitHub",
+          "items": [
+            {
+              "date": "Nov 20, 2026",
+              "title": "Console builds leak",
+              "detail": "Take-Two says Xbox and PS5 builds of GTA VI began circulating online around this date."
+            },
+            {
+              "date": "Dec 1",
+              "title": "11 notices",
+              "detail": "Early recompilation projects; networks of up to 282 repositories removed."
+            },
+            {
+              "date": "Dec 3",
+              "title": "10 notices",
+              "detail": "More ports and tools, including networks of 242 and 141 repositories."
+            },
+            {
+              "date": "Dec 15",
+              "title": "1 notice, about a dozen repositories",
+              "detail": "Forks built on the VIctory compatibility layer, including a native macOS port."
+            },
+            {
+              "date": "Dec 22",
+              "title": "Vodka and multiplayer mods",
+              "detail": "Vodka's network of 2,441 repositories, plus multiplayer launchers such as VIMP, ReVIved-MP and ViceM. Published by GitHub on Dec 23."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub DMCA archive: Take-Two notice dated December 22, 2026 (Vodka and multiplayer projects)",
+        "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md"
+      },
+      {
+        "label": "GitHub DMCA archive: Take-Two notice dated December 15, 2026",
+        "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md"
+      },
+      {
+        "label": "GitHub DMCA archive: Take-Two notice dated December 1, 2026",
+        "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md"
+      }
+    ]
   }
 ]
