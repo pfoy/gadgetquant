@@ -1,5 +1,271 @@
 [
   {
+    "slug": "mongodb-ops-manager-flaw-cve-2026-155101-lets-attackers-reset-admin",
+    "title": "MongoDB Ops Manager Flaw CVE-2026-155101 Lets Attackers Reset Admin",
+    "category": "Device Security",
+    "publishedAt": "2026-12-24T11:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/mongodb-ops-manager-cve.jpg",
+    "imageAlt": "Enterprise server room aisle with lined database racks and network infrastructure",
+    "imageCredit": {
+      "text": "The National Archives UK via Wikimedia Commons (CC BY 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg"
+    },
+    "excerpt": "MongoDB warned administrators of CVE-2026-155101 (CVSS 9.8), a case-folding bug in Ops Manager that lets remote attackers reset Global Owner passwords when self-registration is enabled.",
+    "keyTakeaways": [
+      "CVE-2026-155101 (CVSS 9.8) is a critical Unicode case-folding flaw in MongoDB Ops Manager 8.0.0-8.0.28 and 9.0.0-9.0.2.",
+      "On default installs with open self-registration, an unauthenticated attacker can register a case-fold twin username and hijack its password reset token to overwrite the Global Owner's password.",
+      "Admins must upgrade immediately to Ops Manager 8.0.29+ or 9.0.3+, enforce invitation-only registration (mms.user.invitationOnly=true), and audit reset logs."
+    ],
+    "body": [
+      "MongoDB has issued an urgent security warning over a critical vulnerability tracked as CVE-2026-155101 (CVSS v3.1 score: 9.8) in MongoDB Ops Manager, the on-premises management console enterprises use to deploy, monitor, and back up self-hosted MongoDB clusters. The flaw allows an unauthenticated remote attacker to take over the highest-privileged Global Owner console account on vulnerable installations.",
+      "The bug stems from a Unicode case-handling mismatch inside Ops Manager's local password-reset workflow. On default configurations where user self-registration remains enabled, an attacker can register a 'case-fold twin' account whose username matches an existing administrator's handle except for letter-case variations, then request a reset token that overwrites the legitimate Global Owner's password instead of the twin account.",
+      "While the flaw affects Ops Manager console authentication rather than direct database engine credentials, seizing Global Owner control effectively hands attackers administrative reach over every managed organization, backup snapshot, and cluster configuration while locking out legitimate operators.",
+      "Vulnerable branches include Ops Manager 8.0.0 through 8.0.28 and 9.0.0 through 9.0.2. MongoDB shipped fixes in versions 8.0.29 and 9.0.3, and security teams should immediately patch, switch self-registration off via mms.user.invitationOnly=true, keep Ops Manager behind internal firewall boundaries, and review local user lists and password-reset audit logs."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "MongoDB Ops Manager CVE-2026-155101 Patch Matrix",
+          "headers": [
+            "Field",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE & CVSS Score",
+              "CVE-2026-155101 (CVSS v3.1: 9.8 Critical / v4.0: 9.3)"
+            ],
+            [
+              "Vulnerable Versions",
+              "Ops Manager 8.0.0 to 8.0.28 and 9.0.0 to 9.0.2"
+            ],
+            [
+              "Exploit Precondition",
+              "Default open self-registration enabled"
+            ],
+            [
+              "Fixed Releases",
+              "Upgrade to Ops Manager 8.0.29+ or 9.0.3+"
+            ],
+            [
+              "Hardening Step",
+              "Set mms.user.invitationOnly=true and audit reset logs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hacker News: Critical MongoDB Ops Manager Flaw CVE-2026-155101",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      },
+      {
+        "label": "BleepingComputer: MongoDB Ops Manager Flaw Lets Hackers Reset Admin Passwords",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      }
+    ]
+  },
+  {
+    "slug": "intel-core-ultra-9-4950k-beats-amd-zen-6-by-8-4-percent-in-geekbench-leak",
+    "title": "Intel Core Ultra 9 4950K Beats AMD Zen 6 by 8.4% in Geekbench Leak",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-24T11:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/intel-4950k-novalake-bench.jpg",
+    "imageAlt": "Close-up of an Intel Core desktop processor integrated heat spreader",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Intel_Core_i9-9900K_20201121_120317.jpg"
+    },
+    "excerpt": "Early Geekbench 6.7 entries show Intel's 28-core Core Ultra 9 4950K Nova Lake-S chip scoring 3,695 single-core, edging an early 5.4 GHz AMD Zen 6 sample by 8.4%.",
+    "keyTakeaways": [
+      "Early Geekbench 6.7 database entries put Intel's upcoming 28-core Core Ultra 9 4950K (Nova Lake-S) at 3,695 points in single-core testing.",
+      "An early AMD Zen 6 (Medusa Point) engineering sample running near the same 5.4 GHz clock logged 3,407 points, giving Intel's sample an 8.4% single-core lead.",
+      "Analysts caution that the leak pits desktop-class Nova Lake-S silicon against early mobile-oriented Zen 6 hardware well before retail firmware and boost clocks finalize."
+    ],
+    "body": [
+      "Early Geekbench 6.7 benchmark entries have offered the first direct single-core snapshot pitting Intel's next-generation Core Ultra 9 4950K ('Nova Lake-S') desktop processor against AMD's upcoming Zen 6 architecture. Spotted in benchmark databases and highlighted by hardware trackers, the 28-core Intel engineering sample posted 3,695 points in single-core testing compared to 3,407 points for an early AMD Zen 6 sample, an 8.4 percent advantage for Intel.",
+      "What makes the preliminary matchup intriguing is clock parity: both engineering chips were logged operating near 5.4 GHz during the runs, suggesting strong single-threaded instructions-per-clock (IPC) gains from Intel's Nova Lake desktop architecture following the mixed reception to Arrow Lake-S.",
+      "Still, hardware analysts urge caution before calling the 2027 desktop race. The leaked Zen 6 entry appears tied to AMD's mobile-focused Medusa Point APU silicon rather than a high-wattage desktop Ryzen flagship with full cache and boost headroom, and both chips are running on pre-production BIOS and power limits that routinely shift ahead of retail launch.",
+      "Even with those caveats, seeing Nova Lake-S approach 3,700 in Geekbench 6 single-core at 5.4 GHz sets a high performance bar heading into CES 2027 previews and next year's desktop CPU showdown."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Early Geekbench 6.7 Single-Core Leak: Intel Nova Lake-S vs. AMD Zen 6",
+          "headers": [
+            "Processor (Engineering Sample)",
+            "Observed Clock",
+            "Geekbench 6 Single-Core",
+            "Relative Margin"
+          ],
+          "rows": [
+            [
+              "Intel Core Ultra 9 4950K (28-core Nova Lake-S)",
+              "~5.4 GHz",
+              "3,695 pts",
+              "+8.4% lead"
+            ],
+            [
+              "AMD Zen 6 Sample (Medusa Point class)",
+              "~5.4 GHz",
+              "3,407 pts",
+              "Baseline (early mobile/APU silicon)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: Early Geekbench 6 Runs Put Intel Nova Lake-S Against AMD Zen 6",
+        "url": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6"
+      }
+    ]
+  },
+  {
+    "slug": "dell-raises-budget-xps-13-laptop-base-price-by-100-amid-ram-crisis",
+    "title": "Dell Raises Budget XPS 13 Laptop Base Price by $100 Amid RAM Crisis",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T11:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/dell-xps13-ram-price-hike.jpg",
+    "imageAlt": "Dell XPS 13 ultrabook laptop displayed open on a clean studio surface",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37080596413).jpg"
+    },
+    "excerpt": "Dell quietly lifted the entry price of its budget 2026 XPS 13 from $699 to $799 as AI-driven DRAM and NAND shortages squeeze PC maker margins.",
+    "keyTakeaways": [
+      "Dell raised the base MSRP of its budget-focused 2026 XPS 13 ultrabook by $100, moving the entry configuration from $699 to $799 alongside storage adjustments.",
+      "The increase reflects relentless component inflation as Samsung, SK Hynix, and Micron divert wafer capacity toward enterprise AI HBM and server DRAM.",
+      "Shoppers can still catch temporary holiday retail promos pulling the XPS 13 back down to $699, though baseline pricing signals tighter laptop budgets in 2027."
+    ],
+    "body": [
+      "Dell has quietly raised the baseline price of its aggressively priced 2026 XPS 13 laptop by $100, lifting the entry-level model from its $699 launch tag to $799 as surging memory and storage contract costs hit mainstream ultrabooks. Dell originally positioned the $699 XPS 13 to undercut premium Windows rivals and take on Apple's budget-friendly MacBook Neo, making the quick post-launch markup a clear barometer of how hard the late-2026 RAM crisis is biting PC makers.",
+      "The margin squeeze traces back to AI data-center buildouts. With memory suppliers prioritizing high-margin High Bandwidth Memory (HBM) and enterprise server DRAM over consumer LPDDR5X and NAND flash, laptop vendors face sharply higher bills of materials across both base 16GB configurations and higher-tier memory upgrades.",
+      "Dell executives have acknowledged that sustaining aluminum build quality on sub-$800 ultraportables has turned into a delicate cost-engineering exercise. While promotional sales at major retailers have periodically knocked the XPS 13 back down to $699 during holiday events, the higher list price resets buyer expectations heading into Q1 2027.",
+      "For laptop shoppers eyeing a compact 13-inch Windows machine, watching seasonal retail discounts rather than waiting for component prices to normalize may be the smartest way to avoid paying an extra $100 for identical RAM and SSD tiers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Dell Budget XPS 13 (2026) Pricing Shift Amid the Global RAM Crunch",
+          "headers": [
+            "Pricing Tier",
+            "Amount",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Original 2026 Launch MSRP",
+              "$699",
+              "Positioned directly against entry ultrabooks and MacBook Neo"
+            ],
+            [
+              "Updated Base List Price",
+              "$799 (+$100 / +14.3%)",
+              "Adjusted alongside storage configs amid DRAM/NAND inflation"
+            ],
+            [
+              "Periodic Holiday Promo",
+              "$699",
+              "Short-term retail discounts temporarily offset list-price hike"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mashable: Dell XPS 13 Price Hike Amid Memory Crisis",
+        "url": "https://mashable.com/tech/dell-xps-13-price-hike-memory-crisis"
+      },
+      {
+        "label": "TechRadar: Dell XPS 13 Pricing and Holiday Discount Tracker",
+        "url": "https://www.techradar.com/computing/windows-laptops/dell-xps-13-drops-back-to-usd699-in-new-holiday-sale-making-it-a-tempting-macbook-neo-alternative"
+      }
+    ]
+  },
+  {
+    "slug": "fcc-retroactively-bans-imports-of-nine-dji-white-label-drone-brands",
+    "title": "FCC Retroactively Bans Imports of Nine DJI White-Label Drone Brands",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-24T11:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/fcc-dji-whitelabel-drone-ban.jpg",
+    "imageAlt": "Compact folding DJI quadcopter camera drone photographed outdoors",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Dron_DJI_Air_3S_(1).jpg"
+    },
+    "excerpt": "FCC Public Notice DA 26-1374 retroactively blocks US importation and marketing of previously authorized drones from nine DJI white-label brands and XAG within 60 days.",
+    "keyTakeaways": [
+      "FCC Public Notice DA 26-1374 bars continued US importation and marketing of previously authorized drones and critical parts from nine named DJI white-label brands plus agricultural drone maker XAG.",
+      "Named white-label entities include Anzu Robotics (Raptor), Cogito Tech, Fikaxo, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact, WaveGo Tech, and Xtra Technology.",
+      "The restrictions take effect 60 days after Federal Register publication; drones already owned remain legal to fly, with firmware/security waivers active through January 1, 2029."
+    ],
+    "body": [
+      "The Federal Communications Commission has closed a major licensing loophole in US drone restrictions, issuing Public Notice DA 26-1374 to retroactively block the continued importation and marketing of previously authorized drones from nine 'DJI white-label' companies alongside agricultural drone manufacturer XAG. Unlike prior Covered List rules that only blocked future equipment approvals, the joint order reaches backward to halt commercial US sales of hardware that had already cleared FCC certification.",
+      "Regulators determined that the nine named companies (Anzu Robotics, Cogito Tech Company, Fikaxo Technology, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact Robot Technology, WaveGo Tech, and Xtra Technology) were marketing rebranded DJI hardware built around licensed DJI parts, schematics, manuals, and firmware. XAG (Guangzhou Xaircraft Technology) was swept into the same order for its foreign-produced agricultural drones and critical components.",
+      "The import and marketing ban takes effect 60 days after publication in the Federal Register, carving out narrow exemptions strictly for federal government procurement, commercial product testing, and R&D. Crucially for commercial pilots, farmers, and enterprise inspection teams, the FCC is limiting equipment authorizations rather than revoking them outright: drones already purchased in the US remain legal to fly, with no remote grounding or operational ban.",
+      "Maintenance, however, will tighten quickly. Once the 60-day clock runs out, commercial importation of covered replacement parts stops, though existing FCC security-patch and firmware-update waivers remain in place through at least January 1, 2029 to keep current fleets operational."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FCC Public Notice DA 26-1374: Covered Entities and Owner Impact",
+          "headers": [
+            "Provision",
+            "Verified FCC Ruling"
+          ],
+          "rows": [
+            [
+              "Named DJI White-Label Brands (9)",
+              "Anzu Robotics, Cogito Tech, Fikaxo, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact, WaveGo Tech, Xtra Technology"
+            ],
+            [
+              "Additional Named Maker",
+              "XAG (Guangzhou Xaircraft Technology) agricultural drones & parts"
+            ],
+            [
+              "Effective Date",
+              "60 days after Federal Register publication"
+            ],
+            [
+              "Already-Owned Drones",
+              "Remain legal to fly; firmware/security update waivers run through Jan 1, 2029"
+            ],
+            [
+              "Exemptions",
+              "Federal government use, commercial testing, and R&D"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCC Public Notice DA 26-1374 (Official PDF)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf"
+      },
+      {
+        "label": "DroneXL: FCC Bans DJI White-Label Drones and XAG Imports",
+        "url": "https://dronexl.co/2026/12/23/fcc-bans-dji-white-label-drones-xag-imports/"
+      }
+    ]
+  },
+  {
     "slug": "unpatched-smb-flaw-cve-2026-126983-defeats-signing-on-windows-11",
     "title": "Unpatched SMB Flaw CVE-2026-126983 Defeats Signing on Windows 11",
     "category": "Device Security",
