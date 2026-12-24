@@ -20219,5 +20219,68 @@
         }
       }
     ]
+  },
+  {
+    "slug": "qualcomm-driver-restores-4-5x-faster-local-ai-on-snapdragon-x2-laptops",
+    "title": "Qualcomm driver restores 4.5x faster local AI on Snapdragon X2 laptops",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T19:00:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/qualcomm-driver-restores-4-5x-faster-local-ai-on-snapdragon-.jpg",
+    "imageAlt": "A thin laptop on a desk at night with an AI chat window open on screen",
+    "excerpt": "Qualcomm's Adreno 2026.12.1 graphics driver fixes a slowdown that cut local AI model speeds on Snapdragon X2 laptops, with one test jumping from 5.9 to 26.6 tokens per second.",
+    "keyTakeaways": [
+      "Adreno 2026.12.1 ships as driver 32.0.187.1 for Snapdragon X2 and 31.0.187.1 for first-generation Snapdragon X.",
+      "Qualcomm's release notes say a reported slowdown in large language model performance has been fixed.",
+      "One owner's coding model went from 5.9 to 26.6 tokens per second on a Surface Laptop, about 4.5 times faster.",
+      "ASUS Zenbook A16 owners should install it with Qualcomm's own installer, not Device Manager, to avoid a blank screen."
+    ],
+    "body": [
+      "Qualcomm has released a new Adreno graphics driver for Windows laptops that fixes a slowdown in local AI performance on its Snapdragon X2 chips. The release, Adreno 2026.12.1, ships as driver 32.0.187.1 for Snapdragon X2 machines and 31.0.187.1 for first-generation Snapdragon X laptops, and is available from Qualcomm's Software Center, according to Windows Central.",
+      "The key line in Qualcomm's release notes, as quoted by Windows Central, is that the large language model \"performance degradation reported has been fixed.\" The earlier X2 driver had sharply slowed models that run on the laptop's graphics chip. A Reddit user testing on a Surface Laptop reported a larger coding model falling to 5.9 tokens per second on the old driver and recovering to 26.6 tokens per second on the new one, roughly 4.5 times faster. Results will vary by model and machine, and Qualcomm says some generative AI performance limits remain, with more improvements coming.",
+      "The driver also brings game fixes. First-generation Snapdragon X gets stability and quality fixes for Dead Rising 4, Don't Starve, Enotria: The Last Song, Ori and the Will of the Wisps and Star Wars Outlaws, plus work on the Xbox app, with a separate list of game fixes for Snapdragon X2. Qualcomm's notes also say some kernel-level anti-cheat tools still do not work on Windows on Arm, so competitive online games remain the main gap.",
+      "There is one installation warning. Qualcomm says installing, updating or rolling back the driver through Windows Device Manager on the ASUS Zenbook A16 can leave the screen blank or garbled until the laptop is force-restarted. Owners of that model should use Qualcomm's installer or the Adreno Control Panel app instead, and save their work first.",
+      "If you run local chatbots or coding assistants on a Snapdragon X2 laptop and noticed them slow down in recent weeks, this driver is the first thing to install. GadgetQuant's Silicon & Chips coverage tracks how Qualcomm's Windows chips compare with Intel and AMD on performance and battery life."
+    ],
+    "sources": [
+      {
+        "label": "Windows Central: Snapdragon X2 driver update fixes local AI slowdown",
+        "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too"
+      },
+      {
+        "label": "Qualcomm Software Center: Windows Graphics Driver",
+        "url": "https://softwarecenter.qualcomm.com/catalog/item/Windows_Graphics_Driver"
+      },
+      {
+        "label": "Reddit r/snapdragon: Adreno driver 32.0.187.1 test results",
+        "url": "https://www.reddit.com/r/snapdragon/comments/1yr81f9/update_adreno_driver_3201871_fixes_the_gpu_llm/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Adreno 2026.12.1 at a glance (source: Qualcomm release notes via Windows Central)",
+          "headers": [
+            "Chip",
+            "Driver",
+            "Main change"
+          ],
+          "rows": [
+            [
+              "Snapdragon X2",
+              "32.0.187.1",
+              "LLM slowdown fixed, game fixes"
+            ],
+            [
+              "Snapdragon X (1st gen)",
+              "31.0.187.1",
+              "Game and Xbox app fixes"
+            ]
+          ]
+        }
+      }
+    ]
   }
 ]
