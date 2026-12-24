@@ -1,5 +1,280 @@
 [
   {
+    "slug": "ps5-runs-windows-11-natively-with-amd-gpu-drivers-via-pswloader-1-4",
+    "title": "PS5 Runs Windows 11 Natively With AMD GPU Drivers via PSWloader 1.4",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T17:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ps5-windows11-pswloader.jpg",
+    "imageAlt": "Macro view of the AMD Zen 2 and RDNA custom APU silicon inside the PlayStation 5",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:AMD@7nm@Zen2_RDNA_APU@Oberon@PlayStation5@CXD90060GG_100-000000189_WM33440U00089_S_DSC02245-DSC02246.jpg"
+    },
+    "excerpt": "Homebrew tool PSWloader v1.4 enables bare-metal Windows 11 on jailbroken PS5 and PS5 Pro consoles with custom AMD GPU acceleration and wireless DualSense support.",
+    "keyTakeaways": [
+      "Community loader PSWloader v1.4 lets jailbroken PlayStation 5 (up to firmware 13.60) and PS5 Pro consoles boot Windows 11 natively without a virtual machine.",
+      "Custom AMD graphics drivers unlock hardware acceleration across DirectX 12 Ultimate, DirectX 11, Vulkan, and OpenGL 4.6 on the console's custom Radeon silicon.",
+      "Wireless DualSense controller pairing and peripheral mapping work directly inside Windows, turning unpatched consoles into living-room gaming PCs."
+    ],
+    "body": [
+      "Console modders have taken PlayStation 5 homebrew a major step further with PSWloader v1.4, a bare-metal loader that lets jailbroken PS5, PS5 Slim, and PS5 Pro consoles boot full Windows 11 natively without virtual-machine overhead. Supporting standard PS5 models up to system firmware 13.60 alongside PS5 Pro hardware, the release pairs a working Windows kernel boot path with custom AMD Radeon graphics drivers.",
+      "Because Sony's PS5 and 60-CU PS5 Pro 'Viola' APUs share core x86-64 Zen and RDNA architectural lineage with desktop PC components, custom driver stacks now expose DirectX 12 Ultimate, DirectX 11, Vulkan, and OpenGL 4.6 directly to PC games running on the console. Unlike earlier Linux console ports that struggled with 3D shader bugs or broken video output, native Windows acceleration lets standard PC storefronts and game launchers run directly on living-room console silicon.",
+      "Input mapping has matured alongside graphics support: PSWloader v1.4 enables full DualSense controller integration, including wireless pairing and peripheral support inside Windows 11, removing the need to tether a USB keyboard and mouse just to launch games.",
+      "As with all early console exploits, running bare-metal Windows 11 requires an unpatched, jailbroken PS5 and forfeits PlayStation Network access and warranty coverage, keeping the milestone firmly in enthusiast territory even as it highlights the raw PC-grade value inside Sony's console hardware."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "PSWloader v1.4 Native Windows 11 on PS5 Capability Summary",
+          "headers": [
+            "Component",
+            "Supported Functionality"
+          ],
+          "rows": [
+            [
+              "Supported Hardware",
+              "Jailbroken PS5 / PS5 Slim (firmware up to 13.60) and PS5 Pro"
+            ],
+            [
+              "Execution Mode",
+              "Native bare-metal Windows 11 (no VM layer)"
+            ],
+            [
+              "Graphics APIs",
+              "DirectX 12 Ultimate, DirectX 11, Vulkan, and OpenGL 4.6 via custom AMD drivers"
+            ],
+            [
+              "Controller Support",
+              "Native DualSense input mapping with wireless pairing"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Notebookcheck: PS5 Turned Into Windows PC With AMD GPU Drivers and DualSense",
+        "url": "https://www.notebookcheck.net/PS5-turned-into-Windows-PC-with-AMD-GPU-game-drivers-and-DualSense-support.1488010.0.html"
+      }
+    ]
+  },
+  {
+    "slug": "us-pc-shipments-fall-13-6-percent-while-apple-sub-700-macbook-neo-triples",
+    "title": "US PC Shipments Fall 13.6% While Apple Sub-$700 MacBook Neo Triples",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-24T17:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/us-pc-shipments-macbook-neo.jpg",
+    "imageAlt": "Apple MacBook aluminum laptop and iPhone resting on a studio desk",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_13_Pro_on_MacBook_Pro_01.jpg"
+    },
+    "excerpt": "Omdia reports US PC shipments dropped 13.6% YoY to 15.3M units in Q3 2026 amid rising RAM costs, while Apple grew 8.9% as sub-$700 MacBook Neo volume more than tripled.",
+    "keyTakeaways": [
+      "Omdia data shows US PC shipments (excluding tablets) fell 13.6% year-over-year to 15.3 million units in Q3 2026 as DRAM and NAND inflation pushed retail prices higher.",
+      "While sub-$700 Windows laptops and Chromebooks contracted sharply, Apple's shipments under $700 more than tripled thanks to its A18 Pro-powered MacBook Neo.",
+      "That surge lifted Apple's total US PC shipments 8.9% YoY, briefly vaulting Apple to the #1 US PC vendor slot for Q3 2026."
+    ],
+    "body": [
+      "Rising memory and storage costs dragged US PC shipments down 13.6 percent year-over-year to 15.3 million units in Q3 2026, according to market tracking published by Omdia, which also warned total US PC volume is on pace to dip below 60 million units in 2027. Across Windows laptop and Chromebook makers, steeper DRAM and NAND component bills forced higher street prices that stalled budget consumer upgrades.",
+      "Apple bucked the downturn almost single-handedly at the entry level. Powered by its A18 Pro-equipped 13.6-inch MacBook Neo, which debuted at $599 before a component-driven bump to $699, Apple more than tripled its shipments in the sub-$700 laptop bracket even as rival Windows vendors pulled back from low-margin entry SKUs.",
+      "That budget-tier breakout propelled Apple to 8.9 percent overall US PC shipment growth for the quarter and pushed Apple to the top spot among US PC vendors in Omdia's Q3 rankings, a rare reversal in a market historically dominated by HP and Dell commercial fleets.",
+      "With AI data centers continuing to soak up DRAM wafer supply heading into 2027, Apple's vertically integrated mobile silicon strategy has turned the sub-$700 laptop tier from a Windows stronghold into Mac's fastest-growing US wedge."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Q3 2026 US PC Market Snapshot (Omdia Data)",
+          "headers": [
+            "Metric",
+            "Q3 2026 Performance",
+            "Key Driver"
+          ],
+          "rows": [
+            [
+              "Total US PC Shipments",
+              "15.3 million units (-13.6% YoY)",
+              "DRAM/NAND inflation raising retail ASPs"
+            ],
+            [
+              "Apple Overall US Growth",
+              "+8.9% YoY (#1 US PC vendor in Q3)",
+              "Strong consumer migration to entry Macs"
+            ],
+            [
+              "Apple Sub-$700 Laptop Tier",
+              "More than 3x volume growth",
+              "A18 Pro MacBook Neo ($599 launch / $699 updated)"
+            ],
+            [
+              "2027 US Market Forecast",
+              "Projected below 60M units",
+              "Persistent component cost pressure"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Omdia: US PC Shipments Fall 13.6% in Q3 2026, Forecast Below 60M in 2027",
+        "url": "https://omdia.tech.informa.com/pr/2026/dec/us-pc-shipments-forecast-to-fall-below-60-million-units-in-2027-following-a-13point6percent-decline-in-3q26"
+      },
+      {
+        "label": "PCMag: Apple's Q3 US PC Market Share Surge Explained",
+        "url": "https://www.pcmag.com/news/was-apple-the-top-pc-vendor-in-the-us-this-quarter-not-all-analysts-agree"
+      }
+    ]
+  },
+  {
+    "slug": "openai-launches-gpt-6-3-astra-with-native-video-and-24-hour-agents",
+    "title": "OpenAI Launches GPT-6.3 Astra With Native Video and 24-Hour Agents",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T17:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/openai-gpt63-astra-agents.jpg",
+    "imageAlt": "High-performance supercomputing data visualization representing multimodal AI processing",
+    "imageCredit": {
+      "text": "Oak Ridge Leadership Computing Facility via Wikimedia Commons (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Data-Driven_Journey_to_the_Center_of_the_Eath_-_49749926628.jpg"
+    },
+    "excerpt": "OpenAI launched GPT-6.3 Astra with native audio-video tokenization, 24-hour autonomous Persistent Mode in Codex and API, 25% faster inference, and unchanged $8/$40 token pricing.",
+    "keyTakeaways": [
+      "OpenAI rolled out GPT-6.3 Astra across ChatGPT Plus, Pro, Business, Enterprise, Edu, and the API with 3x higher usage limits than GPT-6.2 Astra.",
+      "New architectural upgrades include native audio and video perception (no stitched transcript/frame pipelines) and Persistent Mode for autonomous coding runs lasting up to 24 hours.",
+      "API pricing holds steady at $8 per million input tokens and $40 per million output tokens alongside a 25% speed boost."
+    ],
+    "body": [
+      "OpenAI has launched GPT-6.3 Astra, a rapid flagship upgrade designed to sharpen coding reliability, multimodal perception, and long-horizon autonomous execution across ChatGPT, Codex, and enterprise APIs. Rolling out across Plus, Pro, Business, Enterprise, and Edu plans with 3x higher included usage limits than GPT-6.2 Astra, the model keeps API pricing unchanged at $8 per million input tokens and $40 per million output tokens while delivering a 25 percent speed increase.",
+      "Architecturally, GPT-6.3 Astra introduces native audio and video perception. Rather than stitching together speech-to-text transcripts and isolated still frames, the model tokenizes sound waves and concurrent video frames directly, preserving vocal tone and visual motion while lowering multimedia inference latency and cost.",
+      "For software engineers and enterprise workflows, the headline addition is Persistent Mode across Codex and the API. Persistent Mode lets GPT-6.3 Astra run autonomously on a single complex assignment for hours, and up to 24 hours continuously, testing hypotheses, executing code, and refining outputs across iterative loops without constant human prompting.",
+      "OpenAI said GPT-6.3 Astra topped both Terminal-Bench 4.1 for agentic coding and the Vals Index v2.3 for professional work, arriving alongside vertical rollouts such as ChatGPT for Financial Services as competition intensifies with Anthropic's Claude 5.6 and Google's Gemini lineup."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenAI GPT-6.3 Astra Key Specifications and Rollout Details",
+          "headers": [
+            "Feature",
+            "GPT-6.3 Astra Specification"
+          ],
+          "rows": [
+            [
+              "Multimodal Engine",
+              "Native audio tokenization and concurrent video-frame perception"
+            ],
+            [
+              "Autonomous Runtime",
+              "Persistent Mode (up to 24 hours continuous execution in Codex & API)"
+            ],
+            [
+              "API Pricing & Speed",
+              "$8 / 1M input tokens, $40 / 1M output tokens (+25% faster)"
+            ],
+            [
+              "ChatGPT Usage Limits",
+              "3x higher included quota vs. GPT-6.2 Astra across paid plans"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI: Introducing GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "label": "VentureBeat: OpenAI Launches GPT-6.3 Astra With Native Audio-Video and 24-Hour Mode",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      }
+    ]
+  },
+  {
+    "slug": "axios-patches-four-node-js-flaws-as-public-poc-exploits-surface",
+    "title": "Axios Patches Four Node.js Flaws as Public PoC Exploits Surface",
+    "category": "Device Security",
+    "publishedAt": "2026-12-24T17:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/axios-nodejs-four-cves.jpg",
+    "imageAlt": "Developer multi-monitor programming workstation displaying code editors",
+    "imageCredit": {
+      "text": "Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Programmer%27s_Workstation.JPG"
+    },
+    "excerpt": "CSIRT Italia warned developers after public PoCs dropped for four Axios Node.js vulnerabilities (CVE-2026-144325 through 144328), urging immediate upgrades to 1.22.0 or 0.36.0.",
+    "keyTakeaways": [
+      "Public Proof-of-Concept exploits have surfaced for four vulnerabilities in the ubiquitous Axios HTTP client (CVE-2026-144325 through CVE-2026-144328), led by a CVSS 7.6 hostile proxy diversion bug.",
+      "Three of the flaws let Axios act as a high-impact gadget whenever an upstream Node.js dependency suffers prototype pollution, exposing credentials, bypassing interceptors, or hitting restricted Unix sockets.",
+      "Maintainers and CSIRT Italia urge Node.js teams to audit transitive dependencies and upgrade Axios immediately to 1.22.0+ (1.x branch) or 0.36.0+ (0.x branch)."
+    ],
+    "body": [
+      "Italy's national computer emergency response team (CSIRT Italia / ACN) has issued a high-priority developer alert after public Proof-of-Concept (PoC) exploit code surfaced for four vulnerabilities in Axios, one of the most widely deployed HTTP client libraries in the Node.js ecosystem. Tracked as CVE-2026-144325 through CVE-2026-144328, the bugs affect Axios 1.0.0 through 1.21.0 and legacy 0.14.0 through 0.35.0.",
+      "The highest-severity flaw, CVE-2026-144328 (CVSS 4.0 score: 7.6), allows attackers to divert outbound Node.js HTTP requests to an attacker-controlled proxy. Companion flaws permit unauthorized access to restricted Unix sockets outside allowlists (CVE-2026-144327, CVSS 6.3), bypassing custom request interceptors (CVE-2026-144326, CVSS 6.3), and leaking sensitive cookies or authorization headers across HTTP redirects (CVE-2026-144325, CVSS 6.1).",
+      "Three of the four issues turn Axios into a dangerous exploitation gadget when paired with a prototype pollution bug elsewhere in a Node.js dependency tree. Because vulnerable Axios builds read configuration fields without strict hasOwnProperty guards, properties injected into Object.prototype can silently hijack proxy targets or base URLs across every outbound server request.",
+      "Because Axios is frequently pulled in transitively by SDKs and backend frameworks, Node.js teams should run npm audit or lockfile overrides immediately to move every 1.x installation to Axios 1.22.0 or later, and legacy 0.x deployments to 0.36.0 or later."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Four Axios Node.js Vulnerabilities With Public PoC Exploits (Dec 2026)",
+          "headers": [
+            "CVE ID",
+            "CVSS 4.0",
+            "Impact",
+            "Patched Versions"
+          ],
+          "rows": [
+            [
+              "CVE-2026-144328",
+              "7.6 (High)",
+              "Hostile proxy diversion of outbound HTTP requests",
+              "1.22.0+ / 0.36.0+"
+            ],
+            [
+              "CVE-2026-144327",
+              "6.3 (Med)",
+              "Unauthorized Unix socket access outside allowlist",
+              "1.22.0+ / 0.36.0+"
+            ],
+            [
+              "CVE-2026-144326",
+              "6.3 (Med)",
+              "Custom request interceptor bypass / failure",
+              "1.22.0+ / 0.36.0+"
+            ],
+            [
+              "CVE-2026-144325",
+              "6.1 (Med)",
+              "Credential, cookie, and header leakage on redirect",
+              "1.22.0+ / 0.36.0+"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CSIRT Italia Advisory Summary: Four Axios Vulnerabilities With Public PoCs",
+        "url": "https://pasqualepillitteri.it/en/news/46158/axios-vulnerabilities-public-pocs-cve-2026-144328"
+      },
+      {
+        "label": "SentinelOne Vulnerability Database: Axios Prototype Pollution Gadget Analysis",
+        "url": "https://www.sentinelone.com/vulnerability-database/cve-2026-42264/"
+      }
+    ]
+  },
+  {
     "slug": "microsoft-brings-native-nvme-to-windows-11-cutting-cpu-load-by-45-percent",
     "title": "Microsoft Brings Native NVMe to Windows 11, Cutting CPU Load by 45%",
     "category": "OS & Software",
