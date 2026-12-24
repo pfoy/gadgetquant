@@ -1,5 +1,256 @@
 [
   {
+    "slug": "winrust-rebuilds-windows-shell-in-rust-cutting-ram-usage-by-87-5-percent",
+    "title": "WinRust Rebuilds Windows Shell in Rust, Cutting RAM Usage by 87.5%",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T23:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/winrust-shell-windows11.jpg",
+    "imageAlt": "Minimalist desktop monitor displaying a clean dark translucent file manager grid on a warm oak desk",
+    "excerpt": "Open-source Rust shell replacement WinRust rebuilds Windows 11's taskbar, File Explorer, and search, trimming RAM draw to 46 MB (-87.5%) and speeding file search up to 185x.",
+    "keyTakeaways": [
+      "Open-source project WinRust replaces core Windows 11 UI components including the taskbar, File Explorer, Task Manager, disk cleaner, and file search with native Rust binaries.",
+      "Benchmarks show the full WinRust shell consuming roughly 46 MB of RAM versus 360 MB+ for stock explorer.exe, an 87.5% memory reduction.",
+      "Low-level NTFS parsing and multithreading accelerate local file searches up to 185x over stock Windows 11 search, sparking fresh debate over Windows desktop bloat."
+    ],
+    "body": [
+      "An open-source developer has sparked a fresh debate over Windows 11 desktop bloat with WinRust, a native Rust-built replacement for core Windows shell components including the taskbar, File Explorer, Task Manager, disk cleaner, and local file search. Published on GitHub, the project demonstrates how much memory and latency disappears when legacy Win32 and web-wrapped desktop layers are stripped away.",
+      "In published benchmarks and community testing, the entire WinRust shell runs in roughly 46 MB of RAM compared to 360 MB or more commonly consumed by Microsoft's stock explorer.exe process, an 87.5 percent memory reduction. With DDR5 and LPDDR5X RAM prices sitting at multi-year highs, cutting idle OS overhead by roughly 8x directly frees up memory on 8GB and 16GB laptops.",
+      "Storage responsiveness sees an even starker leap. By reading NTFS master file tables directly with multithreaded Rust code rather than relying on Windows Search indexing pipelines, WinRust completes full C: drive lookups up to 185x faster than Windows 11's default search bar while speeding up folder navigation and bulk archive tasks.",
+      "Like any third-party Windows shell replacement, WinRust comes with practical caveats around Windows Update compatibility, native shell extensions, and enterprise support, keeping it an enthusiast showcase rather than a drop-in default for managed PCs. Still, its numbers set an unmistakable benchmark for Microsoft's own 2027 Windows 11 RAM-optimization push."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "WinRust vs. Stock Windows 11 Shell (explorer.exe) Benchmark Snapshot",
+          "headers": [
+            "Metric",
+            "Stock Windows 11 Shell",
+            "WinRust (Rust Shell)",
+            "Measured Improvement"
+          ],
+          "rows": [
+            [
+              "Idle Shell RAM Footprint",
+              "360 MB+",
+              "~46 MB",
+              "-87.5% (~8x less RAM)"
+            ],
+            [
+              "Local File Search Speed",
+              "Windows Search indexer",
+              "Direct multithreaded NTFS scan",
+              "Up to 185x faster queries"
+            ],
+            [
+              "Replaced Components",
+              "explorer.exe + stock utilities",
+              "Taskbar, Explorer, Task Manager, cleaner, search",
+              "Native compiled Rust binaries"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechRadar: WinRust Speeds Up Windows 11 Search by 185x and Cuts RAM 87%",
+        "url": "https://www.techradar.com/computing/windows/winrust-is-a-turbo-button-for-windows-11-that-speeds-up-search-by-185x-and-lowers-ram-use-by-87-percent-which-is-pretty-incredible-but-there-are-catches"
+      },
+      {
+        "label": "GitHub: WinRust Open-Source Windows Shell Project",
+        "url": "https://github.com/Lemxy/WinRust"
+      }
+    ]
+  },
+  {
+    "slug": "intel-arc-b580-outpaces-amd-and-nvidia-in-two-year-driver-gains",
+    "title": "Intel Arc B580 Outpaces AMD and Nvidia in Two-Year Driver Gains",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-24T23:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/intel-arc-b580-drivers.jpg",
+    "imageAlt": "Matte-black dual-fan discrete desktop graphics card with subtle blue accents on an anti-static workbench",
+    "excerpt": "Two-year longitudinal GPU testing shows Intel's 12GB Arc B580 gaining 16% in rasterization and 29% in ray tracing since launch, outpacing rival AMD and Nvidia driver curves.",
+    "keyTakeaways": [
+      "Long-term re-testing of Intel's 12GB Arc B580 graphics card shows roughly 16% higher average rasterization performance and 29% higher ray-tracing performance after two years of driver updates.",
+      "Select titles posted peak frame-rate jumps of up to 136% over launch-day drivers, while targeted patches sharply reduced early CPU overhead on older mid-range processors.",
+      "Equivalent-generation AMD and Nvidia GPUs showed largely flat trajectories over the same window because their launch drivers were already mature."
+    ],
+    "body": [
+      "Two years of post-launch driver refinement have reshaped the real-world value of Intel's 12GB Arc B580 graphics card, with longitudinal benchmark re-testing showing Intel outpacing both AMD and Nvidia in cumulative software performance gains. Across modern game suites, updated Arc drivers delivered roughly 16 percent higher average rasterization frame rates and 29 percent stronger ray-tracing throughput compared to launch-day code.",
+      "In select titles that initially suffered from unoptimized shader compilation or API bottlenecks, peak frame rates surged by up to 136 percent. Just as important for budget upgraders running older Ryzen 5000 or Intel 12th Gen CPUs, Intel's engineering team steadily chipped away at the B580's high early CPU overhead through targeted driver releases, closing one of the card's biggest day-one weaknesses.",
+      "By contrast, comparable AMD Radeon and Nvidia GeForce cards from the same era posted much flatter two-year curves, reflecting drivers that already extracted near-peak silicon efficiency on day one. While Intel's bigger uplift partly underscores how much software headroom Battlemage left on the table at launch, the end result for buyers is a 12GB mid-range GPU that has aged noticeably better than expected.",
+      "As elevated GPU and VRAM prices keep mainstream buyers holding cards longer heading into 2027, Intel's sustained driver cadence strengthens credibility for its upcoming discrete graphics roadmap."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Intel Arc B580 Two-Year Post-Launch Driver Gains Summary",
+          "headers": [
+            "Workload Category",
+            "Measured Gain vs. Launch Drivers",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Average Rasterization",
+              "+16%",
+              "Outpaces flat two-year curves on rival AMD/Nvidia GPUs"
+            ],
+            [
+              "Average Ray Tracing",
+              "+29%",
+              "Broad shader and BVH pipeline optimizations"
+            ],
+            [
+              "Peak Individual Title Uplift",
+              "Up to +136%",
+              "Titles initially bottlenecked by early driver bugs"
+            ],
+            [
+              "CPU Overhead",
+              "Significantly reduced",
+              "Improved scaling on older mid-range CPUs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NoobFeed: Intel Arc B580 Beats AMD and Nvidia in Long-Term Driver Gains",
+        "url": "https://www.noobfeed.com/hardware/intel-arc-b580-amd-nvidia-gpu"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-ai-gpus-flood-secondary-market-after-fresh-us-export-curbs",
+    "title": "Nvidia AI GPUs Flood Secondary Market After Fresh US Export Curbs",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-24T23:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nvidia-secondary-market-glut.jpg",
+    "imageAlt": "Rows of stacked enterprise GPU server chassis and shipping crates inside a hardware logistics warehouse",
+    "excerpt": "Tightening US export rules and cancelled overseas orders have dumped brand-new Nvidia AI server racks onto secondary brokers, raising scrutiny over GPU-backed debt collateral.",
+    "keyTakeaways": [
+      "Stricter US export restrictions and cancelled orders destined for China and intermediary hubs have triggered a sudden glut of brand-new Nvidia AI GPUs on secondary brokerage markets.",
+      "Resale exchanges like LA-based GPU Mart report handling hundreds of millions of dollars in redirected, ready-to-ship server racks while brokers scramble to find compliant buyers.",
+      "The spot-market oversupply has prompted institutional lenders to closely monitor resale values behind billions of dollars in GPU-collateralized cloud infrastructure debt."
+    ],
+    "body": [
+      "A wave of cancelled overseas AI server orders triggered by tightening US export restrictions has created an unusual glut of brand-new Nvidia AI accelerators on the secondary brokerage market. According to reporting by The Guardian and Tom's Hardware, abrupt enforcement by the Bureau of Industry and Security (BIS) alongside Congress's Export Controls Modernization Act froze transactions destined for Chinese buyers and intermediary hubs in Southeast Asia and Brazil.",
+      "Unlike traditional used-hardware cycles filled with retired three-year-old server blades, the redirected inventory consists of current-generation, ready-to-ship Nvidia GPU racks stranded before reaching their original customers. Specialized exchanges such as Los Angeles-based GPU Mart reported fielding hundreds of millions of dollars in redirected orders, while private brokers have flooded social media feeds trying to offload air-cooled racks to a shrinking pool of legally compliant buyers.",
+      "While Nvidia's primary hyperscaler pricing remains tightly defended, the sudden secondary-market overhang is drawing close attention from Wall Street lenders and private credit funds. Billions of dollars in financing for neocloud operators such as CoreWeave is backed by enterprise GPUs as collateral, making secondary resale liquidity a sensitive barometer for asset-backed AI infrastructure debt.",
+      "For compliant US and European AI startups hunting short-lead compute, the export-induced spot glut creates rare opportunistic discounts even as primary foundry capacity remains booked solid into 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Secondary-Market Nvidia AI GPU Glut: Drivers and Financial Fallout",
+          "headers": [
+            "Factor",
+            "Observed Market Impact"
+          ],
+          "rows": [
+            [
+              "Regulatory Trigger",
+              "BIS enforcement + Congressional export controls freezing China/hub orders"
+            ],
+            [
+              "Inventory Profile",
+              "Brand-new, ready-to-ship current-gen Nvidia GPUs and server racks"
+            ],
+            [
+              "Brokerage Volume",
+              "Exchanges like GPU Mart handling hundreds of millions in redirected stock"
+            ],
+            [
+              "Credit Market Risk",
+              "Lenders monitoring collateral values behind billions in GPU-backed cloud debt"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Guardian: Cancelled Nvidia Orders Spark Glut in Secondhand AI Chip Market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+      },
+      {
+        "label": "Tom's Hardware: Nvidia AI Chips Hit Secondary-Market Glut After US Export Curbs",
+        "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+      }
+    ]
+  },
+  {
+    "slug": "apple-macbook-neo-drops-to-629-on-amazon-with-up-to-80-holiday-cut",
+    "title": "Apple MacBook Neo Drops to $629 on Amazon With Up to $80 Holiday Cut",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T23:30:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-macbook-neo-629-deal.jpg",
+    "imageAlt": "Ultra-thin silver aluminum 13-inch laptop slightly opened on a light wooden table in natural daylight",
+    "excerpt": "Amazon holiday discounts cut Apple's A18 Pro-powered MacBook Neo to $629 for the 256GB model ($70 off) and $719 for the Touch ID-equipped 512GB tier ($80 off).",
+    "keyTakeaways": [
+      "Amazon has discounted Apple's entry-level 13-inch MacBook Neo (A18 Pro) by up to $80 for the late-December holiday window.",
+      "The base 256GB MacBook Neo drops $70 from $699 to $629 (no Touch ID), while the 512GB configuration falls $80 from $799 to $719 and adds the Touch ID keyboard.",
+      "With competing Windows ultrabooks like Dell's budget XPS 13 climbing to $799 amid DRAM inflation, the $629-$719 promo widens Apple's sub-$750 value lead."
+    ],
+    "body": [
+      "Apple's most affordable laptop, the A18 Pro-powered 13-inch MacBook Neo, has dropped to its lowest post-adjustment holiday pricing on Amazon with discounts of up to $80. The base 256GB configuration is marked down $70 from its $699 list price to $629, while the stepped-up 512GB model falls $80 from $799 to $719.",
+      "For shoppers weighing the $90 gap between the two discounted configurations, storage is not the only differentiator. While the $629 base MacBook Neo skips biometric login to hit its entry price point, the $719 512GB tier doubles internal SSD capacity and unlocks Apple's Touch ID keyboard, making the $80-off upgrade the stronger long-term pick for students and everyday buyers.",
+      "The timing underscores how sharply Apple's budget laptop strategy is diverging from Windows rivals during late 2026's memory crisis. Just as Dell quietly lifted its entry XPS 13 list price to $799 to offset higher DRAM and NAND costs, aggressive retail discounts on the MacBook Neo keep macOS solidly inside the $629 to $719 bracket.",
+      "With Omdia data showing Apple's sub-$700 US laptop shipments already more than tripling in Q3 2026, late-December promotions are poised to extend MacBook Neo's momentum straight into Q1 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple MacBook Neo Amazon Holiday Pricing Breakdown (December 2026)",
+          "headers": [
+            "Configuration",
+            "Standard Price",
+            "Holiday Deal Price",
+            "Savings & Hardware Difference"
+          ],
+          "rows": [
+            [
+              "MacBook Neo (A18 Pro, 256GB)",
+              "$699",
+              "$629",
+              "$70 off; standard keyboard (no Touch ID)"
+            ],
+            [
+              "MacBook Neo (A18 Pro, 512GB)",
+              "$799",
+              "$719",
+              "$80 off; 2x storage + Touch ID keyboard"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Toys: Apple MacBook Neo Holiday Deal Drops Up to $80 Off",
+        "url": "https://9to5toys.com/2026/12/23/macbook-neo-christmas-delivery-deal/"
+      },
+      {
+        "label": "Mashable: Apple MacBook Neo Holiday Discount Breakdown",
+        "url": "https://mashable.com/tech/dec-17-apple-macbook-neo-last-minute-deal"
+      }
+    ]
+  },
+  {
     "slug": "android-handhelds-ship-with-up-to-60-percent-flash-wear-from-reused-ufs",
     "title": "Android Handhelds Ship With Up to 60% Flash Wear From Reused UFS",
     "category": "Devices & Gaming",
