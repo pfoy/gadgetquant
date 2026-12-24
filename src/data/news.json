@@ -20555,5 +20555,53 @@
         }
       }
     ]
+  },
+  {
+    "slug": "pentagon-bars-military-from-buying-bambu-lab-and-other-chinese-3d-printers",
+    "title": "Pentagon bars military from buying Bambu Lab and other Chinese 3D printers",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T22:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/pentagon-bars-military-from-buying-bambu-lab-and-other-chine.jpg",
+    "imageAlt": "A desktop 3D printer printing a gray plastic part in a workshop",
+    "excerpt": "A Pentagon contracting memo signed December 16 bans US military buyers from procuring 3D printers made by companies based in China, Russia, Iran or North Korea, which takes in popular brands such as Bambu Lab, Creality and Elegoo.",
+    "keyTakeaways": [
+      "Effective immediately, US military contracting officers must not buy 3D printers from companies domiciled in China, Russia, Iran or North Korea.",
+      "The rule also covers firms on the Commerce Department's screening list or the Pentagon's Chinese military company list, plus related services and equipment.",
+      "Only three exceptions exist: intelligence, electronic warfare, and information warfare work; there is no general waiver and no end date.",
+      "The memo does not affect consumers: anyone can still buy these printers in the US."
+    ],
+    "body": [
+      "The US military can no longer buy 3D printers from companies based in China, Russia, Iran or North Korea. A Pentagon class deviation memo, tracking number 2027-O0002, signed on December 16 by John M. Tenaglia, Principal Director of Defense Pricing, Contracting, and Acquisition Policy, tells contracting officers that \"effective immediately\" they \"must not procure covered additive manufacturing machines, unless an exception applies.\"",
+      "The memo does not name brands, but its definition reaches the biggest names in hobby and prosumer printing. A company is covered if it is domiciled in one of the four countries, is under their \"unmitigated foreign ownership, control, or influence\" as determined by the Secretary of Defense, or appears on the Commerce Department's Consolidated Screening List or the Pentagon's Section 1260H list of Chinese military companies. China-based Bambu Lab, Creality and Elegoo all fall under the domicile test, as Tom's Hardware noted. The ban extends to related services and equipment from those companies, not just the printers.",
+      "The rule puts into practice Section 849 of the National Defense Authorization Act for fiscal year 2026, which Congress passed last December and which gave the Pentagon a year to act. The law allows only three exceptions, for intelligence, electronic warfare, and information warfare operations, testing, analysis or training, and any office claiming one must say so in its purchase request. There is no general waiver, and the memo stays in force until it is rescinded.",
+      "Concern about Chinese printers in sensitive settings has been building. 3D Printing Industry reports that the US Department of Agriculture has already barred buying or using printers from seven Chinese makers, including Bambu Lab, and that Senator Tom Cotton wants a similar ban at the Department of Energy, whose Los Alamos lab falls outside the Pentagon rule. In the UK, the Ministry of Defence is investigating the British Army's use of Bambu Lab machines to make drones during an exercise in Kenya, citing Chinese law that can compel companies to share data with the state.",
+      "For home users nothing changes: the memo governs only what US military buyers can purchase, and Bambu Lab, Creality and Elegoo printers remain on sale to consumers. But it gives the clearest signal yet that Washington treats cloud-connected Chinese printers as a security question, the same path that led from military bans to wider restrictions on DJI drones."
+    ],
+    "sources": [
+      {
+        "label": "Office of the Assistant Secretary of War (A&S): Class Deviation 2027-O0002, Prohibition on Procurement of Certain Additive Manufacturing Machines (PDF, Dec 16, 2026)",
+        "url": "https://www.acq.osd.mil/dpap/policy/policyvault/USA003415-26-DPCAP.pdf"
+      },
+      {
+        "label": "3D Printing Industry: Pentagon memo blocks purchases of certain foreign-linked 3D printers",
+        "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/"
+      },
+      {
+        "label": "Tom's Hardware: Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers",
+        "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Effective immediately, contracting officers must not procure covered additive manufacturing machines, unless an exception applies.",
+          "attribution": "John M. Tenaglia",
+          "role": "Principal Director, Defense Pricing, Contracting, and Acquisition Policy"
+        }
+      }
+    ]
   }
 ]
