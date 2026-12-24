@@ -19831,5 +19831,118 @@
       "text": "Photo: Europeans1145, CC BY-SA 4.0, via Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg"
     }
+  },
+  {
+    "slug": "kfc-japan-breach-may-expose-prepaid-card-pins-of-17-45m-app-members",
+    "title": "KFC Japan breach may expose prepaid card PINs of 17.45M app members",
+    "category": "Device Security",
+    "publishedAt": "2026-12-24T16:06:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/kfc-japan-breach-may-expose-prepaid-card-pins-of-17-45m-app-.jpg",
+    "imageAlt": "A smartphone and a plastic prepaid gift card on a cafe table",
+    "excerpt": "KFC Japan says hackers pulled data from an outside vendor's cloud analytics service, putting up to 17.45 million app members' names, phone numbers, birth dates and KFC Card numbers with PINs at risk.",
+    "keyTakeaways": [
+      "Up to about 17.45 million KFC app members are in scope; KFC says that is the number being investigated, not a confirmed count.",
+      "Exposed data may include names, phone numbers, birth dates, some emails, and KFC Card prepaid card numbers with their PINs.",
+      "KFC does not hold credit card numbers or app passwords, and has switched off some KFC Card functions to stop misuse.",
+      "KFC will never ask for a PIN, password or card details by phone, SMS or email, so treat any such message as phishing."
+    ],
+    "body": [
+      "Kentucky Fried Chicken Japan says personal data for up to about 17.45 million members of its KFC app may have leaked after a third party broke into a cloud data analysis service run by an outside vendor. In a notice posted on December 23, the company said the unauthorized data extraction happened on December 18 and was discovered on December 19. It did not name the vendor.",
+      "The data that may have been taken includes member numbers, names (in katakana and, for some members, kanji), phone numbers, dates of birth and, for some members, email addresses. The most sensitive item is the KFC Card, the chain's prepaid card: KFC says card numbers and their PINs may be among the exposed records. For some members, linked Ponta and V Point loyalty IDs are also in scope.",
+      "KFC stresses that the 17.45 million figure is the size of the member database under investigation, not a confirmed count of people affected. It says it does not store credit card numbers, so none leaked, and because the app signs people in by email link it does not hold login passwords either. Data on employees may also have been exposed, and that part is still being investigated.",
+      "Because the card numbers and PINs could be used to spend prepaid balances, KFC has already suspended some KFC Card functions. It says it has cut off the attacker's access route with the vendor, reported the incident to Japan's Personal Information Protection Commission, and will contact affected customers once the investigation confirms who they are. Ordering in the app, online reservations and Christmas pickup orders still work as normal.",
+      "The practical risk for members now is phishing. KFC warns customers to ignore suspicious calls, texts and emails that pretend to come from the company, and says it will never ask for a PIN, password or credit card details that way. Members who spot KFC Card charges they did not make should call KFC's customer line on 0120-197074 (closed Sundays and from December 30 to January 3). For a wider view of how often big consumer brands leak card and login data, see GadgetQuant's security coverage."
+    ],
+    "sources": [
+      {
+        "label": "KFC Japan: notice on possible personal data leak (Japanese, Dec 23, 2026)",
+        "url": "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "We will never ask customers for their PIN, password or credit card information by phone, SMS or email.",
+          "attribution": "KFC Japan",
+          "role": "Customer notice, Dec 23, 2026 (translated from Japanese)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "roblox-will-pay-texas-75m-and-add-screen-time-limits-for-kids-under-13",
+    "title": "Roblox will pay Texas $75M and add screen-time limits for kids under 13",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T16:06:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/roblox-will-pay-texas-75m-and-add-screen-time-limits-for-kid.jpg",
+    "imageAlt": "A tablet on a family kitchen counter showing a timer ring and toggle switches",
+    "excerpt": "Roblox has agreed to pay Texas $75 million to settle Attorney General Ken Paxton's child-safety lawsuit, with stricter age checks, tighter limits on adult-child chat and default screen-time caps for under-13s.",
+    "keyTakeaways": [
+      "Roblox will pay Texas $75 million to settle the child-safety lawsuit Ken Paxton filed in November 2025.",
+      "Reported terms include stronger age checks, more limits on chat between adults and children, and default screen-time limits for under-13s.",
+      "Parents should get expanded parental controls as part of the deal.",
+      "The settlement lands days after the FTC sued Roblox over what it called misleading safety claims; that case continues."
+    ],
+    "body": [
+      "Roblox has agreed to pay Texas $75 million to settle a lawsuit brought by Attorney General Ken Paxton, who accused the company of exposing children to sexual content, exploitation and grooming. Paxton's office announced the deal on December 23, shortly before he leaves office, according to Engadget. Beyond the payment, Roblox agreed to strengthen its safeguards against grooming and child sexual exploitation and to shield younger players from inappropriate content and other online harms.",
+      "The changes parents may notice are the most concrete part. According to Reuters, as cited by Engadget, Roblox must improve its age-check and age-assurance practices, add more restrictions on communication between children and adults, set default screen-time limits for children under 13, and expand what parental controls can do. Neither report said when the new defaults will reach players.",
+      "Paxton sued Roblox in November 2025, saying the company put \"pixel pedophiles and corporate profit\" ahead of children's safety. Texas is one of several US government plaintiffs. Days earlier, the Federal Trade Commission filed its own lawsuit, alleging that Roblox \"consistently misled\" families about what its chat filters and parental controls can do and calling those measures \"empty promises\". Reuters reports that Roblox faces more than 200 lawsuits in the US over child safety, including cases from states such as Louisiana. The Texas settlement does not end those other cases.",
+      "Roblox has already tightened its rules over the past year. Since January it has required a facial age estimate or an ID check before players can use in-game chat, and in April it introduced mandatory age-based account tiers: children aged five to eight have chat off by default and can only play games rated Minimal or Mild. Responding to the FTC suit, Roblox said it disagreed with the claims, noted it has long been certified by an FTC-approved children's privacy program, and said it would keep adding protections for younger users.",
+      "For families, the deal means Roblox's defaults for young children should get stricter, at least in Texas; the reports did not say whether the changes will apply to players in other states or countries. Until the new screen-time and parental-control options arrive, parents can already set spending limits, chat restrictions and content-maturity limits from a linked parent account in Roblox's settings."
+    ],
+    "sources": [
+      {
+        "label": "Engadget: Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+        "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
+      },
+      {
+        "label": "Engadget: FTC accuses Roblox of making misleading safety claims",
+        "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
+      },
+      {
+        "label": "Texas Attorney General: news releases",
+        "url": "https://www.texasattorneygeneral.gov/news/releases"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Roblox child-safety cases",
+          "items": [
+            {
+              "date": "Nov 2025",
+              "title": "Texas sues Roblox",
+              "detail": "Paxton alleges children were exposed to sexual content and grooming"
+            },
+            {
+              "date": "Jan 2026",
+              "title": "Age check for chat",
+              "detail": "Facial age estimate or ID required before in-game chat"
+            },
+            {
+              "date": "Apr 2026",
+              "title": "Age-based account tiers",
+              "detail": "Chat off by default for ages 5 to 8"
+            },
+            {
+              "date": "Dec 2026",
+              "title": "FTC files lawsuit",
+              "detail": "Alleges misleading claims about safety features"
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "Texas settlement",
+              "detail": "$75 million plus age checks, chat limits and under-13 screen-time defaults"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
