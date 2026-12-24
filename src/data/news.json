@@ -19469,5 +19469,94 @@
         "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md"
       }
     ]
+  },
+  {
+    "slug": "dutch-court-bans-sales-of-metas-ray-ban-and-oakley-camera-glasses",
+    "title": "Dutch court bans sales of Meta's Ray-Ban and Oakley camera glasses",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-24T12:59:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/dutch-court-bans-sales-of-metas-ray-ban-and-oakley-camera-gl.jpg",
+    "imageAlt": "Ray-Ban Meta smart glasses with camera lenses at both corners of the frame",
+    "excerpt": "An Amsterdam judge has ordered Meta to stop selling its camera glasses in the Netherlands immediately, ruling that they make it too easy to film people unnoticed. Meta also may not use recordings of people living in the country to train AI, or it faces fines of up to €10 million from January 18.",
+    "keyTakeaways": [
+      "The Amsterdam District Court's preliminary relief judge banned Meta from offering its camera glasses in the Netherlands with immediate effect on December 24, 2026.",
+      "The court found the glasses' discreet design and the weak effect of the recording LED make it easy to film others without them noticing.",
+      "Meta also may not process recordings of people living in the Netherlands or use them to train AI models. The court said Meta had not shown a legal basis under the GDPR for doing so.",
+      "If Meta does not comply, it owes €100,000 a day from January 18, 2027, up to €10 million. This is an interim ruling, and a full case can still follow."
+    ],
+    "body": [
+      "Meta must stop selling its camera glasses in the Netherlands right away, an Amsterdam judge ruled on December 24. The Amsterdam District Court's preliminary relief judge found that the glasses, sold in Ray-Ban and Oakley styles, can lead to \"large-scale and structural\" unlawful invasions of other people's privacy, and banned Meta from offering them in the country.",
+      "The ruling came in two urgent cases brought by the foundations Offlimits and Firewall and by the Dutch consumer association Consumentenbond against Meta companies and eyewear maker Luxottica. The court said the glasses' discreet design and the poor effectiveness of the LED that blinks during recording lower the bar for filming people unnoticed. It pointed to media reports about hundreds of women secretly filmed with camera glasses, with the footage shared in a Telegram group of more than 30,000 members.",
+      "The court also said that once some people wear Meta glasses in daily life, everyone else has to wonder whether any normal-looking pair might be recording. That, it said, means people can no longer simply be themselves, which strikes at the core of privacy. Individual wearers remain responsible for unlawful recording, but Meta is still responsible for selling the glasses without effective enough safeguards for bystanders.",
+      "On data protection, the court found Meta is breaching the GDPR when it processes footage captured with the glasses and uploaded by users, including uploads to Instagram or Facebook used to train AI, and data from the glasses' AI assistant. It said it is implausible that everyone filmed gives consent, and Meta did not explain any other legal basis. Meta therefore may not process or use recordings of people living in the Netherlands to train AI models.",
+      "If Meta ignores the orders, it must pay €100,000 a day from Monday, January 18, 2027, capped at €10 million. The claims against Luxottica in the Offlimits and Firewall case were rejected as insufficiently substantiated. MacRumors reports that the ruling does not require changes to glasses already sold. Because this is an interim ruling, either side can still take the dispute to a full trial."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others.",
+          "attribution": "Amsterdam District Court",
+          "role": "Press release on the ruling, December 24, 2026 (translated from Dutch)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rechtbank Amsterdam: Verkoop Meta-bril in Nederland verboden (December 24, 2026)",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+      },
+      {
+        "label": "Rulings ECLI:NL:RBAMS:2026:12601 and ECLI:NL:RBAMS:2026:12602",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601"
+      },
+      {
+        "label": "MacRumors: Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+        "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: ItzANormalFioko, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid,_wayfarer.jpg"
+    }
+  },
+  {
+    "slug": "apple-gets-a-japan-weather-license-after-forecasting-without-one",
+    "title": "Apple gets a Japan weather license after forecasting without one",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-24T12:59:00Z",
+    "readTime": "2 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-gets-a-japan-weather-license-after-forecasting-without.jpg",
+    "imageAlt": "Japan Meteorological Agency headquarters building in Toranomon, Tokyo",
+    "excerpt": "Apple's Japanese subsidiary is now on the Japan Meteorological Agency's list of licensed forecasters, as permit No. 258. Kyodo News reports Apple had been issuing its own forecasts to iPhone users in Japan without the license the law requires. Microsoft was licensed the same day.",
+    "keyTakeaways": [
+      "Apple's Japanese unit, iTunes K.K., now appears on the Japan Meteorological Agency's list of licensed weather forecasters as permit No. 258.",
+      "According to Kyodo News, as reported by MacRumors, Apple had been providing its own forecasts in Japan without the required license until the agency raised the issue.",
+      "Japanese law requires a license to produce forecasts. Simply showing forecasts from the agency or a licensed company unchanged can be exempt.",
+      "Microsoft Corporation received permit No. 257. It is unclear when Apple began issuing unlicensed forecasts in Japan."
+    ],
+    "body": [
+      "Apple has received a license to issue weather forecasts in Japan, after reportedly providing them to iPhone users there without one. The Japan Meteorological Agency's list of licensed forecasters, updated on December 24, 2026, now includes iTunes K.K., Apple's Japanese subsidiary, as permit No. 258.",
+      "Kyodo News reported that the agency raised the issue with Apple, according to MacRumors. Apple uses weather models and observations from the agency to produce its own forecasts for the Weather app. Under Japanese law, producing forecasts that way requires a license. The agency's own page notes that some services, such as showing forecasts from the agency or a licensed company unchanged, may not need one.",
+      "Apple's Weather app used to rely on The Weather Channel. In 2022 Apple switched to its own forecasting service, Apple Weather, which also powers WeatherKit for developers. It is not clear when Apple started issuing forecasts in Japan without the license.",
+      "Apple wasn't alone. The agency's list shows Microsoft Corporation, of Redmond, Washington, as permit No. 257, and MacRumors reports Microsoft was also licensed on December 24. The list now counts 94 licensed weather forecasters in Japan. For iPhone owners, nothing changes in the app itself."
+    ],
+    "sources": [
+      {
+        "label": "Japan Meteorological Agency: list of licensed forecasting businesses (as of December 24, 2026)",
+        "url": "https://www.jma.go.jp/jma/kishou/minkan/minkan.html"
+      },
+      {
+        "label": "MacRumors: Apple Issued Weather Forecasts in Japan Without a License",
+        "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Europeans1145, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg"
+    }
   }
 ]
