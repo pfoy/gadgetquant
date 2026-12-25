@@ -1,5 +1,269 @@
 [
   {
+    "slug": "linux-7-5-deletes-67-lines-to-boost-amd-zen-1-to-zen-4-memory-by-8-percent",
+    "title": "Linux 7.5 Deletes 67 Lines to Boost AMD Zen 1 to Zen 4 Memory by 8%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-25T14:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/linux-75-amd-zen.jpg",
+    "imageAlt": "Desktop processor seated inside a dark motherboard CPU socket beside DDR5 RAM modules illustrating the Linux 7.5 AMD Zen memory optimization",
+    "excerpt": "A Meta kernel patch for Linux 7.5 deletes 67 lines of redundant page-table checks, speeding up memory teardown by up to 8% on AMD Zen 1 through Zen 4 CPUs running SafeRET.",
+    "keyTakeaways": [
+      "Meta kernel engineer Kiryl Shutsemau submitted a Linux 7.5 patch that removes 67 lines across five files with zero new code added.",
+      "Eliminating empty arch_check_zapped_pte() calls avoids costly SafeRET branch mispredictions triggered by AMD's default SRSO speculative-execution mitigation on Zen 1 through Zen 4.",
+      "Zen 4 KVM benchmarks show 8% faster MADV_DONTNEED operations on shared memory, 6% faster anonymous memory teardown, and 5% faster munmap() calls."
+    ],
+    "body": [
+      "Owners of AMD Ryzen and EPYC processors spanning Zen 1 through Zen 4 are getting a free memory-management speedup in Linux 7.5 from a patch that adds zero new logic. Authored by Meta kernel engineer Kiryl Shutsemau and tracked by Phoronix and Tom's Hardware, the change deletes just 67 lines of redundant code across five x86 memory-management files.",
+      "The removed helpers, centered on arch_check_zapped_pte(), originally existed to fire a debug assertion (VM_WARN_ON_ONCE) when tearing down page-table entries during memory unmapping. On standard production kernels compiled without CONFIG_DEBUG_VM, the bodies of those functions compiled down to empty no-ops, yet the compiler still emitted the function calls themselves.",
+      "On most CPUs an empty call is nearly invisible, but on AMD Zen 1 through Zen 4 processors running Linux's default SafeRET mitigation for the SRSO (Speculative Return Stack Overflow, or Inception) vulnerability, every return instruction carries heavy branch-misprediction overhead. Calling an empty debug stub millions of times during memory teardown turned a harmless no-op into a measurable performance tax.",
+      "Because other x86 page-table helpers already guarantee that invalid shadow-stack entries cannot be created outside designated areas, Shutsemau confirmed the zapped-entry checks were completely redundant. Benchmarks inside a KVM guest on a Zen 4 host with SafeRET active recorded an 8% speedup on MADV_DONTNEED operations over shared memory (shmem), a 6% gain on anonymous memory teardown, and 5% faster munmap() calls.",
+      "Systems running Transparent Huge Pages (THP), hosts with SafeRET disabled, and newer AMD Zen 5 processors saw no measurable delta, keeping the windfall focused squarely on the massive installed base of Zen 1 to Zen 4 Linux servers and workstations."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Linux 7.5 67-line deletion benchmark gains on AMD Zen 4 with SafeRET",
+          "headers": [
+            "Memory Operation",
+            "Measured Speedup",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "MADV_DONTNEED (shmem)",
+              "+8% faster",
+              "AMD Zen 1 to Zen 4 with SafeRET active"
+            ],
+            [
+              "MADV_DONTNEED (anonymous)",
+              "+6% faster",
+              "AMD Zen 1 to Zen 4 with SafeRET active"
+            ],
+            [
+              "munmap() page teardown",
+              "+5% faster",
+              "AMD Zen 1 to Zen 4 with SafeRET active"
+            ],
+            [
+              "THP / Zen 5 / SafeRET off",
+              "No measurable change",
+              "Unaffected by SafeRET empty-call penalty"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Phoronix: Linux 7.5 x86 Memory Management Patch Speeds Up AMD Zen 1-4",
+        "url": "https://www.phoronix.com/news/Linux-7.5-x86-mm"
+      },
+      {
+        "label": "Tom's Hardware: Deleting 67 Lines of Linux Code Boosts AMD Zen 1 to Zen 4 CPUs",
+        "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Blake Patterson / Wikimedia Commons (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzen_update_to_gaming_PC_-_52625467376.jpg"
+    }
+  },
+  {
+    "slug": "microsoft-paywalls-seven-notepad-ai-tools-and-paint-creator-at-9-99",
+    "title": "Microsoft Paywalls Seven Notepad AI Tools and Paint Creator at $9.99",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-25T14:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/microsoft-notepad-paywall.jpg",
+    "imageAlt": "Slim aluminum Windows laptop open to a clean white document window on an oak desk next to a stylus",
+    "excerpt": "Microsoft now gates all seven AI writing tools in Windows Notepad and DALL-E Image Creator in Paint behind a Microsoft account and a $9.99/month Microsoft 365 subscription.",
+    "keyTakeaways": [
+      "All seven AI writing commands inside Windows Notepad (Write, Rewrite, Summarize, Make Shorter, Make Longer, Change Tone, and Change Format) now require a paid Microsoft 365 Personal or Family plan starting at $9.99/month.",
+      "Paint's text-to-image Image Creator immediately prompts users for a paid Microsoft 365 subscription before allowing text prompt entry.",
+      "Classic offline text editing, drawing, cropping, and Paint utility tools like Generative Erase and Remove Background remain free without a subscription."
+    ],
+    "body": [
+      "Microsoft has formally moved the cloud AI toolsets inside two of Windows' oldest built-in utilities behind a recurring paywall. Users opening the AI features inside Windows Notepad and Microsoft Paint are now required to sign in with a Microsoft account and maintain an active Microsoft 365 Personal or Family subscription, starting at $9.99 per month.",
+      "Inside Notepad, the paywall covers all seven AI text-generation and editing commands: Write, Rewrite, Summarize, Make Shorter, Make Longer, Change Tone, and Change Format. Attempting to invoke any of those options on an unsubscribed Windows PC triggers a subscription prompt rather than executing cloud inference.",
+      "Microsoft Paint enforces the same gate on Image Creator, its DALL-E powered text-to-image generator, blocking prompt input until the account verifies an active Microsoft 365 tier. The shift converts utilities that shipped free and account-free for decades into a freemium front end for Microsoft's consumer cloud subscription business.",
+      "Core local functionality in both apps remains untouched. Standard typing, formatting, drawing, resizing, and cropping continue to work completely free with no Microsoft account sign-in required, and hands-on testing confirms that local-style Paint utility features such as Generative Erase and Remove Background have stayed accessible without a paid plan.",
+      "For Windows 11 users who prefer lightweight native tools without upsell banners, the move underscores the growing divide between free local OS features and metered cloud AI inference that Microsoft is bundling into Microsoft 365."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Windows Notepad and Paint features: Free vs. Microsoft 365 ($9.99/mo)",
+          "headers": [
+            "Application",
+            "Requires Microsoft 365 ($9.99/mo+)",
+            "Remains Free"
+          ],
+          "rows": [
+            [
+              "Windows Notepad",
+              "Write, Rewrite, Summarize, Shorter, Longer, Tone, Format (7 AI tools)",
+              "Classic plain-text editing and local file saves (no account)"
+            ],
+            [
+              "Microsoft Paint",
+              "Image Creator (DALL-E text-to-image generation)",
+              "Drawing, cropping, Generative Erase, and Remove Background"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNET: Microsoft Paywalls Its AI Features in Notepad and Paint",
+        "url": "https://www.cnet.com/tech/services-and-software/microsoft-paywalls-its-ai-features-in-notepad-and-paint/"
+      },
+      {
+        "label": "Tom's Hardware: Microsoft Paywalls Notepad's Seven AI Tools and Paint's Image Creator",
+        "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: RundschauDuisburg from Duisburg, Deutschland / Wikimedia Commons (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:IFA_Berlin_2016_(29410010375).jpg"
+    }
+  },
+  {
+    "slug": "sp-cuts-nvidia-to-aa-minus-as-70b-ai-investment-spree-faces-2027-pullback",
+    "title": "S&P Cuts Nvidia to AA- as $70B AI Investment Spree Faces 2027 Pullback",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-25T14:32:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/nvidia-sp-70b-pullback.jpg",
+    "imageAlt": "Hyperscale AI data center hall filled with liquid-cooled GPU server racks and glowing fiber-optic panels",
+    "excerpt": "Following S&P Global Ratings' December 22 downgrade of Nvidia from AA to AA- with a negative outlook, analysts expect Nvidia to rein in its $70 billion ecosystem investment spree in 2027.",
+    "keyTakeaways": [
+      "S&P Global Ratings lowered Nvidia's long-term credit rating from AA to AA- on December 22, 2026, maintaining a negative outlook tied to governance, internal controls, and US export-control probes.",
+      "Nvidia deployed at least $70 billion across 148 external AI funding rounds and financial arrangements in 2026, backing frontier labs and neo-clouds that subsequently bought Nvidia GPUs.",
+      "Analysts expect Nvidia to become far more selective on large capital guarantees in 2027, pushing private credit and asset managers to absorb more AI data center financing risk."
+    ],
+    "body": [
+      "Nvidia's role as the unofficial central bank of the AI hardware boom faces a sharper test heading into 2027 after S&P Global Ratings downgraded the chipmaker's long-term credit rating from AA to AA- with a negative outlook on December 22, 2026. S&P emphasized that Nvidia's core balance sheet and cash generation remain strong, attributing the downgrade instead to internal governance, executive oversight, internal control weaknesses, and uncertainty around ongoing US chip export-control investigations.",
+      "The rating action lands at the tail end of an unprecedented capital deployment year. Throughout 2026, Nvidia committed at least $70 billion across 148 external AI investments and financial backing arrangements spanning frontier model labs such as OpenAI, Anthropic, and xAI alongside GPU neo-clouds including CoreWeave, Nebius, and Nscale.",
+      "Because many of those equity checks and financing guarantees flowed to customers that immediately turned around to purchase Nvidia Blackwell and Rubin data center accelerators, Wall Street analysts grew increasingly vocal about circular financing risk across the AI infrastructure stack.",
+      "Combined with tighter US export legislation advancing in Washington, market analysts cited by Mint expect the AA- downgrade to push Nvidia toward stricter capital screening in 2027. Rather than acting as the primary financial backstop for multi-billion-dollar data center campuses, Nvidia is expected to lean harder on private equity firms, institutional asset managers, and private credit funds to carry infrastructure debt.",
+      "While early-stage AI startup investments are likely to continue, a pullback in Nvidia's direct balance-sheet guarantees could raise borrowing costs for independent neo-clouds and force tighter ROI discipline across 2027 GPU cluster buildouts."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Nvidia 2026 capital deployment and S&P Global credit action",
+          "headers": [
+            "Metric / Event",
+            "Verified Figure"
+          ],
+          "rows": [
+            [
+              "S&P Rating Action (Dec 22, 2026)",
+              "Downgraded AA to AA- (Negative outlook)"
+            ],
+            [
+              "Primary Downgrade Drivers",
+              "Governance, internal controls, and US export-control probes"
+            ],
+            [
+              "2026 External AI Capital Deployed",
+              "At least $70 billion across 148 funding rounds"
+            ],
+            [
+              "Key Backed Segments",
+              "Frontier labs (OpenAI, Anthropic, xAI) & neo-clouds (CoreWeave, Nebius)"
+            ],
+            [
+              "2027 Strategic Shift",
+              "Tighter selectivity; shift infrastructure risk to private credit/PE"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mint: Why Nvidia's $70 Billion AI Spending Spree Could Slow in 2027 After S&P Downgrade",
+        "url": "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Rico Shen / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2008Computex_Inter-Hall_Shuttle_716FL_inside.jpg"
+    }
+  },
+  {
+    "slug": "ic-bus-recalls-2510-electric-school-buses-over-inverter-power-loss",
+    "title": "IC Bus Recalls 2,510 Electric School Buses Over Inverter Power Loss",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-25T14:32:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/ic-bus-ev-recall.jpg",
+    "imageAlt": "Row of yellow electric school buses parked at a municipal depot connected to DC fast-charging pedestals",
+    "excerpt": "International Motors is recalling 2,510 model year 2022 to 2026 IC Bus electric school buses under NHTSA campaign 26V-831 after a Dana inverter software flaw risked drive motor winding damage and sudden power loss.",
+    "keyTakeaways": [
+      "International Motors issued NHTSA recall 26V-831 (manufacturer recall 26518) covering 2,510 IC Bus EVSB electric school buses from model years 2022 through 2026.",
+      "A Dana-supplied Traction Power Inverter Module (TPIM) may fail to respond to an Off command, allowing repeated misses to damage drive motor windings and cause partial or total loss of drive power.",
+      "Authorized dealers will install a free TPIM software update, with official fleet owner notification letters scheduled for mid-February 2027."
+    ],
+    "body": [
+      "International Motors has issued a safety recall covering 2,510 IC Bus electric school buses (EVSB) spanning model years 2022 through 2026 after identifying a high-voltage power electronics defect that can leave buses stranded in traffic. Filed under NHTSA Campaign Number 26V-831 and manufacturer recall number 26518, the notice affects electric school bus fleets operated by districts across the United States.",
+      "According to the recall filing, the defect originates in the Dana-supplied Traction Power Inverter Module (TPIM), which manages power delivery between the bus's high-voltage battery pack and electric traction motor. Under certain operating sequences, the TPIM may fail to respond properly to an Off command.",
+      "Repeated missed Off commands can progressively damage the drive motor's internal windings, eventually triggering a partial or complete loss of propulsion power to the wheels while on the road. Regulators warn that a sudden loss of drive power raises crash risk and can force school districts to evacuate student passengers along active roadways.",
+      "Unlike mechanical battery-pack replacements that require weeks of bay downtime, the remedy for NHTSA 26V-831 is a software update to the Traction Power Inverter Module performed free of charge by authorized International Motors dealers.",
+      "Formal owner notification letters are scheduled to mail in mid-February 2027, though school fleet maintenance directors can check VIN eligibility immediately against NHTSA campaign 26V-831 to schedule dealer firmware flashes ahead of spring routes."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "IC Bus electric school bus recall NHTSA 26V-831 summary",
+          "headers": [
+            "Recall Field",
+            "Official Detail"
+          ],
+          "rows": [
+            [
+              "NHTSA / OEM Campaign",
+              "26V-831 / Manufacturer Recall 26518"
+            ],
+            [
+              "Affected Fleet",
+              "2,510 IC Bus EVSB electric school buses (MY 2022-2026)"
+            ],
+            [
+              "Faulty Component",
+              "Dana-supplied Traction Power Inverter Module (TPIM)"
+            ],
+            [
+              "Failure Mode",
+              "Missed Off command damages motor windings, causing drive-power loss"
+            ],
+            [
+              "Remedy & Timeline",
+              "Free dealer TPIM software update; owner letters mid-February 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Modern Public Fleet: NHTSA Recall 26V-831 IC Bus Electric School Buses",
+        "url": "https://modernpublicfleet.com/recalls/26v831000/"
+      }
+    ]
+  },
+  {
     "slug": "palo-alto-warns-active-attacks-target-pan-os-saml-flaw-cve-2026-0342",
     "title": "Palo Alto Warns Active Attacks Target PAN-OS SAML Flaw CVE-2026-0342",
     "category": "Device Security",
