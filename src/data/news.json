@@ -1,5 +1,268 @@
 [
   {
+    "slug": "palo-alto-warns-active-attacks-target-pan-os-saml-flaw-cve-2026-0342",
+    "title": "Palo Alto Warns Active Attacks Target PAN-OS SAML Flaw CVE-2026-0342",
+    "category": "Device Security",
+    "publishedAt": "2026-12-25T11:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/panos-cve-0342.jpg",
+    "imageAlt": "Rack-mounted enterprise network firewall appliance with patch cables and status LEDs representing PAN-OS CVE-2026-0342",
+    "excerpt": "Palo Alto Networks and CISA confirm active exploitation of CVE-2026-0342 (CVSS 8.3), a PAN-OS SAML signature validation flaw that can crash firewalls into maintenance mode.",
+    "keyTakeaways": [
+      "CVE-2026-0342 carries a CVSS v4.0 score of 8.3 and stems from improper cryptographic signature validation in PAN-OS SAML authentication profiles.",
+      "Unauthenticated remote attackers can send crafted SAML responses to force unauthorized internal requests or repeatedly reboot PA-Series, VM-Series, and Panorama appliances into maintenance mode.",
+      "CISA added CVE-2026-0342 to its Known Exploited Vulnerabilities catalog; admins on PAN-OS 10.2, 11.1, 11.2, 12.1, and 12.2 should apply fixed releases immediately and restrict management access."
+    ],
+    "body": [
+      "Enterprise network defenders have a high-priority holiday patching task after Palo Alto Networks warned of active exploit attempts targeting CVE-2026-0342 across unpatched PAN-OS firewalls. Rated High with a CVSS v4.0 score of 8.3 and newly added to CISA's Known Exploited Vulnerabilities (KEV) catalog, the flaw stems from improper cryptographic signature verification inside SAML authentication handling.",
+      "According to Palo Alto Networks' official security advisory, the bug affects PA-Series hardware firewalls, VM-Series virtual appliances, and Panorama management servers running vulnerable builds of PAN-OS 10.2, 11.1, 11.2, 12.1, and 12.2. Cloud NGFW deployments are not affected, and appliances are only exposed when a SAML authentication profile is actively configured for services such as GlobalProtect portals or gateways, the management web interface, Captive Portal (User-ID), authentication policies, or Panorama management.",
+      "When exposed, an unauthenticated remote attacker can transmit a specially crafted SAML response to force unauthorized requests against internal services or trigger a denial-of-service condition. Palo Alto Networks specifically warns that repeated exploit attempts cause affected firewalls to reboot and drop into maintenance mode, knocking corporate VPNs and perimeter routing offline.",
+      "Both Palo Alto Networks and CISA confirmed that live exploit attempts have been observed in the wild against internet-facing appliances lacking patches or recommended access controls. Because GlobalProtect gateways are frequently exposed directly to the public internet, unpatched edge boxes remain easy targets for automated scanning.",
+      "Administrators should upgrade immediately to the fixed PAN-OS maintenance releases published for each branch. Where an immediate maintenance window is not possible, Palo Alto Networks advises restricting access to management interfaces and User-ID or Captive Portal authentication endpoints strictly to trusted internal IP addresses."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Palo Alto Networks PAN-OS CVE-2026-0342 exposure and mitigation summary",
+          "headers": [
+            "Attribute",
+            "Advisory Detail"
+          ],
+          "rows": [
+            [
+              "CVE & Severity",
+              "CVE-2026-0342 (High, CVSS v4.0 8.3, CISA KEV listed)"
+            ],
+            [
+              "Root Cause",
+              "Improper SAML cryptographic signature validation"
+            ],
+            [
+              "Affected Branches",
+              "PAN-OS 10.2, 11.1, 11.2, 12.1, and 12.2 (PA/VM-Series, Panorama)"
+            ],
+            [
+              "Not Affected",
+              "Palo Alto Networks Cloud NGFW"
+            ],
+            [
+              "Exploit Impact",
+              "Unauthorized internal requests, DoS, reboot into maintenance mode"
+            ],
+            [
+              "Required Action",
+              "Install fixed PAN-OS release; lock management/portals to trusted IPs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Palo Alto Networks Security Advisory: CVE-2026-0342",
+        "url": "https://security.paloaltonetworks.com/CVE-2026-0342"
+      },
+      {
+        "label": "NVD: CVE-2026-0342 Vulnerability Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-0342"
+      },
+      {
+        "label": "BleepingComputer: PAN-OS Flaw Actively Targeted in Attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+      }
+    ]
+  },
+  {
+    "slug": "anker-eufy-recalls-smart-sock-t8340-baby-monitors-over-loose-covers",
+    "title": "Anker eufy Recalls Smart Sock T8340 Baby Monitors Over Loose Covers",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-25T11:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Safety Desk",
+    "image": "/images/eufy-t8340-recall.jpg",
+    "imageAlt": "Compact white wearable infant health sensor resting next to a baby sock on a wooden nursery table",
+    "excerpt": "Anker eufy has issued a global voluntary recall for select Model T8340 Smart Sock baby monitors after insufficient adhesive caused sensor covers to detach, offering full refunds and lithium-ion disposal guidance.",
+    "keyTakeaways": [
+      "Anker eufy recalled select batches of the eufy Smart Sock wearable baby monitor (Model T8340) sold globally between January 2023 and September 2026, with US sales running through June 2026.",
+      "Insufficient adhesive coverage can allow the top or rear sensor casing cover to detach over time, creating a small-part choking hazard for infants; no injuries have been reported.",
+      "Affected owners can claim a full refund or gift card at eufy.com/t8340-recall-form and must dispose of the lithium-ion sensor at a municipal hazardous waste center rather than household trash."
+    ],
+    "body": [
+      "Anker's eufy brand has initiated a global voluntary recall covering select manufacturing batches of its eufy Smart Sock wearable baby monitor, Model T8340, after identifying an adhesive defect on the sensor housing. Notices published by the US FDA and Health Canada confirm that insufficient adhesive coverage can cause the top or rear cover of the wearable sensor to separate from the main casing during normal use.",
+      "If the cover detaches, the loose plastic piece poses a small-part choking hazard to infants. While no injuries have been reported to date, regulators and Anker eufy instruct parents and caregivers to stop using affected T8340 units immediately, remove the sock sensor from infants, and never attempt to glue or repair a loose cover at home.",
+      "The recalled batches were sold globally from January 2023 through September 2026, with US retail sales concluding in June 2026. Parents can check the model number (T8340) and serial number printed on the side or back of the sensor, then enter the serial number or proof of purchase at eufy.com/t8340-recall-form to verify whether their batch is included.",
+      "Confirmed recall participants receive a choice between a full cash refund or a store gift card. Customers whose serial numbers have worn off can contact babysupport@eufy.com with the subject line Anker eufy Smart Sock (T8340) Recall, and owners are advised to hold onto the unit until their claim is officially approved.",
+      "Because the wearable sensor houses an internal lithium-ion battery, Anker eufy and safety regulators stress that recalled units must not be placed into household trash, curbside recycling bins, or standard retail drop-off boxes. Once a claim is finalized, owners should bring the sensor to a local municipal household hazardous waste facility for safe lithium-ion electronic waste disposal."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Anker eufy Smart Sock (Model T8340) voluntary global recall details",
+          "headers": [
+            "Recall Field",
+            "Verified Information"
+          ],
+          "rows": [
+            [
+              "Product & Model",
+              "Anker eufy Smart Sock Wearable Baby Monitor (Model T8340)"
+            ],
+            [
+              "Sales Window",
+              "January 2023 to September 2026 globally (US through June 2026)"
+            ],
+            [
+              "Defect & Hazard",
+              "Insufficient adhesive lets sensor cover detach (choking hazard)"
+            ],
+            [
+              "Remedy",
+              "Full refund or gift card via eufy.com/t8340-recall-form"
+            ],
+            [
+              "Battery Disposal",
+              "Internal lithium-ion cell; use municipal hazardous waste center only"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "US FDA: Anker eufy Global Voluntary Recall for Smart Sock Model T8340",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340"
+      },
+      {
+        "label": "Health Canada: eufy Smart Sock Recall Notice",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock"
+      }
+    ]
+  },
+  {
+    "slug": "sony-opens-pre-orders-for-refurbished-ps5-slim-consoles-amid-shortage",
+    "title": "Sony Opens Pre-Orders for Refurbished PS5 Slim Consoles Amid Shortage",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-25T11:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/sony-ps5-refurbished.jpg",
+    "imageAlt": "Slim white-and-black home gaming console next to a crimson wireless controller on a media stand",
+    "excerpt": "With new PS5 and PS5 Pro inventory wiped out across major US retailers by GTA VI demand and AI-driven memory shortages, Sony's PlayStation Direct is now taking pre-orders for factory-refurbished PS5 Slim bundles.",
+    "keyTakeaways": [
+      "Sony PlayStation Direct has begun accepting advance pre-orders for certified refurbished PS5 Slim bundles, including a $499 Digital Edition and $549 Disc Edition.",
+      "New PS5 and PS5 Pro hardware has vanished across Amazon, Walmart, Best Buy, and GameStop following the late-2026 Grand Theft Auto VI demand surge.",
+      "Ongoing DRAM and NAND flash supply constraints driven by AI data center demand have compounded the hardware bottleneck, pushing third-party marketplace prices well above MSRP."
+    ],
+    "body": [
+      "PlayStation 5 hardware availability has tightened to levels not seen since the console's 2020 launch crunch, prompting Sony to take the unusual step of opening pre-orders for certified refurbished PS5 Slim consoles on its US PlayStation Direct storefront. New PS5 and PS5 Pro stock has been repeatedly wiped out across Amazon, Walmart, Best Buy, and GameStop throughout late December.",
+      "To give buyers a direct, MSRP-anchored alternative to inflated third-party reseller listings, PlayStation Direct listed certified refurbished PS5 Slim bundles with future shipping windows. Listings include the PS5 Slim Digital Edition paired with a Cosmic Red DualSense controller for $499 and the PS5 Slim Disc Edition bundled with a Midnight Black DualSense for $549.",
+      "Two overlapping forces are driving the late-2026 console squeeze. On the demand side, the launch of Grand Theft Auto VI triggered a massive wave of hardware upgrades and first-time console activations that cleared out holiday retail safety stock far faster than stores could replenish shelves.",
+      "On the supply side, the same global memory and storage crunch hitting smartphones and PC builders is constraining console manufacturing economics. With DRAM and NAND flash wafer capacity heavily allocated toward high-margin AI data center memory, scaling rapid extra PS5 production runs at fixed retail price points has become far harder.",
+      "For shoppers still hunting for a console after Christmas, Sony's factory-refurbished pre-order queue offers standard manufacturer inspection and warranty backing without paying third-party scalper premiums, even if buyers must wait for upcoming refurbishment batches to ship."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "PlayStation Direct certified refurbished PS5 Slim pre-order bundles",
+          "headers": [
+            "Bundle Configuration",
+            "Controller Included",
+            "Direct Price"
+          ],
+          "rows": [
+            [
+              "PS5 Slim Digital Edition (Refurbished)",
+              "Cosmic Red DualSense",
+              "$499"
+            ],
+            [
+              "PS5 Slim Disc Edition (Refurbished)",
+              "Midnight Black DualSense",
+              "$549"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "PCMag: PS5 Supplies Are So Low Sony Is Accepting Pre-Orders for Refurbished Units",
+        "url": "https://www.pcmag.com/news/ps5-supplies-are-so-low-sony-is-accepting-preorders-for-refurbished-units"
+      },
+      {
+        "label": "Tom's Guide: PS5 Restocks and Availability Tracker",
+        "url": "https://www.tomsguide.com/gaming/playstation/ps5-restocks-latest-updates-where-to-buy"
+      }
+    ]
+  },
+  {
+    "slug": "pixel-11-512gb-prices-jump-165-starting-january-1-amid-memory-crunch",
+    "title": "Pixel 11 512GB Prices Jump $165 Starting January 1 Amid Memory Crunch",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-25T11:35:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/pixel11-512gb-hike.jpg",
+    "imageAlt": "Modern flagship smartphone resting beside NAND flash semiconductor memory components on a dark slate studio desk",
+    "excerpt": "Retail channel notices show Google raising Pixel 11 prices in India on January 1, 2027, with 512GB models jumping about $165 (Rs 15,000) and 256GB tiers up $110 as NAND and DRAM costs climb.",
+    "keyTakeaways": [
+      "Google is implementing a rare mid-cycle price hike across the Pixel 11 lineup in India effective January 1, 2027, just months after the phones launched in August.",
+      "High-capacity 512GB variants absorb a steep Rs 15,000 (~$165) increase, lifting the Pixel 11 512GB to Rs 119,999 and the Pixel 11 Pro XL 512GB to Rs 164,999, while 256GB tiers rise Rs 10,000 (~$110).",
+      "The larger surcharge on 512GB models reflects acute mobile DRAM and NAND flash shortages as memory fabs prioritize high-margin AI data center HBM wafers."
+    ],
+    "body": [
+      "Smartphone buyers eyeing higher storage tiers are running headfirst into the global memory crunch as Google prepares a rare mid-cycle price increase across its Pixel 11 lineup starting January 1, 2027. Retail channel notices circulating in India show Google raising official pricing across already-released models just four months after their August debut.",
+      "The steepest increases land directly on high-capacity storage configurations. While 256GB Pixel 11 variants are set to rise by Rs 10,000, or roughly $110, 512GB configurations take a sharper Rs 15,000 jump, equal to about $165. Under the revised price sheet, the standard Pixel 11 512GB climbs from Rs 104,999 to Rs 119,999, and the flagship Pixel 11 Pro XL 512GB moves up to Rs 164,999.",
+      "Mid-cycle MSRP hikes on flagship handsets are uncommon in consumer electronics, where street prices normally trend downward after launch. The widening gap between 256GB and 512GB pricing points squarely to surging mobile NAND flash and LPDDR memory contract costs.",
+      "Major memory manufacturers have aggressively reallocated wafer starts toward high-bandwidth memory (HBM) and enterprise DDR5 for AI data centers, leaving smartphone OEMs bidding over tight mobile flash supply. Google executives had previously acknowledged that component cost inflation could force dynamic hardware pricing adjustments across its portfolio.",
+      "Although US shoppers avoided this immediate January 1 mid-cycle revision and benefited from late-December holiday promotions, the India price sheet illustrates how quickly AI-driven silicon bottlenecks are feeding straight into consumer storage upgrade tiers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Google Pixel 11 mid-cycle price increases effective January 1, 2027 (India)",
+          "headers": [
+            "Storage Tier / Model",
+            "Price Increase",
+            "Updated Retail Price"
+          ],
+          "rows": [
+            [
+              "Pixel 11 Series (256GB tiers)",
+              "+Rs 10,000 (~$110)",
+              "Applied across 256GB lineup"
+            ],
+            [
+              "Pixel 11 (512GB)",
+              "+Rs 15,000 (~$165)",
+              "Rs 119,999 (up from Rs 104,999)"
+            ],
+            [
+              "Pixel 11 Pro XL (512GB)",
+              "+Rs 15,000 (~$165)",
+              "Rs 164,999"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GadgetsNow / Times of India: Google Pixel 11 Series Prices Increase by Up to Rs 15,000 From January 1, 2027",
+        "url": "https://gadgetsnow.indiatimes.com/mobiles/google-pixel-11-series-prices-to-increase-by-up-to-rs-15000-in-india-from-january-1-2027-check-new-prices/articleshow/136947938.cms"
+      },
+      {
+        "label": "Notebookcheck: Google Confirms Pixel 11 Price Increase Amid Component Pressures",
+        "url": "https://www.notebookcheck.net/Google-confirms-Pixel-11-price-increase-hints-at-higher-price-for-Pixel-10a.1351242.0.html"
+      }
+    ]
+  },
+  {
     "slug": "nvidia-app-screenshot-bug-triggers-30gb-ssd-writes-and-high-startup-cpu",
     "title": "Nvidia App Screenshot Bug Triggers 30GB SSD Writes and High Startup CPU",
     "category": "OS & Software",
