@@ -1,5 +1,289 @@
 [
   {
+    "slug": "nvidia-app-screenshot-bug-triggers-30gb-ssd-writes-and-high-startup-cpu",
+    "title": "Nvidia App Screenshot Bug Triggers 30GB SSD Writes and High Startup CPU",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-25T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/nvidia-app-ssd-bug.jpg",
+    "imageAlt": "M.2 NVMe solid-state drive and desktop graphics card inside a dark PC chassis illustrating the Nvidia App startup SSD write bug",
+    "excerpt": "A checksum race condition in Nvidia App 11.0.9.603 forces the Overlay gallery tracker to re-index entire capture folders on every Windows boot, writing up to 30GB to SSDs and spiking CPU use.",
+    "keyTakeaways": [
+      "Nvidia App version 11.0.9.603 suffers from an Overlay race condition where folder CRC checksums are computed twice about 0.4 seconds apart and the stale result is saved to UGCTracker.json.",
+      "On the next Windows startup, the mismatch forces a full file-by-file gallery re-index that can run 20 to 40 minutes, spike CPU usage, and write around 30GB of unnecessary data to the SSD.",
+      "Users can confirm exposure in CxNative_NVIDIA Overlay.log and avoid the loop by disabling the In-Game Overlay or recording a brief video clip as their final capture before shutting down."
+    ],
+    "body": [
+      "Windows gamers running Nvidia App version 11.0.9.603 have uncovered a costly background bug inside the Nvidia Overlay that can hammer CPUs and write roughly 30GB of redundant data to solid-state drives after a single screenshot. Technical breakdowns shared by users and verified by PC hardware outlets trace the fault to a timing race condition inside the overlay's gallery index tracker, UGCTracker.json.",
+      "To avoid rescanning thousands of saved captures on every reboot, the Nvidia Overlay calculates a folder CRC checksum whenever new media is saved. Under the affected build, taking a screenshot triggers two consecutive checksum calculations roughly 0.4 seconds apart, and the app mistakenly writes the outdated first checksum to disk instead of the updated state.",
+      "When the PC restarts, the overlay detects that the saved CRC no longer matches the screenshot directory and treats the entire gallery index as corrupted. On systems with large multi-year screenshot folders, the resulting full re-index can pin CPU cores, ramp up cooling fans, and run continuously for 20 to 40 minutes while churning tens of gigabytes of unnecessary SSD writes.",
+      "Affected owners can verify whether their PC is hitting the bug by opening %LOCALAPPDATA%\\NVIDIA Corporation\\NVIDIA Overlay\\CxNative_NVIDIA Overlay.log in Notepad right after taking a screenshot. If the last two consecutive CRC entries in the log show different values, the app has stored a stale checksum and will re-index on the next Windows boot.",
+      "Until Nvidia issues an official app patch fixing the race condition, two workarounds stop the startup thrashing. Gamers who do not rely on Instant Replay or photo capture can toggle off the In-Game Overlay completely in Nvidia App settings, while active users report that capturing a 1-second video clip as their final capture before shutdown prevents the stale CRC mismatch on reboot."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Nvidia App 11.0.9.603 Overlay checksum bug diagnostics and workarounds",
+          "headers": [
+            "Diagnostic Item",
+            "Observed Behavior / Action"
+          ],
+          "rows": [
+            [
+              "Affected Build",
+              "Nvidia App 11.0.9.603 (and surrounding Overlay builds)"
+            ],
+            [
+              "Faulty State File",
+              "UGCTracker.json saves stale CRC from 0.4s race condition"
+            ],
+            [
+              "Boot Impact",
+              "20 to 40 min CPU spike and ~30GB SSD writes on large galleries"
+            ],
+            [
+              "Log Verification Path",
+              "%LOCALAPPDATA%\\NVIDIA Corporation\\NVIDIA Overlay\\CxNative_NVIDIA Overlay.log"
+            ],
+            [
+              "Temporary Fixes",
+              "Disable In-Game Overlay, or save a 1-second video clip last"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: Nvidia App Screenshot Gallery Excessive SSD Writes",
+        "url": "https://www.techpowerup.com/356087/nvidia-apps-screenshot-gallery-may-be-causing-excessive-ssd-writes"
+      },
+      {
+        "label": "Notebookcheck: Nvidia App Bug Writes ~30GB to SSD at Startup",
+        "url": "https://www.notebookcheck.net/Nvidia-app-bug-reportedly-writes-about-30-GB-to-a-user-s-SSD-at-startup-after-a-single-screenshot.1487511.0.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Solomon203 / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:ADATA_IMSS316_ISSS332_IM2S3328E_20190601.jpg"
+    }
+  },
+  {
+    "slug": "open-image-denoise-3-0-alpha-brings-3x-temporal-upscaling-to-intel-xmx",
+    "title": "Open Image Denoise 3.0 Alpha Brings 3x Temporal Upscaling to Intel XMX",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-25T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/intel-oidn3-xmx.jpg",
+    "imageAlt": "3D rendering workstation monitor displaying a ray-traced glass architectural scene next to a workstation GPU",
+    "excerpt": "Intel's Open Image Denoise 3.0 Alpha introduces a kernel-prediction neural network that combines real-time temporal denoising and up to 3x upscaling on Intel Arc XMX GPUs.",
+    "keyTakeaways": [
+      "Intel Open Image Denoise (OIDN) 3.0 Alpha moves to a kernel-prediction neural network that performs spatial-temporal denoising and 1x to 3x upscaling in a single pass.",
+      "The initial 3.0 alpha real-time viewport filters are accelerated on Intel GPUs with XMX matrix engines, covering Arc A-Series, Arc B-Series, and Core Ultra Series 2 integrated graphics.",
+      "By ingesting motion vectors, depth, surface roughness, albedo, and normals, OIDN 3.0 cuts flicker and ghosting inside interactive path-traced viewports like Blender Cycles."
+    ],
+    "body": [
+      "Intel has released Open Image Denoise (OIDN) 3.0 Alpha on GitHub, overhauling its open-source ray-tracing denoising library for interactive 3D viewports with unified temporal reconstruction and up to 3x AI upscaling. The release targets real-time path-tracing workflows in tools such as Blender Cycles, where artists previously had to choose between noisy low-sample previews or sluggish full-resolution renders.",
+      "Under the hood, OIDN 3.0 replaces earlier end-to-end filtering models with a new kernel-prediction neural network architecture. That shift allows a single pass to handle both spatial-temporal denoising and 1x to 3x supersampling while reducing ringing and color-shift artifacts that frequently appear around fine geometry and glossy reflections.",
+      "To maintain frame-to-frame stability during rapid camera orbits and moving lights, the temporal filter consumes renderer auxiliary buffers including motion vectors, scene depth, surface roughness, albedo, and surface normals. Rendering at a fraction of native display resolution and reconstructing upward lets creators navigate complex lighting setups with far lower latency.",
+      "In this initial 3.0 alpha milestone, Intel is accelerating the real-time temporal denoising and upscaling filters specifically on Intel GPUs equipped with Xe Matrix Extensions (XMX) hardware. Supported silicon spans discrete Intel Arc A-Series and Battlemage B-Series graphics cards, Arc Pro workstation boards, and integrated Arc GPUs inside Core Ultra Series 2 and newer mobile processors.",
+      "While Intel XMX leads the alpha rollout, the broader OIDN 3.0 roadmap retains multi-vendor ambitions, with cross-vendor GPU and CPU backends alongside Vulkan and Direct3D 12 integration slated across the 3.0 development cycle."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Intel Open Image Denoise (OIDN) 3.0 Alpha architecture and silicon support",
+          "headers": [
+            "Capability",
+            "OIDN 3.0 Alpha Detail"
+          ],
+          "rows": [
+            [
+              "Neural Architecture",
+              "Kernel-prediction network (reduces ringing & color shift)"
+            ],
+            [
+              "Upscaling Range",
+              "1x to 3x single-pass temporal denoising + supersampling"
+            ],
+            [
+              "Auxiliary Buffers",
+              "Motion vectors, depth, roughness, albedo, and normals"
+            ],
+            [
+              "Alpha Hardware Target",
+              "Intel XMX GPUs (Arc A-Series, B-Series, Core Ultra Series 2+)"
+            ],
+            [
+              "Primary Use Case",
+              "Real-time path-traced viewports (e.g., Blender Cycles)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub RenderKit: Intel Open Image Denoise Releases",
+        "url": "https://github.com/RenderKit/oidn/releases"
+      },
+      {
+        "label": "YugaTech: Intel Open Image Denoise 3.0 Alpha Technical Breakdown",
+        "url": "https://ask.yugatech.com/news/intel-open-image-denoise-3-alpha-cleans-up-grainy-ray-tracing-fast/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: cabo / Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:5chromeballs.jpg"
+    }
+  },
+  {
+    "slug": "jpcert-warns-ai-agents-hit-japanese-iis-servers-via-nemesiis-net-flaw",
+    "title": "JPCERT Warns AI Agents Hit Japanese IIS Servers via NemesIIS .NET Flaw",
+    "category": "Device Security",
+    "publishedAt": "2026-12-25T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/jpcert-nemesiis-iis.jpg",
+    "imageAlt": "Dark enterprise data center server racks with glowing fiber-optic indicators illustrating the NemesIIS CVE-2026-142748 AI-agent campaign",
+    "excerpt": "JPCERT/CC and Unit 42 findings reveal attackers used autonomous AI agents to hunt Japanese Microsoft IIS servers vulnerable to CVSS 9.8 NemesIIS flaw CVE-2026-142748, compressing full intrusions to under five hours.",
+    "keyTakeaways": [
+      "Threat actors deployed autonomous AI offensive frameworks to scan and exploit Japanese Microsoft IIS servers exposed to CVE-2026-142748 (NemesIIS), a CVSS 9.8 unauthenticated RCE in classic ASP.NET.",
+      "Recovered attack artifacts documented by JPCERT/CC included structured AI agent prompts, target lists spanning thousands of corporate hosts, and automated post-exploitation chains.",
+      "In observed Japanese breaches, AI-driven workflows progressed from initial reconnaissance to internal network mapping and database exfiltration in under five hours."
+    ],
+    "body": [
+      "Japan's national computer emergency response team, JPCERT/CC, has highlighted an alarming shift in real-world vulnerability exploitation after tracking autonomous AI agents actively hunting exposed Microsoft IIS web servers across Japan. The campaign targets CVE-2026-142748, widely tracked as NemesIIS, a maximum-severity CVSS 9.8 unauthenticated remote code execution flaw affecting classic ASP.NET applications on the .NET Framework.",
+      "Microsoft shipped security updates for NemesIIS on December 8, 2026, yet active exploitation began within hours of public disclosure because a single crafted HTTP request can trigger arbitrary server-side code execution without credentials or user interaction. Threat intelligence teams including Palo Alto Networks Unit 42 and Japanese incident responders found that attackers paired the flaw with agentic offensive frameworks such as ARTEX.",
+      "Forensic artifacts recovered from compromised environments revealed explicit AI agent prompts alongside curated target lists covering thousands of Japanese corporate servers. Rather than waiting on human operators to triage shells and manually pivot through internal subnets, the autonomous agents chained discovery, exploitation, privilege escalation, and lateral movement automatically.",
+      "In documented incidents cited by JPCERT/CC, AI-orchestrated intrusions moved from initial external reconnaissance to complete internal network mapping and database exfiltration in under five hours. That compressed dwell time leaves traditional manual SOC alerting and overnight patch windows far behind.",
+      "JPCERT/CC and Unit 42 advise Windows Server administrators running classic ASP.NET on IIS to confirm the December 8 Microsoft patch is applied across every internet-facing node, rotate all ASP.NET machineKeys to invalidate stolen signing secrets, and hunt web logs for anomalous automated POST patterns preceding patch installation."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "NemesIIS (CVE-2026-142748) AI-agent exploitation campaign profile",
+          "headers": [
+            "Indicator",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Vulnerability",
+              "CVE-2026-142748 (NemesIIS) - CVSS 9.8 unauthenticated RCE"
+            ],
+            [
+              "Affected Stack",
+              "Classic ASP.NET on .NET Framework hosted on Microsoft IIS"
+            ],
+            [
+              "Patch Date",
+              "December 8, 2026 (exploited in the wild within hours)"
+            ],
+            [
+              "Attack Tooling",
+              "Autonomous AI agents / agentic offensive frameworks (e.g., ARTEX)"
+            ],
+            [
+              "Observed Intrusion Speed",
+              "Recon to network mapping and DB exfiltration in under 5 hours"
+            ],
+            [
+              "Mandatory Mitigation",
+              "Patch immediately and rotate ASP.NET machineKeys"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Palo Alto Networks Unit 42: NemesIIS CVE-2026-142748 Threat Brief",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+      },
+      {
+        "label": "Japan Cyber Watch: JPCERT/CC NemesIIS IIS AI-Agent Exploitation Report",
+        "url": "https://japancyberwatch.com/articles/nemesiis-iis-aspnet-cve-2026-142748-japan-2026"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 總統府 / Wikimedia Commons (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:07.16_%E7%B8%BD%E7%B5%B1%E8%A6%96%E5%AF%9F%E4%B8%AD%E5%A4%AE%E6%B0%A3%E8%B1%A1%E7%BD%B2_-_53859944231.jpg"
+    }
+  },
+  {
+    "slug": "openai-hires-hardware-marketers-in-seoul-for-first-ai-consumer-device",
+    "title": "OpenAI Hires Hardware Marketers in Seoul for First AI Consumer Device",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-25T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/openai-seoul-hardware.jpg",
+    "imageAlt": "Minimalist anodized aluminum consumer electronics prototype on a stone table in a sunlit Seoul design studio",
+    "excerpt": "OpenAI has posted a Seoul-based Product Marketing Manager for Hardware alongside parallel roles in Tokyo and San Francisco, pointing to South Korea as a first-wave launch market for its Jony Ive-designed AI device.",
+    "keyTakeaways": [
+      "OpenAI published an official job listing for Product Marketing Manager, Hardware (Korea) in Seoul to lead localized go-to-market planning for upcoming consumer devices.",
+      "The Seoul opening joins parallel hardware marketing and retail-channel roles in Tokyo and San Francisco covering demo stations, branded pop-ups, and third-party retail partnerships.",
+      "The hiring footprint positions South Korea, Japan, and the United States as primary launch markets for OpenAI's first screenless AI companion device developed with Jony Ive's design team."
+    ],
+    "body": [
+      "OpenAI is building out a dedicated international retail and product marketing organization ahead of its first consumer hardware debut, anchored by a newly published listing for Product Marketing Manager, Hardware (Korea) in Seoul. Posted directly on OpenAI's careers portal, the role tasks its lead with shaping localized go-to-market plans, defining core Korean buyer segments, and adapting global hardware messaging for domestic consumers.",
+      "The Seoul recruitment does not stand alone. OpenAI has simultaneously opened a matching hardware marketing position in Tokyo alongside physical retail channel leads and visual merchandising roles in San Francisco, signaling that the company is preparing a coordinated physical retail rollout rather than a quiet online-only developer drop.",
+      "Job descriptions across the San Francisco and Asia-Pacific hardware listings emphasize hands-on retail execution, including branded pop-up experiences, live in-store demonstration stations, and distribution partnerships with third-party electronics retailers. Placing regional hardware marketing leads on the ground in Seoul and Tokyo puts South Korea and Japan alongside the United States as likely Wave 1 launch territories.",
+      "OpenAI has not yet disclosed official pricing or ship dates, though supply-chain and industry reports describe its inaugural hardware device, created in partnership with former Apple design chief Jony Ive's team, as a screenless, donut-shaped AI companion built around always-ready voice and ambient sensing.",
+      "Moving from industrial design into regional channel marketing and visual merchandising typically marks the final pre-launch phase in consumer electronics, suggesting OpenAI expects retail partners and demo counters to be ready as its hardware enters commercial production."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenAI global consumer hardware go-to-market hiring footprint",
+          "headers": [
+            "Hub",
+            "Open Role Focus",
+            "Commercial Signal"
+          ],
+          "rows": [
+            [
+              "Seoul, South Korea",
+              "Product Marketing Manager, Hardware (Korea)",
+              "Localized launch messaging and Korean consumer positioning"
+            ],
+            [
+              "Tokyo, Japan",
+              "Hardware Product Marketing (Japan)",
+              "Parallel Asia-Pacific Tier-1 retail market preparation"
+            ],
+            [
+              "San Francisco, US",
+              "Channel Leads & Visual Merchandisers",
+              "Branded pop-ups, in-store demo stations, and 3rd-party retail"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI Careers: Product Marketing Manager, Hardware (Korea) - Seoul",
+        "url": "https://openai.com/careers/product-marketing-manager-hardware-(korea)-seoul-south-korea/"
+      },
+      {
+        "label": "SammyGuru: OpenAI First AI Device Hiring Across US, Korea, and Japan",
+        "url": "https://sammyguru.com/openai-first-ai-device-hiring-in-three-countries/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Matti Blume / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Hama,_IFA_2018,_Berlin_(P1070210).jpg"
+    }
+  },
+  {
     "slug": "anacron-backdoor-cve-2026-159651-exposes-ubuntu-26-10-to-root-hijack",
     "title": "Anacron Backdoor CVE-2026-159651 Exposes Ubuntu 26.10 to Root Hijack",
     "category": "Device Security",
