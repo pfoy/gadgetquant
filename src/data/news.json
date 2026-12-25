@@ -20854,5 +20854,53 @@
         }
       }
     ]
+  },
+  {
+    "slug": "pelita-air-flight-turns-back-after-lithium-battery-fire-in-overhead-bin",
+    "title": "Pelita Air flight turns back after lithium battery fire in overhead bin",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-25T01:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/pelita-air-flight-turns-back-after-lithium-battery-fire-in-o.jpg",
+    "imageAlt": "Smoke drifting from an open overhead bin in a dimly lit airliner cabin",
+    "excerpt": "A Pelita Air Surabaya to Jakarta flight returned to Juanda airport on December 24 after smoke and flames from a passenger's lithium battery device filled the cabin aisle. All passengers landed safely.",
+    "keyTakeaways": [
+      "Pelita Air flight IP213 from Surabaya to Jakarta turned back to Juanda International Airport on December 24.",
+      "Initial checks traced the smoke to a passenger's lithium battery device stored in an overhead bin, the airline and Indonesia's aviation regulator said.",
+      "All passengers returned safely; Pelita Air offered full refunds and rebooked some travelers on Citilink.",
+      "Regulators repeated the rules: power banks go in the cabin, switched off, within reach, and never in checked bags."
+    ],
+    "body": [
+      "A Pelita Air flight from Surabaya to Jakarta turned back on December 24 after a passenger's lithium battery device began smoking and burning inside an overhead bin. Video of flight IP213 shared on social media showed the cabin aisle filled with smoke and flames flaring at times. The pilot diverted back to Juanda International Airport in Surabaya, and the aircraft landed about 18 minutes after takeoff, according to Detik.",
+      "Pelita Air confirmed the incident and apologized to passengers. \"All passengers have arrived back at the airport safely,\" Corporate Secretary Baskoro Adiwiyono told Detik, adding that initial checks identified the source of the smoke as a lithium battery-based device stored in the cabin baggage compartment. The airline did not say what kind of device it was. Technical checks on the aircraft and a further investigation are under way with the aviation authorities.",
+      "Indonesia's Directorate General of Civil Aviation said in a written statement that it is overseeing the aircraft's technical inspection, repairs and the replacement of safety equipment used to fight the fire before the plane flies again. Director General Lukman F. Laisa said Pelita Air offered affected passengers a full refund and moved some of them onto Citilink flights.",
+      "Laisa used the incident to restate Indonesia's lithium battery rules for travelers, set out in a 2023 circular. Power banks must be within the permitted capacity, carried in the cabin and never in checked bags, kept switched off and unused during the flight, protected from contact with other objects that could short them, and stored within the owner's reach and sight. Any device that gets unusually hot, smells of burning or gives off smoke should be reported to cabin crew immediately.",
+      "The incident follows other recent battery scares on public transport, including a suspected power bank fire that forced Hong Kong's MTR to evacuate more than 100 people earlier this month. A battery stowed in an overhead bin is a hard case for crews, because a fire there can go unnoticed until smoke appears, which is why regulators want power banks kept within the owner's sight. GadgetQuant's battery safety coverage and recall tracker list the latest lithium battery recalls."
+    ],
+    "sources": [
+      {
+        "label": "Detik: Smoke and fire in Pelita Air cabin triggered by lithium battery (Indonesian, Dec 24, 2026)",
+        "url": "https://www.detik.com/bali/berita/d-8812644/asap-api-muncul-di-kabin-pelita-air-saat-mengudara-dipicu-baterai-lithium"
+      },
+      {
+        "label": "DetikFinance: Transport ministry monitors Pelita Air incident (Indonesian, Dec 24, 2026)",
+        "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8812220/kemenhub-pantau-penanganan-pesawat-pelita-air-usai-insiden-kabin-terbakar"
+      },
+      {
+        "label": "Detik Jatim: Pelita Air returns to Juanda after 18 minutes in the air (Indonesian)",
+        "url": "https://www.detik.com/jatim/berita/d-8811771/insiden-api-pesawat-pelita-air-kembali-ke-juanda-usai-18-menit-terbang"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "If an electronic device feels excessively hot, gives off a burning smell or emits smoke during the flight, passengers should report it to the cabin crew immediately.",
+          "attribution": "Lukman F. Laisa",
+          "role": "Director General of Civil Aviation, Indonesia (translated from Indonesian)"
+        }
+      }
+    ]
   }
 ]
