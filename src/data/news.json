@@ -21973,5 +21973,69 @@
         }
       }
     ]
+  },
+  {
+    "slug": "cerebras-sued-over-claims-its-giant-ai-chip-lasts-only-1-5-to-2-5-years",
+    "title": "Cerebras sued over claims its giant AI chip lasts only 1.5 to 2.5 years",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-25T13:02:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cerebras-sued-over-claims-its-giant-ai-chip-lasts-only-1-5-t.jpg",
+    "imageAlt": "A dinner-plate-sized square silicon chip resting on a lab bench under cool light",
+    "excerpt": "A shareholder class action says Cerebras overstated how long its wafer-scale AI chips last, letting it spread equipment costs over 3 to 5 years and inflate margins in its $6.4 billion IPO. The claims lean on a short seller's report.",
+    "keyTakeaways": [
+      "A proposed class action filed December 22 in federal court in San Francisco accuses Cerebras of misleading investors in its May 14, 2026 IPO.",
+      "The suit, relying on short seller Culper Research, alleges the wafer-scale chips last 1.5 to 2.5 years, not the 3 to 5 years used to depreciate them.",
+      "Cerebras's draft IPO filings through December 2025 gave a 1.5 to 3 year useful life before the final prospectus said 3 to 5 years.",
+      "Cerebras sold shares at $185; the stock closed as low as $81.71 on November 5. The allegations have not been tested in court."
+    ],
+    "body": [
+      "Cerebras Systems, the maker of the dinner-plate-sized Wafer Scale Engine AI chip, has been hit with a shareholder lawsuit alleging that its chips wear out far faster than it told investors before its IPO. The proposed class action, filed on December 22 in the US District Court for the Northern District of California by investor Paul Rendeiro through law firm Pomerantz, names Cerebras, CEO Andrew Feldman, other executives and directors, and the 14 banks that underwrote the offering.",
+      "At the center of the case is depreciation. According to the complaint, Cerebras's draft registration statements filed between June 2024 and December 2025 said its computer equipment had a useful life of 1.5 to 3 years, but the final prospectus for the May 14, 2026 IPO spread the cost of data center equipment over 3 to 5 years without explaining the change. Stretching the period lowers yearly depreciation costs, which the suit says overstated Cerebras's gross margins.",
+      "The engineering claims come largely from a report published on October 28 by Culper Research, a short seller that profits if the stock falls. As summarized in the complaint, Culper alleged that Cerebras never fully solved thermal expansion on its wafer-sized chip, that the systems run continuous \"dummy operations\" to keep the silicon from cooling and cracking, holding power draw near peak even when idle, and that the result is a real field life of just 1.5 to 2.5 years. It also alleged that a connector material Cerebras described as its own invention is an off-the-shelf product. Tom's Hardware notes that a separate Harvard and Meta study measured the CS-3 system idling at 80% of its rated power, though that study drew no conclusions about wear.",
+      "Cerebras told Tom's Hardware that dummy operations are one tool to smooth power as systems spin up or down, and that keeping the wafer at a steady temperature is deliberate and does not mean keeping it hot. The company sold 30 million shares at $185 in the IPO for about $6.4 billion in gross proceeds, including the underwriters' over-allotment. The complaint says the stock fell 5.66% to $112.56 on the day of the Culper report and closed as low as $81.71 on November 5, more than 55% below the offer price.",
+      "Shareholder suits like this one are common after a stock falls well below its IPO price, and the allegations have not been tested in court. For buyers of AI computing, the question the case raises is a practical one: how long very large AI chips actually last in service, which feeds directly into what cloud AI capacity costs. GadgetQuant's hardware company tracker follows the margins and R&D spending of the biggest chipmakers."
+    ],
+    "sources": [
+      {
+        "label": "Rendeiro v. Cerebras Systems Inc., Case 3:26-cv-16800 (N.D. Cal.), class action complaint filed Dec 22, 2026 (PDF via CourtListener)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.487718/gov.uscourts.cand.487718.1.0.pdf"
+      },
+      {
+        "label": "Tom's Hardware: World's largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Cerebras from IPO to lawsuit",
+          "items": [
+            {
+              "date": "May 14, 2026",
+              "title": "IPO at $185",
+              "detail": "30 million shares, about $6.4 billion gross"
+            },
+            {
+              "date": "Oct 28, 2026",
+              "title": "Culper Research short report",
+              "detail": "Stock falls 5.66% to $112.56"
+            },
+            {
+              "date": "Nov 5, 2026",
+              "title": "Stock low",
+              "detail": "Closes at $81.71, over 55% below IPO price"
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Class action filed",
+              "detail": "Securities Act claims in federal court, San Francisco"
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
