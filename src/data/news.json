@@ -22549,5 +22549,99 @@
         }
       }
     ]
+  },
+  {
+    "slug": "microsoft-says-ai-agents-wrote-most-of-the-windows-11-photos-gallery",
+    "title": "Microsoft says AI agents wrote most of the Windows 11 Photos Gallery",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-25T22:01:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/microsoft-says-ai-agents-wrote-most-of-the-windows-11-photos.jpg",
+    "imageAlt": "Laptop on a desk showing a dense grid of photo thumbnails, lit by a warm lamp",
+    "excerpt": "Microsoft says the front end of the new Gallery in Windows 11's Photos app, the default since November 16, was written primarily by AI agents. The team started in Claude Code and moved to GitHub Copilot in May.",
+    "keyTakeaways": [
+      "The Gallery in Windows 11's Photos app, which became the default Photos experience on November 16, has a front end \"written primarily by AI agents,\" three Microsoft product and engineering leads wrote on December 22.",
+      "The team started the rebuild in Claude Code and began moving to GitHub Copilot in May, using both Anthropic and OpenAI models. Five weeks in, the prototype had 1,021 commits, mostly agent-written.",
+      "Microsoft admits agents kept reintroducing bugs that had just been fixed, and the team temporarily removed features for several weeks to focus on quality and performance.",
+      "Microsoft gives no exact share of agent-written code. Windows Latest found parts of the app's C++ code named \"VibePhotos\"."
+    ],
+    "body": [
+      "Microsoft has put a number on how much of a built-in Windows 11 app was written by AI. In a December 22 post on Command Line, Microsoft's engineering publication, three of the leads behind Microsoft Photos say the front end of the app's new Gallery \"was written primarily by AI agents.\" The Gallery pulls photos from your PC, OneDrive and iCloud into one scrolling view, and Microsoft finished rolling it out as the default Photos experience on Windows 11 on November 16.",
+      "The authors are Gaia Carini, principal group product manager; Andrew Koltz, principal engineering manager; and Roger Lueder, partner group engineering manager. They describe a March hackathon where the team asked whether it could throw out a near-finished app built on OneDrive's web Photos code and start over with a desktop-only version maintained by agents. By the end of that week it had a working app. The team switched to the new codebase on March 18, and five weeks later the prototype had 1,021 commits, \"written primarily by AI agents.\"",
+      "The tools are named. \"We started in Claude Code and began moving to GitHub Copilot in May, using both Anthropic and OpenAI models,\" the post says. Microsoft kept the existing data platform and rebuilt only the layer people see and touch. Earlier attempts, a toy WebGL gallery built with GitHub Copilot in late 2024 and another try in early 2025, needed an engineer to guide the agent at every step.",
+      "Microsoft is candid about what went wrong. Early builds had serious bugs, including thumbnails that stopped loading as you scrolled. Agents kept reintroducing bugs the team had just fixed, and faster work meant more conflicting changes and hundreds of new tests that could break. For a few weeks the team moved slower than during the hackathon and temporarily removed features to focus on quality and performance. The fix was a written knowledge base for agents: about 30 reusable \"skills\" that let agents launch the app, take screenshots and read telemetry, and a rulebook whose first line reads \"What the agent cannot see does not exist.\"",
+      "For users, the main design choice is speed with big libraries. The old app gave every photo its own element on the page and hit rendering slowdowns. The new Gallery draws photos with WebGL, so the page stays the same size whether you have a thousand photos or a hundred thousand. Microsoft says agents also built a scroll benchmark that runs through a fixed library of about 47,000 local photos and reports thumbnails that never loaded alongside frame timing.",
+      "Since June, approved bug reports and feedback items are picked up by agents straight from the team's backlog. The agents plan, build and test the change and answer review comments before a person gives final approval; Microsoft says hundreds of work items have gone through that system. The post does not say what share of the code agents wrote or which model versions were used.",
+      "Windows Latest, which took the app apart, reports that the Gallery runs in Edge WebView2 with WebGL rather than native WinUI, while the separate Photo Viewer that opens when you double-click an image is native. In Photos version 26.228.1122.3 it found parts of the C++ code named \"VibePhotos,\" including files called VibePhotosUtilities.cpp and VibePhotosSqlPool.cpp. Microsoft has not commented on the name."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "figure": {
+          "alt": "The new Gallery view in the Microsoft Photos app on Windows 11, showing a grid of photos with a left sidebar",
+          "caption": "The new Gallery in Microsoft Photos on Windows 11, the default Photos experience since November 16.",
+          "source": "Microsoft Command Line",
+          "sourceUrl": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+          "src": "/images/news/fig/microsoft-says-ai-agents-wrote-most-of-the-windows-11-photos-1.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Turns out the limit on agent-written code is how fast you can verify it.",
+          "attribution": "Gaia Carini, Andrew Koltz and Roger Lueder",
+          "role": "Microsoft Photos product and engineering leads"
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "How the Photos Gallery was rebuilt",
+          "items": [
+            {
+              "date": "Late 2024",
+              "title": "First agent prototype",
+              "detail": "A toy WebGL gallery built with GitHub Copilot in VS Code"
+            },
+            {
+              "date": "Mar 18, 2026",
+              "title": "New codebase",
+              "detail": "Team switches after a hackathon week; 1,021 commits in five weeks"
+            },
+            {
+              "date": "May 2026",
+              "title": "Copilot move",
+              "detail": "Work shifts from Claude Code to GitHub Copilot, with Anthropic and OpenAI models"
+            },
+            {
+              "date": "Jun 2026",
+              "title": "Agents take backlog items",
+              "detail": "Approved work items go to agents; a person signs off each change"
+            },
+            {
+              "date": "Nov 16, 2026",
+              "title": "Default on Windows 11",
+              "detail": "Microsoft finishes rolling out the new Gallery"
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Microsoft publishes the account",
+              "detail": "Post on Command Line by Carini, Koltz and Lueder"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Command Line: When agents write the code: Lessons from rebuilding Microsoft Photos",
+        "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
+      },
+      {
+        "label": "Windows Latest: Microsoft used Claude to rebuild a built-in Windows 11 app as a web app",
+        "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/"
+      }
+    ]
   }
 ]
