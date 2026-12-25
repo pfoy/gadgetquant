@@ -1,5 +1,253 @@
 [
   {
+    "slug": "micro-center-forces-nvidia-vp-to-sign-no-export-pledge-for-rtx-5090",
+    "title": "Micro Center Forces Nvidia VP to Sign No-Export Pledge for RTX 5090",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-25T17:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/microcenter-rtx5090-pledge.jpg",
+    "imageAlt": "High-end triple-fan graphics card on an electronics retail checkout counter next to a compliance declaration clipboard",
+    "excerpt": "Nvidia Vice President Sunny Madra revealed that buying a consumer GeForce RTX 5090 for his son at Micro Center required photo ID and a signed 'NO EXPORT' compliance declaration.",
+    "keyTakeaways": [
+      "Nvidia VP Sunny Madra posted on X that buying a GeForce RTX 5090 at Micro Center required completing an Advance Computing Product Purchaser Declaration and waiting for approval.",
+      "Micro Center's form enforces a strict NO EXPORT - NO EXCEPTIONS rule, collecting full legal name, government photo ID, exact install address, intended end use, and a certification against straw buying.",
+      "The retail checkpoint reflects aggressive US BIS export-control enforcement as smuggling rings attempt to source consumer flagship GPUs domestically."
+    ],
+    "body": [
+      "US export controls on high-powered AI silicon have officially reached the retail checkout counter, and even Nvidia's own executives are not exempt. Nvidia Vice President Sunny Madra sparked widespread industry discussion after sharing on X that visiting a Micro Center store to buy a consumer GeForce RTX 5090 for his son required completing a formal compliance declaration and waiting for clearance before the sale could proceed.",
+      "Photos of Micro Center's Advance Computing Product Purchaser Declaration highlight how tightly major US electronics retailers are locking down flagship GPU sales. The document leads with a bold compliance warning: NO EXPORT - NO EXCEPTIONS, stating Micro Center will not sell covered hardware to anyone intending to export, reexport, resell, transfer, or otherwise cause the card to leave the United States, regardless of destination.",
+      "Under the store policy, buyers must submit extensive Know-Your-Customer details before walking out with an RTX 5090, including their full legal name, government-issued photo ID, contact information, the exact physical address where the graphics card will be installed, and its intended end use. Purchasers must also certify that they are not acting as straw buyers or undisclosed intermediaries for third parties.",
+      "Although the GeForce RTX 5090 is built and marketed for PC gaming and creative workstations, its dense FP4 and FP8 compute throughput makes it a prime target for illicit grey-market diversion rings trying to bypass US Bureau of Industry and Security (BIS) restrictions on data center accelerators.",
+      "By moving federal export-control screening directly onto store registers, retailers like Micro Center are shielding themselves from enforcement liability while turning flagship PC GPU purchases into regulated, ID-verified transactions."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Micro Center Advance Computing Product Purchaser Declaration requirements (RTX 5090)",
+          "headers": [
+            "Compliance Requirement",
+            "Retail Counter Policy"
+          ],
+          "rows": [
+            [
+              "Export Rule",
+              "NO EXPORT - NO EXCEPTIONS (card must remain in the United States)"
+            ],
+            [
+              "Identity Verification",
+              "Full legal name, government-issued photo ID, and contact details"
+            ],
+            [
+              "Deployment Disclosure",
+              "Exact physical install location and stated end use"
+            ],
+            [
+              "Anti-Smuggling Clause",
+              "Certification buyer is not an agent, intermediary, or straw purchaser"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: Micro Center Requires Photo ID and Signed No-Export Pledge for RTX 5090",
+        "url": "https://www.tomshardware.com/pc-components/gpus/micro-center-requires-photo-id-and-signed-no-export-pledge-to-buy-rtx-5090-gaming-gpu-buyer-forced-to-sign-declaration-disclosing-install-location-and-promise-gpu-will-remain-in-the-us"
+      },
+      {
+        "label": "Mint: Why Micro Center Asked Nvidia VP Sunny Madra to Sign No-Export Pledge",
+        "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html"
+      }
+    ]
+  },
+  {
+    "slug": "trump-plans-to-sign-sweeping-ai-chip-and-tool-export-act-despite-eu-push",
+    "title": "Trump Plans to Sign Sweeping AI Chip and Tool Export Act Despite EU Push",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-25T17:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/trump-chip-export-act.jpg",
+    "imageAlt": "Semiconductor lithography cleanroom bay with robotic wafer handlers and a 300mm silicon wafer under amber lighting",
+    "excerpt": "President Trump announced he will sign the bipartisan Export Controls Modernization Act of 2026, pressing allied toolmakers like ASML and Tokyo Electron to align China curbs despite EU and Chinese warnings.",
+    "keyTakeaways": [
+      "President Donald Trump confirmed on Christmas Eve that he will sign the Export Controls Modernization Act of 2026 after it passed the House 331-0 and cleared the Senate unanimously.",
+      "The package combines the MATCH Act, AI Overwatch Act, and Chip Security Act, extending US pressure beyond Nvidia and AMD directly to lithography and etch toolmakers including ASML, Tokyo Electron, Applied Materials, Lam Research, and KLA.",
+      "The EU and Dutch government criticized the bill's extraterritorial reach, while Beijing threatened resolute countermeasures including potential rare-earth restrictions."
+    ],
+    "body": [
+      "President Donald Trump announced on December 24 that he intends to sign the Export Controls Modernization Act of 2026, cementing the broadest statutory tightening of US semiconductor and chipmaking-tool rules in years. The bipartisan package passed Congress with veto-proof margins, clearing the House 331 to 0 and winning unanimous Senate approval after months of hearings over diverted AI accelerators.",
+      "Combining provisions from the MATCH Act, the AI Overwatch Act, and the Chip Security Act, the legislation expands enforcement well beyond flagship GPUs from Nvidia and AMD. Its sharpest commercial bite targets the upstream semiconductor equipment supply chain, including Dutch lithography giant ASML, Japan's Tokyo Electron, and US toolmakers Applied Materials, Lam Research, and KLA.",
+      "Under the statute's allied-alignment provisions, countries hosting advanced wafer-fabrication equipment suppliers are pressed to match US export restrictions and tool-servicing bans on Chinese fabs or risk unilateral US trade penalties. That extraterritorial structure drew immediate pushback from both the European Union and the Dutch government, which warned of disrupted supply chains and heightened intellectual property friction.",
+      "Although Trump previously voiced reservations that the legislation could complicate trade negotiations and called elements of it unnecessary, he stated he would not veto the measure and expressed confidence his relationship with Beijing could absorb the fallout. Chinese officials condemned the bill as a breach of prior understandings and warned of resolute countermeasures, raising fresh concerns over retaliatory rare-earth export curbs.",
+      "For semiconductor investors and foundry planners heading into 2027, signing the act locks strict tool-servicing and chip-tracking mandates into federal law rather than reversible executive orders, raising compliance overhead across both US and allied fab-equipment vendors."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Export Controls Modernization Act of 2026 legislative and industry scope",
+          "headers": [
+            "Dimension",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Congressional Passage",
+              "Passed House 331-0 and Senate unanimously"
+            ],
+            [
+              "Bundled Measures",
+              "MATCH Act, AI Overwatch Act, and Chip Security Act"
+            ],
+            [
+              "Targeted Equipment Firms",
+              "ASML, Tokyo Electron, Applied Materials, Lam Research, KLA"
+            ],
+            [
+              "Allied & Foreign Reaction",
+              "EU/Dutch pushback on extraterritorial rules; China threatens countermeasures"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: Trump to Sign Sweeping AI Chip and Tool Export Bill",
+        "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+      },
+      {
+        "label": "Forbes: Trump Will Sign AI Chip Control Bill Despite Reservations",
+        "url": "https://www.forbes.com/sites/saradorn/2026/12/24/trump-reportedly-will-sign-ai-chip-control-bill-despite-reservations-as-congress-plans-much-more-action/"
+      }
+    ]
+  },
+  {
+    "slug": "rubin-geforce-rtx-60-leaks-point-to-gr202-32gb-gddr7-ahead-of-ces-2027",
+    "title": "Rubin GeForce RTX 60 Leaks Point to GR202 32GB GDDR7 Ahead of CES 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-25T17:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/rubin-rtx60-ces2027.jpg",
+    "imageAlt": "Macro view of an exposed next-generation GPU circuit board with a mirrored silicon die and surrounding GDDR7 memory chips",
+    "excerpt": "Pre-CES 2027 partner teasers and Kopite7kimi die leaks sketch out Nvidia's Rubin-based RTX 60 series led by GR202 (32GB GDDR7) and GR203 (20GB GDDR7), even as DRAM shortages cloud launch timing.",
+    "keyTakeaways": [
+      "Leaks from hardware insider Kopite7kimi and early CES 2027 partner listings have fueled speculation around Nvidia's Rubin-based GeForce RTX 60 lineup roughly two years after the RTX 50 launch.",
+      "Rumored silicon tiers span GR202 (RTX 6090, 32GB GDDR7 on a 512-bit bus), GR203 (RTX 6080, 20GB GDDR7 on a 320-bit bus), and GR204/GR206 for mid-range cards over PCIe 5.0 and DisplayPort 2.1b.",
+      "Analysts caution that acute global GDDR/DRAM shortages and AI data-center wafer priority could still push broad consumer RTX 60 availability into late 2027 or 2028."
+    ],
+    "body": [
+      "With CES 2027 less than two weeks away, fresh leaks surrounding Nvidia's next-generation GeForce RTX 60 graphics cards are colliding with a sobering memory supply reality. Speculation intensified after early January event teasers from board partners such as ASUS ROG hinted at next-generation GPU showcases, almost exactly two years after Nvidia unveiled the Blackwell-based RTX 50 lineup.",
+      "According to die-roadmap tracking from veteran hardware leaker Kopite7kimi, Nvidia's consumer Rubin family is mapped across four primary dies: GR202 for the flagship RTX 6090, GR203 for the RTX 6080 and RTX 6070 Ti tier, and GR204 and GR206 covering mid-range desktop segments. Early spec sheets point to continued PCIe 5.0 and DisplayPort 2.1b/HDMI 2.1 connectivity paired with high-speed GDDR7 memory.",
+      "At the top of the stack, rumors peg the GR202-powered RTX 6090 with 32GB of GDDR7 across a 512-bit memory interface, while the GR203 RTX 6080 is rumored to step up to 20GB of GDDR7 on a 320-bit bus. Optimistic supply-chain chatter suggests an early CES tease could be followed by flagship retail drops as soon as February 2027.",
+      "Hardware analysts at Tom's Guide and across the PC supply chain, however, warn that the numbers face major manufacturing headwinds. With DRAM and GDDR memory contract prices surging and TSMC advanced-node capacity overwhelmingly prioritized for high-margin Rubin data-center AI accelerators, several reports caution that high-volume consumer RTX 60 production could slip into late 2027 or 2028.",
+      "Nvidia has not confirmed CES 2027 consumer GPU plans, leaving PC builders watching January's keynote closely to see whether Rubin debuts immediately for enthusiasts or stays locked in data centers through 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Rumored Nvidia Rubin GeForce RTX 60 series silicon roadmap (unconfirmed leaks)",
+          "headers": [
+            "Rumored Die",
+            "Expected Tier",
+            "Reported Memory / Interface"
+          ],
+          "rows": [
+            [
+              "GR202",
+              "GeForce RTX 6090 (Flagship)",
+              "32GB GDDR7, 512-bit bus, PCIe 5.0"
+            ],
+            [
+              "GR203",
+              "GeForce RTX 6080 / 6070 Ti",
+              "20GB GDDR7, 320-bit bus, PCIe 5.0"
+            ],
+            [
+              "GR204 / GR206",
+              "GeForce RTX 6070 & Mid-Range",
+              "Lower-tier GDDR7; timing exposed to DRAM crunch"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Guide: Nvidia RTX 60 Series in Early 2027 Leak Analysis",
+        "url": "https://www.tomsguide.com/computing/gpus/nvidia-rtx-60-series-in-early-2027-the-leak-sounds-huge-but-the-numbers-dont-add-up"
+      }
+    ]
+  },
+  {
+    "slug": "cyberattacks-hit-polish-energy-giants-orlen-tauron-and-grid-host-pse",
+    "title": "Cyberattacks Hit Polish Energy Giants Orlen, Tauron, and Grid Host PSE",
+    "category": "Device Security",
+    "publishedAt": "2026-12-25T17:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/poland-energy-cyberattack.jpg",
+    "imageAlt": "European high-voltage electrical substation and industrial refinery towers illuminated against a winter twilight sky",
+    "excerpt": "A December wave of cyberattacks forced Poland's Orlen refinery into IT island mode, hit utility Tauron with ransomware encryption, and knocked grid operator PSE's corporate website offline.",
+    "keyTakeaways": [
+      "On December 17, 2026, a cyberattack on Polish energy giant Orlen forced its Plock refinery to disconnect into IT island mode, disrupted natural gas trading, and interrupted station payments across Poland, Czechia, Lithuania, and Slovakia.",
+      "Major electricity supplier Tauron separately reported unauthorized access and partial data encryption tied to a ransom demand, while transmission grid operator PSE took its corporate website offline on December 21.",
+      "PSE confirmed high-voltage grid management stayed intact as Polish Digital Affairs officials activated state crisis response amid hallmarks pointing toward eastern threat actors."
+    ],
+    "body": [
+      "Poland's critical energy infrastructure has absorbed a coordinated December wave of cyberattacks targeting state-backed fuel, electricity, and transmission operators almost exactly one year after destructive wiper attacks struck Polish heating and renewable plants in late 2025. Digital Affairs Minister Krzysztof Gawkowski and Prime Minister Donald Tusk activated state crisis procedures as daily cyber incidents climbed into the hundreds.",
+      "The most operationally disruptive strike hit state-controlled oil and energy giant Orlen on December 17, 2026. To contain lateral spread, Orlen disconnected its flagship Plock refinery from corporate IT networks and operated the plant in island mode. The incident temporarily disrupted natural gas trading on Poland's power exchange and caused payment and fuel-dispensing outages at retail petrol stations across Poland, the Czech Republic, Lithuania, and Slovakia before depot deliveries were progressively restored.",
+      "Concurrently, major Polish electricity distributor Tauron disclosed a cyber incident involving unauthorized access to customer systems and partial data encryption linked to a ransom demand. Four days later, on December 21, national high-voltage transmission operator Polskie Sieci Elektroenergetyczne (PSE) pulled its public corporate website offline following a separate attack.",
+      "PSE emphasized that operational technology networks, dispatch telemetry, and national electricity distribution remained completely unaffected, underscoring the value of strict air-gapping between public web infrastructure and OT grid control systems.",
+      "Polish officials and company spokespersons noted that forensic indicators pointed toward threat actors operating from the East, keeping European utility SOC teams on elevated holiday alert for hybrid ransomware and infrastructure disruption campaigns."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "December 2026 cyberattack wave across Poland's energy sector",
+          "headers": [
+            "Target Operator",
+            "Date",
+            "Confirmed Operational Impact"
+          ],
+          "rows": [
+            [
+              "Orlen (Oil & Gas)",
+              "Dec 17, 2026",
+              "Plock refinery in IT island mode; cross-border station payment outages"
+            ],
+            [
+              "Tauron (Electricity)",
+              "Mid-Dec 2026",
+              "Unauthorized data access and partial ransomware encryption"
+            ],
+            [
+              "PSE (Grid Operator)",
+              "Dec 21, 2026",
+              "Corporate website taken offline; OT grid control unaffected"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SecurityAffairs: Poland's Energy Sector Faces Another Cyberattack Wave",
+        "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+      },
+      {
+        "label": "Notes From Poland: Polish State Energy Firms Orlen and Tauron Hit by Cyberattacks",
+        "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/"
+      }
+    ]
+  },
+  {
     "slug": "linux-7-5-deletes-67-lines-to-boost-amd-zen-1-to-zen-4-memory-by-8-percent",
     "title": "Linux 7.5 Deletes 67 Lines to Boost AMD Zen 1 to Zen 4 Memory by 8%",
     "category": "Silicon & Chips",
