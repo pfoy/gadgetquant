@@ -1,5 +1,257 @@
 [
   {
+    "slug": "calif-chains-apple-tls-flaw-into-zero-click-airdrop-takeover",
+    "title": "Calif Chains Apple TLS Flaw Into Zero-Click AirDrop Takeover",
+    "category": "Device Security",
+    "publishedAt": "2026-12-25T02:31:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/calif-airdrop-zeroclick.jpg",
+    "imageAlt": "Modern titanium smartphone resting on a dark slate cafe table beside a matte-black laptop",
+    "excerpt": "Security firm Calif chained Apple's CVE-2026-114015 TLS bug with private exploits to compromise an iOS 27.3 iPhone over AirDrop Contacts Only with zero user clicks.",
+    "keyTakeaways": [
+      "Researchers at security firm Calif demonstrated a five-stage, zero-click iPhone kernel takeover over AirDrop on iOS 27.3, even with AirDrop restricted to 'Contacts Only.'",
+      "Stage 1 exploited CVE-2026-114015, a BoringSSL TLS certificate-validation flaw that let a nearby laptop spoof an approved contact and force-deliver a crafted PDF.",
+      "Apple patched CVE-2026-114015 in iOS 27.3.1, making immediate updates (or disabling AirDrop in public spaces) essential to break the proximity attack chain."
+    ],
+    "body": [
+      "Security researchers at Calif have demonstrated a five-stage, zero-click exploit chain capable of seizing full kernel control of an iPhone running iOS 27.3 over AirDrop, even when AirDrop is locked down to 'Contacts Only.' The proximity attack hinges on CVE-2026-114015, the BoringSSL TLS certificate-validation bug Apple patched earlier this week in iOS 27.3.1.",
+      "While CVE-2026-114015 was initially flagged as a network man-in-the-middle flaw, Calif showed how it breaks AirDrop's trust boundary without any user interaction. From a nearby laptop holding none of the victim's cryptographic keys, Stage 1 abused the TLS flaw to impersonate the phone's owner or an approved contact, tricking iOS into automatically accepting and opening a malicious PDF 'Christmas card.'",
+      "From there, Calif chained three private zero-days across the document viewer, an app sandbox escape, and a kernel exploit to achieve full device compromise, proving execution by rendering custom falling snow across the iPhone's SpringBoard home screen.",
+      "Because Apple's iOS 27.3.1 and iPadOS 27.3.1 updates close the entry-point TLS validation flaw (CVE-2026-114015), installing the December 21 patch immediately breaks the zero-click AirDrop delivery vector. Users who have not yet updated should switch AirDrop to 'Receiving Off' in public spaces."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Calif's Five-Stage Zero-Click AirDrop Exploit Chain on iOS 27.3",
+          "headers": [
+            "Stage",
+            "Mechanism",
+            "Mitigation"
+          ],
+          "rows": [
+            [
+              "1. AirDrop Spoof",
+              "Abuses CVE-2026-114015 (TLS bug) to bypass 'Contacts Only'",
+              "Fixed in iOS 27.3.1 / iPadOS 27.3.1"
+            ],
+            [
+              "2. Auto-Open",
+              "Trusted transfer automatically launches crafted PDF handler",
+              "Disable AirDrop in public until patched"
+            ],
+            [
+              "3-5. Full Takeover",
+              "Private document viewer exploit -> sandbox escape -> kernel takeover",
+              "Broken at Stage 1 once CVE-2026-114015 is patched"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Calif Research: Zero-Click AirDrop Exploit Chain Technical Write-Up",
+        "url": "https://calif.io/research/airdrop"
+      },
+      {
+        "label": "AppleInsider: Apple iOS 27.3.1 Emergency Security Patches",
+        "url": "https://appleinsider.com/articles/26/12/22/latest-apple-os-patches-fixes-flaw-actively-being-exploited-by-hackers"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple-iphone-smartphone-technology-1_(24218252052).jpg"
+    }
+  },
+  {
+    "slug": "crowxis-packs-6gb-intel-arc-a380-into-18mm-single-slot-pcie-gpu",
+    "title": "Crowxis Packs 6GB Intel Arc A380 Into 18mm Single-Slot PCIe GPU",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-25T02:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/crowxis-arc-a380-18mm.jpg",
+    "imageAlt": "Ultra-slim single-slot low-profile matte-black graphics card resting beside a compact mini-PC motherboard",
+    "excerpt": "Japanese brand Crowxis is launching an 18mm-thick, bus-powered Intel Arc A380 6GB low-profile GPU with AV1 encoding for compact SFF builds and home servers at roughly $300.",
+    "keyTakeaways": [
+      "Crowxis (Kuroutoshikou / CFD Sales) is launching the CXI-A380-6G/SF/LP/BK on December 26 in Japan at 47,800 yen (~$300 USD).",
+      "Measuring just 18mm thick (146 x 69 mm, 192g) with a true single-slot low-profile bracket, it draws all power from the PCIe slot with zero external power cables.",
+      "With 6GB GDDR6, 8 Xe-Cores, and hardware AV1 encoding/decoding, it targets cramped mini-PCs and homelab Plex/Jellyfin servers where dual-slot cards cannot fit."
+    ],
+    "body": [
+      "Small-form-factor PC builders and homelab server operators are getting a rare true single-slot discrete GPU option from Japanese hardware brand Crowxis (formerly known as Kuroutoshikou under CFD Sales). Launching December 26 in Japan at 47,800 yen (roughly $300), the Crowxis Intel Arc A380 6GB Single-Fan Low-Profile (CXI-A380-6G/SF/LP/BK) squeezes Intel's Alchemist graphics processor into an ultra-slim 18mm chassis.",
+      "Measuring 146 x 69 mm and weighing just 192 grams, the card ships with a low-profile bracket and draws all power directly from the motherboard's PCIe slot, requiring no 6-pin or 8-pin auxiliary cable. Inside, it packs 8 Intel Xe-Cores boosted to 2,000 MHz paired with 6GB of 15.5 Gbps GDDR6 across a 96-bit bus, outputting video via one DisplayPort and one HDMI port.",
+      "At ~$300, the Crowxis A380 is clearly not priced as a value gaming GPU against mainstream dual-slot desktop cards. Instead, its appeal lies in physical dimensions and media hardware: Intel's dual-engine hardware AV1 encoder and decoder inside an 18mm bus-powered card fits tight enterprise mini-PCs such as the Minisforum MS-01 and 1U/2U rack servers where standard low-profile dual-slot cards physically collide with adjacent slots."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Crowxis Intel Arc A380 Single-Slot Low-Profile (CXI-A380-6G/SF/LP/BK) Specs",
+          "headers": [
+            "Specification",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "GPU & Memory",
+              "Intel Arc A380 (8 Xe-Cores, 2,000 MHz), 6GB GDDR6 (96-bit, 15.5 Gbps)"
+            ],
+            [
+              "Dimensions & Weight",
+              "146 x 69 x 18 mm (true single-slot low-profile), 192g"
+            ],
+            [
+              "Power & Outputs",
+              "PCIe slot-powered (no external cable); 1x DisplayPort, 1x HDMI"
+            ],
+            [
+              "Key Media Feature",
+              "Hardware AV1 encode/decode + Intel XeSS"
+            ],
+            [
+              "Launch Price & Date",
+              "47,800 yen (~$300 USD), Dec 26, 2026 in Japan"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "VideoCardz: Crowxis Launches Single-Slot Low-Profile Intel Arc A380",
+        "url": "https://videocardz.com/newz/crowxis-launches-single-slot-low-profile-intel-arc-a380-graphics-card-in-late-2026"
+      },
+      {
+        "label": "TechPowerUp: Intel Arc A380 Resurfaces as 18mm Single-Slot Card",
+        "url": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: TranslucentFoxHuman / Wikimedia Commons (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Chips_and_Technologies_CT65554_(B65554).jpg"
+    }
+  },
+  {
+    "slug": "itc-delays-samsung-galaxy-ring-and-oura-patent-rulings-into-may-2027",
+    "title": "ITC Delays Samsung Galaxy Ring and Oura Patent Rulings Into May 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-25T02:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/itc-samsung-oura-ring.jpg",
+    "imageAlt": "Two sleek titanium smart fitness rings resting on a polished marble conference table",
+    "excerpt": "The US International Trade Commission postponed its initial determination in the Oura vs. Samsung smart ring patent dispute to January 11, pushing the final ruling to May 11, 2027.",
+    "keyTakeaways": [
+      "The US ITC pushed back the Administrative Law Judge's initial determination in the Oura vs. Samsung smart ring patent investigation from December 22, 2026 to January 11, 2027.",
+      "The target date for the full commission's final ruling correspondingly slipped from April 22, 2027 to May 11, 2027.",
+      "The extra runway keeps Samsung's Galaxy Ring lineup on US retail shelves uninterrupted through spring 2027 while the tribunal weighs Oura's infringement claims."
+    ],
+    "body": [
+      "The US International Trade Commission (ITC) has postponed key deadlines in the high-stakes smart ring patent dispute between Oura and Samsung, pushing the initial ruling into early 2027. Originally scheduled for December 22, 2026, the Administrative Law Judge's (ALJ) preliminary determination is now set for January 11, 2027 after the judge requested additional time to finalize the written decision alongside competing docket obligations.",
+      "Because the full commission's review clock runs off the initial determination, the ITC also shifted the target date for its final ruling from April 22, 2027 to May 11, 2027.",
+      "An adverse ITC exclusion order carries real commercial teeth because it can block US imports of infringing wearables. By pushing both milestones deeper into 2027, the delay buys Samsung uninterrupted US retail availability for its Galaxy Ring through at least late spring while giving both Oura and Samsung additional room to negotiate licensing terms or prepare appeals."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Revised US ITC Schedule: Oura vs. Samsung Smart Ring Dispute",
+          "items": [
+            {
+              "date": "Dec 22, 2026 (Postponed)",
+              "title": "Original Initial Determination Deadline",
+              "detail": "Delayed after Administrative Law Judge requested extra drafting time."
+            },
+            {
+              "date": "Jan 11, 2027",
+              "title": "New ALJ Initial Determination Target",
+              "detail": "Preliminary infringement finding in the Samsung Galaxy Ring patent probe."
+            },
+            {
+              "date": "May 11, 2027",
+              "title": "Final ITC Commission Decision",
+              "detail": "Shifted from April 22, 2027; determines any potential US import exclusion."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SamMobile: Samsung Galaxy Ring vs. Oura ITC Patent Ruling Delayed",
+        "url": "https://www.sammobile.com/news/samsung-galaxy-ring-oura-patent-case-ruling-delayed-again/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:SOXAI_Ring_-_2.jpg"
+    }
+  },
+  {
+    "slug": "india-iphone-volumes-face-first-10-to-12-percent-dip-amid-memory-crunch",
+    "title": "India iPhone Volumes Face First 10% to 12% Dip Amid Memory Crunch",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-25T02:31:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/india-smartphone-iphone-dip.jpg",
+    "imageAlt": "Row of modern glass smartphones displayed on brushed aluminum stands inside a bright electronics showroom",
+    "excerpt": "Market estimates show Apple tracking toward its first annual iPhone volume drop in India (-10% to -12%) as soaring memory costs and a weaker rupee drag overall shipments down 12% to 17%.",
+    "keyTakeaways": [
+      "After years of uninterrupted expansion in India, Apple is tracking toward its first annual iPhone unit volume decline in the country, with shipments projected down 10% to 12% for 2026.",
+      "India's broader smartphone market is projected to contract 12% to 17% overall in 2026, including a sharp 22% YoY drop during the peak festive season.",
+      "Surging DRAM/NAND costs and rupee depreciation forced higher retail prices and thinner discounts, though a stronger Pro-model mix kept Apple's India revenue growing."
+    ],
+    "body": [
+      "India's multi-year smartphone growth engine has hit a sharp affordability wall in 2026, with market estimates projecting Apple's first-ever annual iPhone unit volume decline in the country at roughly 10 percent to 12 percent. Across the broader Indian smartphone market, annual shipments are estimated to contract 12 percent to 17 percent for the year after a steep 22 percent year-over-year slump during the peak festive quarter.",
+      "Analysts point straight to the global memory crunch and currency pressure. Surging DRAM and NAND flash prices driven by AI data-center demand, combined with rupee depreciation and tighter consumer financing, forced smartphone brands across every tier to hike retail prices and scale back festive-season discounts, stretching device upgrade cycles.",
+      "Even so, Apple's financial picture in India remains more resilient than raw unit counts suggest. Higher average selling prices (ASPs) and a growing share of buyers opting for flagship Pro configurations helped Apple preserve solid top-line India revenue growth despite shipping fewer total handsets."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "2026 India Smartphone Market Contraction Snapshot",
+          "headers": [
+            "Segment",
+            "Estimated 2026 Trend",
+            "Primary Factors"
+          ],
+          "rows": [
+            [
+              "Overall India Smartphone Market",
+              "-12% to -17% annual shipments",
+              "DRAM/NAND inflation, rupee weakness, fewer discounts"
+            ],
+            [
+              "Peak 2026 Festive Window",
+              "-22% YoY unit drop",
+              "Higher retail tags and cautious consumer financing"
+            ],
+            [
+              "Apple iPhone Unit Volumes",
+              "-10% to -12% (first annual dip)",
+              "Longer upgrade cycles offset by Pro-model revenue mix"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Economic Times: India iPhone Volumes Face First Dip Amid Market Slowdown",
+        "url": "https://m.economictimes.com/industry/cons-products/electronics/iphones-may-ring-at-lower-volume-in-india-for-first-time-as-smartphone-sales-expected-to-dip-10-12/articleshow/137026626.cms"
+      },
+      {
+        "label": "Counterpoint Research: India Smartphone Market Tracker",
+        "url": "https://counterpointresearch.com/en/insights/india-smartphone-shipments-to-decline-for-second-successive-year-in-2027"
+      }
+    ]
+  },
+  {
     "slug": "winrust-rebuilds-windows-shell-in-rust-cutting-ram-usage-by-87-5-percent",
     "title": "WinRust Rebuilds Windows Shell in Rust, Cutting RAM Usage by 87.5%",
     "category": "OS & Software",
