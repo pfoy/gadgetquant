@@ -22643,5 +22643,88 @@
         "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/"
       }
     ]
+  },
+  {
+    "slug": "apple-pay-returns-to-walmarts-website-and-app-a-month-after-vanishing",
+    "title": "Apple Pay returns to Walmart's website and app a month after vanishing",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-26T01:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-pay-returns-to-walmarts-website-and-app-a-month-after-.jpg",
+    "imageAlt": "Smartphone on a kitchen counter showing an online checkout screen beside a gift card and shopping bags",
+    "excerpt": "Apple Pay is showing up again at checkout on Walmart's website and iPhone app after disappearing in November. Walmart says online and in-app support for Apple Pay and Google Pay will be complete by early 2027.",
+    "keyTakeaways": [
+      "Apple Pay is again available at checkout on Walmart's website and app, 9to5Mac reported on December 25, about a month after it disappeared.",
+      "Walmart says it has begun rolling out Apple Pay and Google Pay for online and in-app purchases at Walmart and Sam's Club, with the rollout expected to be complete by early 2027.",
+      "Tap to Pay in stores is due at all U.S. Walmart stores and Sam's Clubs by the end of 2026, and at fuel stations by mid-2027.",
+      "If you don't see Apple Pay yet, check the Change payment option at checkout. The rollout is gradual."
+    ],
+    "body": [
+      "Apple Pay is back at Walmart online. 9to5Mac reported on December 25 that the option is again showing up at checkout on Walmart's website and iPhone app, about a month after it quietly disappeared. For shoppers spending holiday gift cards or returning presents, it means one more way to pay without typing in a card number.",
+      "The return follows a short, confusing stretch. Walmart, which refused Apple Pay for about a decade and pushed its own Walmart Pay instead, added the option online earlier this fall. On November 24, 9to5Mac reported that Apple Pay was gone from the checkout page on both the website and the app, with no word from Walmart on whether that was deliberate or a bug.",
+      "Walmart has since put the plan in writing. In a December 4 editor's note added to its August announcement, the company says \"Walmart and Sam's Club have begun rolling out support for Apple Pay and Google Pay for online and in-app purchases, with the rollout expected to be complete by early 2027.\" That means not every account will see the option yet.",
+      "In stores, the change is further along. Walmart began adding Tap to Pay at select Walmart stores and Sam's Clubs on August 24, with plans to cover all U.S. stores and clubs by the end of 2026 and fuel stations by mid-2027. Tap to Pay accepts contactless cards, phones and smartwatches, so it covers Apple Pay and Google Pay at the register as well.",
+      "To check whether your order can use Apple Pay, pick Change payment at checkout, as Walmart's help page describes. If it isn't listed, Walmart's own timeline suggests trying again over the coming weeks."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Walmart's contactless and wallet rollout",
+          "items": [
+            {
+              "date": "Aug 24, 2026",
+              "title": "Tap to Pay starts",
+              "detail": "Select Walmart stores and Sam's Clubs begin accepting contactless payments"
+            },
+            {
+              "date": "Nov 24, 2026",
+              "title": "Apple Pay disappears online",
+              "detail": "Option missing from checkout on Walmart's website and app"
+            },
+            {
+              "date": "Dec 4, 2026",
+              "title": "Walmart confirms online rollout",
+              "detail": "Apple Pay and Google Pay for online and in-app purchases"
+            },
+            {
+              "date": "Dec 25, 2026",
+              "title": "Apple Pay back at checkout",
+              "detail": "Reported available again online"
+            },
+            {
+              "date": "End of 2026",
+              "title": "All U.S. stores",
+              "detail": "Tap to Pay in every Walmart store and Sam's Club"
+            },
+            {
+              "date": "Early 2027",
+              "title": "Online rollout complete",
+              "detail": "Apple Pay and Google Pay on web and app"
+            },
+            {
+              "date": "Mid-2027",
+              "title": "Fuel stations",
+              "detail": "Contactless payment at Walmart fuel"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Walmart: More Ways to Pay: Tap to Pay Is Coming to Walmart and Sam's Club (Dec. 4 editor's note)",
+        "url": "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club"
+      },
+      {
+        "label": "9to5Mac: Walmart's Apple Pay rollout is back on track for online shoppers",
+        "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+      },
+      {
+        "label": "9to5Mac: Walmart drops Apple Pay support from its app and website",
+        "url": "https://9to5mac.com/2026/11/24/walmart-drops-apple-pay-support-from-its-app-and-website/"
+      }
+    ]
   }
 ]
