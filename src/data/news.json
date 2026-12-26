@@ -1,5 +1,330 @@
 [
   {
+    "slug": "dell-system-update-2-3-0-2-fixes-nine-flaws-including-cvss-9-8-rce",
+    "title": "Dell System Update 2.3.0.2 Fixes Nine Flaws Including CVSS 9.8 RCE",
+    "category": "Device Security",
+    "publishedAt": "2026-12-26T16:55:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/dell-dsu-2302.jpg",
+    "imageAlt": "Row of dark enterprise rack servers with glowing drive LEDs illustrating Dell Security Advisory DSA-2026-553",
+    "excerpt": "Dell advisory DSA-2026-553 patches nine vulnerabilities in Dell System Update prior to 2.3.0.2, led by unauthenticated CVSS 9.8 stack overflow CVE-2026-128955 and CVSS 9.0 path traversal CVE-2026-128953.",
+    "keyTakeaways": [
+      "Dell Security Advisory DSA-2026-553 addresses nine vulnerabilities across Dell System Update (DSU) versions earlier than 2.3.0.2 on Windows Server and Linux PowerEdge hosts.",
+      "Two flaws carry Critical severity: CVE-2026-128955 (CVSS 9.8, unauthenticated remote stack-based buffer overflow) and CVE-2026-128953 (CVSS 9.0, unauthenticated path traversal).",
+      "Six additional High flaws (CVSS 7.6 to 8.2) include signature verification bypass, integer overflow, heap overflow, and OS command injection; admins should upgrade to DSU 2.3.0.2 immediately."
+    ],
+    "body": [
+      "Enterprise server administrators managing Dell PowerEdge fleets face an immediate firmware-tool patch cycle after Dell published Security Advisory DSA-2026-553 detailing nine vulnerabilities in Dell System Update (DSU). Because DSU is a command-line utility used to deploy BIOS, firmware, and driver packages with full administrative or root privileges on Windows Server and Linux, remote bugs inside the updater carry severe blast radius.",
+      "Two of the nine vulnerabilities are rated Critical. The most severe, CVE-2026-128955 (CVSS 9.8), is an unauthenticated remote stack-based buffer overflow (CWE-121) that can allow an attacker to execute arbitrary code with elevated privileges. Immediately behind it, CVE-2026-128953 (CVSS 9.0) is an unauthenticated remote path traversal flaw enabling attackers to read, modify, or delete arbitrary files across host storage.",
+      "Six additional vulnerabilities carry High ratings ranging from CVSS 7.6 to 8.2, spanning remote code execution via improper signature verification (CVE-2026-128930, CVSS 8.1), integer overflow (CVE-2026-128940, CVSS 8.1), heap-based buffer overflow (CVE-2026-128946, CVSS 7.7), and OS command injection (CVE-2026-152239, CVSS 7.6), alongside a remote denial-of-service off-by-one bug (CVE-2026-128949, CVSS 8.2) and local privilege escalation (CVE-2026-128932, CVSS 8.0).",
+      "Rounding out the bundle is CVE-2026-128937 (CVSS 6.5, Medium), a local heap-based buffer overflow allowing local code execution. Together, the nine bugs mean any server estate still running pre-2.3.0.2 DSU binaries exposes a privileged management surface to both network and local attackers.",
+      "Dell resolved all nine issues in Dell System Update version 2.3.0.2. Infrastructure teams should audit installed DSU versions across Windows Server and Linux PowerEdge nodes and roll out 2.3.0.2 before the next routine maintenance cycle."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Highest-severity vulnerabilities patched in Dell System Update 2.3.0.2 (DSA-2026-553)",
+          "headers": [
+            "CVE ID",
+            "CVSS / Tier",
+            "Vulnerability Type & Impact"
+          ],
+          "rows": [
+            [
+              "CVE-2026-128955",
+              "9.8 (Critical)",
+              "Stack-based buffer overflow (remote unauthenticated RCE)"
+            ],
+            [
+              "CVE-2026-128953",
+              "9.0 (Critical)",
+              "Path traversal (remote unauthenticated file read/write/delete)"
+            ],
+            [
+              "CVE-2026-128949",
+              "8.2 (High)",
+              "Off-by-one error (remote denial of service)"
+            ],
+            [
+              "CVE-2026-128930",
+              "8.1 (High)",
+              "Improper signature verification (remote code execution)"
+            ],
+            [
+              "CVE-2026-128940",
+              "8.1 (High)",
+              "Integer overflow (remote code execution)"
+            ],
+            [
+              "CVE-2026-152239",
+              "7.6 (High)",
+              "OS command injection (remote high-privilege command execution)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dell Support Advisory DSA-2026-553: Dell System Update Vulnerabilities",
+        "url": "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
+      }
+    ]
+  },
+  {
+    "slug": "steam-deck-shipments-fall-75-percent-to-270000-units-after-valve-price-hikes",
+    "title": "Steam Deck Shipments Fall 75% to 270,000 Units After Valve Price Hikes",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-26T16:55:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/steam-deck-75-drop.jpg",
+    "imageAlt": "Matte-black portable PC gaming handheld console with OLED screen on a dark walnut desk",
+    "excerpt": "Independent tracking from Boiling Steam estimates 2026 Steam Deck sales dropped 75% to 76% to roughly 270,000 units following Valve's OLED price increases and the phase-out of cheaper LCD models.",
+    "keyTakeaways": [
+      "Independent analysis from Linux gaming tracker Boiling Steam estimates Steam Deck unit sales fell to roughly 270,000 in 2026, down 75% to 76% from about 1.13 million units in 2025.",
+      "The sharp contraction follows Valve's component-driven OLED price hikes and the retirement of lower-priced entry LCD configurations.",
+      "Valve does not officially publish Steam Deck hardware figures, but the drop highlights how rising DRAM and SSD prices are squeezing value-focused PC gaming handhelds."
+    ],
+    "body": [
+      "Valve's Steam Deck appears to have hit a steep volume wall in 2026 after rising memory and storage prices forced higher retail tags across the handheld lineup. Independent tracking published by Linux gaming outlet Boiling Steam and analyzed by Notebookcheck and PC Gamer estimates that Steam Deck shipments dropped roughly 75% to 76% year over year, falling from approximately 1.13 million units in 2025 to around 270,000 units in 2026.",
+      "Because Valve is privately held and does not disclose official hardware sales totals, analysts treat Boiling Steam's methodology as an estimate rather than audited unit accounting. Even with normal margin of error, however, the scale of the pullback lines up directly with two major pricing moves Valve executed during the year.",
+      "First, Valve phased out its most affordable entry-level LCD configurations that had long anchored the sub-$400 handheld PC market. Second, soaring DRAM and NVMe SSD component costs triggered steep price increases across the remaining Steam Deck OLED tiers, pushing buyers who previously saw the Deck as an impulse console alternative into a much higher price bracket.",
+      "Weekly sales velocity reportedly cooled sharply immediately after the higher OLED pricing took effect, even as SteamOS itself remains popular across third-party Windows handhelds and desktop Linux gamers.",
+      "For portable PC buyers heading into 2027, the slowdown illustrates how sensitive handheld gaming hardware remains to entry-level pricing, especially while AI-driven memory inflation continues to pressure sub-$500 consumer devices."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Estimated Steam Deck annual shipments (Boiling Steam independent tracking)",
+          "headers": [
+            "Calendar Year",
+            "Estimated Unit Shipments",
+            "YoY Change"
+          ],
+          "rows": [
+            [
+              "2025",
+              "~1,130,000 units",
+              "Baseline year"
+            ],
+            [
+              "2026",
+              "~270,000 units",
+              "-75% to -76% (post price hikes & LCD phase-out)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Notebookcheck: Steam Deck Sales Reportedly Drop 76% in 2026 to Estimated 270,000 Units",
+        "url": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html"
+      },
+      {
+        "label": "PC Gamer: Steam Deck Sales Estimated to Have Dropped Sharply Since Price Hikes",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/steam-deck-sales-are-estimated-to-have-plummeted-by-around-80-percent-since-the-massive-price-hikes-earlier-this-year-back-of-the-napkin-maths-suggests/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:AOKZOE_A1.jpg"
+    }
+  },
+  {
+    "slug": "samsung-980-pro-1tb-ssd-health-hits-0-percent-after-just-129tb-host-writes",
+    "title": "Samsung 980 PRO 1TB SSD Health Hits 0% After Just 129TB Host Writes",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-26T16:55:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/samsung-980pro-129tb.jpg",
+    "imageAlt": "Matte-black M.2 2280 NVMe solid-state drive on an anti-static workbench next to a precision screwdriver",
+    "excerpt": "Owner reports show Samsung 980 PRO 1TB NVMe drives on older firmware dropping to 0% SMART health around 129TB to 139TB written, less than a quarter of their 600 TBW endurance rating, despite zero media errors.",
+    "keyTakeaways": [
+      "Multiple Samsung 980 PRO 1TB owners report drive health plunging to 0% after only 129 TB to 139 TB of host writes, roughly 21% to 23% of Samsung's official 600 TBW endurance rating.",
+      "Affected drives frequently show zero media or data integrity errors in CrystalDiskInfo and SMART telemetry, pointing to legacy firmware (such as 4B2QGXA7) misreporting wear or prematurely tripping reliability flags.",
+      "Owners seeing sudden 0% health alerts should back up all critical data immediately, verify firmware status in Samsung Magician, and avoid destructive write or secure-erase tests."
+    ],
+    "body": [
+      "A fresh wave of owner reports has put Samsung's widely deployed 980 PRO 1TB NVMe SSD back under the microscope after drives began reporting 0% remaining health well before reaching a quarter of their rated lifespan. Diagnostic screenshots circulating across enthusiast hardware forums and covered by XenoSpectrum show 1TB 980 PRO units hitting 0% health at just 129 TB to 139 TB of total host writes.",
+      "Samsung officially rates the 1TB 980 PRO for 600 TBW (Terabytes Written), meaning affected drives are tripping critical end-of-life warnings at roughly 21% to 23% of their advertised endurance ceiling. For workstation and gaming PC builders who bought the PCIe 4.0 flagship specifically for long-term reliability, a premature 0% warning immediately raises concern over sudden read-only lockouts.",
+      "Closer inspection of the SMART logs reveals an important clue: affected drives typically report zero media errors and zero data integrity errors alongside the 0% health readout. Many of the flagged units were also running older legacy firmware builds such as 4B2QGXA7, echoing earlier 980 PRO firmware bugs where 3B2QGXA7 famously locked drives into permanent read-only mode until Samsung issued a controller update.",
+      "That pattern suggests the NAND flash cells themselves are often still intact while the SSD controller or outdated firmware prematurely accelerates the percentage-used counter or triggers an early reliability threshold.",
+      "Storage recovery specialists advise any 980 PRO owner whose drive drops to 0% health to treat the volume as at-risk first: back up irreplaceable files immediately, inspect firmware version and drive status inside Samsung Magician, and avoid running heavy surface-write benchmarks or secure-erase passes before data is safely offloaded."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung 980 PRO 1TB premature 0% health telemetry vs. rated specification",
+          "headers": [
+            "Metric",
+            "Official Spec / Observed Report"
+          ],
+          "rows": [
+            [
+              "Official Endurance Rating",
+              "600 TBW (1TB Samsung 980 PRO)"
+            ],
+            [
+              "Reported 0% Health Trigger",
+              "129 TB to 139 TB host writes (~21% to 23% of spec)"
+            ],
+            [
+              "SMART Media / Integrity Errors",
+              "0 errors reported on multiple affected drives"
+            ],
+            [
+              "Common Firmware Seen",
+              "Legacy build 4B2QGXA7 (earlier 3B2QGXA7 had read-only bug)"
+            ],
+            [
+              "Immediate User Action",
+              "Back up data first; verify firmware via Samsung Magician"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "XenoSpectrum: Samsung 980 PRO 1TB Health Warning Report",
+        "url": "https://xenospectrum.com/en/samsung-980-pro-health-warning/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Dysk_SSD_Plextor_M8Pe(Y)_256GB.jpg"
+    }
+  },
+  {
+    "slug": "google-opens-850m-los-teros-data-center-in-uruguay-with-air-cooling",
+    "title": "Google Opens $850M Los Teros Data Center in Uruguay With Air Cooling",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-26T16:55:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/google-uruguay-losterros.jpg",
+    "imageAlt": "Modern hyperscale data center campus with air-cooling louvers and wind turbines on green plains in Uruguay",
+    "excerpt": "Google has inaugurated its $850 million Los Teros data center in Canelones, Uruguay, its second owned Latin American campus, redesigned around air cooling and a closed-loop water circuit powered by renewable grid energy.",
+    "keyTakeaways": [
+      "Google formally activated its Los Teros data center in Parque de las Ciencias, Canelones (north of Montevideo), representing an investment of over $850 million.",
+      "Los Teros is Google's second fully owned data center in Latin America after its Quilicura campus in Chile.",
+      "After local debates over public drinking water consumption, Google redesigned the facility around air cooling paired with a closed-loop water circuit drawing from Uruguay's renewable-heavy UTE grid."
+    ],
+    "body": [
+      "Google has officially inaugurated its $850 million Los Teros data center in Canelones, Uruguay, marking the activation of the company's second fully owned cloud and AI infrastructure campus in Latin America after Quilicura, Chile. Located inside Parque de las Ciencias just north of Montevideo, the campus covers land acquisition, server hall construction, and high-voltage grid interconnects.",
+      "Beyond its regional cloud footprint, Los Teros serves as a high-profile blueprint for how hyperscalers are redesigning thermal architecture to clear municipal water hurdles. Earlier drafts of the Uruguay project sparked intense local debate over public drinking water consumption during regional drought cycles.",
+      "In response, Google re-engineered the site to rely primarily on an advanced air-cooling system paired with a closed-loop water circuit, sharply cutting ongoing municipal freshwater withdrawals compared with conventional evaporative cooling towers.",
+      "On the power side, the campus ties directly into Uruguay's national electricity grid in partnership with state-owned utility UTE, leveraging a national generation mix heavily weighted toward wind, hydro, and solar renewables.",
+      "As hyperscalers face mounting permitting resistance over water and power draw across the United States and Europe, Los Teros highlights how closed-loop thermal designs and renewable-rich grids are becoming decisive site-selection criteria for 2027 AI infrastructure expansion."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Google Los Teros data center project profile (Canelones, Uruguay)",
+          "headers": [
+            "Facility Attribute",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Total Investment",
+              "Over $850 million"
+            ],
+            [
+              "Location",
+              "Parque de las Ciencias, Canelones (north of Montevideo)"
+            ],
+            [
+              "Regional Footprint",
+              "Google's 2nd owned Latin America data center (after Chile)"
+            ],
+            [
+              "Thermal Architecture",
+              "Air-cooling system + closed-loop water circuit"
+            ],
+            [
+              "Power Partner",
+              "Uruguay state utility UTE (renewable-heavy national grid)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechRadar Pro: Google's $850M Uruguay Data Center Sports New Air-Cooling System",
+        "url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward"
+      }
+    ]
+  },
+  {
+    "slug": "winpopbit-1-1-boots-windows-11-26h2-on-23-year-old-amd-athlon-64-cpus",
+    "title": "WinPOPBit 1.1 Boots Windows 11 26H2 on 23-Year-Old AMD Athlon 64 CPUs",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-26T16:55:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/winpopbit-athlon64-win11.jpg",
+    "imageAlt": "Vintage early-2000s x86 processor beside a modern desktop display on a hardware modder workbench",
+    "excerpt": "Open-source patcher WinPOPBit 1.1 bypasses Microsoft's hard POPCNT and SSE4.2 kernel requirements, allowing Windows 11 26H2 builds to boot on 23-year-old Socket 754/939 AMD Athlon 64 processors.",
+    "keyTakeaways": [
+      "Open-source utility WinPOPBit 1.1 patches Windows 11 boot and kernel binaries (ntoskrnl.exe and winload.efi) to bypass Microsoft's hard POPCNT and SSE4.2 CPU instruction gates.",
+      "Version 1.1 expands compatibility down to the earliest consumer x86-64 processors, letting enthusiasts boot modern Windows 11 26H2 builds on 23-year-old AMD Athlon 64, Pentium 4, and early Core 2 CPUs.",
+      "Because missing instructions are bypassed or soft-emulated, the tool remains an experimental proof-of-concept with crashes and heavy overhead rather than a daily-driver solution."
+    ],
+    "body": [
+      "Hardware modders have pushed Windows 11 backward by more than two decades with the release of WinPOPBit 1.1, an open-source compatibility patcher on GitHub that allows recent Windows 11 26H2 builds to boot on 23-year-old AMD Athlon 64 processors. Starting with Windows 11 24H2 and continuing into 26H2, Microsoft hardcoded CPU requirements for the POPCNT and SSE4.2 instruction sets directly into the Windows kernel (ntoskrnl.exe) and bootloader (winload.efi).",
+      "Those instruction-set gates permanently locked out early x86-64 chips launched between 2003 and 2006, including Socket 754 and Socket 939 AMD Athlon 64 processors as well as early Intel Pentium 4 and Core 2 CPUs, even when users bypassed TPM 2.0 and Secure Boot checks.",
+      "WinPOPBit 1.1 works around the hardware wall by patching system binaries, boot loaders, and dependent DLL routines to intercept or bypass calls expecting native POPCNT and SSE4.2 silicon support. Compared with version 1.0, the 1.1 release widens instruction coverage enough to bring first-generation 64-bit desktop CPUs all the way to the Windows 11 desktop.",
+      "The developer and community testers stress that running Windows 11 26H2 on 2003-era silicon is strictly a technical proof-of-concept. Bypassing or software-emulating low-level instructions causes frequent exceptions, sluggish performance, and instability, and vintage motherboards still need separate workarounds for modern UEFI expectations.",
+      "Even as a lab experiment, WinPOPBit 1.1 underscores how deeply enthusiasts continue to dissect Windows kernel requirements to keep legacy x86-64 hardware alive long past official support cutoffs."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "WinPOPBit 1.1 Windows 11 instruction-set bypass overview",
+          "headers": [
+            "Technical Area",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Bypassed CPU Gates",
+              "POPCNT and SSE4.2 (hardcoded since Windows 11 24H2 / 26H2)"
+            ],
+            [
+              "Patched Components",
+              "Kernel (ntoskrnl.exe), bootloader (winload.efi), and DLLs"
+            ],
+            [
+              "Newly Bootable CPUs",
+              "AMD Athlon 64 (Socket 754/939), early Intel Pentium 4 & Core 2"
+            ],
+            [
+              "Practical Status",
+              "Experimental proof-of-concept (not recommended for daily use)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub: Smu1zel/WinPOPBit Open-Source Patcher",
+        "url": "https://github.com/Smu1zel/WinPOPBit"
+      }
+    ]
+  },
+  {
     "slug": "micro-center-forces-nvidia-vp-to-sign-no-export-pledge-for-rtx-5090",
     "title": "Micro Center Forces Nvidia VP to Sign No-Export Pledge for RTX 5090",
     "category": "Devices & Gaming",
