@@ -22907,5 +22907,69 @@
         }
       }
     ]
+  },
+  {
+    "slug": "nexi-says-hackers-stole-card-data-and-some-cvvs-from-about-42000-payments",
+    "title": "Nexi says hackers stole card data and some CVVs from about 42,000 payments",
+    "category": "Device Security",
+    "publishedAt": "2026-12-26T13:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nexi-says-hackers-stole-card-data-and-some-cvvs-from-about-4.jpg",
+    "imageAlt": "A blank payment card beside a card payment terminal on a shop counter, with red circuit-like lines glowing across the surface",
+    "excerpt": "Italian payments group Nexi says an intruder who got into one of its systems on December 10 took payment transaction data, including card details, a limited number of CVV codes and some contact details. A follow-up statement puts the total at about 42,000 transactions.",
+    "keyTakeaways": [
+      "Nexi, one of Europe's largest payment processors, says it detected unauthorized access to one of its systems on December 10. It says it established \"with a high degree of certainty\" that payment transaction data, including card details, was stolen.",
+      "In a limited number of cases the stolen data included the card's CVV security code, and in fewer still, contact details. A December 25 follow-up put the incident at about 42,000 transactions and said affected customers have been contacted.",
+      "Nexi says strong customer authentication, such as approving a payment in a banking app or with biometrics, means the stolen data alone cannot complete payments that require those checks.",
+      "Nexi has not said which system was breached, how the attacker got in, or who is behind it. It has told Italy's data protection authority and the card networks."
+    ],
+    "body": [
+      "Nexi, the Milan-based payments group behind card processing for many European banks and merchants, has confirmed that hackers stole card data from one of its systems. In a notice posted on December 21, the company said it detected unauthorized access on December 10, contained it right away, and then established \"with a high degree of certainty\" that some payment transaction data had been taken, including card details.",
+      "In a limited number of cases, the stolen data also included the CVV, the three-digit security code on the back of a card that online shops ask for. In an even smaller number of cases, contact details were taken too. Nexi has not said which of its systems was breached, how the intruder got in, or who is responsible.",
+      "A follow-up statement on December 25, reported by crypto.news, put a size on it for the first time: about 42,000 transactions. Nexi called that \"an extremely limited number of transactions and customers\" and said it had already contacted everyone affected. It did not say how many individual cards or cardholders that covers, since one card can appear in several transactions. For scale, Nexi handles around 140 million payment cards across more than 25 countries, according to Security Affairs. Many of those cards are issued by banks under their own brands, so a cardholder may not see Nexi's name on their card.",
+      "Nexi's main reassurance is strong customer authentication, the European rule that many payments need a second step such as an app notification, a fingerprint or face scan. The company says knowing the stolen data alone is not enough to complete payments that use those checks. That does not cover every possible payment, though, so stolen card numbers with CVVs can still be useful for some kinds of online fraud.",
+      "Nexi says it has stepped up fraud monitoring across the affected systems and told the competent authorities, including Italy's data protection authority, the Garante per la protezione dei dati personali. It has also notified the card networks involved so they can take extra measures with the banks that issued the cards.",
+      "Its advice to customers is standard but worth following over the holidays, when payment scams spike. Don't open links or attachments in suspicious messages. Don't give personal or card details in response to emails, texts or calls. Never approve a payment you don't recognize, and check your card statements regularly. If anything looks wrong, contact the bank that issued your card straight away. Contact details were part of the stolen data in some cases, so expect phishing messages that pretend to come from Nexi or your bank."
+    ],
+    "sources": [
+      {
+        "label": "Nexi: Informativa sulla protezione dei dati personali (21 Dec 2026, Italian)",
+        "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+      },
+      {
+        "label": "crypto.news: Nexi data breach exposes card data in 42,000 transactions",
+        "url": "https://crypto.news/nexi-data-breach-42000-transactions/"
+      },
+      {
+        "label": "Security Affairs: Nexi confirms data breach involving payment card details and some CVVs",
+        "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How the Nexi breach unfolded",
+          "items": [
+            {
+              "date": "Dec 10, 2026",
+              "title": "Unauthorized access detected",
+              "detail": "Nexi says it contained the intrusion immediately."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "Public notice",
+              "detail": "Nexi confirms card data was taken, with CVVs and contact details in some cases, and says it has told regulators and card networks."
+            },
+            {
+              "date": "Dec 25, 2026",
+              "title": "Follow-up statement",
+              "detail": "About 42,000 transactions affected, and Nexi says all affected customers have been contacted."
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
