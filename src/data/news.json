@@ -23296,5 +23296,124 @@
         }
       }
     ]
+  },
+  {
+    "slug": "arm-asks-investors-to-approve-a-30m-plus-deal-to-keep-ceo-rene-haas",
+    "title": "Arm asks investors to approve a $30M-plus deal to keep CEO Rene Haas",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-26T19:01:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/arm-asks-investors-to-approve-a-30m-plus-deal-to-keep-ceo-re.jpg",
+    "imageAlt": "A generic processor chip on a dark circuit board with stacks of gold coins beside it",
+    "excerpt": "Arm will ask shareholders on January 14 to approve a retention package for CEO Rene Haas. It includes $30 million in cash, up to 1,314,060 restricted shares vesting through 2031, and bigger severance, all aimed at keeping him through 2033.",
+    "keyTakeaways": [
+      "Arm has called a general meeting for January 14, 2027 in Cambridge, England, to vote on a new pay policy built around keeping CEO Rene Haas through 2033.",
+      "The package has three main parts: a $30 million cash retention award paid as $10 million after approval and $20 million in May 2027; up to 1,314,060 restricted share units vesting in five equal tranches from May 2027 to May 2031; and larger severance on certain exits.",
+      "At the $235.34 average share price Arm uses in its own illustrations, the shares would be worth about $309 million, by GadgetQuant's arithmetic. What Haas actually receives depends on Arm's share price on each vesting date.",
+      "Haas must now give six months' notice if he quits without good reason. Shares vesting under the retention award will reduce what he gets from his existing plan tied to $1 trillion, $1.5 trillion and $2 trillion market caps.",
+      "SoftBank, Arm's majority owner, made Haas its vice chairman on December 1. The vote needs a simple majority of votes cast."
+    ],
+    "body": [
+      "Arm Holdings wants its shareholders to sign off on a large new package to keep chief executive Rene Haas in the job for most of the next decade. In a notice filed with the US Securities and Exchange Commission on December 23, the Cambridge-based chip designer called a general meeting for January 14, 2027 to approve a revised directors' pay policy. Arm says the main change is \"a retention package for Rene Haas\" designed to encourage his continued service through 2033.",
+      "The package first surfaced on November 23, when Arm said Haas had \"affirmed his long-term commitment\" to leading the company under a new agreement running to 2033. The same release said he would also become vice chairman of SoftBank Group, which owns most of Arm, from December 1. The new filing is the first to spell out the money.",
+      "There are three main pieces. First, a cash retention award of up to $30 million: $10 million paid within two business days of shareholder approval and $20 million on May 15, 2027, as long as Haas is still employed. The first payment has to be paid back, after tax, if he is fired for cause or quits without good reason within a year. Second, a retention award of up to 1,314,060 restricted share units, or RSUs, vesting in five equal annual tranches of 262,812 from May 2027 to May 2031. Third, higher severance payments if his employment ends in certain qualifying ways.",
+      "Arm does not put a single dollar figure on the share award in the notice. It says the value \"will depend on Arm's share price\" when each tranche vests. Its own pay illustrations use $235.34 a share, the 60-trading-day average closing price to November 30, 2026. At that price the full 1,314,060 units would be worth about $309 million, by GadgetQuant's calculation, and each yearly tranche about $62 million.",
+      "The new deal also changes how it fits with Haas's existing Value Creation Plan, a performance award approved in 2026 that pays out only if Arm's market value hits $1 trillion by March 31, 2029, $1.5 trillion by March 31, 2030 and $2 trillion by March 31, 2031. Under the new policy, the value of any retention shares that have vested is subtracted from what that plan pays. That keeps him from collecting both in full, and the offset can cut the plan's payout to zero. Haas will also have to give at least six months' written notice if he resigns without good reason.",
+      "The resolution is ordinary, so it passes with more than half of the votes cast, by poll. Shareholders must be on the register by 6:30 p.m. GMT on January 12 to vote, and holders of Arm's US-listed American depositary shares vote through the depositary, Citibank. Arm's previous pay policy passed with 96.3% support at its September 2026 annual meeting. With SoftBank holding the large majority of shares, approval is all but certain."
+    ],
+    "sources": [
+      {
+        "label": "Arm Holdings: Notice of General Meeting and 2027 Directors' Remuneration Policy (SEC Exhibit 99.1, Dec 23, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm"
+      },
+      {
+        "label": "Arm Holdings: Form 6-K on the General Meeting (Dec 23, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm"
+      },
+      {
+        "label": "Arm: Rene Haas affirms long-term commitment (press release, Nov 23, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/ex991pressrelease.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Rene Haas retention package, as set out in Arm's 2027 Directors' Remuneration Policy. *GadgetQuant calculation at the $235.34 average share price Arm uses in its illustrations.",
+          "headers": [
+            "Element",
+            "Amount",
+            "Timing",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "Cash retention award, first instalment",
+              "$10 million",
+              "Within 2 business days of approval",
+              "Repayable after tax if he is dismissed for cause or quits without good reason within a year"
+            ],
+            [
+              "Cash retention award, second instalment",
+              "$20 million",
+              "May 15, 2027",
+              "Still employed, or left through a qualifying exit"
+            ],
+            [
+              "Retention RSUs",
+              "Up to 1,314,060 shares (about $309M at $235.34*)",
+              "5 tranches of 262,812, May 2027 to May 2031",
+              "Continued service; no performance test"
+            ],
+            [
+              "Value Creation Plan offset",
+              "Reduces PSUs by the value of vested retention RSUs",
+              "At each plan vesting date",
+              "Plan targets: $1T, $1.5T and $2T market caps by 2029-2031"
+            ],
+            [
+              "Severance and notice",
+              "Higher severance; 6 months' notice",
+              "On qualifying exits / resignation",
+              "Set out in amended employment agreement"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Key dates",
+          "items": [
+            {
+              "date": "Nov 23, 2026",
+              "title": "Retention deal announced",
+              "detail": "Haas commits to Arm through 2033 and is named SoftBank vice chairman."
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "Meeting notice filed",
+              "detail": "Full pay policy published with the SEC."
+            },
+            {
+              "date": "Jan 12, 2027, 6:30 PM GMT",
+              "title": "Record time and proxy deadline",
+              "detail": "Proxies due by 3:00 PM GMT the same day."
+            },
+            {
+              "date": "Jan 14, 2027, 3:00 PM GMT",
+              "title": "General meeting in Cambridge",
+              "detail": "Ordinary resolution; the $10 million first instalment follows approval."
+            },
+            {
+              "date": "May 15, 2027",
+              "title": "$20 million instalment and first RSU tranche",
+              "detail": "262,812 RSUs vest each May through 2031."
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
