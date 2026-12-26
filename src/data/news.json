@@ -1,5 +1,784 @@
 [
   {
+    "slug": "gpuscope-browser-attack-spies-on-tabs-at-39khz-via-shared-gpu",
+    "title": "Sandboxed WebGL Code Spies on Open Browser Tabs at 94.6% Accuracy",
+    "category": "Device Security",
+    "publishedAt": "2026-12-26T23:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/gpuscope-browser-attack-spies-on-tabs-at-39khz-via-shared-gpu.jpg",
+    "imageAlt": "Modern aluminum laptop on a wooden desk with out-of-focus glowing browser windows on screen",
+    "excerpt": "Researchers from Ruhr University Bochum and MPI-SP demonstrated GPUScope, a WebGL2 side-channel probe that samples shared GPU command queues at up to 39.1 kHz to fingerprint websites and videos in other tabs.",
+    "keyTakeaways": [
+      "GPUScope uses standard WebGL2 calls (gl.fenceSync and gl.finish) from sandboxed JavaScript to sample shared GPU command-queue contention at 4.5 kHz to 39.1 kHz.",
+      "In controlled tests across four machines running Chrome, Firefox, and Safari on Windows, macOS, and Linux, the attack identified 100 websites at 89.0% to 94.6% top-1 accuracy and 50 YouTube videos at 63.3% to 94.0%.",
+      "The researchers disclosed the technique to Google, Mozilla, and Apple, which acknowledged the hardware risk while timer-reduction defenses like Chrome's 0.1 ms limit still left 82.7% to 85.0% accuracy intact."
+    ],
+    "body": [
+      "Sandboxed JavaScript running inside a single webpage can infer which websites and YouTube videos a user has open in other browser tabs without special permissions, according to a December 2026 research paper from Ruhr University Bochum and the Max Planck Institute for Security and Privacy. Named GPUScope, the side-channel attack exploits the fact that separate browser tabs and even separate browsers share the same physical GPU process and kernel graphics driver.",
+      "By repeatedly issuing tiny synchronization jobs through standard WebGL2 APIs (gl.fenceSync and gl.finish) and timing how long each operation blocks, GPUScope measures queue contention created when another tab renders a complex webpage or decodes video. Across four test systems, the probe achieved sampling rates between 4.5 kHz and 39.1 kHz, more than two orders of magnitude faster than display-refresh-bound probes and 3x to 10x faster than prior WebGL command-queue attacks.",
+      "Paired with a random forest classifier, GPUScope reached 89.0% to 94.6% closed-world top-1 accuracy across 100 popular websites and 88.5% to 100.0% precision in open-world tests. On 30-second traces of 50 YouTube music videos, top-1 identification hit 94.0% on a Linux ThinkPad running Chrome 139 on an AMD Radeon 680M, 90.0% on a macOS Apple M1 MacBook Pro running Safari 18, 85.3% on Windows Firefox 128 with an RTX 3060, and 63.3% on Windows Firefox 128 with a GeForce GT 710.",
+      "Standard Spectre browser mitigations do not fully stop the leak. Under Chrome's 0.1 ms timer clamp on the Radeon 680M system, website accuracy dropped slightly from 89.0% to 85.0% and video accuracy held at 82.7%; under Safari's 1 ms timer resolution on Apple M1, video accuracy remained at 84.0% and website accuracy reached 73.7%. Only Tor Browser's extreme 100 ms timer coarsening pushed accuracy down near random guessing (1.0% to 17.5%). Concurrent activity across six background tabs also degraded top-1 accuracy, dropping website identification to between 31.3% and 70.0%.",
+      "Authors Tobias Wienand, Anirban Chakraborty, and Flavio Toffalini disclosed the findings to Google, Mozilla, and Apple, all of which acknowledged the risk without shipping immediate architectural blocks. Because VPNs and private browsing windows still share local GPU hardware, users who want stronger tab isolation against side-channel scripts should limit untrusted background tabs or use browsers with aggressive timer coarsening. Review vendor vulnerability tracking on /security/ and /guides/cisa-kev-vs-cvss-how-to-prioritize-device-security-patches/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "GPUScope Test Matrix and Top-1 Accuracy Across Browsers (arXiv:2612.21982)",
+          "headers": [
+            "System and Browser",
+            "GPU",
+            "100 Sites",
+            "50 Videos (30s)",
+            "Open-World Prec."
+          ],
+          "rows": [
+            [
+              "Linux ThinkPad E16 / Chrome 139",
+              "AMD Radeon 680M",
+              "89.0%",
+              "94.0%",
+              "88.5%"
+            ],
+            [
+              "macOS MacBook Pro / Safari 18",
+              "Apple M1",
+              "92.3%",
+              "90.0%",
+              "99.3%"
+            ],
+            [
+              "Windows Desktop / Firefox 128",
+              "GeForce GT 710",
+              "94.6%",
+              "63.3%",
+              "100.0%"
+            ],
+            [
+              "Windows Desktop / Firefox 128",
+              "GeForce RTX 3060",
+              "89.0%",
+              "85.3%",
+              "98.5%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "arXiv (2612.21982): GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention",
+        "url": "https://arxiv.org/abs/2612.21982"
+      },
+      {
+        "label": "arXiv HTML Full Paper: GPUScope Evaluation and Vendor Disclosure",
+        "url": "https://arxiv.org/html/2612.21982v1"
+      }
+    ]
+  },
+  {
+    "slug": "llm-asm-runs-qwen4-35b-bare-metal-on-rtx-3090-without-linux-or-cuda",
+    "title": "Bare-Metal Assembly Engine Runs 35B AI on RTX 3090 Without CUDA",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-26T23:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/llm-asm-runs-qwen4-35b-bare-metal-on-rtx-3090-without-linux-or-cuda.jpg",
+    "imageAlt": "Matte black triple-fan graphics card with exposed copper heatpipes inside an open desktop PC case",
+    "excerpt": "Developer Alexey Fateev's open-source llm.asm project boots straight from UEFI Ring-0 onto an Nvidia RTX 3090 using x86-64 NASM and hand-assembled Ampere SASS, running Alibaba Qwen4-35B-A3B without Linux or CUDA.",
+    "keyTakeaways": [
+      "The open-source llm.asm engine initializes an RTX 3090 directly from UEFI Ring-0 with zero Linux kernel, zero nvidia.ko driver, zero CUDA runtime, and zero libc.",
+      "Documented repository benchmarks show Qwen4-35B-A3B (UD-IQ4_XS with an 11 GiB PLE table and 64K FP16 KV cache) fitting in 22,398 MiB of the 3090's 24,576 MiB VRAM at 145 to 153.5 tok/s decode.",
+      "Wccftech reported on December 26 that Fateev demonstrated peak throughput past 300 tok/s (2.6x faster than his llama.cpp result), while noting the repo docs have not yet added that latest milestone."
+    ],
+    "body": [
+      "An open-source bare-metal inference engine called llm.asm runs Alibaba's 35-billion-parameter Qwen4-35B-A3B model directly on a six-year-old Nvidia GeForce RTX 3090 without an operating system, Nvidia kernel driver, or CUDA toolkit. Written by developer Alexey Fateev in pure x86-64 NASM assembly and 26,641 hand-assembled 128-bit Ampere SM86 SASS instruction slots, the project boots straight from UEFI Ring-0 and brings up PCIe BAR0, VBIOS firmware, and GPU compute channels from cold silicon.",
+      "According to verified benchmarks published in the llm.asm GitHub repository, Qwen4-35B-A3B quantized to UD-IQ4_XS alongside an 11 GiB pattern lookup table and a full 65,536-token FP16 KV cache fits inside 22,398 MiB of the RTX 3090's 24,576 MiB GDDR6X memory. In that configuration, the engine posts 145 to 150 tokens per second in short-context decode (153.5 tok/s peak), 134.8 tok/s at 12.2K context, and 3,093 tok/s prompt prefill.",
+      "On December 26, Wccftech reported that Fateev shared a new demonstration pushing peak Qwen4-35B-A3B generation past 300 tokens per second, roughly 2.6x faster than his baseline llama.cpp result on the same 24 GB card. Fateev cautioned that removing Linux accounts for very little of the speed gap compared with custom assembly kernels and multi-token prediction, and repository commits on December 26 show active work normalizing Qwen4 multi-token verification rows.",
+      "Beyond inference, llm.asm embeds a minimalist Ring-0 operating environment inside the same 1280x800 framebuffer, including a Tiny C compiler that builds sandboxed apps in under 1 millisecond, a 16-slot RAM filesystem, a live GPU telemetry HUD, and a pure-assembly TCP/IPv4 stack serving an OpenAI-compatible SSE endpoint on port 8080.",
+      "While llm.asm remains an experimental developer project focused on Ampere SM86 silicon (with Maxwell SM50 toolchain checks added December 26), its memory discipline illustrates how 24 GB consumer GPUs remain viable for 35B mixture-of-experts workloads. Compare GPU power envelopes and specs on /calculators/pc-power-wattage/ and /guides/pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Documented llm.asm Benchmarks on Single Nvidia RTX 3090 (24 GB)",
+          "headers": [
+            "Model and Mode",
+            "Quant / Context",
+            "Decode Speed",
+            "Prefill / Notes"
+          ],
+          "rows": [
+            [
+              "Qwen4-35B-A3B (UEFI Ring-0)",
+              "UD-IQ4_XS / 64K FP16",
+              "145-153.5 tok/s",
+              "3,093 tok/s; 22,398 MiB VRAM"
+            ],
+            [
+              "Qwen4-35B-A3B (12.2K ctx)",
+              "UD-IQ4_XS / 12.2K",
+              "134.8 tok/s",
+              "Split-K + batch-2 GEMV/HMMA"
+            ],
+            [
+              "Qwen3.5-35B-A3B (UEFI Ring-0)",
+              "Q4_K_M / 64K FP16",
+              "194-226 tok/s",
+              "20.5 GiB footprint, zero OS"
+            ],
+            [
+              "Qwen3.5-35B-A3B (Linux ELF)",
+              "Q4_K_M / 64K FP16",
+              "224.55 tok/s",
+              "5,609.5 tok/s (+46.3% vs llama.cpp)"
+            ],
+            [
+              "Qwen3-0.6B (UEFI Ring-0)",
+              "Q8_0 / 4,096",
+              "711.3 tok/s",
+              "Zero Linux / zero nvidia.ko"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub (alesha-pro/llm.asm): Bare-Metal UEFI Ring-0 Inference Engine and Benchmarks",
+        "url": "https://github.com/alesha-pro/llm.asm"
+      },
+      {
+        "label": "Wccftech: RTX 3090 Runs Alibaba Qwen4 35B Without Windows, Linux, or CUDA",
+        "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/"
+      }
+    ]
+  },
+  {
+    "slug": "thermalright-adds-4-58-inch-500-nit-lcd-to-60-gpu-support-bracket",
+    "title": "Thermalright Packs a 4.58-Inch 500-Nit LCD Into a $60 GPU Bracket",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-26T23:39:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/thermalright-adds-4-58-inch-500-nit-lcd-to-60-gpu-support-bracket.jpg",
+    "imageAlt": "Anodized black vertical GPU support bracket with a compact glowing rectangular screen inside a PC case",
+    "excerpt": "Thermalright has launched the GPU Bracket LCD 4.58 in black and white for $59.90, combining a CNC-machined aluminum anti-sag pillar with a 320x960 IPS status display.",
+    "keyTakeaways": [
+      "Thermalright's GPU Bracket LCD 4.58 pairs a 4.58-inch 320x960 IPS display rated at 500 nits with a CNC-machined aluminum anti-sag support pillar.",
+      "Listed on Newegg for $59.90 in black and white finishes, the bracket adjusts from 20 mm to 160 mm in height and anchors via a magnetic base.",
+      "A USB Type-C cable connects to an internal 9-pin USB 2.0 header or external USB-A port, feeding CPU/GPU telemetry, images, and GIFs via Thermalright TRCC software."
+    ],
+    "body": [
+      "Thermalright has introduced the GPU Bracket LCD 4.58, turning the standard graphics card anti-sag pillar into a vertical secondary PC monitor. Listed on Newegg for $59.90 in black and white variants and detailed on Thermalright's product pages, the accessory pairs structural PCIe support for heavy triple-slot graphics cards with a 4.58-inch IPS screen.",
+      "According to Thermalright's official specifications, the vertical IPS panel delivers a 320x960 pixel resolution and 500 nits of peak brightness. The outer chassis measures 62 mm by 47.3 mm by 170.6 mm and is machined from aluminum alloy with a magnetic base designed to grip steel power-supply shrouds or bottom case panels.",
+      "An adjustable metal support arm slides between 20 mm and 160 mm and locks with a thumb screw to match different GPU shroud heights and case clearances. Thermalright includes a USB Type-C cable wired for an internal motherboard 9-pin USB 2.0 header along with a USB Type-A adapter.",
+      "Customization runs through Thermalright's TRCC desktop utility, which displays live CPU and GPU temperatures, clock speeds, and load metrics alongside preloaded themes, static images, and animated GIFs. Each unit carries a one-year manufacturer warranty.",
+      "At $59.90, the bracket costs roughly four times as much as basic non-screen aluminum GPU pillars, appealing primarily to tempered-glass showcase builds that lack an LCD-equipped liquid cooler. Check pixel density math and chassis wattage budgets on /calculators/display-ppi/ and /calculators/pc-power-wattage/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Thermalright GPU Bracket LCD 4.58 Specifications",
+          "headers": [
+            "Specification",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Display Panel",
+              "4.58-inch vertical IPS, 320x960, 500 nits"
+            ],
+            [
+              "Chassis Dimensions",
+              "62 mm x 47.3 mm x 170.6 mm (CNC aluminum)"
+            ],
+            [
+              "Support Height Range",
+              "20 mm to 160 mm adjustable arm, magnetic base"
+            ],
+            [
+              "Connectivity & Software",
+              "USB Type-C to 9-pin USB 2.0 or USB-A; TRCC app"
+            ],
+            [
+              "Price, Colors & Warranty",
+              "$59.90 (Newegg); Black or White; 1-year warranty"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thermalright Official Product Page: GPU Bracket LCD 4.58 Black",
+        "url": "https://www.thermalright.com/product/gpu-bracket-lcd-4-58-black/"
+      },
+      {
+        "label": "Thermalright Official Product Page: GPU Bracket LCD 4.58 White",
+        "url": "https://www.thermalright.com/product/gpu-bracket-lcd-4-58-white/"
+      },
+      {
+        "label": "Tom's Hardware: Thermalright's $60 Anti-Sag GPU Bracket Packs a 4.58-Inch LCD",
+        "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+      }
+    ]
+  },
+  {
+    "slug": "linux-7-5-adds-battery-drivers-for-logitech-and-hyperx-headsets",
+    "title": "Linux 7.5 Adds Battery Drivers for Logitech and HyperX Headsets",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-26T23:39:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/linux-7-5-adds-battery-drivers-for-logitech-and-hyperx-headsets.jpg",
+    "imageAlt": "Matte black wireless over-ear gaming headset beside a compact USB-C wireless dongle on a slate desk",
+    "excerpt": "Linux 7.5 HID subsystem merges add dedicated kernel drivers for battery reporting and connection status on Logitech PRO X 2 LIGHTSPEED, HP HyperX Cloud III Wireless, and SteelSeries wireless peripherals.",
+    "keyTakeaways": [
+      "Linux 7.5 introduces the hid-logitech-headset driver for vendor-collection battery reporting on the Logitech PRO X 2 LIGHTSPEED.",
+      "A new hid-hp driver adds battery level and wireless connection status support tested on the HP HyperX Cloud III Wireless headset.",
+      "The HID pull also expands SteelSeries Arctis Pro Wireless and Rival 3 Wireless battery reporting alongside Lenovo Legion Go controller and ASUS Zenbook Duo keyboard fixes."
+    ],
+    "body": [
+      "Linux desktop and handheld gamers using wireless headsets will no longer need third-party user-space utilities just to check battery charge levels in Linux 7.5. The kernel's Human Interface Device (HID) subsystem merges for the 7.5 cycle add dedicated drivers for HP HyperX and Logitech wireless gaming headsets alongside expanded SteelSeries, laptop keyboard, and handheld controller support.",
+      "Kernel commit history shows two new standalone HID drivers landing for the cycle. The hid-hp driver handles battery reporting and wireless connection status for HP HyperX headsets, initially validated on the HyperX Cloud III Wireless. A second driver, hid-logitech-headset, targets Logitech wireless headsets that expose battery telemetry over a vendor HID collection rather than Logitech's standard HID++ protocol, starting with the Logitech PRO X 2 LIGHTSPEED.",
+      "Existing peripheral drivers also gain wireless telemetry and device IDs in the same Linux 7.5 HID batch, reported by Phoronix on December 26. The SteelSeries HID driver adds support for the Arctis Pro Wireless headset and battery reporting on the Rival 3 Wireless mouse, while the Pulsar driver picks up Akko gaming mouse support and UCLogic adds the XP-Pen Artist 12 drawing tablet.",
+      "Beyond audio and desktop peripherals, the HID merges include input fixes for portable PC hardware. Lenovo's Legion Go handheld driver receives controller-handling refinements, Lenovo's X13 detachable folio gains keyboard backlight control, and ASUS Zenbook Duo laptops receive keyboard fixes.",
+      "For Linux gamers running SteamOS or desktop distributions, native kernel power-supply nodes expose headset percentages directly in GNOME, KDE, and handheld overlays without extra daemons. Explore headset battery runtime and USB-C charging math on /calculators/battery-charge-time/ and /guides/usb-c-power-delivery-mah-to-wh-and-faa-airline-limits/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key Peripheral Additions in the Linux 7.5 HID Merge",
+          "headers": [
+            "Driver",
+            "Target Hardware",
+            "Added Capability"
+          ],
+          "rows": [
+            [
+              "hid-logitech-headset",
+              "Logitech PRO X 2 LIGHTSPEED",
+              "Vendor-collection battery reporting"
+            ],
+            [
+              "hid-hp",
+              "HP HyperX Cloud III Wireless",
+              "Battery level and connection status"
+            ],
+            [
+              "hid-steelseries",
+              "Arctis Pro Wireless / Rival 3 Wireless",
+              "Headset support and mouse battery telemetry"
+            ],
+            [
+              "hid-lenovo / ASUS",
+              "Legion Go / X13 Folio / Zenbook Duo",
+              "Controller fixes, backlight, keyboard fixes"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Linux Kernel Git (torvalds/linux): HID: hp: Add support for HyperX headset devices",
+        "url": "https://github.com/torvalds/linux/commit/cdda4107e5276348857a885a37ae9286d8cd97fc"
+      },
+      {
+        "label": "Linux Kernel Git (torvalds/linux): HID: logitech-headset: add a battery driver for the PRO X 2",
+        "url": "https://github.com/torvalds/linux/commit/eaefbfc33fc582a8a2daf4106b8305496831e5f8"
+      },
+      {
+        "label": "Phoronix: Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+        "url": "https://www.phoronix.com/news/Linux-7.5-HID"
+      }
+    ]
+  },
+  {
+    "slug": "apple-136-1b-free-cash-flow-tops-rivals-as-ai-capex-surges",
+    "title": "Apple Retains $136.1B Free Cash Flow as Four Rivals Spend $615B",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-26T23:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/apple-136-1b-free-cash-flow-tops-rivals-as-ai-capex-surges.jpg",
+    "imageAlt": "Brushed silver aluminum laptop and dark titanium smartphone on a pale travertine stone surface",
+    "excerpt": "Audited SEC EDGAR filings show Apple generated $136.06 billion in FY2026 free cash flow on just $9.04 billion in CapEx, more than double the $61.45 billion combined trailing-12-month total of Microsoft, Meta, Alphabet, and Amazon.",
+    "keyTakeaways": [
+      "Apple's FY2026 Form 10-K (ended September 26, 2026) shows $145.10 billion in operating cash flow and $9.04 billion in CapEx, yielding $136.06 billion in free cash flow (+37.8% YoY).",
+      "Over the trailing 12 months ended September 30, 2026, Microsoft, Meta, Alphabet, and Amazon generated $676.81 billion in operating cash flow but spent $615.36 billion on property and equipment.",
+      "That data-center spending surge compressed the four hyperscalers' combined trailing free cash flow to $61.45 billion, including negative $46.89 billion at Amazon and negative $4.80 billion at Alphabet in the first nine months of 2026."
+    ],
+    "body": [
+      "Apple's capital-light hardware model left the iPhone maker with $136.06 billion in annual free cash flow in fiscal 2026, more than double the $61.45 billion combined trailing-12-month free cash flow of Microsoft, Meta Platforms, Alphabet, and Amazon. Audited SEC EDGAR filings reviewed by GadgetQuant highlight a widening financial split between device makers and AI hyperscalers heading into 2027.",
+      "Per Apple's FY2026 Form 10-K for the fiscal year ended September 26, 2026, operating cash flow jumped to $145.10 billion while capital expenditures dropped 28.9% year over year to $9.04 billion (down from $12.72 billion in FY2025). That pushed Apple's free cash flow up 37.8% from $98.77 billion a year earlier, even as the company increased annual R&D spending to $45.77 billion.",
+      "By contrast, SEC 10-K and 10-Q filings through September 30, 2026 show the four largest US cloud and AI platform spenders plowing almost all operating cash back into data centers, servers, and accelerators. Across the trailing 12 months ended Q3 2026, Microsoft, Meta, Alphabet, and Amazon collected $676.81 billion in operating cash flow but spent $615.36 billion on property and equipment.",
+      "Amazon recorded $168.30 billion in trailing-12-month operating cash flow against $215.19 billion in property and equipment purchases, leaving negative $46.89 billion in free cash flow. Alphabet generated $179.55 billion in trailing operating cash flow versus $159.80 billion in CapEx (+$19.75 billion TTM, though negative $4.80 billion in the first nine months of 2026 alone), while Meta netted $28.64 billion and Microsoft led the four rivals at $59.95 billion.",
+      "Among pure-play hardware and silicon peers tracked in GadgetQuant's SEC EDGAR dataset, only Nvidia ($102.72 billion operating cash flow on $215.94 billion revenue) approaches Apple's cash-generation scale, far ahead of Dell ($11.19 billion), Qualcomm ($11.14 billion), Intel ($9.70 billion), and AMD ($7.71 billion). Inspect full 10-K breakdowns on /companies/aapl/, /companies/nvda/, and /guides/how-to-read-semiconductor-and-hardware-sec-10k-filings/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Trailing 12-Month Free Cash Flow: Apple vs. AI Hyperscalers ($B)",
+          "categories": [
+            "Apple (FY26)",
+            "Microsoft (TTM)",
+            "Meta (TTM)",
+            "Alphabet (TTM)",
+            "Amazon (TTM)"
+          ],
+          "series": [
+            {
+              "name": "Free Cash Flow ($B)",
+              "data": [
+                136.06,
+                59.95,
+                28.64,
+                19.75,
+                -46.89
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Operating cash flow minus property & equipment CapEx through Sept 2026. Source: SEC EDGAR 10-K/10-Q XBRL filings (AAPL, MSFT, META, GOOGL, AMZN)."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "SEC EDGAR Cash Flow vs. CapEx (12 Months Ended Sept 2026, $B)",
+          "headers": [
+            "Company",
+            "Operating Cash",
+            "CapEx",
+            "Free Cash Flow"
+          ],
+          "rows": [
+            [
+              "Apple (FY26 ended Sep 26)",
+              "$145.10B",
+              "$9.04B",
+              "+$136.06B"
+            ],
+            [
+              "Microsoft (TTM Sep 30)",
+              "$195.88B",
+              "$135.93B",
+              "+$59.95B"
+            ],
+            [
+              "Meta (TTM Sep 30)",
+              "$133.08B",
+              "$104.44B",
+              "+$28.64B"
+            ],
+            [
+              "Alphabet (TTM Sep 30)",
+              "$179.55B",
+              "$159.80B",
+              "+$19.75B"
+            ],
+            [
+              "Amazon (TTM Sep 30)",
+              "$168.30B",
+              "$215.19B",
+              "-$46.89B"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: Apple Inc. FY2026 Form 10-K (Filed Nov 3, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      {
+        "label": "SEC EDGAR XBRL CompanyFacts API (AAPL, MSFT, META, GOOGL, AMZN)",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+      }
+    ]
+  },
+  {
+    "slug": "quickfetch-skimmer-hijacks-digicert-checkout-via-onelink",
+    "title": "QuickFetch Skimmer Hijacks DigiCert Checkout via OneLink Script",
+    "category": "Device Security",
+    "publishedAt": "2026-12-26T20:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/quickfetch-skimmer-hijacks-digicert-checkout-via-onelink.jpg",
+    "imageAlt": "Blank dark payment card with gold EMV chip beside an unbranded laptop trackpad on a wooden desk",
+    "excerpt": "Threat researchers at Sansec found a QuickFetch WebRTC card skimmer injected into DigiCert's shopping cart via TransPerfect's OneLink service, one day after a Clarip script hit Barnes & Noble.",
+    "keyTakeaways": [
+      "Sansec detected a QuickFetch payment-card skimmer on DigiCert's shopping cart on December 22 via compromised JavaScript in TransPerfect's OneLink translation settings file.",
+      "Only DigiCert's OneLink settings file was altered across all language versions while 77 other OneLink customers were clean; the loader uses WebRTC to evade Content Security Policy connect-src rules.",
+      "One day earlier, QuickFetch modified two Clarip privacy scripts running on Barnes & Noble, Music & Arts, and affiliated retail checkouts."
+    ],
+    "body": [
+      "Certificate authority DigiCert suffered a payment-card skimming attack on its online shopping cart after attackers compromised a third-party translation script, according to forensic research published by Sansec on December 22. The incident marks DigiCert's second security breach in two months following an October internal business system intrusion.",
+      "Sansec traced the injection to OneLink, a website translation service operated by TransPerfect that loads per-customer configuration files containing custom JavaScript. Attackers modified DigiCert's configuration file across every language version to fetch a targeted loader from wxqzav.com, while 77 other OneLink customer files checked by Sansec remained clean.",
+      "Rather than exfiltrating stolen payment fields over standard HTTP requests that Content Security Policy connect-src rules or network monitors might flag, the loader opens a WebRTC peer connection to digicert.selusogrowh.com. When a shopper clicks to pay, the dynamically delivered skimmer encrypts card numbers, expiration dates, CVVs, names, addresses, phone numbers, and email addresses with a fixed RSA public key.",
+      "The DigiCert discovery capped a rapid December escalation by the group Sansec calls QuickFetch, which first appeared on 72 small PrestaShop and OpenCart storefronts starting June 5 before pivoting to cloud-hosted vendor scripts in October. On December 21, the same group modified two Clarip privacy-management scripts serving Barnes & Noble, SparkNotes, Paper Source, Tattered Cover, Joseph-Beth, Music & Arts, and Musician's Friend; both Clarip scripts were cleaned the same day.",
+      "Customers who purchased or renewed TLS/HTTPS certificates directly on DigiCert's checkout around December 22 should monitor card statements for unauthorized charges and request replacement cards if needed. Security teams tracking third-party script risk and vendor patch timelines can review our /security/ hub and /guides/cisa-kev-vs-cvss-how-to-prioritize-device-security-patches/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "QuickFetch 2026 Supply-Chain Attack Timeline (Sansec Forensics)",
+          "items": [
+            {
+              "date": "Jun 5, 2026",
+              "title": "Initial 72 small webstore infections",
+              "detail": "First detected on PrestaShop and OpenCart sites using a shared RSA encryption key."
+            },
+            {
+              "date": "Oct 8-14",
+              "title": "Pivot to Fandango and vendor scripts",
+              "detail": "Shifted to WebRTC skimmers and modified third-party scripts at NextBee and Adora POS."
+            },
+            {
+              "date": "Dec 3 & Dec 7",
+              "title": "Batch registration of 100+ six-letter domains",
+              "detail": "Registered victim-paired loader domains for Gap, Lowe's, Spectrum, Barnes & Noble, and DigiCert."
+            },
+            {
+              "date": "Dec 21",
+              "title": "Clarip privacy-script compromise",
+              "detail": "Altered two Clarip scripts serving Barnes & Noble and Music & Arts; remediated the same day."
+            },
+            {
+              "date": "Dec 22",
+              "title": "DigiCert checkout compromised via OneLink",
+              "detail": "Injected wxqzav.com loader into DigiCert's OneLink config to harvest card and CVV data over WebRTC."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sansec Threat Research: QuickFetch supply chain attacks hit DigiCert and Barnes & Noble",
+        "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+      },
+      {
+        "label": "The Elec: DigiCert Suffers Payment Card Data Breach",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16778"
+      }
+    ]
+  },
+  {
+    "slug": "kali-linux-2026-4-adds-gnome-51-linux-7-2-and-five-tools",
+    "title": "Kali Linux 2026.4 Adds GNOME 51, Linux 7.2.15, and Five Security Tools",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-26T20:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/kali-linux-2026-4-adds-gnome-51-linux-7-2-and-five-tools.jpg",
+    "imageAlt": "Green single-board computer with GPIO pins, Ethernet cable, and USB-C cable beside a matte mechanical keyboard",
+    "excerpt": "Kali Linux 2026.4 closes out 2026 with 148 package updates, a PC kernel jump to Linux 7.2.15, GNOME 51 with a redesigned apps menu, five new security tools, and Wear OS smartwatch support.",
+    "keyTakeaways": [
+      "Kali Linux 2026.4 ships 148 package updates, moving standard builds from kernel 7.1.5 to 7.2.15 and Raspberry Pi builds from 6.12.34 to 6.12.119 with updated Broadcom and Realtek DKMS drivers.",
+      "The GNOME edition moves to GNOME 51, introducing a redesigned top-panel apps menu, keyboard-controlled screenshot selection, Kerberos and smart card RDP login, and removal of legacy WEP Wi-Fi settings.",
+      "Five new repository tools debut alongside Kali NetHunter round Wear OS support for TicWatch Pro 3 and stock-kernel Wi-Fi packet injection on the Nothing Phone 3 and Samsung Galaxy A13."
+    ],
+    "body": [
+      "Offensive Security's Kali Linux team released Kali Linux 2026.4 on December 24 as the final quarterly snapshot of the year, delivering 148 updated packages alongside desktop, kernel, and mobile penetration-testing upgrades. Standard rolling installations move from Linux kernel 7.1.5 to 7.2.15, while Raspberry Pi builds jump from 6.12.34 to 6.12.119 with refreshed Broadcom and Realtek DKMS wireless drivers.",
+      "On the desktop, Kali 2026.4 adopts GNOME 51 while keeping Xfce as the default live environment. GNOME 51 overhauls the top-panel apps menu with explicit category icons and inline subcategories, adds keyboard area selection for screenshots, brings smart card redirection and Kerberos authentication to GNOME Remote Desktop, and removes deprecated WEP wireless security controls from network settings.",
+      "Five new security and developer packages join the network repositories: cryptolyzer for cryptographic protocol inspection, koi for multi-session reverse shell handling, rekono for automated attack-surface discovery, scrappy for generating wordlists from PDF files, and zeditor for multiplayer code editing. Core upstream Debian Testing updates also refresh php8.4, ruby3.3, nodejs, openjdk, rails, nginx, xrdp, lightdm, and libseccomp.",
+      "Mobile testers running Kali NetHunter get round-screen support across all NetHunter apps and direct NetHunter Store updates on TicWatch Pro 3 smartwatches. The release also adds 10 new Android kernels and two new internal Wi-Fi injection paths: a Magisk-overlaid qca_cld3_wcn7750 driver for the Nothing Phone 3 and an SCSC monitor/injection delta patcher for the Samsung Galaxy A13.",
+      "Existing Kali users on the kali-rolling branch can upgrade directly via sudo apt update && sudo apt full-upgrade without downloading fresh ISO images. For teams prioritizing upstream OS fixes against active exploits, see our /guides/cisa-kev-vs-cvss-how-to-prioritize-device-security-patches/ and /security/ hub."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Five new tools added to Kali Linux 2026.4 network repositories",
+          "headers": [
+            "Package",
+            "Primary Function",
+            "Key Use Case"
+          ],
+          "rows": [
+            [
+              "cryptolyzer",
+              "Cryptographic protocol analyzer",
+              "Audits TLS/cipher settings and server configs"
+            ],
+            [
+              "koi",
+              "Reverse shell handler",
+              "Manages multi-session shells during assessments"
+            ],
+            [
+              "rekono",
+              "Attack-surface automation",
+              "Chains enumeration and discovery workflows"
+            ],
+            [
+              "scrappy",
+              "PDF wordlist generator",
+              "Extracts custom wordlists from target PDFs"
+            ],
+            [
+              "zeditor",
+              "Code editor (Zed)",
+              "High-performance multiplayer editing on Kali"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kali Linux Official Blog: Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
+        "url": "https://www.kali.org/blog/kali-linux-2026.4-release/"
+      }
+    ]
+  },
+  {
+    "slug": "playstation-portal-gains-qliteout-root-and-steam-support",
+    "title": "PlayStation Portal Gains Open-Source Root Tool and Steam Support",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-26T20:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/playstation-portal-gains-qliteout-root-and-steam-support.jpg",
+    "imageAlt": "Bare ESP32 microcontroller board with a USB-C cable beside an unbranded white handheld gaming device",
+    "excerpt": "Developer Sy1ens published the open-source qLiteOut ESP32-C3 root tool for PlayStation Portal firmware 5.1.0, while researcher scanf demonstrated Steam Link and Moonlight on firmware 8.0.0.",
+    "keyTakeaways": [
+      "Open-source Codeberg project qLiteOut uses an ESP32-C3 board hosting a local PSPortalJailbreak Wi-Fi network to grant temporary RAM-only root and wireless ADB on PlayStation Portal firmware 5.1.0.",
+      "Separately, researcher scanf shared photos running Steam Link, Moonlight, and Chrome on the $250 Snapdragon 680 handheld and claimed root on Sony's latest firmware 8.0.0.",
+      "All current methods are non-persistent and revert upon reboot, and qLiteOut only targets older firmware that most updated Portal units have already moved past."
+    ],
+    "body": [
+      "Sony's $250 PlayStation Portal is drawing a wave of late-December modding breakthroughs as developers tap into the handheld's underlying Android operating system to run third-party PC game-streaming apps. On Codeberg, developer Sy1ens released qLiteOut, an open-source ESP32-C3 firmware package that triggers temporary root access and wireless Android Debug Bridge (ADB) on the Portal.",
+      "Unlike software-only exploits, qLiteOut turns a $4 ESP32-C3 microcontroller with 4 MB of flash into an isolated Wi-Fi access point named PSPortalJailbreak at 192.168.4.1, complete with local DNS, SNTP, and HTTP/HTTPS servers. When a Portal on verified firmware 5.1.0 opens the system software update screen on that network, the board delivers a RAM-only payload, injects the user's ADB public key, and optionally flashes a Vulcan Android launcher APK.",
+      "Because qLiteOut resides entirely in memory, every modification disappears as soon as the handheld reboots, and firmware 5.1.0 from mid-2025 limits compatibility to un-updated stock units. Sy1ens credited developer Redmoneydash for a separate temporary root proof-of-concept on firmware 7.3.0, while noting higher builds require additional research.",
+      "Separately, TechPowerUp reported on December 26 that security researcher scanf demonstrated Steam streaming, Steam Link, Moonlight, and Chrome running on the PlayStation Portal, followed by claims of root access on Sony's current firmware 8.0.0. That 8.0.0 exploit chain remains unreleased for now, though scanf plans to open-source it once polished.",
+      "Even with Android apps unlocked, the Portal's Snapdragon 680 processor keeps local 3D gaming modest compared with dedicated handheld PCs, making Moonlight and Steam Link local-network streaming the primary win for tinkerers. For Sony's official update rollout on the device, see /news/sony-launches-128gb-playstation-portal-player-with-firmware-8-0/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "PlayStation Portal temporary root and modding status by firmware version",
+          "headers": [
+            "Firmware",
+            "Project / Researcher",
+            "Method & Requirement",
+            "Current Availability"
+          ],
+          "rows": [
+            [
+              "5.1.0",
+              "qLiteOut (Sy1ens)",
+              "ESP32-C3 Wi-Fi AP + ADB key",
+              "Open source on Codeberg (RAM-only)"
+            ],
+            [
+              "7.3.0",
+              "Redmoneydash",
+              "Temporary root proof-of-concept",
+              "Research PoC (non-persistent)"
+            ],
+            [
+              "8.0.0",
+              "scanf",
+              "Steam Link, Moonlight, Chrome demo",
+              "Private PoC; open-source release planned"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Codeberg: Sy1ens/qLiteOut PlayStation Portal Temporary Root (ESP32-C3)",
+        "url": "https://codeberg.org/Sy1ens/qLiteOut"
+      },
+      {
+        "label": "TechPowerUp: Modder Gets Steam Running on Sony's PlayStation Portal",
+        "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal"
+      }
+    ]
+  },
+  {
+    "slug": "moore-threads-claims-50x-ray-tracing-on-lushan-gpu",
+    "title": "Moore Threads Claims 50x Ray Tracing on Upcoming Lushan Gaming GPU",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-26T20:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/moore-threads-claims-50x-ray-tracing-on-lushan-gpu.jpg",
+    "imageAlt": "Large matte-black triple-fan desktop graphics card with copper heatpipes inside an open workstation PC",
+    "excerpt": "Ahead of its December 29-30 MUSA Developer Conference in Beijing, Moore Threads teased its next-generation Lushan gaming GPU with claimed 15x raster, 50x ray tracing, and 64x AI gains over the MTT S80.",
+    "keyTakeaways": [
+      "Moore Threads will formally unveil its Lushan desktop gaming graphics card at MDC 2026 in Beijing on December 29-30.",
+      "Official teasers claim Lushan delivers 15x traditional game rendering, roughly 50x ray-tracing performance, and 64x AI throughput compared with the older MTT S80.",
+      "Industry trackers expect up to 64 GB of VRAM potentially sourced from Chinese memory maker CXMT, though final specs, clocks, and drivers remain unconfirmed until the keynote."
+    ],
+    "body": [
+      "Chinese GPU designer Moore Threads previewed bold generational performance targets for its upcoming Lushan desktop gaming graphics card ahead of the MUSA Developer Conference (MDC 2026) in Beijing on December 29 and 30. According to teasers reported by TechPowerUp on December 26, the new consumer card aims to leapfrog the company's first-generation MTT S80 across rendering, ray tracing, and AI compute.",
+      "In its pre-conference materials, Moore Threads claims Lushan delivers a 15-fold jump in traditional AAA game rendering, roughly a 50-fold increase in ray-tracing performance, and a 64-fold boost in AI throughput relative to the MTT S80. Those numbers reflect both a major architectural overhaul and years of MUSA graphics driver tuning since the MTT S80's rough early software debut.",
+      "On memory, TechPowerUp notes expectations that Lushan could carry up to 64 GB of VRAM, likely supplied by domestic Chinese DRAM maker CXMT. If shipped in a consumer gaming board, 64 GB would double the 32 GB GDDR7 buffer on top Western enthusiast cards, though Moore Threads has not yet published bus widths, memory speeds, or board power ratings.",
+      "Even large hardware multipliers leave practical questions for PC builders: ray-tracing and rasterization gains depend heavily on DirectX and Vulkan driver maturity across modern games, as well as retail availability outside China. Full board specifications, pricing, and launch dates are scheduled for the MDC 2026 sessions starting December 29.",
+      "Builders planning high-wattage desktop GPU upgrades can check power headroom in our /guides/pc-psu-sizing-atx-31-transient-spikes-and-80-plus-efficiency/ and track Western GPU financials on /companies/nvda/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Moore Threads Lushan teaser claims vs. MTT S80 baseline (MDC 2026 preview)",
+          "headers": [
+            "Metric",
+            "Claimed Lushan Target",
+            "Baseline / Note"
+          ],
+          "rows": [
+            [
+              "Traditional game rendering",
+              "15x faster",
+              "Compared with Moore Threads MTT S80"
+            ],
+            [
+              "Ray-tracing performance",
+              "~50x faster",
+              "Compared with MTT S80"
+            ],
+            [
+              "AI compute performance",
+              "64x faster",
+              "Compared with MTT S80"
+            ],
+            [
+              "VRAM capacity (expected)",
+              "Up to 64 GB",
+              "4x MTT S80's 16 GB; CXMT memory expected"
+            ],
+            [
+              "Reveal schedule",
+              "Dec 29-30, 2026",
+              "MUSA Developer Conference (Beijing)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+        "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram"
+      },
+      {
+        "label": "Moore Threads Newsroom: MDC 2026 Conference Preview",
+        "url": "https://www.mthreads.com/news/367"
+      }
+    ]
+  },
+  {
+    "slug": "tsmc-captures-75-percent-share-and-90-percent-q4-growth",
+    "title": "TSMC Captures 75% Pure-Play Share and 90% of Q4 Foundry Growth",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-26T20:40:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/tsmc-captures-75-percent-share-and-90-percent-q4-growth.jpg",
+    "imageAlt": "Patterned iridescent silicon semiconductor wafer inside a stainless-steel cleanroom inspection chuck",
+    "excerpt": "Counterpoint Research data reported by The Elec shows TSMC hit $46.7 billion in Q3 pure-play foundry revenue for a 75% market share and is projected to capture 90% of Q4 incremental growth.",
+    "keyTakeaways": [
+      "TSMC generated $46.7 billion in Q3 2026 revenue (+41% YoY), capturing 75% of the $62.3 billion global pure-play foundry market while all rivals combined totaled $15.6 billion.",
+      "Counterpoint Research projects TSMC will capture roughly 90% of Q4 incremental pure-play revenue and finish 2026 at $176 billion (+44% YoY) out of a $236 billion total market.",
+      "Samsung Foundry held 4% of the broader $109.4 billion Foundry 2.0 market ($4 billion revenue), while Intel Foundry external revenue jumped 13x YoY to $411 million ahead of 2027 18A production."
+    ],
+    "body": [
+      "Taiwan Semiconductor Manufacturing Co. (TSMC) widened its lead over rival chipmakers in the third quarter of 2026 and is on pace to absorb nearly all new industry spending before year-end, according to Counterpoint Research data published December 24 and reported by The Elec. Global pure-play foundry revenue climbed 36% year over year to $62.3 billion in Q3, with TSMC surging 41% to $46.7 billion for a 75% share while every competing pure-play fab combined grew 22% to $15.6 billion.",
+      "Counterpoint Research estimates TSMC will capture approximately 90% of incremental pure-play foundry revenue in the fourth quarter. For full-year 2026, the firm forecasts global pure-play revenue will rise 37% to $236 billion, driven by a 44% jump at TSMC to $176 billion compared with roughly 18% combined growth across the rest of the sector.",
+      "Leading-edge AI and flagship mobile silicon are powering the gap. TSMC's 3-nanometer node generated 33% of its Q3 wafer revenue, prompting the company to convert portions of its 5nm equipment at its Tainan fab to 3nm while ramping 2nm production. To ease advanced-packaging bottlenecks, TSMC is also shifting more outsourcing volume to partners Amkor Technology and SPIL.",
+      "Under Counterpoint's broader Foundry 2.0 metric, which adds non-memory integrated device manufacturers, OSAT packaging firms, and photomask suppliers, total Q3 revenue reached $109.4 billion (+31.5% YoY). TSMC accounted for 43% of Foundry 2.0 revenue, far ahead of Samsung Electronics at 4% ($4 billion), SMIC at 3% (+34% YoY), and UMC at 2%, while Intel Foundry's external revenue jumped 13-fold from $32 million to $411 million on a one-off contract ahead of its 2027 18A and EMIB-T ramp.",
+      "Because TSMC fabs flagship AI accelerators and mobile processors for Apple, Nvidia, and AMD, its capacity pricing and 3nm/2nm allocation flow directly into 2027 hardware bills of materials. Track audited customer and foundry filings on /companies/nvda/, /companies/intc/, and /guides/how-to-read-semiconductor-and-hardware-sec-10k-filings/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Q3 2026 Foundry 2.0 Market Revenue Share (%)",
+          "categories": [
+            "TSMC",
+            "Samsung Foundry",
+            "SMIC",
+            "UMC"
+          ],
+          "series": [
+            {
+              "name": "Q3 2026 Share",
+              "data": [
+                43,
+                4,
+                3,
+                2
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Share of $109.4B total Q3 2026 Foundry 2.0 market (pure-play, non-memory IDMs, OSATs, photomasks). Source: Counterpoint Research via The Elec."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Global Pure-Play Foundry Revenue Breakdown (Counterpoint Research)",
+          "headers": [
+            "Segment",
+            "Q3 2026 Revenue",
+            "YoY Growth",
+            "FY 2026 Forecast"
+          ],
+          "rows": [
+            [
+              "TSMC",
+              "$46.7B (75% share)",
+              "+41%",
+              "$176B (+44%)"
+            ],
+            [
+              "All Other Pure-Play",
+              "$15.6B (25% share)",
+              "+22%",
+              "~+18% YoY projected"
+            ],
+            [
+              "Global Pure-Play Total",
+              "$62.3B",
+              "+36%",
+              "$236B (+37%)"
+            ],
+            [
+              "Intel Foundry (External)",
+              "$411M",
+              "~13x vs $32M",
+              "18A mass prod 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Elec: TSMC to Capture 90% of Fourth-Quarter Foundry Growth (Counterpoint Research)",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16782"
+      }
+    ]
+  },
+  {
     "slug": "dell-system-update-2-3-0-2-fixes-nine-flaws-including-cvss-9-8-rce",
     "title": "Dell System Update 2.3.0.2 Fixes Nine Flaws Including CVSS 9.8 RCE",
     "category": "Device Security",
