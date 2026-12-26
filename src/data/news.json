@@ -22828,5 +22828,84 @@
         "url": "https://www.iata.org/lithiumbatteries"
       }
     ]
+  },
+  {
+    "slug": "papercut-warns-of-active-attacks-on-print-servers-before-its-dec-29-fix",
+    "title": "PaperCut warns of active attacks on print servers before its Dec 29 fix",
+    "category": "Device Security",
+    "publishedAt": "2026-12-26T10:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/papercut-warns-of-active-attacks-on-print-servers-before-its.jpg",
+    "imageAlt": "An office multifunction printer and a server rack in a dim IT room after hours, with a loose network cable and an amber warning light",
+    "excerpt": "PaperCut says attackers are targeting internet-facing PaperCut NG and MF servers with AI-built exploit chains. Fixed versions 26.0.8 and 25.0.15 arrive at 23:00 UTC on December 28, and until then the company says to cut those servers off from the internet.",
+    "keyTakeaways": [
+      "PaperCut says it knows of targeted exploitation of PaperCut NG and MF print-management servers that can be reached from the internet. The attacks chain several unpatched flaws.",
+      "Fixed versions 26.0.8 and 25.0.15 ship on Tuesday, December 29 at 10:00 AM AEDT, which is 23:00 UTC on Monday, December 28. Servers already on 26.0.7 or 25.0.14 from the December 10 update still need it.",
+      "Until then, PaperCut says to block all inbound internet access to the server, including through reverse proxies, and to use a VPN for remote access. It will not ship fixes for version 24 or earlier.",
+      "PaperCut says Anthropic's security research lab found and reproduced the exploit chains and reported them. This is the second major AI-assisted attack on the software in a few months, after one in August.",
+      "PaperCut Hive, PaperCut Pocket, Mobility Print and Print Deploy are not affected."
+    ],
+    "body": [
+      "PaperCut, whose print-management software runs printers and copiers in many schools, universities, hospitals and offices, has warned customers that attackers are already exploiting unpatched flaws in its self-hosted PaperCut NG and PaperCut MF servers. In an advance notice posted on December 24, the company said it is \"aware of targeted exploitation of servers that can be reached from the internet\" and that fixes will not be out until next week.",
+      "The fixed versions, PaperCut NG/MF 26.0.8 and 25.0.15, are scheduled for Tuesday, December 29 at 10:00 AM Australian Eastern Daylight Time. That is 23:00 UTC on Monday, December 28, or 6:00 PM in New York. They will appear through the in-product check for upgrades, and PaperCut says it will link the full security bulletin with CVE numbers from the notice when they ship.",
+      "PaperCut says it was briefed in confidence by security intelligence groups and by Anthropic's security research lab that \"complex AI generated multi-step attacks\" are being developed and used against the software. According to the company's FAQ, Anthropic's researchers spotted problematic activity through their own detection, used Claude to identify and reproduce the exploits in a lab, and passed the findings to PaperCut under Anthropic's coordinated disclosure policy. Other outside researchers helped too. PaperCut says the attack chains several vulnerabilities, and that the release will also fix more CVEs found during its own internal security review.",
+      "The company is unusually blunt about the timing. It says the attacks are likely timed for the holidays, when IT teams are thin, and that it is announcing the release early because automated tools now reverse-engineer and weaponize security fixes within 24 to 48 hours of release. No customer gets the patch early, and PaperCut says it cannot technically backport the fixes to version 24 or earlier. Customers on those versions need to move to version 26 first.",
+      "Until the update lands, PaperCut asks administrators to do three things: take internet-facing servers off the internet, check for signs of compromise, and book a maintenance window for December 29. A reverse proxy alone does not count as protection. Nor does hiding the address or changing the port. PaperCut recommends a VPN for anyone who needs remote access, even where the server has to stay public for things like payment gateways. Servers already updated to 26.0.7 or 25.0.14 after PaperCut's December 10 bulletin are still exposed and need the new release.",
+      "The signs of compromise PaperCut lists include admin or user accounts nobody recognizes, and app log entries showing accounts created and later deleted or unexpected changes to admin rights. Other signs are scan actions, Site Servers or configuration changes the team didn't make, and unfamiliar plugin files in the server's lib-ext folder. The rest are a server.log file that is missing, cut short or edited, unexplained service restarts, and outbound connections from the Application Server to unknown addresses. If a server looks compromised, PaperCut's advice is to secure backups, wipe and rebuild the Application Server, and restore a clean backup from before the suspicious activity began.",
+      "This is the second time in a few months that PaperCut has been hit this way. The company calls it \"the second significant AI-assisted attack targeting PaperCut\" after an urgent advisory in August 2026, when it says many customers discovered their server ports had been exposed by accident. PaperCut says it has not been told who the attackers are. Its cloud products, PaperCut Hive and PaperCut Pocket, along with Mobility Print and Print Deploy, are not affected."
+    ],
+    "sources": [
+      {
+        "label": "PaperCut: Advance notice of NG/MF security update on 29 December 2026",
+        "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+      },
+      {
+        "label": "PaperCut: NG/MF Security Bulletin (10 Dec 2026)",
+        "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+      },
+      {
+        "label": "PaperCut: Security Bulletins index",
+        "url": "https://www.papercut.com/kb/Main/SecurityBulletins"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "PaperCut NG/MF security timeline",
+          "items": [
+            {
+              "date": "Aug 27, 2026",
+              "title": "Urgent advisory after first AI-assisted attack",
+              "detail": "PaperCut says many customers found server ports exposed to the internet by accident."
+            },
+            {
+              "date": "Dec 10, 2026",
+              "title": "Security bulletin: 26.0.7 and 25.0.14",
+              "detail": "Those versions do not include the coming fixes."
+            },
+            {
+              "date": "Dec 24, 2026",
+              "title": "Advance notice of active exploitation",
+              "detail": "PaperCut tells customers to take internet-facing servers offline and check for compromise."
+            },
+            {
+              "date": "Dec 28, 2026, 23:00 UTC",
+              "title": "Fixed versions 26.0.8 and 25.0.15 ship",
+              "detail": "Tuesday, Dec 29 at 10:00 AM AEDT, through in-product upgrades. CVE details follow in the bulletin."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "It is likely that this attack is deliberately timed at this time of year to take advantage of low staffing.",
+          "attribution": "PaperCut",
+          "role": "Advance notice to NG/MF customers, December 24, 2026"
+        }
+      }
+    ]
   }
 ]
