@@ -22726,5 +22726,107 @@
         "url": "https://9to5mac.com/2026/11/24/walmart-drops-apple-pay-support-from-its-app-and-website/"
       }
     ]
+  },
+  {
+    "slug": "big-power-banks-over-100-wh-are-banned-on-flights-under-iatas-2027-rules",
+    "title": "Big power banks over 100 Wh are banned on flights under IATA's 2027 rules",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-26T04:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/big-power-banks-over-100-wh-are-banned-on-flights-under-iata.jpg",
+    "imageAlt": "A black power bank and charging cable in an open carry-on bag on an airport security tray",
+    "excerpt": "From January 1, IATA's Dangerous Goods Regulations drop the airline-approval route for 100-160 Wh power banks, making them forbidden. Passengers are limited to two smaller power banks in carry-on and may not recharge them in flight.",
+    "keyTakeaways": [
+      "The 68th edition of IATA's Dangerous Goods Regulations takes effect on January 1, 2027. Power banks rated over 100 Wh and up to 160 Wh, which airlines could previously approve, are listed as forbidden.",
+      "Each passenger may carry no more than two power banks, only in carry-on bags, and must not recharge them on board. IATA also recommends not using them to charge phones or other devices during the flight.",
+      "100 Wh is roughly 27,000 mAh at the 3.7 V most power banks list. Check the Wh rating on the label before you pack.",
+      "The international rulebook from the UN aviation agency, ICAO, still allows 100-160 Wh power banks with airline approval, and governments adopt changes on their own timelines. Your airline's own policy is what applies at the gate."
+    ],
+    "body": [
+      "If you got a large power bank for the holidays, check its label before your next flight. On January 1, 2027, the 68th edition of the International Air Transport Association's Dangerous Goods Regulations takes effect, and under it power banks rated above 100 watt-hours can no longer fly with passengers at all. Until now, units between 100 and 160 Wh could go in the cabin with the airline's approval.",
+      "The change comes from a guidance document IATA published for airlines after the International Civil Aviation Organization, the UN aviation agency, added a power bank addendum to its Technical Instructions on March 27, 2026. That addendum still lets passengers carry 100-160 Wh power banks with the operator's approval. IATA says it will not carry that allowance into its 2027 rulebook, \"given the concerns with regulatory oversight of power bank manufacturers\" and the 100 Wh cap that already applies to power banks crews use on duty.",
+      "The other new limits apply to every power bank, whatever its size. Each person may carry at most two, and they must go in carry-on baggage, not checked bags. They must not be recharged on board, and IATA recommends not using them to recharge a phone, tablet or other device during the flight. Each one must be protected against short circuits when packed, for example in its own pouch or with the ports covered.",
+      "IATA also now treats power banks separately from spare batteries. Spare batteries, such as camera packs designed to fit a specific device, keep their own limits: up to 20 of 100 Wh or less without approval, and up to two between 100 and 160 Wh with the airline's approval. Laptops and other devices with batteries installed are not affected by the power bank cap.",
+      "IATA explains why it is tightening the rules. Its guidance says power banks pose an increasing risk of thermal runaway and fire on aircraft, that cheap units are easy to make with little regulatory oversight, and that several passengers have reported wireless power banks overheating and destroying themselves. The change follows a run of cabin fires blamed on lithium batteries, including a Pelita Air flight in Indonesia that turned back this week after a battery fire in an overhead bin.",
+      "What counts is the Wh figure printed on the power bank. If the label only lists mAh, multiply by the voltage and divide by 1,000: a 27,000 mAh unit at 3.7 V is just under 100 Wh, while a 40,000 mAh unit is about 148 Wh and would be forbidden under the new IATA rules. A label with no rating at all can also get a power bank refused at security.",
+      "IATA's regulations are the airline industry's standard, but they are not law everywhere. National regulators adopt ICAO changes on their own schedules, and some airlines already go further, for example by allowing only one power bank or banning in-flight use entirely. Check your airline's battery page before you fly, especially if your power bank is close to 100 Wh."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What passengers can carry from January 1, 2027 under IATA's Dangerous Goods Regulations (68th edition)",
+          "headers": [
+            "Battery rating",
+            "Item",
+            "Carry-on",
+            "Checked",
+            "Airline approval"
+          ],
+          "rows": [
+            [
+              "Up to 100 Wh",
+              "Power bank (max 2)",
+              "Yes",
+              "No",
+              "Not needed"
+            ],
+            [
+              "Up to 100 Wh",
+              "Spare batteries (max 20)",
+              "Yes",
+              "No",
+              "Not needed"
+            ],
+            [
+              "Up to 100 Wh",
+              "Installed in a device",
+              "Yes",
+              "Yes, switched off",
+              "Not needed"
+            ],
+            [
+              "100-160 Wh",
+              "Power bank",
+              "Forbidden",
+              "Forbidden",
+              "Not possible"
+            ],
+            [
+              "100-160 Wh",
+              "Spare batteries (max 2)",
+              "Yes",
+              "No",
+              "Required"
+            ],
+            [
+              "100-160 Wh",
+              "Installed in a device",
+              "Yes",
+              "Yes",
+              "Required"
+            ],
+            [
+              "Over 160 Wh",
+              "Any",
+              "No",
+              "No",
+              "Cargo only"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "IATA: Changes Regarding Power Banks, Guidance Document for Operators (PDF)",
+        "url": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf"
+      },
+      {
+        "label": "IATA: Lithium batteries guidance",
+        "url": "https://www.iata.org/lithiumbatteries"
+      }
+    ]
   }
 ]
