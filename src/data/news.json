@@ -1,5 +1,380 @@
 [
   {
+    "slug": "sk-hynix-starts-mass-production-of-16gbps-8-high-32gb-hbm4e-memory",
+    "title": "SK hynix Starts Mass Production of 16Gbps 8-High 32GB HBM4E Memory",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-27T02:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/sk-hynix-starts-mass-production-of-16gbps-8-high-32gb-hbm4e-memory.jpg",
+    "imageAlt": "Stacked rectangular silicon memory dies resting on a patterned wafer inside a cleanroom probe inspection station",
+    "excerpt": "SK hynix pulled forward mass production of its seventh-generation 8-High 32GB HBM4E memory, delivering speeds above 16Gbps per pin and over 20% higher power efficiency versus HBM4.",
+    "keyTakeaways": [
+      "SK hynix completed HBM4E development and started early mass production of the 8-High 32GB configuration stacking eight 32Gb 1c DRAM dies.",
+      "The memory reaches transfer speeds exceeding 16Gbps per pin while cutting power consumption by more than 20% compared with prior-generation HBM4.",
+      "Production-grade qualification units are shipping ahead of schedule using a 12nm logic base die and Advanced MR-MUF packaging."
+    ],
+    "body": [
+      "SK hynix announced on December 27 that it has completed development and started early mass production of HBM4E, its seventh-generation high-bandwidth memory for artificial intelligence accelerators. The initial volume rollout centers on the 8-High 32GB configuration, which vertically stacks eight 32-gigabit (Gb) DRAM dies to meet surging customer demand for HBM cube capacity.",
+      "The company pulled the 8-High 32GB production schedule forward as AI system architectures increasingly prioritize total HBM cube count per accelerator package alongside raw stack bandwidth. Although SK hynix began sampling a denser 12-High 48GB HBM4E variant in June 2026, it prepared the 8-High stack in parallel to pivot quickly as hyperscale buyers locked in 2027 accelerator roadmaps.",
+      "Compared with previous-generation HBM4, HBM4E achieves data transfer speeds above 16Gbps per pin and improves power efficiency by more than 20%. During early sampling with major Big Tech customers, the 8-High 32GB modules met qualification targets for performance and thermal stability, according to SK hynix.",
+      "Each HBM4E stack combines 32Gb DRAM dies fabricated on SK hynix's sixth-generation 10nm-class (1c) process with a 12nm base die that handles signaling between the memory dies and host silicon. The stack is bonded using Advanced MR-MUF (Mass Reflow Molded Underfill), which injects protective liquid material between stacked chips to improve heat dissipation and yield.",
+      "Alongside scaling standard 8-High and 12-High HBM4E supply, SK hynix said it will partner with key customers on Custom HBM designs tailored to specialized AI workloads. Track semiconductor financial filings across our /companies/ hub and check desktop power budgets with /calculators/pc-power-wattage/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level optimization tailored to their needs.",
+          "attribution": "Justin Kim",
+          "role": "President and Head of AI Infra (CMO), SK hynix"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "SK hynix HBM4E Configurations and Verified Specifications",
+          "headers": [
+            "Variant",
+            "Die Stack",
+            "Process & Packaging",
+            "Program Status"
+          ],
+          "rows": [
+            [
+              "8-High HBM4E (32GB)",
+              "8x 32Gb DRAM dies",
+              "1c DRAM, 12nm base die, Adv. MR-MUF",
+              "Mass production (Dec 2026)"
+            ],
+            [
+              "12-High HBM4E (48GB)",
+              "12x 32Gb DRAM dies",
+              "1c DRAM, 12nm base die, Adv. MR-MUF",
+              "Sampling since June 2026"
+            ],
+            [
+              "Performance vs. HBM4",
+              ">16Gbps/pin, >20% eff.",
+              "Standard and Custom HBM roadmap",
+              "Customer qualification"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SK hynix Newsroom: SK hynix Completes Development and Begins Mass Production of HBM4E",
+        "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      },
+      {
+        "label": "PR Newswire: SK hynix Completes Development and Begins Mass Production of HBM4E",
+        "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+      }
+    ]
+  },
+  {
+    "slug": "shotcut-27-1-preview-adds-vulkan-gpu-pipeline-and-coproducer",
+    "title": "Shotcut 27.1 Preview Replaces OpenGL With End-to-End Vulkan GPU Mode",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T02:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Software Desk",
+    "image": "/images/shotcut-27-1-preview-adds-vulkan-gpu-pipeline-and-coproducer.jpg",
+    "imageAlt": "Dual-monitor video editing workstation displaying a multi-track timeline, color grading wheels, and studio reference monitors",
+    "excerpt": "Shotcut v26.12.26 previews January's 27.1 release with a libplacebo Vulkan GPU rendering pipeline, deprecates OpenGL/Movit for 2027 removal, and introduces the Coproducer scripting and local MCP panel.",
+    "keyTakeaways": [
+      "Shotcut v26.12.26 introduces an experimental libplacebo/Vulkan GPU mode across Windows, Linux, and macOS ahead of the January 2027 release.",
+      "The legacy OpenGL/Movit GPU processing pipeline is officially deprecated and slated for removal in 2027.",
+      "A new Coproducer panel provides offline QML/Qt Quick scripting out of the box plus optional local llama.cpp AI chat and a 127.0.0.1 MCP server."
+    ],
+    "body": [
+      "Open-source video editor Shotcut shipped preview build v26.12.26 on December 27 ahead of its January 2027 major release, debuting an end-to-end Vulkan GPU processing pipeline built on libplacebo. Creators on Windows, Linux, and macOS can test the renderer under Settings > Processing Mode > Linear 10-bit (GPU/CPU) > Vulkan (New).",
+      "The Vulkan architecture replaces Shotcut's legacy OpenGL/Movit mode, which maintainers officially marked as deprecated for removal in 2027. The new pipeline handles hardware video decoding, 16-bit floating-point linear GPU filtering, accelerated preview playback, GPU proxy generation, and hardware-encoded exports, including macOS VideoToolbox Vulkan decode and encode paired with Metal display output.",
+      "Alongside the graphics overhaul, the release adds a Coproducer panel (Ctrl+Shift+7 on Windows and Linux or Shift+Command+7 on macOS) combining deterministic automation tools with optional AI features. Out of the box, non-AI utilities run strictly offline and never open external connections: users get full-text search across the English user guide plus a QML and Qt Quick scripting engine with five example scripts for transitions, batch brightness, clip navigation, export jobs, and project dashboards.",
+      "Creators who choose to enable Coproducer's AI tools can point it at an OpenAI-compatible API or a local GPU-accelerated llama.cpp server (with llama-server bundled on Windows). Each running Shotcut instance can also host a local Streamable HTTP Model Context Protocol (MCP) server on 127.0.0.1 so external assistants inspect projects and execute timeline edits inside undoable transactions.",
+      "Rounding out the preview, Shotcut upgrades FFmpeg to v9.1 for improved AAC audio encoding, introduces keyframe animation looping and simple keyframe easing curves, adds motion blur to Transform filters, and fixes Windows installer folder-deletion and Glaxnimate reload crashes. Plan 4K export bitrates on /calculators/storage-bitrate/ and read /guides/decimal-gb-vs-binary-gib-and-4k-video-bitrate-math/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Shotcut v26.12.26 (27.1 Preview) Major Subsystem Changes",
+          "headers": [
+            "Subsystem",
+            "Implementation",
+            "Platform / Scope"
+          ],
+          "rows": [
+            [
+              "GPU Pipeline",
+              "libplacebo / Vulkan",
+              "16-bit float linear, replaces OpenGL/Movit"
+            ],
+            [
+              "macOS Acceleration",
+              "VideoToolbox + Metal",
+              "Vulkan decode/encode and Metal display"
+            ],
+            [
+              "Coproducer (Offline)",
+              "QML / Qt Quick API",
+              "5 sample scripts and user guide search"
+            ],
+            [
+              "Coproducer (Optional AI)",
+              "llama.cpp and HTTP MCP",
+              "Local 127.0.0.1 MCP with undoable edits"
+            ],
+            [
+              "Media & Keyframes",
+              "FFmpeg v9.1 + Easing",
+              "Looping keyframes, motion blur, AAC upgrades"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub Releases: Shotcut v26.12.26 Preview Release Notes",
+        "url": "https://github.com/mltframework/shotcut/releases/tag/v26.12.26"
+      },
+      {
+        "label": "Shotcut Official Website",
+        "url": "https://shotcut.org/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Mb429, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Schnittplatz_ems_TV.jpg"
+    }
+  },
+  {
+    "slug": "orlando-health-contains-ai-powered-artex-cyberattack-after-outage",
+    "title": "Orlando Health Contains AI-Powered Artex Attack After Six-Day Outage",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T02:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/orlando-health-contains-ai-powered-artex-cyberattack-after-outage.jpg",
+    "imageAlt": "Hospital nurses station workstation with a dark powered-off monitor beside a paper clipboard and pen",
+    "excerpt": "Orlando Health announced on December 26 that it contained a cyberattack involving the AI-enabled Artex hacking tool after taking clinical IT systems offline since December 20.",
+    "keyTakeaways": [
+      "Orlando Health proactively shut down select IT and electronic health record systems on December 20 to defend against an intrusion tied to Artex, an AI-enabled hacking tool.",
+      "Hospitals and outpatient clinics shifted to pen-and-paper charting, manual prescriptions, and restricted MyChart portal functions while emergency rooms stayed open.",
+      "On December 26, the Florida health system reported the threat is believed to be contained and began clean-check restoration planning with cybersecurity consultants and Epic."
+    ],
+    "body": [
+      "Florida hospital network Orlando Health announced on December 26 that it has contained a cyberattack involving Artex, an AI-enabled hacking tool that forced the provider to keep clinical IT systems offline for six days. While emergency rooms remained open throughout the holiday week, clinicians switched to pen-and-paper charts, handwritten prescriptions, and manual imaging orders following an initial shutdown on the evening of December 20.",
+      "Orlando Health formally confirmed the attack on December 24 after several days of phone disruptions and delayed non-urgent procedures across its facilities. In its public statement, the organization said it was actively defending select systems against Artex, an automated AI-powered penetration and exploitation framework, and was sharing defensive findings with peer healthcare providers.",
+      "Patient-facing services experienced widespread limitations during the containment phase. Parts of the MyChart portal went dark, keeping appointment scheduling and online bill payments unavailable even as partial medical record access gradually returned. Internal IT teams also coordinated staff password resets and maintained scheduled payroll runs while keeping affected segments isolated.",
+      "In its December 26 update, Orlando Health reported that investigative findings indicate the incident is contained. The health system is now working alongside outside cybersecurity consultants and application vendors including Epic to verify a clean bill of health before bringing electronic health record platforms back online in stages.",
+      "The incident underscores how automated AI hacking frameworks can accelerate lateral movement and force multi-day clinical downtime across hospital networks. Monitor active federal exploit warnings on /security/ and review remediation priorities in /guides/cisa-kev-vs-cvss-how-to-prioritize-device-security-patches/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Orlando Health made the purposeful and proactive decision to take offline select information technology systems out of an abundance of caution to protect our patients, team members and organization following a recent cyberattack. We are actively defending select systems against Artex, an AI-enabled hacking tool.",
+          "attribution": "Orlando Health",
+          "role": "Official Public Statement"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Orlando Health Cyberattack and Recovery Timeline (December 2026)",
+          "items": [
+            {
+              "date": "Dec 20",
+              "title": "Proactive IT Shutdown",
+              "detail": "Select hospital networks, phone lines, and Epic EHR access taken offline; clinicians revert to paper workflows."
+            },
+            {
+              "date": "Dec 24",
+              "title": "Artex AI Tool Disclosed",
+              "detail": "Orlando Health confirms defense against Artex, an AI-enabled hacking tool, while MyChart scheduling and billing remain down."
+            },
+            {
+              "date": "Dec 26",
+              "title": "Containment and Restoration Prep",
+              "detail": "Health system reports the threat contained and begins staged restoration clearance with consultants and Epic."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Orlando Health: Official System Status and Patient Updates",
+        "url": "https://www.orlandohealth.com/updates"
+      },
+      {
+        "label": "BleepingComputer: Orlando Health confirms AI-powered ARTEX cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+      },
+      {
+        "label": "WFTV: Orlando Health says cyberattack is contained, begins planning system restoration",
+        "url": "https://www.wftv.com/news/local/orlando-health-says-cyberattack-is-contained-begins-planning-system-restoration/PQJJ54ZRPBGVLFUNTTWK7VEEXY/"
+      }
+    ]
+  },
+  {
+    "slug": "sony-emails-playstation-players-over-ai-training-without-opt-out",
+    "title": "Sony Emails PlayStation Players Over AI Training With No Direct Opt-Out",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-27T02:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/sony-emails-playstation-players-over-ai-training-without-opt.jpg",
+    "imageAlt": "Close-up of a Sony PlayStation 5 DualSense wireless controller resting on a light textured surface",
+    "excerpt": "Global PlayStation privacy policy notification emails sent in late December 2026 spotlighted Version 10 clauses permitting Sony to train AI and machine learning models on player personal data without a dedicated opt-out.",
+    "keyTakeaways": [
+      "Global PlayStation privacy update emails sent around December 24 drew scrutiny to Version 10 language governing AI and machine learning training.",
+      "Sony's live policy states personal information may be used to develop and train AI and machine learning models as well as automated moderation systems.",
+      "Account and PS5 console settings allow limits on ad sharing, personalized recommendations, voice transcription, and full telemetry, but offer no dedicated AI-training toggle."
+    ],
+    "body": [
+      "PlayStation owners receiving global privacy update emails over the late-December holidays are scrutinizing language in Sony Interactive Entertainment's consolidated Privacy Policy (Version 10) that permits personal information to be used for training artificial intelligence and machine learning models. Although Version 10 officially took effect on September 29, 2026, notification emails reached broad player bases around December 24, drawing attention to the absence of a dedicated opt-out switch.",
+      "In the How We Use Your Information section of Sony's live policy, the company states it may use personal information to optimize user interfaces, game performance, and new technologies, including developing and training artificial intelligence and machine learning models. A separate Moderation and Safety section adds that Sony may review online messages, images, videos, and voice communications via automated monitoring software and use collected data to improve that technology.",
+      "Under Your Choices and Rights, Sony outlines several account and console privacy controls. Players can disable personalized PlayStation Store purchase recommendations, turn off voice transcription capture for Chat Transcription, restrict PS5 console telemetry from full data to basic service data, and opt out of third-party personalized ad sharing.",
+      "None of those controls explicitly exempts player activity or account telemetry from internal AI model training. Under the policy's revision terms, continuing to use PlayStation Network services after changes take effect constitutes acceptance of the terms, while statutory deletion requests under regional privacy laws remain subject to legal, backup, and anti-fraud retention carve-outs.",
+      "PlayStation users looking to tighten account exposure can open Settings > Users and Accounts > Privacy on console to restrict device telemetry and voice data collection, and submit third-party ad opt-outs through Sony's privacy form. Compare console specifications across /devices/ and explore /guides/display-ppi-retina-viewing-distance-and-scaling-guide/ for display tuning."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "To develop, understand, improve and enhance our Services and your experience, and to develop and enhance technologies: for example, we may use PI to develop and optimise user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models.",
+          "attribution": "Sony Interactive Entertainment",
+          "role": "PlayStation Global Privacy Policy (Version 10)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "PlayStation Account Privacy Controls vs. Internal AI Training",
+          "headers": [
+            "Account Control",
+            "Scope Covered",
+            "Exempts Internal AI Training?"
+          ],
+          "rows": [
+            [
+              "Device Data Collection",
+              "Limits console telemetry to service data",
+              "No explicit exemption"
+            ],
+            [
+              "Voice Data Collection",
+              "Controls Chat Transcription text capture",
+              "No explicit exemption"
+            ],
+            [
+              "Personalized Recommendations",
+              "Store promotional personalization",
+              "No"
+            ],
+            [
+              "Third-Party Ad Share Opt-Out",
+              "External third-party ad networks",
+              "No (third-party sharing only)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "PlayStation Legal: Global Privacy Policy (Version 10)",
+        "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+      },
+      {
+        "label": "Notebookcheck: New PlayStation Privacy Policy lets Sony train AI on personal data with no opt-out",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: InclusiveGameLab, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_PS5-Controller_CC-BY-SA_02.jpg"
+    }
+  },
+  {
+    "slug": "european-black-friday-smartphone-sales-drop-16-percent-on-memory-costs",
+    "title": "European Black Friday Smartphone Sales Drop 16% as Memory Costs Bite",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-27T02:38:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/european-black-friday-smartphone-sales-drop-16-percent-on-me.jpg",
+    "imageAlt": "Smartphones displayed on white retail security pedestals alongside Euro price cards inside a European electronics store",
+    "excerpt": "European smartphone sales fell 16% year-over-year across Black Friday Weeks 48 and 49 as surging DRAM and NAND costs forced phone makers to trim holiday discounts, per Counterpoint Research.",
+    "keyTakeaways": [
+      "Counterpoint Research tracked a 16% year-over-year drop in European smartphone sales during Black Friday Weeks 48 and 49, widening from an 11% slide in Weeks 44 and 45.",
+      "Black Friday week still produced a 7% week-on-week lift and the strongest volume since mid-March, though leaner deals hit budget and mid-tier demand.",
+      "Eastern Europe fell 24% year-over-year as seasonal uplift halved, while Apple was the sole major vendor to grow in Western Europe led by iPhone 18 Pro models."
+    ],
+    "body": [
+      "Smartphone sales across Europe fell 16% year-over-year during the 2026 Black Friday promotional window (Weeks 48 and 49), steepening from an 11% year-over-year decline in Weeks 44 and 45 as elevated memory component costs kept holiday discounts shallow, according to Counterpoint Research. Even though Black Friday week delivered a 7% week-on-week sales bump and Europe's highest weekly volume since mid-March, tighter promotions failed to match prior-year demand.",
+      "Rising DRAM and NAND flash prices tied to AI server capacity allocation left handset makers with less margin cushion to fund deep holiday price cuts. Rather than chasing low-margin unit volume across entry-level and mid-range phones, manufacturers prioritized profitability and focused promotional budgets on higher-margin flagships.",
+      "Regional trends diverged sharply between Western and Eastern Europe. In Eastern Europe, where shoppers are more price-sensitive, the Black Friday sales uplift was cut in half compared with 2025 and year-over-year volume dropped 24%. Western Europe maintained a seasonal promotional uplift roughly in line with last year's pattern.",
+      "Apple was the only major smartphone manufacturer to record year-over-year sales growth in Western Europe over the promotional stretch, anchored by the iPhone 18 Pro and iPhone 18 Pro Max ranking as the top two selling models in Black Friday week. Mass-market Android tiers absorbed the sharpest contraction as component inflation squeezed retail price brackets.",
+      "The European holiday slowdown adds to mounting evidence that memory supply tightness is reshaping 2027 handset pricing and discount cycles. Model long-term upgrade math on /calculators/device-tco/ and review Apple hardware margins in /companies/AAPL/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Europe 2026 Black Friday Smartphone Market Breakdown (Counterpoint Research)",
+          "headers": [
+            "Region / Segment",
+            "Tracking Window",
+            "Volume Change",
+            "Primary Driver"
+          ],
+          "rows": [
+            [
+              "Total Europe",
+              "Weeks 48-49 (Black Friday)",
+              "-16% YoY (+7% WoW W48)",
+              "Memory cost margin protection"
+            ],
+            [
+              "Total Europe (Pre-BF)",
+              "Weeks 44-45",
+              "-11% YoY",
+              "Early holiday demand softness"
+            ],
+            [
+              "Eastern Europe",
+              "Weeks 48-49 (Black Friday)",
+              "-24% YoY",
+              "Black Friday uplift halved"
+            ],
+            [
+              "Western Europe Leaders",
+              "Week 48 (Black Friday)",
+              "Apple sole YoY gainer",
+              "iPhone 18 Pro & Pro Max #1-#2"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Counterpoint Research: iPhone 18 Pro and Pro Max Top Western Europe's Black Friday",
+        "url": "https://counterpointresearch.com/en/insights/iphone-18-pro-and-pro-max-top-western-europes-black-friday"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Jakub CA, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_series.jpg"
+    }
+  },
+  {
     "slug": "gpuscope-browser-attack-spies-on-tabs-at-39khz-via-shared-gpu",
     "title": "Sandboxed WebGL Code Spies on Open Browser Tabs at 94.6% Accuracy",
     "category": "Device Security",
