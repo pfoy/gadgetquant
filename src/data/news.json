@@ -24194,5 +24194,92 @@
         }
       }
     ]
+  },
+  {
+    "slug": "coinbase-says-a-deposit-bug-let-attackers-take-company-cash-on-christmas",
+    "title": "Coinbase says a deposit bug let attackers take company cash on Christmas",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T01:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/coinbase-says-a-deposit-bug-let-attackers-take-company-cash-.jpg",
+    "imageAlt": "A heavy steel vault door in a dark server room standing slightly open, with a stream of glowing blue coins pouring out across the floor",
+    "excerpt": "Coinbase's security chief says attackers used a bug in how the exchange credits deposits to take what he called \"a small amount\" of company cash on December 25. Customer funds were not affected. On-chain trackers put the haul at roughly $80 million to $86 million.",
+    "keyTakeaways": [
+      "Coinbase chief security officer Jeff Lunglhofer said on December 25 that a deposit processing bug was exploited that morning to take \"a small amount of our corporate cash.\" He said the bug is patched and customer funds were not affected.",
+      "Coinbase has not given a dollar figure. Blockchain trackers estimate about $80 million to $86 million left the exchange, mostly as USDC, and was swapped into ether and DAI.",
+      "If the higher estimate holds, the loss is bigger than the $61.7 million operating income Coinbase reported for its third quarter, though small next to its $8.6 billion in cash.",
+      "Coinbase customers don't need to do anything, according to the company. It hasn't said how the bug worked or whether any money has been recovered."
+    ],
+    "body": [
+      "Coinbase, the largest US crypto exchange, says attackers exploited a bug in its deposit system on Christmas Day to take company money. \"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash,\" chief security officer Jeff Lunglhofer wrote in a post on X on December 25, according to Security Affairs, which published the post. He said the bug has been patched and that Coinbase is pursuing the people responsible and trying to recover the funds.",
+      "The key line for the exchange's users was the first one. Lunglhofer said there was \"no impact to customer funds,\" and Coinbase's support account said the attackers did not get into its systems or customer accounts. Coinbase has not told customers to change passwords or take any other step.",
+      "What Coinbase hasn't said is how much was taken. A spokesperson declined to confirm a figure to The Block. Outside trackers have filled the gap. On-chain investigator MLM Onchain first flagged about $80 million in withdrawals over several hours, and analytics firm Lookonchain later tied 40 wallets to the theft and estimated $85.6 million. The Block's own analysis of Ethereum, Base, Arbitrum and Optimism found 43 wallets that withdrew about $81.4 million in USDC and about $5 million in cbBTC, Coinbase's wrapped bitcoin token. Coinbase has not confirmed that every one of those withdrawals is tied to the bug.",
+      "The money did not sit still. The Block says the attacker swapped most of it through the decentralized exchange CoW Protocol into ether and DAI, a stablecoin that, unlike USDC, has no central issuer that can freeze it. Security firm Salus said it worked with the exchange Bybit to freeze about 604,095 USDC that attacker-linked wallets sent there. Bybit has not confirmed that freeze.",
+      "The Block also found signs of practice runs. Two wallets later used in the theft withdrew about $150,000 from Coinbase on December 20 and about $400,000 on December 23, in the same pattern seen on Christmas Day: an automated script pulled out 99% of an account's balance each time a new credit of $380,000 to $400,000 appeared, then drained what was left. Another analyst traced small withdrawals to many of the wallets going back to August. Coinbase hasn't said whether those earlier withdrawals used the same bug.",
+      "\"Small\" depends on what you compare it with. Coinbase's latest quarterly report shows $8.6 billion in cash and cash equivalents at the end of September, so even $86 million is about 1% of that. But the same filing shows operating income of $61.7 million for the July-to-September quarter. A loss near the trackers' estimates would wipe out more than a full quarter of operating profit, with the books for the year closing in days.",
+      "There is still no technical explanation of the flaw, no word on how long it was open before Coinbase spotted it, and no update on recovery. We'll update this story if Coinbase publishes a post-mortem or files anything with the SEC."
+    ],
+    "sources": [
+      {
+        "label": "Security Affairs: Attackers exploit Coinbase software flaw (includes Lunglhofer and Coinbase Support posts)",
+        "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+      },
+      {
+        "label": "The Block: on-chain analysis of the Coinbase theft",
+        "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+      },
+      {
+        "label": "Coinbase Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm"
+      },
+      {
+        "label": "crypto.news: Coinbase confirms corporate funds theft",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Important: there's no impact to customer funds. Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash. We've patched the bug.",
+          "attribution": "Jeff Lunglhofer",
+          "role": "Chief security officer, Coinbase, on X, December 25"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "How the theft unfolded, according to on-chain data",
+          "items": [
+            {
+              "date": "Aug 13",
+              "title": "First small withdrawals",
+              "detail": "An analyst traced tiny withdrawals from Coinbase, starting at 2.176 USDC, to wallets later used in the theft."
+            },
+            {
+              "date": "Dec 20",
+              "title": "About $150,000 withdrawn",
+              "detail": "Same 99%-of-balance pattern as the main theft, per The Block. Coinbase hasn't said if it used the same bug."
+            },
+            {
+              "date": "Dec 23",
+              "title": "About $400,000 withdrawn",
+              "detail": "A wallet Etherscan labels \"Coinbase Exploiter 23\" received 396,005.71 USDC, then a smaller follow-up."
+            },
+            {
+              "date": "Dec 25",
+              "title": "Main theft and Coinbase confirmation",
+              "detail": "Trackers estimate $80 million to $86 million withdrawn. Lunglhofer says the bug is patched and customer funds are safe."
+            },
+            {
+              "date": "Dec 26",
+              "title": "Partial freeze reported",
+              "detail": "Salus says about 604,095 USDC sent to Bybit was frozen. Bybit hasn't confirmed it."
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
