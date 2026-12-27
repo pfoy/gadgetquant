@@ -24656,5 +24656,110 @@
         }
       }
     ]
+  },
+  {
+    "slug": "samsung-display-will-show-a-1100hz-qd-oled-monitor-panel-at-ces-2027",
+    "title": "Samsung Display will show a 1,100Hz QD-OLED monitor panel at CES 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-27T03:59:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/samsung-display-will-show-a-1100hz-qd-oled-monitor-panel-at-.jpg",
+    "imageAlt": "Three Samsung Display QD-OLED gaming monitors on black pedestals showing racing-game scenes, with a presenter standing beside them",
+    "excerpt": "Samsung Display says it will show a 27-inch QD-OLED gaming panel that refreshes up to 1,100 times a second at CES in January, well past today's 720Hz OLED ceiling. It's also bringing a 5K panel, the sharpest OLED monitor panel yet, and a 49-inch ultrawide aimed at offices.",
+    "keyTakeaways": [
+      "Samsung Display's new 27-inch QD-OLED panel has a dual mode: 600Hz at its higher resolution and 1,100Hz in a high-refresh mode. The company says the fastest OLED monitors today top out around 720Hz.",
+      "A 31.5-inch 5K (5120 x 2880) QD-OLED panel at 180 pixels per inch is the highest-resolution OLED monitor panel so far. Samsung Display expects it in products in the second half of 2027.",
+      "It will also show a 31.5-inch 4K panel with a triple mode (360Hz, 520Hz or 680Hz), a 24.5-inch 560Hz esports panel, and a 49-inch 32:9 ultrawide with a new anti-glare coating for office use.",
+      "These are panels, not monitors. Samsung Display sells them to monitor brands, so prices and ship dates will come from those brands, not from this announcement."
+    ],
+    "body": [
+      "Samsung Display, the Samsung unit that makes the QD-OLED panels used in many high-end gaming monitors, says it will show a 27-inch panel that refreshes up to 1,100 times a second at CES 2027 in Las Vegas next month. In a press release dated December 27, the company said the fastest OLED monitors today run at around 720Hz, so the new panel would be a big jump for a display type long seen as hard to push to extreme refresh rates.",
+      "The 1,100Hz figure comes with a trade-off. The panel uses what Samsung Display calls Dual Mode: 600Hz in its high-resolution mode and 1,100Hz in its high-refresh mode, where it drops resolution to drive more frames. The release doesn't give the resolution for either mode. A higher refresh rate means more frames per second on screen, which can make fast motion look smoother in shooters and racing games if a PC can actually render that many frames.",
+      "That number will sound familiar. In November, Samsung Electronics announced an Odyssey G6 gaming monitor that also reaches 1,100Hz, but that one uses a Fast IPS LCD panel and hits 1,100Hz only at 1280 x 720, according to Tom's Hardware. The new Samsung Display panel is the first OLED to reach that speed.",
+      "Resolution gets a push too. A 31.5-inch QD-OLED panel at 5K (5120 x 2880) packs about 14.75 million pixels at 180 pixels per inch. Samsung Display calls it the highest resolution yet for an OLED monitor and expects it to reach the market in the second half of 2027. A separate 31.5-inch 4K panel adds a Triple Mode, a first for OLED, that switches between 4K at 360Hz and two faster, lower-resolution modes at 520Hz and 680Hz. A 24.5-inch 560Hz panel targets esports.",
+      "The company says the 24.5-, 27- and 31.5-inch gaming panels are the first self-emissive monitor panels to support VESA's DisplayHDR True Black 600, a certification tier for HDR brightness and black levels.",
+      "Samsung Display is also aiming at offices. Its 49-inch DQHD ultrawide has a 32:9 shape, roughly the same workspace as two 27-inch QHD monitors side by side. It pairs the company's QuantumBlack low-reflection film with a new anti-glare, low-reflection (AGLR) finish meant to cut glare under bright office lights and keep text sharper. A 31.5-inch 4K panel is also pitched for office work.",
+      "The bigger picture is a fast-growing market that Samsung Display dominates. Citing Omdia, it says OLED monitor panel shipments will grow from 820,000 in 2023 to 6.94 million in 2027, and that it holds a 72% share in 2026. Earlier this month it also previewed a 5,200-nit QD-OLED TV panel for CES.",
+      "These are panels, not finished monitors. Samsung Display sells them to monitor makers, so which monitors use them, what they cost and when they ship will be up to those brands. Expect the first announcements around CES, which opens January 5."
+    ],
+    "sources": [
+      {
+        "label": "Samsung Display Newsroom: 1,100Hz QD-OLED and new monitor lineup for CES 2027 (Korean, Dec 27)",
+        "url": "https://news.samsungdisplay.com/34561"
+      },
+      {
+        "label": "Tom's Hardware: Samsung Odyssey G6 hits 1,100Hz with a Fast IPS LCD",
+        "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-new-odyssey-g6-monitor-hits-a-ridiculous-1-100hz-refresh-rate-at-720p-displays-each-frame-for-less-than-a-millisecond"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Samsung Display's QD-OLED monitor panels for CES 2027",
+          "headers": [
+            "Panel",
+            "Resolution",
+            "Refresh rate",
+            "Aimed at"
+          ],
+          "rows": [
+            [
+              "27-inch",
+              "Not stated (Dual Mode)",
+              "600Hz high-res / 1,100Hz high-refresh",
+              "Fast-paced gaming"
+            ],
+            [
+              "31.5-inch 4K",
+              "3840 x 2160 base",
+              "360Hz at 4K, plus 520Hz and 680Hz modes",
+              "Gaming, office"
+            ],
+            [
+              "31.5-inch 5K",
+              "5120 x 2880 (180 PPI)",
+              "Not stated",
+              "High-res gaming; due H2 2027"
+            ],
+            [
+              "24.5-inch",
+              "Not stated",
+              "560Hz",
+              "Esports"
+            ],
+            [
+              "49-inch ultrawide",
+              "DQHD, 32:9",
+              "Not stated",
+              "Office; anti-glare AGLR coating"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "A person working on architectural drawings on a 49-inch curved ultrawide QD-OLED monitor at an office desk",
+          "caption": "Samsung Display's 49-inch DQHD ultrawide QD-OLED, pitched at office and design work.",
+          "source": "Samsung Display",
+          "sourceUrl": "https://news.samsungdisplay.com/34561",
+          "src": "/images/news/fig/samsung-display-will-show-a-1100hz-qd-oled-monitor-panel-a-1.jpg"
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "Our 2027 monitor products bring together technical innovations that push past the limits of refresh rate and resolution, on top of QD-OLED's picture quality.",
+          "attribution": "Yoon Jae-nam",
+          "role": "Vice president, strategic marketing, large display business, Samsung Display (translated from Korean)"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Samsung Display",
+      "url": "https://news.samsungdisplay.com/34561"
+    }
   }
 ]
