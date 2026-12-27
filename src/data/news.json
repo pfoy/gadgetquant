@@ -1,5 +1,671 @@
 [
   {
+    "slug": "terminus-exploit-exposes-ios-27-kernel-via-apple-neural-engine",
+    "title": "Public Terminus Exploit Grants Kernel Access on iOS 27.0 to 27.2.1",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T18:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/terminus-exploit-exposes-ios-27-kernel-via-apple-neural-engine.jpg",
+    "imageAlt": "Dark smartphone connected by a braided USB-C cable to a hardware debugging probe on a security researcher's workbench",
+    "excerpt": "Security researchers published Terminus on GitHub, an Apple Neural Engine kernel read/write primitive targeting iOS 27.0 through 27.2.1 across A13 to A20 Pro devices.",
+    "keyTakeaways": [
+      "Terminus exploits the Apple Neural Engine coprocessor transport channel to achieve arbitrary kernel read and write access on iOS 27.0 through 27.2.1.",
+      "The GitHub repository lists seven hardware-tested device and OS build pairs spanning iPhone 11, iPhone SE 2nd gen, iPad mini A17 Pro, iPhone 18 Pro, and iPhone Duo.",
+      "Devices running iOS 26.x, iOS 18.x, or current patched iOS 27.3.1 builds are not affected by the published primitive."
+    ],
+    "body": [
+      "Security researchers publishing under the Revealer-team banner released Terminus on GitHub on December 27, 2026, providing a public kernel read and write primitive for Apple devices running iOS 27.0 through 27.2.1. Rather than attacking traditional XNU Mach ports or browser rendering engines, the exploit targets the Apple Neural Engine coprocessor transport channel to bypass kernel address space layout randomization and expose serialized kernel buffer input and output.",
+      "According to the project's technical documentation, Terminus relies on exact machine and operating system build profiles to derive kernel addresses, scratch layouts, and Neural Engine plane geometry before loading native hardware carrier models. The repository includes a working demonstration that pairs the kernel primitive with signal-based remote call injection to interact directly with SpringBoard, the system process managing the iPhone home screen and app launch lifecycle.",
+      "Hardware testing documented in the release covers seven specific device and build combinations ranging from older A13 Bionic handsets such as the iPhone 11 and second-generation iPhone SE up to the iPad mini with A17 Pro, the iPhone 18 Pro on build 24A446, and the iPhone Duo on iOS 27.1 build 24A94425. Because model admission and memory offsets vary across hardware revisions and OS builds, the tool refuses to initialize on unrecognized combinations rather than risking an immediate kernel panic.",
+      "The authors note that older iOS 26.x and iOS 18.x branches are not susceptible to this Neural Engine bug, which appears scoped to early iOS 27 releases. Apple has already moved active iPhone and iPad users onto iOS 27.3.1 following an emergency security release earlier in December, meaning any device still parked on iOS 27.0 through 27.2.1 faces elevated local privilege escalation risk from malicious apps.",
+      "iPhone and iPad owners should verify their installed version under Settings, General, Software Update and move to iOS 27.3.1 or later immediately. Security teams tracking active mobile and operating system threats can cross-reference patched Apple advisories alongside federal remediation deadlines in GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Hardware-tested device and OS build pairs documented in Revealer-team/Terminus",
+          "headers": [
+            "Device",
+            "Model ID",
+            "iOS Version",
+            "Build"
+          ],
+          "rows": [
+            [
+              "iPad mini (A17 Pro)",
+              "iPad16,1",
+              "27.2.1",
+              "24B156"
+            ],
+            [
+              "iPhone 11",
+              "iPhone12,1",
+              "27.2.1",
+              "24B156"
+            ],
+            [
+              "iPhone 11 Pro",
+              "iPhone12,3",
+              "27.2.1",
+              "24B156"
+            ],
+            [
+              "iPhone SE (2nd gen)",
+              "iPhone12,8",
+              "27.0.1 / 27.2.1",
+              "24A446 / 24B156"
+            ],
+            [
+              "iPhone 18 Pro",
+              "iPhone19,2",
+              "27.0.1",
+              "24A446"
+            ],
+            [
+              "iPhone Duo",
+              "iPhone19,4",
+              "27.1",
+              "24A94425"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Revealer-team/Terminus GitHub Repository and Documentation",
+        "url": "https://github.com/Revealer-team/Terminus"
+      },
+      {
+        "label": "Apple Security Releases Portal",
+        "url": "https://support.apple.com/en-us/100100"
+      }
+    ]
+  },
+  {
+    "slug": "minimax-m4-designs-55nm-ai-accelerator-with-chinese-eda-tools",
+    "title": "MiniMax M4 Designs 55nm AI Chip Claiming 7.86x Efficiency Over Nvidia",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-27T18:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/minimax-m4-designs-55nm-ai-accelerator-with-chinese-eda-tools.jpg",
+    "imageAlt": "Macro cleanroom photograph of a silicon semiconductor wafer beside an exposed FPGA circuit board with fine copper traces",
+    "excerpt": "MiniMax used its M4 model and Chinese EDA tools to complete a 55nm sparse-attention accelerator layout validated across 49.2 million FPGA test vectors.",
+    "keyTakeaways": [
+      "MiniMax M4 autonomously generated RTL code and drove Chinese EDA tools through physical layout for a 55nm MiniMax Sparse Attention accelerator.",
+      "The 12.05 mm2 design packs 4.275 million logic gates, 184 memory macros, and draws an estimated 308 mW at 1.2 V and 100 MHz.",
+      "Validated on two FPGA platforms across 49.2 million test stimuli, the design claims up to 7.86x the energy efficiency of an Nvidia RTX PRO 6000 Blackwell GPU on 32K-token sparse attention, though physical silicon has not taped out."
+    ],
+    "body": [
+      "Chinese AI developer MiniMax disclosed that its M4 reasoning model completed the full digital chip design flow for a custom 55nm AI accelerator using domestic electronic design automation software, claiming up to 7.86 times the energy efficiency of an Nvidia RTX PRO 6000 Blackwell GPU on a 32K-token sparse-attention workload. The project paired MiniMax's internal 10x Team with the ChipGPT group at the Chinese Academy of Sciences and four Chinese EDA partners including Empyrean Technology, Primarius Technologies, Giga Design Automation, and Xpeedic.",
+      "Rather than targeting a cutting-edge 3nm or 2nm foundry node restricted by export controls, MiniMax built the accelerator around ICsprout's mature 55nm CMOS process design kit and an open-source standard cell library. Operating inside the MiniMax Code agent harness, M4 wrote the register-transfer level code and testbenches, sequentially invoked more than ten domestic synthesis, place-and-route, and timing-verification tools, and iterated on timing reports until reaching physical signoff.",
+      "The finished layout covers 12.05 square millimeters at 72.35% utilization, integrating roughly 4.275 million logic gates, 2.127 million standard cells, and 184 memory macros for a total equivalent count of 7.406 million gates. MiniMax reports an estimated power draw of 308 milliwatts at 1.2 volts and 100 MHz, specifically tuned to execute MiniMax Sparse Attention kernels used in long-context video and audio generation.",
+      "Before any foundry tape-out, the team mapped the design onto two FPGA prototyping boards, including HyperS2C's VeriTiger-QV19P. Running at 100 MHz, the FPGA prototype cleared 49.2 million sets of test stimuli with bit-for-bit identical outputs and completed a single 32K-token attention layer in 136 microseconds. In a hybrid inference demonstration running MiniMax H3 alongside a GPU, the FPGA handled chunked attention to help generate a 960x544, 5.17-second video clip with stereo audio.",
+      "Independent hardware analysts note an important caveat: the 7.86x efficiency figure compares simulated and FPGA-verified fixed-function logic against a general-purpose discrete GPU running CUDA, and the 55nm accelerator has not yet been fabricated in physical silicon. Still, the milestone highlights how AI coding agents are beginning to automate complex million-gate RTL workflows on mature domestic nodes."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Verified specifications of MiniMax M4's 55nm MSA accelerator design",
+          "headers": [
+            "Parameter",
+            "Reported Value",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Process Node",
+              "55 nm CMOS",
+              "ICsprout ePDK + open standard cells"
+            ],
+            [
+              "Logic Gates / Total Equivalent",
+              "4.275M / 7.406M",
+              "2.127M standard cells, 184 memory macros"
+            ],
+            [
+              "Layout Area & Utilization",
+              "12.05 mm2 (72.35%)",
+              "Completed from RTL to physical layout"
+            ],
+            [
+              "Estimated Power",
+              "308 mW",
+              "1.2 V at 100 MHz"
+            ],
+            [
+              "FPGA Verification",
+              "49.2M stimuli, 0 errors",
+              "VeriTiger-QV19P; 136 us per 32K layer"
+            ],
+            [
+              "Claimed Efficiency",
+              "Up to 7.86x vs RTX PRO 6000",
+              "32K-token MSA workload; pre-silicon"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "MiniMax Research: Strategic Partnerships with Four Leading EDA Companies",
+        "url": "https://www.minimax.io/blog/eda-chip-design"
+      },
+      {
+        "label": "Tom's Hardware Coverage of MiniMax 55nm Accelerator FPGA Validation",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+      }
+    ]
+  },
+  {
+    "slug": "droiddeck-0-9-0-runs-apple-silicon-steam-games-natively-on-android",
+    "title": "DroidDeck 0.9.0 Runs Apple Silicon Steam Games Natively on Android",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T18:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/droiddeck-0-9-0-runs-apple-silicon-steam-games-natively-on-android.jpg",
+    "imageAlt": "Matte-black portable handheld gaming device with thumbsticks beside a microSD card and USB-C cable on a dark desk",
+    "excerpt": "Open-source launcher DroidDeck 0.9.0 adds Machlator to run Apple Silicon ARM64 Steam binaries natively on Android without x86 emulation, alongside Nexus Mods and faster SD loads.",
+    "keyTakeaways": [
+      "Selecting Machlator instead of Proton in Steam lets DroidDeck 0.9.0 download and execute native ARM64 Apple Silicon builds directly on Android hardware without x86 translation.",
+      "Startup time to Steam Home on an AYN Thor handheld drops from 22.9 seconds to 13.4 seconds, while Portal loads from an SD card in 80 to 90 seconds instead of roughly 7 minutes.",
+      "The update also adds built-in Nexus Mods with FOMOD installers, dual-screen game companions, clientless Battle.net support, and NPU upscaler telemetry for Snapdragon 8 Gen 2 and 8 Gen 3."
+    ],
+    "body": [
+      "The open-source DroidDeck project has released version 0.9.0 on GitHub, introducing a compatibility layer called Machlator that lets Android handhelds and smartphones run native Apple Silicon Mac builds of Steam games without x86 CPU emulation. When a user selects Machlator instead of Proton inside Steam's compatibility settings, Steam fetches the game's ARM64 macOS binary and executes the ARM instructions natively on the Android device's processor, eliminating the heavy translation overhead that normally slows Windows PC games on mobile chips.",
+      "Because DroidDeck delivers a SteamOS-style Gaming Mode and Linux desktop environment on Android, thermal throttling and memory contention have been recurring bottlenecks on compact handhelds. Version 0.9.0 trims background tasks, frees extra graphics memory from the Steam interface on supported devices, and overhauls storage I/O. On an AYN Thor handheld, the developers measured cold launch times to Steam's home screen falling from 22.9 seconds to 13.4 seconds, while loading Portal off a microSD card dropped from roughly 7 minutes to between 80 and 90 seconds.",
+      "Beyond raw execution speed, the release folds major PC ecosystem tools directly into the handheld interface. A built-in Nexus Mods browser lets players install and cleanly remove mods complete with FOMOD installers, while dual-screen companion support enables live maps, inventories, or touch controls on a secondary display backed by a community catalog. The update also adds Humble Bundle DRM-free library integration and installs Battle.net games without requiring the standalone Battle.net desktop client.",
+      "Hardware and graphics tuning expands as well. A new NPU monitoring page tracks DLSS, FSR, and XeSS upscalers with live neural processing timings, extending NPU support to Snapdragon 8 Gen 2 and Snapdragon 8 Gen 3 devices. Controller and display additions include Bluetooth support for the original 2015 Steam Controller, Switch Pro Controller emulation for built-in handheld pads, SteamVR output on XREAL One glasses, and an option to shut off a phone's screen while outputting to an external monitor.",
+      "Users upgrading from DroidDeck 0.8.0085 should note a migration warning in the release notes: emulator save states do not carry over to 0.9.0, so players must load active save states and create normal in-game saves before installing the new APK. Handheld gamers comparing battery draw and thermal headroom across mobile chips can estimate runtime impact using GadgetQuant's Device Power and Battery Calculators."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key upgrades and measured performance changes in DroidDeck 0.9.0",
+          "headers": [
+            "Feature",
+            "Implementation",
+            "Measured / Documented Impact"
+          ],
+          "rows": [
+            [
+              "Apple Silicon Steam Games",
+              "Machlator compatibility tool",
+              "Native ARM64 execution with zero x86 emulation"
+            ],
+            [
+              "Steam Home Launch",
+              "Reduced background tasks",
+              "22.9 s down to 13.4 s on AYN Thor"
+            ],
+            [
+              "SD Card Game Loading",
+              "Storage I/O optimization",
+              "Portal loads in 80-90 s vs ~7 min prior"
+            ],
+            [
+              "NPU Upscaler Tracking",
+              "Live NPU page (DLSS/FSR/XeSS)",
+              "Adds Snapdragon 8 Gen 2 and 8 Gen 3 support"
+            ],
+            [
+              "Modding & Storefronts",
+              "Nexus Mods + Battle.net/Humble",
+              "Built-in FOMOD installer; no Battle.net app needed"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DroidDeck 0.9.0 Official GitHub Release Notes",
+        "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.9.0"
+      },
+      {
+        "label": "DroidDeck Open-Source Repository",
+        "url": "https://github.com/Droid-Deck/DroidDeck"
+      }
+    ]
+  },
+  {
+    "slug": "radxa-x5-pairs-intel-n150-and-rp2350-for-windows-11-in-85x55mm",
+    "title": "Radxa X5 Packs Intel N150 and Windows 11 Into an 85x55mm Board",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-27T18:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/radxa-x5-pairs-intel-n150-and-rp2350-for-windows-11-in-85x55mm.jpg",
+    "imageAlt": "Overhead close-up photograph of a credit-card-sized green single-board computer with a 40-pin GPIO header and black aluminum heatsink",
+    "excerpt": "Radxa unveiled the X5 single-board computer, combining a quad-core Intel N150 Twin Lake CPU, Raspberry Pi RP2350 microcontroller, and 64-bit LPDDR5 in a flush 85x55mm footprint.",
+    "keyTakeaways": [
+      "The Radxa X5 upgrades from the X4 to an Intel Processor N150 (4 cores, 3.60 GHz turbo, 6 MB cache) paired with a 64-bit LPDDR5 memory bus.",
+      "An onboard Raspberry Pi RP2350 microcontroller drives the 40-pin GPIO header for deterministic hardware I/O alongside full Windows 11 and Linux x86 support.",
+      "Removing the X4's protruding connectors shrinks the board to a flush 85 mm x 55 mm footprint with M.2 2230 PCIe 3.0 x4 NVMe storage, 2.5GbE with PoE HAT support, and dual 4K micro-HDMI."
+    ],
+    "body": [
+      "Radxa has published full hardware specifications for the Radxa X5, a credit-card-sized x86 single-board computer that pairs an Intel Twin Lake N150 processor with a Raspberry Pi RP2350 microcontroller inside a flush 85 mm by 55 mm footprint. Succeeding the earlier Radxa X4, the new board eliminates the protruding edge cutouts of its predecessor so it drops cleanly into standard compact enclosures while maintaining full compatibility with Windows 11, Windows 10, Linux, and FreeBSD.",
+      "Compute performance centers on Intel's four-core, four-thread N150 chip, which boosts up to 3.60 GHz with 6 MB of Intel Smart Cache and integrated Intel Graphics running up to 1.0 GHz with DirectX 12.1, OpenGL 4.6, and OpenCL 3.0 support. Radxa upgrades the memory subsystem to a 64-bit LPDDR5 bus and pairs optional onboard eMMC flash with an M.2 M-Key 2230 slot wired for PCIe 3.0 x4 NVMe SSDs, giving compact edge systems and mini-PC builders substantially higher bandwidth than typical ARM boards.",
+      "To bridge traditional PC software with embedded hardware control, the X5 delegates its 40-pin GPIO header to Raspberry Pi's dual-architecture RP2350 microcontroller. That separation allows developers to run real-time UART, I2C, PWM, and sensor routines on the RP2350 without fighting Windows or Linux OS scheduling jitter. Radxa also added dedicated fan speed control, a reserved hardware TPM solder pad alongside firmware TPM 2.0, and Time-Sensitive Networking clock synchronization with an external signal output.",
+      "Connectivity covers dual 4K at 60 Hz display output over two Micro HDMI ports, a 2.5 Gigabit Ethernet jack capable of Power over Ethernet with an optional PoE HAT, Wi-Fi 6, Bluetooth 5.2, and a 3.5 mm audio jack with microphone input. Power delivery arrives over USB-C with Quick Charge fast-charging support and dual power isolation between USB-C and PoE, while an FCC ID printed directly on the PCB streamlines North American commercial deployments.",
+      "Radxa has not yet published retail pricing or exact shipping dates for the X5 configurations, though the outgoing Radxa X4 launched around $60 for entry-level memory tiers. Builders weighing a compact x86 board against full-size mini PCs can compare idle and load electricity costs in GadgetQuant's PC Power Cost Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Radxa X5 official hardware specifications",
+          "headers": [
+            "Subsystem",
+            "Radxa X5 Specification"
+          ],
+          "rows": [
+            [
+              "Main Processor",
+              "Intel Processor N150 (4C/4T, up to 3.60 GHz, 6 MB cache)"
+            ],
+            [
+              "Graphics",
+              "Intel Graphics up to 1.0 GHz (DX12.1, OpenGL 4.6, OpenCL 3.0)"
+            ],
+            [
+              "GPIO Microcontroller",
+              "Raspberry Pi RP2350 (40-pin header)"
+            ],
+            [
+              "Memory & Storage",
+              "64-bit LPDDR5; M.2 2230 PCIe 3.0 x4 NVMe + optional eMMC"
+            ],
+            [
+              "Networking & Display",
+              "2.5GbE (PoE HAT ready), Wi-Fi 6, BT 5.2, dual 4K60 Micro HDMI"
+            ],
+            [
+              "Footprint & OS",
+              "85 mm x 55 mm flush PCB; Windows 11, Linux, FreeBSD"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Radxa X5 Official Product Page",
+        "url": "https://radxa.com/products/x/x5/"
+      },
+      {
+        "label": "Radxa X5 Official Hardware Documentation",
+        "url": "https://docs.radxa.com/en/x/x5"
+      }
+    ]
+  },
+  {
+    "slug": "sony-dualsense-cfi-zct3-fcc-filing-boosts-bluetooth-power-72-percent",
+    "title": "Sony DualSense CFI-ZCT3 FCC Filing Boosts Bluetooth Power by 72%",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-27T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/sony-dualsense-cfi-zct3-fcc-filing-boosts-bluetooth-power-72.jpg",
+    "imageAlt": "Wireless gaming controller on an electronics workbench beside a radio-frequency probe",
+    "excerpt": "Sony received FCC clearance on Dec. 21 for a CFI-ZCT3 wireless controller with 4.3 mW Bluetooth output power, 72% above the original 2.5 mW DualSense.",
+    "keyTakeaways": [
+      "Sony Group Corporation received FCC Equipment Authorization AK8CFIZCT3 for model CFI-ZCT3 on December 21, 2026.",
+      "Peak conducted Bluetooth output power climbs 72% from 2.5 mW on the original CFI-ZCT1 DualSense to 4.3 mW across 2402 to 2480 MHz.",
+      "Internal photos, external images, and user manuals remain under short-term FCC confidentiality through June 20, 2027."
+    ],
+    "body": [
+      "Sony Group Corporation secured U.S. Federal Communications Commission clearance on December 21, 2026, for an unannounced PlayStation wireless controller revision carrying model number CFI-ZCT3 under FCC ID AK8CFIZCT3. The equipment grant shows peak conducted Bluetooth output power rising to 4.3 milliwatts across the standard 2402 to 2480 MHz band, a 72% jump over the 2.5 mW radio output listed on the original 2020 CFI-ZCT1 DualSense.",
+      "The CFI-ZCT3 designation follows Sony's established PlayStation 5 controller lineage after the original CFI-ZCT1 and the later CFI-ZCT2 revision. Stronger conducted radio output typically improves wireless link stability across living-room interference or longer seating distances, though the public FCC filing lists the hardware only as a wireless controller and does not disclose battery capacity or input sensor parts.",
+      "Sony requested short-term confidentiality for the controller's external photos, internal circuit-board images, test setup shots, and user manual until June 20, 2027. That embargo sets an upper limit on how long regulatory photos can stay hidden from public inspection, rather than acting as a confirmed retail launch date.",
+      "While players have speculated about whether a new DualSense hardware revision could introduce magnetic Hall effect or tunnel magnetoresistance analog sticks to address stick drift, the FCC paperwork confirms only the radio-frequency grant and output power increase. Buyers shopping for PlayStation 5 accessories should check model codes on retail packaging, and can browse GadgetQuant /guides/ and /news/ for earlier coverage of Sony hardware revisions."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FCC radio filing comparison: DualSense CFI-ZCT1 vs. CFI-ZCT3",
+          "headers": [
+            "Model",
+            "FCC ID",
+            "Frequency Band",
+            "Peak Output Power",
+            "Photo Confidentiality"
+          ],
+          "rows": [
+            [
+              "CFI-ZCT1 (2020 launch)",
+              "AK8CFIZCT1",
+              "2402-2480 MHz",
+              "2.5 mW",
+              "Expired"
+            ],
+            [
+              "CFI-ZCT3 (2026 filing)",
+              "AK8CFIZCT3",
+              "2402-2480 MHz",
+              "4.3 mW (+72%)",
+              "Ends June 20, 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCC OET Equipment Authorization Search (Grantee AK8, Product CFIZCT3)",
+        "url": "https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm"
+      },
+      {
+        "label": "FCC ID AK8CFIZCT3 Filing Record (Sony Group Corporation CFI-ZCT3)",
+        "url": "https://fccid.io/AK8CFIZCT3"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: InclusiveGameLab, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:PS5_Controller_7.jpg"
+    }
+  },
+  {
+    "slug": "hijacked-opnsense-firewall-scanned-351000-wordpress-sites",
+    "title": "Hijacked OPNsense Firewall Scanned 351,000 WordPress Sites via Plugins",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/hijacked-opnsense-firewall-scanned-351000-wordpress-sites.jpg",
+    "imageAlt": "Rack-mounted network firewall appliance with lit Ethernet status LEDs and patch cables",
+    "excerpt": "Censys found attackers hijacked an Indonesian university OPNsense firewall to scan over 351,000 WordPress sites for plugin upload flaws and drop web shells.",
+    "keyTakeaways": [
+      "Censys researchers traced an active WordPress exploitation campaign since December 22, 2026 to a compromised FreeBSD OPNsense firewall on an Indonesian university network.",
+      "One scan alone targeted more than 351,000 sites for Contact Form 7 upload flaws (CVE-2026-5718), alongside 54,029 Forminator targets and 24,995 File Manager checks.",
+      "An exposed working directory left 1,100+ files online, including scanners referencing OpenCode AI coding tool paths and Alfa Team web shell callbacks via Telegram."
+    ],
+    "body": [
+      "Threat intelligence researchers at Censys disclosed that an attacker hijacked a FreeBSD-based OPNsense firewall belonging to an Indonesian university network (IP addresses 103.69.197.43 and 103.69.197.44) and turned it into an automated WordPress exploitation hub starting around December 22, 2026. The compromised gateway hosted staging directories, scanning binaries, and callback listeners used to hunt down unpatched file-upload plugins across hundreds of thousands of websites.",
+      "According to Censys researchers Andrew Northern and Mark Ellzey, the operator left their working directory exposed to the public internet with more than 1,100 files inside. Logs and target lists inside that directory showed a single sweep hitting over 351,000 WordPress sites for the Drag and Drop Multiple File Upload for Contact Form 7 plugin (CVE-2026-5718), plus separate scans of 54,029 Forminator targets (CVE-2026-15748) and 24,995 File Manager instances.",
+      "In total, the operator's toolkit targeted roughly 14 flaws, including CVE-2026-0740 in Ninja Forms, CVE-2026-13001 in Podlove Podcast Publisher, CVE-2026-18351 in Elementor Forms uploads, and CVE-2026-32475. Censys also observed temporary paths from the OpenCode AI coding agent embedded inside seven of 15 compiled scanner binaries, indicating rapid AI-assisted script assembly. Successful exploits dropped the Alfa Team web shell for persistent remote code execution and sent alerts back via Telegram, with Censys confirming active web shells on at least six sites.",
+      "WordPress site operators and network defenders running OPNsense perimeter firewalls should immediately audit firewall admin interfaces to ensure management ports are not exposed to the public internet, update all form and file-upload plugins to patched 2026 releases, and inspect web roots for unauthorized PHP backdoors. Readers tracking active plugin and hardware exploitation waves can follow ongoing advisories in the GadgetQuant /security/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Major WordPress upload plugin sweeps logged by Censys",
+          "headers": [
+            "Target Plugin",
+            "Tracked CVE",
+            "Sites Scanned",
+            "Payload Goal"
+          ],
+          "rows": [
+            [
+              "Contact Form 7 Multi-Upload",
+              "CVE-2026-5718",
+              "351,000+",
+              "Alfa Team web shell"
+            ],
+            [
+              "Forminator",
+              "CVE-2026-15748",
+              "54,029",
+              "Alfa Team web shell"
+            ],
+            [
+              "File Manager",
+              "Multiple upload flaws",
+              "24,995",
+              "Alfa Team web shell"
+            ],
+            [
+              "Ninja Forms",
+              "CVE-2026-0740",
+              "Targeted in 14-flaw kit",
+              "Arbitrary file upload"
+            ],
+            [
+              "Elementor Forms Upload",
+              "CVE-2026-18351",
+              "Targeted in 14-flaw kit",
+              "Arbitrary file upload"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Censys ARC: Operator Mass-Exploits WordPress File Upload Plugins From a University Firewall",
+        "url": "https://censys.com/operator-mass-exploits-wordpress-file-upload-plugins-from-a-university-firewall/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg"
+    }
+  },
+  {
+    "slug": "mesa-27-0-deletes-123495-line-google-gfxstream-driver-for-venus",
+    "title": "Mesa 27.0 Deletes 123,495-Line Google GFXSTREAM Driver for Venus",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-27T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/mesa-27-0-deletes-123495-line-google-gfxstream-driver-for-ve.jpg",
+    "imageAlt": "Workstation motherboard with a discrete PCIe graphics card inside an open aluminum engineering chassis",
+    "excerpt": "Mesa maintainers merged merge request 47591 on Dec. 25, stripping 123,495 lines of Google GFXSTREAM code ahead of Mesa 27.0 to standardize on Venus.",
+    "keyTakeaways": [
+      "Mesa merged MR 47591 on December 25, 2026, deleting Google's GFXSTREAM Vulkan virtualization driver and trimming 123,495 lines of code before Mesa 27.0.",
+      "Author Mel Henning said promised convergence between GFXSTREAM and the in-tree Venus driver never happened, leaving two overlapping VM Vulkan drivers.",
+      "Virtual GPU forwarding inside mainline Mesa now consolidates on Venus over VirtIO-GPU and virglrenderer, while deprecation notices reach older stable branches."
+    ],
+    "body": [
+      "Mesa developers merged merge request 47591 on December 25, 2026, completely removing Google's GFXSTREAM Vulkan virtualization driver from mainline Mesa ahead of the Mesa 27.0 release. Authored by Mesa contributor Mel Henning, the cleanup strips 123,495 lines of code from the graphics stack after maintainers concluded the driver duplicated work already handled by Venus.",
+      "GFXSTREAM was originally upstreamed into Mesa roughly two years ago to serialize and forward guest Vulkan and graphics API calls to host GPUs across virtualized environments such as Android emulators, Windows, macOS, and Fuchsia. In parallel, Mesa already carried Venus, an active VirtIO-GPU and virglrenderer Vulkan virtualization driver backed by broader Linux virtual machine adoption.",
+      "Before deleting GFXSTREAM from main, Mesa maintainers backported deprecation warnings to stable release branches so downstream packagers and Android emulator builds have advance notice ahead of Mesa 27.0. Teams that still rely on the gfxstream guest driver will need to migrate virtual machine guests onto Venus or maintain GFXSTREAM out of tree.",
+      "For Linux desktop and cloud workstation users, consolidating around a single virtualized Vulkan path reduces maintenance drag across a release cycle that is also landing next-generation silicon enablement. Readers can track related driver changes in /news/mesa-27-0-gains-aco-shader-compiler-support-for-amd-rdna-5-graphics/ and browse chip benchmarks via /glossary/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "gfxstream is a bad fit for mesa and should be removed. My general sense of people's opinions is that it never really made sense to have two drivers doing roughly the same thing, and that gfxstream's promises of converging the two have not happened.",
+          "attribution": "Mel Henning",
+          "role": "Mesa Contributor, Merge Request !47591"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Mesa 27.0 virtualized Vulkan driver consolidation",
+          "headers": [
+            "Driver",
+            "Primary Origin",
+            "Mesa 27.0 Status",
+            "Code Impact",
+            "Target Stack"
+          ],
+          "rows": [
+            [
+              "GFXSTREAM",
+              "Google",
+              "Removed (Dec 25, 2026)",
+              "-123,495 lines",
+              "Android Emulator / cross-OS"
+            ],
+            [
+              "Venus",
+              "Mesa / Collabora / Google",
+              "Active sole in-tree driver",
+              "Retained",
+              "VirtIO-GPU + virglrenderer"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mesa GitLab Merge Request !47591 (Delete gfxstream)",
+        "url": "https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/47591"
+      },
+      {
+        "label": "Phoronix: Google's GFXSTREAM Driver Removed From Mesa",
+        "url": "https://www.phoronix.com/news/Google-GFXSTREAM-Removed-Mesa"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Real cybertube, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CausticOneCards.jpg"
+    }
+  },
+  {
+    "slug": "omarchy-automates-snapdragon-x2-firmware-setup-on-zenbook-a16",
+    "title": "Omarchy Automates Snapdragon X2 Firmware Setup on Zenbook A16",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/omarchy-automates-snapdragon-x2-firmware-setup-on-zenbook-a1.jpg",
+    "imageAlt": "Thin aluminum laptop running a tiled Linux desktop beside a USB flash drive on a wooden desk",
+    "excerpt": "Omarchy Linux eliminates the Windows partition requirement on Snapdragon X2 laptops like the ASUS Zenbook A16 by extracting vendor driver packages via 7-Zip.",
+    "keyTakeaways": [
+      "Omarchy Linux introduced the asus-zenbook-a16-firmware package for Qualcomm Snapdragon X2 Elite Extreme laptops (ASUS Zenbook A16 UX3607OA).",
+      "Instead of forcing users to keep a Windows 11 ARM partition for qcom-firmware-extract, Omarchy fetches ASUS's driver executable and unpacks blobs via 7-Zip.",
+      "The automated workflow enables Wi-Fi, Adreno graphics, DSP audio, and battery reporting on a fully wiped drive without manual Windows harvesting."
+    ],
+    "body": [
+      "Omarchy Linux has removed one of the biggest friction points of installing Linux on Qualcomm Snapdragon laptops by automating proprietary firmware extraction on the Snapdragon X2 Elite Extreme-powered ASUS Zenbook A16 (UX3607OA). Highlighted in Phoronix's December 26 hardware review alongside Omarchy's v4.6.3 release cycle, the new asus-zenbook-a16-firmware package lets buyers wipe Windows 11 ARM from their SSD completely and still get working Wi-Fi, Adreno graphics, DSP audio, and battery sensors.",
+      "On distributions such as Ubuntu and Debian, installing Linux on Snapdragon X laptops has typically forced owners to keep a Windows partition intact because PC makers rarely push model-specific binary blobs upstream to linux-firmware.git. Users had to mount the Windows DriverStore, sometimes after unlocking BitLocker, and run qcom-firmware-extract to harvest GPU zap shaders and wireless firmware.",
+      "Omarchy bypasses that Windows partition tax by downloading the official Windows driver executable directly from ASUS servers during setup and unpacking the needed firmware files programmatically with 7-Zip. Paired with the distro's Snapdragon-focused ISO, linux-omarchy kernel patches, and Hyprland desktop configuration, owners boot directly into a working ARM64 desktop.",
+      "For Linux laptop buyers evaluating Qualcomm's second-generation laptop silicon, automated firmware packaging makes single-boot Linux practical without sacrificing half an NVMe drive to an unused Windows recovery image. Readers can follow Qualcomm hardware coverage on our /companies/qcom/ and compare OS updates in /news/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Snapdragon X2 Linux firmware setup: Traditional vs. Omarchy",
+          "headers": [
+            "Setup Step",
+            "Traditional Ubuntu / Debian",
+            "Omarchy (Zenbook A16)"
+          ],
+          "rows": [
+            [
+              "Windows 11 ARM Partition",
+              "Must remain on SSD",
+              "Optional (full wipe supported)"
+            ],
+            [
+              "Firmware Source",
+              "Local Windows DriverStore",
+              "Direct ASUS driver download"
+            ],
+            [
+              "Extraction Tool",
+              "qcom-firmware-extract",
+              "Automated 7-Zip package"
+            ],
+            [
+              "Hardware Blobs",
+              "Wi-Fi, GPU, DSP audio",
+              "Wi-Fi, Adreno, DSP, battery"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Phoronix: Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+        "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2"
+      },
+      {
+        "label": "GitHub: omacom/omarchy v4.6.3 Release",
+        "url": "https://github.com/omacom/omarchy/releases/tag/v4.6.3"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Intel Free Press, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asus_UX_31_Ultrabook_PC.jpg"
+    }
+  },
+  {
+    "slug": "counterpoint-forecasts-50-million-recycled-memory-phones-in-2027",
+    "title": "Counterpoint Forecasts 50 Million Recycled-Memory Phones in 2027",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-27T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/counterpoint-forecasts-50-million-recycled-memory-phones-in-.jpg",
+    "imageAlt": "Disassembled smartphone circuit boards and reballed memory chips on a blue anti-static workbench mat",
+    "excerpt": "Counterpoint Research projects new smartphones built with harvested, reballed memory chips will jump from 20 million in 2026 to over 50 million in 2027.",
+    "keyTakeaways": [
+      "Counterpoint Research estimates smartphones shipped with recycled memory will jump from roughly 20 million units in 2026 (1.9% share) to over 50 million in 2027 (4.9% share).",
+      "Harvested LPDDR4 DRAM, eMMC, and UFS NAND pulled from used phone mainboards offer a 40% to 60% cost edge over new memory contract prices.",
+      "Adoption remains concentrated in budget and entry-level smartphones while tier-1 brands weigh batch quality variations and lack of buyer disclosure."
+    ],
+    "body": [
+      "Global smartphone shipments built with recycled memory chips are forecast to more than double from roughly 20 million units in 2026 to over 50 million units in 2027, according to a December 2026 report from Counterpoint Research. That surge lifts recycled DRAM and NAND from 1.9% of worldwide smartphone shipments in 2026 to 4.9% in 2027 as an AI-driven memory crunch squeezes budget phone margins.",
+      "Because memory makers are prioritizing higher-margin server DRAM and high-bandwidth memory for data centers, entry-level smartphone builders face steep bill-of-materials inflation. Counterpoint found that memory chips harvested from discarded phone mainboards, then cleaned, tested, and reballed, carry a 40% to 60% cost advantage over new LPDDR4, eMMC, and UFS contract pricing.",
+      "Unlike factory-new silicon, recycled memory enters supply chains through grey-market loops with short visibility and uneven batch-to-batch wear, keeping tier-1 flagship makers cautious over warranty risk. For budget buyers, the lack of mandatory component disclosure means a brand-new low-cost handset may already rely on second-hand flash or RAM under the hood, echoing similar flash-wear concerns tracked in /news/android-handhelds-ship-with-up-to-60-percent-flash-wear-from-reused-ufs/.",
+      "Readers monitoring how memory inflation is reshaping consumer device pricing can also review /news/european-black-friday-smartphone-sales-drop-16-percent-on-memory-costs/ or compare silicon margins across major hardware suppliers on GadgetQuant /companies/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Global Smartphones Shipping With Recycled Memory (Millions)",
+          "categories": [
+            "2026 (1.9% share)",
+            "2027F (4.9% share)"
+          ],
+          "series": [
+            {
+              "name": "Shipments (Million Units)",
+              "data": [
+                20,
+                50
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Counts global smartphone unit shipments built with harvested, reballed DRAM/NAND; 2027 forecast is 50M+. Source: Counterpoint Research (Dec 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Recycled DRAM is already a multi-million-unit market, far larger than the few million units initially assumed. Supply is hard to trace because suppliers deliberately keep a low profile, and much of it moves through grey-market loops where chips change hands several times before they reach a production line. What has changed in recent months is the intent at the OEM level. Some OEMs are now actively building scenarios around recycled memory, including some first-time entrants.",
+          "attribution": "MS Hwang",
+          "role": "Research Director, Counterpoint Research"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Counterpoint Research: Refurbished Memory to Power Over 50 Million Smartphones in 2027",
+        "url": "https://www.counterpointresearch.com/insights/counterpoint-refurbished-memory-to-power-over-50-million-smartphones-in-2027/"
+      },
+      {
+        "label": "EE Times Asia: Recycled Memory Adoption in Smartphones",
+        "url": "https://www.eetasia.com/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 2x910, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:NAND_Flash.jpg"
+    }
+  },
+  {
     "slug": "amd-rules-out-video-bios-patches-for-radeon-rx-5000-and-6000-cards",
     "title": "AMD Rules Out Video BIOS Patches for Radeon RX 5000 and 6000 Cards",
     "category": "Device Security",
@@ -25291,6 +25957,196 @@
               "date": "Dec 24, 2026",
               "title": "Exploit and code published",
               "detail": "Kim's write-up and proof of concept show root on a 2017-era Debian kernel running nginx."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "cisa-flagged-383-actively-exploited-flaws-in-2026-up-56-percent-on-2025",
+    "title": "CISA flagged 383 actively exploited flaws in 2026, up 56% on 2025",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T10:01:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cisa-flagged-383-actively-exploited-flaws-in-2026-up-56-perc.jpg",
+    "imageAlt": "A dark metal wall of red warning lights arranged in columns that grow taller from left to right, like a rising bar chart",
+    "excerpt": "The US cybersecurity agency added 383 flaws to its list of bugs that attackers are actively exploiting in 2026, up from 245 last year, according to our count of its catalog. December alone brought 57, the most of any month, and Microsoft led all vendors with 46.",
+    "keyTakeaways": [
+      "CISA's Known Exploited Vulnerabilities catalog gained 383 entries in 2026 through its December 23 update, up 56% from 245 in all of 2025 and roughly double 2024's 186, by GadgetQuant's count of the official feed.",
+      "The pace picked up through the year: 146 additions in January to June, then 237 in July to December. December's 57 is the highest monthly total in the three years we counted.",
+      "Microsoft had the most entries with 46, followed by Cisco (24), Apple and Mitel (13 each), and Google and Fortinet (11 each). CISA marks 30 of the 2026 entries as known to be used in ransomware campaigns.",
+      "Most of the flaws are new. 276 of the 383 carry 2026 CVE numbers, but 46 date from 2023 or earlier, so old, unpatched bugs are still being exploited."
+    ],
+    "body": [
+      "Attackers had a busy year. CISA, the US Cybersecurity and Infrastructure Security Agency, added 383 vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog in 2026, according to a GadgetQuant count of the agency's public data feed as of its December 23 update. That compares with 245 additions in 2025 and 186 in 2024, a 56% jump in one year.",
+      "The KEV catalog is CISA's list of security flaws with reliable evidence that attackers are already using them. A bug only goes on the list when it has a CVE number, has been exploited in the wild, and has a clear fix or mitigation. US federal civilian agencies have to patch listed flaws by a set deadline, and many companies use the list to decide what to fix first. For everyone else it works as a running tally of which bugs are being used against real people right now.",
+      "The rise wasn't steady. Additions ran at 17 to 31 a month for most of the first half, then climbed: 43 in September, 44 in November and 57 in December, the biggest month in the three years we counted. December was lifted by a 22-entry batch on December 16 alone. In all, 146 flaws were added in January to June and 237 in July to December.",
+      "Microsoft topped the vendor list again with 46 entries, including 16 for Windows and others for SharePoint, Office, Exchange and Defender. Cisco followed with 24. Apple and the business phone maker Mitel had 13 each, and Google and Fortinet had 11 each, with Google's mostly in Chrome and its V8 JavaScript engine. Linux kernel flaws accounted for 10.",
+      "For most people, the practical lesson is about updates. Apple's and Google's entries are the bugs behind those \"exploited in the wild\" notes in iPhone, Mac and Chrome security updates, which are the ones worth installing the day they arrive. CISA marks 30 of this year's entries as known to have been used in ransomware attacks.",
+      "Most of what CISA added was new. 276 of the 383 entries have 2026 CVE numbers, meaning they were catalogued this year. Another 46 date from 2025 and 15 from 2024, and 46 go back to 2023 or earlier, a reminder that unpatched systems stay targets long after a fix ships.",
+      "A note on the numbers: CISA occasionally edits or removes entries, so other tallies may differ by a few. Ours counts the date each entry was added in the catalog as published on December 23, 2026, the most recent update. CISA usually slows down over the holidays, but any additions before December 31 would push the total higher."
+    ],
+    "sources": [
+      {
+        "label": "CISA: Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "CISA KEV data feed (JSON), catalog version 2026.12.23",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Flaws added to CISA's exploited-vulnerabilities list, by month",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                14,
+                27,
+                32,
+                15,
+                24,
+                20,
+                20,
+                15,
+                16,
+                31,
+                11,
+                20
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                17,
+                28,
+                26,
+                31,
+                21,
+                23,
+                26,
+                31,
+                43,
+                36,
+                44,
+                57
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "GadgetQuant count of dateAdded in the CISA KEV JSON feed, catalog version 2026.12.23. December 2026 runs through Dec 23. Totals: 245 in 2025, 383 in 2026."
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Vendors with the most 2026 additions",
+          "categories": [
+            "Microsoft",
+            "Cisco",
+            "Apple",
+            "Mitel",
+            "Google",
+            "Fortinet",
+            "Linux"
+          ],
+          "series": [
+            {
+              "name": "Entries",
+              "data": [
+                46,
+                24,
+                13,
+                13,
+                11,
+                11,
+                10
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "GadgetQuant count of 2026 entries by vendorProject in the CISA KEV feed, through Dec 23, 2026."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "windows-3-1-source-code-leaks-online-34-years-after-its-release",
+    "title": "Windows 3.1 source code leaks online 34 years after its release",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T16:41:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/windows-3-1-source-code-leaks-online-34-years-after-its-rele.jpg",
+    "imageAlt": "A beige early-1990s desktop PC and CRT monitor showing blurred green code, with floppy disks and a CD on a wooden desk",
+    "excerpt": "A CD image holding what appears to be the source code for Windows 3.1 was posted to the Internet Archive on Christmas Day. It seems to come from an IBM developer disc for OS/2, and hobbyists say they have already built and booted it.",
+    "keyTakeaways": [
+      "An Internet Archive upload dated December 25 contains a raw dump of a CD described as source code for IBM's OS/2 2.x version of Windows 3.1. The disc itself is dated July 1997.",
+      "Tom's Hardware says the tree looks like a largely unmodified Windows 3.1 source snapshot from March 1992, and at least two developers have posted guides to compiling and booting it.",
+      "IBM had the code because it licensed Windows from Microsoft so OS/2 could run Windows 3.x apps, a feature called WIN-OS/2.",
+      "Programmers' comments in the code, including profanity and jokes about Bill Gates and Gabe Newell, have drawn most of the attention. Windows 3.1 is long out of support, so the leak's security impact is minimal."
+    ],
+    "body": [
+      "The source code for Windows 3.1, one of Microsoft's most important early releases, has turned up online. A CD image posted to the Internet Archive on December 25 is described by its uploader as a \"raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.\" The item's metadata dates the disc to July 19, 1997.",
+      "Tom's Hardware, which looked through the files, says the disc appears to hold a largely unmodified Windows 3.1 source tree from March 1992, a month before the product's launch. It describes the disc as most likely a developer copy rather than anything IBM sold. Where it came from, and who held it for nearly 30 years, isn't known.",
+      "Why would IBM have Windows source code at all? In the early 1990s Microsoft and IBM were partners. IBM licensed Windows code so its OS/2 operating system could run Windows 3.x programs in a compatibility layer called WIN-OS/2, which was one of OS/2's main selling points against Windows itself. The partnership collapsed soon after, but the code stayed on IBM's development discs.",
+      "The code works, too. Tom's Hardware reports that at least two developers have already posted guides to compiling the leaked source and booting the result, one of them using the DOSBox-X emulator to run builds in a few minutes. That makes the leak a potential gift to retro-computing fans and software historians, who have long had to piece together how early Windows worked from disassembly and old documentation.",
+      "Most of the online attention has gone to the programmers' comments. Tom's Hardware says it verified profane remarks in assembly files and a note in the Write word processor's clipboard code about being \"as sneaky as gaben,\" an apparent reference to Valve founder Gabe Newell, who worked at Microsoft at the time. A WinHelp test file of more than 158,000 characters is packed with in-jokes, including gags about Bill Gates and 1990s tabloid headlines.",
+      "There is little practical risk for anyone today. Windows 3.1 has been unsupported for decades and runs almost nowhere outside emulators and museum machines. The code is still Microsoft's copyrighted property, though, and leaked Windows source has been pulled from public sites before. We found no public comment from Microsoft or IBM on the upload, which was still online when we checked on December 27."
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: 34-year-old Windows 3.1 source code leaks",
+        "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How a 1992 source tree reached the internet",
+          "items": [
+            {
+              "date": "Mar 1992",
+              "title": "Source snapshot",
+              "detail": "The leaked tree appears to date from about a month before launch, per Tom's Hardware."
+            },
+            {
+              "date": "Apr 1992",
+              "title": "Windows 3.1 launches",
+              "detail": "Microsoft releases Windows 3.1. IBM licenses Windows code for OS/2's WIN-OS/2 layer."
+            },
+            {
+              "date": "Jul 19, 1997",
+              "title": "CD pressed",
+              "detail": "The date on the IBM OS/2 2.x developer disc that holds the code."
+            },
+            {
+              "date": "Dec 25, 2026",
+              "title": "Posted to the Internet Archive",
+              "detail": "A raw CD image appears online. Developers soon publish guides to building and booting it."
             }
           ]
         }
