@@ -1,5 +1,462 @@
 [
   {
+    "slug": "amd-rules-out-video-bios-patches-for-radeon-rx-5000-and-6000-cards",
+    "title": "AMD Rules Out Video BIOS Patches for Radeon RX 5000 and 6000 Cards",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T05:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/amd-rules-out-video-bios-patches-for-radeon-rx-5000-and-6000.jpg",
+    "imageAlt": "AMD Radeon RX 6900 XT reference desktop graphics card",
+    "excerpt": "AMD disclosed 38 Video BIOS and bootloader flaws across two bulletins, patching Radeon RX 7000 GPUs while leaving RX 5000 and RX 6000 cards permanently unpatched.",
+    "keyTakeaways": [
+      "Bulletins AMD-SB-6017 (24 CVEs) and AMD-SB-6023 (14 CVEs) cover 38 unique GPU bootloader and AMD Secure Processor flaws, led by CVSS 8.5 out-of-bounds write CVE-2023-20502.",
+      "Radeon RX 6000 (23 listed CVEs) and RX 5000 (13 listed CVEs) receive 'No fix planned' because of insufficient SRAM or lack of post-manufacturing flash update support.",
+      "Radeon RX 7000 and PRO W7000 owners can patch 22 affected CVEs using the AMD Radeon Firmware Updater or add-in board partner utilities."
+    ],
+    "body": [
+      "AMD has published two security bulletins, AMD-SB-6017 and AMD-SB-6023, detailing 38 unique vulnerabilities in the Video BIOS (VBIOS), Video Boot Loader (VBL), and AMD Secure Processor (ASP) firmware across its Radeon graphics and Instinct accelerator lineups. While AMD released firmware mitigations for newer RDNA 3 cards, the company confirmed that older Radeon RX 5000 (RDNA 1) and Radeon RX 6000 (RDNA 2) desktop and workstation GPUs will receive no patches.",
+      "In AMD-SB-6017 (24 CVEs), AMD lists 19 vulnerabilities affecting Radeon RX 6000 cards and 11 affecting RX 5000 cards, including high-severity ASP bootloader flaws CVE-2023-20537 (CVSS 8.4) and CVE-2023-20536 (CVSS 8.3). In AMD-SB-6023 (14 CVEs), AMD lists four more flaws on RX 6000 and two on RX 5000, led by CVSS 8.5 Video Boot Loader out-of-bounds write CVE-2023-20502. Every RX 5000 and RX 6000 entry is marked 'No fix planned,' with AMD citing two hardware limits: 'Post manufacturing firmware update capability not available' and 'Insufficient SRAM available for data table copy.'",
+      "Older Radeon RX Vega and Radeon PRO VII products are likewise listed with no fixes planned because both lines have reached End of Security Support. By contrast, Radeon RX 7000 Series and Radeon PRO W7000 Series owners can mitigate 22 affected CVEs across the two advisories: 10 in AMD-SB-6017 and 12 in AMD-SB-6023. AMD-built reference cards use the AMD Radeon Firmware Updater tool, while custom partner cards require VBIOS update packages from board makers such as ASUS, Gigabyte, MSI, PowerColor, Sapphire, or XFX.",
+      "Practical risk for home desktop gamers remains bounded by access requirements. Nearly all 38 CVEs carry local or physical attack vectors (AV:L or AV:P) and require high privileges (PR:H), meaning an attacker would already need administrator or root control, or physical access to SPI flash, to tamper with bootloader memory or bypass signature checks. Three of the earlier flaws in AMD-SB-6017 (CVE-2021-26389, CVE-2021-26394, and CVE-2021-26395) were credited to Lucas Bouillot of Apple's Media Products RedTeam.",
+      "For multi-tenant GPU servers, workstations, and shared PCs where unpatched RDNA 1 or RDNA 2 cards remain deployed, system administrators should enforce strict OS privilege separation, enable Secure Boot and BIOS/UEFI SPI-flash protections, and restrict physical PCIe access. You can track ongoing firmware and hardware advisories in our /security/ and check AMD's corporate profile on /companies/amd/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AMD Radeon GPU generations affected by AMD-SB-6017 and AMD-SB-6023",
+          "headers": [
+            "GPU Family",
+            "SB-6017 CVEs",
+            "SB-6023 CVEs",
+            "Total CVEs",
+            "Mitigation Status"
+          ],
+          "rows": [
+            [
+              "Radeon RX 7000 (RDNA 3)",
+              "10",
+              "12",
+              "22",
+              "Patched via Firmware Updater / AIB"
+            ],
+            [
+              "Radeon RX 6000 (RDNA 2)",
+              "19",
+              "4",
+              "23",
+              "No fix planned (SRAM / flash limit)"
+            ],
+            [
+              "Radeon RX 5000 (RDNA 1)",
+              "11",
+              "2",
+              "13",
+              "No fix planned (SRAM / flash limit)"
+            ],
+            [
+              "Radeon RX Vega / PRO VII",
+              "1",
+              "0",
+              "1",
+              "No fix planned (End of Support)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMD Product Security Bulletin AMD-SB-6017",
+        "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6017.html"
+      },
+      {
+        "label": "AMD Product Security Bulletin AMD-SB-6023",
+        "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6023.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Verte95, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AMD_RX_6900XT_.jpg"
+    }
+  },
+  {
+    "slug": "mesa-27-0-gains-aco-shader-compiler-support-for-amd-rdna-5-graphics",
+    "title": "Mesa 27.0 Gains ACO Shader Compiler Support for AMD RDNA 5 Graphics",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-27T05:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/mesa-27-0-gains-aco-shader-compiler-support-for-amd-rdna-5-g.jpg",
+    "imageAlt": "Liquid-cooled GPU compute blade hardware module",
+    "excerpt": "AMD engineer Mengyang Liu landed initial ACO shader compiler support for GFX13 (RDNA 5) in Mesa 27.0, building on Linux patches revealing doubled SGPRs and 50% larger LDS.",
+    "keyTakeaways": [
+      "AMD engineer Mengyang Liu merged initial GFX13 enablement into Mesa's ACO shader compiler, which powers RADV Vulkan and RadeonSI OpenGL by default.",
+      "The first wave of GFX13 code lands in Mesa 27.0 in Q1 2027, with optimization scheduled across Mesa 27.1 and 27.2 before RDNA 5 hardware arrives later in 2027.",
+      "Earlier Mesa 27.0 GFX13 patches confirmed 32 compute user SGPRs (up from 16) and 96 KB max LDS per compute unit (up from 64 KB)."
+    ],
+    "body": [
+      "AMD has landed initial enablement of its next-generation GFX13 (RDNA 5) graphics architecture inside Mesa's ACO shader compiler, according to code merged on December 26 for the upcoming Mesa 27.0 release. Written by AMD engineer Mengyang Liu, the patches bring up Valve-originated ACO shader compilation for GFX13 alongside the RADV Vulkan and RadeonSI OpenGL drivers.",
+      "Because ACO serves as the default shader compiler for both RADV and RadeonSI on Linux, landing instruction and compiler support early is critical for day-one gaming and compute readiness. The initial GFX13 bring-up will ship in Mesa 27.0 in Q1 2027, with further tuning and bug fixes planned for Mesa 27.1 and 27.2 ahead of expected RDNA 5 consumer graphics cards in the second half of 2027.",
+      "The ACO milestone follows a series of December Linux driver drops across the AMDGPU LLVM compiler backend, AMDGPU kernel patches (including DCN6 display blocks), and Mesa core register definitions. Earlier Mesa 27.0-devel commits for GFX13 revealed notable hardware changes over RDNA 4 (GFX12) and earlier architectures: compute shaders gain 32 user Scalar General-Purpose Registers (SGPRs), double the 16 available previously.",
+      "Local memory capacity also expands for compute workloads. GFX13 increases maximum Local Data Share (LDS) size by 50% to 96 KB per compute unit (CU) and 192 KB per Workgroup Processor (WGP), up from 64 KB per CU on current AMD GPUs. In addition, Mesa's cache flags treat the Graphics L2 cache as 'far' on GFX13, removing prior Memory Attached Last Level Cache (MALL) handling in that path.",
+      "Together with Linux 7.5 scheduler and memory optimizations already covered in /news/linux-7-5-deletes-67-lines-to-boost-amd-zen-1-to-zen-4-memory-by-8-percent/, AMD's early upstreaming signals an unusually long open-source runway before RDNA 5 silicon reaches retail shelves. Readers can compare AMD's R&D scale against GPU rivals on /companies/amd/ and /companies/nvda/."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Confirmed GFX13 (RDNA 5) architectural shifts in Mesa 27.0 vs prior AMD GPUs",
+          "headers": [
+            "Feature",
+            "Prior Gen (up to GFX12)",
+            "GFX13 (RDNA 5)",
+            "Linux Stack Status"
+          ],
+          "rows": [
+            [
+              "Compute User SGPRs",
+              "16 registers",
+              "32 registers",
+              "Merged in Mesa 27.0"
+            ],
+            [
+              "Max LDS per Compute Unit",
+              "64 KB",
+              "96 KB (+50%)",
+              "Merged in Mesa 27.0"
+            ],
+            [
+              "Max LDS per Workgroup Processor",
+              "64 KB",
+              "192 KB",
+              "Merged in Mesa 27.0"
+            ],
+            [
+              "ACO Shader Compiler",
+              "Supported",
+              "Initial enablement",
+              "Merged Dec 26 (Mesa 27.0)"
+            ],
+            [
+              "Graphics L2 / MALL Handling",
+              "Standard / MALL",
+              "L2 flagged 'far', no MALL",
+              "Merged in Mesa 27.0"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Phoronix (Mesa ACO Compiler AMD GFX13 / RDNA5 Enablement)",
+        "url": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement"
+      },
+      {
+        "label": "Phoronix (AMD GFX13 Mesa 27.0 Register and LDS Details)",
+        "url": "https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Steve Jurvetson, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_(54685994424).jpg"
+    }
+  },
+  {
+    "slug": "micron-q1-revenue-jumps-366-percent-to-63-6b-as-client-margins-hit-90",
+    "title": "Micron Q1 Revenue Jumps 366% to $63.6B as Client Margins Hit 90%",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-27T05:39:00Z",
+    "readTime": "5 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/micron-q1-revenue-jumps-366-percent-to-63-6b-as-client-margi.jpg",
+    "imageAlt": "Micron Technology semiconductor fabrication facility in Taichung, Taiwan",
+    "excerpt": "Micron SEC filings show fiscal Q1 2027 revenue hit $63.61 billion (+366% YoY) with 86.7% GAAP gross margin, while Mobile and Client memory margins surged to 90%.",
+    "keyTakeaways": [
+      "Fiscal Q1 2027 revenue (ended Dec 3, 2026) reached $63,613 million ($63.61 billion), up 366% from $13,643 million a year ago, with $47.21 billion in GAAP net income.",
+      "Mobile and Client Business Unit revenue rose to $13,485 million at a 90% gross margin (up from 54% a year earlier), explaining steep DRAM and NAND cost pressure on PCs and phones.",
+      "Micron guided Q2 FY2027 revenue to $68.0 billion (+/- $1.5 billion) at roughly 87% gross margin and boosted its share buyback authorization by $36.0 billion."
+    ],
+    "body": [
+      "Micron Technology reported $63,613 million ($63.61 billion) in revenue for the first quarter of fiscal 2027 (ended December 3, 2026), a 366% jump from $13,643 million a year earlier and up 17.3% sequentially from $54,229 million in fiscal Q4 2026, according to its SEC Form 8-K and Form 10-Q filings. GAAP gross margin expanded to 86.7% ($55,165 million) from 56.0% a year ago, lifting GAAP net income to $47,211 million ($41.19 per diluted share).",
+      "For PC builders and smartphone shoppers, the sharpest number sits inside Micron's segment table. Mobile and Client Business Unit revenue reached $13,485 million in Q1 FY2027 (up from $4,255 million a year earlier), while segment gross margin surged from 54% to 90% and operating margin hit 89%. Core Data Center revenue rose nearly ninefold year over year to $20,892 million at a 90% gross margin, while Cloud Memory added $20,909 million at an 83% gross margin.",
+      "Cash generation followed the margin expansion. Micron posted $48,248 million in operating cash flow during the quarter, spent $11,733 million in net capital expenditures, and generated $36,515 million in adjusted free cash flow. Ending cash, marketable investments, and restricted cash reached $119.15 billion, prompting the board to approve a $36.00 billion increase in stock repurchase authorization alongside a $0.15 per share quarterly dividend payable January 13, 2027.",
+      "Management expects pricing and AI memory demand to stay tight into early 2027. Micron guided fiscal Q2 2027 revenue to $68.0 billion plus or minus $1.5 billion, gross margin to approximately 87%, and GAAP diluted EPS to $43.15 plus or minus $1.00. Those figures align with downstream device pressure documented in /news/european-black-friday-smartphone-sales-drop-16-percent-on-memory-costs/ and /news/sk-hynix-starts-mass-production-of-16gbps-8-high-32gb-hbm4e-memory/.",
+      "For hardware OEMs tracked on /companies/, 90% client memory gross margins mean DRAM and NAND contract costs remain a major drag on entry-level laptop and phone configurations. Buyers planning memory upgrades or new PC builds can compare component budgets on /calculators/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "bar",
+          "title": "Micron Quarterly Revenue and GAAP Net Income ($B)",
+          "categories": [
+            "Q1 FY2026",
+            "Q4 FY2026",
+            "Q1 FY2027"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                13.64,
+                54.23,
+                63.61
+              ]
+            },
+            {
+              "name": "GAAP Net Income",
+              "data": [
+                5.24,
+                37.7,
+                47.21
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Unaudited figures from Micron Q1 FY2027 Form 8-K Exhibit 99.1 (periods ended Nov 27, 2025; Sep 3, 2026; Dec 3, 2026)."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Micron Q1 FY2027 Business Unit Revenue and Margins",
+          "headers": [
+            "Business Unit",
+            "Q1 FY27 Rev",
+            "Q1 FY26 Rev",
+            "Gross Margin",
+            "Op Margin"
+          ],
+          "rows": [
+            [
+              "Cloud Memory",
+              "$20,909M",
+              "$5,284M",
+              "83%",
+              "78%"
+            ],
+            [
+              "Core Data Center",
+              "$20,892M",
+              "$2,379M",
+              "90%",
+              "86%"
+            ],
+            [
+              "Mobile and Client",
+              "$13,485M",
+              "$4,255M",
+              "90%",
+              "89%"
+            ],
+            [
+              "Automotive and Embedded",
+              "$8,323M",
+              "$1,720M",
+              "85%",
+              "83%"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Micron delivered record revenue and EPS in fiscal Q1, both exceeding the high end of our guidance ranges, and we expect another record quarter in fiscal Q2.",
+          "attribution": "Sanjay Mehrotra",
+          "role": "Chairman and CEO, Micron Technology"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR Form 8-K Exhibit 99.1 (Micron Q1 FY2027 Earnings Release)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+      },
+      {
+        "label": "SEC EDGAR Form 10-Q (Micron Quarter Ended Dec 3, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Thingreenline4546, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg"
+    }
+  },
+  {
+    "slug": "lg-redesigns-2027-smart-tv-home-screen-with-scrollable-feed-and-ai",
+    "title": "LG Redesigns 2027 Smart TV Home Screen With Scrollable Feed and AI",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-27T05:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/lg-redesigns-2027-smart-tv-home-screen-with-scrollable-feed-.jpg",
+    "imageAlt": "LG OLED television display showcasing smart TV hardware",
+    "excerpt": "LG unveiled webOS 27 ahead of CES 2027, shifting its Smart TV home screen to a continuous scrollable feed with 'Top Picks For You', Agentic AI, and Magic Remote games.",
+    "keyTakeaways": [
+      "webOS 27 debuts on LG's 2027 OLED and LCD TV lineup and will roll out later to older compatible TVs through the webOS ReNew program.",
+      "The new home screen replaces isolated app-hub loading with continuous scrolling, putting a 'Top Picks For You' row and an Agentic AI icon above streaming app tiles.",
+      "LG pairs personalization via LG Accounts and 'My Page' with expanded promoted content, Bloomberg video, and motion-controlled Magic Remote games like Color Block Jam."
+    ],
+    "body": [
+      "LG Electronics has unveiled a major overhaul of its Smart TV interface for 2027, previewing webOS 27 ahead of CES 2027. The redesigned webOS Home debuts on LG's 2027 OLED and LCD televisions before rolling out to older supported sets under the company's webOS ReNew upgrade program.",
+      "Central to webOS 27 is a shift away from jumping in and out of separate content hubs toward a continuous, mobile-style vertical scrolling feed that LG promises will scroll smoothly. On the updated homescreen, the main menu bar has been relocated, translucent hub tiles adopt softer layered styling, and a 'Top Picks For You' recommendation strip now sits prominently above the user's installed streaming apps.",
+      "Selecting a show or film inside the 'For You' area surfaces cast details, synopses, ratings, and which streaming platforms carry the title without opening each app first. LG also adds an Agentic AI shortcut on the homescreen alongside a dedicated AI button on the Magic Remote, plus Multi View support, expanded Bloomberg news video integration, and new motion-controlled games such as Rollic's Color Block Jam.",
+      "FlatpanelsHD's first-look analysis notes a familiar trade-off for buyers of high-end OLED televisions: while smoother scrolling fixes sluggish hub transitions, the new layout places even more promoted tiles and advertising above user-pinned apps and encourages LG Account sign-ins to customize 'My Page' and track viewing preferences.",
+      "Owners who prefer an ad-free, app-only interface can still bypass built-in smart TV shelves by routing inputs through an external streaming box or console. You can compare TV and display panel trends in our /guides/ and read about 2027 monitor advances in /news/samsung-display-will-show-a-1100hz-qd-oled-monitor-panel-at-ces-2027/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key interface changes from webOS 26 to webOS 27",
+          "headers": [
+            "Area",
+            "webOS 26",
+            "webOS 27",
+            "Reader Impact"
+          ],
+          "rows": [
+            [
+              "Home Navigation",
+              "Separate load-on-click hubs",
+              "Continuous scrollable feed",
+              "Faster browsing across categories"
+            ],
+            [
+              "Top Shelf",
+              "App row + hero banner",
+              "'Top Picks For You' above apps",
+              "Cross-service lookup + more promos"
+            ],
+            [
+              "AI Controls",
+              "Voice & search prompts",
+              "Agentic AI + dedicated remote key",
+              "Context-aware recommendations"
+            ],
+            [
+              "Personalization",
+              "Basic profile switcher",
+              "LG Account + customizable My Page",
+              "Cross-device sync + more telemetry"
+            ],
+            [
+              "Rollout",
+              "2026 & prior models",
+              "2027 TVs first, ReNew later",
+              "Older OLED/LCD updates follow"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "As we expand our partnerships across streaming, gaming, sports, news and new content formats, the new webOS Home brings these experiences together in one intuitive destination, making it easier for viewers to discover and explore what interests them.",
+          "attribution": "Chris Jo",
+          "role": "Head of the webOS Platform Business Center, LG Electronics"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FlatpanelsHD (LG Redesigns webOS Yet Again in 2027)",
+        "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797994382"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: LG전자, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:LG%EC%A0%84%EC%9E%90,_%EA%B9%9C%EB%B9%A1%EC%9E%84_%EC%97%86%EB%8A%94_55%EC%9D%B8%EC%B9%98_3D_OLED_TV_%EA%B3%B5%EA%B0%9C(2).jpg"
+    }
+  },
+  {
+    "slug": "passmark-memtest86-v12-cuts-ram-test-times-44-percent-from-windows",
+    "title": "PassMark MemTest86 V12 Cuts RAM Test Times 44% From Windows",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T05:39:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/passmark-memtest86-v12-cuts-ram-test-times-44-percent-from-w.jpg",
+    "imageAlt": "Desktop DDR5 memory modules installed for diagnostics testing",
+    "excerpt": "PassMark MemTest86 V12 (Build 1010) adds a free Windows Desktop launcher that eliminates bootable USB drives, cuts 32GB DDR5 pass 1 from 36 to 20 minutes, and adds Zen 6 and Nova Lake support.",
+    "keyTakeaways": [
+      "Free companion app MemTest86 Desktop 1.0 runs on 64-bit Windows 10 and 11 UEFI PCs, checking Secure Boot and BitLocker before rebooting outside the OS with no USB stick.",
+      "On PassMark's 32GB DDR5 test laptop, pass 1 fell 44% from 36 to 20 minutes (later passes 62 to 42 minutes), while dual-socket Xeon servers run 1.3x to 2x faster.",
+      "V12 adds four default fault tests (Tests 15-18), tests roughly 3% more RAM, always fails uncorrected ECC errors, and supports AMD Zen 6, Intel Panther Lake, and preliminary Nova Lake."
+    ],
+    "body": [
+      "PassMark has released MemTest86 Version 12.0 (Build 1010), pairing a rewritten scheduling engine with a new companion Windows application that removes the need to flash a bootable USB drive for routine RAM diagnostics. MemTest86 Desktop 1.0 is free for 64-bit Windows 10 and Windows 11 UEFI systems and checks Secure Boot, BitLocker, and USB input devices before rebooting to run tests outside Windows and returning an HTML report to the desktop.",
+      "Despite enabling four new default memory tests, V12 substantially cuts test duration through dynamic work stealing across heterogeneous performance and efficiency cores and NUMA-aware scheduling on multi-socket servers. On PassMark's 32GB DDR5 test laptop, pass 1 dropped 44% from 36 minutes to 20 minutes, while subsequent passes fell 32% from 62 minutes to 42 minutes. Dual-socket Intel Xeon systems ran 1.3x to 2x faster by testing local socket memory first.",
+      "The update also closes long-standing diagnostic blind spots. Four new tests (Tests 15 through 18) target byte-enable data masks, multi-core cache coherency contention, random-address bank conflicts, and unaligned cache-line straddling writes. MemTest86 estimates it now probes about 3% more RAM by sweeping smaller fragmented blocks, separates command/address (CA) parity errors from cell failures on registered DIMMs, and automatically fails any run with uncorrected ECC errors.",
+      "Hardware detection has been updated ahead of 2027 desktop and server launches. V12 adds ECC, timing, and error-decoding support for AMD Zen 6 and Intel Panther Lake, preliminary support for Intel Nova Lake, and module identification for AMD EPYC 9005 (Turin), Threadripper 9000, CAMM2, LPCAMM2, CUDIMM, and MRDIMM memory. Soldered laptop memory is now labeled by channel rather than nonexistent physical slots.",
+      "For PC builders troubleshooting instability on high-speed DDR5 kits or verifying new workstation memory, V12 also adds a high-DPI Modules view (press Space) that highlights the failing DIMM slot, plus a 95C thermal warning. Readers comparing workstation hardware can check vendor fundamentals on /companies/intc/ and /companies/amd/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "PassMark MemTest86 V12 (Build 1010) speedups and new diagnostic tests",
+          "headers": [
+            "Addition / Benchmark",
+            "Prior Behavior",
+            "MemTest86 V12",
+            "Primary Benefit"
+          ],
+          "rows": [
+            [
+              "32GB DDR5 Laptop (Pass 1)",
+              "36 minutes",
+              "20 minutes (-44%)",
+              "Faster initial fault detection"
+            ],
+            [
+              "32GB DDR5 Laptop (Pass 2+)",
+              "62 minutes",
+              "42 minutes (-32%)",
+              "Dynamic P-core/E-core scheduling"
+            ],
+            [
+              "Dual-Socket Xeon Server",
+              "Baseline",
+              "1.3x to 2x faster",
+              "NUMA-local socket RAM priority"
+            ],
+            [
+              "Windows Launch Workflow",
+              "Manual USB flash",
+              "MemTest86 Desktop 1.0",
+              "Checks Secure Boot & BitLocker first"
+            ],
+            [
+              "New Default Tests",
+              "Tests 0 to 13",
+              "Adds Tests 15 to 18",
+              "Byte mask, cache, bank & unaligned checks"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "PassMark MemTest86 V12 Release Notes (Build 1010)",
+        "url": "https://www.memtest86.com/whats-new.html"
+      },
+      {
+        "label": "PassMark MemTest86 Desktop 1.0",
+        "url": "https://www.memtest86.com/desktop.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Pami%C4%99ci_Corsair_Vengeance_RGB.jpg"
+    }
+  },
+  {
     "slug": "sk-hynix-starts-mass-production-of-16gbps-8-high-32gb-hbm4e-memory",
     "title": "SK hynix Starts Mass Production of 16Gbps 8-High 32GB HBM4E Memory",
     "category": "Silicon & Chips",
