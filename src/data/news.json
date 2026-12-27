@@ -25218,5 +25218,83 @@
       "text": "Photo: Samsung Display",
       "url": "https://news.samsungdisplay.com/34561"
     }
+  },
+  {
+    "slug": "researcher-turns-two-old-linux-tcp-bugs-into-a-remote-root-exploit",
+    "title": "Researcher turns two old Linux TCP bugs into a remote root exploit",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T07:05:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/researcher-turns-two-old-linux-tcp-bugs-into-a-remote-root-e.jpg",
+    "imageAlt": "A dusty old home Wi-Fi router on a wooden shelf, with a red beam of light hitting one of its ethernet ports",
+    "excerpt": "Security researcher Hyunwoo Kim has published working code that takes over a Linux machine as root through an ordinary TCP port, with no login. The bugs it uses were fixed in 2017 and 2019, so up-to-date systems are safe, but old, unpatched devices are not.",
+    "keyTakeaways": [
+      "Hyunwoo Kim's exploit gets root on a Linux machine through a plain TCP listener, such as a web server, with no password and with KASLR memory protection turned on. He says it is the first public exploit of its kind with released code.",
+      "It chains a race condition in how Linux handles IPv4 options on new TCP connections, fixed in October 2017, with an information leak fixed in 2019 (CVE-2019-10639).",
+      "His demo ran against a 2017-era Debian kernel (4.12) with nginx. Current kernels from mainstream distributions already include both fixes.",
+      "The risk is old gear that never got kernel updates, such as routers and embedded boxes. Kim's bigger point is that some kernel fixes that look minor in their notes can hide remotely exploitable bugs."
+    ],
+    "body": [
+      "A security researcher has shown that an ordinary TCP port on Linux can be enough for a stranger on the network to take full control of a machine. In a write-up published on December 24, Hyunwoo Kim walks through an exploit chain that achieves \"pre-auth command execution as root\" against a plain TCP listener, the kind of open port any web server or router has. He has also released the proof-of-concept code.",
+      "Kim says that, as far as the public record shows, this is the first public demonstration of remote code execution against a normal TCP listener with KASLR enabled, along with working code. KASLR (kernel address space layout randomization) shuffles where the kernel sits in memory so that attackers can't easily aim at it. Getting around it remotely is usually the hardest part of a network exploit.",
+      "The good news for most people is in the details. The chain relies on two bugs that were fixed years ago. The main one is a race condition in how Linux stores an IPv4 option, called Record Route, while setting up a TCP connection. If two CPU cores handle the same incoming connection at almost the same moment, the kernel can end up freeing memory that is still in use, which the exploit turns into control over what the kernel runs. Google engineer Eric Dumazet fixed it in October 2017 after the syzkaller fuzzer flagged a crash. The second piece is CVE-2019-10639, an information leak in how Linux generates IP ID values. Measured from outside, it reveals enough to work out where the kernel is in memory. That was fixed in Linux 5.0.8 in 2019.",
+      "Kim's demo ran against Debian's 4.12.13 backport kernel from 2017, with the nginx web server in its default setup, in a two-core virtual machine. Security Affairs notes that the code doesn't show every Linux system is exploitable. Success depends on the kernel version and on winning the race. The leak step also needs the attacker to control a block of 256 IPv4 addresses, a /24, so the target's replies can be routed back for measurement.",
+      "So who should care? Anyone running hardware whose kernel stopped getting updates years ago. Cheap routers, network storage boxes, cameras and other embedded devices often ship old kernels and rarely get patched, and Kim explicitly names routers alongside web servers as possible targets. A desktop or server on a supported distribution such as current Ubuntu, Debian or Fedora has had both fixes for years.",
+      "The bigger lesson is in the write-up's title, \"The Remote Write Missing from the Patch Notes.\" Kim found these bugs by working back through old kernel fixes with git blame rather than by reading their descriptions. Fixes for crashes found by fuzzers usually describe a local trigger, and many never get a CVE, so a remotely exploitable flaw can be patched without anyone flagging it as urgent. He points to two more old TCP fixes from 2016 that he says hide similar remote paths, and he plans more posts in the series. For device makers that cherry-pick only the kernel fixes with CVEs, that is the worrying part."
+    ],
+    "sources": [
+      {
+        "label": "Hyunwoo Kim: THE TCP RCE, The Remote Write Missing from the Patch Notes (Dec 24)",
+        "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html"
+      },
+      {
+        "label": "Linux kernel commit c92e8c02fe66: tcp/dccp: fix ireq->opt races (Oct 2017)",
+        "url": "https://github.com/torvalds/linux/commit/c92e8c02fe66"
+      },
+      {
+        "label": "NVD: CVE-2019-10639",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-10639"
+      },
+      {
+        "label": "Security Affairs: Linux TCP exploit chains two old kernel bugs",
+        "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "The bugs behind the exploit, and when they were fixed",
+          "items": [
+            {
+              "date": "Feb 2016",
+              "title": "TCP-MD5 listener refcount fix",
+              "detail": "Kim says this old fix hides a remote use-after-free path. Not used in the public exploit."
+            },
+            {
+              "date": "Sep 2016",
+              "title": "TCP out-of-order queue fix",
+              "detail": "Another fix Kim says could lead to remote code execution. Not used in the public exploit."
+            },
+            {
+              "date": "Oct 2017",
+              "title": "IPv4 option race fixed",
+              "detail": "Commit c92e8c02fe66, the core bug in the exploit chain, found by the syzkaller fuzzer."
+            },
+            {
+              "date": "2019",
+              "title": "CVE-2019-10639 fixed in Linux 5.0.8",
+              "detail": "The IP ID leak the exploit uses to get around KASLR."
+            },
+            {
+              "date": "Dec 24, 2026",
+              "title": "Exploit and code published",
+              "detail": "Kim's write-up and proof of concept show root on a 2017-era Debian kernel running nginx."
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
