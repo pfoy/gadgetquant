@@ -1,5 +1,377 @@
 [
   {
+    "slug": "samsung-display-unveils-1100hz-27-inch-qd-oled-monitor-panel-for-2027",
+    "title": "Samsung Display Unveils First 1,100Hz 27-Inch QD-OLED Monitor Panel",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-27T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/samsung-display-unveils-1100hz-27-inch-qd-oled-monitor-panel-for-2027.jpg",
+    "imageAlt": "Ultra-thin black 27-inch OLED gaming monitor on a dark matte desk displaying a high-contrast geometric motion-test pattern in a hardware lab",
+    "excerpt": "Ahead of CES 2027, Samsung Display confirmed seven 2027 QD-OLED monitor panels led by a 27-inch Dual Mode panel reaching 600Hz at QHD and 1,100Hz at reduced resolution.",
+    "keyTakeaways": [
+      "Samsung Display's 27-inch Dual Mode QD-OLED is the first self-emissive OLED panel to cross 1,000Hz, pairing 600Hz QHD with a 1,100Hz high-speed mode.",
+      "The 2027 lineup adds a 32-inch 5K QD-OLED delivering 180 ppi across 14.75 million pixels for the second half of 2027, plus Triple Mode 27-inch and 32-inch panels.",
+      "Its 25-inch, 27-inch, and 32-inch gaming panels carry VESA DisplayHDR True Black 600 certification, while 49-inch and 32-inch 4K panels adopt QuantumBlack anti-glare coatings."
+    ],
+    "body": [
+      "Samsung Display has confirmed its 2027 QD-OLED monitor panel lineup ahead of CES 2027 in Las Vegas, headlined by a 27-inch Dual Mode panel that reaches 1,100Hz. The panel runs at 600Hz in its native QHD mode and switches to 1,100Hz at a reduced resolution, making it the first self-emissive OLED monitor panel of any kind to break the 1,000Hz threshold previously limited to specialized esports LCDs.",
+      "Because OLED pixels switch almost instantaneously compared with liquid-crystal panels, crossing 1,000Hz on QD-OLED is expected to reduce sample-and-hold motion blur far more effectively than high-refresh LCD monitors while maintaining deep black levels. Samsung Display also confirmed that its 25-inch, 27-inch, and 32-inch gaming panels are the first monitor panels certified for VESA DisplayHDR True Black 600.",
+      "Beyond the 1,100Hz flagship, the 2027 catalog spans seven distinct panel configurations targeting competitive esports, multi-mode desktop gaming, and high-density productivity. Gamers looking for sharper native resolutions get a 27-inch 1440p panel running at 400Hz with 520Hz and 750Hz Triple Mode options, alongside a 32-inch 4K panel running at 360Hz with 520Hz and 680Hz Triple Mode stepping. Competitive players on smaller desks also get a 25-inch 1080p panel rated at 560Hz.",
+      "For creators and office users, Samsung Display is adding a 32-inch 5K QD-OLED panel packing 14.75 million pixels at 180 pixels per inch for sharper text rendering, slated to reach commercial monitors in the second half of 2027. The company is also introducing 32-inch 4K and 49-inch 32:9 Dual QHD (5120x1440) panels with an updated Anti-Glare Low Reflection coating branded QuantumBlack to preserve contrast in bright offices.",
+      "Samsung Display supplies raw panels rather than retail monitors, so final pricing, port selection, and ship dates will depend on board partners such as Asus, MSI, Dell, and Gigabyte announcing finished displays at CES 2027 next month. Readers comparing display upgrades alongside system power budgets can check total desktop wattage with GadgetQuant's PC Power Supply Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Confirmed Samsung Display 2027 QD-OLED monitor panel lineup (ahead of CES 2027)",
+          "headers": [
+            "Panel Size",
+            "Native Spec",
+            "Boost / Multi-Mode",
+            "Key Highlight"
+          ],
+          "rows": [
+            [
+              "27-inch",
+              "QHD at 600Hz",
+              "1,100Hz Dual Mode",
+              "First OLED over 1,000Hz; True Black 600"
+            ],
+            [
+              "25-inch",
+              "1080p at 560Hz",
+              "Single native mode",
+              "RGB-stripe pixels; True Black 600"
+            ],
+            [
+              "27-inch",
+              "1440p at 400Hz",
+              "520Hz / 750Hz Triple Mode",
+              "RGB-stripe pixels; True Black 600"
+            ],
+            [
+              "32-inch",
+              "4K at 360Hz",
+              "520Hz / 680Hz Triple Mode",
+              "RGB-stripe pixels; True Black 600"
+            ],
+            [
+              "32-inch",
+              "5K (5120x2880)",
+              "H2 2027 launch",
+              "14.75M pixels at 180 ppi"
+            ],
+            [
+              "49-inch",
+              "5120x1440 (32:9)",
+              "Office / pro ultrawide",
+              "QuantumBlack AGLR coating"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FlatpanelsHD Report on Samsung Display 2027 QD-OLED Monitor Panels",
+        "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1798348483"
+      },
+      {
+        "label": "TechPowerUp Coverage of Samsung Display 1,100Hz QD-OLED CES 2027 Lineup",
+        "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027"
+      }
+    ]
+  },
+  {
+    "slug": "rogers-discloses-data-breach-hitting-eastern-canada-internet-tv-users",
+    "title": "Rogers Discloses Breach Exposing Eastern Canada Internet and TV Data",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/rogers-discloses-data-breach-hitting-eastern-canada-internet-tv-users.jpg",
+    "imageAlt": "Matte black home wireless router and dark gray cable modem with blinking green and amber status LEDs on an oak living-room shelf",
+    "excerpt": "Rogers Communications notified internet and TV subscribers in Ontario, New Brunswick, and Newfoundland and Labrador after an intruder accessed an internal support system on December 20.",
+    "keyTakeaways": [
+      "Rogers discovered unauthorized access to an internal employee support system on December 20, 2026, and began emailing impacted customers on December 26.",
+      "Potentially exposed fields include customer names, home addresses, email addresses, phone numbers, and Rogers account numbers across three Eastern Canadian provinces.",
+      "Rogers confirmed that financial details such as credit card numbers, dates of birth, and account passwords were not stored in the compromised platform."
+    ],
+    "body": [
+      "Rogers Communications is notifying residential and business internet and television customers across Eastern Canada after an unauthorized third party gained access to an internal employee support system. According to a company statement shared with The Canadian Press and CTV News, Rogers detected the intrusion on December 20, 2026 through proactive monitoring, locked down the affected platform, and brought in law enforcement.",
+      "The breach affects customers whose accounts are handled through internal systems serving Ontario, New Brunswick, and Newfoundland and Labrador. Rogers has not disclosed the total number of impacted subscribers, saying its investigation remains underway to determine the full scope and next steps.",
+      "Potentially accessed records include customer names, physical addresses, email addresses, phone numbers, and Rogers account numbers. Rogers spokesperson Sarah Schmidt confirmed that the compromised internal platform did not contain financial data such as credit card numbers, dates of birth, or account passwords, reducing the immediate risk of direct payment fraud from this dataset alone.",
+      "Security researchers warn that exposed telecom contact records and account numbers are prime fuel for targeted phishing and SIM-swap style social engineering. Cyology Labs CEO Terry Cutler noted that attackers routinely combine newly leaked names, addresses, and account numbers with passwords or payment details from prior breaches to build convincing impersonation texts and urgent phone calls.",
+      "Rogers customers who receive a breach notice should treat unsolicited emails, texts, or calls referencing their account number with suspicion, avoid clicking links in unexpected billing messages, and verify account status directly by typing rogers.com into a browser or calling the number on a paper statement. Readers monitoring active consumer-tech security threats can also check federal exploit alerts in GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Rogers Eastern Canada Breach Timeline",
+          "items": [
+            {
+              "date": "Dec 20, 2026",
+              "title": "Unauthorized internal access detected",
+              "detail": "Rogers proactive monitoring identifies third-party access to an employee support platform serving Ontario, New Brunswick, and Newfoundland and Labrador; platform secured and law enforcement engaged."
+            },
+            {
+              "date": "Dec 26, 2026",
+              "title": "Customer breach notifications begin",
+              "detail": "Rogers emails potentially impacted residential and business internet and TV subscribers detailing exposed contact fields and account numbers."
+            },
+            {
+              "date": "Ongoing",
+              "title": "Forensic investigation and phishing alerts",
+              "detail": "Investigation continues to assess final impact; customers advised to ignore unsolicited links or urgent account-update requests."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We immediately secured the platform and started an investigation into the third party's unauthorized access. We take our customers' privacy very seriously, and we are notifying any potentially impacted customers. We continue to invest in advanced security tools to protect our customers.",
+          "attribution": "Sarah Schmidt",
+          "role": "Spokesperson, Rogers Communications"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CTV News / The Canadian Press Report on Rogers Cybersecurity Incident",
+        "url": "https://www.ctvnews.ca/canada/article/what-to-know-after-rogers-reports-recent-cybersecurity-incident/"
+      },
+      {
+        "label": "BleepingComputer Coverage of Rogers Internet and TV Data Breach",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+      }
+    ]
+  },
+  {
+    "slug": "keychron-open-sources-mkf-firmware-for-50-he-8k-magnetic-keyboards",
+    "title": "Keychron Open-Sources GPL-3.0 Firmware for 50 HE 8K Magnetic Boards",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/keychron-open-sources-mkf-firmware-for-50-he-8k-magnetic-keyboards.jpg",
+    "imageAlt": "Close-up macro photograph of a compact dark aluminum mechanical keyboard with keycaps removed to reveal translucent magnetic switches and a dark PCB",
+    "excerpt": "Keychron published its Magnetic Keyboard Firmware (MKF) under GPL-3.0 on GitHub, opening source code and build tools for 50 Hall Effect and TMR 8 kHz keyboard configurations.",
+    "keyTakeaways": [
+      "Keychron released the Keychron/MKF GitHub repository under the GNU General Public License v3.0, including application code, drivers, board support, and CMake build scripts.",
+      "The repository's keychron_config.h header lists 50 model and layout configurations spanning the Q1, Q2, Q3, Q5, Q6, Carbon, C, J, V, and eX HE 8K wired series.",
+      "Owners can compile custom firmware on Linux, WSL, macOS, or native Windows PowerShell and flash output binaries via Keychron's web-based MKF updater."
+    ],
+    "body": [
+      "Keychron has published the source code for its Magnetic Keyboard Firmware (MKF) on GitHub under the GNU General Public License v3.0, giving enthusiasts and developers direct access to the firmware stack running its 8 kHz Hall Effect and TMR gaming keyboards. The public Keychron/MKF repository includes the keyboard application layer, low-level drivers, board-support files, and cross-platform build tooling pinned against Keychron's HPM_SDK submodule.",
+      "High-polling magnetic gaming keyboards have largely lagged behind traditional mechanical boards in open-source firmware support because Hall Effect sensors require continuous analog sampling, calibration routines, and rapid-trigger state machines rather than simple switch-matrix scans. While QMK has long been the standard for mechanical keyboards, most 8 kHz magnetic boards ship with closed firmware tied to proprietary Windows utilities.",
+      "Inspecting the repository's keychron_config.h selector reveals 50 distinct keyboard and regional layout definitions at launch. Supported families span the aluminum Q1 HE 8K, Q2 HE 8K, Q3 HE 8K, Q5 HE 8K, and Q6 HE 8K series across ANSI, ISO UK, JIS, and ABNT2 layouts, alongside newer Carbon 60, Carbon 68, Carbon 75, eX67, eX99, C75 TMR 8K, J-series, and V-series 8K magnetic models.",
+      "Keychron provides shell and PowerShell wrapper scripts (`mkf` on Linux, WSL, and macOS, and `mkf.ps1` on Windows) so users can list supported keyboard IDs and compile model-specific binaries from the repository root. Once compiled and verified, custom `demo.bin` builds can be flashed directly through the browser using Keychron's online MKF updater at launcher.keychron.com/mkf-updater without installing a resident background suite.",
+      "Publishing MKF under GPL-3.0 lets owners audit polling behavior, adjust Rapid Trigger, SOCD, and Dynamic Key Stroke logic, and maintain long-term device support even after official vendor updates slow down. Enthusiasts building out custom PC setups can pair peripheral upgrades with system diagnostics and hardware guides across GadgetQuant's coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Keychron Magnetic Keyboard Firmware (MKF) open-source release summary",
+          "headers": [
+            "Component",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Repository",
+              "github.com/Keychron/MKF (pinned HPM_SDK submodule)"
+            ],
+            [
+              "License",
+              "GNU General Public License v3.0 (GPL-3.0)"
+            ],
+            [
+              "Model Configs",
+              "50 entries in keychron_config.h (Q, Carbon, C, J, V, eX HE 8K)"
+            ],
+            [
+              "Build Tooling",
+              "./mkf (Linux, WSL, macOS) and mkf.ps1 (Windows PowerShell)"
+            ],
+            [
+              "Flashing Tool",
+              "Keychron MKF Updater (launcher.keychron.com/mkf-updater/)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Keychron/MKF Official GitHub Repository",
+        "url": "https://github.com/Keychron/MKF"
+      },
+      {
+        "label": "Keychron MKF Supported Models Configuration Header (keychron_config.h)",
+        "url": "https://raw.githubusercontent.com/Keychron/MKF/main/apps/keychron/keyboard/keymap/keychron_config.h"
+      }
+    ]
+  },
+  {
+    "slug": "asus-epyc-venice-server-replaces-pcie-slots-with-192-pcie-6-0-cables",
+    "title": "Asus EPYC Venice Server Ditches PCIe Slots for 192 PCIe 6.0 Cables",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-27T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/asus-epyc-venice-server-replaces-pcie-slots-with-192-pcie-6-0-cables.jpg",
+    "imageAlt": "Top-down view inside an open 2U enterprise server chassis showing a dual-socket motherboard wired with bundles of black internal copper twinax cables to front NVMe bays",
+    "excerpt": "Asus's RS720A-E14B-R32U dual-socket AMD EPYC Venice server eliminates onboard PCIe slots on its K16-SP8-DD32 motherboard, routing 192 PCIe 6.0 lanes over MCIO and MXIO copper cables.",
+    "keyTakeaways": [
+      "The Asus RS720A-E14B-R32U 2U server uses the K16-SP8-DD32 motherboard with zero traditional onboard PCIe slots, relying entirely on MCIO and MXIO copper cabling.",
+      "Dual AMD EPYC 9746 'Venice' CPUs provide 128 Zen 6c cores apiece (4.1 GHz boost), DDR5-8000 RDIMM or MRDIMM-11200 support, and 192 PCIe 6.0 lanes.",
+      "High-speed copper cabling preserves PAM4 signal integrity at 64 GT/s across 32 direct-attached NVMe SSDs and four 800GbE network adapters."
+    ],
+    "body": [
+      "Asus has eliminated traditional onboard PCIe expansion slots altogether on its new K16-SP8-DD32 server motherboard, turning instead to internal copper twinax cables to route 192 PCIe 6.0 lanes across its RS720A-E14B-R32U enterprise server. Highlighted by ServeTheHome and Tom's Hardware, the dual-socket 2U machine is built around AMD's next-generation EPYC 9006-series 'Venice' processors and complies with the Open Compute Project's Data Center Modular Hardware System specification.",
+      "Inside the chassis, dual AMD EPYC 9746 processors deliver 128 Zen 6c cores per socket with a 4.1 GHz maximum boost clock, paired with an eight-channel memory subsystem supporting DDR5-8000 RDIMMs or MRDIMM-11200 modules. Power comes from two redundant 3,200W power supplies sized for dense compute, storage, and networking loads.",
+      "Instead of running delicate high-frequency lanes across long fiberglass PCB traces, the K16-SP8-DD32 board relies on MCIO (Mini Cool Edge I/O, SFF-TA-1016) and MXIO (SFF-TA-1033) receptacles positioned close to the CPU sockets. That cable-first architecture connects 32 high-performance NVMe SSDs directly to the processors while still reserving enough PCIe 6.0 bandwidth for four 800GbE network adapters.",
+      "The shift reflects a hard physical constraint introduced by PCIe 6.0. Doubling transfer rates to 64 GT/s per lane required moving from NRZ signaling to four-level pulse amplitude modulation (PAM4), which shrinks voltage margins and causes rapid signal attenuation over standard motherboard copper traces. Short twinax copper cables via MCIO and MXIO carry 64 GT/s signals significantly farther without requiring expensive retimer chips on every path.",
+      "MXIO connectors go a step further than MCIO by combining high-speed signal contacts with dedicated power delivery in a single receptacle, letting system builders plug either a powered PCIe riser card or two MCIO x8 SSD backplane cables into the exact same header. As PCIe 6.0 trickles from hyperscale servers toward workstation platforms in 2027, cable-routed I/O is set to replace long motherboard traces wherever maximum lane density matters."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Asus RS720A-E14B-R32U (K16-SP8-DD32) AMD EPYC 'Venice' server specifications",
+          "headers": [
+            "Subsystem",
+            "Specification"
+          ],
+          "rows": [
+            [
+              "Chassis / Standard",
+              "2U dual-socket, OCP DC-MHS compliant"
+            ],
+            [
+              "Processors",
+              "Dual AMD EPYC 9746 'Venice' (128 Zen 6c cores each, 4.1 GHz boost)"
+            ],
+            [
+              "Memory",
+              "8-channel DDR5-8000 RDIMM or MRDIMM-11200"
+            ],
+            [
+              "PCIe 6.0 Routing",
+              "192 lanes via MCIO (SFF-TA-1016) & MXIO (SFF-TA-1033) cables; 0 onboard slots"
+            ],
+            [
+              "Storage & Network",
+              "32 direct-attached NVMe SSDs + four 800GbE network adapters"
+            ],
+            [
+              "Power Supplies",
+              "Dual redundant 3,200W PSUs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware Report on Asus RS720A-E14B-R32U EPYC Venice Server",
+        "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+      }
+    ]
+  },
+  {
+    "slug": "omdia-sees-nvidia-hbm-demand-share-falling-from-71-to-43-percent-in-2027",
+    "title": "Nvidia Share of Global HBM Demand Will Fall From 71% to 43% in 2027",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-27T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/omdia-sees-nvidia-hbm-demand-share-falling-from-71-to-43-percent-in-2027.jpg",
+    "imageAlt": "Macro studio photograph of a silicon interposer package holding a central AI processor die flanked by stacked rectangular high-bandwidth memory dies",
+    "excerpt": "Omdia forecasts Nvidia's share of global High-Bandwidth Memory volume dropping from 71% in 2025 to 57% in 2026 and 43% in 2027 as AMD and hyperscaler ASICs scale up, even as HBM prices jump 50% to 90%.",
+    "keyTakeaways": [
+      "Omdia projects Nvidia's share of global HBM demand falling 28 percentage points in two years, from 71% in 2025 to 57% in 2026 and 43% in 2027.",
+      "The shift reflects surging HBM consumption by AMD accelerators and custom ASICs such as Google TPU, AWS Trainium, and Microsoft Maia rather than shrinking Nvidia volume.",
+      "Despite broader buyer diversification, Omdia reports 2027 HBM supply contract prices are set 50% to 90% above 2026 levels."
+    ],
+    "body": [
+      "Nvidia's share of global High-Bandwidth Memory (HBM) demand by volume will drop below half for the first time next year, falling to 43% in 2027 after sliding from 71% in 2025 to 57% in 2026, according to a December 27 market research report from Omdia cited by Maeil Business Newspaper. That 28-percentage-point decline in two years marks the fastest diversification of AI memory buying since the generative AI buildout began.",
+      "Omdia emphasizes that the percentage drop does not mean Nvidia is buying fewer HBM stacks. Instead, non-Nvidia accelerator shipments are expanding much faster from a smaller base as AMD scales its Instinct lineup and cloud hyperscalers ramp custom application-specific integrated circuits (ASICs), led by Google's Tensor Processing Units, Amazon Web Services' Trainium chips, and Microsoft's Maia accelerators. Frontier model developers including OpenAI and Anthropic are also advancing in-house silicon programs that will draw from the same tight HBM wafer pool.",
+      "Even as Nvidia's relative share declines, memory buyers are getting zero pricing relief. Omdia reports that 2027 HBM supply contract prices have been set 50% to 90% higher than 2026 levels as overall demand continues to outpace wafer and advanced-packaging capacity. High-margin HBM allocation continues to absorb cleanroom space at memory makers, keeping upward pressure on conventional DRAM and consumer device memory pricing well into 2027.",
+      "The broader customer base is also reshaping supplier alliances around next-generation HBM4E, where custom base dies tailored to individual chipmakers are expected to take off. Samsung Electronics is aggressively courting non-Nvidia buyers including AMD, Google, OpenAI, Anthropic, and ASIC design partner Broadcom, while expanding a Texas foundry and packaging site for HBM base dies. Meanwhile, SK hynix remains Nvidia's largest HBM supplier, is deepening ties with Microsoft and AWS, broke ground on an Indiana advanced packaging plant in August, and is leveraging TSMC and reportedly Intel's EMIB-T packaging to defend its lead.",
+      "For PC builders, smartphone shoppers, and enterprise buyers, Omdia's 50% to 90% HBM contract price jump signals that memory manufacturers have little incentive to shift wafer capacity back toward cheap commodity DDR5 or LPDDR5X anytime soon. Readers can track how memory and silicon R&D spending compares across major hardware firms in GadgetQuant's Tech Hardware Economics Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "bar",
+          "title": "Nvidia Share of Global HBM Demand by Volume (%)",
+          "categories": [
+            "2025",
+            "2026",
+            "2027F"
+          ],
+          "series": [
+            {
+              "name": "Nvidia Share (%)",
+              "data": [
+                71,
+                57,
+                43
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Measures Nvidia's share of total global HBM volume demand; remaining share reflects AMD accelerators and custom hyperscaler ASICs. Source: Omdia (Dec 27, 2026) via Maeil Business Newspaper."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "2027 HBM supply chain positioning reported alongside Omdia forecast",
+          "headers": [
+            "Supplier",
+            "Primary Customer Focus",
+            "US Packaging & Foundry Move"
+          ],
+          "rows": [
+            [
+              "SK hynix",
+              "Largest Nvidia supplier; expanding Microsoft & AWS ties",
+              "Indiana HBM packaging plant (broke ground Aug 2026); TSMC & EMIB-T"
+            ],
+            [
+              "Samsung Electronics",
+              "Courting AMD, Google, OpenAI, Anthropic, Broadcom",
+              "Expanding Texas foundry & advanced packaging for HBM base dies"
+            ],
+            [
+              "Market Pricing",
+              "All HBM buyers under long-term supply agreements",
+              "2027 HBM contract prices set 50% to 90% above 2026 levels"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maeil Business Newspaper Report on Omdia 2027 HBM Demand Forecast",
+        "url": "https://www.mk.co.kr/en/business/12243709"
+      },
+      {
+        "label": "Tech in Asia Coverage of Omdia Nvidia HBM Share Forecast",
+        "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia"
+      }
+    ]
+  },
+  {
     "slug": "terminus-exploit-exposes-ios-27-kernel-via-apple-neural-engine",
     "title": "Public Terminus Exploit Grants Kernel Access on iOS 27.0 to 27.2.1",
     "category": "Device Security",
