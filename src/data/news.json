@@ -26152,5 +26152,74 @@
         }
       }
     ]
+  },
+  {
+    "slug": "vodafone-says-hackers-accessed-data-on-fewer-than-25000-uk-customers",
+    "title": "Vodafone says hackers accessed data on fewer than 25,000 UK customers",
+    "category": "Device Security",
+    "publishedAt": "2026-12-27T19:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/vodafone-says-hackers-accessed-data-on-fewer-than-25000-uk-c.jpg",
+    "imageAlt": "An ejected SIM card tray and SIM card on a dark wooden desk beside the edge of a black smartphone, lit by a dim red glow",
+    "excerpt": "VodafoneThree, the UK's largest mobile network, says an unauthorised third party reached \"limited information\" about some customers after a break-in it spotted on December 22. Fewer than 25,000 people are understood to be affected, and they were emailed on Sunday.",
+    "keyTakeaways": [
+      "Vodafone says it found unauthorised access to \"limited parts of our digital environment\" on December 22 and took the affected systems offline straight away.",
+      "Its investigation found that a third party accessed limited information about some customers. Fewer than 25,000 are understood to be affected, out of roughly 28 million VodafoneThree customers.",
+      "Affected customers were emailed on Sunday, December 27, with what may have been accessed and steps to take. Phone and data services were not affected.",
+      "Vodafone hasn't said publicly which kinds of data were taken. Anyone who got the email should treat unexpected calls or texts that mention their account with suspicion."
+    ],
+    "body": [
+      "Vodafone has confirmed a cyberattack on its UK business. In a statement given to the PA news agency and carried by LBC, a spokesperson said that \"on 22 December, we identified unauthorised access to limited parts of our digital environment and immediately took the affected systems offline to restrict that access.\"",
+      "The company said its investigation \"confirmed that an unauthorised third party accessed limited information about some customers.\" It is understood that fewer than 25,000 customers were affected, and that how much was accessed varies from person to person. Vodafone said it has seen no further suspicious activity since the incident, and that it has told UK authorities and regulators.",
+      "The people affected heard about it by email on Sunday, December 27, five days after the break-in was found. Vodafone says that message sets out the information that may have been accessed, what the company has done and what customers can do to protect themselves. Its calls, texts and mobile data were not affected, according to Euronews.",
+      "What Vodafone hasn't done is say publicly which kinds of data were involved. Its statement only talks about \"limited information,\" and it has not named an attacker or explained how access was gained. Customers who didn't get an email have not been told they are affected.",
+      "The scale matters because of who Vodafone now is. It merged with Three last year to form VodafoneThree, the UK's biggest mobile network with around 28 million customers. Fewer than 25,000 is a small share of that base, but phone account details are useful to scammers even when the leak is partial. Names, numbers and account references make phishing texts and fake support calls more convincing, and a phone number is often the key to resetting other accounts.",
+      "If you received the email, the practical steps are the usual ones. Don't trust calls or messages that mention your Vodafone account unless you contacted the company yourself, check the account through the official app or website rather than links in messages, and ask Vodafone about adding a PIN or password to stop anyone moving your number to a new SIM.",
+      "The attack lands in a bad year for UK companies. Euronews and LBC point to Information Commissioner's Office figures from last week showing Britain on track for its worst year for cyberattacks on record, with Sainsbury's, New Look, ASOS and the Department for Work and Pensions among those hit."
+    ],
+    "sources": [
+      {
+        "label": "LBC: Vodafone confirms cyber attack as customer information breached (Vodafone statement via PA)",
+        "url": "https://www.lbc.co.uk/article/vodafone-cyber-attack-customer-information-5HjdpxJ_2/"
+      },
+      {
+        "label": "Euronews: VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+        "url": "https://euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How the Vodafone incident unfolded",
+          "items": [
+            {
+              "date": "Dec 22",
+              "title": "Break-in found",
+              "detail": "Vodafone spots unauthorised access to parts of its systems and takes them offline."
+            },
+            {
+              "date": "Dec 22 to 27",
+              "title": "Investigation",
+              "detail": "It confirms a third party accessed limited information about some customers and notifies UK authorities and regulators."
+            },
+            {
+              "date": "Dec 27",
+              "title": "Customers told",
+              "detail": "Affected customers, understood to be fewer than 25,000, are emailed with what may have been accessed and what to do."
+            }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "Our investigation confirmed that an unauthorised third party accessed limited information about some customers.",
+          "attribution": "Vodafone spokesperson",
+          "role": "Statement to PA, December 27"
+        }
+      }
+    ]
   }
 ]
