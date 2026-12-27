@@ -26593,5 +26593,87 @@
         }
       }
     ]
+  },
+  {
+    "slug": "asahi-linux-brings-first-m5-mac-boot-patches-and-m3-virtual-machines",
+    "title": "Asahi Linux brings first M5 Mac boot patches and M3 virtual machines",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-27T22:07:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asahi-linux-brings-first-m5-mac-boot-patches-and-m3-virtual-.jpg",
+    "imageAlt": "Close-up of an unbranded computer processor on a dark circuit board, with lines of green terminal text reflected across it",
+    "excerpt": "The volunteer project putting Linux on Apple Silicon Macs has sent its first support code for M5 machines to the kernel, enabled fast virtual machines on M3 chips and fixed the palm rejection users kept complaining about. Its Linux 7.4 progress report landed on December 27.",
+    "keyTakeaways": [
+      "Asahi Linux developer Yureka submitted the first DeviceTrees for M5 family Macs to the mainline kernel. They only get as far as booting to a basic framebuffer, so M5 support is at the very start.",
+      "Patches from Michael Reeves let M3 Macs run hardware-accelerated virtual machines under Linux's KVM, extending workarounds that already existed for M1 and M2. They are shipping in Asahi's own kernel now.",
+      "A new trackpad fix uses the palm and click data Apple's trackpad already reports, which the team says has vastly improved palm rejection. A separate driver for the Taptic Engine could eventually bring Force Touch deep clicks to Linux.",
+      "Speakers on the M1 MacBook Air and 13-inch M1 MacBook Pro now play 96 kHz audio safely after a clock-edge bug in a TI amplifier driver was fixed in Linux 7.4."
+    ],
+    "body": [
+      "Asahi Linux, the volunteer project that ports Linux to Apple Silicon Macs, published its Linux 7.4 progress report on December 27. The headline items are a first step toward the newest Macs and some fixes that matter to people using the current ones every day.",
+      "On new hardware, developer Yureka has submitted initial DeviceTrees for the M5 family to the kernel mailing lists. DeviceTrees describe a machine's hardware to the kernel, and these are, in the report's words, enough to \"boot to penguins in a framebuffer.\" That means a basic screen and nothing like a usable desktop, so M5 owners shouldn't expect to install Asahi soon. Michael Reeves also sent CPU operating point data for M3 chips, which the kernel needs to manage clock speeds and schedule work efficiently.",
+      "Reeves is also behind the change most developers will notice. Linux's KVM hypervisor expects Arm's standard interrupt controller and performance counters, and Apple's chips use neither, though they report that they do. The kernel already worked around this as \"errata\" on M1 and M2. Reeves's patches add M3 to that list, so M3 Macs can now run hardware-accelerated virtual machines. The patches have been submitted upstream and are already in Asahi's own kernel.",
+      "The trackpad got long-overdue attention. Asahi had been relying on the trackpad firmware's default settings, and palm rejection was bad enough that a community workaround spread that tricked Linux into thinking the pad was smaller than it is. Contributor Yicong Hui instead used data the trackpad already sends with every touch, including whether a contact is a thumb, fingertip or palm. The team says this has vastly improved palm rejection on all trackpads, and the fix is shipping now. Yicong also wrote a driver for the Taptic Engine. Once the libinput input library supports it, users should be able to set click pressure and feel, and use Force Touch deep clicks.",
+      "Audio got a fix too. Asahi had raised speaker playback to 96 kHz to cut resampling, but the M1 MacBook Air and 13-inch M1 MacBook Pro started crashing the speaker-protection daemon at that rate. The cause was a Texas Instruments TAS2770 amplifier driver sending and receiving data on the same clock edge, which only showed up at higher sample rates. The fix is merged for Linux 7.4 and has shipped in Asahi's kernel since 7.3.7.",
+      "Other work is still in progress. A driver for a video block the team calls MSR, which scales and colour-converts decoded video without using the GPU, has been wired into Asahi's hardware video decoding. Discussions about upstreaming the video decoder, audio and M3 USB drivers are ongoing.",
+      "The report also looked back on 2026, which brought M3 series support, hardware video decoding, experimental DisplayPort and Thunderbolt, 120 Hz on MacBook Pros and much better battery life. The team will be at this week's Chaos Communication Congress, where a talk will cover how it got around SPTM, an Apple security layer that has blocked reverse engineering of M4 and newer chips."
+    ],
+    "sources": [
+      {
+        "label": "Asahi Linux: Progress Report: Linux 7.4 (James Calligeros, December 27, 2026)",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What changed in Asahi Linux's 7.4 progress report",
+          "headers": [
+            "Area",
+            "Macs affected",
+            "Status"
+          ],
+          "rows": [
+            [
+              "First DeviceTrees (boot to framebuffer only)",
+              "M5 family",
+              "Submitted upstream"
+            ],
+            [
+              "CPU operating points for frequency control",
+              "M3 family",
+              "Submitted upstream"
+            ],
+            [
+              "Hardware-accelerated KVM virtual machines",
+              "M3 family",
+              "Submitted upstream; in Asahi kernel"
+            ],
+            [
+              "Palm rejection using trackpad contact data",
+              "All supported Macs",
+              "Shipping"
+            ],
+            [
+              "Taptic Engine driver (Force Touch, click feel)",
+              "All supported Macs",
+              "Waiting on libinput support"
+            ],
+            [
+              "96 kHz speaker playback fix (TAS2770)",
+              "M1 MacBook Air, 13-inch M1 MacBook Pro",
+              "Merged in Linux 7.4"
+            ],
+            [
+              "MSR video scaling and colour conversion",
+              "Supported Macs",
+              "In Asahi's video decoding stack"
+            ]
+          ]
+        }
+      }
+    ]
   }
 ]
