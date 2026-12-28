@@ -1,5 +1,369 @@
 [
   {
+    "slug": "epoch-ai-finds-nvidia-chips-use-6-to-9-percent-of-world-euv-capacity",
+    "title": "Epoch AI Finds Nvidia Chips Now Use 6% to 9% of World EUV Capacity",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-28T03:27:44Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/epoch-ai-finds-nvidia-chips-use-6-to-9-percent-of-world-euv-capacity.jpg",
+    "imageAlt": "Robotic wafer-handling arm holding a patterned 300mm silicon wafer inside an extreme ultraviolet semiconductor lithography cleanroom",
+    "excerpt": "Epoch AI estimates Nvidia AI chips consumed 6% to 9% of global ASML EUV lithography capacity in 2026, up from 1% in 2023 as exposures surged 19-fold to 13 million.",
+    "keyTakeaways": [
+      "Nvidia AI accelerators required roughly 13 million EUV wafer exposures in 2026, up from 0.7 million in 2023, capturing 6% to 9% of global EUV lithography capacity.",
+      "High-bandwidth memory accounted for roughly 60% of Nvidia's 2023-to-2026 EUV growth as newer Blackwell and Rubin designs pack denser EUV-printed HBM stacks.",
+      "Nvidia's EUV demand grew about 1.7x in 2026 versus 1.25x for worldwide EUV machine capacity, with Epoch AI projecting an 8.66% mean share by Q2 2027."
+    ],
+    "body": [
+      "Nvidia's flagship AI accelerators consumed an estimated 6% to 9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up sharply from roughly 1% in 2023, according to a December 22 Data Insight published by Epoch AI researcher Luukas Heydemann. Because Dutch manufacturer ASML is the sole supplier of EUV scanners required to print leading-edge logic and memory layers, Nvidia's growing footprint tightens the same wafer-printing bottleneck shared by consumer CPUs, smartphone SoCs, and gaming GPUs.",
+      "Epoch AI tracked wafer exposures, counting each time a silicon wafer passes through an EUV scanner to print a circuit layer, including defective dies and repeated exposures. By combining its AI Chip Sales database with per-chip exposure models and ASML shipment totals, the group estimates Nvidia's AI hardware jumped from about 0.7 million EUV exposures in 2023 to 13 million in 2026. Over the same three-year span, total global EUV capacity roughly doubled.",
+      "High-bandwidth memory drove roughly 60% of Nvidia's lithography surge rather than GPU logic dies alone. In Q1 2023, HBM accounted for just 0.01% of global EUV capacity for Nvidia's lineup versus 0.53% for logic dies. By Q4 2026, Epoch AI models HBM at 4.57% of global EUV capacity compared with 3.28% for logic dies, pushing Nvidia's combined mean share to 7.85% (with a 5th-to-95th percentile range of 6.17% to 9.99%).",
+      "Although Nvidia's annual EUV growth rate slowed from more than 4x in 2024 to an estimated 1.7x in 2026, demand is still expanding faster than global EUV machine capacity, which grew roughly 1.25x in 2026. Assuming Nvidia's compute revenue shifts toward B300 and Rubin in 2027, Epoch AI forecasts Nvidia's mean share reaching 8.66% in Q2 2027 (6.40% to 11.60% range), split between 5.03% for HBM and 3.63% for logic dies.",
+      "For PC builders and hardware buyers, the lithography math explains why high-margin AI accelerators continue to crowd out leading-edge foundry and DRAM capacity. Readers comparing capital intensity and R&D scale across Nvidia, Apple, Intel, AMD, and Qualcomm can inspect the latest SEC 10-K filings on GadgetQuant's Tech Economics trackers."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Epoch AI estimated share of global EUV lithography capacity for Nvidia AI chips",
+          "headers": [
+            "Quarter",
+            "Logic Dies",
+            "HBM Share",
+            "Total Mean",
+            "5th-95th Range"
+          ],
+          "rows": [
+            [
+              "2023 Q1",
+              "0.53%",
+              "0.01%",
+              "0.54%",
+              "0.38% - 0.76%"
+            ],
+            [
+              "2024 Q4",
+              "1.99%",
+              "1.84%",
+              "3.83%",
+              "2.98% - 4.94%"
+            ],
+            [
+              "2025 Q4",
+              "2.64%",
+              "3.52%",
+              "6.16%",
+              "4.79% - 7.88%"
+            ],
+            [
+              "2026 Q4 (fcst)",
+              "3.28%",
+              "4.57%",
+              "7.85%",
+              "6.17% - 9.99%"
+            ],
+            [
+              "2027 Q2 (fcst)",
+              "3.63%",
+              "5.03%",
+              "8.66%",
+              "6.40% - 11.60%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Epoch AI Data Insight: Nvidia EUV Capacity Share (Dec 22, 2026)",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      }
+    ]
+  },
+  {
+    "slug": "eztv-hijack-replaces-498-of-500-tested-tv-torrents-with-windows-malware",
+    "title": "EZTV Hijack Replaces 498 of 500 Tested TV Torrents With Windows Malware",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T03:27:44Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/eztv-hijack-replaces-498-of-500-tested-tv-torrents-with-windows-malware.jpg",
+    "imageAlt": "Dark laptop on a wooden desk displaying a red security warning icon over a compressed archive folder",
+    "excerpt": "A TorrentFreak API audit found 498 of 500 EZTV listings swapped to malicious ZIP archives containing a signed Windows executable that fetches a remote second-stage payload.",
+    "keyTakeaways": [
+      "TorrentFreak tested 500 listings via EZTV's public API and found 498 (99.6%) redirected to malicious .zip archives instead of video files, including archives back to 2016.",
+      "Each spoofed archive uses the requested TV episode name and bundles a digitally signed Windows .exe plus a readme file; hidden code downloads and executes a remote second payload.",
+      "Only 6 of 64 VirusTotal security engines flagged an early sample, while EZTV's homepage and status page continued displaying all systems up without a warning."
+    ],
+    "body": [
+      "Long-running TV torrent index EZTV has been hijacked to distribute Windows malware across nearly its entire catalog, according to an investigation published December 26 by TorrentFreak. When TorrentFreak queried 500 listings through EZTV's public API, 498 of them, or 99.6%, served malicious .zip archives instead of standard .mkv or .mp4 video files, affecting both recent uploads and legacy torrents dating back to 2016.",
+      "Users first spotted the compromise on Christmas Day in EZTV's own forums after magnet links across multiple shows resolved to archives containing a Windows executable. Initially many hijacked magnets pointed to the same archive named after an anime episode, but attackers quickly updated the payload so each malicious .zip matches the exact TV episode title a user searched for.",
+      "Even the two clean listings observed during TorrentFreak's initial Saturday check were fresh uploads, and one converted into a malicious .zip minutes after being opened in a torrent client. At least one official EZTV mirror serves the same tampered magnet and .torrent links, yet the site's homepage carried no breach notice and its status page continued reporting all systems up and running.",
+      "Analysis of the payload shows the archive contains a digitally signed Windows executable and a readme file. The binary first appeared on VirusTotal in early December, weeks before the EZTV takeover, and automated VirusTotal telemetry indicates hidden code inside the package contacts a remote server to download and run an unidentified secondary payload. Only 6 of 64 VirusTotal antivirus engines flagged the earlier sample, though several users reported Windows Defender blocking it.",
+      "The EZTV hijack follows a broader December wave of download-swapping attacks against legacy media and ROM archives, including Vimm's Lair and Ziperto. Windows users should avoid downloading any .zip or .exe files from EZTV or its mirrors; anyone who ran the executable should disconnect the PC from the network, rotate account passwords from a clean device, and reinstall Windows. Readers monitoring active federal malware and vulnerability mandates can check GadgetQuant's CISA KEV Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "EZTV Malware Hijack Timeline and Response",
+          "items": [
+            {
+              "date": "Early Dec 2026",
+              "title": "Signed Windows executable first appears on VirusTotal",
+              "detail": "Early sample flagged by only 6 of 64 engines; automated analysis spots remote second-stage downloader."
+            },
+            {
+              "date": "Mid-Dec 2026",
+              "title": "Similar download-swapping attacks hit ROM archives",
+              "detail": "Vimm's Lair and Ziperto experience comparable file-replacement compromises ahead of the EZTV breach."
+            },
+            {
+              "date": "Dec 25, 2026",
+              "title": "EZTV forum users flag hijacked magnet links",
+              "detail": "Users warn that TV show magnets across multiple series resolve to .zip files holding a Windows .exe."
+            },
+            {
+              "date": "Dec 26, 2026",
+              "title": "TorrentFreak API audit confirms 99.6% compromise",
+              "detail": "498 of 500 tested API listings serve spoofed .zip archives; EZTV status page still shows all systems normal."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TorrentFreak: Popular Torrent Site EZTV Hacked, TV Shows Replaced With Windows Malware",
+        "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      },
+      {
+        "label": "Tom's Hardware: Popular Torrent Site EZTV Hijacked With Windows Malware",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
+      }
+    ]
+  },
+  {
+    "slug": "galax-launches-revived-geforce-rtx-3070-ti-fire-at-536-with-320w-tgp",
+    "title": "GALAX Launches Revived GeForce RTX 3070 Ti FIRE at $536 With 320W TGP",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T03:27:44Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/galax-launches-revived-geforce-rtx-3070-ti-fire-at-536-with-320w-tgp.jpg",
+    "imageAlt": "Matte-black triple-fan desktop graphics card beside dual 8-pin power cables on an anti-static workbench mat",
+    "excerpt": "GALAX listed its revived 8GB GeForce RTX 3070 Ti FIRE on JD.com for 3,599 CNY ($536), pairing a 1,770 MHz boost clock and 320W TGP to undercut RTX 5060 Ti 8GB street pricing.",
+    "keyTakeaways": [
+      "GALAX's revived GeForce RTX 3070 Ti 8GB FIRE launched on JD.com at 3,599 CNY (about $536), undercutting Gainward's 3,648 CNY ($544) revived model.",
+      "Hardware specs include a reference 1,770 MHz boost clock, 320W TGP over dual 8-pin PCIe connectors, a 12-layer PCB with 10+4+3 phase VRM, and three 90mm fans.",
+      "At least four Nvidia add-in card partners, including GALAX, Gainward, and MSI, have reintroduced Ampere-era RTX 3070 Ti boards in late 2026 to ease mid-range supply gaps."
+    ],
+    "body": [
+      "GALAX has joined the late-2026 revival of Nvidia's Ampere graphics cards, listing the GeForce RTX 3070 Ti 8GB FIRE on Chinese retailer JD.com at 3,599 CNY, or roughly $536, as reported by IT Home on December 27. The launch makes the RTX 3070 Ti FIRE the second revived RTX 30-series model in GALAX's FIRE lineup after the GeForce RTX 3060 FIRE Lite.",
+      "The 3,599 CNY price tag undercuts Gainward's recently listed GeForce RTX 3070 Ti Chasing Wind X3 OC at 3,648 CNY (roughly $544) and sits below most retail listings for newer 8GB GeForce RTX 5060 Ti cards. At roughly $536, the revived Ampere board lands just above the $529 street price seen on recent GeForce RTX 5060 listings in China.",
+      "Under the shroud, GALAX builds the RTX 3070 Ti FIRE on a 12-layer PCB with a 10+4+3 phase power delivery design, cooled by three 90mm fans in a 302 x 119.5 x 50 mm chassis excluding the I/O bracket. The card adheres to Nvidia's reference 1,770 MHz boost clock and carries a 320W total graphics power rating fed by dual 8-pin PCIe power connectors, along with three DisplayPort 1.4a outputs and one HDMI 2.1 port.",
+      "At least four Nvidia board partners have rolled out refreshed GeForce RTX 3070 Ti 8GB variants in December, including MSI's Ventus 3X Plus and OC editions alongside Gainward and GALAX. Bringing back 2021-era Ampere silicon allows add-in card makers to fill mid-range shelves without competing for the same leading-edge foundry wafers and GDDR7 memory pools consumed by RTX 50-series and datacenter GPUs.",
+      "Buyers weighing a revived RTX 3070 Ti against newer mid-range cards face a steep efficiency trade-off: 320W TGP requires a stout power supply and extra chassis airflow compared with modern Blackwell cards, while still capping VRAM at 8GB. Builders sizing a PSU or comparing electricity costs over a three-year upgrade cycle can run the exact wattage math on GadgetQuant's PC Power and GPU Value calculators."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Revived RTX 3070 Ti FIRE specs and late-2026 China retail comparison",
+          "headers": [
+            "Model",
+            "Retail Price",
+            "VRAM",
+            "Boost / TGP",
+            "Cooling / Power"
+          ],
+          "rows": [
+            [
+              "GALAX RTX 3070 Ti FIRE",
+              "3,599 CNY (~$536)",
+              "8 GB",
+              "1,770 MHz / 320W",
+              "3x 90mm fans, 2x 8-pin"
+            ],
+            [
+              "Gainward RTX 3070 Ti Chasing Wind X3 OC",
+              "3,648 CNY (~$544)",
+              "8 GB",
+              "Factory OC / 320W class",
+              "Triple-fan, 2x 8-pin"
+            ],
+            [
+              "GALAX RTX 3060 FIRE Lite (revived)",
+              "Entry tier",
+              "RTX 30-series",
+              "Ampere",
+              "Dual-fan FIRE shroud"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "IT Home: GALAX GeForce RTX 3070 Ti FIRE Listed at 3,599 CNY (Dec 27, 2026)",
+        "url": "https://www.ithome.com/1/048/256.htm"
+      },
+      {
+        "label": "Wccftech: GALAX Introduces Revived RTX 3070 Ti FIRE at $536",
+        "url": "https://wccftech.com/after-gainward-galax-introduces-rtx-3070-ti-fire-at-536/"
+      }
+    ]
+  },
+  {
+    "slug": "walmart-rolls-out-google-pay-and-apple-pay-in-apps-ahead-of-early-2027",
+    "title": "Walmart Rolls Out Google Pay and Apple Pay in Apps Ahead of Early 2027",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T03:27:44Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/walmart-rolls-out-google-pay-and-apple-pay-in-apps-ahead-of-early-2027.jpg",
+    "imageAlt": "Shopper holding a modern smartphone near a matte-black contactless NFC payment terminal at a brightly lit supermarket checkout",
+    "excerpt": "Walmart updated its corporate payment release to confirm Google Pay and Apple Pay are rolling out across Walmart and Sam's Club apps and websites, completing by early 2027.",
+    "keyTakeaways": [
+      "An editor's note added to Walmart's corporate newsroom confirms Google Pay and Apple Pay are now rolling out for online and in-app checkout at Walmart and Sam's Club.",
+      "The digital wallet option is already live for some shoppers on Android (Walmart app, Sam's Club app, and Chrome web checkout) and iPhone, with full completion targeted for early 2027.",
+      "The app rollout builds on Walmart's nationwide in-store NFC tap-to-pay deployment finishing across U.S. stores and clubs by the end of 2026, with fuel stations due by mid-2027."
+    ],
+    "body": [
+      "Walmart is expanding its break from years of mobile-wallet resistance by rolling out Google Pay and Apple Pay across the Walmart and Sam's Club mobile apps and websites. In a December 4 editor's note appended to its August 21 corporate newsroom announcement, Walmart confirmed both third-party wallets have begun appearing for online and in-app checkouts, with full deployment scheduled to finish by early 2027.",
+      "Shoppers on Android and iOS are already seeing the new checkout buttons appear in phases. As verified on Android devices by 9to5Google on December 27, Google Pay now surfaces alongside stored credit cards, PayPal, and Walmart Pay inside the Walmart Android app, the Sam's Club Android app, and Walmart's web checkout in Chrome. Apple Pay has simultaneously started appearing for iPhone users after an earlier brief test.",
+      "The digital expansion closes the final gap in Walmart's broader contactless payments pivot. Walmart originally announced in August 2026 that it would enable NFC tap-to-pay at physical registers after years of steering shoppers exclusively toward QR-based Walmart Pay. Under that timetable, in-store tap-to-pay across all U.S. Walmart stores and Sam's Club warehouses wraps up by the end of 2026, followed by Walmart and Sam's Club fuel stations by mid-2027.",
+      "Walmart Pay, physical credit and debit cards, and cash remain supported alongside Apple Pay and Google Pay, meaning shoppers do not lose existing Walmart+ or receipt-archiving workflows if they prefer the retailer's built-in wallet. For Android and iOS users who rely on tokenized virtual card numbers in Google Wallet or Apple Wallet, native in-app checkout removes the need to store raw card credentials inside another retail account.",
+      "Because the online and in-app rollout is staged by account and region, users who do not yet see Google Pay or Apple Pay at checkout should ensure the Walmart and Sam's Club apps are updated to their latest Play Store or App Store releases and check again over the coming weeks ahead of the early 2027 completion target."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Walmart and Sam's Club Digital Wallet Rollout Schedule",
+          "items": [
+            {
+              "date": "Aug 21, 2026",
+              "title": "Walmart announces NFC tap-to-pay pivot",
+              "detail": "Ends multi-year holdout against third-party contactless wallets at U.S. Walmart and Sam's Club registers."
+            },
+            {
+              "date": "Dec 4, 2026",
+              "title": "Corporate press release updated for online and in-app wallets",
+              "detail": "Walmart confirms staged rollout of Google Pay and Apple Pay in Walmart and Sam's Club apps and websites."
+            },
+            {
+              "date": "End of 2026",
+              "title": "All U.S. stores and clubs targeted for in-store tap-to-pay",
+              "detail": "Physical checkout terminals across U.S. Walmart stores and Sam's Club locations complete NFC upgrades."
+            },
+            {
+              "date": "Early 2027",
+              "title": "Full online and in-app Google Pay / Apple Pay completion",
+              "detail": "All eligible Android, iOS, and web accounts gain native Google Pay and Apple Pay checkout options."
+            },
+            {
+              "date": "Mid-2027",
+              "title": "Fuel stations complete contactless rollout",
+              "detail": "Walmart and Sam's Club fuel pumps finish NFC tap-to-pay hardware upgrades."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Walmart Corporate Newsroom: More Ways to Pay (Updated Dec 4, 2026)",
+        "url": "https://corporate.walmart.com/news/2026/08/21/more-ways-to-pay-tap-to-pay-is-coming-to-walmart-and-sams-club"
+      },
+      {
+        "label": "9to5Google: Walmart Adds Google Pay in Apps Following Tap-to-Pay Rollout",
+        "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
+      }
+    ]
+  },
+  {
+    "slug": "neushade-engine-runs-full-neural-path-tracing-at-60-fps-on-rtx-4070",
+    "title": "Neushade Engine Runs Full Neural Path Tracing at 60 FPS on an RTX 4070",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T03:27:44Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/neushade-engine-runs-full-neural-path-tracing-at-60-fps-on-rtx-4070.jpg",
+    "imageAlt": "Open-frame PC workstation with a dual-fan graphics card illuminating a monitor displaying a photorealistic 3D path-traced cafe scene",
+    "excerpt": "Indie studio FrostPunchGames demonstrated its custom Neushade engine rendering full path-traced lighting, reflections, and glass refraction at 60 FPS on an RTX 4070 using 10,000-weight neural networks.",
+    "keyTakeaways": [
+      "FrostPunchGames demoed its scratch-built Neushade engine running real-time neural path tracing at a claimed 60 FPS on an Ada Lovelace GeForce RTX 4070.",
+      "Instead of conventional multi-bounce light transport, Neushade shades 3D scenes using tiny neural networks of roughly 10,000 weights each.",
+      "The Amazon Lumberyard Bistro demonstration renders indoor-outdoor lighting, path-traced reflections, and glass refraction, though render resolution and upscaling settings were not disclosed."
+    ],
+    "body": [
+      "Independent developer FrostPunchGames has demonstrated real-time neural path tracing running at a claimed 60 frames per second on a mid-range Nvidia GeForce RTX 4070 using a custom-built game engine called Neushade. Shared in a December 25 demonstration on X and detailed by Tom's Hardware on December 27, the engine replaces conventional brute-force shading passes with tiny neural networks containing approximately 10,000 weights each.",
+      "In the footage, Neushade renders Amazon Lumberyard's Bistro environment, a standard graphics benchmark previously used by Nvidia to showcase path-tracing SDKs. The scene combines mixed indoor and outdoor illumination with complex glossy surfaces and glass wine bottles, displaying real-time refraction and path-traced reflections that FrostPunchGames notes would normally require tens of seconds per frame under an offline path tracer.",
+      "The approach echoes neural radiance caching techniques pioneered in research by Nvidia in 2021 and later explored by AMD for FSR Radiance Cache, where compact neural models approximate multi-bounce indirect lighting on GPU tensor and shader cores. Unlike research prototypes limited to partial lighting caches, FrostPunchGames says Neushade is built from scratch to shade the entire 3D scene strictly through lightweight neural networks.",
+      "Important engineering details remain undisclosed. FrostPunchGames has not yet shared the internal rendering resolution, target output resolution, whether temporal upscaling or frame generation was active during capture, or how much GPU frame time remains for physics, AI, and animation in a shipping game. Even with those caveats, sustaining 60 FPS full path tracing on an Ada Lovelace RTX 4070 highlights how compact neural inference is reshaping real-time GPU rendering budgets.",
+      "As neural shaders and compact denoising models mature alongside projects like the recent Vulkan port of Intel Open Image Denoise 3, mid-range GPUs with tensor acceleration stand to gain path-traced lighting without requiring flagship 450W-to-600W silicon. Readers comparing GPU shader, ray-tracing, and tensor throughput across Ada Lovelace and Blackwell cards can explore GadgetQuant's hardware comparison tools."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/FrostPunchDev/status/2136277906972172299",
+          "caption": "FrostPunchGames' December 25 demonstration of Neushade running real-time neural path tracing at 60 FPS on a GeForce RTX 4070."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Neushade neural path tracing demo specifications vs. conventional path tracing",
+          "headers": [
+            "Parameter",
+            "Neushade Demo (Dec 2026)",
+            "Conventional Offline Path Tracing"
+          ],
+          "rows": [
+            [
+              "Test GPU",
+              "Nvidia GeForce RTX 4070",
+              "Workstation GPU / render farm"
+            ],
+            [
+              "Claimed Speed",
+              "60 FPS real-time",
+              "Tens of seconds per frame"
+            ],
+            [
+              "Shading Method",
+              "~10,000-weight tiny neural networks",
+              "Multi-bounce Monte Carlo ray integration"
+            ],
+            [
+              "Test Scene",
+              "Amazon Lumberyard Bistro",
+              "Same benchmark scene"
+            ],
+            [
+              "Effects Shown",
+              "Reflections, glass refraction, mixed GI",
+              "Full physical light transport"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FrostPunchGames Official Neushade Demo Post on X (Dec 25, 2026)",
+        "url": "https://x.com/FrostPunchDev/status/2136277906972172299"
+      },
+      {
+        "label": "Tom's Hardware: Indie Dev Runs Full Neural Path Tracing at 60 FPS on an RTX 4070",
+        "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks"
+      }
+    ]
+  },
+  {
     "slug": "proxmox-patches-cvss-9-4-spiceterm-and-vncterm-host-takeover-flaws",
     "title": "Proxmox Patches CVSS 9.4 Console Flaws Allowing Host Root Takeover",
     "category": "Device Security",
