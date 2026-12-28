@@ -27555,5 +27555,82 @@
         }
       }
     ]
+  },
+  {
+    "slug": "megaspeed-charged-in-singapore-over-576-nvidia-servers-worth-162m",
+    "title": "Megaspeed charged in Singapore over 576 Nvidia servers worth $162M",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-28T07:01:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/megaspeed-charged-in-singapore-over-576-nvidia-servers-worth.jpg",
+    "imageAlt": "Pallets of plastic-wrapped, unbranded rack servers in a dim warehouse, with a blank red evidence tag hanging from one stack",
+    "excerpt": "Singapore police say Megaspeed International was charged in court on December 28 with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $161.84 million, that were the proceeds of another company's crime. It is the first criminal case against the cloud firm anywhere.",
+    "keyTakeaways": [
+      "Megaspeed International was charged in court on December 28 with two counts under Singapore's Confiscation of Benefits Act, the law usually used for money laundering.",
+      "Police say Megaspeed conspired with Aperia International to transfer 576 servers containing Nvidia chips, valued at about US$161.84 million (S$210.4 million), to IT hardware firm Superphi.",
+      "Aperia had already been charged this year with lying when it bought the servers. Superphi was charged on November 13 with illegally acquiring them.",
+      "Megaspeed is the seventh company charged in Singapore's Nvidia chip case, along with five individuals. A convicted company faces a fine of up to S$1 million or twice the value of the proceeds, whichever is higher."
+    ],
+    "body": [
+      "Singapore has formally charged Megaspeed International, the cloud company at the centre of the Nvidia chip smuggling scandal. In a statement on Monday, the Singapore Police Force said Megaspeed \"was charged in court with two charges\" under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992. That makes it the seventh company charged in the investigation into Nvidia chips. Last week the authorities said only that charges were coming.",
+      "The case turns on where the servers came from. Police say Megaspeed conspired with Aperia International to illegally transfer 576 servers containing Nvidia chips, valued at about US$161.84 million, to Superphi Pte Ltd. Aperia and a related company were charged earlier this year with fraud by false representation over declarations made when they bought those servers. Under Singapore law, that makes the servers the proceeds of a crime, and Megaspeed is accused of helping move them on. Superphi was charged on November 13 for acquiring them from Aperia between May and July 2024.",
+      "Court documents seen by AsiaOne show one charge covers transferring the benefits of criminal conduct or removing them from Singapore. The other covers doing so while knowing, or having reasonable grounds to believe, that the property was someone else's criminal proceeds. A company found guilty faces a fine of up to S$1 million, or twice the value of the proceeds involved, whichever is higher. With servers worth about S$210 million, that ceiling runs to hundreds of millions of dollars. Megaspeed was represented in court by Senior Counsel Sreenivasan Narayanan. It has previously denied wrongdoing, and none of the allegations has been tested at trial.",
+      "Police described the case as \"complex and transnational.\" Investigators have worked to \"reconstruct the chain from the initial purchase of servers to their subsequent acquisition and transfer to other companies.\" So far five individuals and seven companies, including Megaspeed, have been charged, and the investigation is continuing.",
+      "Singapore is the first jurisdiction to bring criminal proceedings against Megaspeed itself, Al Jazeera notes. In the US, the company was added to the Commerce Department's Entity List in November, and a Justice Department indictment unsealed this month charges Chinese national Shuwei \"Sam\" Shao and two co-defendants with diverting restricted servers on Megaspeed's behalf. Megaspeed has said Shao was never its employee. Singapore's Home Affairs ministry said in November that it had found insufficient evidence against former Megaspeed executive Alice Huang, partly because it received limited help from the US in getting records on server supplier Super Micro."
+    ],
+    "sources": [
+      {
+        "label": "Singapore Police Force: Megaspeed International Pte Ltd charged for conspiring to illegally transfer servers containing Nvidia chips (December 28, 2026)",
+        "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+      },
+      {
+        "label": "AsiaOne: Megaspeed charged over role in illegally transferring servers containing Nvidia chips",
+        "url": "https://www.asiaone.com/singapore/megaspeed-international-nvidia-charged"
+      },
+      {
+        "label": "Al Jazeera: Singapore charges Megaspeed with illegally transferring Nvidia chips",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+      },
+      {
+        "label": "GadgetQuant: Singapore charges Megaspeed with criminal proceeds in Nvidia chip probe (December 25)",
+        "url": "https://gadgetquant.com/news/singapore-charges-megaspeed-with-criminal-proceeds-in-nvidia-chip-probe/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Singapore's Nvidia server case so far",
+          "items": [
+            {
+              "date": "May to Jul 2024",
+              "title": "Servers change hands",
+              "detail": "Superphi acquires servers from Aperia, according to police."
+            },
+            {
+              "date": "Feb 2025",
+              "title": "Investigation opens",
+              "detail": "Police and Singapore Customs start probing several companies, including Megaspeed, over server purchase declarations."
+            },
+            {
+              "date": "2026",
+              "title": "Aperia charged",
+              "detail": "Aperia International and a related company are charged with fraud by false representation over the server purchases."
+            },
+            {
+              "date": "Nov 13, 2026",
+              "title": "Superphi charged",
+              "detail": "Charged under the same law for illegally acquiring the servers from Aperia."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Megaspeed charged",
+              "detail": "Two counts over the transfer of 576 servers worth about US$161.84 million."
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
