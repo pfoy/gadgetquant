@@ -1,5 +1,299 @@
 [
   {
+    "slug": "mailcow-2026-12b-patches-exploited-sogo-bug-exposing-mailboxes",
+    "title": "Mailcow 2026-12b Patches Exploited SOGo Bug Exposing Every Mailbox",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/mailcow-2026-12b-patches-exploited-sogo-bug-exposing-mailboxes.jpg",
+    "imageAlt": "Close-up of dark metal email server blades in a data center rack with glowing green and amber LED status lights and bundled network cables",
+    "excerpt": "Mailcow released emergency update 2026-12b after receiving reports of active exploitation against an unauthenticated SOGo file-read bug that exposes every hosted mailbox.",
+    "keyTakeaways": [
+      "Mailcow 2026-12b ships cherry-picked SOGo and SOPE patches via pull request #7866 to block an unauthenticated container file-read flaw that lets attackers access every mailbox on default deployments.",
+      "Maintainers warned that the upstream fix had sat publicly in SOGo source code for more than three weeks without an official Alinto release, enabling automated scanners and active exploitation.",
+      "Administrators who set DOVECOT_MASTER_PASS in mailcow.conf must rotate that password after upgrading, or apply the temporary SKIP_SOGO=y toggle or Nginx 403 path-traversal rules."
+    ],
+    "body": [
+      "Open-source mail server suite mailcow: dockerized released emergency security update 2026-12b on December 28, 2026, urging administrators to patch immediately after confirming active exploitation of a critical bug in its bundled SOGo groupware container. According to the official GitHub release notes, the flaw allows an unauthenticated attacker to read arbitrary files inside the SOGo container without logging in and use those exposed files to gain access to every mailbox on the server.",
+      "All mailcow installations running with SOGo enabled, which is the default configuration, are vulnerable. Maintainers explained that while the underlying fixes were committed to upstream SOGo and SOPE master branches more than three weeks ago, upstream vendor Alinto still had not published a formal SOGo release containing them. Because public commits are trivial for automated vulnerability scanners to weaponize, the mailcow team cherry-picked the upstream fixes directly into release 2026-12b via pull request #7866.",
+      "Alongside patching the sogo-mailcow container, pull request #7866 hardens dovecot-mailcow by restricting the internal master login used by SOGo and sync jobs so it is accepted only from localhost and the SOGo container itself. Release 2026-12b also ships additional security fixes for the web interface and Rspamd, stops handing out quarantine tokens to read-only API keys, and anchors the mailcow.local Postfix exception on port 588.",
+      "Administrators who configured a custom DOVECOT_MASTER_PASS value in mailcow.conf are instructed to rotate that credential immediately after applying the update. For operators who cannot upgrade right away, mailcow published two temporary mitigations: disabling SOGo entirely by setting SKIP_SOGO=y in mailcow.conf and restarting the stack, which turns off webmail, CalDAV, CardDAV, and ActiveSync, or adding three Nginx 403 rules to data/conf/nginx/site.sogo-workaround.custom to block encoded backslashes, null bytes, and double-dot path traversal sequences.",
+      "Self-hosted email operators and enterprise defenders tracking actively exploited server flaws can cross-check federal remediation deadlines on GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Mailcow 2026-12b Affected Scope and Remediation Options",
+          "headers": [
+            "Item",
+            "Affected / Requirement",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Affected Containers",
+              "sogo-mailcow, dovecot-mailcow",
+              "Upgrade to mailcow 2026-12b"
+            ],
+            [
+              "Default Exposure",
+              "All installs with SOGo enabled",
+              "Unauthenticated file read to mailbox access"
+            ],
+            [
+              "Master Credential",
+              "DOVECOT_MASTER_PASS in mailcow.conf",
+              "Rotate password after upgrading"
+            ],
+            [
+              "Workaround 1",
+              "Cannot upgrade immediately",
+              "Set SKIP_SOGO=y; docker compose up -d"
+            ],
+            [
+              "Workaround 2",
+              "Keep SOGo online temporarily",
+              "Add 3 Nginx 403 traversal rules; restart"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "mailcow-dockerized Release 2026-12b Security Advisory (GitHub)",
+        "url": "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+      },
+      {
+        "title": "mailcow-dockerized PR #7866: Apply SOPE fixes and restrict internal master login",
+        "url": "https://github.com/mailcow/mailcow-dockerized/pull/7866"
+      }
+    ]
+  },
+  {
+    "slug": "intel-jay-shader-compiler-lifts-arc-pro-b70-linux-fps-19-5-percent",
+    "title": "Intel Jay Shader Compiler Lifts Arc Pro B70 Linux FPS by 19.5%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/intel-jay-shader-compiler-lifts-arc-pro-b70-linux-fps-19-5-percent.jpg",
+    "imageAlt": "Workstation graphics card with exposed copper heatpipes installed horizontally inside an open desktop PC case on a testing workbench",
+    "excerpt": "Phoronix Linux testing shows Mesa 26.3's new default Intel Jay shader compiler lifts Arc Pro B70 HITMAN 3 4K frame rates by 19.5% and Vulkan ray tracing by 22.3%.",
+    "keyTakeaways": [
+      "Mesa 26.3 enables Intel's new SSA-based Jay shader compiler by default for Xe2 Battlemage and Xe3 Panther Lake GPUs across both the Iris Gallium3D and ANV Vulkan Linux drivers.",
+      "In Phoronix benchmarks on an Intel Arc Pro B70 running CachyOS with Mesa 26.3, HITMAN 3 at 4K Ultra rose from 79.99 FPS on the legacy BRW compiler to 95.57 FPS with Jay, a 19.5% gain.",
+      "GPUScore Breaking Limit 4K Vulkan ray tracing improved by 22.3% with no GPU power draw increase, and Panther Lake Core Ultra X9 388H Arc B390 graphics also posted gains."
+    ],
+    "body": [
+      "Intel's new open-source Jay shader compiler in Mesa 26.3 is delivering double-digit Linux graphics and gaming gains with zero hardware or power changes, according to December 27, 2026 benchmarks published by Phoronix. Enabled by default in Mesa 26.3 for Intel Xe2 Battlemage and Xe3 Panther Lake graphics across both the Iris Gallium3D OpenGL driver and the ANV Vulkan driver, Jay replaces Intel's long-serving legacy BRW shader compiler backend.",
+      "Testing an Intel Arc Pro B70 Battlemage workstation GPU on CachyOS with the Mesa 26.3 graphics stack, Phoronix recorded a 19.5% frame rate jump in HITMAN 3 at 4K Ultra quality, rising from 79.99 FPS under the older BRW backend to 95.57 FPS under Jay. In GPUScore: Breaking Limit at 4K with Vulkan ray tracing enabled, rendering performance climbed 22.3% without increasing measured GPU power consumption, while non-ray-traced scores remained flat.",
+      "Phoronix also observed notable improvements in Linux-native 3DMark Wild Life Extreme and GravityMark Vulkan ray-tracing workloads, where GravityMark RT showed only a slight rise in Arc Pro B70 power draw alongside higher throughput. Beyond discrete Battlemage cards, separate testing on a Framework Laptop 13 Pro powered by Intel's Core Ultra X9 388H with integrated Arc B390 Xe3 Panther Lake graphics confirmed meaningful speedups in both gaming and Vulkan-accelerated local AI workloads using Lemonade and Llama.cpp.",
+      "Because Jay is built around a cleaner Static Single Assignment architecture, Intel's Mesa engineering team can optimize shader code generation faster for modern Xe2 and Xe3 silicon than was practical in the aging BRW codebase. Linux users who encounter regressions or want to compare backends can still force the legacy compiler on ANV Vulkan by setting the environment variable anv_disable_jay=true.",
+      "PC builders and workstation buyers weighing GPU efficiency and driver maturity across Intel, AMD, and NVIDIA can track hardware manufacturer R&D investment on GadgetQuant's Tech Economics trackers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Mesa 26.3 Intel Jay vs Legacy BRW Linux Benchmark Highlights",
+          "headers": [
+            "Workload / Scope",
+            "Hardware",
+            "Result on Jay vs BRW"
+          ],
+          "rows": [
+            [
+              "HITMAN 3 (4K Ultra)",
+              "Intel Arc Pro B70 (Xe2)",
+              "95.57 vs 79.99 FPS (+19.5%)"
+            ],
+            [
+              "GPUScore Breaking Limit (4K RT)",
+              "Intel Arc Pro B70 (Xe2)",
+              "+22.3% (no power increase)"
+            ],
+            [
+              "3DMark Wild Life / GravityMark",
+              "Intel Arc Pro B70 (Xe2)",
+              "Higher Vulkan & RT throughput"
+            ],
+            [
+              "Gaming & Llama.cpp Vulkan",
+              "Core Ultra X9 388H / Arc B390 (Xe3)",
+              "Improved on Framework 13 Pro"
+            ],
+            [
+              "Fallback Override",
+              "Mesa 26.3 ANV Vulkan",
+              "anv_disable_jay=true"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Phoronix: Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+        "url": "https://www.phoronix.com/review/intel-jay-linux"
+      },
+      {
+        "title": "Phoronix: Mesa 26.3 Intel Jay Compiler News",
+        "url": "https://www.phoronix.com/news/Mesa-26.3-Intel-Jay-Compiler"
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-teams-admins-block-250-custom-file-extensions-in-chats",
+    "title": "Teams Admins Can Now Block Up to 250 Custom File Types in Chats",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/microsoft-teams-admins-block-250-custom-file-extensions-in-chats.jpg",
+    "imageAlt": "IT administrator typing on a dark aluminum laptop at an office desk with a blurred monitor showing chat bubbles and a security shield icon",
+    "excerpt": "Microsoft Teams now lets administrators customize Weaponizable file protection with 1 to 250 blocked file extensions via the Teams admin center or PowerShell.",
+    "keyTakeaways": [
+      "Microsoft Teams Weaponizable file protection now supports custom organization block lists of 1 to 250 file extensions, up to 30 characters per extension, replacing the fixed 55-extension default.",
+      "Admins can configure custom rules in the Teams admin center under Messaging > Messaging settings > Messaging safety, or automate them via Set-CsTeamsMessagingConfiguration in PowerShell.",
+      "Switching to CustomBlockList disables automatic Microsoft updates to the recommended default block list until an administrator clicks Reset to default."
+    ],
+    "body": [
+      "Microsoft has rolled out custom file-extension blocking for Weaponizable file protection in Microsoft Teams, allowing enterprise administrators to tailor which attachment types are automatically stopped in chats and channels. According to updated Microsoft Learn documentation, the feature is turned on by default for organizations and previously relied solely on Microsoft's managed list of 55 high-risk extensions, including exe, bat, cmd, dll, docm, hta, iso, jar, lnk, msi, and vbs.",
+      "When a user tries to send a chat or channel message containing a blocked file type, Teams blocks both the attachment and the entire message body before delivery. The sender receives a blocked-message notification and can edit the original message to remove the disallowed file and resend it, while recipients see a blocked indicator without access to the unsafe payload. Microsoft notes that weaponizable file protection does not apply to self-chats.",
+      "Under the new customization controls, administrators can define a custom block list containing anywhere from 1 to 250 file extensions, with each extension capped at 30 characters. In the Teams admin center, IT teams can add or delete extensions under Messaging, Messaging settings, and Messaging safety. For scripted rollouts, Microsoft added two parameters to the Set-CsTeamsMessagingConfiguration PowerShell cmdlet: -FileTypeCustomizationSetting, which accepts MicrosoftRecommendedBlockList or CustomBlockList, and -FileTypeBlockList.",
+      "Microsoft highlights one critical operational trade-off for security teams adopting custom policies. Once an organization switches from the default list to a custom block list, it stops receiving automatic background updates when Microsoft adds newly abused file extensions to its recommended roster. Admins can restore automatic updates at any time by selecting Reset to default in the admin center or switching back via PowerShell.",
+      "Enterprise IT teams managing Microsoft 365 messaging security alongside upcoming January 2027 Exchange Online authentication cutoffs can follow ongoing platform changes in GadgetQuant's OS & Software coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Microsoft Teams Weaponizable File Protection Policy Modes",
+          "headers": [
+            "Setting",
+            "MicrosoftRecommendedBlockList",
+            "CustomBlockList"
+          ],
+          "rows": [
+            [
+              "Extension Count",
+              "55 Microsoft-managed defaults",
+              "1 to 250 custom extensions"
+            ],
+            [
+              "Max Extension Length",
+              "Managed by Microsoft",
+              "30 characters per extension"
+            ],
+            [
+              "Automatic List Updates",
+              "Enabled automatically",
+              "Disabled until Reset to default"
+            ],
+            [
+              "Admin Center Path",
+              "Messaging > Messaging settings",
+              "Messaging safety > Add / Delete"
+            ],
+            [
+              "PowerShell Cmdlet",
+              "Set-CsTeamsMessagingConfiguration",
+              "-FileTypeBlockList required"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Microsoft Learn: Weaponizable file protection in Microsoft Teams",
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/weaponizable-file-protection-teams"
+      },
+      {
+        "title": "Microsoft Learn: Set-CsTeamsMessagingConfiguration PowerShell Reference",
+        "url": "https://learn.microsoft.com/en-us/powershell/module/microsoftteams/set-csteamsmessagingconfiguration?view=teams-ps"
+      }
+    ]
+  },
+  {
+    "slug": "aoc-unveils-q27g41se6-710hz-triple-mode-fast-ips-gaming-monitor",
+    "title": "AOC Unveils 27-Inch Q27G41SE6 Gaming Monitor Hitting 710Hz at 720p",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/aoc-unveils-q27g41se6-710hz-triple-mode-fast-ips-gaming-monitor.jpg",
+    "imageAlt": "27-inch thin-bezel esports gaming monitor on a dark pentagonal stand displaying a vivid motion-blurred racing scene over a gaming desk",
+    "excerpt": "AOC added the 27-inch Q27G41SE6 Fast IPS gaming monitor to its Chinese catalog with selectable 1440p 360Hz, 1080p 480Hz, and 720p 710Hz display modes.",
+    "keyTakeaways": [
+      "AOC has listed the 27-inch Q27G41SE6 Fast IPS gaming monitor in its Chinese product catalog with three selectable modes: QHD (2560x1440) at 360Hz, FHD (1920x1080) at 480Hz, and HD (1280x720) at 710Hz.",
+      "Reported panel specs include 1ms GtG response time, 300 nits brightness, 1,100:1 static contrast, 100% sRGB and 95% DCI-P3 coverage, plus MBR Sync combining backlight strobing with VRR.",
+      "Connectivity includes 48 Gbps HDMI 2.1, DisplayPort 1.4, and an audio jack, though AOC has not yet announced verified pricing or US and European launch dates."
+    ],
+    "body": [
+      "AOC has introduced the Q27G41SE6, a 27-inch Fast IPS gaming monitor added to its Chinese product catalog that lets competitive players toggle across three resolution and refresh-rate ceilings up to 710Hz. As reported by VideoCardz, the display runs natively at 2560x1440 (QHD) up to 360Hz for everyday sharpness, steps down to 1920x1080 (Full HD) at 480Hz, and unlocks a 1280x720 (HD) esports mode running at 710Hz.",
+      "The Q27G41SE6 follows the 27-inch Philips Evnia 27M4N5500VT launched in China last week at roughly $238 with the exact same triple-mode 360Hz, 480Hz, and 710Hz specification ladder. While it is not yet confirmed whether both displays share the same underlying Fast IPS panel from sister brand TPV Technology, the matching screen size and mode ceilings point to rapid commoditization of ultra-high-refresh LCD panels ahead of CES 2027.",
+      "Beyond raw refresh speed, AOC lists a 1ms gray-to-gray response time, 300 nits typical brightness, and a 1,100:1 static contrast ratio. Color coverage is rated at 100% sRGB and 95% DCI-P3, and the monitor supports MBR Sync, which pairs motion-blur-reduction backlight strobing with variable refresh rate synchronization to keep fast-moving targets crisp without screen tearing.",
+      "For desktop and console connections, the Q27G41SE6 provides full-bandwidth 48 Gbps HDMI 2.1, DisplayPort 1.4, and a 3.5mm audio output. The bundled stand is limited to basic tilt adjustment, though a standard 100x100 mm VESA mount pattern allows buyers to swap in an ergonomic monitor arm. AOC has not yet verified official retail pricing in China or confirmed whether the model will reach North American and European storefronts.",
+      "Gamers comparing high-refresh display bandwidth requirements and PC upgrade budgets can explore hardware specs and pricing analysis across GadgetQuant's Devices & Gaming desk."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AOC Q27G41SE6 Triple-Mode Display Profiles and Specifications",
+          "headers": [
+            "Specification",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Panel Size & Type",
+              "27-inch Fast IPS LCD"
+            ],
+            [
+              "Mode 1 (QHD)",
+              "2560 x 1440 at 360Hz"
+            ],
+            [
+              "Mode 2 (FHD)",
+              "1920 x 1080 at 480Hz"
+            ],
+            [
+              "Mode 3 (HD)",
+              "1280 x 720 at 710Hz"
+            ],
+            [
+              "Response / Sync",
+              "1ms GtG, MBR Sync + VRR"
+            ],
+            [
+              "Brightness / Contrast",
+              "300 nits / 1,100:1 static"
+            ],
+            [
+              "Color Gamut",
+              "100% sRGB, 95% DCI-P3"
+            ],
+            [
+              "Ports & Mount",
+              "HDMI 2.1 (48 Gbps), DP 1.4, 3.5mm, VESA 100x100"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "VideoCardz: AOC introduces 710Hz triple-mode IPS gaming monitor (Q27G41SE6)",
+        "url": "https://videocardz.com/newz/aoc-introduces-710hz-triple-mode-ips-gaming-monitor"
+      }
+    ]
+  },
+  {
     "slug": "pentagon-removes-cxmt-from-section-1260h-chinese-military-list",
     "title": "Pentagon Drops Chinese DRAM Maker CXMT From Military Blacklist",
     "category": "Silicon & Chips",
