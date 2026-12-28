@@ -1,5 +1,285 @@
 [
   {
+    "slug": "papercut-smtp-cve-2026-160657-allows-unauthenticated-rce-via-rules-api",
+    "title": "Papercut SMTP Flaw CVE-2026-160657 Lets Unauthenticated Emails Run Code",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/papercut-smtp-cve-2026-160657-allows-unauthenticated-rce-via-rules-api.jpg",
+    "imageAlt": "Close-up of unbranded rack-mounted enterprise mail server blades inside a dimly lit data center cabinet with glowing amber and green Ethernet status LEDs",
+    "excerpt": "A critical CVSS 9.8 flaw in Papercut SMTP 8.0.0 through 8.1.0 lets unauthenticated attackers inject process-execution rules and trigger remote code execution with one email.",
+    "keyTakeaways": [
+      "CVE-2026-160657 (CVSS 3.1 score 9.8, CVSS 4.0 score 9.3) is a missing authentication flaw (CWE-306) in the PUT /api/rules HTTP handler of ChangemakerStudios Papercut SMTP 8.0.0 before 8.1.1.",
+      "Any unauthenticated attacker with network access to the service can store a custom Invoke Process rule with arbitrary ProcessToRun and ProcessCommandLine values, then send a single SMTP message to execute code as the service user.",
+      "Developers and DevOps teams running Papercut SMTP on shared test servers or CI runners should upgrade immediately to version 8.1.1 or the latest 8.2.1 release."
+    ],
+    "body": [
+      "ChangemakerStudios has disclosed a critical remote code execution vulnerability in Papercut SMTP, tracked as CVE-2026-160657 and published to the CVE database on December 28, 2026. Carrying a CVSS 3.1 base score of 9.8 and a CVSS 4.0 score of 9.3, the missing authentication bug (CWE-306) affects Papercut SMTP versions 8.0.0 through 8.1.0 and allows any unauthenticated remote user on the network to run arbitrary commands on the host.",
+      "According to GitHub Security Advisory GHSA-p66m-wwm8-j346 and the official CVE record, the root cause sits in the PUT /api/rules HTTP handler inside RulesController.cs. Because the endpoint lacks authentication checks, a remote attacker can send a crafted HTTP request that saves a new Invoke Process rule containing attacker-controlled ProcessToRun and ProcessCommandLine values.",
+      "Once the malicious rule is stored, exploitation takes a single step: sending one SMTP message to the Papercut SMTP instance triggers the rule and launches the specified executable with the privileges of the user account running the Papercut SMTP service. Although Papercut SMTP is designed as a lightweight local SMTP test server for developers, it is frequently deployed on shared staging virtual machines, lab networks, and continuous-integration hosts where network-reachable services become rapid lateral-movement targets.",
+      "Maintainers patched the vulnerability in Papercut SMTP version 8.1.1 via commit d5436cc09368276dbc7a0ee1edb2af97179bbf9a, and newer maintenance builds up through version 8.2.1 are already available on GitHub. Teams running older 8.x builds should upgrade immediately, verify that the Papercut HTTP API and SMTP ports are bound strictly to localhost rather than exposed to LAN or cloud interfaces, and audit saved rules for unauthorized Invoke Process entries.",
+      "Security engineers and IT administrators tracking critical server flaws and active exploitation deadlines can cross-check federal remediation windows on GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-160657 Papercut SMTP Vulnerability and Patch Summary",
+          "headers": [
+            "Field",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE / Advisory",
+              "CVE-2026-160657 / GHSA-p66m-wwm8-j346"
+            ],
+            [
+              "Severity",
+              "Critical (CVSS 3.1: 9.8 | CVSS 4.0: 9.3)"
+            ],
+            [
+              "Weakness",
+              "CWE-306 Missing Authentication"
+            ],
+            [
+              "Vulnerable Endpoint",
+              "PUT /api/rules (Invoke Process rule)"
+            ],
+            [
+              "Affected Versions",
+              "Papercut SMTP 8.0.0 to 8.1.0"
+            ],
+            [
+              "Fixed Version",
+              "8.1.1 (latest release: 8.2.1)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub Security Advisory GHSA-p66m-wwm8-j346 (ChangemakerStudios/Papercut-SMTP)",
+        "url": "https://github.com/ChangemakerStudios/Papercut-SMTP/security/advisories/GHSA-p66m-wwm8-j346"
+      },
+      {
+        "title": "CVE.org Official Record for CVE-2026-160657",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160657"
+      },
+      {
+        "title": "Papercut SMTP Release 8.1.1 (GitHub)",
+        "url": "https://github.com/ChangemakerStudios/Papercut-SMTP/releases/tag/8.1.1"
+      }
+    ]
+  },
+  {
+    "slug": "rtx-3090-gpucc-compiles-linux-kernel-in-0-57-seconds",
+    "title": "RTX 3090 Compiles 1.46M Lines of Linux Kernel Code in 0.57 Seconds",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/rtx-3090-gpucc-compiles-linux-kernel-in-0-57-seconds.jpg",
+    "imageAlt": "Unbranded matte-black dual-fan discrete desktop graphics card mounted horizontally inside an open workstation PC chassis on an engineering test bench",
+    "excerpt": "Open-source CUDA compiler gpucc builds all 1,648 C files of a bootable Linux 6.12.6 SMP kernel in 567 ms on an NVIDIA RTX 3090, running 48.7x faster than GCC on a 32-thread EPYC CPU.",
+    "keyTakeaways": [
+      "Open-source project gpucc compiles 100% of the 1,648 C translation units (1.46 million lines of code) in a Linux 6.12.6 x86_64 SMP kernel in 567 ms warm-daemon wall time (515 ms GPU) on an NVIDIA GeForce RTX 3090.",
+      "On the same machine's AMD EPYC 7H12 CPU (31.125 vCPUs), gcc 13.3.0 -O2 -j32 took 27.60 seconds and clang 18.1.3 -O2 -j32 took 38.03 seconds, giving gpucc a 48.7x speedup over GCC.",
+      "Across a five-project C99 suite including SQLite 3.47, zlib, Lua, zstd, and mbedTLS, gpucc produces bit-identical output to gcc -O2 while trading slower binary execution speed for instant edit-compile-test loops."
+    ],
+    "body": [
+      "An open-source CUDA C compiler called gpucc has compiled 100% of the C translation units in a bootable Linux 6.12.6 x86_64 SMP kernel in 567 milliseconds on an NVIDIA GeForce RTX 3090, according to project documentation and benchmark results published on GitHub. Across 1,648 C files totaling 1.46 million lines of code, the six-year-old Ampere GPU completed the build in 515 milliseconds of GPU time (567 ms warm-daemon wall time, or 1.10 seconds cold) and linked a vmlinux image that boots cleanly in QEMU.",
+      "All measurements were collected on the same Ubuntu 24.04 workstation pairing an RTX 3090 (82 streaming multiprocessors, 24 GiB GDDR6X, CUDA 13.2) with an AMD EPYC 7H12 server processor allocated 31.125 vCPUs. Running with 32 parallel jobs (-j32), gcc 13.3.0 at -O2 required 27.60 seconds and clang 18.1.3 at -O2 took 38.03 seconds to compile the same SMP kernel C units, making gpucc 48.7x faster than GCC and 67.1x faster than Clang.",
+      "The speedups are even sharper on single-file and mid-scale C codebases where CPU frontends serialize work. On the 293.9K-line SQLite 3.47 amalgamation, gpucc finished in 62.8 milliseconds via its Unix-socket daemon compared with 3,839 milliseconds for gcc -O0 -j32, a 61.1x gain. Across five combined C projects (zlib 1.3.1, Lua 5.4.7, zstd 1.5.6, mbedTLS 2.28.9, and SQLite 3.47 totaling 460K lines), gpucc compiled every file in 196 milliseconds versus 6.20 seconds for gcc -O0 -j32 and 32.21 seconds for gcc -O2 -j32.",
+      "There is an explicit engineering tradeoff behind those numbers. While gpucc implements full x86-64 kernel ABI support, GNU extended inline assembly, and parallel GPU ELF64 emission reaching 45 to 88 GB/s, it emits unoptimized machine code rather than heavily optimized -O2 binaries. In runtime validation where all five compiled programs produced bit-identical output to gcc -O2, gpucc's SQLite binary ran a 10,000-row benchmark in 0.095 seconds compared with 0.038 seconds for gcc -O2, positioning the tool for rapid developer iteration rather than final production builds.",
+      "Developers and hardware enthusiasts tracking how GPU compute reshapes desktop silicon workloads can compare semiconductor R&D spending across NVIDIA, AMD, and Intel on GadgetQuant's Tech Economics trackers."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "gpucc (RTX 3090) vs. GCC & Clang (AMD EPYC 7H12, -j32) Compile Times",
+          "headers": [
+            "Codebase",
+            "Lines of Code",
+            "gpucc Daemon",
+            "gcc -O0 -j32",
+            "gcc -O2 -j32"
+          ],
+          "rows": [
+            [
+              "SQLite 3.47",
+              "293.9K",
+              "62.8 ms",
+              "3,839 ms",
+              "23,158 ms"
+            ],
+            [
+              "5 Mid-Scale Combined",
+              "460.0K",
+              "196 ms",
+              "6.20 s",
+              "32.21 s"
+            ],
+            [
+              "Linux 6.12.6 SMP",
+              "1.46M",
+              "567 ms",
+              "N/A*",
+              "27.60 s"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "gpucc Benchmark Results on RTX 3090 vs. AMD EPYC 7H12 (GitHub)",
+        "url": "https://github.com/kklemon/gpucc/blob/master/docs/benchmarks.md"
+      },
+      {
+        "title": "Booting Linux 6.12.6 Compiled on GPU (gpucc GitHub Documentation)",
+        "url": "https://github.com/kklemon/gpucc/blob/master/docs/linux-kernel.md"
+      },
+      {
+        "title": "gpucc Open-Source CUDA C Compiler Repository (GitHub)",
+        "url": "https://github.com/kklemon/gpucc"
+      }
+    ]
+  },
+  {
+    "slug": "google-ends-gmailify-and-web-pop-fetching-in-january-2027",
+    "title": "Google Ends Gmailify and Web POP Email Fetching in January 2027",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/google-ends-gmailify-and-web-pop-fetching-in-january-2027.jpg",
+    "imageAlt": "Over-the-shoulder view of an unbranded silver laptop and dark smartphone on a sunlit wooden table showing a blurred minimalist email inbox layout",
+    "excerpt": "Google Support confirms Gmail on the web will discontinue Gmailify and POP mail fetching from external accounts for existing users in January 2027, requiring forwarding or mobile IMAP.",
+    "keyTakeaways": [
+      "Google's official Gmail Help notice confirms that existing users lose access to both Gmailify and the desktop web 'Check mail from other accounts' POP fetcher in January 2027.",
+      "Previously synced messages stay intact inside Gmail, and users can still connect Yahoo, Outlook, or other third-party accounts inside the Gmail app for Android, iPhone, and iPad via standard IMAP.",
+      "Desktop web users who want external mail to keep arriving automatically in Gmail must enable automatic forwarding at their external email provider before the January cutoff."
+    ],
+    "body": [
+      "Google will shut down two longstanding third-party email features on Gmail for the web in January 2027, according to an official Gmail Help support document outlining the deprecation schedule. After closing both tools to new signups following the first quarter of 2026, Google is ending support for existing users of Gmailify and the 'Check mail from other accounts' POP fetching option.",
+      "Gmailify previously let users link external accounts such as Yahoo Mail or Outlook to Gmail so Google's spam filtering, inbox categories, faster search operators, and enhanced mobile notifications applied to those messages. The separate 'Check mail from other accounts' setting allowed Gmail on desktop browsers to poll external inboxes continuously over the legacy POP protocol and pull new mail directly into a primary Gmail inbox.",
+      "Google states that emails already imported before the January 2027 cutoff will remain safely stored in Gmail and will not be deleted. However, once the deprecation takes effect, new messages sent to external addresses will stop syncing automatically into Gmail on the web unless users reconfigure how those accounts deliver mail.",
+      "Google outlines two supported migration paths for personal accounts, plus an administrator-led data migration service for Google Workspace work and school domains. Desktop users who rely on a single unified web inbox should log into their external email provider and turn on automatic forwarding to their Gmail address, while mobile users can add Yahoo, Outlook, and other third-party accounts directly inside the Gmail app on Android, iPhone, and iPad using standard IMAP. One-time web imports of mail and contacts, along with connecting external desktop clients like Apple Mail or Thunderbird to Gmail over POP or IMAP, remain supported.",
+      "Readers managing email and platform transitions ahead of 2027 cutoffs can also review Microsoft's late-January Exchange Online SMTP password shutdown in GadgetQuant's OS & Software coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Gmail Third-Party Account Deprecation & Migration Timeline",
+          "items": [
+            {
+              "date": "Post-Q1 2026",
+              "title": "New-user signups closed",
+              "detail": "Google stopped allowing new users to set up Gmailify or desktop web POP fetching."
+            },
+            {
+              "date": "January 2027",
+              "title": "Existing-user cutoff for Gmailify and Web POP",
+              "detail": "Continuous POP polling on desktop web and Gmailify spam/inbox features stop syncing new external mail."
+            },
+            {
+              "date": "Before Cutoff",
+              "title": "Enable external auto-forwarding (web users)",
+              "detail": "Configure automatic forwarding inside Yahoo, Outlook, or custom-domain mail settings to push new mail to Gmail."
+            },
+            {
+              "date": "Ongoing",
+              "title": "Mobile IMAP and existing messages stay intact",
+              "detail": "Previously imported emails remain in Gmail; Android, iPhone, and iPad Gmail apps keep standard IMAP support."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Learn about upcoming changes to Gmailify & POP in Gmail (Google Support)",
+        "url": "https://support.google.com/mail/answer/16604719"
+      }
+    ]
+  },
+  {
+    "slug": "ayaneo-pocket-play-sliding-gaming-phone-heads-to-kickstarter",
+    "title": "AYANEO Brings 165Hz Sliding Pocket PLAY Gaming Phone to Kickstarter",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T21:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/ayaneo-pocket-play-sliding-gaming-phone-heads-to-kickstarter.jpg",
+    "imageAlt": "Matte space-gray horizontal slide-out handheld gaming smartphone held in hands with the bright OLED display slid upward to reveal a D-pad, twin touchpads, and unmarked face buttons",
+    "excerpt": "AYANEO is opening Kickstarter pledges in January 2027 for its Xperia Play-inspired Pocket PLAY, pairing a 6.8-inch 165Hz OLED screen with a slide-out gamepad and MediaTek 4nm silicon.",
+    "keyTakeaways": [
+      "AYANEO confirmed its side-sliding Pocket PLAY Android gaming smartphone will open Kickstarter pledges in January 2027 in all-white and space gray finishes.",
+      "Sliding the 6.8-inch 2400x1080 hole-free OLED display (120Hz/144Hz/165Hz) upward reveals a physical D-pad, ABXY face buttons, L1/L2 and R1/R2 shoulder triggers, and dual smart touchpads.",
+      "Core hardware includes a 4nm MediaTek Dimensity 9300-series (MT8893) processor with active air cooling, LPDDR5 RAM, UFS 4.0 storage, and a 5,000mAh battery running Android with AYANEO OS."
+    ],
+    "body": [
+      "Handheld specialist AYANEO is bringing its side-sliding Android gaming smartphone, the AYANEO Pocket PLAY, to Kickstarter in January 2027. Inspired by Sony Ericsson's 2011 Xperia Play, the Pocket PLAY folds shut into a standard dual-camera smartphone and slides open horizontally to expose a full physical controller deck underneath.",
+      "According to AYANEO's official product listing and launch details reported by 9to5Google on December 28, 2026, the Pocket PLAY is built around a 6.8-inch hole-free OLED display at 2400 x 1080 resolution with selectable 120Hz, 144Hz, and 165Hz refresh rates. Sliding the screen reveals a classic D-pad, four ABXY face buttons, four shoulder triggers (L1/L2 and R1/R2), and twin circular smart touchpads designed to function as virtual analog sticks without adding thumbstick thickness.",
+      "Under the hood, the device pairs a 4nm MediaTek Dimensity 9300-series processor (listed as the MT8893 with Arm Immortalis-G720 MC12 graphics) with an active air-cooling system, LPDDR5 memory, UFS 4.0 flash storage, and a 5,000mAh battery. Software runs Android overlaid with AYANEO OS, which switches between standard phone mode and a dedicated handheld launcher when the controller deck is deployed.",
+      "AYANEO will offer the Pocket PLAY in two colorways: an all-white edition with matching white controls and a space gray edition accented with colored face buttons. Final Kickstarter tier pricing, cellular band certifications, and estimated shipping dates have not yet been published ahead of next month's campaign launch, so prospective backers should verify carrier compatibility and crowdfunding delivery timelines before pledging.",
+      "Portable gamers comparing handheld battery capacity, refresh rates, and mobile silicon efficiency can explore device specs and battery longevity guides across GadgetQuant's Devices & Gaming desk."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "AYANEO Pocket PLAY Announced Hardware Specifications",
+          "headers": [
+            "Component",
+            "Specification"
+          ],
+          "rows": [
+            [
+              "Display",
+              "6.8-inch hole-free OLED, 2400 x 1080 (120/144/165Hz)"
+            ],
+            [
+              "Controls",
+              "Slide-out D-pad, ABXY, L1/L2/R1/R2, dual touchpads"
+            ],
+            [
+              "Processor",
+              "MediaTek Dimensity 9300-series (MT8893, 4nm)"
+            ],
+            [
+              "Cooling & Storage",
+              "Active air cooling, LPDDR5 RAM, UFS 4.0"
+            ],
+            [
+              "Battery & OS",
+              "5,000mAh | Android + AYANEO OS"
+            ],
+            [
+              "Launch Channel",
+              "Kickstarter (January 2027; white & space gray)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "AYANEO Pocket PLAY Official Product Page",
+        "url": "https://ayaneo.com/product/AYANEO-Pocket-PLAY"
+      },
+      {
+        "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism (9to5Google)",
+        "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/"
+      }
+    ]
+  },
+  {
     "slug": "mailcow-2026-12b-patches-exploited-sogo-bug-exposing-mailboxes",
     "title": "Mailcow 2026-12b Patches Exploited SOGo Bug Exposing Every Mailbox",
     "category": "Device Security",
