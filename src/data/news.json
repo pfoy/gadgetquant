@@ -1,5 +1,108 @@
 [
   {
+    "slug": "cisa-confirms-sonicwall-movable-type-and-rocket-flaws-are-exploited",
+    "title": "CISA Confirms SonicWall, Movable Type and Rocket Flaws Are Being Exploited",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T22:05:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cisa-confirms-sonicwall-movable-type-and-rocket-flaws-are-ex.jpg",
+    "imageAlt": "Rack-mounted network appliances with status lights in a server room",
+    "excerpt": "CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog on December 28 and gave federal agencies until December 31 to fix them. The list includes the SonicWall SMA 1000 bug first flagged as suspected exploitation on December 17.",
+    "keyTakeaways": [
+      "CISA added CVE-2026-152654 (SonicWall SMA 1000), CVE-2026-139968 (Movable Type) and CVE-2026-155261 (Rocket TE Web) to its exploited-flaws catalog on December 28.",
+      "US federal civilian agencies must patch or mitigate all three by December 31, a three-day window.",
+      "Movable Type's flaw lets an unauthenticated attacker run arbitrary Perl code; versions 9.3.3, 9.0.13 and 8.8.9 fix it.",
+      "SonicWall SMA 1000 owners need hotfix 12.4.3-04052 or newer; Rocket TE Web users need 10.3.1.5 and should rotate stored mainframe credentials."
+    ],
+    "body": [
+      "The US Cybersecurity and Infrastructure Security Agency (CISA) added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on December 28, 2026, meaning it has evidence that attackers are using them. Federal civilian agencies have until December 31 to patch or mitigate them, an unusually short three-day deadline. CISA also flagged two of the three, SonicWall and Movable Type, for its forensics triage requirements, so agencies that ran exposed systems must check for signs of compromise as well as patch.",
+      "The catalog binds only federal agencies, but it is the clearest public signal of which bugs are being used in real attacks, and private organisations running the same software face the same attackers.",
+      "## SonicWall SMA 1000: suspected attacks now confirmed",
+      "CVE-2026-152654 is an authentication bypass in the management console REST API of SonicWall's Secure Mobile Access 1000 remote-access appliances running 12.4.x firmware. When SonicWall published advisory SNWLID-2026-0024 on December 17 it said it had reports of suspected exploitation attempts; CISA's listing now confirms active exploitation. A remote attacker who can reach the management interface can read the appliance configuration and change security settings, and where SSH is reachable may take over the underlying operating system. The fix is hotfix 12.4.3-04052 or newer; firmware 12.5.0-03082 and the SMA 100 line are not affected. GadgetQuant covered the original advisory in December.",
+      "## Movable Type: unauthenticated code execution",
+      "CVE-2026-139968, rated CVSS 9.8, is a code injection flaw in the Listing Framework used by Movable Type's admin panel (mt.cgi) and Data API (mt-data-api.cgi). Six Apart fixed it on December 22 in Movable Type 9.3.3, 9.0.13 and 8.8.9, alongside an SQL injection, an information leak and an email injection bug, and said it affects Movable Type 5.1 and later. If an upgrade has to wait, Six Apart advises disabling mt-data-api.cgi and limiting both scripts to trusted IP addresses. This is the third Movable Type flaw to enter the catalog this month: CISA added an older mt-wizard.cgi command injection (CVE-2026-125615) and the Data API information leak (CVE-2026-144980) on December 23.",
+      "## Rocket TE Web: a doorway to the mainframe network",
+      "CVE-2026-155261 affects all 10.x versions of Rocket Terminal Emulator Web Edition, a browser-based way to reach IBM mainframe sessions. A remote, unauthenticated attacker can use the app as a WebSocket proxy to open TCP connections to any host it can reach, including internal networks that are otherwise off limits. In a December 22 update Rocket said it is aware of reported exploitation and urged customers to install RTE Web 10.3.1.5 immediately. It also told customers, whether or not they have upgraded, to change any mainframe credentials stored in RTE Web or Web Deployment Manager sessions and to review access and network logs."
+    ],
+    "sources": [
+      {
+        "label": "CISA Known Exploited Vulnerabilities catalog (JSON feed)",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      {
+        "label": "SonicWall PSIRT advisory SNWLID-2026-0024",
+        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+      },
+      {
+        "label": "CVE.org: CVE-2026-152654",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152654"
+      },
+      {
+        "label": "MovableType.org: Movable Type 9.3.3 / 9.0.13 / 8.8.9 released",
+        "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+      },
+      {
+        "label": "CVE.org: CVE-2026-139968",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-139968"
+      },
+      {
+        "label": "Rocket Software: CVE-2026-155261 RTE Web and WDM security vulnerabilities update",
+        "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+      },
+      {
+        "label": "CVE.org: CVE-2026-155261",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Added to CISA's exploited-flaws catalog on December 28, 2026. Source: CISA KEV feed, vendor advisories.",
+          "headers": [
+            "CVE",
+            "Product",
+            "Flaw",
+            "Federal due date",
+            "Fixed in"
+          ],
+          "rows": [
+            [
+              "CVE-2026-152654",
+              "SonicWall SMA 1000 (12.4.x)",
+              "Auth bypass",
+              "Dec 31, 2026",
+              "Hotfix 12.4.3-04052"
+            ],
+            [
+              "CVE-2026-139968",
+              "Six Apart Movable Type",
+              "Code injection (Perl)",
+              "Dec 31, 2026",
+              "9.3.3 / 9.0.13 / 8.8.9"
+            ],
+            [
+              "CVE-2026-155261",
+              "Rocket TE Web (10.x)",
+              "Missing authentication",
+              "Dec 31, 2026",
+              "10.3.1.5"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "quote": {
+          "text": "Rocket is aware of reported exploitation of these vulnerabilities and strongly recommends that RTE Web customers upgrade to 10.3.1.5 immediately.",
+          "attribution": "Rocket Software",
+          "role": "Security update, December 22, 2026"
+        }
+      }
+    ]
+  },
+  {
     "slug": "starlink-patched-remote-dish-takeover-flaw-same-day-students-reported-it",
     "title": "Starlink Patched a Remote Dish Takeover Flaw the Day Students Reported It",
     "category": "Device Security",
