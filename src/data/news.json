@@ -1,5 +1,632 @@
 [
   {
+    "slug": "xmlseclibs-cve-2026-160417-allows-empty-key-saml-signature-forgery",
+    "title": "PHP XML Library Flaw CVE-2026-160417 Lets Empty Keys Forge SAML Logins",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T09:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/xmlseclibs-cve-2026-160417-allows-empty-key-saml-signature-forgery.jpg",
+    "imageAlt": "Brushed aluminum rackmount enterprise servers with amber and teal fiber-optic cables in a softly lit data center aisle",
+    "excerpt": "CVE-2026-160417 (CVSS 9.1 Critical) in robrichards/xmlseclibs allows unauthenticated attackers to forge SAML assertions using an empty HMAC-SHA1 key unless patched to 3.2.1 or 5.0.3.",
+    "keyTakeaways": [
+      "CVE-2026-160417 (GHSA-mwcm-wf7h-hmgq) carries a CVSS v4.0 score of 9.1 Critical (CVSS v3.1 7.4 High) under CWE-347 Improper Verification of Cryptographic Signature.",
+      "XMLSecurityKey::verifySignature() accepts empty or unset HMAC-SHA1 keys, enabling unauthenticated attackers to forge valid XML signatures and bypass SAML single sign-on checks.",
+      "Affected branches include versions below 3.2.1, 4.0.0 through 4.0.2, and 5.0.0 through 5.0.2; 3.x users must upgrade to 3.2.1 and 4.x or 5.x users must move to 5.0.3."
+    ],
+    "body": [
+      "Maintainers of robrichards/xmlseclibs, one of the most widely embedded PHP libraries for XML digital signatures and SAML single sign-on authentication, have disclosed a critical signature verification bypass tracked as CVE-2026-160417 and GitHub Security Advisory GHSA-mwcm-wf7h-hmgq. Rated 9.1 Critical under CVSS v4.0 and 7.4 High under CVSS v3.1, the flaw lets an unauthenticated remote attacker forge trusted XML payloads by computing a signature with an empty HMAC-SHA1 key.",
+      "Classified under CWE-347 (Improper Verification of Cryptographic Signature), the vulnerability resides in XMLSecurityKey::verifySignature(). When an application invokes signature validation with an empty or unset HMAC-SHA1 key, the library fails to reject the blank key material and instead evaluates the Message Authentication Code against a known empty secret. Any attacker can reproduce that exact HMAC digest locally and pass off forged SAML authentication responses or signed XML elements as legitimate.",
+      "Because xmlseclibs underpins authentication flows across PHP-based identity providers, SAML service providers, content management plugins, and enterprise web portals, a signature bypass can translate directly into unauthorized account takeover or administrative session forging without valid credentials. Organizations running PHP-based SAML integrations on internet-facing gateways face the highest immediate exposure.",
+      "The security advisory lists three affected release lines: all 3.x releases prior to 3.2.1, versions 4.0.0 through 4.0.2, and versions 5.0.0 through 5.0.2. Maintainers published patched releases 3.2.1 for legacy 3.x deployments and 5.0.3 for modern branches. Crucially, the 4.x branch is not receiving a standalone security patch, meaning administrators still running 4.0.x must migrate directly to version 5.0.3.",
+      "Security teams should audit composer.lock files across production PHP applications for robrichards/xmlseclibs, upgrade immediately to 3.2.1 or 5.0.3, and verify that SAML verification handlers explicitly enforce non-empty key checks and expected signing algorithms. Readers tracking high-severity enterprise and device vulnerabilities can monitor federal remediation deadlines in our CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-160417 Affected Branches and Patched Releases (GHSA-mwcm-wf7h-hmgq)",
+          "headers": [
+            "Release Branch",
+            "Affected Versions",
+            "Patched Version",
+            "Upgrade Action"
+          ],
+          "rows": [
+            [
+              "xmlseclibs 3.x",
+              "< 3.2.1",
+              "3.2.1",
+              "Update in place via Composer"
+            ],
+            [
+              "xmlseclibs 4.x",
+              "4.0.0 to 4.0.2",
+              "None (EOL)",
+              "Migrate directly to 5.0.3"
+            ],
+            [
+              "xmlseclibs 5.x",
+              "5.0.0 to 5.0.2",
+              "5.0.3",
+              "Update in place via Composer"
+            ],
+            [
+              "Severity / CWE",
+              "CVSS v4.0: 9.1 Critical",
+              "CVSS v3.1: 7.4 High",
+              "CWE-347 Signature Bypass"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub Security Advisory GHSA-mwcm-wf7h-hmgq (robrichards/xmlseclibs)",
+        "url": "https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq"
+      },
+      {
+        "title": "NVD Vulnerability Record: CVE-2026-160417",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160417"
+      }
+    ]
+  },
+  {
+    "slug": "nintendo-sells-switch-2-diy-battery-kits-in-europe-at-45-euros",
+    "title": "Nintendo Launches £37.99 Switch 2 Battery Kits That Skip Launch Units",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T09:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/nintendo-sells-switch-2-diy-battery-kits-in-europe-at-45-euros.jpg",
+    "imageAlt": "Opened matte-black handheld gaming console beside a replacement lithium-ion pouch battery and precision screwdriver on an anti-static repair mat",
+    "excerpt": "Nintendo now sells official Switch 2 console and controller DIY battery kits in the UK and Europe starting at £20.99, but the £37.99 console kit only fits revised EU BEE-001(-01) units.",
+    "keyTakeaways": [
+      "Nintendo's UK and Irish online stores now list official self-repair battery kits for Switch 2 hardware, led by the console kit (BEE-003(-01)) at £37.99 / €44.99.",
+      "Controller battery kits are also available separately, priced at £24.99 / €29.99 for the Switch 2 Pro Controller (BEE-008(-01)) and £20.99 / €24.99 each for left or right Joy-Con 2 units.",
+      "The official console kit only works with the revised European BEE-001(-01) hardware built with user-serviceable battery brackets, excluding original launch BEE-001 consoles."
+    ],
+    "body": [
+      "Nintendo has quietly launched official do-it-yourself replacement battery kits for the Switch 2 console, Pro Controller, and Joy-Con 2 controllers on its UK and European online stores. Introduced to satisfy European right-to-repair and portable battery rules, the kits bundle genuine replacement lithium-ion cells with basic opening tools such as precision screwdrivers, though pricing and strict hardware restrictions have drawn scrutiny from early buyers.",
+      "On the official Nintendo UK Store and Irish Store, the Switch 2 console replacement kit (part BEE-003(-01)) sells for £37.99 or €44.99. The Switch 2 Pro Controller kit (BEE-008(-01)) is listed at £24.99 or €29.99, while left and right Joy-Con 2 battery kits cost £20.99 or €24.99 apiece. Replacing the batteries across a console and a pair of Joy-Con 2 controllers using official parts therefore totals £79.97 in the UK or €94.97 in the Eurozone.",
+      "The biggest catch for early adopters is hardware compatibility. Nintendo's console kit explicitly targets only the revised European console model designated BEE-001(-01), which features updated internal brackets designed for user-replaceable cells. Original launch-edition Switch 2 consoles carrying model number BEE-001 are not compatible with the official BEE-003(-01) DIY kit.",
+      "Owners of first-wave BEE-001 consoles who experience battery degradation must still rely on Nintendo's mail-in repair centers or third-party electronics repair bars across Europe, where in-store technician battery swaps typically run €79 to €89 including labor and calibration. Buyers should inspect the model stamp on the rear housing of their Switch 2 before ordering parts.",
+      "While official first-party kits guarantee OEM cell quality and avoid questionable aftermarket lithium-ion packs, the model split highlights how regulatory compliance revisions can leave launch-day hardware behind. Readers monitoring handheld battery longevity and lithium-ion safety alerts can also check our Battery Recall Tracker and Device Cost-Per-Year Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Official Nintendo Switch 2 DIY Battery Replacement Kits (UK and EU Stores)",
+          "headers": [
+            "Kit Component",
+            "Part / Model",
+            "UK Price",
+            "EU Price",
+            "Compatibility"
+          ],
+          "rows": [
+            [
+              "Switch 2 Console",
+              "BEE-003(-01)",
+              "£37.99",
+              "€44.99",
+              "Revised BEE-001(-01) only"
+            ],
+            [
+              "Pro Controller",
+              "BEE-008(-01)",
+              "£24.99",
+              "€29.99",
+              "Switch 2 Pro Controller"
+            ],
+            [
+              "Joy-Con 2 (Left)",
+              "Official Kit",
+              "£20.99",
+              "€24.99",
+              "Left Joy-Con 2 only"
+            ],
+            [
+              "Joy-Con 2 (Right)",
+              "Official Kit",
+              "£20.99",
+              "€24.99",
+              "Right Joy-Con 2 only"
+            ],
+            [
+              "3rd-Party Store Swap",
+              "In-Person Service",
+              "N/A",
+              "€79 to €89",
+              "Launch and revised units"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Official Nintendo UK Store",
+        "url": "https://store.nintendo.co.uk"
+      },
+      {
+        "title": "Notebookcheck: Nintendo Now Selling Switch 2 Console and Controller Battery Replacements",
+        "url": "https://www.notebookcheck.net/Nintendo-now-selling-Switch-2-console-and-controller-battery-replacements-at-steep-prices.998495.0.html"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-fast-tracks-48gb-12-high-hbm4e-production-to-march-2027",
+    "title": "Samsung Moves 48GB 12-High HBM4E Mass Production Up to March 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T09:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/samsung-fast-tracks-48gb-12-high-hbm4e-production-to-march-2027.jpg",
+    "imageAlt": "Iridescent patterned silicon wafer beside a stacked high-bandwidth memory interposer package on a cleanroom inspection chuck",
+    "excerpt": "Samsung has reportedly notified partners it is pulling mass production of 12-high 48GB HBM4E stacks forward by three months to March 2027, targeting 3.6 TB/s per stack on 1c DRAM and a 4nm base die.",
+    "keyTakeaways": [
+      "Industry reports citing Seoul Economic Daily say Samsung has informed partners it will begin mass-producing 12-high 48GB HBM4E stacks in March 2027, three months ahead of its prior schedule.",
+      "Each 12-high stack pairs sixth-generation 10nm-class (1c) DRAM dies with a 4nm Samsung Foundry logic base die, targeting 14 Gbps to 16 Gbps per pin and up to 3.6 TB/s of bandwidth.",
+      "Samsung cites roughly 16% better energy efficiency over standard HBM4, positioning the accelerated rollout to capture early Vera Rubin Ultra and custom AI ASIC demand ahead of SK hynix and Micron."
+    ],
+    "body": [
+      "Samsung Electronics has reportedly informed major semiconductor partners that it is accelerating mass production of its 12-high 48GB HBM4E memory stacks to March 2027, pulling the commercial ramp forward by roughly three months. The move, reported by Seoul Economic Daily and corroborated by Tom's Hardware, intensifies the high-bandwidth memory race just one day after rival SK hynix confirmed volume production of its 8-high 32GB HBM4E parts.",
+      "Each Samsung 12-high HBM4E stack vertically bonds 12 sixth-generation 10nm-class (1c) DRAM dies atop a custom logic base die fabricated on Samsung Foundry's 4nm process. That vertical integration allows Samsung to coordinate memory and logic fabrication under one roof, targeting stable pin speeds of 14 Gbps scaling up to 16 Gbps for peak bandwidth of up to 3.6 TB/s per stack.",
+      "Compared with earlier HBM4 generations, Samsung's HBM4E architecture is engineered to deliver roughly 16% higher power efficiency alongside improved thermal resistance across dense 12-die stacks. Thermal headroom and watts-per-terabyte have become decisive purchasing criteria for hyperscale AI clusters deploying liquid-cooled accelerator racks.",
+      "If Samsung holds its March 2027 schedule, the company would secure a second consecutive early-mover advantage in next-generation HBM capacity over SK hynix and Micron. The accelerated timeline lines up closely with qualification windows for Nvidia's upcoming Vera Rubin Ultra accelerators as well as custom high-memory ASICs from major cloud providers, even amid supply-chain reports that Nvidia has adjusted near-term Rubin Ultra volume forecasts.",
+      "For broader PC and consumer hardware buyers, aggressive HBM4E wafer allocation at Samsung, SK hynix, and Micron continues to tighten cleanroom capacity for standard DDR5 and LPDDR5X DRAM. Readers tracking memory-driven hardware inflation and semiconductor capital spending can inspect our Hardware Companies SEC Financials Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung 12-High 48GB HBM4E Reported Production Specifications",
+          "headers": [
+            "Parameter",
+            "Reported Samsung HBM4E Spec"
+          ],
+          "rows": [
+            [
+              "Stack Configuration",
+              "12-High (12 DRAM dies + logic base die)"
+            ],
+            [
+              "Capacity per Stack",
+              "48GB"
+            ],
+            [
+              "Process Nodes",
+              "1c (6th-gen 10nm-class) DRAM + 4nm Foundry base die"
+            ],
+            [
+              "Pin Speed / Bandwidth",
+              "14 Gbps (up to 16 Gbps) / up to 3.6 TB/s per stack"
+            ],
+            [
+              "Efficiency Gain",
+              "~16% better energy efficiency vs. HBM4"
+            ],
+            [
+              "Mass Production Target",
+              "March 2027 (3 months ahead of prior schedule)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tom's Hardware: Samsung Reportedly Fast-Tracks 48GB HBM4E to March 2027",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+      }
+    ]
+  },
+  {
+    "slug": "linux-7-5-perf-adds-amd-zen-6-and-intel-diamond-rapids-metrics",
+    "title": "Linux 7.5 Perf Tools Add AMD Zen 6 and Intel Diamond Rapids Metrics",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T09:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/linux-7-5-perf-adds-amd-zen-6-and-intel-diamond-rapids-metrics.jpg",
+    "imageAlt": "Open workstation motherboard on an engineering bench with an exposed server processor heat spreader and black memory slots",
+    "excerpt": "Linux 7.5 perf tooling updates merge AMD Zen 6 Data Fabric metrics, Intel Xeon Diamond Rapids v1.0 events, Nova Lake updates, and lower per-symbol memory overhead.",
+    "keyTakeaways": [
+      "The Linux 7.5 merge window lands major perf subsystem updates adding AMD Zen 6 Data Fabric events and metrics ahead of next-generation Ryzen and EPYC launches.",
+      "Intel coverage expands with full Xeon Diamond Rapids v1.0 event tables, updated Lunar Lake and Nova Lake performance metrics, and Topdown Microarchitecture Analysis (TMA) 5.32.",
+      "Core perf tooling cuts per-symbol memory overhead by 1% to 2% and promotes --lazy-load-symbols to speed up large system-wide profiling sessions."
+    ],
+    "body": [
+      "The Linux 7.5 kernel merge window has landed a broad round of updates to the kernel's perf performance-monitoring subsystem, bringing early telemetry support for AMD's upcoming Zen 6 processors alongside Intel's next-generation Xeon Diamond Rapids and client Nova Lake architectures. Detailed by Phoronix from the upstream kernel tooling pull request, the changes prepare Linux developers and data-center operators to profile next-year silicon well ahead of retail shipments.",
+      "On the AMD side, Linux 7.5 perf introduces support for Zen 6 Data Fabric events and derived metrics, giving performance engineers visibility into interconnect traffic, memory bandwidth utilization, and cross-die latency on upcoming Zen 6 platforms. The patch set also removes inaccurate PerPkg attribution from Zen 6 memory controller metrics and resolves architectural edge cases alongside separate Linux 7.5 virtualization optimizations for Zen 6 branch prediction.",
+      "Intel's contributions to Linux 7.5 perf incorporate the complete v1.0 event specification for upcoming Xeon Diamond Rapids server processors. Client silicon also receives attention through refreshed perf metrics for shipping Lunar Lake chips and upcoming Nova Lake desktop and mobile processors, paired with Topdown Microarchitecture Analysis (TMA) 5.32 tables for identifying front-end, back-end, and speculation bottlenecks.",
+      "Beyond new CPU event catalogs, the perf user-space tool itself becomes leaner under heavy workloads. Upstream maintainers reduced per-symbol memory overhead by roughly 1% to 2% and elevated the --lazy-load-symbols option, trimming both RAM footprint and startup latency when capturing system-wide flame graphs on high-core-count servers.",
+      "Linux 7.5 is currently progressing through its merge window and release candidate cycle ahead of a stable release in early 2027. Combined with recent Linux 7.5 scheduling gains on AMD Strix Halo systems and Mesa 27.0 RDNA 5 compiler enablement, the upstream open-source stack is locking in day-one observability for 2027 PC and server hardware."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Linux 7.5 Perf Subsystem Hardware and Tooling Updates",
+          "headers": [
+            "Target / Area",
+            "Key Linux 7.5 Perf Addition"
+          ],
+          "rows": [
+            [
+              "AMD Zen 6",
+              "Data Fabric events and metrics; PerPkg removed from IMC metrics"
+            ],
+            [
+              "Intel Diamond Rapids",
+              "Full Xeon v1.0 hardware event specification tables"
+            ],
+            [
+              "Intel Nova Lake / Lunar Lake",
+              "Updated client metrics and TMA 5.32 bottleneck tables"
+            ],
+            [
+              "Perf Core Tooling",
+              "1% to 2% lower per-symbol RAM use; --lazy-load-symbols support"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Phoronix: Linux 7.5 Perf Tools Prepare for AMD Zen 6, Intel Diamond Rapids & Nova Lake",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools"
+      },
+      {
+        "title": "Upstream Linux Kernel Git Repository (torvalds/linux.git)",
+        "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+      }
+    ]
+  },
+  {
+    "slug": "vim-9-2-1608-patches-cvss-8-5-modeline-command-injection-flaw",
+    "title": "Vim 9.2.1608 Fixes CVSS 8.5 Flaw Running OS Commands on File Open",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/vim-9-2-1608-patches-cvss-8-5-modeline-command-injection-flaw.jpg",
+    "imageAlt": "Matte-black mechanical keyboard in front of a developer laptop displaying a dark terminal editor workspace",
+    "excerpt": "Vim 9.2.1608 patches CVE-2026-160591, a CVSS 8.5 modeline flaw that lets crafted text files run OS commands in terminal Vim on Unix, Linux, and macOS even with modelinestrict enabled.",
+    "keyTakeaways": [
+      "CVE-2026-160591 (CVSS v4.0 8.5) affects terminal builds of Vim prior to patch 9.2.1608 on Unix-like systems including Linux and macOS.",
+      "Crafted modelines can set terminal key-code mappings (t_xx) even when modelinestrict is enabled, tricking Vim into executing terminal startup responses as typed OS commands.",
+      "GUI builds such as GVim are not affected; users should upgrade to Vim 9.2.1608 or later immediately or disable modelines with :set nomodeline."
+    ],
+    "body": [
+      "The Vim project released patch 9.2.1608 on December 27, 2026, to close a high-severity operating system command injection vulnerability tracked as CVE-2026-160591 and GitHub Security Advisory GHSA-f7c2-f595-5frh. Carrying a CVSS v4.0 base score of 8.5, the flaw lets an attacker execute arbitrary shell commands under the victim's user account simply by getting them to open a crafted text file such as a repository README.md or Makefile in terminal Vim.",
+      "Reported by security researcher raster0x2a, the bug stems from a validation gap in how Vim handles terminal key-code options (t_xx and key names) inside file modelines and the editor sandbox. Even when users enable Vim's strict modeline protections via modelinestrict, a malicious file could still register terminal key-code mappings that hijack how Vim interprets automatic terminal emulator responses.",
+      "During normal startup on Unix, Linux, and macOS terminals, Vim queries the terminal emulator for environment state such as cursor position reports. Because the flaw allowed modelines to remap terminal key sequences, Vim could misinterpret those automated terminal replies as literal user keystrokes, firing arbitrary OS commands with zero additional interaction after opening the file.",
+      "Patch 9.2.1608 (commit d94aed75ce6b32b93d5f76e8a748ae1fd93ef268) explicitly blocks setting or modifying terminal key codes from modelines or within the security sandbox. According to the advisory, graphical Vim builds such as GVim are unaffected because they do not process raw terminal escape responses the same way.",
+      "Developers and system administrators on Linux, BSD, and macOS should update their terminal Vim packages to version 9.2.1608 or newer (including subsequent 9.2.1611 bundle builds) as distribution updates roll out. Until a package update is installed, adding set nomodeline to ~/.vimrc disables embedded file modelines across untrusted repositories and server logs. Track actively exploited endpoint bugs in our CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-160591 Technical Summary (Vim GitHub Advisory GHSA-f7c2-f595-5frh)",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE / Advisory",
+              "CVE-2026-160591 / GHSA-f7c2-f595-5frh"
+            ],
+            [
+              "Severity (CVSS v4.0)",
+              "8.5 High (CWE-78 OS Command Injection)"
+            ],
+            [
+              "Affected Versions",
+              "Terminal Vim < 9.2.1608 on Unix/Linux/macOS"
+            ],
+            [
+              "Unaffected Builds",
+              "GUI builds (GVim)"
+            ],
+            [
+              "Fixed Version",
+              "Vim 9.2.1608 (commit d94aed75)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vim GitHub Security Advisory GHSA-f7c2-f595-5frh",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      },
+      {
+        "title": "Vim Patch 9.2.1608 Commit (d94aed75ce6b32b93d5f76e8a748ae1fd93ef268)",
+        "url": "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268"
+      },
+      {
+        "title": "CVE.org Record: CVE-2026-160591",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+      }
+    ]
+  },
+  {
+    "slug": "renault-recalls-2200-alpine-a390-evs-over-inverter-fire-risk",
+    "title": "Renault Halts 2,200 Alpine A390 EVs Over Rear-Inverter Fire Risk",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-28T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Battery Safety Desk",
+    "image": "/images/renault-recalls-2200-alpine-a390-evs-over-inverter-fire-risk.jpg",
+    "imageAlt": "Blue electric sports fastback crossover in a modern service bay with a technician inspecting rear high-voltage cables",
+    "excerpt": "Renault Group issued an immediate stop-driving recall (Campaign 0FJ2) for roughly 2,200 Alpine A390 EVs globally over a rear-motor inverter overheating and fire risk.",
+    "keyTakeaways": [
+      "Renault's Alpine brand grounded roughly 2,200 Alpine A390 GT and GTS electric crossovers globally under recall campaign 0FJ2, including 1,783 units in France.",
+      "A faulty component inside the rear-motor inverter can overheat, triggering a red STOP warning, smoke, or a rear-motor fire; Renault confirmed the main high-voltage traction battery is unaffected.",
+      "No fires or injuries have been reported, and Alpine is arranging free flatbed towing, replacement vehicles, and customer compensation while parts and repairs are prepared."
+    ],
+    "body": [
+      "Renault Group has issued an emergency global recall and immediate stop-driving directive covering approximately 2,200 Alpine A390 electric vehicles, spanning both GT and GTS variants. Roughly 1,783 of the grounded crossovers are registered in France, with the remainder distributed across other European and international markets.",
+      "Tracked internally as Campaign 0FJ2, the safety action targets a defective component inside the rear-motor inverter, the high-voltage power electronics module that converts direct current from the traction battery to drive the rear electric motors. Under certain conditions, the faulty part can overheat and trigger an immobilizing breakdown accompanied by a red STOP dashboard warning, a burning odor, smoke, or a fire in the rear motor assembly.",
+      "Renault explicitly clarified that the defect is isolated to the rear-motor inverter and does not involve the vehicle's main high-voltage lithium-ion traction battery pack. While zero physical fires or injuries had been reported at the time of the notice, the automaker took the unusually strict precaution of instructing drivers not to operate the cars at all, even for a short trip to a dealership.",
+      "Dealers began contacting owners on December 24, followed by a direct stop-driving alert pushed through the Alpine mobile app on December 25. Owners are instructed to verify their Vehicle Identification Number (VIN) through Alpine's recall portal and leave affected cars parked until collection.",
+      "Alpine is coordinating free tow-truck pickup for impacted A390 owners along with complimentary replacement vehicles and customer compensation while engineers finalize the repair schedule. Readers tracking thermal runaway and power-electronics hazards across consumer devices and EVs can also monitor US federal notices in our Battery Recall Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Alpine A390 Emergency Recall Timeline (Campaign 0FJ2)",
+          "items": [
+            {
+              "date": "Dec 24, 2026",
+              "title": "Initial dealer outreach begins",
+              "detail": "Alpine dealerships begin contacting A390 GT and GTS owners ahead of the formal stop-driving notice."
+            },
+            {
+              "date": "Dec 25, 2026",
+              "title": "Stop-driving alert pushed via Alpine app",
+              "detail": "Owners of roughly 2,200 vehicles globally (1,783 in France) receive an immediate do-not-drive directive."
+            },
+            {
+              "date": "Immediate",
+              "title": "VIN lookup and tow-truck pickup",
+              "detail": "Owners check VINs on Alpine's recall portal and arrange free flatbed towing rather than driving to a workshop."
+            },
+            {
+              "date": "Pending",
+              "title": "Rear-inverter inspection, repair, and loaner support",
+              "detail": "Alpine provides free replacement mobility and compensation while clearing affected units to return to service."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Livemint: Renault's Alpine Electric Cars Face Emergency Recall Affecting 2,200 Vehicles",
+        "url": "https://www.livemint.com/auto-news/renaults-alpine-electric-cars-face-emergency-recall-2-200-vehicles-affected-by-a-dangerous-inverter-fault-11798367827067.html"
+      },
+      {
+        "title": "AutoNext: Alpine A390 Emergency Recall and Stop-Driving Directive (Campaign 0FJ2)",
+        "url": "https://www.autonext.co/news/alpine-a390-recall-stop-driving-fire-risk"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-backs-lt-vyoma-ai-ltn-compute-india-ai-factory-24m",
+    "title": "Nvidia Takes 14% Stake in L&T Vyoma.AI for Gigawatt India AI Hub",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/nvidia-backs-lt-vyoma-ai-ltn-compute-india-ai-factory-24m.jpg",
+    "imageAlt": "Corridor inside a modern liquid-cooled hyperscale AI data center with metallic server racks and cooling manifolds",
+    "excerpt": "Larsen & Toubro's Vyoma.AI launched LTN Compute with Nvidia taking a 14.04% founding stake worth roughly $24 million to build gigawatt-scale NVIDIA DSX AI factories in India.",
+    "keyTakeaways": [
+      "Nvidia invested roughly INR 218.6 crore ($24 million) for a 14.04% founding equity stake in LTN Compute, while L&T's Vyoma.AI retains 85.96% control.",
+      "LTN Compute plans to build gigawatt-scale AI factory infrastructure in India aligned with Nvidia's DSX architecture for training and inference workloads.",
+      "The buildout anchors at L&T's Chennai campus (250 MW Phase 1 design and 150 MVA power readiness), hosting 10,000-GPU NVIDIA B300 deployments for cloud partners."
+    ],
+    "body": [
+      "Indian engineering conglomerate Larsen & Toubro (L&T) formally unveiled LTN Compute on December 28, 2026, through its digital infrastructure subsidiary Vyoma.AI, naming Nvidia Corporation as a founding investor. According to L&T's official press release and BSE India corporate filing, Nvidia acquired a 14.04% equity stake for approximately INR 218.6 crore (about $24 million), while Vyoma.AI retains 85.96% majority ownership.",
+      "LTN Compute is structured to build gigawatt-scale AI factory infrastructure across India aligned with Nvidia's DSX platform, targeting maximum performance-per-watt for sovereign AI initiatives, enterprise training, and high-throughput inference. Unlike traditional colocation operators that only lease shell space and power, LTN Compute will deliver a vertically integrated stack spanning power generation, hyperscale liquid-cooled data centers, GPU clusters, networking, and managed GPU-as-a-Service (GPUaaS).",
+      "The initial footprint anchors at L&T's data center campus in Chennai, where Phase 1 is engineered for 250 MW of capacity with 150 MVA of power infrastructure readiness. Early deployments on the roadmap include large-scale 10,000-GPU clusters built on Nvidia B300 accelerators to serve cloud partners such as Together AI alongside domestic enterprise customers.",
+      "For Nvidia, taking direct minority equity in regional infrastructure builders extends its sovereign-AI playbook into one of the fastest-growing developer and enterprise markets outside the United States and China. Pairing L&T's civil engineering and substation construction capacity with Nvidia's reference DSX rack blueprints shortens the timeline from land and grid allocation to live liquid-cooled silicon.",
+      "Large gigawatt-scale GPU deployments also intensify global competition for advanced foundry wafers, CoWoS packaging, and high-bandwidth memory. Readers tracking Nvidia's financial scale and R&D spending against major hardware peers can inspect verified SEC 10-K figures in our Tech Hardware Financials dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "LTN Compute Venture Structure and Hardware Roadmap (L&T / BSE Filing)",
+          "headers": [
+            "Parameter",
+            "Disclosed Figure / Specification"
+          ],
+          "rows": [
+            [
+              "Nvidia Founding Stake",
+              "14.04% (~INR 218.6 crore / ~$24M)"
+            ],
+            [
+              "L&T Vyoma.AI Ownership",
+              "85.96% majority control"
+            ],
+            [
+              "Reference Architecture",
+              "NVIDIA DSX gigawatt-scale AI factory"
+            ],
+            [
+              "Anchor Campus (Phase 1)",
+              "Chennai (250 MW design / 150 MVA ready)"
+            ],
+            [
+              "Flagship GPU Clusters",
+              "10,000-GPU NVIDIA B300 deployments"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Larsen & Toubro Press Release: L&T's Vyoma.AI Unveils LTN Compute (LTN) With NVIDIA",
+        "url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia"
+      },
+      {
+        "title": "BSE India Corporate Filing: Larsen & Toubro Disclosure on LTN Compute",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d9ec1fb7-7814-416f-a575-6f69b287619b.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "ps5-homebrew-payload-unlocks-front-usb-c-displayport-output",
+    "title": "Open-Source Payload Unlocks PS5 Front USB-C Port for DisplayPort",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/ps5-homebrew-payload-unlocks-front-usb-c-displayport-output.jpg",
+    "imageAlt": "White-and-black gaming console on a desk with a braided USB-C to DisplayPort cable plugged into the front port",
+    "excerpt": "Developer coldreactor64 released PS5-USB-C-to-DP on GitHub, an open-source payload for jailbroken PS5 consoles that enables DisplayPort video output over the front USB-C port.",
+    "keyTakeaways": [
+      "The open-source Los-Santos-Online/PS5-USB-C-to-DP payload bypasses Sony's PlayStation VR-only allowlist on the PS5 front USB-C controller.",
+      "It registers custom USB-C adapter Vendor and Product IDs and flips the console's VideoOut pipeline from HDMI to USB-C once a valid EDID and DisplayPort link are negotiated.",
+      "Built with the PS5-Payload-SDK, the monitor polls link health every second and automatically falls back to HDMI if the display disconnects or fails for 10 seconds."
+    ],
+    "body": [
+      "Homebrew developer coldreactor64 (Jeremy Hall) has published an open-source native payload on GitHub called PS5-USB-C-to-DP that unlocks DisplayPort Alternate Mode video output over the PlayStation 5's front USB-C port. On retail firmware, Sony restricts DisplayPort negotiation on that front port strictly to PlayStation VR hardware, leaving standard USB-C monitors and DisplayPort adapters dark.",
+      "According to the project's technical documentation under the Los-Santos-Online repository, the PS5 relies on two separate hardware and software gates for front-port video. First, the console's USB-C controller enforces a short allowlist of permitted adapter USB Power Delivery identities; the payload injects a custom allowlist containing the user's adapter Vendor ID and Product ID alongside several known dongles.",
+      "Second, once the USB-C controller negotiates a healthy DisplayPort link with a valid EDID, lane count, and link rate, the payload flips the console's VideoOut switch from the rear HDMI port to the front USB-C port. Rather than running as a blind background daemon, the payload acts as an active link monitor that checks display status once per second.",
+      "To prevent users from getting locked into a black screen, the tool includes automatic recovery guards: if the USB-C monitor disconnects or the DisplayPort link remains unusable for 10 consecutive seconds, the payload restores video output to HDMI and exits cleanly. Because the USB-C controller clears its custom adapter allowlist on a full power-off, users must re-run the payload after a cold shutdown.",
+      "Beyond desktop monitor convenience for jailbroken consoles, the release offers a practical software workaround for PS5 units suffering from damaged rear HDMI ports, one of the console's most frequent hardware repair failures. The tool requires a jailbroken PS5 capable of running payloads compiled with the PS5-Payload-SDK and recommends keeping an HDMI cable handy for initial setup and recovery."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "PS5 Front USB-C Video Output: Stock Firmware vs. PS5-USB-C-to-DP Payload",
+          "headers": [
+            "Capability",
+            "Stock PS5 Firmware",
+            "PS5-USB-C-to-DP Payload"
+          ],
+          "rows": [
+            [
+              "DP Alt Mode Allowlist",
+              "PlayStation VR only",
+              "Custom adapter VID/PID + presets"
+            ],
+            [
+              "VideoOut Pipeline",
+              "Locked to rear HDMI",
+              "Switches to front USB-C on valid EDID"
+            ],
+            [
+              "Health Monitoring",
+              "N/A",
+              "Polls display link every 1 second"
+            ],
+            [
+              "Disconnect Recovery",
+              "N/A",
+              "Auto-reverts to HDMI after 10s failure"
+            ],
+            [
+              "Cold-Boot Persistence",
+              "Default firmware",
+              "Clears on full shutdown (re-run needed)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub: Los-Santos-Online/PS5-USB-C-to-DP Official Repository",
+        "url": "https://github.com/Los-Santos-Online/PS5-USB-C-to-DP"
+      }
+    ]
+  },
+  {
+    "slug": "counterpoint-sees-india-smartphone-shipments-falling-4-percent-2027",
+    "title": "Memory Costs Push India Smartphone Shipments Down 4% in 2027",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-28T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/counterpoint-sees-india-smartphone-shipments-falling-4-percent-2027.jpg",
+    "imageAlt": "Tray of dark silicon DRAM memory chips next to matte smartphones on a bright retail display counter",
+    "excerpt": "Counterpoint Research forecasts India's smartphone shipments will fall 4% in 2027 after a 17% drop in 2026 as AI-driven DRAM and NAND costs squeeze budget models.",
+    "keyTakeaways": [
+      "Counterpoint Research projects India smartphone shipments will contract 4% year-over-year in 2027, following an estimated 17% decline in 2026.",
+      "Soaring DRAM and NAND bills of materials are erasing entry-level tiers: sub-INR 10,000 phones are forecast to shrink to roughly 1% share while sub-INR 20,000 share halves from 62% in 2025 to 31% in 2027.",
+      "As average selling prices climb into the INR 20,000 to INR 30,000 mass-market band, financed purchases are projected to reach 50% of all India smartphone sales for the first time."
+    ],
+    "body": [
+      "India's smartphone market is heading for a second consecutive annual contraction in 2027, with Counterpoint Research forecasting a 4% year-over-year decline in shipments following an estimated 17% drop in 2026. The downturn highlights how AI data center demand for DRAM and NAND flash is directly reshaping consumer device pricing in the world's second-largest smartphone market.",
+      "According to Counterpoint's 2027 India outlook, elevated memory and component bills of materials have forced handset makers to raise retail prices and prune low-margin entry-level models. The firm expects double-digit shipment declines to persist through the first half of 2027 before stabilizing memory contract prices and deferred upgrade demand support a modest second-half recovery, keeping the market searching for its floor until single-digit growth returns in 2028.",
+      "The sharpest structural shock is hitting budget buyers. Counterpoint estimates that smartphones priced below INR 10,000 will become virtually negligible in 2027, accounting for roughly 1% of total volume. Even the broader sub-INR 20,000 tier is projected to lose half its market share in two years, sliding from 62% of Indian shipments in 2025 to just 31% in 2027.",
+      "With entry-level price bands hollowed out, the INR 20,000 to INR 30,000 segment is emerging as India's new mass-market volume core. That upward price migration leaves millions of first-time and replacement buyers facing steeper upfront hardware costs for comparable RAM and storage tiers.",
+      "To offset weaker cash affordability, OEMs and retail channels are leaning heavily on installment plans and trade-in programs. Counterpoint projects that smartphone financing will reach 50% of total Indian handset sales for the first time in 2027, underscoring how memory-driven hardware inflation is altering consumer buying habits worldwide."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "India Smartphone Market Restructuring Forecast (Counterpoint Research)",
+          "headers": [
+            "Market Indicator",
+            "2025 / 2026 Baseline",
+            "2027 Forecast"
+          ],
+          "rows": [
+            [
+              "Annual Shipment Growth",
+              "-17% est. (2026)",
+              "-4% YoY (floor year)"
+            ],
+            [
+              "Sub-INR 10,000 Share",
+              "Entry-level volume tier",
+              "~1% (virtually negligible)"
+            ],
+            [
+              "Sub-INR 20,000 Share",
+              "62% (2025)",
+              "31% (halved in 2 years)"
+            ],
+            [
+              "Core Mass-Market Band",
+              "Sub-INR 20,000",
+              "INR 20,000 to INR 30,000"
+            ],
+            [
+              "Financed Sales Share",
+              "Below 50%",
+              "50% of all sales (first time)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Counterpoint Research: India Smartphone Shipments to Decline for Second Successive Year in 2027",
+        "url": "https://counterpointresearch.com/en/insights/india-smartphone-shipments-to-decline-for-second-successive-year-in-2027"
+      }
+    ]
+  },
+  {
     "slug": "epoch-ai-finds-nvidia-chips-use-6-to-9-percent-of-world-euv-capacity",
     "title": "Epoch AI Finds Nvidia Chips Now Use 6% to 9% of World EUV Capacity",
     "category": "Tech Economics",
