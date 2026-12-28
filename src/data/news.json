@@ -28259,5 +28259,109 @@
         }
       }
     ]
+  },
+  {
+    "slug": "apache-patches-17-activemq-flaws-including-critical-websocket-takeover",
+    "title": "Apache patches 17 ActiveMQ flaws, including a critical WebSocket takeover",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T10:01:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apache-patches-17-activemq-flaws-including-critical-websocke.jpg",
+    "imageAlt": "Rows of server racks with glowing network links in a dark data centre",
+    "excerpt": "Apache has published 17 ActiveMQ security fixes in one batch. The worst lets an attacker run code on a broker before logging in, if its WebSocket connector is switched on.",
+    "keyTakeaways": [
+      "CVE-2026-149118 is rated critical: a crafted WebSocket upgrade request can make an ActiveMQ broker load attacker-controlled configuration and run code.",
+      "It works before authentication, but only on brokers with a WS or WSS connector enabled and reachable. WebSocket is off in the default configuration.",
+      "The fix is in ActiveMQ 5.19.13 and 6.4.1. Apache published 16 other ActiveMQ CVEs on the same day, six of them rated important.",
+      "Older ActiveMQ bugs have been exploited before: CISA lists three, including CVE-2023-46604, which was used in ransomware attacks."
+    ],
+    "body": [
+      "Apache has published 17 security advisories for ActiveMQ, its open-source message broker, in a single batch dated December 27. One is rated critical. It lets an attacker who can reach a broker's WebSocket connector run code on the server without logging in.",
+      "## What the critical flaw does",
+      "According to Apache's advisory for CVE-2026-149118, ActiveMQ does not properly limit which transport factories can be selected while it negotiates a WebSocket subprotocol. A crafted HTTP upgrade request can make the broker load configuration supplied by the attacker, which can lead to code running with the broker's privileges.",
+      "The bad handling happens before authentication and authorization, so passwords and access rules do not stop it. There is an important limit: a WS or WSS connector has to be enabled and reachable. Apache says WebSocket transport is off in the standard broker configuration, so default installs are not exposed through this route.",
+      "The flaw affects ActiveMQ from 5.14.0 up to but not including 5.19.13, and from 6.0.0 up to but not including 6.4.1, including the HTTP, OSGi and all-in-one packages. Apache's advice is to upgrade to 5.19.13 or 6.4.1. The advisory credits Kimheng Lim for finding it.",
+      "## Sixteen more fixes in the same batch",
+      "The other 16 CVEs published the same day are mostly about authorization and connection handling. Six are rated important. They include a TLS client-authentication bypass after a failed first handshake, write and read authorization bypasses for wildcard and composite destinations, an SSL context switch during admin operations, and a remote denial of service using multibyte durable subscription IDs. Another flaw lets LDAP authentication be bypassed when the user search filter is missing or empty.",
+      "Each CVE record names the fixed release for the branches it affects, which is 6.4.1 for the 6.x line and 5.19.13 for 5.x where that branch is affected. Admins who apply one of those two releases get the whole batch.",
+      "## Why ActiveMQ patches matter",
+      "ActiveMQ brokers often sit inside business systems, passing messages between apps, so a takeover can give attackers a foothold deep in a network. Past bugs have been used in real attacks. CISA's Known Exploited Vulnerabilities catalog lists three ActiveMQ flaws, most recently CVE-2026-34197 in April. It flags CVE-2023-46604 as used in ransomware campaigns.",
+      "Apache's advisory does not mention any attacks using the new critical flaw, and it is not in the CISA catalog. Admins who have WebSocket connectors turned on should upgrade first. Where that has to wait, turning off WS and WSS connectors, or blocking outside access to them, removes the route this flaw needs."
+    ],
+    "sources": [
+      {
+        "label": "Apache ActiveMQ: CVE-2026-149118 announcement",
+        "url": "https://activemq.apache.org/security-advisories.data/CVE-2026-149118-announcement.txt"
+      },
+      {
+        "label": "Apache ActiveMQ Classic security advisories",
+        "url": "https://activemq.apache.org/components/classic/security"
+      },
+      {
+        "label": "CVE.org: CVE-2026-149118",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149118"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Who is affected by CVE-2026-149118",
+          "headers": [
+            "Branch",
+            "Affected versions",
+            "Fixed in"
+          ],
+          "rows": [
+            [
+              "ActiveMQ 5.x",
+              "5.14.0 to before 5.19.13",
+              "5.19.13"
+            ],
+            [
+              "ActiveMQ 6.x",
+              "6.0.0 to before 6.4.1",
+              "6.4.1"
+            ],
+            [
+              "Condition",
+              "WS or WSS connector enabled and reachable",
+              "Off by default"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "chart": {
+          "type": "hbar",
+          "title": "ActiveMQ CVEs published December 27, by Apache severity rating",
+          "categories": [
+            "Critical",
+            "Important",
+            "Moderate",
+            "Low"
+          ],
+          "series": [
+            {
+              "name": "CVEs",
+              "data": [
+                1,
+                6,
+                5,
+                5
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Apache ActiveMQ advisories and CVE records. 17 CVEs in total."
+        }
+      }
+    ]
   }
 ]
