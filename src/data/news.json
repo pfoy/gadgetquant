@@ -1,5 +1,95 @@
 [
   {
+    "slug": "starlink-patched-remote-dish-takeover-flaw-same-day-students-reported-it",
+    "title": "Starlink Patched a Remote Dish Takeover Flaw the Day Students Reported It",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T22:00:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/starlink-patched-remote-dish-takeover-flaw-same-day-students.jpg",
+    "imageAlt": "A white Starlink satellite dish resting on grass outdoors",
+    "excerpt": "Two TU Wien students showed the first remote full-chain exploit against Starlink's user terminal at a Hamburg hacker conference. SpaceX fixed it the day they reported it in March, and dish owners do not need to do anything.",
+    "keyTakeaways": [
+      "TU Wien students Georg Felber and Johannes Berndorfer demonstrated a remote takeover of the Starlink dish at the 40th Chaos Communication Congress on December 27, 2026.",
+      "The attack needed only access to the dish's local network, not physical access, and gave full control of the terminal.",
+      "They reported it privately in March 2026 and SpaceX fixed it the same day, then paid a bug bounty.",
+      "The fix shipped to dishes nine months ago, so owners have no action to take."
+    ],
+    "body": [
+      "Two students from TU Wien in Vienna have shown that a Starlink satellite dish could be taken over remotely by someone on the same local network, without ever touching the hardware. Georg Felber and Johannes Berndorfer presented what the university calls the first remote full-chain exploit against the Starlink User Terminal at the 40th Chaos Communication Congress (40C3) in Hamburg on December 27, 2026.",
+      "The good news for the millions of people who use Starlink is that the hole is long closed. The pair reported it privately to SpaceX in March 2026, and Berndorfer says the company fixed it the very same day. Starlink dishes update their firmware automatically, so there is nothing for owners to install or change.",
+      "## How the attack worked",
+      "Earlier research, most notably KU Leuven's 2022 voltage-glitching attack, needed someone to open the dish and attach hardware to it. According to the talk abstract, SpaceX locks the terminal down with Secure Boot and signed firmware, a small set of exposed network services and AppArmor sandboxing. The students bought two second-hand dishes in Austria, extracted the firmware and got it running under emulation, which Felber told The Register took months on its own.",
+      "They then found a remote code execution bug in a network service, developed new techniques against the musl mallocng memory allocator and escaped the sandbox through a kernel exploit. The Register reports the entry point was a file-transfer service the dish uses to push firmware to Starlink's power supply unit. An attacker needed direct network access to the dish, over Ethernet or through the Starlink router running in bypass mode, so simply joining a home Wi-Fi network would not necessarily have been enough. The chain was built on first-generation dishes but later worked across the whole terminal lineup, according to The Register.",
+      "## Why it matters",
+      "The dish is the gateway into the entire Starlink constellation, and SpaceX uses hardware-backed credentials so that only genuine terminals can connect. Controlling one is therefore the first step for anyone hoping to probe the network itself, which the researchers say has become a target for nation-state attackers because of its use in military conflicts.",
+      "SpaceX's response stood out. Besides the same-day patch, it paid what TU Wien calls a substantial bug bounty, sent the pair security hardware with researcher access and invited them to present to its software engineers in Redmond, Washington, at the end of August 2026. The research became a bachelor thesis supervised by Marco Squarcina, assistant professor at the TU Wien Cybersecurity Center. The full talk is available on the Chaos Computer Club's media site."
+    ],
+    "sources": [
+      {
+        "label": "TU Wien: Starlink hacked, TU Wien students take full control of the satellite dish",
+        "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne"
+      },
+      {
+        "label": "TU Wien Informatics: Starlink hacked",
+        "url": "https://informatics.tuwien.ac.at/news/3301"
+      },
+      {
+        "label": "40C3 talk: A SpaceX Odyssey: Hacking the Starlink User Terminal (media.ccc.de)",
+        "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal"
+      },
+      {
+        "label": "The Register: Starlink praised for quick patch of RCE vuln in Dishy terminal",
+        "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "They fixed it the very same day. That's not normal. Colleagues of ours have reported flaws to other companies, and those flaws stayed open for months.",
+          "attribution": "Johannes Berndorfer",
+          "role": "Security researcher, TU Wien and Gerfalk"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "From teardown to talk",
+          "items": [
+            {
+              "date": "March 2026",
+              "title": "Flaw reported to SpaceX",
+              "detail": "Felber and Berndorfer disclose the remote takeover privately; SpaceX fixes it the same day."
+            },
+            {
+              "date": "Late August 2026",
+              "title": "Briefing in Redmond",
+              "detail": "SpaceX invites the pair to present their findings to Starlink software engineers."
+            },
+            {
+              "date": "December 27, 2026",
+              "title": "Public talk at 40C3",
+              "detail": "The full exploit chain is presented at the Chaos Communication Congress in Hamburg."
+            }
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "embed": {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=qwNqiyzpu-E",
+          "caption": "TU Wien CySec's video on the Starlink research and SpaceX's same-day fix."
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: BugWarp, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Starlink_antenna_at_St._Albans_-_BugWarp.jpg"
+    }
+  },
+  {
     "slug": "papercut-smtp-cve-2026-160657-allows-unauthenticated-rce-via-rules-api",
     "title": "Papercut SMTP Flaw CVE-2026-160657 Lets Unauthenticated Emails Run Code",
     "category": "Device Security",
