@@ -27043,5 +27043,70 @@
         }
       }
     ]
+  },
+  {
+    "slug": "whatsapp-starts-post-quantum-encryption-for-one-to-one-chats",
+    "title": "WhatsApp starts rolling out post-quantum encryption for one-to-one chats",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T01:00:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/whatsapp-starts-post-quantum-encryption-for-one-to-one-chats.jpg",
+    "imageAlt": "Two smartphones on a dark table facing each other, linked by a faint glowing lattice of blue light",
+    "excerpt": "Meta has begun adding hybrid post-quantum protection to WhatsApp's end-to-end encryption, starting with one-to-one chats on mobile and web. It also says it will finish its planned post-quantum work across the company by the end of 2027, after AI-assisted research narrowed the safety margins of today's encryption.",
+    "keyTakeaways": [
+      "WhatsApp has begun rolling out hybrid post-quantum protection in its end-to-end encryption, starting with one-to-one messages on mobile and web. More surfaces and platforms follow in the first half of 2027.",
+      "The link between WhatsApp's apps and its servers already uses hybrid post-quantum protection, which guards against attackers recording traffic now to decrypt it later.",
+      "Meta says it will complete its planned post-quantum mitigations by the end of 2027, the same deadline Microsoft set on December 18.",
+      "Meta pins the speed-up on recent AI-assisted cryptanalysis. It also notes that US agencies say this does not pose an immediate, widespread threat to current encryption."
+    ],
+    "body": [
+      "Meta has started protecting WhatsApp chats against future quantum computers. In an engineering post published on December 21, security engineers Rafael Misoczki and Forrest Mertens said Meta has \"begun rolling out hybrid post-quantum protection in WhatsApp's end-to-end encryption, starting with one-to-one messages on mobile and web.\" More surfaces and platforms are due in the first half of 2027. The post doesn't name group chats or calls, so those are presumably among the parts still to come.",
+      "\"Hybrid\" means WhatsApp keeps its existing encryption and adds a post-quantum algorithm on top, so a message stays safe as long as either one holds. Meta says it uses NIST-standardised algorithms: ML-KEM to set up encryption keys and ML-DSA for digital signatures. Users don't need to do anything. The change happens in the app.",
+      "The connection between WhatsApp's apps and its messaging servers already uses hybrid post-quantum protection. That targets what security people call \"store now, decrypt later\" attacks, where someone records encrypted traffic today and waits for a computer strong enough to break it. As Meta puts it, that exposure \"cannot be undone simply by upgrading the system after the data has been recorded,\" which is why encryption came first.",
+      "Across the company, Meta says it will complete its planned post-quantum mitigations by the end of 2027, starting with critical systems and products. It is also bringing forward work on authentication: certificates, credentials and software signatures that tell devices whom to trust. Meta flags long-lived hardware as a particular problem, because a trust anchor built into a device is much harder to replace than code on a server.",
+      "The reason for hurrying is recent research, not a working quantum computer. Meta cites progress by AI labs in estimating how much computing it would take to break today's public-key encryption, which has \"reduced the security margin\" of standard algorithms. It points to the joint warning from the ONCD, NSA and CISA, which also says these issues \"do not present an immediate and widespread threat.\" It also cites an independent assessment that found the reported quantum attack on lattice schemes impractical at current ML-KEM and ML-DSA settings.",
+      "Meta is moving on a similar timetable to Microsoft, which pulled its own post-quantum deadline forward from 2029 to the end of 2027 on December 18. Inside Meta, new encryption and signing keys now default to a hybrid post-quantum setup. A daily scan of its code flags new uses of RSA and elliptic-curve cryptography, and AI coding agents and code reviewers point engineers to the hybrid options. Systems that can't switch yet are moving from the P-256 elliptic curve to the larger P-384 as a stopgap."
+    ],
+    "sources": [
+      {
+        "label": "Engineering at Meta: Accelerating Meta's Migration to Post-Quantum Cryptography (December 21, 2026)",
+        "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      },
+      {
+        "label": "GadgetQuant: Microsoft moves post-quantum encryption goal up two years to end of 2027",
+        "url": "https://gadgetquant.com/news/microsoft-moves-post-quantum-encryption-goal-up-two-years-to-end-of-2027/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Meta's post-quantum timeline",
+          "items": [
+            {
+              "date": "Already live",
+              "title": "WhatsApp app-to-server link",
+              "detail": "Hybrid post-quantum protection at the transport layer against store-now, decrypt-later attacks."
+            },
+            {
+              "date": "Rolling out now",
+              "title": "WhatsApp one-to-one chats",
+              "detail": "Hybrid post-quantum end-to-end encryption, starting on mobile and web."
+            },
+            {
+              "date": "H1 2027",
+              "title": "More WhatsApp surfaces",
+              "detail": "Further surfaces and platforms get the same protection."
+            },
+            {
+              "date": "End of 2027",
+              "title": "Meta-wide deadline",
+              "detail": "Planned post-quantum mitigations completed, including signatures and trust systems."
+            }
+          ]
+        }
+      }
+    ]
   }
 ]
