@@ -27472,5 +27472,88 @@
         }
       }
     ]
+  },
+  {
+    "slug": "linux-patches-nearly-triple-m4-max-macbook-pro-video-battery-life",
+    "title": "Linux patches nearly triple M4 Max MacBook Pro video battery life",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T04:04:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/linux-patches-nearly-triple-m4-max-macbook-pro-video-battery.jpg",
+    "imageAlt": "A dark unbranded laptop open on a wooden desk at night, its screen glowing dim teal and a small green light on its edge, with desk lamps blurred behind",
+    "excerpt": "A developer on the Aurora Silicon project says 18 battery fixes cut a 16-inch M4 Max MacBook Pro's power draw under Linux by 32% to 64%. In those tests, video in a window ran 2.8 times longer and idle power fell to half of macOS. The fixes are still open pull requests.",
+    "keyTakeaways": [
+      "Developer AxxzyWasTaken measured one 16-inch M4 Max MacBook Pro before and after 18 battery fixes plus GPU driver and desktop work. Power draw fell by 32% to 64%, depending on the task.",
+      "The biggest gain was 1080p video in a window: 8.83 W down to 3.16 W, or about 11 hours to 32 hours on a full battery. The display hardware now scales and shows video itself, so the GPU barely wakes.",
+      "At idle with a very dim screen, Linux drew 2.38 W against 4.78 W for macOS at the same brightness. Peak 3D performance was unchanged in glmark2.",
+      "These are one person's measurements on one machine. The kernel changes are open pull requests in Aurora Silicon's Linux fork, which builds on Asahi Linux. They haven't been merged or independently tested."
+    ],
+    "body": [
+      "Linux on Apple's newest laptops may be catching up with macOS on battery life. A developer who works on Aurora Silicon, a project that builds on Asahi Linux to bring Linux to Apple Silicon Macs, has published before-and-after measurements from a 16-inch MacBook Pro with an M4 Max. After 18 battery fixes plus changes to the graphics driver and desktop, the laptop used 32% to 64% less power, depending on what it was doing. The page, by GitHub user AxxzyWasTaken, drew more than 200 points on Hacker News on Monday.",
+      "The headline number is for video. Playing a 1080p, 60 fps video in a window dropped from 8.83 W to 3.16 W, which the developer converts to roughly 11.3 hours on a full battery before and 31.6 hours after, 2.8 times longer. Browser video went from 11.7 to 28 hours, and constant 120 fps scrolling from 6.4 to 17.5 hours. With the screen on and nothing happening, power fell from 3.49 W to 2.38 W. The page compares that with 4.78 W on macOS at matching brightness, so Linux drew half as much at idle.",
+      "There are big caveats. All of the tests ran with the screen very dim, at 30 out of 1000, so real-world battery life will be shorter. The hours are calculated from measured power draw, not timed rundowns, and it is a single machine measured by the person who wrote the fixes. The developer reports no speed lost, with an unchanged glmark2 3D score of 4,962 and no GPU faults, and says deep sleep works.",
+      "According to the write-up, the savings don't come from one fix. The biggest change is that the display hardware now does more of the work. When the screen is static it replays the last frame on its own at 24 Hz, and video in a window is scaled and shown directly instead of being redrawn by the GPU. GPU wake-ups during windowed video fell from 242 a second to 0.6. Eight unused blocks of the chip are now fully powered off, the SD card reader sleeps, and links to the SSD save power from boot. One bug in the Hyprland window manager's blur effect was making it process every scrolling frame nine times. Fixing it saved about 1 W.",
+      "The kernel changes are open pull requests against Aurora Silicon's Linux fork on GitHub, and none had been merged as of Monday. The developer says 17 separate changes were proposed on December 22 so other Apple laptop owners can benefit, covering the display, idle hardware, CPU scheduling, Bluetooth, Wi-Fi and the desktop.",
+      "Aurora Silicon released a public beta on December 22. Its site says the installer covers Macs \"from M1 to M6 and the MacBook Neo\", with Omarchy as its flagship distribution alongside Fedora, Arch Linux ARM, Debian, NixOS and an Ubuntu-based edition. It is separate from Asahi Linux, which said on December 27 that its own work on M4 and newer chips has been slowed by an Apple security layer called SPTM."
+    ],
+    "sources": [
+      {
+        "label": "Aurora Feed: M4 Max on Linux, up to 2.8x the battery life (AxxzyWasTaken)",
+        "url": "https://axxzywastaken.github.io/aurora-feed/"
+      },
+      {
+        "label": "Aurora Silicon: project site and beta announcement",
+        "url": "https://aurorasilicon.org"
+      },
+      {
+        "label": "GitHub: aurora-silicon/linux pull request 7426 (display underlay)",
+        "url": "https://github.com/aurora-silicon/linux/pull/7426"
+      },
+      {
+        "label": "GadgetQuant: Asahi Linux brings first M5 Mac boot patches and M3 virtual machines",
+        "url": "https://gadgetquant.com/news/asahi-linux-brings-first-m5-mac-boot-patches-and-m3-virtual-machines/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "M4 Max MacBook Pro on Linux: estimated hours on a full battery",
+          "categories": [
+            "Screen on, idle",
+            "Light desktop use",
+            "Video in a window",
+            "Video in the browser",
+            "Nonstop scrolling"
+          ],
+          "series": [
+            {
+              "name": "Before fixes",
+              "data": [
+                28.5,
+                18.1,
+                11.3,
+                11.7,
+                6.4
+              ]
+            },
+            {
+              "name": "After fixes",
+              "data": [
+                41.9,
+                32.7,
+                31.6,
+                28.0,
+                17.5
+              ]
+            }
+          ],
+          "y_axis_format": "h",
+          "footnote": "Developer's own measurements on one 16-inch M4 Max MacBook Pro at very low screen brightness (30/1000). Hours are calculated from measured power draw. Source: Aurora Feed."
+        }
+      }
+    ]
   }
 ]
