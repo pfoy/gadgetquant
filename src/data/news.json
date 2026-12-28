@@ -1,5 +1,287 @@
 [
   {
+    "slug": "halopsa-takes-global-cloud-offline-after-no-login-halo2shell-exploit",
+    "title": "HaloPSA Takes Global Cloud Offline After No-Login SYSTEM Exploit Drops",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T12:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/halopsa-takes-global-cloud-offline-after-no-login-halo2shell-exploit.jpg",
+    "imageAlt": "Dark enterprise data center server rack aisle with glowing amber and red status LEDs on matte-black rackmount servers and Ethernet cables",
+    "excerpt": "Halo Service Solutions shut down all hosted HaloPSA cloud regions for nearly eight hours after researcher Sean Bales published the unauthenticated Halo2Shell RCE exploit chain on GitHub.",
+    "keyTakeaways": [
+      "Security researcher Sean Bales published Halo2Shell on December 27 at 20:35 UTC, demonstrating unauthenticated remote code execution up to Windows NT AUTHORITY\\SYSTEM on HaloPSA 2.250.112.",
+      "Halo Service Solutions took its entire hosted cloud offline globally at 22:37 UTC across the UK, EU, Canada, USA, APAC, and South Africa, restoring patched instances at 06:25 UTC on December 28.",
+      "Self-hosted HaloPSA operators were not protected by the cloud shutdown and must apply the vendor's updated installation files, block exposed /api/tickets paths, and audit logs for unauthorized API apps."
+    ],
+    "body": [
+      "Halo Service Solutions shut down its entire global hosted HaloPSA platform for nearly eight hours overnight after independent security researcher Sean Bales published a working no-login remote code execution exploit chain dubbed Halo2Shell on GitHub. HaloPSA is widely deployed by managed service providers and corporate IT departments to handle support tickets, billing, and remote management integrations, making exposed instances high-value gateways into downstream client networks.",
+      "According to technical analyses from Huntress and Field Effect, the exploit chain begins at the unauthenticated /api/tickets endpoint, where an unsafe SQL lookup allows an attacker without credentials to create an administrator-level API application. Subsequent stages write arbitrary files to the server and execute commands through wkhtmltoimage, a bundled HTML-to-image utility. In testing against HaloPSA 2.250.112, Bales demonstrated escalation to Windows NT AUTHORITY\\SYSTEM privileges, though security researchers noted no CVE identifier had been assigned at disclosure.",
+      "Halo first deployed emergency Web Application Firewall rules across hosted regions between 21:04 and 21:10 UTC on December 27, briefly interrupting ticket access and suspending Slack ticket creation, before publicly disclosing the issue at 21:39 UTC. At 22:37 UTC, the vendor took all hosted HaloPSA instances offline across the UK, EU, Canada, the United States, APAC, and South Africa while engineers patched the initial flaw and addressed additional vulnerabilities uncovered during triage.",
+      "By 06:25 UTC on December 28, Halo Service Solutions confirmed that all hosted environments, including trials and non-production deployments, were patched and back online, and that updated application files had been uploaded for self-hosted customers. In a 10:20 UTC status update, Halo said all cloud instances remained operational under continuous log monitoring and promised a full root-cause analysis within seven days.",
+      "Neither Halo's firewall logs nor Huntress partner telemetry had recorded active exploitation in the wild as of the latest updates, but Field Effect warned that all self-hosted HaloPSA servers should be treated as vulnerable until patched. On-premise administrators should install the updated release immediately, restrict external access to the management interface, and review audit logs for rogue API applications or unexpected password resets. Teams tracking actively exploited enterprise flaws can monitor federal remediation deadlines in our CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "HaloPSA Halo2Shell Incident Timeline (UTC)",
+          "items": [
+            {
+              "date": "Dec 27, 20:35",
+              "title": "Halo2Shell PoC Published on GitHub",
+              "detail": "Researcher Sean Bales releases unauthenticated /api/tickets exploit chain reaching SYSTEM privileges on HaloPSA 2.250.112."
+            },
+            {
+              "date": "Dec 27, 21:04",
+              "title": "Emergency WAF Rules Deployed",
+              "detail": "Halo applies firewall blocks across hosted infrastructure, briefly disrupting ticket access until 21:10 UTC and suspending Slack ticket creation."
+            },
+            {
+              "date": "Dec 27, 21:39",
+              "title": "Vendor Publicly Discloses Flaw",
+              "detail": "Halo Service Solutions posts an active security incident notice confirming the /api/tickets zero-day."
+            },
+            {
+              "date": "Dec 27, 22:37",
+              "title": "Global Hosted Cloud Taken Offline",
+              "detail": "All hosted instances across the UK, EU, Canada, USA, APAC, and South Africa shut down for emergency patching."
+            },
+            {
+              "date": "Dec 28, 06:25",
+              "title": "Hosted Cloud Restored and Self-Hosted Fix Uploaded",
+              "detail": "All hosted, trial, and non-production instances return online patched; updated application files released for on-premise servers."
+            },
+            {
+              "date": "Dec 28, 10:20",
+              "title": "Monitoring Ongoing, 7-Day RCA Promised",
+              "detail": "Halo confirms cloud stability under active log monitoring and schedules a full root-cause analysis within seven days."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Halo Service Solutions Status Page: Zero-Day Vulnerability in /api/tickets",
+        "url": "https://status.haloservicesolutions.com/"
+      },
+      {
+        "title": "The Hacker News: Halo Takes Hosted PSA Platform Offline Over Halo2Shell Exploit",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      }
+    ]
+  },
+  {
+    "slug": "nothing-phone-4c-launches-in-india-at-23999-rupees-with-4gb-ram",
+    "title": "Nothing Phone 4c Launches at $258 With 4GB RAM and No Glyph Lights",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T12:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/nothing-phone-4c-launches-in-india-at-23999-rupees-with-4gb-ram.jpg",
+    "imageAlt": "Minimalist matte-blue budget smartphone with an opaque textured back panel and diagonal dual rear camera module on a concrete tabletop",
+    "excerpt": "Nothing's new ₹23,999 (~$258) Phone (4c) goes on sale in India on January 8, 2027, dropping transparent backs and Glyph LEDs to hit a lower price amid rising mobile memory costs.",
+    "keyTakeaways": [
+      "Nothing Phone (4c) launches in India at ₹23,999 (about $258 USD), or ₹21,999 with an instant ₹2,000 bank discount, going on sale January 8, 2027 via Flipkart and offline retailers.",
+      "The phone breaks from Nothing's signature transparent back and Glyph lighting, adopting an opaque textured composite rear panel, metallic-coated frame, and diagonal dual camera module.",
+      "Core hardware pairs a MediaTek Dimensity 6300 5G chip with 4GB of LPDDR4X RAM, 128GB of storage expandable up to 2TB via microSD, a 6.67-inch 120Hz LCD, and a 5,200mAh battery."
+    ],
+    "body": [
+      "Nothing officially launched the Phone (4c) in India on December 28, pricing its most affordable handset in the Phone (4) series at ₹23,999 (roughly $258 USD) ahead of a January 8, 2027 retail debut. Available in Black, White, and Blue through Flipkart alongside Croma, Reliance Digital, and Vijay Sales, the single 4GB RAM and 128GB storage configuration drops to ₹21,999 with an introductory ₹2,000 instant bank discount.",
+      "To hit the sub-₹25,000 tier as global DRAM and NAND prices climb, Nothing stripped away its two most recognizable hardware signatures: the transparent rear shell and the Glyph LED interface. In their place, the Phone (4c) uses an opaque, textured composite back panel with a tilted dual-camera island and an IP54 rating for dust and splash resistance. Co-founder Akis Evangelidis emphasized that the simplified industrial design applies only to the budget c-series and will not replace the transparent styling of Nothing's flagship models.",
+      "Under the hood, the Phone (4c) runs on MediaTek's 6nm Dimensity 6300 5G processor paired with 4GB of physical LPDDR4X RAM and 128GB of UFS 2.2 storage, backed by a hybrid microSD slot supporting up to 2TB of expansion. The front features a 6.67-inch HD+ (1604 x 720) flicker-free LCD with a 120Hz refresh rate and 240Hz touch sampling rate, while audio hardware includes dual stereo speakers and a 3.5mm headphone jack.",
+      "Camera hardware centers on a 50MP primary rear sensor paired with a 5MP ultrawide lens and an 8MP front camera. Power comes from a 5,200mAh battery rated for 18W wired charging and 7.5W reverse wired charging, though buyers must supply their own power adapter. Out of the box, the handset ships with Nothing OS 4.1 on Android 16, backed by two years of major Android upgrades and four years of security patches.",
+      "The 4GB physical RAM ceiling highlights how sharply rising memory prices are reshaping entry-level smartphones heading into 2027, pushing brands toward leaner base configurations and virtual RAM expansion to hold retail price tags steady. Buyers comparing long-term smartphone ownership costs and battery endurance can evaluate charging and upgrade cycles with our GadgetQuant Battery & Device Calculators."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Nothing Phone (4c) Official India Specifications and Launch Pricing",
+          "headers": [
+            "Specification",
+            "Nothing Phone (4c) Detail"
+          ],
+          "rows": [
+            [
+              "India Retail Price",
+              "₹23,999 (~$258); ₹21,999 w/ bank offer"
+            ],
+            [
+              "Sale Date & Colors",
+              "January 8, 2027 (Black, White, Blue)"
+            ],
+            [
+              "Processor",
+              "MediaTek Dimensity 6300 5G (6nm)"
+            ],
+            [
+              "Memory & Storage",
+              "4GB LPDDR4X RAM + 128GB (microSD to 2TB)"
+            ],
+            [
+              "Display",
+              "6.67-inch HD+ 120Hz LCD"
+            ],
+            [
+              "Cameras",
+              "50MP main + 5MP ultrawide; 8MP front"
+            ],
+            [
+              "Battery & Protection",
+              "5,200mAh (18W wired, no charger); IP54"
+            ],
+            [
+              "Software Support",
+              "Nothing OS 4.1 (Android 16); 2 OS / 4 yr patches"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nothing India Official Product Page: Phone (4c)",
+        "url": "https://in.nothing.tech/products/phone-4c"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-unveils-200mp-isocell-hpu-camera-sensor-with-4k-180fps-video",
+    "title": "Samsung Unveils 200MP ISOCELL HPU Sensor With 4K 180fps Video Support",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T12:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/samsung-unveils-200mp-isocell-hpu-camera-sensor-with-4k-180fps-video.jpg",
+    "imageAlt": "Extreme macro close-up of a square silicon CMOS smartphone camera image sensor die with iridescent micro-lens reflections on a dark metallic tray",
+    "excerpt": "Samsung Semiconductor's new 1/1.1-inch 200MP ISOCELL HPU uses 0.7-micron DeepPix pixels to raise light sensitivity by 36% over the ISOCELL HPC while adding 4K 180fps slow-motion video.",
+    "keyTakeaways": [
+      "Samsung Semiconductor officially listed the 200MP ISOCELL HPU mobile image sensor in a near-1-inch 1/1.1-inch optical format with 0.7-micron pixels.",
+      "Built on Samsung's DeepPix pixel architecture, the sensor expands photodiode charge capacity to 180,000 electrons and delivers 36% higher light sensitivity than the ISOCELL HPC.",
+      "Video and zoom specs include continuous 1x to 4x in-sensor zoom, 4K recording at up to 180fps under Partial PD conditions, and 4K 120fps with All-pixel PDAF."
+    ],
+    "body": [
+      "Samsung Semiconductor has officially introduced the ISOCELL HPU, a 200-megapixel flagship mobile image sensor designed to push low-light dynamic range and high-frame-rate video on next-generation smartphones. Listed on Samsung's global semiconductor portal, the sensor pairs a large 1/1.1-inch optical format with a 0.7-micron pixel pitch, positioning it directly against competing near-1-inch main camera modules.",
+      "Building on the DeepPix pixel architecture first introduced in the ISOCELL HPC, Samsung expanded the physical photodiode area inside each 0.7-micron pixel to store significantly more electrical charge before clipping. According to Samsung's official technical documentation, that redesign boosts full well capacity to up to 180,000 electrons per pixel and delivers a 36% increase in light sensitivity compared to the ISOCELL HPC, preserving highlight detail in harsh backlit scenes while reducing noise in nighttime photography.",
+      "On the video and optics side, the ISOCELL HPU supports continuous 1x to 4x in-sensor zoom so camera systems can bridge the gap between a main wide lens and a dedicated periscope telephoto without relying purely on digital cropping. For high-speed capture, Samsung rates the sensor for 4K video recording at up to 180 frames per second under Partial Phase Detection conditions, or 4K at 120 frames per second with full All-pixel phase-detection autofocus active.",
+      "Samsung Semiconductor has moved the sensor into mass production for handset makers preparing 2027 camera flagships. Industry reporting indicates Chinese smartphone brands such as vivo and OPPO are leading early adoption of large-format 200MP sensors like the HPU, while Samsung's own Galaxy S-series mobile division frequently selects separate custom-tuned sensors for its Ultra models.",
+      "Larger high-resolution camera dies require faster image signal processors and higher sustained memory bandwidth, adding to the bill-of-materials pressure already hitting 2027 flagship smartphones across DRAM and foundry wafers. Readers following mobile silicon and semiconductor supply chain shifts can explore our Silicon & Chips coverage for more hardware teardowns and foundry milestones."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung ISOCELL HPU Official Technical Specifications",
+          "headers": [
+            "Parameter",
+            "ISOCELL HPU Specification"
+          ],
+          "rows": [
+            [
+              "Resolution & Format",
+              "200MP, 1/1.1-inch optical format"
+            ],
+            [
+              "Pixel Pitch",
+              "0.7 micrometer"
+            ],
+            [
+              "Pixel Architecture",
+              "DeepPix (expanded photodiode)"
+            ],
+            [
+              "Full Well Capacity",
+              "Up to 180 ke- per pixel"
+            ],
+            [
+              "Light Sensitivity Gain",
+              "+36% vs. ISOCELL HPC"
+            ],
+            [
+              "In-Sensor Zoom",
+              "Continuous 1x to 4x ISZ"
+            ],
+            [
+              "4K Video Frame Rates",
+              "4K 180fps (Partial PD) / 4K 120fps (All-pixel PDAF)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Samsung Semiconductor Global: ISOCELL HPU Product Page",
+        "url": "https://semiconductor.samsung.com/image-sensor/mobile-image-sensor/isocell-hpu/"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-ends-security-updates-for-galaxy-a04-a04e-and-m04",
+    "title": "Galaxy A04, A04e, and M04 Lose Samsung Security Updates After 4 Years",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T12:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/samsung-ends-security-updates-for-galaxy-a04-a04e-and-m04.jpg",
+    "imageAlt": "Three unbranded budget black and dark-blue Android smartphones arranged neatly side by side face-down on a wooden desk in soft natural light",
+    "excerpt": "Samsung has removed the Galaxy A04, Galaxy A04e, and Galaxy M04 from its official Mobile Security update scope in December 2026, ending firmware patches after four years.",
+    "keyTakeaways": [
+      "Samsung removed the Galaxy A04, Galaxy A04e, and Galaxy M04 from its official Mobile Security Update Scope in December 2026, while keeping newer models like the Galaxy A05 on the active list.",
+      "Originally launched in late 2022, all three entry-level smartphones completed their four-year security commitment and conclude software support on Android 14 with One UI 6.1.",
+      "Affected handsets will continue receiving background Google Play System updates and Play Protect scans, but will no longer get OS-level kernel or vendor firmware security patches."
+    ],
+    "body": [
+      "Samsung has officially ended scheduled firmware and security updates for three widely sold entry-level smartphones: the Galaxy A04, Galaxy A04e, and Galaxy M04. A direct check of Samsung's Mobile Security Update Scope confirms that all three models have been removed from the company's monthly, quarterly, and biannual patch schedules as of December 2026, while successor hardware such as the Galaxy A05 remains actively supported.",
+      "Launched in late 2022 as budget staples across Asia, Latin America, Europe, and emerging markets, the trio completed Samsung's promised four-year security maintenance window. Over their supported lifespans, the Galaxy A04, A04e, and M04 received two major Android platform upgrades, concluding their firmware roadmaps on Android 14 paired with One UI 6.1.",
+      "Reaching end of life does not disable the phones immediately: voice calls, messaging, cameras, and installed apps will continue operating normally. However, without scheduled Samsung firmware builds, newly disclosed Android kernel, modem, Wi-Fi, and vendor-driver vulnerabilities will remain permanently unpatched unless Samsung issues an extraordinary out-of-band emergency fix.",
+      "Owners keeping these handsets in service will still receive incremental Google Play System updates and Google Play Protect malware screening through the Play Store, which patch select core Android runtime components independently of the phone maker. Even so, security specialists advise against using unpatched smartphones for mobile banking, hardware authenticator apps, or sensitive work accounts.",
+      "Budget buyers replacing an A04-series handset now benefit from longer update windows on newer entry-level models, as Samsung and Google have stretched patch commitments to six or seven years across recent lineups. Readers planning a hardware upgrade can compare total cost of ownership across device lifespans using our GadgetQuant OS & Software guides."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung December 2026 End-of-Support Budget Galaxy Models",
+          "headers": [
+            "Model",
+            "Final OS / UI",
+            "Samsung Firmware",
+            "Google Play System"
+          ],
+          "rows": [
+            [
+              "Galaxy A04",
+              "Android 14 / One UI 6.1",
+              "Ended (Dec 2026)",
+              "Active via Play Store"
+            ],
+            [
+              "Galaxy A04e",
+              "Android 14 / One UI 6.1",
+              "Ended (Dec 2026)",
+              "Active via Play Store"
+            ],
+            [
+              "Galaxy M04",
+              "Android 14 / One UI 6.1",
+              "Ended (Dec 2026)",
+              "Active via Play Store"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Samsung Mobile Security Official Update Scope",
+        "url": "https://security.samsungmobile.com/workScope.smsb"
+      }
+    ]
+  },
+  {
     "slug": "xmlseclibs-cve-2026-160417-allows-empty-key-saml-signature-forgery",
     "title": "PHP XML Library Flaw CVE-2026-160417 Lets Empty Keys Forge SAML Logins",
     "category": "Device Security",
