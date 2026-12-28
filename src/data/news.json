@@ -1,5 +1,283 @@
 [
   {
+    "slug": "pentagon-removes-cxmt-from-section-1260h-chinese-military-list",
+    "title": "Pentagon Drops Chinese DRAM Maker CXMT From Military Blacklist",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T15:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/pentagon-removes-cxmt-from-section-1260h-chinese-military-list.jpg",
+    "imageAlt": "Close-up photograph of a gleaming silicon semiconductor wafer with rectangular DRAM memory dies on an aluminum inspection chuck in a cleanroom",
+    "excerpt": "The U.S. Department of Defense filed Federal Register notice 2026-26493 removing ChangXin Memory Technologies from its Section 1260H list following an August federal appeals court ruling.",
+    "keyTakeaways": [
+      "The Deputy Secretary of Defense filed Federal Register document 2026-26493 (Docket ID DOD-2026-OS-2740) to remove ChangXin Memory Technologies (CXMT) from the Section 1260H Chinese military companies list, scheduled for December 29, 2026 publication.",
+      "The Pentagon said the delisting complies with the August 18, 2026 D.C. Circuit appeals ruling in Hesai Technology Co., Ltd. v. Department of Defense, and is issued without prejudice to relisting CXMT on additional grounds.",
+      "Section 1260H removal lifts direct Pentagon procurement restrictions but does not alter separate U.S. Department of Commerce export controls on advanced chipmaking equipment."
+    ],
+    "body": [
+      "The U.S. Department of Defense has formally moved to remove China's largest DRAM manufacturer, ChangXin Memory Technologies (CXMT), from its Section 1260H list of Chinese military companies operating in the United States. According to Federal Register public-inspection document 2026-26493 (Docket ID DOD-2026-OS-2740), scheduled for official publication on December 29, 2026, the Deputy Secretary of Defense ordered CXMT delisted from the most recent Section 1260H roster published on June 10, 2026.",
+      "In the filing, the Office of the Under Secretary of Defense for Acquisition and Sustainment stated that the removal was carried out to comply with the August 18, 2026 decision by the U.S. Court of Appeals for the District of Columbia Circuit in Hesai Technology Co., Ltd. v. Department of Defense. That ruling faulted the Pentagon's procedural notice and response process for Section 1260H designations. Crucially, the Defense Department emphasized that CXMT's removal is without prejudice to relisting the company on additional or supplementary grounds.",
+      "Section 1260H of the FY2021 National Defense Authorization Act (10 U.S.C. 113 note) requires the Defense Secretary to maintain and update the unclassified list at least annually through December 31, 2030. Being removed from the Pentagon roster eases direct Department of Defense contracting and reputational barriers that discouraged Western OEMs and supply-chain partners from qualifying CXMT memory modules.",
+      "For PC builders, smartphone makers, and enterprise buyers watching elevated memory prices, the legal scope of the notice matters. Removal from the DoD's Section 1260H list does not roll back separate U.S. Department of Commerce Bureau of Industry and Security export controls, which continue to restrict shipments of advanced lithography and wafer fabrication equipment to Chinese memory fabs. Even so, the delisting removes an immediate procurement overhang for CXMT as global DRAM supply remains tight across Micron, SK hynix, and Samsung.",
+      "Hardware buyers and analysts tracking how memory supply shifts affect consumer device margins can monitor R&D spending and revenue trends across major chipmakers on GadgetQuant's Tech Economics trackers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "CXMT Section 1260H Designation and Delisting Timeline",
+          "items": [
+            {
+              "date": "Jan 7, 2025",
+              "title": "Earlier Section 1260H List Update Published",
+              "detail": "Department of Defense publishes its annual Section 1260H designation notice (2025-00070) in the Federal Register."
+            },
+            {
+              "date": "Jun 10, 2026",
+              "title": "CXMT Included on Updated 1260H Roster",
+              "detail": "Pentagon publishes the June 2026 Section 1260H list (2026-11571) designating ChangXin Memory Technologies."
+            },
+            {
+              "date": "Aug 18, 2026",
+              "title": "D.C. Circuit Issues Hesai v. DoD Ruling",
+              "detail": "Federal appeals court faults Pentagon notice and response procedures used to finalize Section 1260H designations."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Delisting Notice Posted for Public Inspection",
+              "detail": "Federal Register posts document 2026-26493 (Docket DOD-2026-OS-2740) removing CXMT without prejudice to relisting."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Formal Federal Register Publication",
+              "detail": "Official publication date of the Section 1260H removal notice; separate Commerce export controls remain in force."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Federal Register Public Inspection 2026-26493: Removal of Designated Chinese Military Company",
+        "url": "https://www.federalregister.gov/public-inspection/2026-26493/removal-of-designated-chinese-military-company"
+      },
+      {
+        "title": "Federal Register Permanent Citation 2026-26493 (Docket DOD-2026-OS-2740)",
+        "url": "https://www.federalregister.gov/d/2026-26493"
+      }
+    ]
+  },
+  {
+    "slug": "springer-nature-outage-hits-day-five-after-christmas-eve-cyberattack",
+    "title": "Cyberattack Keeps Nature and SpringerLink Offline for Fifth Day",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T15:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/springer-nature-outage-hits-day-five-after-christmas-eve-cyberattack.jpg",
+    "imageAlt": "Quiet university research library desk with an open silver laptop showing a darkened blank screen next to stacked cloth-bound scientific journals",
+    "excerpt": "Academic publisher Springer Nature kept Nature, SpringerLink, BioMed Central, and its SNAPP manuscript platform offline into December 28 after detecting a December 24 cyber incident.",
+    "keyTakeaways": [
+      "Springer Nature detected a cybersecurity incident on December 24, 2026 and proactively shut down core web and publishing infrastructure across Nature, SpringerLink, BioMed Central, Palgrave, and SNAPP.",
+      "As of December 28, affected web portals including Springer Nature's corporate press site continued returning HTTP 503 Service Unavailable errors, entering a fifth consecutive day of disruption.",
+      "The publisher says internal teams and external specialists have found no evidence that customer data or research records were compromised, with phased service restoration targeted to begin this week."
+    ],
+    "body": [
+      "Scientific publishing giant Springer Nature entered a fifth consecutive day of widespread platform downtime on December 28 after taking its core web servers offline following a cybersecurity incident detected on Christmas Eve. The precautionary shutdown has blocked global access to research articles hosted on Nature, SpringerLink, BioMed Central, and Palgrave, while also halting manuscript submissions and peer-review workflows on the Springer Nature Article Processing Platform (SNAPP).",
+      "Collectively, Nature and BioMed Central publish roughly 500 peer-reviewed journals alongside Springer's broader catalog of books and scientific periodicals. On Monday, December 28, visitors attempting to load affected portals continued to encounter HTTP 503 Service Unavailable and backend unhealthy responses, underscoring the scope of the containment shutdown across the publisher's public-facing infrastructure.",
+      "In a public update posted to its LinkedIn page and reported by Ars Technica, Springer Nature said its internal teams are working alongside external cybersecurity specialists to determine the full scope of the incident. The company stated that it proactively suspended systems to protect data and infrastructure, and that investigators have so far found no evidence that customer data or research records were impacted.",
+      "Springer Nature has not disclosed the technical entry vector, whether ransomware was involved, or which threat actor triggered the shutdown. While the company anticipates restoring access in a phased rollout starting during the week of December 28, university researchers, clinicians, and institutional subscribers remain locked out of live journal downloads and active peer-review portals until verification finishes.",
+      "Organizations tracking active enterprise intrusions and urgent patch deadlines can cross-check actively exploited software flaws on GadgetQuant's CISA KEV Security Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Springer Nature Cybersecurity Incident Timeline",
+          "items": [
+            {
+              "date": "Dec 24, 2026",
+              "title": "Cybersecurity Incident Detected",
+              "detail": "Springer Nature identifies suspicious activity on Christmas Eve and initiates an urgent investigation with external specialists."
+            },
+            {
+              "date": "Dec 24, 2026",
+              "title": "Precautionary Platform Shutdown",
+              "detail": "Publisher proactively suspends core web servers including Nature, SpringerLink, BioMed Central, Palgrave, and SNAPP."
+            },
+            {
+              "date": "Dec 25-27",
+              "title": "Multi-Day Holiday Outage Continues",
+              "detail": "Journal archives, article downloads, and peer-review submission queues remain offline returning HTTP 503 errors."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Outage Enters Fifth Consecutive Day",
+              "detail": "Core portals and press infrastructure remain offline; Springer Nature reports no evidence of compromised customer or research data."
+            },
+            {
+              "date": "Week of Dec 28",
+              "title": "Phased Restoration Anticipated",
+              "detail": "Publisher expects to bring platforms back online in stages once external cybersecurity verification concludes."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ars Technica: Big scientific publisher down for five days due to cybersecurity incident",
+        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+      },
+      {
+        "title": "Springer Nature Group Media Press Releases Portal",
+        "url": "https://group.springernature.com/gp/group/media/press-releases"
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-disables-exchange-online-smtp-basic-auth-in-january-2027",
+    "title": "Microsoft Turns Off Exchange Online SMTP Passwords in Late January",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T15:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/microsoft-disables-exchange-online-smtp-basic-auth-in-january-2027.jpg",
+    "imageAlt": "Modern office multifunction network printer and scanner connected by a blue Ethernet cable to a wall network jack with a glowing amber indicator LED",
+    "excerpt": "Microsoft begins disabling Basic authentication for Exchange Online SMTP AUTH by default in late January 2027, giving admins a self-service 50-mailbox exemption window through March 31.",
+    "keyTakeaways": [
+      "Microsoft will begin a gradual tenant-by-tenant rollout toward the end of January 2027 to disable Basic authentication (username and password) for Exchange Online SMTP AUTH by default.",
+      "Multifunction printers, network scanners, legacy line-of-business apps, and automated scripts sending mail via smtp.office365.com will stop delivering messages once enforcement reaches their tenant.",
+      "Global Admins and Exchange Admins can audit exposed accounts in the Exchange Admin Center and exempt up to 50 mailboxes until March 31, 2027 using Microsoft's self-service diagnostic at aka.ms/SMTPBasicAuthDiag."
+    ],
+    "body": [
+      "Microsoft is moving ahead with its long-planned cutoff of Basic authentication for SMTP AUTH client submission in Exchange Online, warning administrators that enforcement will begin rolling out toward the end of January 2027. Once the change reaches a Microsoft 365 tenant, devices and applications that authenticate to smtp.office365.com using only a mailbox username and password will be blocked by default.",
+      "Unlike interactive email clients that moved to modern token-based sign-ins years ago, SMTP AUTH Basic authentication remains widely embedded in office multifunction printers, scan-to-email copiers, network alerts, and older line-of-business applications. Microsoft emphasized in its Exchange Team Blog reminder that the rollout will proceed gradually across existing tenants rather than flipping all traffic at once, while newly created tenants already block SMTP AUTH Basic authentication by default.",
+      "To prevent silent mail-flow breaks, Microsoft urges IT teams to open the SMTP AUTH Clients Submission report inside the Exchange Admin Center (EAC). That report lists every mailbox actively submitting messages with Basic credentials so administrators can migrate those workflows to OAuth 2.0 modern authentication, an authenticated SMTP relay, or Microsoft's High Volume Email service before the January rollout begins.",
+      "For legacy hardware that cannot be upgraded in time, Microsoft replaced its earlier support-ticket process with a self-service diagnostic tool at aka.ms/SMTPBasicAuthDiag inside the Microsoft 365 admin center. Global Admins and Exchange Admins can submit up to 10 mailboxes per diagnostic run, up to a cap of 50 exempted mailboxes per tenant, extending Basic authentication access strictly through March 31, 2027.",
+      "IT teams auditing legacy enterprise hardware and cloud services ahead of the January transition can also track active authentication and server vulnerabilities in GadgetQuant's Device Security coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Exchange Online SMTP AUTH Basic Auth Cutoff Schedule",
+          "items": [
+            {
+              "date": "Dec 16, 2026",
+              "title": "Final Admin Reminder Published",
+              "detail": "Microsoft Exchange Team publishes final pre-enforcement guidance and opens the self-service exemption diagnostic."
+            },
+            {
+              "date": "Late Jan 2027",
+              "title": "Default Cutoff Rollout Begins",
+              "detail": "Gradual tenant-by-tenant enforcement starts disabling Basic auth for smtp.office365.com client submission."
+            },
+            {
+              "date": "Mar 31, 2027",
+              "title": "50-Mailbox Temporary Exemption Expires",
+              "detail": "Self-service exemptions granted via aka.ms/SMTPBasicAuthDiag (up to 10 mailboxes per run, 50 max) end."
+            },
+            {
+              "date": "H2 2027",
+              "title": "Permanent Removal Date Announcement",
+              "detail": "Microsoft plans to announce the final hard removal date eliminating Basic auth for SMTP AUTH permanently."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Microsoft Exchange Team Blog: Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078"
+      },
+      {
+        "title": "Microsoft Learn: Authenticate an IMAP, POP or SMTP Connection Using OAuth",
+        "url": "https://learn.microsoft.com/en-us/exchange/client-developer/legacy-protocols/how-to-authenticate-an-imap-pop-smtp-application-by-using-oauth"
+      }
+    ]
+  },
+  {
+    "slug": "wyze-muscle-scale-launches-at-119-98-with-8-electrode-handle",
+    "title": "Wyze Releases $119.98 Muscle Scale With 8-Electrode Body Handle",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T15:28:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/wyze-muscle-scale-launches-at-119-98-with-8-electrode-handle.jpg",
+    "imageAlt": "Matte-black tempered glass digital body-composition bathroom scale with a retractable corded handgrip bar resting on light gray porcelain tiles",
+    "excerpt": "Wyze launched its $119.98 Muscle Scale on December 28, pairing an 8-electrode pull-out handle and 4.3-inch color screen with a subscription-free Muscle Protection Score for GLP-1 users.",
+    "keyTakeaways": [
+      "The Wyze Muscle Scale went on sale December 28, 2026 for $119.98 in Black and White with no mandatory monthly subscription.",
+      "An 8-electrode Bioelectrical Impedance Analysis (BIA) handle measures arms, legs, and torso separately, feeding 50+ body metrics into a 0 to 100 Muscle Protection Score aimed at GLP-1 and rapid weight-loss users.",
+      "Hardware includes a 4.3-inch customizable color display, Wi-Fi and Bluetooth 5.0 syncing to Apple Health, Google Fit, and Fitbit, and power from four included 1.5V AAA batteries."
+    ],
+    "body": [
+      "Wyze has launched the Wyze Muscle Scale for $119.98, targeting shoppers on GLP-1 medications and rapid weight-loss programs who want to verify they are shedding body fat rather than lean muscle mass. Available starting December 28 in Black and White directly from Wyze, the scale pairs a traditional glass foot platform with a retractable corded handgrip that turns a standard weigh-in into an eight-electrode segmental scan.",
+      "Standard four-electrode smart scales pass a low electrical current only through the lower body and estimate upper-body composition with algorithms. By adding four hand electrodes on the pull-out handle, the Wyze Muscle Scale measures bioelectrical impedance across the arms, legs, and torso independently. Wyze converts more than 50 tracked body metrics into a single 0 to 100 Muscle Protection Score designed to flag unwanted lean-mass loss over time.",
+      "A 4.3-inch customizable color display lets owners pick which measurements appear directly on the unit during each morning weigh-in, reducing the need to open a phone every day. Connectivity includes both Wi-Fi and Bluetooth Low Energy 5.0 for automatic background syncing to the Wyze app on Android 10.0+ and iOS 16.0+, with third-party exports to Apple Health, Google Fit, and Fitbit.",
+      "Unlike several competing smart-health brands that lock trend scores or clinician-ready reports behind paid tiers, Wyze sells the Muscle Scale with no subscription requirement and includes four 1.5V AAA batteries in the box. Users can also generate shareable progress summaries inside the app for trainers or physicians, while keeping multi-user household tracking separate.",
+      "At $119.98, the scale undercuts high-end clinical-style segmental scales such as Withings Body Scan while bringing dedicated handle-based impedance hardware into the mainstream smart-home price bracket."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Wyze Muscle Scale Official Hardware Specifications",
+          "headers": [
+            "Specification",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Launch Price",
+              "$119.98 (no subscription required)"
+            ],
+            [
+              "Sensors",
+              "8-electrode BIA (foot platform + pull-out handle)"
+            ],
+            [
+              "Body Analysis",
+              "Segmental arms, legs, torso; 50+ metrics"
+            ],
+            [
+              "Key Feature",
+              "0 to 100 Muscle Protection Score"
+            ],
+            [
+              "Display",
+              "4.3-inch customizable color screen"
+            ],
+            [
+              "Connectivity",
+              "Wi-Fi + Bluetooth (BLE 5.0)"
+            ],
+            [
+              "Power",
+              "4 x 1.5V AAA batteries (included)"
+            ],
+            [
+              "Platform Sync",
+              "Android 10.0+, iOS 16.0+, Apple Health, Google Fit, Fitbit"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wyze Official Product Page: Wyze Muscle Scale",
+        "url": "https://www.wyze.com/products/wyze-muscle-scale"
+      },
+      {
+        "title": "9to5Google: Wyze Muscle Scale helps GLP-1 users track muscle vs fat loss for $120",
+        "url": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/"
+      }
+    ]
+  },
+  {
     "slug": "halopsa-takes-global-cloud-offline-after-no-login-halo2shell-exploit",
     "title": "HaloPSA Takes Global Cloud Offline After No-Login SYSTEM Exploit Drops",
     "category": "Device Security",
