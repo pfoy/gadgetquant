@@ -28645,5 +28645,84 @@
         }
       }
     ]
+  },
+  {
+    "slug": "public-exploit-crashes-unpatched-windows-domain-controllers-via-kerberos",
+    "title": "Public exploit crashes unpatched Windows domain controllers via Kerberos",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T13:01:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/public-exploit-crashes-unpatched-windows-domain-controllers-.jpg",
+    "imageAlt": "A rack-mounted server with a red fault light in a dim server room",
+    "excerpt": "A proof of concept posted on GitHub makes an unpatched Windows domain controller reboot with one Kerberos request. Its author ties it to Microsoft's critical CVE-2026-132566 but could not get code to run.",
+    "keyTakeaways": [
+      "A researcher's proof of concept sends one crafted Kerberos request that crashes lsass.exe and reboots an unpatched Windows domain controller.",
+      "The author links it to CVE-2026-132566, a 9.8 Kerberos flaw Microsoft patched on December 8, but says that mapping is an inference from the patch.",
+      "In the author's lab tests, only denial of service worked. Remote code execution was not achieved and looked impractical.",
+      "Servers on the November 2026 update or later did not crash in testing. Older, unpatched domain controllers are the ones at risk."
+    ],
+    "body": [
+      "A proof-of-concept exploit posted to GitHub on December 27 can knock an unpatched Windows domain controller offline with a single Kerberos request. Its author links the bug to CVE-2026-132566, a critical Windows Kerberos flaw that Microsoft fixed in its December 8 Patch Tuesday release.",
+      "## What Microsoft says",
+      "Microsoft's advisory calls CVE-2026-132566 a Windows Kerberos remote code execution flaw caused by an out-of-bounds write. It scores 9.8 out of 10 on CVSS and needs no login or user action. At release Microsoft said it had not been publicly disclosed or exploited, and rated exploitation \"less likely\".",
+      "## What the proof of concept does",
+      "According to the repository's write-up, the bug sits in how Windows decrypts data using an old Kerberos encryption type, RC4-MD4. The code strips 24 bytes from the decrypted data without checking the input is that long. A request shorter than 24 bytes makes the length wrap around to about 4GB, and the copy that follows crashes lsass.exe, the process that runs Kerberos on a domain controller. The server then reboots.",
+      "The author describes two ways in. One needs no password at all, only the name of an account set to skip Kerberos pre-authentication, a common misconfiguration. The other works with any domain account's password or hash.",
+      "## Crash, not takeover",
+      "The author is careful about two points. First, Microsoft's advisory does not name the affected code, so tying this bug to CVE-2026-132566 is an inference from comparing the December patch with earlier builds. Second, in their lab the bug only caused a crash. They say remote code execution was not achieved and looks impractical with this flaw.",
+      "Testing was done on a single Windows Server 2022 domain controller. Windows Server 2016 and 2019 were not tested, though the author says the December patch changes the same code there.",
+      "## Who needs to act",
+      "The author found that the November 2026 updates already stop the attack by refusing the old encryption type, and December's update adds the missing length check. A domain controller on either update did not crash. The risk is for servers that are months behind on patches. Because each crash reboots a domain controller, which can lock users out of sign-ins across a network, admins should install the December update."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Response Center: CVE-2026-132566",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566"
+      },
+      {
+        "label": "CVE.org: CVE-2026-132566",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-132566"
+      },
+      {
+        "label": "GitHub: CVE-2026-132566 proof of concept and write-up",
+        "url": "https://github.com/Dannners/CVE-2026-132566_POC"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "Author's lab results on Windows Server 2022",
+          "headers": [
+            "Build",
+            "Update",
+            "Did the domain controller crash?"
+          ],
+          "rows": [
+            [
+              "20348.587",
+              "February 2022 release",
+              "Yes, on both attack paths"
+            ],
+            [
+              "20348.5870",
+              "November 2026 security update (KB5131090)",
+              "No, old encryption type refused"
+            ],
+            [
+              "20348.5873",
+              "November 2026 preview (KB5136487)",
+              "No, old encryption type refused"
+            ],
+            [
+              "20348.6016",
+              "December 2026 security update (KB5133464)",
+              "No, length check added"
+            ]
+          ]
+        }
+      }
+    ]
   }
 ]
