@@ -1,5 +1,373 @@
 [
   {
+    "slug": "proxmox-patches-cvss-9-4-spiceterm-and-vncterm-host-takeover-flaws",
+    "title": "Proxmox Patches CVSS 9.4 Console Flaws Allowing Host Root Takeover",
+    "category": "Device Security",
+    "publishedAt": "2026-12-28T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Device Security Desk",
+    "image": "/images/proxmox-patches-cvss-9-4-spiceterm-and-vncterm-host-takeover-flaws.jpg",
+    "imageAlt": "Close-up of a matte-black rackmount Linux server blade inside a data center rack with fiber-optic cabling and glowing status LEDs",
+    "excerpt": "Proxmox fixed five console vulnerabilities in spiceterm 3.4.3 and vncterm 1.9.3 under PSA-2026-00144-1, closing CVSS 9.4 root host takeover paths in Proxmox VE 9.3 and earlier.",
+    "keyTakeaways": [
+      "CVE-2026-157312 carries a CVSS v4.0 score of 9.4 (CVSS v3.1 9.9) and lets any user with VM.Console access overflow the heap in spiceterm to run commands as root on the host.",
+      "Advisory PSA-2026-00144-1 bundles five flaws across spiceterm (versions 3.4.2 and earlier) and vncterm (versions 1.9.2 and earlier), including a LibVNCServer Tight encoder flaw.",
+      "Administrators should upgrade immediately to spiceterm 3.4.3 and vncterm 1.9.3 via apt full-upgrade and close active SPICE or noVNC console sessions."
+    ],
+    "body": [
+      "Proxmox has patched five critical and high-severity vulnerabilities in Proxmox Virtual Environment (PVE) 9.3 and earlier that allow low-privileged console users to execute arbitrary code as root on the underlying physical host. Disclosed under security advisory PSA-2026-00144-1 by security researcher John Jean of Wargan, the flaws target the spiceterm and vncterm utilities that render SPICE and noVNC text consoles with root privileges on Proxmox nodes.",
+      "The most severe bug, tracked as CVE-2026-157312, carries a CVSS v4.0 base score of 9.4 in NIST's National Vulnerability Database and a CVSS v3.1 score of 9.9. It stems from an integer overflow inside init_spiceterm() when parsing unclamped terminal dimensions sent through a crafted VD_AGENT_MONITORS_CONFIG message. By wrapping the cell buffer size calculation, an attacker holding only VM.Console permissions on a container or virtual machine can trigger a heap buffer overflow and take full control of the hypervisor.",
+      "Four companion vulnerabilities landed in the same patch wave. CVE-2026-157866 affects vncterm 1.9.2 and earlier via a heap out-of-bounds read and write in the embedded LibVNCServer Tight encoder, also enabling root code execution on the host. CVE-2026-157313 exposes an out-of-bounds clipboard read in spiceterm, while CVE-2026-157310 and CVE-2026-157311 stem from unbounded counts in the terminal emulator shared by vncterm and spiceterm.",
+      "Consoles rendered strictly through xterm.js are not affected by these bugs, and single-admin homelabs where only trusted root accounts can reach the web panel face lower immediate exposure. Multi-tenant clusters, shared developer environments, and managed hosting nodes that grant VM.Console or PVEVMAdmin rights to non-root users are directly at risk of full host escape.",
+      "Proxmox resolved all five flaws in spiceterm 3.4.3 and vncterm 1.9.3. Node operators should run apt update followed by apt full-upgrade from the host shell or the web interface Updates tab, verify installed versions with dpkg-query -W spiceterm vncterm, and terminate any lingering pre-patch console sessions so older binaries exit. Teams tracking active exploitation deadlines can cross-check federal patch mandates on GadgetQuant's CISA KEV Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Proxmox VE PSA-2026-00144-1 vulnerability breakdown (fixed Dec 22, 2026)",
+          "headers": [
+            "CVE ID",
+            "Component",
+            "Affected",
+            "Fixed In",
+            "Primary Impact"
+          ],
+          "rows": [
+            [
+              "CVE-2026-157312",
+              "spiceterm",
+              "<= 3.4.2",
+              "3.4.3",
+              "Integer overflow, host root RCE"
+            ],
+            [
+              "CVE-2026-157866",
+              "vncterm (LibVNCServer)",
+              "<= 1.9.2",
+              "1.9.3",
+              "Tight encoder heap write, root RCE"
+            ],
+            [
+              "CVE-2026-157310",
+              "vncterm / spiceterm",
+              "<= 1.9.2 / 3.4.2",
+              "1.9.3 / 3.4.3",
+              "Unbounded count memory corruption"
+            ],
+            [
+              "CVE-2026-157311",
+              "vncterm / spiceterm",
+              "<= 1.9.2 / 3.4.2",
+              "1.9.3 / 3.4.3",
+              "Unbounded count memory corruption"
+            ],
+            [
+              "CVE-2026-157313",
+              "spiceterm",
+              "<= 3.4.2",
+              "3.4.3",
+              "Clipboard out-of-bounds memory read"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST NVD Entry for CVE-2026-157312",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157312"
+      },
+      {
+        "label": "John Jean Advisory: Proxmox VE Hypervisor Takeover From Console",
+        "url": "https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/"
+      },
+      {
+        "label": "Proxmox Git Commit Fixing spiceterm Integer Overflow",
+        "url": "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=1a4035ceb72160e2fe305219873e62e66bad511f"
+      }
+    ]
+  },
+  {
+    "slug": "trump-refuses-to-sign-s-6088-ai-chip-export-bill-letting-it-become-law",
+    "title": "Trump Declines to Sign S. 6088 Chip Export Bill, Letting It Become Law",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-28T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Tech Economics Desk",
+    "image": "/images/trump-refuses-to-sign-s-6088-ai-chip-export-bill-letting-it-become-law.jpg",
+    "imageAlt": "Uncut silicon semiconductor wafer held with cleanroom tweezers over a dark steel inspection table",
+    "excerpt": "President Trump announced on Truth Social that he will not sign the Export Controls Modernization Act of 2026 (S. 6088) after its 331-0 House passage, allowing it to become law without his signature.",
+    "keyTakeaways": [
+      "President Trump reversed earlier expectations that he would sign S. 6088, calling the bipartisan chip export package unnecessary and damaging to US-China trade.",
+      "Because the Senate passed S. 6088 by unanimous consent on December 20 and the House cleared it 331-0 on December 21, declining to veto lets the bill take effect after the 10-day constitutional window.",
+      "The statute codifies export licenses for advanced AI accelerators, closes remote cloud access loopholes, and mandates hardware security tracking to curb chip smuggling."
+    ],
+    "body": [
+      "President Donald Trump announced on December 27 that he will refuse to sign the bipartisan Export Controls Modernization Act of 2026 (S. 6088), reversing earlier reports that he intended to endorse the sweeping China semiconductor restrictions. Writing on Truth Social, Trump called the legislation misguided and unnecessary, warning that it inflicts serious damage on US-China relations and derailed an expected Chinese purchase of American agricultural goods.",
+      "Even without a presidential signature, the measure is set to take effect. Under the US Constitution, a bill presented to the White House while Congress remains in session automatically becomes law after 10 days, excluding Sundays, if the president neither signs nor vetoes it. A formal veto would have faced near-certain override after S. 6088 cleared the Senate by unanimous consent on December 20 and passed the House of Representatives by a 331-0 vote on December 21.",
+      "S. 6088 consolidates five separate legislative proposals, including the OVERWATCH Act, Remote Access Security Act, Chip Security Act, MATCH Act, and BLADE Act. Together, those provisions codify strict export licensing for high-end data-center AI chips from vendors such as Nvidia and AMD, close cloud-rental workarounds that let restricted entities access banned accelerators remotely, and mandate chip-level tracking mechanisms to deter diversion.",
+      "The law also turns up pressure on allied governments in Europe and Asia to mirror US limits on chokepoint wafer fabrication tools, directly affecting equipment makers such as ASML, Applied Materials, Lam Research, and KLA. Civil penalties and statutes of limitations for export control violations expand sharply once the rules enter force.",
+      "For hardware buyers and investors, statutory export rules are far harder to unwind than executive orders or Commerce Department interim rules, locking in stricter compliance costs across the AI server supply chain heading into 2027. Readers tracking revenue exposure and R&D spending across major US silicon vendors can review annual SEC filings in GadgetQuant's Hardware Company Financials tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "S. 6088 Export Controls Modernization Act Timeline",
+          "items": [
+            {
+              "date": "Dec 20, 2026",
+              "title": "Senate passes S. 6088 by unanimous consent",
+              "detail": "Combines OVERWATCH, Remote Access Security, Chip Security, MATCH, and BLADE Act provisions."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "House clears bill in 331-0 bipartisan vote",
+              "detail": "Veto-proof margin sends the advanced AI chip and tool export package to the White House."
+            },
+            {
+              "date": "Dec 27, 2026",
+              "title": "Trump announces refusal to sign on Truth Social",
+              "detail": "Calls the bill misguided and harmful to US-China trade while declining to issue a veto."
+            },
+            {
+              "date": "10-Day Window",
+              "title": "Automatic enactment without presidential signature",
+              "detail": "Bill becomes federal law under Article I, Section 7 once the 10-day clock (excluding Sundays) expires."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: Trump Statement on New US Chip Export Restrictions",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+      },
+      {
+        "label": "US Congress Legislative Record for S. 6088",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+      }
+    ]
+  },
+  {
+    "slug": "vulkan-port-runs-intel-open-image-denoise-3-on-nvidia-rtx-gpus",
+    "title": "Vulkan Port Runs Intel Open Image Denoise 3 on RTX 5090 in 2.3ms",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-28T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant Silicon & Chips Desk",
+    "image": "/images/vulkan-port-runs-intel-open-image-denoise-3-on-nvidia-rtx-gpus.jpg",
+    "imageAlt": "Unbranded matte-black triple-fan desktop graphics card installed horizontally inside an open glass-panel PC workstation",
+    "excerpt": "An Apache 2.0 Vulkan backend for Intel's Open Image Denoise 3 alpha brings real-time ray-tracing denoising and upscaling to Nvidia RTX 5090 and RTX 3060 cards, cutting 4K frame times by 47% with a pruned model.",
+    "keyTakeaways": [
+      "Independent developer ZDisket published oidn3-vulkan on GitHub on December 25 under the Apache 2.0 license, porting Intel's XMX-restricted OIDN 3 alpha to Vulkan.",
+      "At 4K output with 2x upscaling on an Nvidia RTX 5090, the optimized OIDN3 Pruned model runs in 2.296 ms per frame versus 4.341 ms for the full model, saving 47% of denoiser GPU time.",
+      "On a mainstream RTX 3060, OIDN3 Pruned is estimated at 3.69 ms at 1080p and 14.69 ms at 4K with 2x upscaling, offering an open cross-vendor alternative to proprietary ray reconstruction."
+    ],
+    "body": [
+      "Intel's Open Image Denoise 3 (OIDN 3) alpha introduced a real-time kernel-prediction neural network capable of combined temporal denoising and 1x to 3x upscaling for ray-traced viewports, but the initial upstream release limited hardware execution to Intel GPUs with XMX matrix units. An independent open-source project named oidn3-vulkan, published on GitHub by developer ZDisket on December 25 under the Apache 2.0 license, removes that vendor lock-in by implementing a native Vulkan backend.",
+      "Because the Vulkan backend executes directly inside a renderer's command buffer using cooperative matrix instructions, integer dot products, or portable arithmetic fallbacks, it already runs on Nvidia hardware without CUDA or TensorRT dependencies. The repository author benchmarked both Intel's original Full weights and a lighter OIDN3 Pruned model designed for real-time game rendering.",
+      "In 4K output testing with 2x upscaling on an Nvidia GeForce RTX 5090, OIDN3 Pruned completed temporal denoising and upscaling in 2.296 milliseconds per frame, down from 4.341 milliseconds for the Full model. That represents a 47% reduction in denoiser GPU time while keeping the same output and history resolution. At 1080p output on the RTX 5090, switching from Full to OIDN3 Pruned at 2x saved 0.451 milliseconds per frame.",
+      "Midrange GPUs also benefit from the smaller network footprint. On an RTX 3060 with 2x upscaling, the project estimates OIDN3 Pruned frame times of 3.69 milliseconds at 1080p and 14.69 milliseconds at 4K, assuming a 15% speedup from compact tile execution. Validation for AMD Radeon, Intel Arc, and macOS Vulkan environments is listed as upcoming work.",
+      "While oidn3-vulkan is unofficial and its pruned weights remain pending full visual quality review, the release signals that open-source ray reconstruction can compete closely with proprietary vendor denoisers across multi-vendor GPUs. Builders sizing power supplies for high-wattage path-tracing rigs like the RTX 5090 can verify headroom with GadgetQuant's PC Power Supply Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "oidn3-vulkan temporal denoise and 2x upscale frame times (from GitHub README)",
+          "headers": [
+            "GPU",
+            "Resolution (2x)",
+            "Model",
+            "Frame Time",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "RTX 5090",
+              "4K output",
+              "OIDN3 Full",
+              "4.341 ms",
+              "Measured baseline"
+            ],
+            [
+              "RTX 5090",
+              "4K output",
+              "OIDN3 Pruned",
+              "2.296 ms",
+              "47% less GPU time"
+            ],
+            [
+              "RTX 3060",
+              "1080p output",
+              "OIDN3 Pruned",
+              "3.69 ms",
+              "Estimated (compact tiles)"
+            ],
+            [
+              "RTX 3060",
+              "4K output",
+              "OIDN3 Pruned",
+              "14.69 ms",
+              "Estimated (compact tiles)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub: ZDisket/oidn3-vulkan Unofficial Vulkan Backend",
+        "url": "https://github.com/ZDisket/oidn3-vulkan"
+      },
+      {
+        "label": "GitHub: Intel RenderKit/oidn OIDN 3 Alpha Branch",
+        "url": "https://github.com/RenderKit/oidn/tree/oidn3"
+      }
+    ]
+  },
+  {
+    "slug": "asus-rog-walks-back-next-gen-graphics-card-teaser-for-ces-2027",
+    "title": "Republic of Gamers Walks Back Next-Gen GPU Teaser Before CES 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-28T00:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Devices & Gaming Desk",
+    "image": "/images/asus-rog-walks-back-next-gen-graphics-card-teaser-for-ces-2027.jpg",
+    "imageAlt": "Unbranded dark metallic graphics card cooling shroud with exposed silver heatsink fins and dual axial fans on a hardware test bench",
+    "excerpt": "ASUS edited its pre-CES 2027 Explore the ROG Lab press release from next-generation graphics cards to innovative graphics card and power solutions ahead of its January 5 launch stream.",
+    "keyTakeaways": [
+      "ASUS quietly revised its global CES 2027 press release, replacing next-generation graphics cards and power solutions with innovative graphics card and power solutions.",
+      "The original phrasing mirrored pre-CES 2025 copy published right before Nvidia's RTX 50-series debut, sparking speculation of unannounced 2027 desktop GPU silicon.",
+      "Graphics cards remain on the January 5, 2027 Explore the ROG Lab broadcast alongside ROG Zephyrus laptops and ROG Swift OLED monitors, pointing to custom cooler or board refreshes instead."
+    ],
+    "body": [
+      "ASUS has quietly edited its official pre-CES 2027 press release to remove an explicit promise of next-generation graphics cards, tempering expectations of a surprise desktop GPU architecture launch in Las Vegas next week. As documented by TechPowerUp, the revised announcement replaces the phrase next-generation graphics cards and power solutions with innovative graphics card and power solutions.",
+      "The original wording immediately drew attention across the PC hardware community because ASUS used nearly identical phrasing ahead of CES 2025 right before Nvidia unveiled its GeForce RTX 50-series lineup. Repeating the next-generation label for CES 2027 fueled rumors that Nvidia or AMD might break cover with new desktop GPUs or mid-cycle Super refreshes despite tight DRAM supply and elevated GDDR7 memory costs.",
+      "By toning the language down to innovative solutions, ASUS appears to be aligning expectations with what board partners can actually show on January 5: custom cooler designs, revised PCB layouts, back-connect power configurations, and higher-wattage ATX power supplies built around existing GPU silicon rather than brand-new architectures.",
+      "The virtual Explore the ROG Lab launch stream remains scheduled for January 5, 2027 at 7:00 PM PST on YouTube, followed by hands-on hardware demonstrations at The Venetian Expo in Las Vegas. Alongside graphics cards and power supplies, ASUS is still highlighting refreshed ROG Zephyrus gaming laptops, ROG Swift OLED displays, extended reality hardware, and peripherals.",
+      "For desktop builders waiting on CES 2027 before buying a new graphics card, the press release walk-back is a clear sign that major retail GPU architecture upgrades are not imminent in early January. Upgraders weighing current-generation cards and new power supplies can estimate total build wattage with GadgetQuant's PC Power Supply Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "ASUS ROG CES 2027 Announcement and Revision Timeline",
+          "items": [
+            {
+              "date": "Initial Release",
+              "title": "Teaser promises next-generation graphics cards",
+              "detail": "Original global CES 2027 press release lists next-generation graphics cards and power solutions."
+            },
+            {
+              "date": "Dec 27, 2026",
+              "title": "ASUS edits press release copy",
+              "detail": "Wording changes to innovative graphics card and power solutions, cooling new-silicon speculation."
+            },
+            {
+              "date": "Jan 5, 2027",
+              "title": "Explore the ROG Lab broadcast at 7:00 PM PST",
+              "detail": "YouTube stream covers ROG Zephyrus laptops, ROG Swift OLED monitors, GPUs, and power solutions."
+            },
+            {
+              "date": "CES 2027 Week",
+              "title": "Hands-on showcase at The Venetian Expo",
+              "detail": "Live Las Vegas press and attendee demos of final 2027 ROG hardware lineup."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechPowerUp: ASUS Walks Back Next-Generation Graphics Cards Promise for CES 2027",
+        "url": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027"
+      }
+    ]
+  },
+  {
+    "slug": "linux-7-5-early-benchmarks-boost-amd-strix-halo-cpu-and-network-speeds",
+    "title": "Linux 7.5 Kernel Boosts AMD Strix Halo CPU and Network Speeds Early",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-28T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant OS & Software Desk",
+    "image": "/images/linux-7-5-early-benchmarks-boost-amd-strix-halo-cpu-and-network-speeds.jpg",
+    "imageAlt": "Open brushed-silver aluminum mobile workstation laptop on a matte-gray engineering desk beside a black USB-C cable",
+    "excerpt": "Early Phoronix benchmarks comparing Linux 7.4 stable to a December 24 Linux 7.5 Git build on an AMD Ryzen AI Max+ PRO 395 laptop show broad Stress-NG CPU, networking, and light gaming gains with zero regressions.",
+    "keyTakeaways": [
+      "Phoronix tested a December 24 Linux 7.5 Git snapshot against Linux 7.4 stable on an HP ZBook Ultra G1a powered by AMD's Ryzen AI Max+ PRO 395 Strix Halo SoC.",
+      "Linux 7.5 delivered strong uplifts across all seven Stress-NG kernel micro-benchmarks alongside measurable gains in fireperf and Sockperf 3.7 networking tests.",
+      "Lightweight native games Xonotic and Unvanquished edged higher at 2880x1800 while heavy GPU tests stayed flat, pointing to CPU scheduler improvements ahead of the late February 2027 stable release."
+    ],
+    "body": [
+      "Early development testing of the upcoming Linux 7.5 kernel shows meaningful performance improvements on AMD's flagship Strix Halo mobile workstation platform halfway through the merge window. In a December 27 preview published by Phoronix, Michael Larabel benchmarked a December 24 Linux 7.5 Git snapshot against the current Linux 7.4 stable kernel on an HP ZBook Ultra G1a laptop equipped with the AMD Ryzen AI Max+ PRO 395 processor.",
+      "The largest gains appeared in core kernel and CPU micro-benchmarks rather than heavy graphics code. Across all seven tested Stress-NG workloads, Linux 7.5 posted substantial improvements over Linux 7.4, joined by a smaller uplift in the BYTE Unix Benchmark Pipe test. Networking throughput also moved forward, with Linux 7.5 outperforming Linux 7.4 in both client-side transmission and server-side reception tests in fireperf as well as Sockperf 3.7.",
+      "In 3D gaming at the laptop's native 2880x1800 resolution, lightweight open-source titles Xonotic and Unvanquished recorded modest frame-rate gains. More demanding GPU-bound benchmarks remained flat between the two kernels, leading Phoronix to attribute the early gaming uplift to Linux 7.5 CPU scheduler refinements rather than major changes in the AMDGPU kernel graphics driver.",
+      "Equally important for Linux workstation owners, the initial Strix Halo pass turned up zero performance regressions compared with Linux 7.4 stable. Linux 7.5 is already slated to ship additional hardware quality-of-life improvements, including native battery-level reporting for Logitech and HyperX wireless headsets and earlier Zen 1 through Zen 4 memory-handling cleanups.",
+      "Because the Linux 7.5 merge window is still open, broader multi-platform testing across Intel and AMD desktops will follow in January before the final stable kernel lands near the end of February 2027. Workstation buyers comparing mobile power envelopes and battery endurance can estimate runtime trade-offs with GadgetQuant's Laptop Battery Life Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Phoronix early Linux 7.5 Git vs Linux 7.4 stable summary (HP ZBook Ultra G1a, Ryzen AI Max+ PRO 395)",
+          "headers": [
+            "Workload Area",
+            "Benchmark Suite",
+            "Linux 7.5 Result",
+            "Likely Driver"
+          ],
+          "rows": [
+            [
+              "CPU / Kernel",
+              "Stress-NG (7 tests)",
+              "Strong gains across all 7",
+              "Core kernel and scheduler"
+            ],
+            [
+              "IPC / System",
+              "BYTE Unix Pipe",
+              "Modest uplift",
+              "Kernel pipe handling"
+            ],
+            [
+              "Networking",
+              "fireperf & Sockperf 3.7",
+              "Measurable throughput gain",
+              "Linux 7.5 network stack"
+            ],
+            [
+              "Light Gaming",
+              "Xonotic & Unvanquished (2880x1800)",
+              "Minor FPS boost",
+              "CPU scheduler"
+            ],
+            [
+              "Heavy 3D",
+              "Demanding GPU tests",
+              "Flat (no regressions)",
+              "AMDGPU driver unchanged"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Phoronix: Early Linux 7.5 Benchmarks on AMD Strix Halo",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks"
+      },
+      {
+        "label": "Wccftech: Linux 7.5 Boosts AMD Strix Halo in Gaming, Networking, and CPU Workloads",
+        "url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/"
+      }
+    ]
+  },
+  {
     "slug": "samsung-display-unveils-1100hz-27-inch-qd-oled-monitor-panel-for-2027",
     "title": "Samsung Display Unveils First 1,100Hz 27-Inch QD-OLED Monitor Panel",
     "category": "Devices & Gaming",
