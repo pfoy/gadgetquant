@@ -31060,5 +31060,66 @@
         }
       }
     ]
+  },
+  {
+    "slug": "ultrahuman-pulls-blood-oxygen-readings-from-ring-air-and-ring-pro",
+    "title": "Ultrahuman Pulls Blood Oxygen Readings From Ring Air and Ring Pro",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T10:04:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ultrahuman-pulls-blood-oxygen-readings-from-ring-air-and-rin.jpg",
+    "imageAlt": "A dark matte smart ring with a red sensor light glowing inside the band, resting on a wooden bedside table at night",
+    "excerpt": "Ultrahuman has put blood oxygen (SpO2) tracking on hold on its Ring Air and Ring Pro smart rings. Its support pages now say the feature is in development and will return only once it meets the company's accuracy standard.",
+    "keyTakeaways": [
+      "Ultrahuman's Ring Air and Ring Pro FAQs now say blood oxygen (SpO2) \"is in development and will be released once it meets our standard for accuracy.\"",
+      "Owners have found the overnight SpO2 card missing from the app's sleep section; Ring Pro owners reported missing readings from October, per Gadgets & Wearables.",
+      "Ultrahuman support told users on its subreddit that an improved version is coming in a future firmware update, with no date given.",
+      "The company's Why Ultrahuman page still says the ring measures overnight SpO2 through its Respiratory Health PowerPlug."
+    ],
+    "body": [
+      "Ultrahuman has switched off blood oxygen (SpO2) readings on its Ring Air and Ring Pro smart rings while it reworks the feature. The company's own support pages for both rings now carry the same line: blood oxygen \"is in development and will be released once it meets our standard for accuracy.\"",
+      "Owners noticed first. The overnight SpO2 card has disappeared from the sleep section of the Ultrahuman app, and Ring Pro owners had been reporting missing readings since October, according to Gadgets & Wearables, which reported the change on December 26.",
+      "## What Ultrahuman has said",
+      "Answering users on the company's subreddit, Ultrahuman support said the readings were not good enough and that it is working on an improved version, which it plans to bring back through a future firmware update, Gadgets & Wearables reported. The company has not given a date. The hardware is not the stated problem: Ultrahuman lists red LEDs for heart rate and oxygen saturation among the Ring Air's sensors.",
+      "A second sleep card, Brain Waste Clearance, has also lost its dedicated spot in the app. Ultrahuman says those insights are still available by asking Jade, its in-app AI assistant.",
+      "## Mixed messages on the website",
+      "Not every Ultrahuman page has caught up. Its Why Ultrahuman page still says the ring's sensors read \"blood oxygen day and night\" and answers \"Yes\" to whether the ring can measure it, pointing to the Respiratory Health PowerPlug for overnight SpO2 and breathing. Shoppers comparing smart rings should go by the product FAQs, which describe the feature as unreleased.",
+      "## What it means for owners",
+      "Nothing changes for heart rate, HRV, skin temperature, sleep stages or movement tracking, which Ultrahuman still lists for both rings. Ultrahuman also states the Ring Pro is not a medical device. Anyone who was watching overnight oxygen levels for a health reason should use a dedicated pulse oximeter or talk to a doctor until Ultrahuman ships the update.",
+      "The pause comes as the smart ring market gets more crowded. Rivals Oura and Samsung are in their own US trade dispute over ring patents, with a final ruling now due May 11, 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Blood oxygen (SpO2) is in development and will be released once it meets our standard for accuracy.",
+          "attribution": "Ultrahuman",
+          "role": "Ring Air and Ring Pro FAQ pages"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ultrahuman: Ring Pro FAQ",
+        "url": "https://www.ultrahuman.com/global/ring-pro/faq/"
+      },
+      {
+        "label": "Ultrahuman: Ring Air FAQ",
+        "url": "https://www.ultrahuman.com/gb/ring/faq/"
+      },
+      {
+        "label": "Ultrahuman: Why Ultrahuman",
+        "url": "https://www.ultrahuman.com/gb/why-ultrahuman/"
+      },
+      {
+        "label": "Gadgets & Wearables: Ultrahuman puts blood oxygen tracking on hold over accuracy concerns",
+        "url": "https://gadgetsandwearables.com/2026/12/26/ultrahuman-ring-air-pro-spo2-tracking-disabled/"
+      },
+      {
+        "label": "GadgetQuant: ITC delays Samsung Galaxy Ring and Oura patent rulings into May 2027",
+        "url": "https://gadgetquant.com/news/itc-delays-samsung-galaxy-ring-and-oura-patent-rulings-into-may-2027/"
+      }
+    ]
   }
 ]
