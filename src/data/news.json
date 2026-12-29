@@ -1,5 +1,386 @@
 [
   {
+    "slug": "google-confirms-hackers-stole-gemini-4-hydrogen-and-carbon-code",
+    "title": "Google Confirms Hackers Stole Gemini 4 Hydrogen and Carbon Code",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T15:28:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-confirms-hackers-stole-gemini-4-hydrogen-and-carbon-code.jpg",
+    "imageAlt": "Rows of enterprise cloud server racks with network cabling inside a data center aisle",
+    "imageCredit": {
+      "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_03.jpg"
+    },
+    "excerpt": "Google disclosed on December 29 that an external attacker exploited a vulnerability tied to an employee credential on December 24 and 25 to copy model code from Gemini 4 Hydrogen and Gemini 4 Carbon inside a standalone cloud testing environment.",
+    "keyTakeaways": [
+      "The cyber intrusion occurred on December 24 and 25, 2026 inside a standalone Google cloud testing environment hosting Gemini models.",
+      "The attacker leveraged an employee credential vulnerability to exfiltrate code from versions of two widely available models: Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "Google security teams cut off access and found no signs of model tampering, insider involvement, or theft of customer, user, or training data.",
+      "Google said unreleased next-generation models were not accessed and confirmed it is investigating the incident with law enforcement."
+    ],
+    "body": [
+      "Google confirmed on December 29, 2026 that an external threat actor breached a standalone cloud testing environment over the Christmas holiday and exfiltrated copies of code from two production AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. In an official security disclosure published on Google's blog, VP of Security Engineering Heather Adkins and the security team said the intrusion took place across December 24 and December 25.",
+      "According to Google, the attacker exploited a vulnerability involving an employee credential to gain entry to the isolated testing environment. Once inside, the perpetrator copied model code associated with versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both of which are already widely available rather than unreleased frontier builds. Google's security engineering teams detected the unauthorized activity and blocked the attacker's access.",
+      "Google emphasized that its forensic review has found no evidence of model tampering, insider collusion, or unauthorized access to customer data, consumer user data, or underlying training datasets. The company also stated there is no indication the attacker reached other models, including unreleased next-generation systems, and confirmed that Google's consumer products and cloud operations continue running normally.",
+      "The company framed the holiday breach as part of an escalating wave of targeted campaigns aimed at stealing, distilling, or exfiltrating proprietary AI model code across major technology firms. Google said it is working with law enforcement to identify the attacker and is relying on automated detection, anti-distillation sampling, rapid account enforcement, and its Secure AI Framework (SAIF) to harden isolated engineering environments.",
+      "For everyday Pixel, Chrome, Android, and Workspace users, Google's confirmation that consumer accounts and production model weights were not tampered with means no emergency password reset or device action is required from this incident. Security teams and enterprise admins tracking active credential-abuse campaigns and software flaws can cross-check live federal patch deadlines on GadgetQuant's security tracker."
+    ],
+    "sources": [
+      {
+        "label": "Google Official Blog: Unauthorized exfiltration from a testing environment (Dec 29, 2026)",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Google Gemini 4 Testing-Environment Intrusion Timeline",
+          "items": [
+            {
+              "date": "Dec 24-25, 2026",
+              "title": "Unauthorized Holiday Cloud Access",
+              "detail": "External attacker exploits an employee credential vulnerability to enter a standalone testing environment and copy Gemini 4 Hydrogen and Carbon code."
+            },
+            {
+              "date": "Post-Detection",
+              "title": "Containment and Forensic Audit",
+              "detail": "Google security teams terminate attacker access and confirm no tampering, no insider involvement, and no customer, user, or training data exposure."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Public Disclosure and Law Enforcement Probe",
+              "detail": "Google publishes its official security notice and confirms active coordination with law enforcement to identify the perpetrator."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Our security teams blocked the attacker's access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+          "attribution": "Heather Adkins",
+          "role": "VP, Security Engineering, Google"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "asus-acer-and-msi-pc-inventories-surge-140-percent-to-19-5-billion",
+    "title": "ASUS, Acer and MSI Sit on $19.5 Billion in Unsold PC Inventory",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-29T15:28:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asus-acer-and-msi-pc-inventories-surge-140-percent-to-19-5-billion.jpg",
+    "imageAlt": "Display of ASUS consumer laptop hardware lined up on a demonstration table",
+    "imageCredit": {
+      "text": "Photo: Sinchen.Lin, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_review_productASUS.jpg"
+    },
+    "excerpt": "Consolidated 3Q26 financial statements compiled by TrendForce show ASUS, Acer, and MSI holding NT$645.4 billion ($19.5 billion) in combined inventory, up nearly 140% year over year as steep memory-driven PC prices stall consumer upgrades.",
+    "keyTakeaways": [
+      "Combined inventories across ASUS, Acer, and MSI jumped nearly 140% year over year to NT$645.4 billion (roughly $19.5 billion) at the end of 3Q26.",
+      "ASUS accounts for nearly three-quarters of the total at NT$482.98 billion (+189.3% YoY), with finished-goods stock up 760.8% and branded turnover doubling to 196 days.",
+      "Acer's inventory rose 81% YoY to NT$97.27 billion as 9-month 2026 write-downs surged more than 11-fold to NT$3.74 billion ($113.14 million).",
+      "MSI's stockpile grew 34.3% YoY to NT$65.17 billion, driven by a 150%+ jump in raw materials while finished-goods stock fell roughly 4%."
+    ],
+    "body": [
+      "Three of Taiwan's largest PC makers are sitting on nearly $19.5 billion (NT$645.4 billion) in stockpiled components and unsold computers after aggressive supply hedging collided with buyer fatigue over higher retail prices. According to consolidated third-quarter 2026 financial filings compiled by TrendForce and TechNews on December 28, combined inventories at ASUS, Acer, and MSI jumped almost 140% year over year even though all three brands still posted third-quarter earnings growth.",
+      "ASUS carries nearly three-quarters of the stockpile, with total inventory surging 189.3% year over year to NT$482.98 billion, equal to 45% of its total assets. Raw material holdings climbed more than 380% and finished-goods inventory spiked 760.8% year over year. On its earnings call, ASUS disclosed that average inventory days for its branded business doubled to 196 days while its cash conversion cycle stretched from 102 to 159 days. Chairman Jonney Shih attributed the buildup on December 20 to rapid high-end AI server growth, advance component buying during memory shortages, and delayed customer data center deployments.",
+      "Acer's inventory expanded 81% year over year to NT$97.27 billion, pushing turnover days from 66 to 109. More painfully, Acer booked NT$3.74 billion (roughly $113.14 million) in inventory write-downs across the first nine months of 2026, more than 11 times the NT$323 million recorded in the same period a year earlier. Speaking on December 16, Acer Chairman Jason Chen blamed a double-digit drop in 2026 PC demand on higher retail prices caused by surging memory and SSD costs, warning that softer NAND spot prices will take time to reach store shelves.",
+      "MSI managed the swing more tightly on the finished-product side: its overall inventory rose 34.3% year over year to NT$65.17 billion and turnover lengthened from 82 to nearly 118 days, but the increase came largely from raw materials surging over 150% while finished-goods inventory actually declined about 4%. Still, across all three vendors, TrendForce noted growing pressure from inventory write-downs and operating cash outflows.",
+      "For laptop and desktop shoppers heading into 2027, the swelling channel stockpile highlights a stark tug-of-war: DRAM and GPU component inflation pushed 2026 system prices high enough to freeze mainstream upgrades, yet OEMs now face heavy warehouse holding costs if demand stays sluggish. Buyers weighing whether to upgrade now or hold out for spring promotions can model long-term hardware ownership costs on GadgetQuant's PC value calculators."
+    ],
+    "sources": [
+      {
+        "label": "TrendForce: ASUS, Acer, and MSI Combined Inventories Surge Nearly 140% YoY Amid Weakening PC Demand (Dec 28, 2026)",
+        "url": "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/"
+      },
+      {
+        "label": "Tom's Hardware: Asus, Acer, and MSI Inventories Rocket Amid Price Rises (Dec 29, 2026)",
+        "url": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "3Q26 PC OEM inventory surge and turnover days across ASUS, Acer, and MSI. Source: TrendForce / consolidated 3Q26 filings.",
+          "headers": [
+            "PC Maker",
+            "3Q26 Inventory (NT$B)",
+            "YoY Change",
+            "Turnover Days",
+            "Key Driver"
+          ],
+          "rows": [
+            [
+              "ASUS",
+              "NT$482.98B",
+              "+189.3%",
+              "196 days (2x YoY)",
+              "Finished goods +760.8%, AI servers"
+            ],
+            [
+              "Acer",
+              "NT$97.27B",
+              "+81.0%",
+              "109 days (vs 66)",
+              "NT$3.74B 9M26 write-downs"
+            ],
+            [
+              "MSI",
+              "NT$65.17B",
+              "+34.3%",
+              "118 days (vs 82)",
+              "Raw materials +150%, finished -4%"
+            ],
+            [
+              "Combined Total",
+              "NT$645.4B (~$19.5B)",
+              "~+140%",
+              "Elevated across all 3",
+              "Advance parts buys + weak PC demand"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "tokyo-researchers-stack-48-dram-dies-on-edge-for-336gb-gpu-memory",
+    "title": "48 Vertical DRAM Dies Pack 336GB and 12.4 TB/s Directly Atop GPUs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-29T15:28:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/tokyo-researchers-stack-48-dram-dies-on-edge-for-336gb-gpu-memory.jpg",
+    "imageAlt": "Macro laboratory view of 3D orthogonal silicon chip packaging mounted upright on a substrate",
+    "imageCredit": {
+      "text": "Photo: Jacksontlu, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:3D_Orthogonal_Quilt_Packaging.jpg"
+    },
+    "excerpt": "University of Tokyo researchers unveiled IntMOSAIC at IEEE IEDM, standing 48 DRAM dies on edge without through-silicon vias to target 84GB and 3.1 TB/s per stack at less than half the energy per bit of HBM4E.",
+    "keyTakeaways": [
+      "IntMOSAIC stands 48 DRAM dies perpendicularly on edge like books on a shelf, eliminating expensive through-silicon vias (TSVs) and hybrid bonding.",
+      "Each 48-die assembly targets 84GB capacity and 3.1 TB/s bandwidth; four assemblies atop a GPU reach 336GB and 12.4 TB/s aggregate bandwidth.",
+      "Projected energy use drops to 1.10 pJ per transferred bit compared to an estimated 2.42 pJ/bit for HBM4E, while peak simulated GPU temperature dips to 85C versus 87.4C.",
+      "The team verified a 48-die dummy silicon prototype at 130-micron bump pitch up to 6.4 Gb/s per pin, with simulations supporting up to 16 Gb/s."
+    ],
+    "body": [
+      "Researchers at the University of Tokyo have demonstrated a memory packaging architecture that stands 48 DRAM dies upright on their edges directly above a processor, aiming to match HBM4E bandwidth without using costly through-silicon vias (TSVs). Presented at the 72nd IEEE International Electron Devices Meeting (IEDM) by a team led by Associate Professor Atsutake Kosuge and detailed by Tom's Hardware, the architecture is called IntMOSAIC (Interposer-based Massive Orthogonal Stacking Assembly of ICs).",
+      "Conventional High Bandwidth Memory stacks DRAM dies flat on top of a logic base die and drills thousands of microscopic TSVs through every silicon layer, consuming significant wafer area and driving up AI accelerator prices. IntMOSAIC instead rotates a 48-die assembly 90 degrees onto its side and solders the edge directly to the underlying interposer or accelerator substrate. Because every memory die gets its own short, direct vertical link to the GPU without TSV keep-out zones, the researchers say standard commodity LPDDR dies could potentially be used as-is, freeing up scarce DRAM fab capacity.",
+      "In hardware validation, the team built a 48-die prototype using dummy silicon dies at a 130-micron bump pitch and confirmed electrical continuity across all tested signal paths. Measured eye diagrams through silicon interposer traces showed clean signal integrity at up to 6.4 Gb/s per connection, while electromagnetic simulations recorded just 0.1 dB of insertion loss at 8 GHz, indicating headroom up to 16 Gb/s per pin.",
+      "Scaling those measurements to 48 DRAM dies measuring 3.6 by 10.8 mm, the researchers project 84GB of capacity and 3.1 TB/s of bandwidth per stack. Placing four IntMOSAIC modules directly atop a GPU yields 336GB of memory and 12.4 TB/s of aggregate bandwidth. Energy consumption drops to an estimated 1.10 picojoules per bit transferred, less than half the 2.42 pJ/bit estimated for HBM4E, while thermal simulations actually showed a lower peak GPU temperature of 85 degrees Celsius compared to 87.4 degrees Celsius with 16-Hi HBM4E stacks.",
+      "IntMOSAIC remains an early research milestone: the University of Tokyo team still needs to build assemblies with live functional DRAM dies and prove long-term thermomechanical reliability and mass-production economics. Even so, with AI demand pushing HBM4E costs and DRAM wafer shortages into consumer PCs, TSV-free orthogonal packaging signals a credible path toward cheaper high-bandwidth GPU memory in future hardware cycles."
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: University of Tokyo IntMOSAIC 48-Die Orthogonal DRAM at IEEE IEDM (Dec 29, 2026)",
+        "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "University of Tokyo IntMOSAIC 48-die orthogonal DRAM vs conventional 16-Hi HBM4E estimates. Source: IEEE IEDM / Tom's Hardware.",
+          "headers": [
+            "Metric",
+            "IntMOSAIC (48-Die Orthogonal)",
+            "Conventional 16-Hi HBM4E"
+          ],
+          "rows": [
+            [
+              "Capacity per Stack",
+              "84 GB (48 dies, 3.6 x 10.8 mm)",
+              "36 GB to 48 GB (typical)"
+            ],
+            [
+              "Bandwidth per Stack",
+              "3.1 TB/s (up to 16 Gb/s sim)",
+              "~2.0 to 3.0 TB/s class"
+            ],
+            [
+              "4-Stack GPU Total",
+              "336 GB / 12.4 TB/s",
+              "Requires larger interposer footprint"
+            ],
+            [
+              "Energy per Bit",
+              "1.10 pJ/bit",
+              "2.42 pJ/bit (estimated)"
+            ],
+            [
+              "Simulated Peak GPU Temp",
+              "85.0 C",
+              "87.4 C"
+            ],
+            [
+              "TSVs / Hybrid Bonding",
+              "None (commodity LPDDR feasible)",
+              "Required across every die"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "scorpions-rebar-usb-tool-unlocks-resizable-bar-on-rtx-20-and-gtx-16",
+    "title": "Free USB Tool Unlocks Resizable BAR on RTX 20 and GTX 16 GPUs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T15:28:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/scorpions-rebar-usb-tool-unlocks-resizable-bar-on-rtx-20-and-gtx-16.jpg",
+    "imageAlt": "Dual-fan Gigabyte GeForce GTX 1660 Ti Turing desktop graphics card",
+    "imageCredit": {
+      "text": "Photo: Chi Ho Chan, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gigabyte_GTX_1660_Ti_graphics_card_(51993493927).jpg"
+    },
+    "excerpt": "Open-source bootable USB utility Scorpion's Rebar enables Resizable BAR on NVIDIA RTX 20 and GTX 16 Turing cards and older motherboards without flashing BIOS or GPU firmware, supporting both Windows and Linux with Secure Boot.",
+    "keyTakeaways": [
+      "Scorpion's Rebar (GPL-3.0 on GitHub) unlocks Resizable BAR from a bootable USB stick without modifying motherboard UEFI firmware or GPU VBIOS.",
+      "It supports NVIDIA RTX 20 and GTX 16 GPUs on any board, plus RTX 30, 40, and 50 cards and AMD RX 400 through RX 9000 GPUs on motherboards lacking a BIOS ReBAR toggle.",
+      "The tool works with Secure Boot enabled, boots both Windows and Linux, and reverts completely to stock behavior whenever the PC restarts without the USB drive.",
+      "Version 1.9.0 released on December 28 adds automatic self-updates to both the Windows setup utility and the Scorpions-Rebar-Games.exe per-game manager."
+    ],
+    "body": [
+      "PC gamers running older NVIDIA Turing graphics cards or aging motherboards now have a flash-free way to unlock Resizable BAR (ReBAR). Released under the GPL-3.0 license on GitHub as Wallsy19/scorpions-rebar, the open-source utility Scorpion's Rebar expands the CPU-to-VRAM window from the legacy 256MB limit to the GPU's full memory pool at boot time using a standard USB flash drive, leaving motherboard UEFI and GPU VBIOS firmware completely untouched.",
+      "NVIDIA officially restricted Resizable BAR support to GeForce RTX 30-series and newer GPUs paired with compatible motherboards, leaving millions of RTX 2060, 2070, 2080, and GTX 1650/1660 owners locked out unless they risked flashing modded UEFI modules via earlier tools like NvStrapsReBar. Scorpion's Rebar sidesteps firmware flashing entirely: a lightweight pre-boot program on the USB stick configures the PCIe BAR registers before handing off cleanly to Windows or Linux.",
+      "Because nothing is written to motherboard SPI flash or the graphics card, the change is completely reversible. Rebooting the machine without the USB drive restores stock PCIe behavior immediately, and the project explicitly supports Secure Boot so players do not have to disable kernel anti-cheat requirements in competitive games. On Windows, the included Scorpions-Rebar-Games.exe companion app lets users manage per-game ReBAR profiles across Steam, Epic, and GOG while respecting known driver exclusions.",
+      "Rapid late-December releases have expanded the tool well beyond Turing. Version 1.7.0 added AMD Radeon recognition covering RX 400 through RX 9000, RX Vega, and Radeon VII cards on motherboards without native ReBAR toggles (with initial real-world confirmation on an RX 6750 GRE and a non-destructive report mode for untested cards). Version 1.8.0 added five languages, and version 1.9.0 shipped on December 28 with built-in self-update checks for both the setup and Games companion apps.",
+      "With DDR5, SSD, and current-generation GPU prices squeezing PC upgrade budgets entering 2027, risk-free software utilities that squeeze extra frame-time consistency out of existing Turing and older Radeon cards carry real practical value. Enthusiasts comparing whether to extend an older rig's life or budget for a new card can benchmark upgrade economics on GadgetQuant's hardware calculators."
+    ],
+    "sources": [
+      {
+        "label": "GitHub: Wallsy19/scorpions-rebar Repository and Documentation",
+        "url": "https://github.com/Wallsy19/scorpions-rebar"
+      },
+      {
+        "label": "GitHub Releases: Scorpion's Rebar v1.9.0 (Dec 28, 2026)",
+        "url": "https://github.com/Wallsy19/scorpions-rebar/releases/tag/v1.9.0"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Scorpion's Rebar v1.9.0 hardware support and safety profile. Source: GitHub (Wallsy19/scorpions-rebar).",
+          "headers": [
+            "Feature / GPU Family",
+            "Support Details",
+            "Firmware Risk"
+          ],
+          "rows": [
+            [
+              "NVIDIA RTX 20 & GTX 16",
+              "Any motherboard (RTX 2060-2080, GTX 1650/1660)",
+              "Zero (USB pre-boot only)"
+            ],
+            [
+              "NVIDIA RTX 30, 40 & 50",
+              "Older boards lacking BIOS ReBAR option",
+              "Zero (USB pre-boot only)"
+            ],
+            [
+              "AMD RX 400 to RX 9000",
+              "Boards without BIOS ReBAR (early testing)",
+              "Zero (non-destructive R report mode)"
+            ],
+            [
+              "OS & Secure Boot",
+              "Windows & Linux; Secure Boot supported",
+              "Reverts on reboot without USB"
+            ],
+            [
+              "Latest Release",
+              "v1.9.0 (Dec 28, 2026), GPL-3.0",
+              "Self-updating setup + Games app"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "epri-report-shows-utility-battery-failure-rates-fell-98-percent",
+    "title": "Utility Lithium-Ion Battery Failure Rates Fell 98% Since 2018",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-29T15:28:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/epri-report-shows-utility-battery-failure-rates-fell-98-percent.jpg",
+    "imageAlt": "Rows of white utility-scale lithium-ion battery energy storage containers installed at a power substation",
+    "imageCredit": {
+      "text": "Photo: Sig. Chiocciola, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Reid_Gardner_BESS.jpg"
+    },
+    "excerpt": "Analysis of the Electric Power Research Institute (EPRI) BESS Failure Incident Database shows global utility-scale lithium-ion battery failure rates per deployed gigawatt-hour plunged 98% between 2018 and 2025, matching large oil-filled grid transformers.",
+    "keyTakeaways": [
+      "Global annual utility-scale lithium-ion BESS failure rates per deployed gigawatt-hour dropped 98% between 2018 and 2025 as cumulative installations surpassed 600 GWh.",
+      "Annual failure rates for modern battery containers now sit between 0.04% and 0.14%, comparable to the roughly 0.1% annual failure rate of large oil-filled electrical transformers.",
+      "Across all tracked utility-scale incidents, 93% resulted in zero injuries or fatalities, and zero fires spread beyond the facility perimeter.",
+      "EPRI found older pre-code installations account for disproportionate risk, with most root causes tied to integration, controls, and balance-of-system engineering rather than cell chemistry alone."
+    ],
+    "body": [
+      "Global failure rates for utility-scale lithium-ion battery energy storage systems (BESS) plunged 98% per deployed gigawatt-hour between 2018 and 2025, according to data from the Electric Power Research Institute (EPRI) report Risk Factors and Failure Statistics of Lithium-Ion BESS. Drawing on EPRI's BESS Failure Incident Database, the analysis shows that while cumulative grid-scale storage surpassed 600 GWh worldwide by 2025, annual thermal incidents actually declined from a peak of 30 in 2023 to 26 in 2024 and 24 in 2025.",
+      "In the United States specifically, annual battery storage failure rates fell by more than 97% from early-vintage peaks even as deployed grid capacity expanded roughly 250-fold. EPRI calculated that modern stationary battery containers now experience an annual failure rate between 0.04% and 0.14%. That places contemporary lithium-ion storage squarely alongside large oil-filled electrical transformers, a century-old grid workhorse that averages roughly a 0.1% annual failure rate.",
+      "The safety record on human and perimeter impact is equally notable. EPRI's database review found that 93% of historical BESS safety incidents resulted in zero injuries or fatalities, with no acute injuries to members of the general public reported worldwide from BESS arc-flash, fire, or explosion events. In 100% of recorded utility-scale incidents, fires remained contained inside the facility boundary without spreading off-site.",
+      "EPRI attributed the sharp drop in risk to stricter engineering codes such as NFPA 855, improved battery management system (BMS) telemetry, better cell manufacturing quality, and outdoor containerized layouts with dedicated spacing and pressure relief. Crucially, root-cause investigations indicate that most failures stem from system integration, balance-of-system electronics, controls, and operational practices rather than isolated cell chemistry defects. Older early-vintage sites built before modern fire standards still carry elevated failure rates and remain top candidates for safety retrofits.",
+      "While utility-scale containerized storage has rapidly matured under mandatory fire-code enforcement, consumer lithium-ion power banks, e-bikes, and compact electronics still dominate residential fire recalls. Readers can track active US CPSC battery recalls alongside lithium-ion flight and storage safety rules on GadgetQuant's battery safety tracker."
+    ],
+    "sources": [
+      {
+        "label": "EPRI Energy Storage Hub: BESS Failure Incident Database",
+        "url": "https://energystorage.epri.com/hub/public/en/failure-incident-database.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Utility-scale lithium-ion BESS safety benchmarks (2018-2025). Source: EPRI BESS Failure Incident Database.",
+          "headers": [
+            "Safety Metric",
+            "EPRI Finding",
+            "Grid Context"
+          ],
+          "rows": [
+            [
+              "Global Failure Rate per GWh",
+              "-98% (2018 to 2025)",
+              "600+ GWh deployed globally"
+            ],
+            [
+              "Annual Thermal Incidents",
+              "30 (2023) -> 26 (2024) -> 24 (2025)",
+              "Falling despite rapid capacity growth"
+            ],
+            [
+              "Annual Container Failure Rate",
+              "0.04% to 0.14%",
+              "On par with oil-filled transformers (~0.1%)"
+            ],
+            [
+              "Zero-Injury Incident Share",
+              "93% of tracked events",
+              "No acute public injuries recorded"
+            ],
+            [
+              "Off-Site Fire Spread",
+              "0% of utility-scale events",
+              "All fires contained within site perimeter"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "nhtsa-expands-tesla-door-handle-probe-to-3-7-million-vehicles",
     "title": "NHTSA Expands Tesla Door Handle Probe to 3.7 Million Vehicles",
     "category": "Battery Safety",
