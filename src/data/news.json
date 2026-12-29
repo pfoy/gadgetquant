@@ -1,5 +1,310 @@
 [
   {
+    "slug": "samsung-brings-fda-cleared-hearing-aid-to-galaxy-buds3-and-buds4-pro",
+    "title": "Samsung Adds FDA-Cleared Hearing Aid Mode to Galaxy Buds3 and 4 Pro",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T18:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/samsung-brings-fda-cleared-hearing-aid-to-galaxy-buds3-and-buds4-pro.jpg",
+    "imageAlt": "Close-up of silver wireless in-ear earbuds resting beside their open charging case on a light oak wooden table",
+    "excerpt": "Samsung launched its FDA-cleared Hearing Aid, five-minute Hearing Test, and 80 dB Hearing Protection tools for Galaxy Buds3 Pro and Galaxy Buds4 Pro owners in the US on December 29, 2026.",
+    "keyTakeaways": [
+      "US owners of Galaxy Buds3 Pro and Galaxy Buds4 Pro can activate FDA-cleared over-the-counter Hearing Aid mode starting December 29, 2026.",
+      "The suite requires a Samsung Galaxy phone running Android 17 or newer and a one-time Hearing Care download from the Galaxy Store.",
+      "The five-minute pure-tone Hearing Test grades users across seven hearing levels and feeds personalized amplification via the NAL-NL2 fitting formula.",
+      "Hearing Protection automatically trims ambient audio above 80 decibels by up to 20 decibels while Ambient Mode is active."
+    ],
+    "body": [
+      "Samsung began rolling out its FDA-cleared Hearing Aid, Hearing Test, and Hearing Protection suite to Galaxy Buds3 Pro and Galaxy Buds4 Pro owners across the United States on December 29, 2026. Rather than requiring a standalone medical portal, Samsung integrated the tools directly inside the Galaxy Buds settings menu under Hearing Health, while syncing audiogram history and sound exposure metrics into Samsung Health.",
+      "The centerpiece Hearing Aid feature, which received U.S. Food and Drug Administration clearance on August 11, 2026, allows supported earbuds to operate as an over-the-counter hearing aid for adults aged 18 and older with perceived mild-to-moderate hearing loss. Once enabled, the system applies the clinically recognized NAL-NL2 fitting formula to each user's test profile and exposes manual controls for volume, sound direction, and background noise reduction.",
+      "Before activating amplification, users complete a self-administered five-minute pure-tone audiometry Hearing Test using their earbuds and a paired Galaxy smartphone. Samsung says the test evaluates the softest audible tones across multiple frequencies to generate an audiogram comparable to an audiologist's evaluation, placing results into one of seven tiers ranging from Normal to Severe-to-Profound loss.",
+      "Samsung also added automatic Hearing Protection for everyday noisy environments. When Ambient Mode is active and surrounding sound crosses 80 decibels, the earbuds measure environmental volume and lower perceived noise by up to 20 decibels without manual intervention, letting wearers stay aware of nearby voices and traffic while limiting ear fatigue.",
+      "Two software prerequisites apply at launch: the Hearing Aid mode requires a Samsung Galaxy smartphone running Android 17 or later, and none of the three modules come preloaded on the earbuds. First-time users must open the Hearing Health menu in Galaxy Buds settings to trigger a free download of Samsung's Hearing Care package from the Galaxy Store before setup begins."
+    ],
+    "sources": [
+      {
+        "label": "Samsung Mobile Press: Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US (Dec 29, 2026)",
+        "url": "https://www.samsungmobilepress.com/articles/galaxy-buds-hearing-health-features-us"
+      },
+      {
+        "label": "Engadget: Samsung adds hearing aid features to some Galaxy Buds models in the US (Dec 29, 2026)",
+        "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung Galaxy Buds US Hearing Health Suite (Dec 29, 2026)",
+          "headers": [
+            "Feature",
+            "Supported Models",
+            "Core Specification",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Hearing Aid (OTC)",
+              "Buds3 Pro, Buds4 Pro",
+              "FDA-cleared; NAL-NL2 formula",
+              "Adults 18+; Android 17+"
+            ],
+            [
+              "Hearing Test",
+              "Buds3 Pro, Buds4 Pro",
+              "5-min pure-tone; 7 levels",
+              "Hearing Care app download"
+            ],
+            [
+              "Hearing Protection",
+              "Buds3 Pro, Buds4 Pro",
+              ">80 dB trigger; up to -20 dB",
+              "Active in Ambient Mode"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "bunkerbuster-linux-flaw-cve-2026-157642-bypasses-ipv6-firewalls",
+    "title": "BunkerBuster Linux Flaw CVE-2026-157642 Bypasses IPv6 Host Firewalls",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T18:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/bunkerbuster-linux-flaw-cve-2026-157642-bypasses-ipv6-firewalls.jpg",
+    "imageAlt": "Rack-mounted 19-inch Ethernet network switches and patch cables in a server cabinet",
+    "imageCredit": {
+      "text": "Photo: Dsimic, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg"
+    },
+    "excerpt": "Security researchers at Ikotas Labs disclosed BunkerBuster (CVE-2026-157642), a Linux kernel IPv6 fragment reassembly bug that lets remote attackers reach SSH and other ports blocked by host firewalls.",
+    "keyTakeaways": [
+      "Ikotas Labs disclosed BunkerBuster (CVE-2026-157642) on December 28, 2026 after researching the Linux kernel IPv6 stack with support from OpenAI.",
+      "A transport header pointer mismatch in nf_ct_frag6_reasm() lets crafted fragmented IPv6 packets slip past ip6tables and nftables drop rules.",
+      "Researchers demonstrated reaching a blocked OpenSSH service on TCP port 2222 on Ubuntu 24.04 LTS and Arch Linux over the public IPv6 internet.",
+      "Upstream patches landed in Linux 6.6.166, 6.12.123, 6.18.69, 7.3.10, and 7.4; fixes for earlier IPv6 flaw CVE-2026-139281 do not cover this bug."
+    ],
+    "body": [
+      "Security researchers at Ikotas Labs publicly disclosed BunkerBuster on December 28, 2026, detailing a Linux kernel IPv6 networking vulnerability tracked as CVE-2026-157642 that lets remote attackers reach network services explicitly blocked by host firewalls. Conducted with research support from OpenAI, the investigation showed how an external IPv6 client can slip past active ip6tables or nftables drop rules without altering server configuration.",
+      "According to the NIST National Vulnerability Database entry and upstream kernel commits, the defect sits inside the Netfilter connection tracking reassembly routine nf_ct_frag6_reasm(). When the Linux kernel reassembles an IPv6 packet in which another IPv6 extension header precedes the fragment header, the routine mistakenly resets the transport header pointer to the fragment header itself. Because the host firewall inspects fields using that misaligned offset while the server's TCP stack parses the actual destination port, crafted fragments can match allowed control traffic such as ICMPv6 and still deliver a TCP connection to a restricted port.",
+      "Ikotas Labs reproduced the bypass on both Ubuntu 24.04 LTS and Arch Linux. In its proof-of-concept demonstration, an Ubuntu server enforced ip6tables rules allowing ICMPv6 and established connections while explicitly dropping incoming traffic to TCP port 2222 running OpenSSH. Direct TCP attempts failed as expected, yet fragmented IPv6 packets sent over the public internet reached the blocked SSH service while the drop rule stayed intact.",
+      "Linux maintainers merged upstream fixes based on Ikotas Labs' patch across active stable branches, shipping remediations in kernels 6.6.166, 6.12.123, 6.18.69, 7.3.10, and 7.4. Administrators should note that BunkerBuster is separate from another IPv6 fragment reassembly bypass disclosed earlier in December (CVE-2026-139281), meaning servers patched only for the earlier defect remain exposed until a CVE-2026-157642 kernel update is installed.",
+      "Home lab operators, router maintainers, and cloud server administrators running public IPv6 interfaces should check distribution security trackers for backported CVE-2026-157642 kernel builds and reboot into a patched kernel. Until patching is complete, enforcing filtering on an upstream perimeter firewall not running an affected Linux kernel or disabling unused IPv6 interfaces eliminates the direct remote attack path."
+    ],
+    "sources": [
+      {
+        "label": "Ikotas Labs: BunkerBuster IPv6 Firewall Bypass in the Linux Kernel (Dec 28, 2026)",
+        "url": "https://ikotaslabs.com/en/news/2026-12-28"
+      },
+      {
+        "label": "NIST NVD: CVE-2026-157642 Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157642"
+      },
+      {
+        "label": "Linux Kernel Stable Git: netfilter nf_conntrack_reasm fix commit",
+        "url": "https://git.kernel.org/stable/c/3a1ec21f0975c1e2486bf83d88cc962ce93b01b8"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Upstream Linux Kernel Releases Fixing BunkerBuster (CVE-2026-157642)",
+          "headers": [
+            "Kernel Branch",
+            "Fixed Version",
+            "Subsystem",
+            "Tested Distros"
+          ],
+          "rows": [
+            [
+              "6.6 LTS",
+              "6.6.166",
+              "nf_ct_frag6_reasm()",
+              "Backports via distros"
+            ],
+            [
+              "6.12 LTS",
+              "6.12.123",
+              "nf_ct_frag6_reasm()",
+              "Backports via distros"
+            ],
+            [
+              "6.18 Stable",
+              "6.18.69",
+              "nf_ct_frag6_reasm()",
+              "Backports via distros"
+            ],
+            [
+              "7.3 / 7.4",
+              "7.3.10 / 7.4+",
+              "nf_ct_frag6_reasm()",
+              "Ubuntu 24.04, Arch PoC"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "BunkerBuster (CVE-2026-157642) Patch & Disclosure Milestones",
+          "items": [
+            {
+              "date": "Dec 22, 2026",
+              "title": "NVD Publishes CVE-2026-157642 Record",
+              "detail": "NIST NVD publishes the upstream Linux kernel netfilter fragment reassembly fix commits across stable trees."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Ikotas Labs Releases BunkerBuster Write-Up and PoC",
+              "detail": "Researchers publish the Ubuntu 24.04 LTS and Arch Linux SSH bypass demonstration over public IPv6."
+            },
+            {
+              "date": "Immediate Action",
+              "title": "Upgrade Linux Kernels and Reboot",
+              "detail": "Install distro updates covering CVE-2026-157642 specifically; patches for CVE-2026-139281 do not resolve BunkerBuster."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "wireshark-5-0-1-patches-windows-preview-flaw-cve-2026-152831",
+    "title": "Wireshark 5.0.1 Patches Windows Preview Flaw CVE-2026-152831",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T18:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/wireshark-5-0-1-patches-windows-preview-flaw-cve-2026-152831.jpg",
+    "imageAlt": "Close-up of an RJ-45 Ethernet network socket on the side of a black laptop",
+    "imageCredit": {
+      "text": "Photo: Pittigrilli, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:RJ-45_Ethernet_socket_on_Lenovo_T410_Laptop_(cropped2).jpg"
+    },
+    "excerpt": "Wireshark 5.0.1 and 4.6.11 fix CVE-2026-152831 (CVSS 7.8 High), a Windows code execution bug triggered when users click Preview inside the Export Objects dialog on a malformed packet capture.",
+    "keyTakeaways": [
+      "NIST NVD published CVE-2026-152831 on December 28, 2026 with a CVSS 3.1 High score of 7.8, matching Wireshark advisory wnpa-sec-2026-165.",
+      "The flaw impacts Wireshark 5.0.0 and versions 4.6.0 through 4.6.10 when users click Preview in the Export Objects dialog.",
+      "Malformed packet captures or crafted traffic injected onto the wire can trick Windows into executing untrusted code via previewed objects.",
+      "Upgrading to Wireshark 5.0.1 or 4.6.11 closes the vulnerability; the Wireshark Foundation says it is unaware of active exploitation."
+    ],
+    "body": [
+      "The Wireshark Foundation has released Wireshark 5.0.1 and 4.6.11 to patch a high-severity code execution vulnerability in its Export Objects dialog tracked as CVE-2026-152831. Published to the NIST National Vulnerability Database on December 28, 2026 with a CVSS 3.1 base score of 7.8 (High), the defect carries Wireshark security advisory ID wnpa-sec-2026-165 and affects Windows analysts inspecting untrusted packet captures.",
+      "According to the official Wireshark advisory, the flaw resides in the Export Objects dialog's Preview button, which lets users inspect extracted files such as plain text or images directly from captured network traffic. Discovered by researcher Digant Prajapati and tracked internally under Wireshark GitLab issue 21815, the bug allows a crafted packet trace file or malformed traffic injected onto the wire to execute untrusted code when a user clicks Preview on an exported object.",
+      "The vulnerability spans the initial 5.0.0 release as well as the entire 4.6.0 through 4.6.10 branch. Because network engineers, incident responders, and security students routinely open untrusted PCAP files from external sources or live network taps, a single click inside Export Objects on an unpatched Windows workstation can turn passive traffic inspection into local code execution.",
+      "Wireshark states in wnpa-sec-2026-165 that it is unaware of active in-the-wild exploits targeting CVE-2026-152831, though public technical discussion has raised urgency for desktop users to update immediately. Users on the 5.x track should install Wireshark 5.0.1 or later, while organizations standardized on the 4.6 branch should move to Wireshark 4.6.11 or later via the official Wireshark download portal."
+    ],
+    "sources": [
+      {
+        "label": "Wireshark Security Advisory wnpa-sec-2026-165",
+        "url": "https://www.wireshark.org/security/wnpa-sec-2026-165.html"
+      },
+      {
+        "label": "NIST NVD: CVE-2026-152831 Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152831"
+      },
+      {
+        "label": "Wireshark GitLab Issue 21815",
+        "url": "https://gitlab.com/wireshark/wireshark/-/work_items/21815"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Wireshark CVE-2026-152831 (wnpa-sec-2026-165) Version Matrix",
+          "headers": [
+            "Release Track",
+            "Affected Versions",
+            "Fixed Version",
+            "CVSS 3.1 Severity"
+          ],
+          "rows": [
+            [
+              "Wireshark 5.0",
+              "5.0.0",
+              "5.0.1 or later",
+              "7.8 High"
+            ],
+            [
+              "Wireshark 4.6",
+              "4.6.0 to 4.6.10",
+              "4.6.11 or later",
+              "7.8 High"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "health-canada-recalls-712-ican-h32-65w-power-banks-over-fire-risk",
+    "title": "Health Canada Recalls 712 iCAN H32-65W Power Banks Over Fire Risk",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-29T18:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/health-canada-recalls-712-ican-h32-65w-power-banks-over-fire-risk.jpg",
+    "imageAlt": "Matte black rectangular USB-C portable power bank beside a braided charging cable on a stone countertop",
+    "excerpt": "Health Canada issued recall RA-83163 on December 29, 2026 for 712 iCAN H32-65W power banks sold at Canada Computers & Electronics after an overheating incident raised fire and burn risks.",
+    "keyTakeaways": [
+      "Health Canada recall RA-83163 covers 712 units of the iCAN H32-65W QC&PD Power Bank with LED Display (UPC PKICA00125).",
+      "The recalled black rectangular chargers were sold across Canada by Canada Computers & Electronics from January 2026 through December 2026.",
+      "Units can overheat while charging, creating fire and burn hazards; one incident and zero injuries were reported in Canada as of December 21, 2026.",
+      "Owners should stop using the charger immediately and call Canada Computers & Electronics at 647-799-2019 for refund and safe return instructions."
+    ],
+    "body": [
+      "Health Canada issued an urgent consumer product recall on December 29, 2026 covering 712 units of the iCAN H32-65W QC&PD Power Bank with LED Display after determining the lithium-ion battery pack can overheat during charging. Assigned recall identification number RA-83163, the notice warns that overheating cells pose both fire and burn hazards to consumers.",
+      "The recall applies specifically to model number H32-65W carrying UPC PKICA00125, manufactured in Yongxin County, China by Jiangxi Huahao New Energy Co., Ltd. Health Canada describes the affected unit as a black rectangular portable charger featuring an LED display on the upper half of one face and the iCAN logo printed along the bottom.",
+      "Retailer Canada Computers & Electronics reported selling 712 affected units in Canada between January 2026 and December 2026. As of December 21, 2026, the company had received one incident report in Canada and no reports of personal injury, though Health Canada reminded residents that the Canada Consumer Product Safety Act prohibits reselling, redistributing, or giving away recalled electronics.",
+      "Owners should disconnect and stop using the iCAN H32-65W immediately and contact Canada Computers & Electronics by phone at 647-799-2019 (Monday through Friday, 10 AM to 8 PM EST) or through its website for refund and safe return instructions. Because damaged or recalled lithium-ion packs can ignite in transit or waste compactors, Health Canada stresses that the power banks must never be placed in regular household trash and should instead be handled through municipal hazardous waste disposal programs if not returned."
+    ],
+    "sources": [
+      {
+        "label": "Health Canada Recall RA-83163: iCAN Power Bank with LED Display (Dec 29, 2026)",
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/ican-power-bank-led-display-recalled-due-fire-and-burn-hazards"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Health Canada Recall RA-83163 Product & Remedy Details",
+          "headers": [
+            "Field",
+            "Official Recall Detail"
+          ],
+          "rows": [
+            [
+              "Recall ID & Date",
+              "RA-83163 (December 29, 2026)"
+            ],
+            [
+              "Model & UPC",
+              "iCAN H32-65W / UPC PKICA00125"
+            ],
+            [
+              "Units & Sales Window",
+              "712 units in Canada (Jan to Dec 2026)"
+            ],
+            [
+              "Retailer & Phone",
+              "Canada Computers & Electronics (647-799-2019)"
+            ],
+            [
+              "Incidents Reported",
+              "1 incident, 0 injuries (as of Dec 21, 2026)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "google-confirms-hackers-stole-gemini-4-hydrogen-and-carbon-code",
     "title": "Google Confirms Hackers Stole Gemini 4 Hydrogen and Carbon Code",
     "category": "Device Security",
