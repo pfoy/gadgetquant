@@ -1,5 +1,323 @@
 [
   {
+    "slug": "moore-threads-unveils-96gb-mtt-s180-and-192gb-mtt-x500-gpus",
+    "title": "Moore Threads Unveils 96GB MTT S180 and 192GB X500 GPUs at MDC 2026",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-29T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/moore-threads-unveils-96gb-mtt-s180-and-192gb-mtt-x500-gpus.jpg",
+    "imageAlt": "Matte-black triple-fan workstation graphics card with gold accents and copper heatpipes inside an open engineering chassis",
+    "excerpt": "At the MUSA Developer Conference in Beijing on December 29, Moore Threads introduced the 96GB MTT S180 desktop GPU and the 192GB MTT X500 workstation card alongside new MTT S6000 and T1000 data-center accelerators.",
+    "keyTakeaways": [
+      "Moore Threads unveiled four new MUSA-architecture GPUs at MDC 2026 in Beijing: MTT S180, MTT X500, MTT S6000, and MTT T1000.",
+      "The MTT S180 desktop card pairs 96GB of memory with personal AI, content creation, and gaming support.",
+      "The MTT X500 workstation GPU carries 192GB of VRAM, double NVIDIA's RTX PRO 6000 Blackwell Workstation Edition, and drove 16 4K displays in a live demo.",
+      "Pricing, power draw, and retail release dates remain unannounced while the company validates samples with customers."
+    ],
+    "body": [
+      "Chinese GPU developer Moore Threads Technology formally unveiled its next-generation graphics and AI accelerator lineup on December 29 at the 2026 MUSA Developer Conference (MDC 2026) in Beijing. Built on the company's proprietary Metacomputing Unified System Architecture (MUSA), the rollout spans desktop gaming and local AI, professional workstations, and large-scale cloud data centers.",
+      "For desktop and prosumer systems, Moore Threads introduced the MTT S180 full-featured graphics card equipped with 96GB of memory. The company positioned the MTT S180 for personal intelligent computing, local large language model execution, content creation, and gaming, building on its earlier Lushan architecture preview. Alongside it, the company debuted the MTT X500 professional workstation card carrying 192GB of VRAM, twice the capacity of both the MTT S180 and NVIDIA's RTX PRO 6000 Blackwell Workstation Edition.",
+      "During the Beijing showcase, Moore Threads demonstrated a single MTT X500 driving 16 4K displays simultaneously, totaling roughly 133 million pixels for industrial monitoring, video walls, and large-scale CAD and building information modeling (BIM) visualization. The card uses a black triple-fan cooler with gold accents and is designed to pair with domestically developed Chinese processors and operating systems so engineers can load complex 3D assemblies without multi-GPU setups.",
+      "In the data center, Moore Threads announced the flagship MTT S6000 GPU for large-scale LLM training and complex reasoning, paired with the MTT T1000 data-center inference GPU for language, computer vision, and video generation models. The company also outlined super-node and 100,000-GPU computing cluster designs built around the two accelerators to expand domestic AI infrastructure capacity.",
+      "Buyers should note that none of the four cards have confirmed retail prices, board power ratings, or ship dates yet. Moore Threads told investors and Yicai that the new GPUs remain in customer communication and early validation stages, meaning independent third-party gaming and workstation benchmarks will be needed before comparing real-world throughput against competing AMD and NVIDIA hardware on GadgetQuant's silicon trackers."
+    ],
+    "sources": [
+      {
+        "label": "Yicai Global: China's Moore Threads Unveils New-Generation GPU Products (Dec 29, 2026)",
+        "url": "https://www.yicaiglobal.com/news/chinas-moore-threads-unveils-new-generation-gpu-products"
+      },
+      {
+        "label": "VideoCardz: Moore Threads MTT X500 Workstation GPU Has 192GB, Supports 16x 4K Displays",
+        "url": "https://videocardz.com/newz/moore-threads-mtt-x500-workstation-gpu-has-192gb-supports-16x-4k-displays"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Moore Threads MDC 2026 MUSA GPU lineup announced December 29, 2026. Sources: Yicai Global, VideoCardz.",
+          "headers": [
+            "Model",
+            "Target Segment",
+            "Key Hardware Spec",
+            "Primary Workload"
+          ],
+          "rows": [
+            [
+              "MTT S180",
+              "Desktop / Prosumer",
+              "96GB VRAM",
+              "Gaming, creation, local AI"
+            ],
+            [
+              "MTT X500",
+              "Workstation",
+              "192GB VRAM, 16x 4K demo",
+              "CAD/CAE, BIM, edge inference"
+            ],
+            [
+              "MTT S6000",
+              "Data Center Flagship",
+              "Super-node / 100k-GPU cluster",
+              "Large-scale LLM training"
+            ],
+            [
+              "MTT T1000",
+              "Data Center Inference",
+              "Super-node capable",
+              "LLM, vision & video inference"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "cve-2026-81735-cvss-10-bytedance-ui-tars-flaw-exploited-on-npm",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Bug Still Live on npm",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cve-2026-81735-cvss-10-bytedance-ui-tars-flaw-exploited-on-npm.jpg",
+    "imageAlt": "Dark data center server rack with illuminated amber and green ethernet switch port LEDs and patch cables",
+    "excerpt": "Attackers are actively exploiting CVE-2026-81735, a maximum-severity CVSS 10.0 missing-authentication flaw in ByteDance's archived UI-TARS-desktop MCP servers whose GitHub fix was never published to three npm packages.",
+    "keyTakeaways": [
+      "CVE-2026-81735 (CVSS 10.0, CWE-306) allows unauthenticated remote command execution on ByteDance UI-TARS MCP servers.",
+      "ByteDance patched the default network binding on GitHub in commit c2ad42e3, then archived the repository on November 9, 2026, without publishing the fix to npm.",
+      "Three vulnerable npm packages remain live and downloaded over 24,200 times combined between August 27 and December 26, 2026.",
+      "Pluto Security also disclosed an unpatched CVSS 9.6 DNS rebinding bug (GHSA-h392-jwjc-v348) that can reach localhost-only instances."
+    ],
+    "body": [
+      "Threat actors are actively exploiting CVE-2026-81735, a maximum-severity CVSS 10.0 vulnerability in the Model Context Protocol (MCP) servers bundled with ByteDance's open-source UI-TARS-desktop AI agent, according to findings reported by Pluto Security and tracked in the National Vulnerability Database (NVD). The flaw stems from missing authentication (CWE-306) paired with an insecure network binding default that exposes shell execution directly to the network.",
+      "According to the NVD technical record, startServer.ts in the mcp-http-server package defaulted its listen address to '::' (every network interface) whenever no explicit host was supplied, while leaving authentication middleware optional. Both @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem invoke startSseAndStreamableHttpMcpServer without passing any authentication middleware. Because the commands server exposes a run_command tool backed by child_process.exec, any unauthenticated remote attacker who can reach the port can execute arbitrary OS commands or read and write files with the server user's privileges.",
+      "Although ByteDance merged a GitHub commit (c2ad42e3eb9b27830db41a3e6f51ca7179d9b168) changing the default listen address to 127.0.0.1 after Pluto Security reported the bug in June 2026, the package version remained 1.2.4 and the fix was never pushed to the npm registry. ByteDance archived the UI-TARS-desktop repository, which has more than 39,600 stars and 4,100 forks, on November 9, 2026. Between CVE publication on August 27 and December 26, 2026, npm logged 11,481 downloads of @agent-infra/mcp-server-commands and 12,721 downloads of @agent-infra/mcp-server-filesystem.",
+      "Pluto Security also disclosed a companion DNS rebinding flaw tracked as GHSA-h392-jwjc-v348 (CVSS 9.6) caused by missing HTTP Host header validation. Even if an administrator built UI-TARS from the patched GitHub commit so it listens only on 127.0.0.1, a malicious web page hosted inside a private network or a rogue browser extension can abuse DNS rebinding to invoke exposed MCP tools on localhost, enabling lateral movement across developer workstations.",
+      "Developers and security teams running UI-TARS or any of the three affected npm packages should immediately shut down exposed HTTP/SSE MCP endpoints, remove the archived packages, and audit host logs for unexpected child_process.exec shell activity. If local MCP tooling is still required, isolate it behind an authenticated reverse proxy with strict Host header validation and firewall off the port from untrusted networks, while monitoring GadgetQuant's CISA KEV and device security tracker for any federal exploitation advisories."
+    ],
+    "sources": [
+      {
+        "label": "NIST NVD: CVE-2026-81735 Vulnerability Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81735"
+      },
+      {
+        "label": "The Hacker News: Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      },
+      {
+        "label": "GitHub: bytedance/UI-TARS-desktop (Archived Repository)",
+        "url": "https://github.com/bytedance/UI-TARS-desktop"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "In HTTP mode, the MCP servers that ship with UI-TARS-desktop listen on every network interface and never ask for credentials.",
+          "attribution": "Yotam Perkal and Avishai Gonen",
+          "role": "Security Researchers, Pluto Security"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Affected UI-TARS npm packages and companion DNS rebinding advisory. Sources: NIST NVD, Pluto Security via The Hacker News.",
+          "headers": [
+            "Package / Advisory",
+            "Affected Version",
+            "Severity",
+            "npm Status"
+          ],
+          "rows": [
+            [
+              "mcp-http-server",
+              "1.2.4 and prior",
+              "CVSS 10.0 (CVE-2026-81735)",
+              "Unpatched on npm"
+            ],
+            [
+              "@agent-infra/mcp-server-commands",
+              "1.2.29 and prior",
+              "CVSS 10.0 (11,481 DLs)",
+              "Unpatched on npm"
+            ],
+            [
+              "@agent-infra/mcp-server-filesystem",
+              "1.2.29 and prior",
+              "CVSS 10.0 (12,721 DLs)",
+              "Unpatched on npm"
+            ],
+            [
+              "GHSA-h392-jwjc-v348 (DNS Rebinding)",
+              "All HTTP/SSE builds",
+              "CVSS 9.6",
+              "Unpatched"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "airpods-pro-3-firmware-catalog-bug-fills-iphone-system-data",
+    "title": "Apple Firmware Catalog Typo Makes AirPods Pro 3 Fill iPhone Storage",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/airpods-pro-3-firmware-catalog-bug-fills-iphone-system-data.jpg",
+    "imageAlt": "Pair of white wireless in-ear earbuds beside an open white charging case and a dark-bezel smartphone on an oak table",
+    "excerpt": "A malformed version number in Apple's live MobileAsset XML catalog for AirPods Pro 3 (model A3064) forces iPhones into an endless 12.5MB firmware download loop that bloats System Data past 100GB.",
+    "keyTakeaways": [
+      "Apple's live MobileAsset catalog for AirPods Pro 3 (A3064) lists FirmwareVersionMajor as 91 and FirmwareVersionMinor as 3431000029700000 instead of 9.1.47.",
+      "Every time affected earbuds connect, iOS downloads the 12.53MB compressed firmware package (~18MB unpacked), only for the earbuds to reject it because they already run build 9B47.",
+      "Failed cleanup inside iOS System Data causes storage to balloon by tens of gigabytes, with affected owners reporting more than 100GB consumed.",
+      "Factory resets do not stop the loop; until Apple corrects the server-side XML catalog, owners must unpair AirPods Pro 3 via Forget This Device to halt growth."
+    ],
+    "body": [
+      "A server-side typo in Apple's live public firmware catalog is causing AirPods Pro 3 (model A3064) to silently fill iPhone storage under System Data, with affected owners reporting tens of gigabytes and in some cases more than 100GB consumed. Direct inspection of Apple's MobileAsset manifest at mesu.apple.com confirms that the build 9B47 entry for model A3064 contains a malformed version number that tricks iOS into thinking a massive firmware jump is available.",
+      "In Apple's live XML file for the matching AirPods Pro 3 charging case (model A3122), build 9B47 is cleanly encoded with FirmwareVersionMajor set to 9, FirmwareVersionMinor set to 1, and FirmwareVersionRelease set to 47. By contrast, the A3064 earbud manifest lists FirmwareVersionMajor as 91, FirmwareVersionMinor as 3431000029700000 (over 3.4 quadrillion), and FirmwareVersionRelease as 0, with a compressed _DownloadSize of 12,531,705 bytes (roughly 12.53MB, expanding to about 18MB unpacked).",
+      "Because iOS compares that astronomical catalog string against the earbuds' installed 9B47 firmware, the system accessory updater daemon (uarpd) downloads and stages the update bundle every time the AirPods Pro 3 connect. When the earbuds inspect the staged file, they recognize they are already running 9B47 and reject the install with an 'Asset DENIED due to firmware version' error, leaving behind orphaned files in the System Data partition that iOS often fails to prune while the earbuds remain paired.",
+      "Because the broken manifest lives on Apple's MobileAsset servers rather than locally on the handset, standard troubleshooting steps such as rebooting, toggling beta updates, or even erasing and restoring the iPhone do not resolve the leak. As soon as the AirPods Pro 3 reconnect to a freshly restored phone, iOS pulls the malformed A3064 XML catalog again and restarts the download-and-reject cycle.",
+      "Owners seeing rapid System Data growth under Settings > General > iPhone Storage can halt further accumulation by opening Settings > Bluetooth, tapping the info button next to their AirPods Pro 3, and selecting Forget This Device until Apple pushes a corrected A3064 catalog file. Keeping the earbuds disconnected stops new 18MB staging cycles and gives iOS background maintenance a chance to reclaim cached updater storage."
+    ],
+    "sources": [
+      {
+        "label": "Apple Live MobileAsset Catalog: AirPods Pro 3 (A3064 XML)",
+        "url": "https://mesu.apple.com/assets/com_apple_MobileAsset_UARP_A3064/com_apple_MobileAsset_UARP_A3064.xml"
+      },
+      {
+        "label": "Apple Live MobileAsset Catalog: AirPods Pro 3 Charging Case (A3122 XML)",
+        "url": "https://mesu.apple.com/assets/com_apple_MobileAsset_UARP_A3122/com_apple_MobileAsset_UARP_A3122.xml"
+      },
+      {
+        "label": "MacRumors: AirPods Pro 3 Firmware Bug Fills iPhone System Data Storage",
+        "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Live Apple MobileAsset XML comparison verified on mesu.apple.com (December 29, 2026). Source: Apple MobileAsset.",
+          "headers": [
+            "XML Manifest Field",
+            "AirPods Pro 3 (A3064, Bugged)",
+            "Charging Case (A3122, Normal)"
+          ],
+          "rows": [
+            [
+              "Build",
+              "9B47",
+              "9B47"
+            ],
+            [
+              "FirmwareVersionMajor",
+              "91",
+              "9"
+            ],
+            [
+              "FirmwareVersionMinor",
+              "3431000029700000",
+              "1"
+            ],
+            [
+              "FirmwareVersionRelease",
+              "0",
+              "47"
+            ],
+            [
+              "_DownloadSize (compressed)",
+              "12,531,705 bytes (12.53 MB)",
+              "12,531,641 bytes (12.53 MB)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "trendforce-1q27-dram-rises-3-to-8-percent-as-nand-drops",
+    "title": "TrendForce Sees 1Q27 NAND Prices Drop Up to 8% While DRAM Climbs",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-29T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/trendforce-1q27-dram-rises-3-to-8-percent-as-nand-drops.jpg",
+    "imageAlt": "Close-up of dark silicon DRAM memory modules and black NAND flash microchips with gold contact pins on an anti-static tray",
+    "excerpt": "TrendForce's December 29 memory forecast projects conventional DRAM contract prices rising 3% to 8% sequentially in 1Q27 while NAND Flash flips into a 3% to 8% decline amid weak PC and phone demand and tighter U.S. export rules.",
+    "keyTakeaways": [
+      "TrendForce projects conventional DRAM contract prices will rise 3% to 8% quarter-over-quarter in 1Q27, moderating from earlier supercycle gains.",
+      "Overall NAND Flash contract prices are forecast to reverse downward by 3% to 8% QoQ in 1Q27 as oversupply builds.",
+      "Enterprise SSDs are expected to be the only NAND Flash category holding flat pricing, while NAND wafers face the steepest drops.",
+      "Tighter U.S. BIS export controls curbed Chinese cloud server procurement, prompting memory makers to redirect server DRAM allocations to North America."
+    ],
+    "body": [
+      "Memory and storage pricing will split sharply in the first quarter of 2027, according to a December 29 market forecast from TrendForce. The research firm projects conventional DRAM contract prices to climb 3% to 8% quarter-over-quarter in 1Q27, while overall NAND Flash contract prices reverse course and fall 3% to 8% sequentially as consumer electronics demand stalls and wafer oversupply builds.",
+      "For PC builders and smartphone shoppers, the divergence signals early relief on solid-state storage even as system memory stays elevated. TrendForce noted that sluggish end-market sales and high component inventories led PC OEMs to cut their 2027 shipment targets during 4Q26, shift toward lower-specification DRAM, and maintain conservative storage configurations. Combined with recent wafer price cuts from NAND suppliers, client SSD, eMMC, and UFS contract prices are all projected to decline sequentially in 1Q27.",
+      "Across the NAND market, enterprise SSDs are forecast to be the lone category holding flat quarter-over-quarter prices, supported by steady North American cloud procurement despite broader 2027 demand revisions. By contrast, NAND Flash wafers are expected to suffer the steepest sequential price drops of any storage category as module makers cut prices to clear elevated channel inventories.",
+      "DRAM pricing remains firmer largely because suppliers are shifting wafer capacity toward High Bandwidth Memory (HBM) and server DRAM. Even so, new U.S. Department of Commerce Bureau of Industry and Security (BIS) restrictions on advanced-node wafer starts and remote compute access have sharply curtailed server RDIMM procurement among Chinese cloud service providers and overseas neoclouds. Memory makers are redirecting those allocations to North American cloud buyers or holding inventory, which together with long-term agreement pricing caps limits conventional DRAM gains to 3% to 8%.",
+      "Within individual DRAM categories, TrendForce expects PC DRAM and graphics DRAM (including GDDR7) to post only marginal 1Q27 increases on thin transaction volumes, while mobile LPDDR4X and LPDDR5X continue edging upward despite lower smartphone build targets. Consumer DRAM is forecast to stay broadly flat as downward spot-market pressure offsets supplier reluctance to cut contract quotes, a trend hardware buyers can track alongside component cost shifts in GadgetQuant's Tech Economics coverage."
+    ],
+    "sources": [
+      {
+        "label": "TrendForce Press Center: DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward (Dec 29, 2026)",
+        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TrendForce 1Q27 memory and storage contract price outlook (QoQ). Source: TrendForce (December 29, 2026).",
+          "headers": [
+            "Memory Segment",
+            "1Q27 QoQ Outlook",
+            "Primary Market Driver"
+          ],
+          "rows": [
+            [
+              "Conventional DRAM (Overall)",
+              "+3% to +8%",
+              "HBM/server capacity shift, LTA caps"
+            ],
+            [
+              "PC & Graphics DRAM",
+              "Marginal increase",
+              "OEM target cuts, thin volumes"
+            ],
+            [
+              "Consumer DRAM",
+              "Broadly flat",
+              "Weak demand, spot price pressure"
+            ],
+            [
+              "NAND Flash (Overall)",
+              "-3% to -8%",
+              "2027 oversupply, weak consumer sales"
+            ],
+            [
+              "Enterprise SSD",
+              "Flat (stable)",
+              "North American CSP demand support"
+            ],
+            [
+              "Client SSD, eMMC & UFS",
+              "Sequential decline",
+              "OEM destocking, seasonal phone lull"
+            ],
+            [
+              "NAND Flash Wafers",
+              "Steepest decline",
+              "Module maker inventory clearance"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "iata-2027-power-bank-rules-ban-overhead-bins-and-100wh-plus-packs",
     "title": "IATA January 1 Flight Rules Cap Power Banks at 100Wh and Two Per Flyer",
     "category": "Battery Safety",
