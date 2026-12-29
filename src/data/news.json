@@ -31517,5 +31517,87 @@
         "url": "https://gadgetquant.com/news/itc-delays-samsung-galaxy-ring-and-oura-patent-rulings-into-may-2027/"
       }
     ]
+  },
+  {
+    "slug": "uk-regulator-tells-consumers-never-to-give-ai-agents-their-bank-logins",
+    "title": "UK Regulator Tells Consumers Never to Give AI Agents Their Bank Logins",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T13:01:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/uk-regulator-tells-consumers-never-to-give-ai-agents-their-b.jpg",
+    "imageAlt": "A hand holding a smartphone showing a padlock inside a chat bubble over a banking app, with a payment card face-down on a kitchen table",
+    "excerpt": "The UK's Financial Conduct Authority has warned people not to share banking passwords or login details with personal AI agents. Its new survey finds 1 in 8 adults would let an agent invest £100 for them without approving each trade.",
+    "keyTakeaways": [
+      "The FCA says consumers should never share banking passwords or login details with an AI agent, and should check what an agent can access and do without asking again.",
+      "In an FCA survey of 667 UK adults, 12% said they would let an AI agent invest £100 for them without approving every trade; 4% would do so with no limits at all.",
+      "About half would not let an agent move money between accounts (50%) or pay a bill or a friend (48%).",
+      "30% of 18 to 24-year-olds say they have already used a personal AI agent, against 16% of all adults, and almost a third of people would expect no protection if an agent lost them money."
+    ],
+    "body": [
+      "The UK's financial regulator has told consumers not to hand their banking passwords or login details to personal AI agents, the assistants that can act on a user's behalf by paying bills, making purchases or moving money, rather than just answering questions. The Financial Conduct Authority (FCA) issued the warning on December 29 alongside new research on how far people would trust such agents with their money.",
+      "The headline finding: asked to imagine they had £100 to invest, 12% of UK adults said they would be comfortable letting an AI agent invest it without approving every trade. Of those, 8% would want the agent to stay within limits they had set, and 4% would let it invest with no predefined limits or approval at all.",
+      "## Where people draw the line",
+      "Most people are more cautious once an agent can move money. Around 1 in 5 would let an agent recommend and carry out a financial action after giving their approval, such as switching a financial product (19%) or making a purchase (18%). But around half would not be comfortable letting an agent move money between their accounts (50%) or pay a bill or a friend (48%). The most popular benefit was saving time on research, cited by 34%.",
+      "Use is already higher among the young: 30% of 18 to 24-year-olds said they had used a personal AI agent, compared with 16% of all adults.",
+      "## Unclear protections",
+      "The FCA flagged confusion about what happens when an agent gets it wrong. Almost a third of respondents (32%) would not expect any protection if an AI agent made an investment that lost money, and another 18% did not know what protection might apply. The regulator said protections depend on the circumstances and the firms involved.",
+      "## What the FCA advises",
+      "The regulator's checklist is short. Start by using AI for research before letting it act. Understand which accounts and information an agent can reach and what it can do without asking again, and never share banking passwords or login details with it. Set clear limits, check important actions and know how to stop the agent or remove its access. Before connecting an agent to a financial account, check with the bank or provider whether agent access is allowed and what protections apply, and use the FCA Firm Checker to confirm any firm involved is authorised.",
+      "Sharing a password with an agent typically means handing it the same access the account holder has, with none of the limits a bank can attach to an approved connection. That is why the advice centres on permissions rather than on avoiding agents altogether.",
+      "The survey is small: research firm Attest polled 667 UK adults in December 2026 for the FCA, so the percentages carry a wider margin of error than a typical national poll. The FCA's longer guidance for consumers is on its Using personal AI agents page."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "AI agents could make managing your money easier, but there's a big difference between asking AI for help and giving it permission to act.",
+          "attribution": "Charlotte Clark",
+          "role": "Director of cross-cutting policy, Financial Conduct Authority"
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "What UK adults would let a personal AI agent do (% of adults)",
+          "categories": [
+            "Not comfortable: move money between accounts",
+            "Not comfortable: pay a bill or a friend",
+            "Comfortable: switch a financial product (with approval)",
+            "Comfortable: make a purchase (with approval)",
+            "Comfortable: invest £100 without approving each trade"
+          ],
+          "series": [
+            {
+              "name": "% of UK adults",
+              "data": [
+                50,
+                48,
+                19,
+                18,
+                12
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Attest survey of 667 UK adults for the FCA, fieldwork December 2026. Source: FCA press release, Dec 29, 2026."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCA: FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+      },
+      {
+        "label": "FCA: Using personal AI agents (consumer guidance)",
+        "url": "https://www.fca.org.uk/consumers/using-personal-ai-agents"
+      },
+      {
+        "label": "FCA Firm Checker",
+        "url": "https://www.fca.org.uk/consumers/fca-firm-checker"
+      }
+    ]
   }
 ]

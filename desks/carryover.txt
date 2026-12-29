@@ -8,4 +8,3 @@
 2026-12-18 00:27 CET | Micron fiscal Q1 2027 earnings (after US close Dec 17; guided ~$61.5B per scan) | Earnings story from investors.micron.com release: revenue, guidance, DRAM/NAND pricing impact on PC/phone memory; chart from release
 2026-12-18 00:27 CET | Booking.com ID-verification vendor breach (passport/ID scans + selfies) | Write only if Booking.com publishes a notice/statement or a readable reputable outlet (not NL Times/BleepingComputer, both 403) confirms; do not imply AU10TIX link unless confirmed
 2026-12-22 13:57 CET | AT&T FCC settlement ($15M Treasury + $120M security spend, per Reuters via 9to5Mac) | Add dated update to att-pays-59m story once an FCC release or readable primary confirms
-2026-12-29 04:57 CET | FCA warns consumers not to share bank logins with AI agents (Reuters Dec 29, blocked) | Write once fca.org.uk posts the release: 1 in 8 adults would let an agent invest GBP100 unchecked, open banking as safer route, HSBC agent ban
