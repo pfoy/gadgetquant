@@ -1,5 +1,372 @@
 [
   {
+    "slug": "asus-urges-retiring-239-laptop-models-over-cve-2026-137719",
+    "title": "ASUS Urges Owners to Retire 239 Laptops Over Unpatched CVE-2026-137719",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T21:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asus-urges-retiring-239-laptop-models-over-cve-2026-137719.jpg",
+    "imageAlt": "Close-up of an aging dark silver Windows clamshell laptop resting open on a wooden desk, focused on its brushed-metal palm rest and rectangular glass touchpad",
+    "excerpt": "ASUS published advisory ASUS-SA-26-052 warning owners of 239 legacy laptop models to stop using them because an End-of-Life touchpad driver flaw (CVE-2026-137719, CVSS 7.3) will not receive a security patch.",
+    "keyTakeaways": [
+      "ASUS advisory ASUS-SA-26-052 discloses CVE-2026-137719 (CVSS 4.0 score 7.3), a local privilege escalation bug in the legacy ASGCoInstaller touchpad driver component.",
+      "The NIST National Vulnerability Database lists 239 affected ASUS notebook models across the X, T, UX, K, N, P, TP, and legacy ROG families.",
+      "Because the touchpad driver package has reached End-of-Life, ASUS will not release a security patch and advises discontinuing use of affected models.",
+      "Owners who cannot immediately replace an affected laptop can check their System Model via msinfo32 and apply ASUS's ASGCoInstallerRemediation cleanup utility."
+    ],
+    "body": [
+      "ASUS is advising owners of 239 legacy laptop models to stop using the hardware after disclosing a high-severity local privilege escalation flaw in an End-of-Life touchpad driver package. Tracked as CVE-2026-137719 under bulletin ASUS-SA-26-052, the vulnerability carries a CVSS 4.0 base score of 7.3 and will never receive an official driver patch.",
+      "According to the NIST National Vulnerability Database entry and ASUS's security bulletin, the defect is an uncontrolled search path element (CWE-427) inside the ASGCoInstaller component bundled with older ASUS Touchpad and Smart Gesture driver packages. A local, low-privileged Windows account or user-level malware can plant a crafted library inside a user-writable installation staging directory, causing the driver installer to load it and execute arbitrary code with full SYSTEM privileges.",
+      "Because the driver package was marked unsupported-when-assigned, ASUS stated directly in its bulletin that it does not recommend continued use of affected legacy notebooks. The NVD record enumerates 239 specific model identifiers spanning budget X-series notebooks such as the X205TA, X453MA, X553MA, and X751MA, Transformer Book 2-in-1s including the T100TAF, T200TA, and T300CHI, older ZenBook UX303 and UX305 ultrabooks, ASUSPro P-series business laptops, and legacy gaming models.",
+      "Windows users who still operate an older ASUS notebook can verify whether their machine appears on the affected roster by pressing Win+R, running msinfo32, and comparing the System Model field against the CVE-2026-137719 NVD list. For households or organizations unable to retire impacted hardware immediately, ASUS distributes a stopgap cleanup archive (ASGCoInstallerRemediation.zip) through its support portal to strip the vulnerable installer files from disk, though retiring the unsupported hardware remains the vendor's primary recommendation.",
+      "The disclosure underscores how End-of-Life OEM utility drivers can turn otherwise functional older laptops into persistent local escalation targets even when Windows itself stays patched. Readers tracking active hardware and driver vulnerabilities across major PC makers can monitor federal exploitation alerts in the GadgetQuant CISA KEV vulnerability tracker."
+    ],
+    "sources": [
+      {
+        "label": "ASUS Security Advisory: ASUS-SA-26-052 Notice for ASUS Touchpad Driver (CVE-2026-137719)",
+        "url": "https://www.asus.com/security-advisory/"
+      },
+      {
+        "label": "NIST National Vulnerability Database: CVE-2026-137719",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137719"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ASUS Touchpad Driver Advisory Summary (ASUS-SA-26-052)",
+          "headers": [
+            "Attribute",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "CVE Identifier",
+              "CVE-2026-137719 (CWE-427)"
+            ],
+            [
+              "CVSS 4.0 Score",
+              "7.3 High (Local, Low Privileges)"
+            ],
+            [
+              "Affected Component",
+              "ASUS Touchpad ASGCoInstaller (EOL)"
+            ],
+            [
+              "Affected Scope",
+              "239 legacy ASUS laptop models"
+            ],
+            [
+              "Vendor Guidance",
+              "Retire hardware; optional cleanup tool"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "As this driver has reached End-of-Life, ASUS does not recommend continued use of the affected legacy laptop models.",
+          "attribution": "ASUS Security Advisory",
+          "role": "Bulletin ASUS-SA-26-052 (CVE-2026-137719)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "openssh-10-7-adds-post-quantum-signatures-and-faster-release-cycle",
+    "title": "OpenSSH 10.7 Adds Post-Quantum Signatures and Drops Ed25519 Default",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T21:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/openssh-10-7-adds-post-quantum-signatures-and-faster-release-cycle.jpg",
+    "imageAlt": "Close-up of dark steel data center server rack blades with blue and yellow fiber-optic patch cables and glowing amber and green network status LEDs",
+    "excerpt": "OpenSSH 10.7 shipped December 28, 2026 with post-quantum ML-DSA-87 composite signatures, a shift in ssh-keygen defaults to ECDSA NIST P-384, a compression deprecation warning, and faster releases driven by AI bug reports.",
+    "keyTakeaways": [
+      "OpenSSH 10.7 (portable version labeled 10.7p2 due to a tagging oversight, with identical 10.7p1 and 10.7p2 tarballs) released on December 28, 2026.",
+      "The release adds post-quantum composite ML-DSA-87 / ECDSA NIST P-384 signatures and certificates and switches ssh-keygen's default key type from ed25519 to ECDSA NIST P-384.",
+      "Maintainers warned that a future release will begin removing SSH compression support, starting by disabling it by default in sshd due to unfixable cryptographic flaws.",
+      "Citing a wave of AI-assisted security bug reports that are often independently rediscovered, OpenSSH will ship more frequent releases rather than batching fixes."
+    ],
+    "body": [
+      "The OpenSSH project released OpenSSH 10.7 on December 28, 2026, introducing post-quantum composite signatures, changing the default key algorithm generated by ssh-keygen, and announcing a faster release cadence in response to AI-assisted vulnerability hunting. Because of a packaging oversight, the portable release identifies itself as 10.7p2 instead of 10.7p1, though maintainers confirmed identical tarballs were published under both names and both git tags point to the exact same commit.",
+      "On the cryptography front, OpenSSH 10.7 adds support for post-quantum composite ML-DSA-87 paired with ECDSA NIST P-384 signatures and certificates (ssh-mldsa87-p384 and ssh-mldsa87-p384-cert) following draft-ietf-sshm-composite-sigs-01. At the same time, ssh-keygen now defaults to generating 384-bit ECDSA NIST P-384 keys instead of ed25519, while FIDO and U2F hardware security keys gain ES384 support (sk-ecdsa-sha2-nistp384@openssh.com) as a bridge until post-quantum FIDO tokens arrive.",
+      "Administrators also received two breaking-change warnings. First, a future OpenSSH release will begin removing SSH compression entirely, starting with disabling compression by default on the server side in sshd because cryptographic flaws tied to protocol-level compression cannot be reliably fixed. Second, OpenSSH 10.7 changes how ControlPath %C and %j tokens are calculated, meaning existing multiplexing sockets created by older versions will not match, and Linux sftp-server now blocks opening files on procfs by default.",
+      "In an unusual operational note at the top of the release announcement, OpenSSH maintainers said the project has received a surge of security bug reports produced or assisted by AI models. While many lacked real-world security impact, maintainers observed several cases where an AI-discovered bug was later independently found by another researcher, signaling that attackers can uncover the same flaws. As a result, OpenSSH will ship more frequent updates instead of holding fixes for scheduled batch releases.",
+      "The update also hardens command-line parsing by banning glob metacharacters in CLI hostnames and usernames, blocking shell metacharacters in multi-component ProxyJump chains, making KnownHostsCommand parse failures fatal, and downgrading portable LDNS DNSSEC integration to an experimental build flag. Linux, BSD, and macOS administrators managing internet-facing SSH servers should review automation scripts for ControlPath and compression dependencies ahead of distribution package rollouts."
+    ],
+    "sources": [
+      {
+        "label": "OpenSSH 10.7 Official Release Notes (Dec 28, 2026)",
+        "url": "https://www.openssh.org/txt/release-10.7"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "OpenSSH 10.7 Key Cryptographic and Policy Changes (Dec 28, 2026)",
+          "headers": [
+            "Area",
+            "Previous Behavior",
+            "OpenSSH 10.7 Change"
+          ],
+          "rows": [
+            [
+              "Post-Quantum Auth",
+              "No ML-DSA-87 composite",
+              "Adds ssh-mldsa87-p384 & certs"
+            ],
+            [
+              "ssh-keygen Default",
+              "ed25519",
+              "ECDSA NIST P-384"
+            ],
+            [
+              "FIDO / U2F Keys",
+              "P-256 and Ed25519",
+              "Adds ES384 (NIST P-384)"
+            ],
+            [
+              "SSH Compression",
+              "Supported in ssh/sshd",
+              "Deprecation notice; removal ahead"
+            ],
+            [
+              "Release Cadence",
+              "Batched scheduled cycles",
+              "More frequent security releases"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Given this, the OpenSSH team will, for now, be making more frequent releases to get bugfixes into users' hands more quickly rather than batching them until the next planned release.",
+          "attribution": "OpenSSH Development Team",
+          "role": "OpenSSH 10.7 Release Notes"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "wooting-100he-full-size-hall-effect-keyboard-targets-q3-2027-launch",
+    "title": "Wooting Reveals Full-Size 100HE Hall Effect Keyboard for Q3 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T21:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/wooting-100he-full-size-hall-effect-keyboard-targets-q3-2027-launch.jpg",
+    "imageAlt": "Angled studio photograph of a matte-black full-size 100 percent mechanical gaming keyboard with a right-side number pad and subtle white accent light bar on a dark desk mat",
+    "excerpt": "Wooting officially announced the full-size Wooting 100HE Hall Effect keyboard on December 29, 2026, opening early-access applications for 25 testers through January 5 ahead of a planned Q3 2027 Founders' launch.",
+    "keyTakeaways": [
+      "Wooting announced the Wooting 100HE on December 29, 2026 as the full-size Hall Effect successor to the nearly six-year-old Wooting Two HE.",
+      "The keyboard is currently in the Design Validation Test (DVT) phase, where near-final hardware samples undergo testing before tooling is locked.",
+      "Wooting opened applications from December 29, 2026 to January 5, 2027 to select 25 community testers to receive early units and post feedback in a public-read Discord channel.",
+      "Mass production and an official Founders' campaign are targeted for Q3 2027."
+    ],
+    "body": [
+      "Wooting officially unveiled the Wooting 100HE on December 29, 2026, confirming a modern full-size successor to its nearly six-year-old Wooting Two HE analog gaming keyboard. After focusing recent releases on compact 60 percent boards, two 80HE iterations, and the Wooting UwU keypad, the Dutch peripheral maker says the 100HE restores a standard 100 percent layout with a full number pad and navigation cluster.",
+      "Rather than waiting for final retail stock, Wooting announced the 100HE while the hardware is in the Design Validation Test (DVT) stage. At DVT, engineering samples are close to final production form, allowing Wooting to evaluate acoustics, switch feel, and firmware behavior while still retaining room to make small mechanical tweaks before mass-production tooling is locked.",
+      "To gather day-to-day testing data during that window, Wooting opened an early-access community program running from December 29, 2026 through January 5, 2027. The company will pick 25 applicants to receive early 100HE test units and share daily feedback alongside Wooting engineers inside a dedicated Discord channel that anyone in the public can read.",
+      "Wooting has not published final retail pricing or complete switch specifications yet, promising regular development updates on the 100HE product page over the coming months. Under the current schedule, the 100HE is expected to enter mass production in Q3 2027, kicking off with a Founders' campaign at the start of the quarter.",
+      "For PC gamers and workstation users who want rapid-trigger magnetic Hall Effect switches without giving up a numeric keypad, the 100HE fills a long-standing gap in Wooting's lineup. Buyers weighing whether to wait for Q3 2027 or pick up an existing 80HE can track peripheral launch timelines and hardware comparisons across GadgetQuant's Devices & Gaming desk."
+    ],
+    "sources": [
+      {
+        "label": "Wooting Official Blog: The Wooting 100HE is coming (Dec 29, 2026)",
+        "url": "https://wooting.io/post/the-wooting-100he-is-coming"
+      },
+      {
+        "label": "Wooting 100HE Official Product Page",
+        "url": "https://wooting.io/wooting-100he"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Wooting 100HE Confirmed Development Roadmap",
+          "items": [
+            {
+              "date": "Dec 29, 2026",
+              "title": "Official Reveal and DVT Phase Confirmed",
+              "detail": "Wooting announces the 100HE as the full-size successor to the Wooting Two HE and opens early-access tester applications."
+            },
+            {
+              "date": "Jan 5, 2027",
+              "title": "Early-Access Application Cutoff",
+              "detail": "Applications close to select 25 community testers who will receive near-final DVT samples and post in a public-read Discord channel."
+            },
+            {
+              "date": "Early Q3 2027",
+              "title": "Founders' Campaign Launch",
+              "detail": "Wooting plans to open initial orders via its Founders' campaign as final production readiness wraps up."
+            },
+            {
+              "date": "Q3 2027",
+              "title": "Mass Production Target",
+              "detail": "Full-scale manufacturing targeted following DVT community feedback and final hardware lock."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "aws-raises-nvidia-b200-capacity-block-rates-10-percent-jan-7",
+    "title": "AWS Raises Nvidia B200 Capacity Block Rates 10% Starting January 7",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-29T21:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/aws-raises-nvidia-b200-capacity-block-rates-10-percent-jan-7.jpg",
+    "imageAlt": "Open high-density cloud AI compute server chassis on an antistatic engineering workbench showing liquid-cooled GPU accelerator modules and copper heatpipes",
+    "excerpt": "Amazon Web Services is raising EC2 Capacity Block hourly rates for Nvidia B200 instances by 10% to $15.629 per GPU ($125.032 per 8-GPU node) on January 7, 2027 across most global regions.",
+    "keyTakeaways": [
+      "Effective January 7, 2027, AWS is increasing EC2 Capacity Block hourly rates for P6-B200 instances to $15.629 per accelerator across all available regions except Mumbai and Hyderabad.",
+      "For standard US and European regions currently priced at $14.208 per GPU ($113.666 per 8-GPU p6-b200.48xlarge), the move represents an exact 10.0% hike to $125.032 per instance-hour.",
+      "AWS GovCloud US-East and US-West P6-B200 rates rise 5.6% from $14.801 per GPU ($118.404 per instance-hour) to match the $15.629 per-GPU rate.",
+      "All other Capacity Block instance families, On-Demand rates, and Savings Plans remain unchanged, while AWS has also excluded new Capacity Block and Flexible Training Plan offerings launched from December 1, 2026 from enterprise volume discounts."
+    ],
+    "body": [
+      "Amazon Web Services is raising hourly reservation rates for its Nvidia Blackwell B200 cloud servers by 10 percent starting January 7, 2027. According to a pricing update posted on the official Amazon EC2 Capacity Blocks for ML pricing page, per-accelerator rates for p6-b200.48xlarge instances will climb to $15.629 per GPU-hour across every available AWS Region except Asia Pacific (Mumbai) and Asia Pacific (Hyderabad).",
+      "In major commercial hubs including US East (Ohio, Northern Virginia, and the Atlanta Local Zone), US West (Oregon), Europe (Stockholm), and Europe (Paris), AWS currently charges $14.208 per B200 GPU-hour, or $113.666 per hour for an eight-GPU p6-b200.48xlarge node. At $15.629 per accelerator, a full eight-GPU node increases by $11.366 per hour to $125.032, adding $272.78 per day for a single reserved server.",
+      "AWS GovCloud (US-East) and AWS GovCloud (US-West), which currently carry a higher $14.801 per-GPU ($118.404 per instance) baseline, will also converge at $15.629 per GPU-hour on January 7, a 5.6 percent increase. Mumbai and Hyderabad stay at the existing $14.208 per-GPU ($113.666 per instance) rate, and AWS confirmed that all other EC2 Capacity Blocks, On-Demand rates, and Savings Plans remain unchanged, leaving eight-GPU Nvidia H100 p5.48xlarge reservations at $47.757 per hour ($5.970 per GPU).",
+      "AWS updates Capacity Block reservation pricing monthly based on supply and demand, and the Blackwell rate hike coincides with tighter discounting rules for large cloud buyers. Industry reports note AWS also added newer EC2 Capacity Blocks and SageMaker Flexible Training Plans launched on or after December 1, 2026 to its Ineligible Services list, preventing corporate customers from applying pre-negotiated enterprise spend discounts to fresh bookings on latest-generation accelerators.",
+      "Higher cloud rental costs for Blackwell silicon reinforce the tight supply and high margin structure across AI hardware infrastructure heading into 2027. Teams comparing cloud GPU rental economics against owned hardware or tracking semiconductor financial filings can explore quarterly silicon revenue and margin trends in GadgetQuant's Tech Economics tracker."
+    ],
+    "sources": [
+      {
+        "label": "Amazon Web Services: Amazon EC2 Capacity Blocks for ML Pricing (Official P6-B200 Update)",
+        "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AWS EC2 Capacity Blocks P6-B200 Pricing Change (Effective Jan 7, 2027)",
+          "headers": [
+            "Region Group",
+            "Current / GPU",
+            "Jan 7 / GPU",
+            "8x B200 Node",
+            "Change"
+          ],
+          "rows": [
+            [
+              "US East, US West, EU (Stockholm/Paris)",
+              "$14.208/hr",
+              "$15.629/hr",
+              "$125.032/hr",
+              "+10.0%"
+            ],
+            [
+              "AWS GovCloud (US-East, US-West)",
+              "$14.801/hr",
+              "$15.629/hr",
+              "$125.032/hr",
+              "+5.6%"
+            ],
+            [
+              "Asia Pacific (Mumbai, Hyderabad)",
+              "$14.208/hr",
+              "$14.208/hr",
+              "$113.666/hr",
+              "0.0%"
+            ],
+            [
+              "Reference: p5.48xlarge (8x H100)",
+              "$5.970/hr",
+              "$5.970/hr",
+              "$47.757/hr",
+              "Unchanged"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ontario-bans-hallway-ebike-charging-jan-1-after-140-toronto-fires",
+    "title": "Ontario Bans Hallway E-Bike Charging Jan 1 After 140 Toronto Fires",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-29T21:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ontario-bans-hallway-ebike-charging-jan-1-after-140-toronto-fires.jpg",
+    "imageAlt": "Commuter electric bicycle with a black downtube lithium-ion battery pack parked in a narrow apartment building hallway beside a wall outlet and closed stairwell fire door",
+    "excerpt": "Ontario Regulation 382/26 takes effect January 1, 2027, banning e-bike and e-scooter charging or storage in residential hallways and lobbies after Toronto Fire Services logged a record 140-plus lithium-ion fires in 2026.",
+    "keyTakeaways": [
+      "Amendments to the Ontario Fire Code under Ontario Regulation 382/26 take effect January 1, 2027 across the province.",
+      "Charging, parking, or storing lithium-ion e-bikes, e-scooters, or standalone packs is banned in residential public corridors, exit-access lobbies, and fire exits.",
+      "Individual apartment or condo interiors and motorized wheelchairs or medical mobility scooters are exempt from the hallway storage ban.",
+      "The rules arrive after Toronto Fire Chief Jim Jessop reported over 140 lithium-ion battery fires in 2026, resulting in one fatality, dozens of injuries, and room flashovers in under 90 seconds."
+    ],
+    "body": [
+      "Strict province-wide lithium-ion battery rules under Ontario Regulation 382/26 take effect January 1, 2027, barring residents from charging, parking, or storing e-bikes, e-scooters, and standalone battery packs in apartment hallways, exit-access lobbies, and fire exits. The Ontario Fire Code overhaul arrives days after Toronto Fire Services confirmed a record surge of more than 140 lithium-ion battery fires across the city in 2026.",
+      "Toronto Fire Chief Jim Jessop described lithium-ion battery blazes as the city's biggest evolving public fire safety risk, citing a roughly 200 percent increase in incidents over recent years. CityNews and CTV News reported that Toronto's 2026 fires caused one fatality and dozens of serious injuries, with fire officials warning that damaged, uncertified, or modified micromobility packs can push a residential room into flashover in less than 90 seconds, cutting off escape routes.",
+      "Under the amended Ontario Fire Code, the corridor, lobby, and exit ban applies specifically to powered micromobility devices and their lithium-ion packs in shared multi-residential common areas. Individual dwelling units remain exempt from the storage prohibition, and the regulation explicitly exempts motorized wheelchairs and motorized medical mobility scooters so accessibility devices are unaffected.",
+      "Beyond hallway storage, Ontario Regulation 382/26 introduces binding safety rules for all lithium-ion batteries in residential settings. Owners must charge and operate batteries strictly under manufacturer instructions, following the stricter standard if device and battery manuals conflict. Modifying or reconditioning battery packs without explicit manufacturer approval is banned, failing packs showing swelling, leaks, strange odors, or overheating must be disposed of promptly through hazardous waste channels, and commercial e-bike repair, recycling, or mass charging inside residential buildings is prohibited.",
+      "Municipal fire chiefs in Toronto continue pressing Canada's federal government for mandatory national certification and import testing standards on lithium-ion packs. Riders and apartment residents checking whether their power banks, e-bikes, or chargers are subject to active North American recalls can look up affected models in the GadgetQuant battery recall tracker."
+    ],
+    "sources": [
+      {
+        "label": "Ontario e-Laws: Ontario Regulation 382/26 (Fire Code Lithium-Ion Battery Amendments)",
+        "url": "https://www.ontario.ca/laws/regulation/r26382"
+      },
+      {
+        "label": "CityNews Toronto: Toronto sets new record for lithium-ion battery fires in 2026",
+        "url": "https://toronto.citynews.ca/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Ontario Fire Code Lithium-Ion Rules (O. Reg. 382/26, Effective Jan 1, 2027)",
+          "headers": [
+            "Rule Area",
+            "Requirement or Restriction",
+            "Key Exemption"
+          ],
+          "rows": [
+            [
+              "Common Areas",
+              "No e-bike/e-scooter charging or storage in hallways, lobbies, exits",
+              "Motorized wheelchairs & medical scooters"
+            ],
+            [
+              "Private Units",
+              "Hallway storage ban does not apply inside individual units",
+              "Must still follow manufacturer charging rules"
+            ],
+            [
+              "Modifications",
+              "Modifying or reconditioning packs prohibited without OEM approval",
+              "None for unapproved DIY packs"
+            ],
+            [
+              "Damaged Packs",
+              "Swollen, leaking, or hot batteries require prompt hazmat disposal",
+              "None"
+            ],
+            [
+              "Commercial Use",
+              "No commercial e-bike repair, sales, or bulk charging in residences",
+              "Existing sites must notify fire officials"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "samsung-brings-fda-cleared-hearing-aid-to-galaxy-buds3-and-buds4-pro",
     "title": "Samsung Adds FDA-Cleared Hearing Aid Mode to Galaxy Buds3 and 4 Pro",
     "category": "Devices & Gaming",
