@@ -1,5 +1,355 @@
 [
   {
+    "slug": "iata-2027-power-bank-rules-ban-overhead-bins-and-100wh-plus-packs",
+    "title": "IATA January 1 Flight Rules Cap Power Banks at 100Wh and Two Per Flyer",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-29T06:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/iata-2027-power-bank-rules-ban-overhead-bins-and-100wh-plus-.jpg",
+    "imageAlt": "Matte black lithium-ion power bank and USB-C cable inside an open carry-on bag stowed under an airplane passenger seat",
+    "excerpt": "The 68th edition of the IATA Dangerous Goods Regulations takes effect January 1, 2027, banning power banks over 100Wh even with airline approval, capping flyers at two packs, and barring overhead bin storage and in-flight charging.",
+    "keyTakeaways": [
+      "Starting January 1, 2027, the IATA DGR 68th edition separates power banks from general spare batteries and caps them strictly at 100Wh.",
+      "The previous 100Wh to 160Wh airline pre-approval exception is eliminated for passenger power banks, effectively barring most 30,000mAh packs.",
+      "Passengers and crew are limited to a maximum of two power banks for personal use, carried strictly in cabin baggage and never checked luggage.",
+      "Power banks cannot be stored in overhead bins, cannot charge devices during flight, and cannot be recharged from in-seat aircraft power ports."
+    ],
+    "body": [
+      "Air passengers traveling on commercial flights face stricter global lithium-ion battery rules starting January 1, 2027, when the 68th edition of the International Air Transport Association (IATA) Dangerous Goods Regulations takes effect. Built on safety baselines from the International Civil Aviation Organization (ICAO), the update carves power banks out of the broader spare-battery category and imposes a hard 100 watt-hour (Wh) ceiling across passenger flights.",
+      "The biggest change for laptop and multi-device travelers is the elimination of airline pre-approval for oversized portable chargers. Previously, many carriers permitted travelers to request advance approval for lithium-ion packs rated between 100Wh and 160Wh. Under the January 1 rules, any power bank above 100Wh is barred outright from passenger aircraft, and each traveler is limited to at most two power banks for personal use. Regular spare lithium batteries remain under a separate allowance of up to 18 cells without operator approval, but external power banks stay capped at two.",
+      "Travelers whose power banks only list milliamp-hours (mAh) rather than watt-hours need to check capacity before reaching airport security. Multiplying mAh by the standard 3.7-volt nominal cell rating and dividing by 1,000 shows that a 20,000mAh pack equals roughly 74Wh and remains compliant, whereas a 30,000mAh pack reaches about 111Wh and is now prohibited. Devices with faded, missing, or illegible capacity labels risk confiscation at screening checkpoints or boarding gates.",
+      "Cabin handling rules also tighten to prevent uncontained thermal runaway fires. Power banks remain strictly banned from checked luggage and must now be kept out of overhead storage bins so flight crews can spot smoke or heat immediately. Flyers must stow packs under the seat in front of them, inside a seat-back pocket, or on their person, with terminals protected against short circuits in individual pouches or original packaging.",
+      "Passengers are also prohibited from plugging phones or tablets into power banks during flights and from recharging power banks using in-seat USB ports or AC outlets. Because national aviation regulators and individual airlines can layer additional carrier-specific restrictions on top of IATA's baseline, flyers should verify both label legibility and watt-hour limits before packing for 2027 travel, and check GadgetQuant's battery safety recall tracker to ensure their portable charger is not subject to an active fire recall."
+    ],
+    "sources": [
+      {
+        "label": "IATA Dangerous Goods Regulations: Lithium Batteries",
+        "url": "https://www.iata.org/en/programs/cargo/dangerous-goods/lithium-batteries/"
+      },
+      {
+        "label": "IATA Dangerous Goods Regulations (DGR) Program Overview",
+        "url": "https://www.iata.org/en/programs/cargo/dangerous-goods/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "IATA DGR 68th Edition passenger power bank rules effective January 1, 2027. Source: IATA Dangerous Goods Regulations.",
+          "headers": [
+            "Rule",
+            "Previous Policy",
+            "Jan 1, 2027 Rule",
+            "Traveler Check"
+          ],
+          "rows": [
+            [
+              "Capacity Cap",
+              "100Wh (100-160Wh w/ approval)",
+              "Strict 100Wh max",
+              "30,000mAh (~111Wh) banned"
+            ],
+            [
+              "Quantity Limit",
+              "Grouped w/ spare batteries",
+              "Max 2 power banks",
+              "Excess confiscated at gate"
+            ],
+            [
+              "Cabin Storage",
+              "Carry-on (bins allowed)",
+              "Under seat / pocket only",
+              "No overhead bin storage"
+            ],
+            [
+              "In-Flight Use",
+              "Carrier-dependent",
+              "Charging & recharging banned",
+              "No seat-port pass-through"
+            ],
+            [
+              "Checked Bags",
+              "Prohibited",
+              "Prohibited",
+              "Carry-on cabin bag only"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Sevenethics, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:18650_and_21700_lithium_ion_battery_cell.jpg"
+    }
+  },
+  {
+    "slug": "citrix-endpoint-management-cloud-breach-via-cve-2026-90436",
+    "title": "Citrix Urges Cloud Credential Reset After CVE-2026-90436 Data Breach",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T06:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/citrix-endpoint-management-cloud-breach-via-cve-2026-90436.jpg",
+    "imageAlt": "Enterprise server rack with glowing Ethernet status lights and a managed smartphone on a data center diagnostic cart",
+    "excerpt": "Citrix disclosed a December 24 breach of its Endpoint Management Cloud service via the CVSS 9.8 Apache Axis flaw CVE-2026-90436 and urged every cloud customer to rotate directory passwords, API tokens, and Apple device certificates.",
+    "keyTakeaways": [
+      "An attacker breached Citrix Endpoint Management Cloud production servers on December 24, 2026, exploiting CVE-2026-90436 (CVSS 9.8 Critical).",
+      "CISA added CVE-2026-90436 to its Known Exploited Vulnerabilities catalog on November 18, 2026, with a three-day federal patch deadline of November 21.",
+      "Citrix rebuilt compromised cloud infrastructure but warned all CEM Cloud customers to treat every stored credential, token, and certificate as exposed.",
+      "Self-hosted XenMobile Server administrators must immediately apply the 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix."
+    ],
+    "body": [
+      "Citrix disclosed on December 28, 2026, that an unauthorized actor breached the production environment of its Citrix Endpoint Management (CEM) Cloud service four days earlier on December 24 and copied customer databases, backup files, and service credentials. Although Citrix cut off attacker access, rebuilt the affected servers on clean infrastructure, and directly notified impacted organizations, the company warned all CEM Cloud customers to rotate every stored secret as a precaution.",
+      "The intrusion stemmed from CVE-2026-90436, a CVSS 3.1 9.8 Critical unauthenticated remote code execution vulnerability in legacy Apache Axis 1.x SOAP libraries. According to the National Vulnerability Database, inbound SOAP fault messages containing crafted exceptionName and data elements trigger unsafe class instantiation before authentication handlers execute. CISA had already placed CVE-2026-90436 in its Known Exploited Vulnerabilities catalog on November 18, 2026, with an emergency three-day federal remediation deadline of November 21, meaning the cloud breach occurred 36 days after active exploitation was publicly confirmed.",
+      "Because Citrix Endpoint Management administers corporate smartphones, tablets, and laptops, the exposed records reach deep into connected enterprise identity infrastructure. Citrix said compromised data may include employee names, email addresses, mobile phone numbers, device inventory and location histories, gateway settings, and Active Directory or Microsoft Entra ID configurations. Citrix explicitly stated it is treating every configured password, API key, access token, and certificate as exposed even if stored in encrypted form.",
+      "Cloud administrators are urged to execute five remediation steps immediately: rotate all API keys and Apple Volume Purchase Program (VPP) and Device Enrollment Program (DEP) tokens; renew Apple Push Notification service (APNs) certificates under the exact same Apple ID to avoid forcing mass device re-enrollment; reset Active Directory and Microsoft Entra ID service accounts including LDAP bind passwords; change corporate Wi-Fi and VPN passwords pushed through CEM device policies; and audit all enrolled devices and admin accounts created since December 24.",
+      "Organizations running self-hosted XenMobile Server deployments face active exploitation of the same Apache Axis flaw under Citrix Security Advisory CTX697472. Self-hosted teams should install the XenMobile Server 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix without delay and monitor GadgetQuant's CISA KEV tracker for related enterprise mobility advisories."
+    ],
+    "sources": [
+      {
+        "label": "Citrix Tech Zone: Notice of Security Incident (CEM Cloud Service)",
+        "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+      },
+      {
+        "label": "NVD: CVE-2026-90436 Detail (Apache Axis 1.x RCE)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436"
+      },
+      {
+        "label": "CISA Known Exploited Vulnerabilities Catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "CVE-2026-90436 to Citrix Cloud Breach Timeline",
+          "items": [
+            {
+              "date": "Nov 6, 2026",
+              "title": "NVD publishes CVE-2026-90436 (CVSS 9.8 Critical)",
+              "detail": "Apache Axis 1.x unsafe SOAP fault deserialization flaw disclosed as unauthenticated RCE."
+            },
+            {
+              "date": "Nov 18, 2026",
+              "title": "CISA adds CVE-2026-90436 to KEV catalog",
+              "detail": "Active exploitation confirmed; federal agencies given an emergency 3-day window."
+            },
+            {
+              "date": "Nov 21, 2026",
+              "title": "Federal KEV remediation deadline passes",
+              "detail": "Binding Operational Directive 22-01 patch deadline expires for federal civilian agencies."
+            },
+            {
+              "date": "Dec 24, 2026",
+              "title": "Attacker breaches Citrix Endpoint Management Cloud",
+              "detail": "Intruder exploits CVE-2026-90436, copying customer databases, backups, and service credentials."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Citrix discloses breach and urges global secret rotation",
+              "detail": "All CEM Cloud customers advised to rotate AD/Entra passwords, VPP/DEP tokens, APNs certs, and Wi-Fi/VPN keys."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "CVE-2026-90436 KEV status and XenMobile Server patch targets. Source: CISA KEV, NVD, Citrix CTX697472.",
+          "headers": [
+            "Item",
+            "Detail",
+            "Required Action"
+          ],
+          "rows": [
+            [
+              "CVE-2026-90436",
+              "CVSS 3.1 9.8 Critical (Apache Axis 1.x)",
+              "KEV Added 2026-11-18 / Due 2026-11-21"
+            ],
+            [
+              "CEM Cloud Service",
+              "Rebuilt on clean infrastructure by Citrix",
+              "Rotate all tokens, certs, LDAP & VPN keys"
+            ],
+            [
+              "XenMobile 10.15",
+              "Self-hosted on-premises servers",
+              "Apply 10.15 Rolling Patch 15 Hotfix"
+            ],
+            [
+              "XenMobile 10.16",
+              "Self-hosted on-premises servers",
+              "Apply 10.16 Rolling Patch 10 Hotfix"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Mike Beltzner, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:312_Adelaide_Street_-_6th_floor_server_room_(5278379952).jpg"
+    }
+  },
+  {
+    "slug": "armsx2-3-1-adds-dual-screen-layouts-for-87-ps2-games-on-android",
+    "title": "ARMSX2 3.1 Brings Dual-Screen DS-Style Layouts to 87 PS2 Android Games",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T06:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/armsx2-3-1-adds-dual-screen-layouts-for-87-ps2-games-on-andr.jpg",
+    "imageAlt": "Dual-screen clamshell portable gaming handheld running a 3D racing game on the top screen and a live speedometer HUD on the bottom screen",
+    "excerpt": "Released December 27 on GitHub, ARMSX2 version 3.1 offloads live maps, inventories, and telemetry dashboards to the secondary display of dual-screen Android handhelds across 87 PlayStation 2 titles.",
+    "keyTakeaways": [
+      "ARMSX2 3.1 launched on GitHub on December 27, 2026, adding Nintendo DS-style dual-screen layouts for 87 PlayStation 2 games.",
+      "Targeted at dual-screen Android handhelds such as the AYN Thor, Retroid Pocket Duo, and Anbernic RG DDS, the second display renders live maps, health, ammo, and party status.",
+      "Custom panels extract original artwork, fonts, and icons directly from game discs rather than displaying generic text overlays.",
+      "Version 3.1 also rebases onto the PCSX2 2.7 core with native ARM64 recompiler gains, frame-generation stutter fixes, and improved 30 FPS pacing."
+    ],
+    "body": [
+      "The developers of ARMSX2, the ARM64-focused Android fork of PlayStation 2 emulator PCSX2, released version 3.1 on GitHub on December 27, 2026, introducing Nintendo DS-style dual-screen layouts across 87 PS2 games. Built by contributors bmdhacks and jpolo1224, the update turns the growing wave of dual-screen Android gaming handhelds into dedicated second-screen companions for classic console libraries.",
+      "On supported hardware such as the AYN Thor, Retroid Pocket Duo, and Anbernic RG DDS, ARMSX2 3.1 reads live game state and offloads HUD elements including maps, health bars, ammunition counters, speedometers, and party status onto the lower display. Moving telemetry and inventory screens off the main panel leaves the primary display unobstructed while keeping critical stats visible without pausing gameplay.",
+      "Rather than rendering generic black-and-white stat boxes, ARMSX2 3.1 draws each secondary screen using fonts, icons, and interface artwork extracted directly from the user's PS2 game disc. Gran Turismo 4 gains a live racing dashboard complete with tachometer, gear indicator, fuel gauge, pedal inputs, and track map; Resident Evil 4 keeps the attache case inventory visible beside the action; Persona 4 tracks social links; Final Fantasy X previews the next 12 combat turns; and open-world games including Grand Theft Auto: San Andreas, The Godfather, and Shadow of the Colossus display large zoomable maps.",
+      "A quick-access corner toggle lets players hide or swap secondary panels on the fly or switch the bottom display to emulator utilities such as save states, fast-forward, pause, and screenshot capture. Because the panels hook directly into game memory per title, the feature works automatically once a supported disc image boots on a two-display Android device.",
+      "Beyond dual-screen layouts, ARMSX2 3.1 rebases the emulator onto the newer PCSX2 2.7 upstream core. The release includes native ARM64 recompiler optimizations, fixes for frame-generation stutter, smoother pacing in 30 FPS titles, and cleaner memory card state handling. Android handheld owners can download the signed 3.1 release directly from the ARMSX2 GitHub repository."
+    ],
+    "sources": [
+      {
+        "label": "ARMSX2 3.1 Official Release Notes (GitHub)",
+        "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/3.1"
+      },
+      {
+        "label": "Android Authority: ARMSX2 3.1 Dual-Screen PS2 Update",
+        "url": "https://www.androidauthority.com/armsx2-3-1-dual-screen-ps2-games-3750449/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Notable dual-screen PS2 panels included in ARMSX2 3.1 (87 titles supported). Source: ARMSX2 3.1 GitHub Release.",
+          "headers": [
+            "PS2 Title",
+            "Second-Screen Layout",
+            "Live Game Data Shown"
+          ],
+          "rows": [
+            [
+              "Gran Turismo 4",
+              "Interactive race dashboard",
+              "RPM, gear, fuel, pedals, track map"
+            ],
+            [
+              "Resident Evil 4",
+              "Persistent attache case",
+              "Live weapon & item inventory grid"
+            ],
+            [
+              "Final Fantasy X",
+              "Combat turn tracker",
+              "Next 12 turn-order slots & party HP"
+            ],
+            [
+              "Persona 4",
+              "Social Link & status view",
+              "Active social links & party metrics"
+            ],
+            [
+              "GTA: San Andreas",
+              "Zoomable city map",
+              "Live player position & radar overlay"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: TomasVial, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Anbernic_RG40XX.jpg"
+    }
+  },
+  {
+    "slug": "dolphin-2612-fixes-snapdragon-adreno-graphics-and-adds-android-hotkeys",
+    "title": "Dolphin 2612 Fixes Snapdragon Graphics Bugs and Adds Android Hotkeys",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T06:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/dolphin-2612-fixes-snapdragon-adreno-graphics-and-adds-andro.jpg",
+    "imageAlt": "Modern Android smartphone mounted in a telescoping mobile game controller running a 3D adventure game on a slate desk",
+    "excerpt": "Dolphin Emulator Release 2612 resolves Qualcomm Snapdragon Adreno color corruption at roughly a 2 percent performance cost, adds physical controller hotkeys on Android, unlocks non-Adreno custom GPU drivers, and ships official Linux AppImages.",
+    "keyTakeaways": [
+      "Dolphin 2612 implements a workaround for color and graphics corruption on Qualcomm Snapdragon Adreno GPUs, including Snapdragon 8 Elite devices, with roughly a 2 percent performance cost.",
+      "Android players gain global hotkey bindings for physical gamepads and keyboards, enabling quick fast-forward, save-state, and screenshot triggers.",
+      "Custom graphics driver loading on Android is no longer restricted to Adreno GPUs, expanding driver flexibility to additional mobile chipsets.",
+      "The release also adds CPU JIT stutter reductions, lightweight CRT shaders (crt-pi and crt-lottes-fast), GBA audio routing, and official Linux AppImage builds."
+    ],
+    "body": [
+      "The Dolphin Emulator project published its Release 2612 Progress Report on December 25, 2026, shipping a targeted set of fixes for Android gamers running GameCube and Wii titles on flagship Qualcomm hardware. Most notably, version 2612 introduces an active workaround for a long-running color and rendering corruption bug on Snapdragon Adreno GPUs, an issue that had heavily affected recent Snapdragon 8 Elite smartphones and handhelds.",
+      "Rather than waiting for proprietary mobile GPU driver updates from device vendors, Dolphin's developers engineered a renderer workaround that clears the visual artifacts at roughly a 2 percent performance cost. On Snapdragon 8 Elite and similar high-clock mobile silicon, that small overhead is easily absorbed while restoring accurate shading and textures across affected 3D titles.",
+      "Dolphin 2612 also delivers two long-requested Android usability upgrades. First, the mobile app now supports global hotkey mapping for physical gamepads and keyboards, letting users assign actions such as fast-forward, pause, or screenshot capture to controller buttons or key combos without opening the touch menu. Touchscreen-only hotkey buttons are not included in this release. Second, Dolphin lifted its restriction limiting custom Vulkan graphics driver injection exclusively to Adreno GPUs, opening custom driver loading to compatible non-Adreno Android chipsets.",
+      "Under the hood, Release 2612 bundles extensive CPU Just-In-Time (JIT) recompiler optimizations aimed at trimming frame-time stutters during heavy gameplay transitions. Retro enthusiasts also receive two lightweight CRT post-processing shaders, crt-pi and crt-lottes-fast, alongside new Game Boy Advance link audio routing options and RetroAchievements sound alerts.",
+      "For desktop Linux users, Dolphin 2612 marks the arrival of official Linux AppImage packages, simplifying portable installations across distributions without relying on third-party repositories or Flatpak sandboxing. Android, Windows, macOS, and Linux builds of Release 2612 are available now through the official Dolphin website."
+    ],
+    "sources": [
+      {
+        "label": "Dolphin Emulator Progress Report: Release 2612",
+        "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
+      },
+      {
+        "label": "Android Authority: Dolphin 2612 Snapdragon Graphics Fix",
+        "url": "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Major upgrades in Dolphin Emulator Release 2612. Source: Dolphin Progress Report (Dec 25, 2026).",
+          "headers": [
+            "Feature / Fix",
+            "Platform",
+            "Technical Impact"
+          ],
+          "rows": [
+            [
+              "Adreno Graphics Workaround",
+              "Android (Snapdragon)",
+              "Fixes 8 Elite color corruption (~2% perf cost)"
+            ],
+            [
+              "Global Physical Hotkeys",
+              "Android",
+              "Maps fast-forward & screenshots to gamepads"
+            ],
+            [
+              "Expanded Custom Drivers",
+              "Android",
+              "Unlocks custom GPU drivers beyond Adreno"
+            ],
+            [
+              "Lightweight CRT Shaders",
+              "All Platforms",
+              "Adds crt-pi and crt-lottes-fast filters"
+            ],
+            [
+              "Official AppImage Builds",
+              "Linux",
+              "Portable distribution-agnostic desktop package"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: C.M.B., CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ps1,_gamecube,_and_controllers.jpg"
+    }
+  },
+  {
     "slug": "papercut-ng-mf-26-0-8-patches-exploited-cvss-9-2-rce-chain",
     "title": "Urgent PaperCut 26.0.8 Release Stops Active CVSS 9.2 Print Attacks",
     "category": "Device Security",
