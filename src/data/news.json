@@ -1,5 +1,320 @@
 [
   {
+    "slug": "papercut-ng-mf-26-0-8-patches-exploited-cvss-9-2-rce-chain",
+    "title": "Urgent PaperCut 26.0.8 Release Stops Active CVSS 9.2 Print Attacks",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/papercut-ng-mf-26-0-8-patches-exploited-cvss-9-2-rce-chain.jpg",
+    "imageAlt": "Commercial office multifunction network printer beside a server rack cabinet with glowing Ethernet activity LEDs",
+    "excerpt": "PaperCut issued emergency NG and MF updates 26.0.8 and 25.0.15 on December 29 to block an actively exploited four-flaw chain led by two CVSS 9.2 vulnerabilities. Servers on version 24 or older receive no fix.",
+    "keyTakeaways": [
+      "PaperCut NG/MF 26.0.8 (26.x) and 25.0.15 (25.x) patch CVE-2026-160619 and CVE-2026-160620, both rated CVSS 4.0 9.2 Critical.",
+      "PaperCut confirmed real-world attacks on internet-exposed servers chained up to four vulnerabilities to reach remote code execution.",
+      "CVE-2026-160620 lets an attacker register a username whose normalized Unicode form matches an administrator account.",
+      "PaperCut confirmed no patches will ship for version 24 or earlier; administrators must upgrade to 25.0.15 or 26.0.8 and audit for compromise."
+    ],
+    "body": [
+      "PaperCut released emergency security updates for PaperCut NG and PaperCut MF on December 29, 2026, shipping versions 26.0.8 and 25.0.15 to stop active attacks against public-facing print management servers. In its security bulletin, PaperCut said intrusions analyzed with the Anthropic Threats team and Attack Delta chained up to four vulnerabilities across multiple steps to gain remote code execution.",
+      "The two highest-severity flaws carry CVSS 4.0 scores of 9.2 Critical and affect Windows, Linux, and macOS installations prior to 26.0.8 and 25.0.15. CVE-2026-160619 (CWE-502), reported by Aharon Shuvax, stems from a PaperCut MF device integration deserializing untrusted data; when paired with the ability to write a crafted file into a sensitive directory, an unauthenticated network attacker can execute arbitrary code with application server privileges.",
+      "CVE-2026-160620 (CWE-176), credited to the Anthropic Threats team assisted by Claude, is an improper Unicode normalization bug affecting both PaperCut NG and MF. Because the server evaluated access rights against a normalized username rather than the authenticated account, an attacker could register a new account whose username normalized to an existing administrator and inherit admin privileges.",
+      "The December 29 release also closes three high-severity secondary flaws used to weaken defenses or read secrets: CVE-2026-160621 (CVSS 7.5), which removes legacy wildcard card-number conversion script rules carried over from upgrades prior to 22.1.1; CVE-2026-160616 (CVSS 7.1), where an external API failed to enforce permission checks; and CVE-2026-160617 (CVSS 7.1), an incomplete deny list that exposed sensitive settings before name normalization.",
+      "PaperCut warned that version 24 and earlier branches will not receive security patches. Administrators managing multiple sites should prioritize any server that is or was reachable from the public internet, move print servers behind a VPN or internal firewall, and inspect logs for unfamiliar administrator-mimicking accounts before trusting a patched host. Security teams can track related active server exploits on GadgetQuant's CISA KEV tracker."
+    ],
+    "sources": [
+      {
+        "label": "PaperCut NG/MF Security Bulletin (29 Dec 2026)",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "label": "NVD: CVE-2026-160619 Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+      },
+      {
+        "label": "NVD: CVE-2026-160620 Detail",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160620"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key vulnerabilities fixed in PaperCut NG/MF 26.0.8 and 25.0.15. Source: PaperCut Security Bulletin (Dec 29, 2026) and NVD.",
+          "headers": [
+            "CVE",
+            "CVSS 4.0",
+            "Weakness",
+            "Fixed Versions"
+          ],
+          "rows": [
+            [
+              "CVE-2026-160619",
+              "9.2 Critical",
+              "Java deserialization RCE (MF)",
+              "26.0.8 / 25.0.15"
+            ],
+            [
+              "CVE-2026-160620",
+              "9.2 Critical",
+              "Unicode admin escalation (NG/MF)",
+              "26.0.8 / 25.0.15"
+            ],
+            [
+              "CVE-2026-160621",
+              "7.5 High",
+              "Legacy card script wildcard (MF)",
+              "26.0.8 / 25.0.15"
+            ],
+            [
+              "CVE-2026-160616",
+              "7.1 High",
+              "External API config bypass (NG/MF)",
+              "26.0.8 / 25.0.15"
+            ],
+            [
+              "CVE-2026-160617",
+              "7.1 High",
+              "Sensitive settings exposure (MF)",
+              "26.0.8 / 25.0.15"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This release addresses security issues that were identified through analysis of a small number of public facing PaperCut server attacks, vulnerabilities found through Anthropic Threats team's assistance and Attack Delta's analysis. Attacks chained up to 4 vulnerabilities and multiple steps to obtain remote code execution.",
+          "attribution": "PaperCut",
+          "role": "NG/MF Security Bulletin, December 29, 2026"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "hyperaccel-bertha-500-lpu-targets-h100-with-128gb-lpddr5x-at-ces-2027",
+    "title": "HyperAccel Brings 128GB LPDDR5X Bertha 500 AI Chip to CES 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-29T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/hyperaccel-bertha-500-lpu-targets-h100-with-128gb-lpddr5x-at-ces-2027.jpg",
+    "imageAlt": "Dual-slot enterprise PCIe AI accelerator card with anodized aluminum heatsink fins and copper heat pipes on an anti-static mat",
+    "excerpt": "South Korean chipmaker HyperAccel will demonstrate its Samsung 4nm Bertha 500 LPU at CES 2027, using 128GB of LPDDR5X instead of HBM to claim 2x Nvidia H100 inference throughput at a 250W TDP.",
+    "keyTakeaways": [
+      "HyperAccel's Bertha 500 LPU uses Samsung Foundry's 4nm process with a >500 mm2 die and ships in a dual-slot 250W PCIe Gen5 card.",
+      "The accelerator pairs 8 channels of LPDDR5X (128GB, scalable to 256GB, 546 GB/s) with 256MB of on-chip SRAM to avoid costly HBM supply bottlenecks.",
+      "HyperAccel quotes 768 TFLOPS FP8, 384 TFLOPS FP16, up to 1,024 concurrent batch requests, and 90% average hardware utilization.",
+      "In vendor benchmarks against an Nvidia H100, Bertha 500 claims 1,645 vs 804 tokens/sec throughput, 12x power efficiency, and 19x cost efficiency ahead of CES 2027 demos."
+    ],
+    "body": [
+      "South Korean fabless startup HyperAccel is bringing its flagship Bertha 500 Language Processing Unit (LPU) to CES 2027 in Las Vegas from January 6 to January 9, pitching an HBM-free alternative to Nvidia data center GPUs for large language model inference. Built on Samsung Foundry's 4nm process in partnership with design partner SEMIFIVE, the dual-slot PCIe Gen5 card uses 128GB of LPDDR5X memory rather than scarce High Bandwidth Memory.",
+      "According to HyperAccel's published product specifications, the Bertha 500 delivers 768 TFLOPS at FP8 and 384 TFLOPS at FP16 at a 1.5 GHz target clock, backed by 256MB of on-chip SRAM and 546 GB/s of memory bandwidth across eight LPDDR5X channels. Even with roughly one-sixth the raw memory bandwidth of an HBM3-equipped Nvidia H100, HyperAccel says its streamlined dataflow architecture sustains roughly 90% average hardware utilization across up to 1,024 concurrent inference requests.",
+      "In company benchmarks comparing Bertha 500 against an Nvidia H100, HyperAccel claims 1,645 tokens per second versus 804 tokens per second (roughly 2x throughput), 13,700 tokens per second per kilowatt versus 1,149 (12x power efficiency), and 411,225 tokens per second per $1 million versus 22,970 (19x cost efficiency). Because those numbers come from HyperAccel's own test suite and do not yet include independent MLPerf verification, enterprise buyers will be watching live CES 2027 demonstrations closely.",
+      "Bypassing HBM gives HyperAccel a structural supply and power advantage at a moment when AI server demand has pushed HBM3E and HBM4 lead times and DRAM contract prices sharply higher. The 250W TDP card supports PyTorch, ONNX, and vLLM through HyperAccel's HyperDex software stack, and includes a custom on-chip network controller designed to overlap compute and communication across multi-chip deployments.",
+      "Founded by KAIST professor Joo-Young Kim and co-developed with Naver Cloud for initial deployment, HyperAccel is exhibiting alongside KAIST at Eureka Park as it prepares for commercial mass production in 2027. Data center planners and hardware watchers can compare silicon efficiency and power economics using GadgetQuant's hardware and semiconductor coverage."
+    ],
+    "sources": [
+      {
+        "label": "HyperAccel Official Bertha 500 Specifications",
+        "url": "https://hyperaccel.ai/ha_product/bertha-500/"
+      },
+      {
+        "label": "HyperAccel Newsroom: Bertha 500 2027 Launch Roadmap",
+        "url": "https://hyperaccel.ai/korean-startup-targets-nvidia-dominated-ai-inference-market-with-2027-chip-launch/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "HyperAccel Bertha 500 official specifications and vendor-claimed benchmarks vs Nvidia H100. Source: HyperAccel.",
+          "headers": [
+            "Metric",
+            "HyperAccel Bertha 500",
+            "Nvidia H100 (Vendor Ref)",
+            "Advantage"
+          ],
+          "rows": [
+            [
+              "Process / Memory",
+              "Samsung 4nm / 128GB LPDDR5X",
+              "TSMC 4N / 80GB HBM3",
+              "No HBM dependency"
+            ],
+            [
+              "Peak Compute / TDP",
+              "768 TFLOPS FP8 / 250W",
+              "1,979 TFLOPS FP8 / 700W",
+              "2.8x lower board TDP"
+            ],
+            [
+              "Throughput",
+              "1,645 tokens/sec",
+              "804 tokens/sec",
+              "2x (vendor benchmark)"
+            ],
+            [
+              "Power Efficiency",
+              "13,700 tokens/sec/kW",
+              "1,149 tokens/sec/kW",
+              "12x (vendor benchmark)"
+            ],
+            [
+              "Cost Efficiency",
+              "411,225 tokens/sec/$1M",
+              "22,970 tokens/sec/$1M",
+              "19x (vendor benchmark)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "android-december-2026-google-system-updates-add-inflight-bluetooth-and-tap-to-share",
+    "title": "Android December System Updates Add In-Flight Bluetooth Pairing",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/android-december-2026-google-system-updates-add-inflight-bluetooth-and-tap-to-share.jpg",
+    "imageAlt": "Passenger holding a matte-black Android smartphone beside wireless over-ear headphones on an airplane tray table",
+    "excerpt": "Google closed out its December 2026 Android System Updates on December 28 with Play services v26.52 and Play Store v54.7, capping a month that added Transitive Pairing for in-flight headsets, Tap to Share in Photos, and car passkeys.",
+    "keyTakeaways": [
+      "Google Play services v26.52 and Play Store v54.7 rolled out December 28 with direct Google One upgrades from storage alerts and subscription offer ribbons.",
+      "Play services v26.50 (Dec 21) introduced Transitive Pairing so personal Bluetooth headsets can connect directly to compatible in-flight entertainment systems.",
+      "Play services v26.51 (Dec 21) added phone-based passkey sign-in for Google Accounts in Android Automotive cars, including accounts with Advanced Protection.",
+      "Earlier December releases added physical Tap to Share in Google Photos, renamed Wear OS Tiles to Widgets in the Play Store, and shipped Android WebView v160."
+    ],
+    "body": [
+      "Google wrapped up its December 2026 Google System Updates on December 28 with Google Play services v26.52 and Google Play Store v54.7, closing out a four-week wave of modular Android upgrades across phones, Wear OS watches, Android Automotive vehicles, and PCs. Because Google System updates arrive silently via Play services rather than carrier OS patches, most supported Android devices receive them without waiting for a full firmware release.",
+      "The standout travel feature of the month arrived in Google Play services v26.50 on December 21: Transitive Pairing, which lets Android phones bridge personal Bluetooth headphones onto compatible airplane seatback entertainment systems. The same December 21 window brought Google Play services v26.51, enabling drivers to sign into Google Accounts on cars with Google built-in using a passkey stored on their phone, even when Google Advanced Protection is enabled.",
+      "Earlier in the month, Google Play services v26.48 (December 7) introduced Tap to Share, allowing users to send photos and videos directly from Google Photos by bringing two supported Android phones physically together. That release also streamlined adding bank cards to Google Wallet by letting users accept issuer terms without scrolling to the bottom of the screen and improving NFC tap-to-tokenize card setup.",
+      "On the Google Play Store side, v54.5 (December 14) officially renamed Wear OS Tiles to Widgets across store listings to make watch-compatible apps easier to identify, while v54.6 (December 21) added liking for Play Shorts discovery clips. The final December 28 drop, Play Store v54.7 and Play services v26.52, adds promotional subscription ribbons on uninstalled app pages and lets users buy Google One storage upgrades straight from low-storage notifications via Play billing.",
+      "Android users can check their current module version under Settings, Google, All services, System services, or by opening Settings, Security and privacy, System and updates, Google Play system update. Readers comparing cross-platform device ecosystems can follow ongoing OS changes on GadgetQuant's OS and Software desk."
+    ],
+    "sources": [
+      {
+        "label": "Google Support: Google System Services Release Notes (December 2026)",
+        "url": "https://support.google.com/product-documentation/answer/14343500?hl=en"
+      },
+      {
+        "label": "9to5Google: December 2026 Google System Updates Breakdown",
+        "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "December 2026 Google System Updates rollout schedule",
+          "items": [
+            {
+              "date": "Dec 7, 2026",
+              "title": "Play services v26.48 and Play Store v54.4",
+              "detail": "Adds Tap to Share in Google Photos, streamlined Google Wallet card setup, Android desktop work-profile setup, and curated Play Store AI prompt previews."
+            },
+            {
+              "date": "Dec 9, 2026",
+              "title": "Android WebView v160",
+              "detail": "Delivers security, privacy, and stability updates for in-app web rendering across Android devices."
+            },
+            {
+              "date": "Dec 14, 2026",
+              "title": "Play services v26.49 and Play Store v54.5",
+              "detail": "Renames Wear OS Tiles to Widgets in the Play Store and adds a guided Gemini feature tour on supported phones."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "Play services v26.50, v26.51 and Play Store v54.6",
+              "detail": "Introduces Transitive Pairing for in-flight Bluetooth headphones, car passkey sign-in with Advanced Protection, Wallet tap-to-pay tutorials, and Play Shorts likes."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Play services v26.52 and Play Store v54.7",
+              "detail": "Enables Google One storage upgrades directly from low-storage alerts via Play billing and adds promotional subscription ribbons on app pages."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "vzmore-ax9-max-gen-2-brings-8533-mts-lpcamm2-memory-to-mini-pcs",
+    "title": "VZMORE Packs Modular 8,533 MT/s LPCAMM2 RAM Into 0.8L Mini PC",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/vzmore-ax9-max-gen-2-brings-8533-mts-lpcamm2-memory-to-mini-pcs.jpg",
+    "imageAlt": "Open brushed-aluminum mini PC on a dark workbench revealing a flat screwed-down modular memory board and copper cooling fins",
+    "excerpt": "VZMORE will debut the 0.8-liter AX9 Max Gen 2 mini PC at CES 2027, swapping traditional DDR5 SO-DIMMs for a user-replaceable 8,533 MT/s JEDEC LPCAMM2 module alongside an 80W AMD Ryzen AI processor.",
+    "keyTakeaways": [
+      "The VZMORE AX9 Max Gen 2 debuts at ShowStoppers during CES 2027 inside a 0.8-liter chassis with global launch planned for Q2 2027.",
+      "It adopts JEDEC JESD318 LPCAMM2 modular memory up to 8,533 MT/s, cutting board footprint by up to 64% versus upright DDR5 SO-DIMM slots.",
+      "A single flat screwed-down 128-bit LPCAMM2 module delivers LPDDR5X bandwidth and lower standby power while remaining user-upgradeable.",
+      "The system pairs a next-generation AMD Ryzen AI chip tuned up to 80W via V-Boost Pro with dual M.2 2280 PCIe 4.0 x4 storage slots."
+    ],
+    "body": [
+      "Mini PC maker VZMORE is bringing modular LPCAMM2 memory to ultra-compact desktops with the AX9 Max Gen 2, set to debut at ShowStoppers during CES 2027 in Las Vegas. Built inside a 0.8-liter chassis, the system replaces both traditional dual-channel DDR5 SO-DIMM slots and soldered LPDDR5X chips with a single, user-replaceable JEDEC JESD318 LPCAMM2 module rated up to 8,533 MT/s.",
+      "For compact PC buyers and local AI builders, the memory format change solves a longstanding trade-off. High-bandwidth integrated GPUs and Ryzen AI accelerators benefit heavily from faster memory speeds, which previously forced mini PC vendors to solder LPDDR5X onto the motherboard and lock out upgrades. A flat, screwed-down 128-bit LPCAMM2 module achieves LPDDR5X speeds and lower active and standby power while cutting motherboard footprint by up to 64% compared to upright SO-DIMMs.",
+      "VZMORE pairs the new memory layout with a next-generation AMD Ryzen AI processor backed by its V-Boost Pro thermal tuning, rated for up to 80W sustained power delivery inside the sub-liter enclosure. Storage expansion includes dual M.2 2280 PCIe 4.0 x4 slots, preserving full upgrade flexibility for high-capacity NVMe SSDs alongside replaceable RAM.",
+      "The Gen 2 design marks a clean architectural jump over the original AX9 Max released in late 2026, which paired an AMD Ryzen AI 9 HX 470 processor with conventional DDR5 SO-DIMM slots. While LPCAMM2 modules first reached commercial laptops in 2024 and 2025, desktop mini PC adoption has lagged due to limited retail module availability and higher component costs.",
+      "VZMORE has not yet announced retail pricing for the AX9 Max Gen 2, stating that mass production and global availability are scheduled for Q2 2027. Builders weighing compact desktop upgrades against rising DDR5 component prices can monitor hardware value and power specs across GadgetQuant's Devices and Gaming desk."
+    ],
+    "sources": [
+      {
+        "label": "VZMORE Official Website",
+        "url": "https://vzmore.com/"
+      },
+      {
+        "label": "TechPowerUp: VZMORE Debuts AX9 Max Gen 2 at CES 2027",
+        "url": "https://www.techpowerup.com/346431/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "VZMORE AX9 Max Gen 2 hardware specifications and LPCAMM2 highlights. Source: VZMORE / CES 2027 announcement.",
+          "headers": [
+            "Component",
+            "AX9 Max Gen 2 Spec",
+            "Upgrade / Design Note"
+          ],
+          "rows": [
+            [
+              "Chassis Volume",
+              "0.8 liters",
+              "Sub-liter desktop footprint"
+            ],
+            [
+              "Memory Standard",
+              "JEDEC JESD318 LPCAMM2",
+              "User-replaceable 128-bit module"
+            ],
+            [
+              "Memory Speed",
+              "Up to 8,533 MT/s",
+              "Up to 64% smaller footprint vs SO-DIMM"
+            ],
+            [
+              "Processor / Power",
+              "Next-gen AMD Ryzen AI",
+              "Up to 80W via V-Boost Pro"
+            ],
+            [
+              "Storage / Launch",
+              "Dual M.2 2280 PCIe 4.0 x4",
+              "Global availability in Q2 2027"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "blackboard-confirms-sso-breach-behind-35-hour-global-lms-outage",
     "title": "Blackboard Confirms SSO Breach After 35-Hour Global LMS Outage",
     "category": "Device Security",
