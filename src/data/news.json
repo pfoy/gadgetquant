@@ -32285,5 +32285,106 @@
         "url": "https://www.fca.org.uk/consumers/fca-firm-checker"
       }
     ]
+  },
+  {
+    "slug": "cisa-flags-exploited-flaws-in-glpi-nu-html-checker-and-carel-systems",
+    "title": "CISA Flags Exploited Flaws in GLPI, Nu Html Checker and CAREL Systems",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T19:01:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cisa-flags-exploited-flaws-in-glpi-nu-html-checker-and-carel.jpg",
+    "imageAlt": "A wall-mounted control cabinet with a red warning light and glowing temperature display beside commercial refrigeration units",
+    "excerpt": "CISA added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog on December 29, covering the GLPI IT help desk platform, the Nu Html Checker and CAREL refrigeration supervisors, and gave federal agencies until January 1 to act.",
+    "keyTakeaways": [
+      "CISA added CVE-2026-161211 (Nu Html Checker), CVE-2026-52728 (GLPI GenericObject plugin), CVE-2020-15175 (GLPI) and CVE-2026-149358 (CAREL boss) to its exploited-flaws catalog on December 29.",
+      "US federal civilian agencies must patch or mitigate all four by January 1, 2027, a three-day window over the New Year holiday.",
+      "The Nu Html Checker flaw (CVSS 9.8) lets an unauthenticated request run commands on servers running the checker as a web service; version 26.12.22 fixes it.",
+      "CAREL says attackers exploited predictable built-in credentials in its boss refrigeration and HVAC supervisors in November 2026; Service Pack 1.15.0 fixes it."
+    ],
+    "body": [
+      "The US Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on December 29, 2026, meaning it has evidence that attackers are using them. Federal civilian agencies have until January 1, 2027 to patch or mitigate them, and CISA also tied all four to its forensics triage requirements, so agencies that ran exposed systems must look for signs of compromise as well as patch.",
+      "The list binds only federal agencies, but it is the clearest public signal of which bugs are being used in real attacks. This batch hits software that sits behind the scenes in offices, web teams and shops rather than on consumer devices, and two of the four affect GLPI, an open-source IT help desk and asset management platform widely used by companies, schools and public bodies.",
+      "## Nu Html Checker: commands through a schema",
+      "CVE-2026-161211 affects the Nu Html Checker (vnu), the open-source HTML validator, when it runs as a web service through vnu.war, the servlet or the Docker image. According to the project's advisory, rated critical at CVSS 9.8, an unauthenticated request could point the checker at an attacker-supplied schema, and the bundled Saxon XSLT engine would then let that schema call Java methods, including running system commands, and read local files. The command-line checker on its own is not affected. Version 26.12.22, released December 22, fixes it.",
+      "## GLPI: a 2020 bug returns to the list",
+      "Two entries cover GLPI. CVE-2026-52728 is in the GenericObject plugin: a user allowed to edit object types can inject PHP code into generated locale files and run it on the web server. CISA says it has been seen chained with a separate authorization weakness to give attackers code execution without logging in. The plugin's advisory says only GLPI 10-compatible versions are affected and version 2.14.15 fixes it.",
+      "The other, CVE-2020-15175, is six years old. A crafted request to GLPI's pluginimage.send.php endpoint can delete the .htaccess file that protects the files directory, exposing logs and user sessions that can include administrator session tokens. GLPI fixed it in version 9.5.2 in October 2020, so its appearance on the list shows attackers are still finding unpatched installations.",
+      "## CAREL boss: predictable admin passwords on cooling systems",
+      "CVE-2026-149358 affects CAREL's boss, boss one, boss micro and boss mini supervisors, which monitor refrigeration and HVAC equipment in places such as supermarkets. CAREL's advisory, published December 21, says a built-in privileged service account uses predictable credentials and that exploitation was observed in November 2026. CISA warns that access lets an attacker change set points, schedules and alarms. The fix is Service Pack 1.15.0, or 1.15.0 hotfix 20260501 for boss mini; boss software release 2.x is not affected.",
+      "## What to do",
+      "Organisations running any of these products should update now, and check exposed systems for signs of tampering, since all four are already being exploited. Anyone running the Nu Html Checker as a public or internal service should move to 26.12.22, and GLPI administrators should confirm both the core platform and the GenericObject plugin are current. CAREL boss owners should apply the service pack and keep the web management interface off the open internet.",
+      "The additions follow three KEV entries on December 28 for SonicWall SMA 1000, Movable Type and Rocket Software, which carried a December 31 deadline."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CISA KEV additions, December 29, 2026 (federal deadline January 1, 2027)",
+          "headers": [
+            "Product",
+            "CVE",
+            "What an attacker can do",
+            "Fixed in"
+          ],
+          "rows": [
+            [
+              "Nu Html Checker (web service)",
+              "CVE-2026-161211",
+              "Run commands on the server without logging in (CVSS 9.8)",
+              "26.12.22"
+            ],
+            [
+              "GLPI GenericObject plugin",
+              "CVE-2026-52728",
+              "Inject and run PHP code; chained for unauthenticated access",
+              "2.14.15"
+            ],
+            [
+              "GLPI",
+              "CVE-2020-15175",
+              "Expose session files, steal admin sessions",
+              "9.5.2 (2020)"
+            ],
+            [
+              "CAREL boss supervisors",
+              "CVE-2026-149358",
+              "Log in with predictable admin credentials, change cooling settings",
+              "Service Pack 1.15.0"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CISA Known Exploited Vulnerabilities catalog (JSON feed)",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      {
+        "label": "Nu Html Checker advisory GHSA-h42g-x9f9-rgvr",
+        "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+      },
+      {
+        "label": "Nu Html Checker release 26.12.22",
+        "url": "https://github.com/validator/validator/releases/tag/26.12.22"
+      },
+      {
+        "label": "GLPI GenericObject advisory GHSA-6r3j-74pf-v7q5",
+        "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+      },
+      {
+        "label": "GLPI advisory GHSA-rm52-jx9h-rwcp",
+        "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+      },
+      {
+        "label": "CAREL security advisory 26073 (PDF)",
+        "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      },
+      {
+        "label": "GadgetQuant: CISA confirms SonicWall, Movable Type and Rocket flaws are exploited",
+        "url": "https://gadgetquant.com/news/cisa-confirms-sonicwall-movable-type-and-rocket-flaws-are-exploited/"
+      }
+    ]
   }
 ]
