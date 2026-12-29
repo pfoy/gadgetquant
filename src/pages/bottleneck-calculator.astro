@@ -1,0 +1,371 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import gpuData from '../data/gpus.json';
+import cpuData from '../data/cpus.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = `PC Bottleneck Calculator (${cpuData.count} CPUs x ${gpuData.count} GPUs)`;
+const pageDesc = `Check CPU and GPU pairing balance across 1080p, 1440p, 1440p Ultrawide, and 4K UHD using ${cpuData.count} ranked CPUs and ${gpuData.count} ranked GPUs, with resolution-weighted bottleneck percentages, VRAM warnings, and upgrade matches.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'PC Bottleneck Calculator', item: `${SITE_URL}/bottleneck-calculator/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'GadgetQuant PC CPU & GPU Bottleneck Calculator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/bottleneck-calculator/`,
+  },
+];
+
+const desktopCpus = cpuData.cpus.filter((c) => c.formFactor === 'Desktop');
+const laptopCpus = cpuData.cpus.filter((c) => c.formFactor === 'Laptop');
+const desktopGpus = gpuData.gpus.filter((g) => g.formFactor === 'Desktop');
+const laptopGpus = gpuData.gpus.filter((g) => g.formFactor === 'Laptop');
+
+// Compact client-side lookup maps embedded cleanly via JSON script
+const cpuMap = Object.fromEntries(
+  cpuData.cpus.map((c) => [c.slug, { n: c.name, g: c.gamingScore, m: c.multiCore, s: c.singleCore, t: c.tdpW, c: c.cores }])
+);
+const gpuMap = Object.fromEntries(
+  gpuData.gpus.map((g) => [g.slug, { n: g.name, s1080: g.score1080p, s1440: g.score1440p, s4k: g.score4k, rt: g.scoreRt, v: g.vramGb, t: g.tdpW }])
+);
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>PC Bottleneck Calculator</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Silicon Pairing Engine ({cpuData.count} CPUs x {gpuData.count} GPUs)</p>
+    <h1>PC CPU &amp; GPU Bottleneck Calculator</h1>
+    <p class="lead">
+      Model real-world frame-time balance between any of our {cpuData.count} desktop/laptop CPUs and {gpuData.count} GPUs across 1080p, 1440p, 1440p Ultrawide, and 4K UHD. Unlike generic calculators, our model weights resolution pixel load, VRAM capacity thresholds, and workload type.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:32px;">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Select Your CPU, GPU &amp; Display Target</h3>
+      <div class="field">
+        <label for="bn-cpu">Processor (CPU)</label>
+        <select id="bn-cpu">
+          <optgroup label={`Desktop CPUs (${desktopCpus.length})`}>
+            {desktopCpus.map((c) => (
+              <option value={c.slug} selected={c.slug === 'amd-ryzen-7-7800x3d'}>
+                {c.name} ({c.cores}C, Gaming {c.gamingScore})
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label={`Laptop CPUs (${laptopCpus.length})`}>
+            {laptopCpus.map((c) => (
+              <option value={c.slug}>
+                {c.name} ({c.cores}C, Gaming {c.gamingScore})
+              </option>
+            ))}
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="bn-gpu">Graphics Card (GPU)</label>
+        <select id="bn-gpu">
+          <optgroup label={`Desktop GPUs (${desktopGpus.length})`}>
+            {desktopGpus.map((g) => (
+              <option value={g.slug} selected={g.slug === 'nvidia-geforce-rtx-5070-ti'}>
+                {g.name} ({g.vramGb}GB, 1440p {g.score1440p})
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label={`Laptop & Integrated GPUs (${laptopGpus.length})`}>
+            {laptopGpus.map((g) => (
+              <option value={g.slug}>
+                {g.name} ({g.vramGb}GB, 1440p {g.score1440p})
+              </option>
+            ))}
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="bn-res">Target Monitor Resolution</label>
+        <select id="bn-res">
+          <option value="1080p">1080p Full HD (1920 x 1080 - 2.07 MP)</option>
+          <option value="1440p" selected>1440p QHD (2560 x 1440 - 3.69 MP)</option>
+          <option value="1440uw">1440p Ultrawide (3440 x 1440 - 4.95 MP)</option>
+          <option value="4k">4K UHD (3840 x 2160 - 8.29 MP)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="bn-work">Primary Workload Profile</label>
+        <select id="bn-work">
+          <option value="aaa" selected>AAA Raster / Ray-Traced Gaming</option>
+          <option value="esports">Competitive Esports (High-FPS Low Settings)</option>
+          <option value="sim">CPU-Heavy Simulation / Strategy</option>
+          <option value="render">3D Rendering / Local AI Inference</option>
+        </select>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+        <button type="button" class="badge badge-violet bn-preset" data-c="amd-ryzen-7-9800x3d" data-g="nvidia-geforce-rtx-5090" data-r="4k" style="border:none;cursor:pointer;">9800X3D + RTX 5090 (4K)</button>
+        <button type="button" class="badge badge-violet bn-preset" data-c="amd-ryzen-5-7600" data-g="amd-radeon-rx-9070-xt" data-r="1440p" style="border:none;cursor:pointer;">Ryzen 5 7600 + RX 9070 XT</button>
+        <button type="button" class="badge badge-amber bn-preset" data-c="amd-ryzen-5-3600" data-g="nvidia-geforce-rtx-5080" data-r="1080p" style="border:none;cursor:pointer;">Ryzen 5 3600 + RTX 5080 (1080p)</button>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Pairing Balance Verdict</div>
+      <div class="result-big" id="bn-verdict" style="font-size:1.6rem;">Balanced Build (4.2%)</div>
+      <div class="result-row">
+        <span>Limiting Component</span>
+        <span id="bn-limiter">Well Balanced</span>
+      </div>
+      <div class="result-row">
+        <span>CPU Performance Index</span>
+        <span id="bn-cpu-score">94.0 / 100</span>
+      </div>
+      <div class="result-row">
+        <span>GPU Resolution Index</span>
+        <span id="bn-gpu-score">87.0 / 100</span>
+      </div>
+      <div class="result-row">
+        <span>VRAM Headroom Check</span>
+        <span id="bn-vram">16 GB (Optimal for 1440p)</span>
+      </div>
+      <div class="result-row">
+        <span>Combined CPU + GPU TDP</span>
+        <span id="bn-tdp">420 W</span>
+      </div>
+      <div style="margin-top:14px;padding-top:12px;border-top:1px solid #282a38;font-size:13px;color:#d1d5db;line-height:1.55;" id="bn-advice">
+        Calculating pairing advice...
+      </div>
+      <div style="margin-top:12px;">
+        <a id="bn-psu-link" href="/psu-wattage-calculator/" style="color:#c4b5fd;font-family:var(--font-mono);font-size:12.5px;">
+          Size ATX 3.1 PSU for this exact CPU + GPU &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>How Resolution &amp; Workload Shift CPU vs. GPU Bottlenecks</h2>
+    <span class="section-link">Quantitative Frame-Time Physics</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Why Every PC Has a Bottleneck (And Why GPU-Bound Is Good)</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        In any real-time 3D frame, the CPU simulates game logic, physics, AI, and draw-call submission while the GPU shades pixels, geometry, and ray-traced lighting. Whichever processor takes longer to finish a frame determines your final frame rate (FPS = 1,000 ms / max(CPU_ms, GPU_ms)).
+      </p>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        A mild <strong>GPU-limited</strong> pairing (0% to 12% imbalance, with GPU utilization at 95% to 99%) is actually the ideal gaming target because it delivers smooth, consistent frame pacing. By contrast, a severe <strong>CPU bottleneck</strong> (> 15% CPU-limited) causes erratic 1% low frame-time stutters and leaves expensive GPU shaders sitting idle.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Pixel Count Scaling: 1080p vs. 1440p vs. 4K UHD</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        CPU game-simulation workload barely changes when you move from 1080p (2.07 million pixels) to 4K UHD (8.29 million pixels). GPU shading load, however, quadruples. That is why pairing a midrange Ryzen 5 7600 with an RTX 5080 can be noticeably CPU-limited at 1080p competitive settings yet completely balanced at 4K ultra settings with ray tracing.
+      </p>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Upscaling technologies like NVIDIA DLSS 4 and AMD FSR 4 render internally at a lower base resolution (for example, 1440p internal upscaled to 4K output), which raises GPU frame rate and increases demand on the CPU accordingly.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Proven Balanced CPU + GPU Pairing Reference (2026)</h2>
+    <a href="/gpu-hierarchy/" class="section-link">Full GPU &amp; CPU Hierarchies &rarr;</a>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Build Tier &amp; Target</th>
+          <th>Recommended CPU</th>
+          <th>Recommended GPU</th>
+          <th>Target Resolution</th>
+          <th>Why It Balances Cleanly</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">Budget 1080p High-FPS</td>
+          <td>AMD Ryzen 5 7500F / i5-14400F</td>
+          <td>Intel Arc B580 / RTX 5060</td>
+          <td>1080p 144 Hz</td>
+          <td>Strong single-core IPC feeds 120+ FPS without overspending on 16-core silicon.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Sweet-Spot 1440p</td>
+          <td>AMD Ryzen 5 9600X / Ryzen 7 7700</td>
+          <td>RTX 5070 / RX 9070 XT</td>
+          <td>1440p 165 Hz</td>
+          <td>12 GB to 16 GB VRAM paired with fast Zen 5 cores keeps 1% lows locked.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Enthusiast 1440p / 4K</td>
+          <td>AMD Ryzen 7 9800X3D / Ultra 7 265K</td>
+          <td>RTX 5070 Ti / RTX 5080</td>
+          <td>1440p 240 Hz / 4K 120 Hz</td>
+          <td>3D V-Cache eliminates CPU draw-call dips in heavy ray-traced open worlds.</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">Flagship 4K / Local AI</td>
+          <td>Ryzen 9 9950X3D / Core Ultra 9 285K</td>
+          <td>NVIDIA GeForce RTX 5090</td>
+          <td>4K 144-240 Hz</td>
+          <td>32 GB GDDR7 (1,792 GB/s) plus flagship multi-core handles 4K RT and 32B+ LLMs.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Open Silicon Benchmarks API</p>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">
+        Powered by GadgetQuant's live <a href="/api/v1/cpus.json">/api/v1/cpus.json</a> ({cpuData.count} CPUs) and <a href="/api/v1/gpus.json">/api/v1/gpus.json</a> ({gpuData.count} GPUs) benchmark registries.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Next PC Build Tools</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/psu-wattage-calculator/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">PSU Wattage Calculator &rarr;</a>
+        <a href="/gpu-hierarchy/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">GPU Hierarchy ({gpuData.count}) &rarr;</a>
+        <a href="/cpu-hierarchy/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">CPU Hierarchy ({cpuData.count}) &rarr;</a>
+        <a href="/calculators/display-ppi/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Display PPI Calculator &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script id="bn-cpu-json" type="application/json" set:html={JSON.stringify(cpuMap)} />
+  <script id="bn-gpu-json" type="application/json" set:html={JSON.stringify(gpuMap)} />
+
+  <script is:inline>
+    const CPUS = JSON.parse(document.getElementById('bn-cpu-json').textContent);
+    const GPUS = JSON.parse(document.getElementById('bn-gpu-json').textContent);
+
+    const cpuEl = document.getElementById('bn-cpu');
+    const gpuEl = document.getElementById('bn-gpu');
+    const resEl = document.getElementById('bn-res');
+    const workEl = document.getElementById('bn-work');
+
+    const verdictEl = document.getElementById('bn-verdict');
+    const limiterEl = document.getElementById('bn-limiter');
+    const cpuScoreEl = document.getElementById('bn-cpu-score');
+    const gpuScoreEl = document.getElementById('bn-gpu-score');
+    const vramEl = document.getElementById('bn-vram');
+    const tdpEl = document.getElementById('bn-tdp');
+    const adviceEl = document.getElementById('bn-advice');
+    const psuLink = document.getElementById('bn-psu-link');
+
+    // Hydrate from URL query params (?cpu=...&gpu=...)
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('cpu') && CPUS[params.get('cpu')]) cpuEl.value = params.get('cpu');
+    if (params.get('gpu') && GPUS[params.get('gpu')]) gpuEl.value = params.get('gpu');
+
+    function calcBottleneck() {
+      const cSlug = cpuEl.value;
+      const gSlug = gpuEl.value;
+      const res = resEl.value;
+      const work = workEl.value;
+      const c = CPUS[cSlug];
+      const g = GPUS[gSlug];
+      if (!c || !g) return;
+
+      // Resolution GPU demand weight & GPU raw score at target resolution
+      let gpuRaw = g.s1440;
+      let resCpuFactor = 1.0;
+      let vramMin = 12;
+      if (res === '1080p') {
+        gpuRaw = g.s1080;
+        resCpuFactor = 0.86; // CPU works harder relative to GPU at 1080p
+        vramMin = 8;
+      } else if (res === '1440uw') {
+        gpuRaw = g.s1440 * 0.9 + g.s4k * 0.1;
+        resCpuFactor = 1.06;
+        vramMin = 12;
+      } else if (res === '4k') {
+        gpuRaw = g.s4k;
+        resCpuFactor = 1.24; // 4K shifts bottleneck heavily onto GPU
+        vramMin = 16;
+      }
+
+      // Workload CPU/GPU weighting
+      let cpuEff = c.g * resCpuFactor;
+      let gpuEff = gpuRaw;
+      if (work === 'esports') {
+        cpuEff = c.g * resCpuFactor * 0.82;
+        gpuEff = g.s1080 * 1.08;
+      } else if (work === 'sim') {
+        cpuEff = (c.g * 0.6 + c.m * 0.4) * resCpuFactor * 0.8;
+      } else if (work === 'render') {
+        cpuEff = c.m * 1.05;
+        gpuEff = (g.s4k * 0.5 + g.rt * 0.5);
+      }
+
+      const ratio = cpuEff / Math.max(1, gpuEff);
+      let pct = 0;
+      let limiter = 'Well Balanced';
+      let color = '#34d399';
+      let advice = '';
+
+      if (ratio < 0.92) {
+        pct = Math.min(65, (1 - ratio) * 100);
+        limiter = 'CPU-Limited';
+        color = pct >= 18 ? '#f87171' : '#fbbf24';
+        advice = `At ${res.toUpperCase()}, the ${c.n} limits the ${g.n} by roughly ${pct.toFixed(1)}%. Stepping up to a higher resolution or upgrading to a faster 3D V-Cache / high-IPC CPU will recover lost frame pacing and 1% lows.`;
+      } else if (ratio > 1.15) {
+        pct = Math.min(65, (1 - 1 / ratio) * 100);
+        limiter = 'GPU-Limited (Normal for Gaming)';
+        color = pct >= 25 ? '#fbbf24' : '#34d399';
+        advice = `The ${c.n} has ample headroom over the ${g.n} at ${res.toUpperCase()}. Your GPU will run near 98-100% utilization for smooth frame pacing, and you have room for a stronger GPU upgrade later.`;
+      } else {
+        pct = Math.abs(1 - ratio) * 100;
+        limiter = 'Balanced Pairing';
+        color = '#34d399';
+        advice = `Strong match: ${c.n} and ${g.n} sit within ${pct.toFixed(1)}% of ideal equilibrium at ${res.toUpperCase()}, maximizing both CPU frame preparation and GPU pixel throughput.`;
+      }
+
+      const vramOk = g.v >= vramMin;
+      vramEl.textContent = vramOk
+        ? `${g.v} GB (Optimal for ${res.toUpperCase()})`
+        : `${g.v} GB (Tight for ${res.toUpperCase()} Ultra; ${vramMin}GB+ ideal)`;
+      vramEl.style.color = vramOk ? '#34d399' : '#fbbf24';
+
+      verdictEl.textContent = `${limiter.split(' (')[0]} (${pct.toFixed(1)}%)`;
+      verdictEl.style.color = color;
+      limiterEl.textContent = limiter;
+      cpuScoreEl.textContent = `${c.g} Gaming / ${c.m} Multi`;
+      gpuScoreEl.textContent = `${gpuRaw.toFixed(0)} at ${res.toUpperCase()} (RT ${g.rt})`;
+      tdpEl.textContent = `${c.t + g.t} W (CPU ${c.t}W + GPU ${g.t}W)`;
+      adviceEl.textContent = advice;
+      psuLink.href = `/psu-wattage-calculator/?cpu=${encodeURIComponent(cSlug)}&gpu=${encodeURIComponent(gSlug)}`;
+    }
+
+    document.querySelectorAll('.bn-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        cpuEl.value = btn.dataset.c;
+        gpuEl.value = btn.dataset.g;
+        resEl.value = btn.dataset.r;
+        calcBottleneck();
+      });
+    });
+
+    [cpuEl, gpuEl, resEl, workEl].forEach((el) => el.addEventListener('change', calcBottleneck));
+    calcBottleneck();
+  </script>
+</BaseLayout>

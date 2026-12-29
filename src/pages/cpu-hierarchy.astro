@@ -1,0 +1,231 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import cpuData from '../data/cpus.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = `CPU Benchmark Hierarchy (${cpuData.count} Desktop & Laptop Processors Ranked)`;
+const pageDesc = `Compare ${cpuData.count} desktop and laptop CPUs across AMD Ryzen 9000/7000 X3D, Intel Core Ultra 200S/14th-12th Gen, Apple M5/M4/M3, and Qualcomm Snapdragon X with single-core, multi-core, gaming scores, core counts, boost clocks, and TDP.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'CPU Hierarchy', item: `${SITE_URL}/cpu-hierarchy/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'GadgetQuant CPU Benchmark Hierarchy (Desktop & Laptop)',
+    description: pageDesc,
+    url: `${SITE_URL}/cpu-hierarchy/`,
+    dateModified: cpuData.updatedAt,
+  },
+];
+
+const vendors = ['All', 'AMD', 'Intel', 'Apple', 'Qualcomm'];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>CPU Benchmark Hierarchy</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Silicon Performance Database ({cpuData.count} CPUs Ranked)</p>
+    <h1>CPU Benchmark Hierarchy (2026 Desktop &amp; Laptop)</h1>
+    <p class="lead">
+      Compare relative Single-Core, Multi-Core, and Gaming performance across {cpuData.desktopCount} desktop and {cpuData.laptopCount} laptop processors from AMD, Intel, Apple Silicon, and Qualcomm Snapdragon X, alongside core/thread counts, boost clocks, TDP, and MSRP.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Ranked CPUs</div>
+      <div class="kpi-value">{cpuData.count}</div>
+      <div class="kpi-sub">{cpuData.desktopCount} Desktop / {cpuData.laptopCount} Laptop</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">#1 Gaming Silicon</div>
+      <div class="kpi-value" style="font-size:1.18rem;color:var(--violet);">Ryzen 9 9950X3D</div>
+      <div class="kpi-sub">101 Gaming / 100 Multi (3D V-Cache)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">#1 Single-Core IPC</div>
+      <div class="kpi-value" style="font-size:1.18rem;color:var(--emerald);">Apple M5 Max</div>
+      <div class="kpi-sub">114 Single-Core | 45 W TDP</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Public JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.15rem;"><a href="/api/v1/cpus.json">/api/v1/cpus.json</a></div>
+      <div class="kpi-sub">Pair in <a href="/bottleneck-calculator/">Bottleneck Calc</a></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:20px;">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;">
+      <input
+        id="cpu-search"
+        type="search"
+        placeholder="Filter CPUs by model (9800X3D, 285K, 14700K, M4 Max, Snapdragon X), architecture, or cores..."
+        style="flex:1;min-width:240px;padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:14px;"
+      />
+      <select id="cpu-form" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        <option value="All">All Form Factors</option>
+        <option value="Desktop">Desktop Only ({cpuData.desktopCount})</option>
+        <option value="Laptop">Laptop Only ({cpuData.laptopCount})</option>
+      </select>
+      <select id="cpu-sort" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        <option value="gm">Sort: Gaming Score</option>
+        <option value="mc">Sort: Multi-Core Score</option>
+        <option value="sc">Sort: Single-Core Score</option>
+        <option value="cores">Sort: Core Count</option>
+        <option value="tdp">Sort: Lowest TDP (W)</option>
+      </select>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+      {vendors.map((v, i) => (
+        <button
+          type="button"
+          class:list={['badge', i === 0 ? 'badge-emerald' : 'badge-violet', 'cpu-vendor-btn']}
+          data-vendor={v}
+          style="border:none;cursor:pointer;padding:6px 11px;"
+        >
+          {v}
+        </button>
+      ))}
+      <span id="cpu-count" class="mono" style="margin-left:auto;font-size:12px;color:var(--ink-muted);">
+        Showing {cpuData.count} CPUs
+      </span>
+    </div>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="cpu-table">
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>CPU Model &amp; Architecture</th>
+          <th class="num">Cores / Thr</th>
+          <th class="num">Boost</th>
+          <th class="num">TDP</th>
+          <th class="num">MSRP</th>
+          <th class="num">Single</th>
+          <th class="num">Multi</th>
+          <th class="num">Gaming</th>
+          <th>Tools</th>
+        </tr>
+      </thead>
+      <tbody id="cpu-tbody">
+        {cpuData.cpus.map((c) => (
+          <tr
+            data-vendor={c.vendor}
+            data-form={c.formFactor}
+            data-text={`${c.name} ${c.vendor} ${c.architecture} ${c.formFactor} ${c.cores}c ${c.tier}`.toLowerCase()}
+            data-sc={c.singleCore}
+            data-mc={c.multiCore}
+            data-gm={c.gamingScore}
+            data-cores={c.cores}
+            data-tdp={c.tdpW}
+          >
+            <td class="num" style="color:var(--ink-muted);">{c.rank}</td>
+            <td>
+              <div style="font-weight:700;">{c.name}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">
+                {c.architecture} &middot; {c.formFactor} &middot; {c.releaseYear}
+              </div>
+            </td>
+            <td class="num" style="white-space:nowrap;">{c.cores}C / {c.threads}T</td>
+            <td class="num">{c.boostGhz.toFixed(1)} GHz</td>
+            <td class="num">{c.tdpW} W</td>
+            <td class="num" style="color:var(--ink-muted);">{c.msrpUsd ? `$${c.msrpUsd.toLocaleString()}` : 'OEM'}</td>
+            <td class="num">{c.singleCore}</td>
+            <td class="num" style="font-weight:700;">{c.multiCore}</td>
+            <td class="num" style="font-weight:700;color:var(--violet);">{c.gamingScore}</td>
+            <td style="white-space:nowrap;">
+              <a href={`/bottleneck-calculator/?cpu=${c.slug}`} class="badge badge-violet" style="text-decoration:none;margin-right:4px;">Pair</a>
+              <a href={`/psu-wattage-calculator/?cpu=${c.slug}`} class="badge badge-emerald" style="text-decoration:none;">PSU</a>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Methodology &amp; Cache Effects</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Why Gaming Scores Diverge From Multi-Core Scores</h2>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        CPU benchmarks split into three distinct axes: <strong>Single-Core</strong> (normalized to Intel Core Ultra 9 285K = 100, governing UI snappiness and lightly threaded apps), <strong>Multi-Core</strong> (normalized to AMD Ryzen 9 9950X = 100, governing 3D rendering, code compilation, and video encoding), and <strong>Gaming</strong> (normalized to AMD Ryzen 7 9800X3D = 100). Stacked 3D V-Cache parts like the 9800X3D and 7800X3D punch far above their 8-core multi-threaded rank in games because 96 MB of L3 cache slashes main-memory latency stalls.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Silicon Tools &amp; Financial Profiles</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Pair With GPUs, PSUs &amp; SEC 10-Ks</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/gpu-hierarchy/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">GPU Benchmark Hierarchy &rarr;</a>
+        <a href="/bottleneck-calculator/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">PC Bottleneck Calculator &rarr;</a>
+        <a href="/psu-wattage-calculator/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">PSU Wattage Calculator &rarr;</a>
+        <a href="/companies/amd/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">AMD 10-K &rarr;</a>
+        <a href="/companies/intc/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Intel 10-K &rarr;</a>
+        <a href="/companies/aapl/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Apple 10-K &rarr;</a>
+        <a href="/companies/qcom/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Qualcomm 10-K &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('cpu-search');
+    const formEl = document.getElementById('cpu-form');
+    const sortEl = document.getElementById('cpu-sort');
+    const tbody = document.getElementById('cpu-tbody');
+    const countEl = document.getElementById('cpu-count');
+    const vBtns = Array.from(document.querySelectorAll('.cpu-vendor-btn'));
+    const allRows = Array.from(tbody.querySelectorAll('tr'));
+    let activeVendor = 'All';
+
+    function updateTable() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const form = formEl.value;
+      const sortKey = sortEl.value;
+
+      const sorted = [...allRows].sort((a, b) => {
+        const av = parseFloat(a.dataset[sortKey] || '0');
+        const bv = parseFloat(b.dataset[sortKey] || '0');
+        return sortKey === 'tdp' ? av - bv : bv - av;
+      });
+
+      let shown = 0;
+      for (const r of sorted) {
+        const okV = activeVendor === 'All' || r.dataset.vendor === activeVendor;
+        const okF = form === 'All' || r.dataset.form === form;
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const vis = okV && okF && okQ;
+        r.style.display = vis ? '' : 'none';
+        if (vis) shown++;
+        tbody.appendChild(r);
+      }
+      countEl.textContent = `Showing ${shown} of ${allRows.length} CPUs`;
+    }
+
+    vBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        activeVendor = b.dataset.vendor;
+        vBtns.forEach((x) => {
+          x.classList.remove('badge-emerald');
+          x.classList.add('badge-violet');
+        });
+        b.classList.remove('badge-violet');
+        b.classList.add('badge-emerald');
+        updateTable();
+      });
+    });
+
+    qEl.addEventListener('input', updateTable);
+    formEl.addEventListener('change', updateTable);
+    sortEl.addEventListener('change', updateTable);
+  </script>
+</BaseLayout>

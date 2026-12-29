@@ -1,0 +1,274 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import gpuData from '../data/gpus.json';
+import cpuData from '../data/cpus.json';
+import { ATX_3_1, EIA_ELECTRICITY } from '../data/facts';
+import { SITE_URL } from '../config';
+
+const pageTitle = `PSU Wattage Calculator (ATX 3.1 Sizing for ${cpuData.count} CPUs & ${gpuData.count} GPUs)`;
+const pageDesc = `Select your exact CPU and GPU from ${cpuData.count} processors and ${gpuData.count} graphics cards to calculate peak DC wattage, ATX 3.1 200% transient excursion headroom, 12V-2x6 requirements, and annual electricity cost at US EIA tariffs.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'PSU Wattage Calculator', item: `${SITE_URL}/psu-wattage-calculator/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'GadgetQuant Component-Level ATX 3.1 PSU Wattage Calculator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/psu-wattage-calculator/`,
+  },
+];
+
+const desktopCpus = cpuData.cpus.filter((c) => c.formFactor === 'Desktop');
+const desktopGpus = gpuData.gpus.filter((g) => g.formFactor === 'Desktop');
+
+const cpuTdpMap = Object.fromEntries(cpuData.cpus.map((c) => [c.slug, { n: c.name, t: c.tdpW }]));
+const gpuTdpMap = Object.fromEntries(gpuData.gpus.map((g) => [g.slug, { n: g.name, t: g.tdpW, a: g.architecture }]));
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>PSU Wattage Calculator</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Intel ATX 3.1 &amp; US EIA Table 5.6.A Power Sizing Engine</p>
+    <h1>Component-Level PC PSU Wattage Calculator</h1>
+    <p class="lead">
+      Pick your exact desktop CPU and GPU to compute total DC load, 1.45x efficiency headroom, ATX 3.1 12V-2x6 connector guidance, and annual wall-power electricity cost benchmarked to the U.S. EIA residential average (${EIA_ELECTRICITY.usResidentialAvgUsdPerKwh.toFixed(4)}/kWh).
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:32px;">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Select Your PC Build Components</h3>
+      <div class="field">
+        <label for="psu-cpu">Desktop CPU ({desktopCpus.length} models)</label>
+        <select id="psu-cpu">
+          {desktopCpus.map((c) => (
+            <option value={c.slug} selected={c.slug === 'amd-ryzen-7-9800x3d'}>
+              {c.name} ({c.tdpW} W TDP)
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="psu-gpu">Desktop GPU ({desktopGpus.length} models)</label>
+        <select id="psu-gpu">
+          {desktopGpus.map((g) => (
+            <option value={g.slug} selected={g.slug === 'nvidia-geforce-rtx-5080'}>
+              {g.name} ({g.tdpW} W TDP)
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div class="field">
+          <label for="psu-ram">RAM Modules (DDR4/DDR5)</label>
+          <select id="psu-ram">
+            <option value="12">2 Sticks (~12 W)</option>
+            <option value="24" selected>2 High-Speed / 4 Sticks (~24 W)</option>
+            <option value="40">4 High-Capacity Sticks (~40 W)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="psu-storage">NVMe SSDs + SATA Drives</label>
+          <select id="psu-storage">
+            <option value="10">1x NVMe SSD (~10 W)</option>
+            <option value="22" selected>2x NVMe SSDs (~22 W)</option>
+            <option value="40">2x NVMe + 2x HDD (~40 W)</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div class="field">
+          <label for="psu-cool">Cooling &amp; Case Fans</label>
+          <select id="psu-cool">
+            <option value="25">Air Cooler + 3 Fans (~25 W)</option>
+            <option value="45" selected>360mm AIO + 6 Fans (~45 W)</option>
+            <option value="70">Custom Loop + 9 RGB Fans (~70 W)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="psu-eff">80+ Efficiency Tier</label>
+          <select id="psu-eff">
+            <option value="0.85">80+ Bronze (~85%)</option>
+            <option value="0.90" selected>80+ Gold (~90%)</option>
+            <option value="0.92">80+ Platinum (~92%)</option>
+            <option value="0.94">80+ Titanium (~94%)</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div class="field">
+          <label for="psu-hrs">Heavy Load Hours / Day</label>
+          <input id="psu-hrs" type="number" value="4" min="0.5" max="24" step="0.5" />
+        </div>
+        <div class="field">
+          <label for="psu-rate">Electricity Rate ($/kWh)</label>
+          <input id="psu-rate" type="number" value={EIA_ELECTRICITY.usResidentialAvgUsdPerKwh} min="0.05" max="0.80" step="0.01" />
+        </div>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Recommended ATX 3.1 PSU Tier</div>
+      <div class="result-big" id="out-rec">850 W</div>
+      <div class="result-row">
+        <span>Peak System DC Load</span>
+        <span id="out-dc">621 W</span>
+      </div>
+      <div class="result-row">
+        <span>ATX 3.1 100 us Excursion Headroom</span>
+        <span id="out-spike">1,700 W (200% rated)</span>
+      </div>
+      <div class="result-row">
+        <span>GPU Power Connector Advice</span>
+        <span id="out-conn">Native 12V-2x6 (600 W)</span>
+      </div>
+      <div class="result-row">
+        <span>Wall AC Draw (at Efficiency)</span>
+        <span id="out-ac">690 W</span>
+      </div>
+      <div class="result-row">
+        <span>Annual Electricity Consumption</span>
+        <span id="out-kwh">1,007 kWh / yr</span>
+      </div>
+      <div class="result-row">
+        <span>Estimated Annual Power Bill</span>
+        <span id="out-bill">$183.05 / yr</span>
+      </div>
+      <div style="margin-top:12px;padding-top:12px;border-top:1px solid #282a38;">
+        <a id="psu-bn-link" href="/bottleneck-calculator/" style="color:#c4b5fd;font-family:var(--font-mono);font-size:12.5px;">
+          Check CPU + GPU Bottleneck for this build &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>ATX 3.1 Transient Excursion &amp; 12V-2x6 Connector Requirements</h2>
+    <span class="section-link">Verified Primary Standards</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Why Component-Level Sizing Beats Rough TDP Sums</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        Modern desktop CPUs frequently exceed their nominal base TDP during short turbo windows (PL2 / PPT), while flagship Blackwell and Ada Lovelace GPUs generate sub-millisecond power excursions up to {ATX_3_1.excursion100usPct}% of rated power. Our calculator adds a 50 W motherboard/chipset baseline plus your exact RAM, NVMe, and AIO cooling load, applies a 1.45x headroom multiplier, and snaps to standard retail ATX 3.1 wattage tiers (550 W through 1,600 W).
+      </p>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Sizing at 1.45x peak DC load places real gaming consumption near 55% to 68% of PSU capacity, keeping 80+ Gold and Platinum units at peak electrical efficiency and low acoustic fan RPM.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Native 12V-2x6 vs. Legacy 8-Pin PCIe Adapters</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        Any GPU pulling 300 W to 575 W (such as the RTX 5070 Ti, RTX 5080, RTX 4090, or RTX 5090) should be paired with a native <strong>ATX 3.1</strong> power supply equipped with a direct 600 W <strong>12V-2x6</strong> cable. Compared to the older 12VHPWR socket, 12V-2x6 recesses the four sense pins by 1.5 mm and extends the twelve 12 V power pins by 0.25 mm so a partially seated plug cannot draw full load.
+      </p>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        For AMD Radeon RX 9070 XT / 7900 XTX cards using dual or triple 8-pin PCIe plugs, always run separate dedicated PCIe cables from the PSU rather than daisy-chaining a single pigtail cable.
+      </p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Primary Government &amp; Engineering Sources</p>
+      <ul style="margin:0;padding-left:18px;font-size:13.8px;color:var(--ink-secondary);line-height:1.75;">
+        <li>
+          <strong>{EIA_ELECTRICITY.source.authority}</strong> ({EIA_ELECTRICITY.source.citation}):
+          <a href={EIA_ELECTRICITY.source.sourceUrl} target="_blank" rel="noopener noreferrer">US Residential Electricity Avg ($0.1817/kWh) &rarr;</a>
+        </li>
+        <li>
+          <strong>{ATX_3_1.source.authority}</strong> ({ATX_3_1.source.citation}):
+          <a href={ATX_3_1.source.sourceUrl} target="_blank" rel="noopener noreferrer">Intel ATX 3.1 Design Guide &rarr;</a>
+        </li>
+      </ul>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related PC Silicon Tools</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/bottleneck-calculator/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">PC Bottleneck Calculator &rarr;</a>
+        <a href="/gpu-hierarchy/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">GPU Hierarchy ({gpuData.count}) &rarr;</a>
+        <a href="/cpu-hierarchy/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">CPU Hierarchy ({cpuData.count}) &rarr;</a>
+        <a href="/glossary/atx-3-1-12v-2x6/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">ATX 3.1 &amp; 12V-2x6 Spec &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script id="psu-cpu-json" type="application/json" set:html={JSON.stringify(cpuTdpMap)} />
+  <script id="psu-gpu-json" type="application/json" set:html={JSON.stringify(gpuTdpMap)} />
+
+  <script is:inline>
+    const CPUS = JSON.parse(document.getElementById('psu-cpu-json').textContent);
+    const GPUS = JSON.parse(document.getElementById('psu-gpu-json').textContent);
+
+    const cpuEl = document.getElementById('psu-cpu');
+    const gpuEl = document.getElementById('psu-gpu');
+    const ramEl = document.getElementById('psu-ram');
+    const stoEl = document.getElementById('psu-storage');
+    const coolEl = document.getElementById('psu-cool');
+    const effEl = document.getElementById('psu-eff');
+    const hrsEl = document.getElementById('psu-hrs');
+    const rateEl = document.getElementById('psu-rate');
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('cpu') && CPUS[params.get('cpu')]) cpuEl.value = params.get('cpu');
+    if (params.get('gpu') && GPUS[params.get('gpu')]) gpuEl.value = params.get('gpu');
+
+    function calcBuildPsu() {
+      const cSlug = cpuEl.value;
+      const gSlug = gpuEl.value;
+      const c = CPUS[cSlug] || { n: 'CPU', t: 120 };
+      const g = GPUS[gSlug] || { n: 'GPU', t: 300, a: 'Blackwell' };
+
+      const mobo = 50;
+      const ram = parseFloat(ramEl.value) || 24;
+      const sto = parseFloat(stoEl.value) || 22;
+      const cool = parseFloat(coolEl.value) || 45;
+      const eff = parseFloat(effEl.value) || 0.90;
+      const hrs = Math.max(0.5, parseFloat(hrsEl.value) || 4);
+      const rate = Math.max(0.01, parseFloat(rateEl.value) || 0.1817);
+
+      // Account for typical desktop CPU turbo boost overhead (~1.15x nominal TDP)
+      const dc = Math.round(c.t * 1.15 + g.t + mobo + ram + sto + cool);
+      const target = dc * 1.45;
+      const tiers = [550, 650, 750, 850, 1000, 1200, 1300, 1600];
+      const rec = tiers.find((t) => t >= target) || 1600;
+
+      const ac = dc / eff;
+      const annualKwh = (ac / 1000) * hrs * 365;
+      const bill = annualKwh * rate;
+
+      const needs12v = (g.a === 'Blackwell' || g.a === 'Ada Lovelace') && g.t >= 250;
+      document.getElementById('out-rec').textContent = `${rec.toLocaleString()} W`;
+      document.getElementById('out-dc').textContent = `${dc} W (CPU ${Math.round(c.t * 1.15)}W + GPU ${g.t}W + ${mobo + ram + sto + cool}W)`;
+      document.getElementById('out-spike').textContent = `${(rec * 2).toLocaleString()} W (200% for 100 us)`;
+      document.getElementById('out-conn').textContent = needs12v ? 'Native ATX 3.1 12V-2x6 (600 W)' : 'Dedicated 8-Pin PCIe Cables';
+      document.getElementById('out-ac').textContent = `${Math.round(ac)} W (${Math.round(eff * 100)}% eff.)`;
+      document.getElementById('out-kwh').textContent = `${Math.round(annualKwh).toLocaleString()} kWh / yr`;
+      document.getElementById('out-bill').textContent = `$${bill.toFixed(2)} / yr`;
+      document.getElementById('psu-bn-link').href = `/bottleneck-calculator/?cpu=${encodeURIComponent(cSlug)}&gpu=${encodeURIComponent(gSlug)}`;
+    }
+
+    [cpuEl, gpuEl, ramEl, stoEl, coolEl, effEl, hrsEl, rateEl].forEach((el) => {
+      el.addEventListener('change', calcBuildPsu);
+      el.addEventListener('input', calcBuildPsu);
+    });
+    calcBuildPsu();
+  </script>
+</BaseLayout>

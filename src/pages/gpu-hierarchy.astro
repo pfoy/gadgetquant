@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import gpuData from '../data/gpus.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = `GPU Benchmark Hierarchy (${gpuData.count} Desktop & Laptop Graphics Cards Ranked)`;
+const pageDesc = `Compare ${gpuData.count} desktop and laptop GPUs across NVIDIA RTX 50/40/30, AMD Radeon RX 9000/7000/6000, Intel Arc Battlemage/Alchemist, and Apple M-series silicon with 1080p, 1440p, 4K raster, ray tracing, VRAM bandwidth, TDP, and launch MSRP.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'GPU Hierarchy', item: `${SITE_URL}/gpu-hierarchy/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'GadgetQuant GPU Benchmark Hierarchy (Desktop & Laptop)',
+    description: pageDesc,
+    url: `${SITE_URL}/gpu-hierarchy/`,
+    dateModified: gpuData.updatedAt,
+  },
+];
+
+const vendors = ['All', 'NVIDIA', 'AMD', 'Intel', 'Apple', 'Qualcomm'];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>GPU Benchmark Hierarchy</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Silicon Performance Database ({gpuData.count} GPUs Ranked)</p>
+    <h1>GPU Benchmark Hierarchy (2026 Desktop &amp; Laptop)</h1>
+    <p class="lead">
+      Side-by-side relative rasterization (1080p, 1440p, 4K), ray-tracing scores, VRAM capacity, memory bus width, memory bandwidth (GB/s), and board TDP across {gpuData.desktopCount} desktop and {gpuData.laptopCount} laptop/integrated GPUs. Normalized to NVIDIA GeForce RTX 4090 = 100.0.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Ranked GPUs</div>
+      <div class="kpi-value">{gpuData.count}</div>
+      <div class="kpi-sub">{gpuData.desktopCount} Desktop / {gpuData.laptopCount} Laptop</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">#1 Consumer Raster &amp; RT</div>
+      <div class="kpi-value" style="font-size:1.22rem;color:var(--violet);">RTX 5090 (130)</div>
+      <div class="kpi-sub">32 GB GDDR7 | 1,792 GB/s | 575 W</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Laptop Discrete</div>
+      <div class="kpi-value" style="font-size:1.22rem;color:var(--emerald);">RTX 5090 Mobile</div>
+      <div class="kpi-sub">24 GB GDDR7 | 85 pts @ 175 W</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Public JSON Feed</div>
+      <div class="kpi-value" style="font-size:1.15rem;"><a href="/api/v1/gpus.json">/api/v1/gpus.json</a></div>
+      <div class="kpi-sub">Pair in <a href="/bottleneck-calculator/">Bottleneck Calc</a></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:20px;">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;">
+      <input
+        id="gpu-search"
+        type="search"
+        placeholder="Filter GPUs by model (RTX 5070, RX 9070 XT, Arc B580, M4 Max), architecture, or VRAM..."
+        style="flex:1;min-width:240px;padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:14px;"
+      />
+      <select id="gpu-form" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        <option value="All">All Form Factors</option>
+        <option value="Desktop">Desktop Only ({gpuData.desktopCount})</option>
+        <option value="Laptop">Laptop / iGPU Only ({gpuData.laptopCount})</option>
+      </select>
+      <select id="gpu-sort" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        <option value="s1440">Sort: 1440p Score</option>
+        <option value="s4k">Sort: 4K Score</option>
+        <option value="s1080">Sort: 1080p Score</option>
+        <option value="rt">Sort: Ray Tracing</option>
+        <option value="vram">Sort: VRAM (GB)</option>
+        <option value="bw">Sort: Bandwidth (GB/s)</option>
+        <option value="tdp">Sort: Lowest TDP (W)</option>
+      </select>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+      {vendors.map((v, i) => (
+        <button
+          type="button"
+          class:list={['badge', i === 0 ? 'badge-emerald' : 'badge-violet', 'gpu-vendor-btn']}
+          data-vendor={v}
+          style="border:none;cursor:pointer;padding:6px 11px;"
+        >
+          {v}
+        </button>
+      ))}
+      <span id="gpu-count" class="mono" style="margin-left:auto;font-size:12px;color:var(--ink-muted);">
+        Showing {gpuData.count} GPUs
+      </span>
+    </div>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="gpu-table">
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>GPU Model &amp; Architecture</th>
+          <th>VRAM &amp; Bus</th>
+          <th class="num">BW (GB/s)</th>
+          <th class="num">TDP</th>
+          <th class="num">MSRP</th>
+          <th class="num">1080p</th>
+          <th class="num">1440p</th>
+          <th class="num">4K</th>
+          <th class="num">RT</th>
+          <th>Tools</th>
+        </tr>
+      </thead>
+      <tbody id="gpu-tbody">
+        {gpuData.gpus.map((g) => (
+          <tr
+            data-vendor={g.vendor}
+            data-form={g.formFactor}
+            data-text={`${g.name} ${g.vendor} ${g.architecture} ${g.formFactor} ${g.vramGb}gb ${g.memoryType} ${g.tier}`.toLowerCase()}
+            data-s1080={g.score1080p}
+            data-s1440={g.score1440p}
+            data-s4k={g.score4k}
+            data-rt={g.scoreRt}
+            data-vram={g.vramGb}
+            data-bw={g.memoryBandwidthGbs}
+            data-tdp={g.tdpW}
+          >
+            <td class="num" style="color:var(--ink-muted);">{g.rank}</td>
+            <td>
+              <div style="font-weight:700;">{g.name}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">
+                {g.architecture} &middot; {g.formFactor} &middot; {g.releaseYear}
+              </div>
+            </td>
+            <td class="mono" style="font-size:12.5px;white-space:nowrap;">
+              {g.vramGb} GB {g.memoryType} ({g.memoryBusBit}-bit)
+            </td>
+            <td class="num">{g.memoryBandwidthGbs.toLocaleString()}</td>
+            <td class="num">{g.tdpW} W</td>
+            <td class="num" style="color:var(--ink-muted);">{g.msrpUsd ? `$${g.msrpUsd.toLocaleString()}` : 'OEM'}</td>
+            <td class="num">{g.score1080p}</td>
+            <td class="num" style="font-weight:700;color:var(--violet);">{g.score1440p}</td>
+            <td class="num" style="font-weight:700;">{g.score4k}</td>
+            <td class="num">{g.scoreRt}</td>
+            <td style="white-space:nowrap;">
+              <a href={`/bottleneck-calculator/?gpu=${g.slug}`} class="badge badge-violet" style="text-decoration:none;margin-right:4px;">Pair</a>
+              <a href={`/psu-wattage-calculator/?gpu=${g.slug}`} class="badge badge-emerald" style="text-decoration:none;">PSU</a>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Methodology &amp; Baseline</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">How Relative GPU Scores Are Normalized</h2>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        All {gpuData.count} graphics processors are indexed against the NVIDIA GeForce RTX 4090 (100.0 baseline) across modern DirectX 12 and Vulkan rasterization workloads at 1080p, 1440p, and 4K UHD, plus a separate hardware ray-tracing (RT) composite. Notice how narrow-bus 8 GB cards (128-bit GDDR6/GDDR7) scale well at 1080p yet drop more steeply at 4K compared to 256-bit, 384-bit, and 512-bit GPUs with 16 GB to 32 GB VRAM.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Silicon Tools &amp; Financial Profiles</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Pair With CPUs, PSUs &amp; SEC 10-Ks</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/cpu-hierarchy/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">CPU Benchmark Hierarchy &rarr;</a>
+        <a href="/bottleneck-calculator/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">PC Bottleneck Calculator &rarr;</a>
+        <a href="/psu-wattage-calculator/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">PSU Wattage Calculator &rarr;</a>
+        <a href="/companies/nvda/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">NVIDIA 10-K &rarr;</a>
+        <a href="/companies/amd/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">AMD 10-K &rarr;</a>
+        <a href="/companies/intc/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Intel 10-K &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('gpu-search');
+    const formEl = document.getElementById('gpu-form');
+    const sortEl = document.getElementById('gpu-sort');
+    const tbody = document.getElementById('gpu-tbody');
+    const countEl = document.getElementById('gpu-count');
+    const vBtns = Array.from(document.querySelectorAll('.gpu-vendor-btn'));
+    const allRows = Array.from(tbody.querySelectorAll('tr'));
+    let activeVendor = 'All';
+
+    function updateTable() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const form = formEl.value;
+      const sortKey = sortEl.value;
+
+      const sorted = [...allRows].sort((a, b) => {
+        const av = parseFloat(a.dataset[sortKey] || '0');
+        const bv = parseFloat(b.dataset[sortKey] || '0');
+        return sortKey === 'tdp' ? av - bv : bv - av;
+      });
+
+      let shown = 0;
+      for (const r of sorted) {
+        const okV = activeVendor === 'All' || r.dataset.vendor === activeVendor;
+        const okF = form === 'All' || r.dataset.form === form;
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const vis = okV && okF && okQ;
+        r.style.display = vis ? '' : 'none';
+        if (vis) shown++;
+        tbody.appendChild(r);
+      }
+      countEl.textContent = `Showing ${shown} of ${allRows.length} GPUs`;
+    }
+
+    vBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        activeVendor = b.dataset.vendor;
+        vBtns.forEach((x) => {
+          x.classList.remove('badge-emerald');
+          x.classList.add('badge-violet');
+        });
+        b.classList.remove('badge-violet');
+        b.classList.add('badge-emerald');
+        updateTable();
+      });
+    });
+
+    qEl.addEventListener('input', updateTable);
+    formEl.addEventListener('change', updateTable);
+    sortEl.addEventListener('change', updateTable);
+  </script>
+</BaseLayout>
