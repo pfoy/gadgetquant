@@ -32753,5 +32753,118 @@
         "url": "https://gadgetquant.com/news/cisa-confirms-sonicwall-movable-type-and-rocket-flaws-are-exploited/"
       }
     ]
+  },
+  {
+    "slug": "26-year-old-glibc-bug-lets-any-linux-user-become-root-before-a-password",
+    "title": "26-Year-Old glibc Bug Lets Any Linux User Become Root Before a Password",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T22:01:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/26-year-old-glibc-bug-lets-any-linux-user-become-root-before.jpg",
+    "imageAlt": "Blurred green and amber terminal text on a dark screen with a red alert light",
+    "excerpt": "Researchers at Wakefield have detailed CVE-2026-136270, a flaw in the GNU C Library dating to 2000 that lets a local user get root through su, sudo and other setuid programs on Debian, Ubuntu, Fedora, RHEL and Arch. glibc shipped fixes on December 8.",
+    "keyTakeaways": [
+      "CVE-2026-136270 (CVSS 7.8) lets any local user abuse the OUTPUT_CHARSET environment variable to gain root through standard setuid programs such as su, sudo and passwd.",
+      "glibc versions 2.2 to 2.44 are affected; fixes landed on December 8 across every supported branch from 2.34 to 2.45.",
+      "Wakefield got root on default installs of Debian 11 to 13, Ubuntu 20.04 to 26.04 desktop, RHEL 8 and 9, Fedora 45, Amazon Linux 2023, Arch and openSUSE Leap 15.6.",
+      "Alpine and other musl systems, most container images, and Ubuntu server images without language packs are not affected; everyone else should update glibc now."
+    ],
+    "body": [
+      "A bug in the GNU C Library (glibc), the core system library under almost every mainstream Linux distribution, has let any logged-in user become root for about 26 years. Security firm Wakefield published its research on December 29, three weeks after glibc and the major distributions shipped the fix, and it says most systems are still unpatched.",
+      "The flaw, CVE-2026-136270, is rated 7.8 on the CVSS scale because the attacker needs a local account first. But from there it needs no password: in Wakefield's demonstration, a user runs su with a deliberately invalid option and lands at a root shell before su ever asks for credentials.",
+      "## How it works",
+      "glibc lets users pick the language and character encoding that programs use for their messages. One of those controls, the OUTPUT_CHARSET environment variable, arrived in 1999 and was never added to the list of variables glibc strips before running setuid programs, the small set of tools such as su, sudo, passwd and chfn that run with root privileges on behalf of ordinary users.",
+      "Wakefield found that asking for a translated error message in UTF-7, an obscure email-era encoding glibc added in 2000, leaves the message without a proper end marker. Combined with a 2020 change to how glibc parses character set names, the error text runs on into bytes the attacker controls, and because it is used as a format string, that gives the attacker a way to write into the root process's memory. The researchers say their AI agents spotted the anomaly while testing glibc in November and had a working root exploit on Debian 12 about two hours into the investigation.",
+      "## Which systems are affected",
+      "glibc's advisory, GLIBC-SA-2026-0033, covers versions 2.2 through 2.44. The attack also needs the 2020 changes, which arrived in glibc 2.32 and 2.33 and were backported to RHEL 8 and Debian 11, plus translations for at least one language, which desktop installs ship by default. Wakefield got root on official images of every currently supported distribution it tested. A failed attempt simply crashes the program, so attackers can retry: on Ubuntu desktop each try takes tens of milliseconds, while the slowest case, RHEL 9 on a real virtual machine, averaged about half an hour.",
+      "Several setups escape it. Alpine and other systems built on the musl C library are not affected, nor are Ubuntu server and cloud images without a language pack, or most container images, which strip translations. Wakefield found one exception: the official postgres and postgis Docker images install translations, so a database user who can run shell commands from SQL can become root inside the container. Amazon Linux 2 and CentOS 7 run glibc versions too old for this technique, though Amazon still ships the fix for Amazon Linux 2.",
+      "## The fix",
+      "Wakefield reported the bug to the glibc security team on November 11 with patches for every supported branch. The fix, released December 8, removes OUTPUT_CHARSET from the environment before a setuid program starts and makes gettext ignore it whenever a program runs in secure mode. It is in glibc 2.45 and was backported to the 2.34 to 2.44 branches.",
+      "Linux users and administrators should install their distribution's latest glibc package and reboot or restart long-running services so the patched library is loaded. Shared machines such as university servers, shell hosts and multi-user workstations are the most exposed, since the attack starts from any ordinary account. The bug echoes Qualys's Looney Tunables (CVE-2023-4911) from 2023, another route to root through an environment variable that reached setuid programs."
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "Where Wakefield got root with CVE-2026-136270 (default official images unless noted)",
+          "headers": [
+            "System",
+            "Program used",
+            "Tries until root"
+          ],
+          "rows": [
+            [
+              "Debian 12",
+              "su",
+              "About 1 in 2"
+            ],
+            [
+              "Debian 13 (any non-C locale)",
+              "su",
+              "About 1 in 13"
+            ],
+            [
+              "Ubuntu 22.04 desktop",
+              "sudo",
+              "About 1 in 2"
+            ],
+            [
+              "Ubuntu 24.04 and 26.04 desktop",
+              "su",
+              "About 1 in 170 to 260 (seconds)"
+            ],
+            [
+              "RHEL 8 family",
+              "su",
+              "About 1 in 2"
+            ],
+            [
+              "RHEL 9 family (real VM)",
+              "umount",
+              "About 1 in 1,500"
+            ],
+            [
+              "Fedora 45 Workstation",
+              "su, passwd",
+              "About 1 in 25"
+            ],
+            [
+              "Amazon Linux 2023 (real VM)",
+              "su, umount",
+              "About 1 in 150 to 500"
+            ],
+            [
+              "Arch",
+              "su, passwd",
+              "About 1 in 35"
+            ],
+            [
+              "openSUSE Leap 15.6 (glibc-lang)",
+              "su",
+              "About 1 in 20"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wakefield: A 26-year-old glibc bug gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+      },
+      {
+        "label": "glibc security advisory GLIBC-SA-2026-0033",
+        "url": "https://sourceware.org/git/?p=glibc.git;a=blob;f=advisories/GLIBC-SA-2026-0033;hb=HEAD"
+      },
+      {
+        "label": "glibc fix commit 360590d3 (intl: Ignore OUTPUT_CHARSET in AT_SECURE programs)",
+        "url": "https://sourceware.org/git/?p=glibc.git;a=commit;h=360590d3b2339f1418e82806c334a3dffc7313e7"
+      },
+      {
+        "label": "oss-security announcement, December 8, 2026",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/08/8"
+      }
+    ]
   }
 ]
