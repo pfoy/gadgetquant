@@ -7,6 +7,12 @@ import { COMPANY_PROFILES } from '../../data/company_profiles';
 import { CALCULATORS, SITE_URL } from '../../config';
 import { getDeep } from '../../lib/deep';
 import DeepContent from '../../components/DeepContent.astro';
+import devicesDb from '../../data/devices.json';
+import gpuData from '../../data/gpus.json';
+import cpuData from '../../data/cpus.json';
+import kevData from '../../data/cisa_kev.json';
+import recallsData from '../../data/cpsc_recalls.json';
+import { getSecurityVendorByKevName } from '../../data/security_vendors';
 
 export function getStaticPaths() {
   return hwData.companies.map((company) => ({
@@ -49,12 +55,31 @@ const medianNetMargin = median(allCompanies.map((c) => c.netMarginPct ?? 0));
 const medianRdPct = median(rdCompanies.map((c) => c.rdPctRev ?? 0));
 const medianOcfMargin = median(allCompanies.map((c) => (c.operatingCashFlowB / c.revenueB) * 100));
 
+const autoPeers = allCompanies
+  .filter((c) => c.ticker !== company.ticker)
+  .sort((a, b) => Math.abs(a.revenueB - company.revenueB) - Math.abs(b.revenueB - company.revenueB))
+  .slice(0, 4);
+
 const peerRows = [
   company,
-  ...(profile?.peerTickers || [])
-    .map((t) => allCompanies.find((c) => c.ticker === t))
-    .filter((c): c is (typeof allCompanies)[number] => Boolean(c)),
+  ...(profile?.peerTickers
+    ? profile.peerTickers
+        .map((t) => allCompanies.find((c) => c.ticker === t))
+        .filter((c): c is (typeof allCompanies)[number] => Boolean(c))
+    : autoPeers),
 ];
+
+const brandKey = ((company as any).brandKey || company.name.split(' ')[0]).toLowerCase();
+const matchedDevices = devicesDb.devices.filter((d) => d.brand.toLowerCase() === brandKey);
+const matchedGpus = gpuData.gpus.filter((g) => g.vendor.toLowerCase() === brandKey);
+const matchedCpus = cpuData.cpus.filter((c) => c.vendor.toLowerCase() === brandKey);
+const byVendor = (kevData as any).byVendor || {};
+const kevMatchName = Object.keys(byVendor).find((k) => k.toLowerCase() === brandKey);
+const vendorKev = kevMatchName ? byVendor[kevMatchName] : null;
+const securityHub = kevMatchName ? getSecurityVendorByKevName(kevMatchName) : undefined;
+const matchedRecalls = ((recallsData as any).recalls || [])
+  .filter((r: any) => `${r.company || ''} ${r.title || ''}`.toLowerCase().includes(brandKey))
+  .slice(0, 4);
 
 const relatedCalcs = CALCULATORS.filter((c) => (profile?.relatedCalcSlugs || []).includes(c.slug));
 
@@ -149,6 +174,50 @@ const schemas = [
   </div>
 
   <AnnualHistory ticker={company.ticker}/>
+  {!profile && (
+    <div class="grid-2" style="margin-bottom:26px;">
+      <div class="card">
+        <p class="eyebrow">Hardware &amp; Silicon Segment Analysis</p>
+        <h2 style="font-size:1.2rem;">{company.segment} Economics</h2>
+        <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+          {company.name} ({company.ticker}) generated <strong>{fmtB(company.revenueB)}</strong> in audited annual revenue for fiscal year ending {company.fiscalYearEnd}, ranking <strong>#{revRank} of {allCompanies.length}</strong> tracked public hardware, semiconductor, networking, and electronics leaders. Operating within the <strong>{company.segment}</strong> vertical, {company.name} represents {revSharePct.toFixed(2)}% of the ${hwData.combinedRevenueB.toLocaleString()}B combined revenue pool.
+          {company.rdB
+            ? ` Annual R&D expenditure of ${fmtB(company.rdB)} (${company.rdPctRev?.toFixed(1)}% of revenue) places ${company.ticker} at rank #${rdIntensityRank} of ${rdCompanies.length} R&D-reporting hardware issuers.`
+            : ` Separate hardware R&D expenditure is not broken out as a standalone line item on ${company.ticker}'s SEC Form 10-K.`}
+        </p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Margin &amp; Cash Conversion vs. {allCompanies.length}-Co Median</p>
+        <h2 style="font-size:1.2rem;">Profitability &amp; Cash Quality</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">Net Margin vs. Median</div>
+            <div class="mono" style="font-size:1.02rem;font-weight:700;">
+              {company.netMarginPct?.toFixed(1)}% vs. {medianNetMargin.toFixed(1)}%
+            </div>
+          </div>
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">R&amp;D % vs. Median</div>
+            <div class="mono" style="font-size:1.02rem;font-weight:700;">
+              {company.rdPctRev !== null ? `${company.rdPctRev.toFixed(1)}%` : 'N/A'} vs. {medianRdPct.toFixed(1)}%
+            </div>
+          </div>
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">OCF Margin vs. Median</div>
+            <div class="mono" style="font-size:1.02rem;font-weight:700;">
+              {ocfMarginPct !== null ? `${ocfMarginPct.toFixed(1)}%` : 'N/A'} vs. {medianOcfMargin.toFixed(1)}%
+            </div>
+          </div>
+          <div style="background:var(--bg);padding:12px;border-radius:8px;border:1px solid var(--border);">
+            <div class="kpi-label">Net Income per $1 R&amp;D</div>
+            <div class="mono" style="font-size:1.02rem;font-weight:700;">
+              {profitPerRdDollar !== null ? `$${profitPerRdDollar.toFixed(2)}` : 'N/A'}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )}
   {profile && (
     <div class="grid-2" style="margin-bottom:26px;">
       <div class="card">
@@ -328,14 +397,89 @@ const schemas = [
 
   {deep && <DeepContent deep={deep} />}
 
+  <div class="section-head">
+    <h2>Cross-Linked Devices, Silicon Benchmarks, CISA KEVs &amp; Recalls</h2>
+    <a href="/api/v1/companies.json" class="section-link">JSON API (/api/v1/companies.json) &rarr;</a>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Products &amp; Silicon Index ({company.ticker})</p>
+      <h3 style="margin-bottom:10px;">Tracked Devices, GPUs &amp; CPUs</h3>
+      {matchedDevices.length > 0 ? (
+        <>
+          <p style="font-size:13.8px;color:var(--ink-secondary);margin:0 0 10px;">
+            GadgetQuant indexes <strong>{matchedDevices.length}</strong> {company.name} consumer hardware devices with full specs:
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+            {matchedDevices.slice(0, 8).map((dev) => (
+              <a href={`/devices/${dev.slug}/`} class="badge badge-violet" style="text-decoration:none;">
+                {dev.name}
+              </a>
+            ))}
+          </div>
+        </>
+      ) : (
+        <p style="font-size:13.8px;color:var(--ink-secondary);margin:0 0 10px;">
+          {company.name} operates primarily in the <strong>{company.segment}</strong> supply chain powering consumer devices, data centers, and networking infrastructure.
+        </p>
+      )}
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        {matchedGpus.length > 0 && (
+          <a href="/gpu-hierarchy/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">
+            {matchedGpus.length} Ranked GPUs &rarr;
+          </a>
+        )}
+        {matchedCpus.length > 0 && (
+          <a href="/cpu-hierarchy/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">
+            {matchedCpus.length} Ranked CPUs &rarr;
+          </a>
+        )}
+        <a href="/compare/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Compare Devices &rarr;</a>
+        <a href="/fcc-id-lookup/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">FCC ID Lookup &rarr;</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Federal Security &amp; Recall Cross-Check</p>
+      <h3 style="margin-bottom:10px;">CISA KEV &amp; US CPSC Status</h3>
+      {vendorKev ? (
+        <p style="font-size:13.8px;color:var(--ink-secondary);line-height:1.65;margin:0 0 10px;">
+          <strong>{vendorKev.totalCount}</strong> actively exploited CVEs cataloged in CISA KEV ({vendorKev.addedThisYear ?? vendorKev.added2026 ?? 0} added this year, {vendorKev.ransomwareCount} ransomware-linked).
+          {securityHub && (
+            <>
+              {' '}
+              <a href={`/security/${securityHub.slug}/`}>Open {securityHub.displayName} Patch Hub &rarr;</a>
+            </>
+          )}
+        </p>
+      ) : (
+        <p style="font-size:13.8px;color:var(--ink-secondary);line-height:1.65;margin:0 0 10px;">
+          Check live federal vulnerability advisories across all hardware and firmware vendors in our <a href="/security/">CISA KEV Security Tracker</a>.
+        </p>
+      )}
+      {matchedRecalls.length > 0 ? (
+        <ul style="margin:0 0 8px;padding-left:18px;font-size:13px;color:var(--ink-secondary);line-height:1.6;">
+          {matchedRecalls.map((r: any) => (
+            <li><strong>{r.date}</strong>: {r.title}</li>
+          ))}
+        </ul>
+      ) : (
+        <p style="font-size:13.5px;color:var(--ink-muted);margin:0;">
+          No recent {company.name} electronics recalls in the current CPSC index (<a href="/recalls/">search full CPSC tracker</a>).
+        </p>
+      )}
+    </div>
+  </div>
+
   <div class="grid-2" style="margin-bottom:28px;">
     <div class="card">
       <p class="eyebrow">Related Hardware Tools</p>
       <h3 style="margin-bottom:10px;">Calculators &amp; Security Trackers</h3>
       <ul style="margin:0;padding-left:18px;font-size:14.5px;line-height:1.8;">
-        {profile?.relatedSecuritySlug && (
+        {(profile?.relatedSecuritySlug || securityHub?.slug) && (
           <li>
-            <a href={`/security/${profile.relatedSecuritySlug}/`}>
+            <a href={`/security/${profile?.relatedSecuritySlug || securityHub?.slug}/`}>
               <strong>{company.name} CISA KEV Security Patch Hub</strong>
             </a> (live federal CVE telemetry)
           </li>
@@ -345,23 +489,28 @@ const schemas = [
             <a href={`/calculators/${calc.slug}/`}><strong>{calc.title}</strong></a>
           </li>
         ))}
+        <li><a href="/bottleneck-calculator/">PC CPU &amp; GPU Bottleneck Calculator</a></li>
+        <li><a href="/psu-wattage-calculator/">ATX 3.1 PSU Wattage Calculator</a></li>
         <li><a href="/recalls/">US CPSC Electronics &amp; Battery Notices</a></li>
       </ul>
     </div>
 
     <div class="card">
-      <p class="eyebrow">Explore All 12 Profiles</p>
+      <p class="eyebrow">Explore All {allCompanies.length} SEC 10-K Profiles</p>
       <h3 style="margin-bottom:10px;">Hardware &amp; Silicon 10-K Directory</h3>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;">
-        {allCompanies.map((c) => (
+      <div style="display:flex;flex-wrap:wrap;gap:6px;">
+        {allCompanies.slice(0, 24).map((c) => (
           <a
             href={`/companies/${c.ticker.toLowerCase()}/`}
             class:list={['badge', c.ticker === company.ticker ? 'badge-emerald' : 'badge-violet']}
             style="text-decoration:none;"
           >
-            {c.ticker}: {c.name.split(' ')[0]}
+            {c.ticker}
           </a>
         ))}
+        <a href="/companies/" class="badge badge-amber" style="text-decoration:none;">
+          View All {allCompanies.length} Companies &rarr;
+        </a>
       </div>
     </div>
   </div>

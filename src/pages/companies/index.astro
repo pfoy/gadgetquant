@@ -2,54 +2,75 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import hwData from '../../data/hardware_companies.json';
 
+const topMarginCo = [...hwData.companies].sort((a, b) => (b.netMarginPct ?? -999) - (a.netMarginPct ?? -999))[0];
+const segments = ['All', ...Array.from(new Set(hwData.companies.map((c) => c.segment))).sort()];
+
 const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
-  name: 'SEC EDGAR 10-K Hardware, Silicon & Consumer Tech Giants Scoreboard',
-  description: 'Audited annual revenue, net income, R&D expenditure, and profit margins across Apple, NVIDIA, Dell, HP, Intel, Qualcomm, Best Buy, AMD, Garmin, Logitech, Sonos, and GoPro.',
+  name: `SEC EDGAR 10-K Hardware, Silicon & Consumer Tech Giants Scoreboard (${hwData.companyCount} Companies)`,
+  description: `Audited annual revenue, net income, R&D expenditure, operating cash flow, and profit margins across ${hwData.companyCount} public consumer tech, semiconductor, networking, storage, and hardware leaders.`,
   creator: { '@type': 'Organization', name: 'U.S. Securities and Exchange Commission (EDGAR)' },
   dateModified: hwData.fetchedAt,
 };
 ---
 
 <BaseLayout
-  title="Consumer Tech & Silicon Giants SEC 10-K Financials"
-  description="Audited SEC Form 10-K revenue, net income, R&D intensity, and cash flow across Apple, NVIDIA, Dell, HP, Intel, Qualcomm, AMD, Best Buy, Garmin, Logitech, Sonos, and GoPro."
+  title={`Consumer Tech & Silicon Giants SEC 10-K Financials (${hwData.companyCount} Public Leaders)`}
+  description={`Audited SEC Form 10-K revenue, net income, R&D intensity, and cash flow across ${hwData.companyCount} public hardware, semiconductor, PC, networking, and electronics leaders.`}
   jsonLd={datasetSchema}
 >
   <div class="page-header">
-    <p class="eyebrow">Live SEC EDGAR XBRL Form 10-K Filings</p>
+    <p class="eyebrow">Live SEC EDGAR XBRL Form 10-K Filings ({hwData.companyCount} Public Companies)</p>
     <h1>Consumer Tech &amp; Silicon Giants Scoreboard</h1>
     <p class="lead">
-      Audited annual financials across {hwData.companyCount} hardware, semiconductor, and electronics leaders totaling ${(hwData.combinedRevenueB / 1000).toFixed(2)} trillion in annual revenue and ${hwData.combinedRdB} billion in R&amp;D spend.
+      Audited annual financials across {hwData.companyCount} public hardware, semiconductor, networking, storage, and electronics leaders totaling ${(hwData.combinedRevenueB / 1000).toFixed(2)} trillion in annual revenue and ${hwData.combinedRdB} billion in R&amp;D spend. <a href="/api/v1/companies.json">Public JSON API &rarr;</a>
     </p>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
-      <div class="kpi-label">Combined 12-Co Revenue</div>
+      <div class="kpi-label">Combined {hwData.companyCount}-Co Revenue</div>
       <div class="kpi-value">${(hwData.combinedRevenueB / 1000).toFixed(2)}T</div>
-      <div class="kpi-sub">${hwData.combinedRevenueB}B audited 10-K</div>
+      <div class="kpi-sub">${hwData.combinedRevenueB.toLocaleString()}B audited 10-K</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Combined Net Income</div>
-      <div class="kpi-value" style="color:var(--emerald);">${hwData.combinedNetIncomeB}B</div>
-      <div class="kpi-sub">AAPL &amp; NVDA lead global profits</div>
+      <div class="kpi-value" style="color:var(--emerald);">${hwData.combinedNetIncomeB.toLocaleString()}B</div>
+      <div class="kpi-sub">Audited GAAP annual profits</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Combined Annual R&amp;D</div>
-      <div class="kpi-value" style="color:var(--violet);">${hwData.combinedRdB}B</div>
-      <div class="kpi-sub">Silicon &amp; hardware engineering</div>
+      <div class="kpi-value" style="color:var(--violet);">${hwData.combinedRdB.toLocaleString()}B</div>
+      <div class="kpi-sub">Silicon, AI &amp; hardware engineering</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Top Net Margin</div>
-      <div class="kpi-value">NVDA 55.6%</div>
-      <div class="kpi-sub">$120.07B NI on $215.94B rev</div>
+      <div class="kpi-value" style="font-size:1.3rem;">{topMarginCo.ticker} {topMarginCo.netMarginPct?.toFixed(1)}%</div>
+      <div class="kpi-sub">${topMarginCo.netIncomeB}B NI on ${topMarginCo.revenueB}B rev</div>
     </div>
   </div>
 
-  <div class="filter-bar">
-    <input id="hw-search" type="search" placeholder="Filter by ticker (AAPL, NVDA, AMD, QCOM, DELL) or segment..." />
+  <div class="card" style="margin-bottom:20px;">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+      <input
+        id="hw-search"
+        type="search"
+        placeholder="Filter by ticker (AAPL, NVDA, AVGO, MU, CSCO, ANET, UI, CRSR) or segment..."
+        style="flex:1;min-width:240px;padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:14px;"
+      />
+      <select id="hw-seg" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        {segments.map((s) => <option value={s}>{s === 'All' ? `All Segments (${hwData.companyCount})` : s}</option>)}
+      </select>
+      <select id="hw-sort" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        <option value="rev">Sort: Annual Revenue</option>
+        <option value="ni">Sort: Net Income</option>
+        <option value="margin">Sort: Net Margin %</option>
+        <option value="rd">Sort: R&amp;D Spend ($B)</option>
+        <option value="rdpct">Sort: R&amp;D Intensity (%)</option>
+      </select>
+      <span id="hw-count" class="mono" style="font-size:12px;color:var(--ink-muted);">Showing {hwData.companyCount}</span>
+    </div>
   </div>
 
   <div class="table-wrap">
@@ -66,9 +87,17 @@ const datasetSchema = {
           <th class="num">FY End</th>
         </tr>
       </thead>
-      <tbody>
+      <tbody id="hw-tbody">
         {hwData.companies.map((c) => (
-          <tr data-text={`${c.ticker} ${c.name} ${c.segment}`.toLowerCase()}>
+          <tr
+            data-seg={c.segment}
+            data-text={`${c.ticker} ${c.name} ${c.segment}`.toLowerCase()}
+            data-rev={c.revenueB}
+            data-ni={c.netIncomeB}
+            data-margin={c.netMarginPct ?? -999}
+            data-rd={c.rdB ?? -1}
+            data-rdpct={c.rdPctRev ?? -1}
+          >
             <td>
               <a href={`/companies/${c.ticker.toLowerCase()}/`} style="text-decoration:none;">
                 <span class="chip-pill">{c.ticker}</span>
@@ -95,12 +124,29 @@ const datasetSchema = {
 
   <script is:inline>
     const qEl = document.getElementById('hw-search');
-    const rows = Array.from(document.querySelectorAll('#hw-table tbody tr'));
-    qEl.addEventListener('input', () => {
+    const segEl = document.getElementById('hw-seg');
+    const sortEl = document.getElementById('hw-sort');
+    const tbody = document.getElementById('hw-tbody');
+    const countEl = document.getElementById('hw-count');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+
+    function updateHw() {
       const q = (qEl.value || '').trim().toLowerCase();
-      for (const r of rows) {
-        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      const seg = segEl.value;
+      const key = sortEl.value;
+      const sorted = [...rows].sort((a, b) => parseFloat(b.dataset[key] || '0') - parseFloat(a.dataset[key] || '0'));
+      let n = 0;
+      for (const r of sorted) {
+        const ok = (seg === 'All' || r.dataset.seg === seg) && (!q || (r.dataset.text || '').includes(q));
+        r.style.display = ok ? '' : 'none';
+        if (ok) n++;
+        tbody.appendChild(r);
       }
-    });
+      countEl.textContent = `Showing ${n} of ${rows.length}`;
+    }
+
+    qEl.addEventListener('input', updateHw);
+    segEl.addEventListener('change', updateHw);
+    sortEl.addEventListener('change', updateHw);
   </script>
 </BaseLayout>

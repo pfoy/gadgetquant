@@ -1,7 +1,7 @@
 ---
 import ledger from '../data/company_history.json';
 const {ticker}=Astro.props;
-const rows=ledger[ticker as keyof typeof ledger];
+const rows=(ledger as Record<string, any[]>)[ticker] || [];
 const notes:Record<string,string>={
   AAPL:'Apple reports geographic segments. Its consolidated margin blends services and hardware across those regions. It cannot tell you the profit on an iPhone.',
   NVDA:'Compute & Networking contributes to the same consolidated results as Graphics. A rise in total margin cannot isolate the profitability of gaming GPUs.',
@@ -20,8 +20,9 @@ const dollars=(v:number)=>v.toLocaleString('en-US');
 const millions=(v:number)=>(v/1e6).toLocaleString('en-US',{maximumFractionDigits:3});
 const pct=(v:number,total:number)=>total?(100*v/total).toFixed(1)+'%':'Unknown';
 const metrics={revenue:'Revenue',rd:'R&D',operating:'Operating income',income:'Net income'};
-const first=rows[rows.length-1],last=rows[0];
+const first=rows.length ? rows[rows.length-1] : null, last=rows.length ? rows[0] : null;
 ---
+{rows.length > 0 && first && last && (
 <section id="annual-history">
   <h2>Five fiscal years of revenue and investment</h2>
   <p>{notes[ticker]} <a href={last.revenue.url}>Latest filing in this series</a></p>
@@ -55,6 +56,7 @@ const first=rows[rows.length-1],last=rows[0];
     </div>)}
   </details>
 </section>
+)}
 <style>
   section {margin:32px 0}
   .scroll {overflow-x:auto;margin:18px 0}
