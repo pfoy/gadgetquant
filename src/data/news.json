@@ -1,5 +1,401 @@
 [
   {
+    "slug": "nhtsa-expands-tesla-door-handle-probe-to-3-7-million-vehicles",
+    "title": "NHTSA Expands Tesla Door Handle Probe to 3.7 Million Vehicles",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-29T12:30:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nhtsa-expands-tesla-door-handle-probe-to-3-7-million-vehicles.jpg",
+    "imageAlt": "White Tesla Model Y parked outdoors showing its flush exterior door handles",
+    "imageCredit": {
+      "text": "Photo: S5A-0043, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Private_Tesla_Model_Y_No-plate_2025-01-26.jpg"
+    },
+    "excerpt": "NHTSA upgraded its Tesla electronic door handle investigation to Engineering Analysis EA26008 on December 28, expanding the safety probe to an estimated 3.7 million Model S, X, 3, Y, and Cybertruck vehicles over 12V low-voltage battery failures.",
+    "keyTakeaways": [
+      "NHTSA Office of Defects Investigation opened Engineering Analysis EA26008 on December 28, 2026, escalating Preliminary Evaluation PE25010.",
+      "The expanded scope covers an estimated 3.7 million US Tesla vehicles across Model S (2013-2026), Model X (2016-2026), Model 3 (2017-2026), Model Y (2020-2026), and Cybertruck (2023-2026).",
+      "Once the high-voltage pack powers down, exterior and interior electronic door latches rely exclusively on the 12V low-voltage battery and stop working if voltage drops.",
+      "ODI has logged 34 complaints of inoperative door handles, including 29 alleging occupant entrapment and at least one reported injury."
+    ],
+    "body": [
+      "The U.S. National Highway Traffic Safety Administration upgraded its defect investigation into Tesla electronic door handles to an Engineering Analysis on December 28, 2026, expanding scrutiny from roughly 174,000 Model Y crossovers to an estimated 3.7 million vehicles across five model lines. Filed under ODI action number EA26008, the escalated probe examines whether low-voltage 12V battery depletion can disable exterior door handles without warning and trap occupants inside.",
+      "According to the official NHTSA opening resume, when a Tesla's high-voltage traction battery powers down, the electronic actuators and latches for both exterior and interior door handles draw power exclusively from the vehicle's 12V DC auxiliary battery. If that low-voltage battery loses charge or drops below operating thresholds, people outside the car cannot open the doors unless they manually apply external 12V power to the vehicle's jump-start leads.",
+      "Regulators noted that a vehicle may have enough residual 12V charge to unlock for initial entry before subsequent power loss disables the electronic handles. While Tesla vehicles include interior mechanical release levers, NHTSA warned that occupants who cannot quickly locate or operate the manual releases, particularly young children in back seats, remain at risk. ODI has received 34 complaints across the covered fleet, with 29 alleging occupant entrapment and multiple incidents where parents broke windows to reach children.",
+      "Tesla submitted internal complaint data during Preliminary Evaluation PE25010, which opened on September 14, 2025 for model year 2021 Model Y units. NHTSA said its review of Tesla's records showed additional relevant incidents across models equipped with electronic exterior door handles lacking a direct exterior mechanical override, though Tesla requested confidential treatment under 49 CFR Part 512 for its internal complaint counts.",
+      "An Engineering Analysis is the final investigative stage before NHTSA decides whether to seek a formal safety recall. Tesla owners can check their 12V battery health alerts in the vehicle service menu, verify the location of both front and rear manual door releases with passengers, and monitor open recalls alongside lithium-ion and vehicle battery safety notices on GadgetQuant's safety trackers."
+    ],
+    "sources": [
+      {
+        "label": "NHTSA Office of Defects Investigation: Engineering Analysis EA26008 (Opened Dec 28, 2026)",
+        "url": "https://api.nhtsa.gov/investigations?nhtsaId=EA26008"
+      },
+      {
+        "label": "NHTSA Recalls & Investigations Lookup (EA26008)",
+        "url": "https://www.nhtsa.gov/recalls?nhtsaId=EA26008"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "NHTSA Tesla Door Handle Investigation Timeline",
+          "items": [
+            {
+              "date": "Sep 14, 2025",
+              "title": "Preliminary Evaluation PE25010 Opened",
+              "detail": "ODI launched an initial probe covering roughly 174,000 MY 2021 Tesla Model Y vehicles after 12V battery-loss entrapment reports."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Upgraded to Engineering Analysis EA26008",
+              "detail": "NHTSA expanded the probe to an estimated 3.7 million vehicles across Model S, X, 3, Y, and Cybertruck after logging 34 ODI complaints (29 alleging entrapment)."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Tesla models covered by NHTSA Engineering Analysis EA26008 (Dec 28, 2026). Source: NHTSA ODI.",
+          "headers": [
+            "Model",
+            "Model Years",
+            "Latch Power Source",
+            "Exterior Manual Override"
+          ],
+          "rows": [
+            [
+              "Model S",
+              "2013-2026",
+              "12V DC battery when HV off",
+              "None (external 12V jump leads)"
+            ],
+            [
+              "Model X",
+              "2016-2026",
+              "12V DC battery when HV off",
+              "None (external 12V jump leads)"
+            ],
+            [
+              "Model 3",
+              "2017-2026",
+              "12V DC battery when HV off",
+              "None (external 12V jump leads)"
+            ],
+            [
+              "Model Y",
+              "2020-2026",
+              "12V DC battery when HV off",
+              "None (external 12V jump leads)"
+            ],
+            [
+              "Cybertruck",
+              "2023-2026",
+              "12V DC battery when HV off",
+              "None (external 12V jump leads)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-defender-for-ios-fails-to-block-malicious-sites-via-connectivity-assist",
+    "title": "iPhone Connectivity Assist Lets Malicious Sites Bypass Defender",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T12:30:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/microsoft-defender-for-ios-fails-to-block-malicious-sites-via-connectivity-assist.jpg",
+    "imageAlt": "Close-up of a modern Apple iPhone displaying its clean hardware silhouette",
+    "imageCredit": {
+      "text": "Photo: Ka Kit Pang, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpeg"
+    },
+    "excerpt": "Microsoft warned enterprise admins in Message Center advisory MC1603750 that Apple's iPhone Connectivity Assist feature can route traffic around Microsoft Defender for Endpoint's local VPN, letting phishing and malicious sites load even when logged as blocked.",
+    "keyTakeaways": [
+      "Microsoft disclosed in Message Center post MC1603750 that Microsoft Defender for Endpoint on iOS can fail to block phishing and malicious websites.",
+      "The bypass occurs when Apple's Connectivity Assist shifts traffic between Wi-Fi and cellular data while both radios are active.",
+      "Because Defender relies on a local loopback VPN profile on iOS for Web Protection, network handoffs can allow blocked pages to load while the portal still logs a block event.",
+      "Microsoft recommends keeping Web Protection enabled and turning off Connectivity Assist in iOS Settings > Wi-Fi until Apple ships a fix."
+    ],
+    "body": [
+      "Microsoft has warned IT administrators that Microsoft Defender for Endpoint on iPhones can fail to block phishing pages, malware hosts, and restricted domains when Apple's Connectivity Assist feature is active. Disclosed in Microsoft 365 Message Center advisory MC1603750 and reported by BleepingComputer on December 29, the compatibility flaw allows users to reach blocked websites even as security dashboards record the attempt as successfully stopped.",
+      "On iOS, Microsoft Defender for Endpoint enforces Web Protection by running a local loopback VPN profile that inspects outbound domain requests on the device without tunneling traffic to an external server. Apple's Connectivity Assist, which replaces the older Wi-Fi Assist toggle, automatically shifts web requests onto cellular data whenever a connected Wi-Fi network appears slow or unstable.",
+      "When both Wi-Fi and mobile data are enabled simultaneously, Connectivity Assist can redirect a blocked page request onto the alternate network interface in a way that bypasses Defender's local loopback filter. The result creates a blind spot for corporate security operations centers: the Microsoft Defender portal still logs a blocked event, giving defenders false assurance while the phishing or malicious page renders in the iPhone browser.",
+      "Until Apple addresses the underlying iOS network-handoff behavior, Microsoft advises organizations to leave Defender Web Protection turned on and disable Connectivity Assist on affected iPhones. Users can switch it off under Settings > Wi-Fi > Connectivity Assist, and admins should also check individual saved Wi-Fi network details where per-network fallback settings appear.",
+      "Enterprises managing supervised iPhones and iPads through Microsoft Intune can also evaluate Apple's ControlFilter content-filter profile documented on Microsoft Learn, which lets Defender Web Protection run without depending solely on a local loopback VPN. Readers tracking active mobile security gaps can cross-check recent iOS patch coverage on GadgetQuant's device security hub."
+    ],
+    "sources": [
+      {
+        "label": "BleepingComputer: Microsoft Defender Fails to Block Malicious Sites on iPhones (Dec 29, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+      },
+      {
+        "label": "Microsoft Learn: Configure Microsoft Defender for Endpoint on iOS Features",
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/ios-configure-features"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Microsoft Defender for Endpoint iOS bypass details and temporary mitigations (MC1603750). Sources: Microsoft Learn, BleepingComputer.",
+          "headers": [
+            "Component",
+            "Current Behavior",
+            "Recommended Action"
+          ],
+          "rows": [
+            [
+              "iOS Connectivity Assist",
+              "Shifts Wi-Fi requests to cellular, bypassing local VPN",
+              "Disable in Settings > Wi-Fi"
+            ],
+            [
+              "Saved Wi-Fi Networks",
+              "Per-network fallback can still trigger traffic shift",
+              "Verify toggle in network info"
+            ],
+            [
+              "Defender Web Protection",
+              "Logs blocked event even when page loads via cellular",
+              "Keep enabled on all iPhones"
+            ],
+            [
+              "Supervised Intune Devices",
+              "Supports ControlFilter without loopback VPN",
+              "Evaluate ControlFilter profile"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "lg-gram-pro-17-17z90vr-packs-rtx-5060-and-90wh-battery-at-1570g",
+    "title": "LG Cuts 17-Inch RTX 5060 gram Pro Laptop Weight to 1,570 Grams",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T12:30:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/lg-gram-pro-17-17z90vr-packs-rtx-5060-and-90wh-battery-at-1570g.jpg",
+    "imageAlt": "Ultra-lightweight LG gram laptop shown open on a clean studio surface",
+    "imageCredit": {
+      "text": "Photo: Dinkun Chen, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:LG_GRAM_16Z90R.jpg"
+    },
+    "excerpt": "Ahead of CES 2027, LG Electronics unveiled the 2027 LG gram Pro 17 (17Z90VR), pairing an NVIDIA GeForce RTX 5060 Laptop GPU, 90Wh battery, and Aerominum chassis at 1,570 grams, 169 grams lighter than its predecessor.",
+    "keyTakeaways": [
+      "LG Electronics announced the 2027 LG gram Pro 17 (model 17Z90VR) ahead of CES 2027 in Las Vegas.",
+      "The 17-inch laptop weighs 1,570 grams (3.46 lbs), 169 grams lighter than the prior generation, making it the lightest 17-inch notebook with an NVIDIA GeForce RTX 5060 Laptop GPU.",
+      "Hardware specs include a 17-inch 2,880 x 1,800 WQXGA+ anti-glare IPS touchscreen with Variable Refresh Rate, 99% DCI-P3 coverage, dual-fan cooling, and a 90Wh battery.",
+      "LG built the chassis from its proprietary Aerominum alloy and added hybrid on-device AI tools alongside Secure Lock hardware protections."
+    ],
+    "body": [
+      "LG Electronics has unveiled its 2027 LG gram Pro laptop lineup ahead of CES 2027, headlined by the 17-inch LG gram Pro 17 (model 17Z90VR) featuring an NVIDIA GeForce RTX 5060 Laptop GPU in a 1,570-gram chassis. At 3.46 pounds, the new model shaves 169 grams off its predecessor and claims the title of world's lightest 17-inch notebook equipped with discrete RTX 5060 graphics.",
+      "To hit that weight without shrinking power capacity, LG transitioned the 2027 flagship to Aerominum, an aerospace-inspired metal alloy engineered to raise structural yield strength and scratch resistance over standard magnesium-aluminum shells. Inside, the 17Z90VR pairs an Intel Core Ultra processor with the RTX 5060 GPU, a dual-fan thermal module, and a 90Wh battery that stays comfortably below the 100Wh airline carry-on battery ceiling taking strict effect in 2027.",
+      "On the display front, the LG gram Pro 17 ships with a 17-inch WQXGA+ (2,880 x 1,800) anti-glare IPS touchscreen supporting Variable Refresh Rate (VRR) and 99 percent DCI-P3 color gamut coverage. LG is showcasing the 17-inch RTX model alongside refreshed 16-inch OLED and 14-inch OLED gram Pro configurations at CES 2027 in Las Vegas.",
+      "Software updates across the 2027 gram Pro family center on hybrid on-device and cloud AI features, including the gram Claw assistant and AI gram Chat On-Device, paired with physical-security tools such as Monitoring Mode and Secure Lock for locking down unattended laptops.",
+      "LG has not yet published exact GPU TGP wattage limits, full Intel Core Ultra SKU tiers, or US retail pricing for the 17Z90VR. Buyers comparing thin-and-light creator notebooks should watch for sustained RTX 5060 thermal throttling data once CES 2027 hands-on units hit test benches, and can check airline battery limits on GadgetQuant's battery and hardware tools."
+    ],
+    "sources": [
+      {
+        "label": "LG Electronics Global Newsroom: 2027 LG gram Pro Lineup Announcement",
+        "url": "https://www.lg.com/global/newsroom/"
+      },
+      {
+        "label": "VideoCardz: LG to Launch World's Lightest 17-Inch RTX 5060 Laptop (Dec 29, 2026)",
+        "url": "https://videocardz.com/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "2027 LG gram Pro 17 (17Z90VR) confirmed specifications ahead of CES 2027. Source: LG Electronics.",
+          "headers": [
+            "Specification",
+            "LG gram Pro 17 (17Z90VR)"
+          ],
+          "rows": [
+            [
+              "Discrete GPU",
+              "NVIDIA GeForce RTX 5060 Laptop GPU"
+            ],
+            [
+              "Weight",
+              "1,570 g (3.46 lbs), 169 g lighter"
+            ],
+            [
+              "Display",
+              "17-inch 2,880 x 1,800 IPS touch, VRR, 99% DCI-P3"
+            ],
+            [
+              "Battery",
+              "90Wh lithium-ion"
+            ],
+            [
+              "Chassis Material",
+              "Aerominum alloy with dual-fan cooling"
+            ],
+            [
+              "Showcase Event",
+              "CES 2027, Las Vegas"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "powertoys-0-103-3622-fixes-mouse-without-borders-crashes-and-ipc",
+    "title": "PowerToys 0.103.3622 Fixes Mouse Without Borders Startup Crashes",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T12:30:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/powertoys-0-103-3622-fixes-mouse-without-borders-crashes-and-ipc.jpg",
+    "imageAlt": "Desktop computer workstation with monitor, keyboard, and mouse on a wooden desk",
+    "imageCredit": {
+      "text": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Brown_and_beige,_Computer_desk,_Rostov-on-Don,_Russia.jpg"
+    },
+    "excerpt": "Microsoft shipped PowerToys v0.103.3622 on December 29, fixing Mouse Without Borders startup crashes, NTFS junction named-pipe IPC failures, and non-English service-mode detection while turning off PowerDisplay refresh-rate control by default.",
+    "keyTakeaways": [
+      "Microsoft published PowerToys v0.103.3622 on GitHub on December 29, 2026, for x64 and ARM64 Windows 11 and Windows 10 PCs.",
+      "Pull request #51392 stops Mouse Without Borders startup and cursor-movement crashes by falling back to SendInput when InputInjector throws COMException or UnauthorizedAccessException.",
+      "Pull requests #53114 and #53164 fix clipboard/Settings IPC failures under NTFS junctions or symlinks and resolve LocalSystem SID detection on non-English Windows installs.",
+      "Pull request #53035 disables PowerDisplay refresh-rate control by default on newly detected monitors while preserving explicit user opt-ins."
+    ],
+    "body": [
+      "Microsoft released PowerToys v0.103.3622 on December 29, 2026, delivering a targeted stability hotfix for Windows users hit by Mouse Without Borders crashes and unexpected monitor refresh-rate changes after upgrading to the v0.103 branch. Both per-user and machine-wide installers are live on GitHub for Windows x64 and ARM64 systems.",
+      "The headline fix in pull request #51392 resolves unhandled COMException and UnauthorizedAccessException crashes inside Mouse Without Borders' InputInjector path during startup and active pointer movement. When InputInjector fails, PowerToys now falls back to the Win32 SendInput API, stopping the repeated TCP disconnect and reconnect loops that broke multi-PC cursor sharing.",
+      "Two companion Mouse Without Borders patches address long-standing environment edge cases. Pull request #53114 canonicalizes target paths during named-pipe peer verification so clipboard sharing and Settings inter-process communication no longer fail when PowerToys or Windows user profile folders sit behind NTFS junctions or symbolic links. Pull request #53164 replaces a hardcoded English 'system' account string check with the well-known LocalSystem security identifier (SID), fixing service-mode startup on localized non-English Windows installations.",
+      "Outside Mouse Without Borders, pull request #53035 disables PowerDisplay refresh-rate control by default for newly discovered monitors and existing configurations that lack an explicit preference. Users who deliberately enabled refresh-rate management keep their current setting, preventing unwanted display mode switches on high-refresh gaming monitors.",
+      "Microsoft notes that Mouse Without Borders on the v0.103 series requires every paired PC to run the same major version, though existing pairing keys carry over without reconfiguration. Windows users can update directly from the PowerToys Settings dashboard or download the verified v0.103.3622 installers from GitHub."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft PowerToys v0.103.3622 Release Notes on GitHub (Dec 29, 2026)",
+        "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622"
+      },
+      {
+        "label": "Microsoft PowerToys v0.103.3551 Full Release Notes on GitHub",
+        "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Changes shipped in Microsoft PowerToys v0.103.3622 (Dec 29, 2026). Source: Microsoft GitHub.",
+          "headers": [
+            "Module",
+            "PR",
+            "Issue Resolved"
+          ],
+          "rows": [
+            [
+              "Mouse Without Borders",
+              "#51392",
+              "SendInput fallback stops InputInjector crashes and TCP loops"
+            ],
+            [
+              "Mouse Without Borders",
+              "#53114",
+              "Canonical paths fix NTFS junction/symlink named-pipe IPC"
+            ],
+            [
+              "Mouse Without Borders",
+              "#53164",
+              "Well-known LocalSystem SID fixes non-English service mode"
+            ],
+            [
+              "PowerDisplay",
+              "#53035",
+              "Refresh-rate control disabled by default for new monitors"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "south-korea-rtx-5090-smuggling-to-china-triples-prices-to-12000",
+    "title": "South Korea RTX 5090 Smuggling to China Triples Prices to $12,000",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-29T12:30:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/south-korea-rtx-5090-smuggling-to-china-triples-prices-to-12000.jpg",
+    "imageAlt": "Bare NVIDIA graphics card printed circuit board showing exposed GPU die and memory chips",
+    "imageCredit": {
+      "text": "Photo: Phiarc, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:NVidia_1080_Ti_reference_PCB_front.jpg"
+    },
+    "excerpt": "South Korean tech daily ETNews reports that brokers buying GeForce RTX 5090 cards for covert re-export to China have pushed local retail prices to 16 million won ($12,000), nearly triple the first-half 2026 average.",
+    "keyTakeaways": [
+      "ETNews reports that new NVIDIA GeForce RTX 5090 cards in South Korea have climbed to roughly 16 million won ($12,000), nearly triple their 5.4 million won ($4,000) 1H 2026 average.",
+      "Pre-owned RTX 5090 boards are trading between 9 million won ($6,800) and 13 million won ($9,800) on domestic Korean secondhand platforms.",
+      "Brokers strip cooling shrouds to ship bare PCBs carrying GB202 GPUs and GDDR7 memory through Hong Kong into Shenzhen's Huaqiangbei market for blower-style AI server reassembly.",
+      "Units carrying South Korean market warranty stickers have surfaced in China, raising concern over stricter U.S. export-control scrutiny on Korean retail supply."
+    ],
+    "body": [
+      "South Korea has emerged as a major gray-market pipeline for smuggling NVIDIA GeForce RTX 5090 graphics cards into China, driving local street prices for new cards to roughly 16 million won ($12,000), according to a December 28 report from South Korean tech daily ETNews corroborated by Tom's Hardware. That peak is nearly triple the card's average South Korean price of 5.4 million won (about $4,000) during the first half of 2026.",
+      "The price spike follows tighter U.S. export-control enforcement against earlier Southeast Asian transshipment routes. With flagship data-center AI accelerators and standard RTX 5090 GPUs restricted from direct sale into mainland China, brokers have turned to South Korean retail stores and domestic secondhand platforms to buy up consumer inventory, pushing used RTX 5090 prices to between 9 million won ($6,800) and 13 million won ($9,800).",
+      "To evade customs inspections, intermediaries dismantle retail cards before transit, stripping off the bulky heatsinks and fans to ship bare printed circuit boards containing the GB202 silicon and GDDR7 memory as generic electronics parts. Those boards move through Hong Kong into Shenzhen's Huaqiangbei electronics district, where workshops reassemble them or retrofit compact blower-style coolers suited for dense AI inference server racks.",
+      "Smaller courier networks are also carrying individual boxed cards across borders in personal luggage, and GPUs bearing South Korean domestic warranty stickers have already surfaced in Chinese listings. The diversion mirrors retail anti-export friction in the United States, where Micro Center recently required photo ID and signed no-export pledges on RTX 5090 purchases.",
+      "Industry analysts cited by ETNews warn that sustained leakage through South Korea risks drawing U.S. secondary export-control scrutiny onto Korean distribution channels while pricing local PC gamers and workstation builders out of flagship hardware. Readers tracking GPU cost inflation and memory tightness can compare hardware pricing trends across GadgetQuant's tech economics coverage."
+    ],
+    "sources": [
+      {
+        "label": "ETNews: South Korea Emerges as RTX 5090 Smuggling Route to China (Dec 28, 2026)",
+        "url": "https://www.etnews.com/20261228000334"
+      },
+      {
+        "label": "Tom's Hardware: South Korea Emerges as a New Route for RTX 5090 Smuggling Into China",
+        "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "South Korea GeForce RTX 5090 street price surge in 2026. Sources: ETNews, Tom's Hardware.",
+          "headers": [
+            "Market Segment",
+            "Period",
+            "KRW Price",
+            "Approx. USD"
+          ],
+          "rows": [
+            [
+              "New Retail Average",
+              "1H 2026",
+              "5.4M KRW",
+              "~$4,000"
+            ],
+            [
+              "Pre-Owned Market",
+              "Late Dec 2026",
+              "9.0M-13.0M KRW",
+              "$6,800-$9,800"
+            ],
+            [
+              "New Retail Peak",
+              "Late Dec 2026",
+              "16.0M KRW",
+              "~$12,000"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "moore-threads-unveils-96gb-mtt-s180-and-192gb-mtt-x500-gpus",
     "title": "Moore Threads Unveils 96GB MTT S180 and 192GB X500 GPUs at MDC 2026",
     "category": "Silicon & Chips",
