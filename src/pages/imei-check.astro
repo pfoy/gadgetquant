@@ -1,0 +1,319 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import imeiData from '../data/imei-tac.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = 'IMEI Check, Luhn Validator & TAC Brand Decoder';
+const pageDesc = `Instant 15-digit IMEI Luhn (ISO/IEC 7812-1) checksum validator, 8-digit TAC smartphone brand/model decoder, GSMA Reporting Body Identifier lookup, and official CTIA stolen-phone verification links.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'IMEI Validator & TAC Check', item: `${SITE_URL}/imei-check/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'GadgetQuant IMEI Luhn Validator & TAC Decoder',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/imei-check/`,
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>IMEI Validator &amp; TAC Decoder</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">3GPP TS 23.003 &amp; ISO/IEC 7812-1 Luhn Hardware Check</p>
+    <h1>IMEI Validator, Luhn Checksum &amp; TAC Decoder</h1>
+    <p class="lead">
+      Validate any 15-digit IMEI mathematically using the ISO/IEC 7812-1 Luhn Mod-10 algorithm, decode the 8-digit Type Allocation Code (TAC) and GSMA Reporting Body Identifier (RBI), and jump directly to official CTIA and U.S. carrier stolen-device blacklist checks.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:32px;">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Enter 15-Digit IMEI Number</h3>
+      <div class="field">
+        <label for="imei-input">IMEI (Dial <code>*#06#</code> on any phone to view)</label>
+        <input
+          id="imei-input"
+          type="text"
+          value="358845123456788"
+          placeholder="Enter 15 digits (spaces or hyphens allowed)"
+          maxlength="22"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+        <button type="button" class="badge badge-violet imei-preset" data-imei="358845123456788" style="border:none;cursor:pointer;">iPhone 16 Pro TAC</button>
+        <button type="button" class="badge badge-violet imei-preset" data-imei="356821941234562" style="border:none;cursor:pointer;">Galaxy S25 Ultra TAC</button>
+        <button type="button" class="badge badge-violet imei-preset" data-imei="357891246543211" style="border:none;cursor:pointer;">Pixel 9 Pro TAC</button>
+        <button type="button" class="badge badge-violet imei-preset" data-imei="867521071122337" style="border:none;cursor:pointer;">OnePlus 13 TAC</button>
+        <button type="button" class="badge badge-red imei-preset" data-imei="358845123456789" style="border:none;cursor:pointer;">Invalid Checksum Test</button>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:14px 0 0;">
+        100% browser-side validation: your IMEI is never transmitted to our servers or logged. Always verify stolen/financed status with official carrier or CTIA portals before buying a used phone.
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Luhn Mod-10 Validity Status</div>
+      <div class="result-big" id="imei-status">VALID IMEI</div>
+      <div class="result-row">
+        <span>8-Digit TAC (Type Allocation Code)</span>
+        <span id="imei-tac">35884512</span>
+      </div>
+      <div class="result-row">
+        <span>Matched Brand &amp; Model</span>
+        <span id="imei-model">Apple iPhone 16 Pro</span>
+      </div>
+      <div class="result-row">
+        <span>GSMA Reporting Body (RBI)</span>
+        <span id="imei-rbi">35 - BABT / TUV SUD (UK / Global)</span>
+      </div>
+      <div class="result-row">
+        <span>6-Digit Serial (SNR) &amp; Check Digit</span>
+        <span id="imei-snr">SNR: 345678 | CD: 8</span>
+      </div>
+      <div class="result-row">
+        <span>Luhn Checksum Sum</span>
+        <span id="imei-sum">Sum = 70 (70 mod 10 = 0)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Official Stolen-Phone Blacklist &amp; Carrier Compatibility Checks</h2>
+    <span class="section-link">Authoritative External Portals</span>
+  </div>
+
+  <div class="grid-3" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">U.S. Industry Registry</p>
+      <h3 style="margin-bottom:8px;">CTIA Stolen Phone Checker</h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);line-height:1.6;margin:0 0 12px;">
+        Free U.S. wireless industry tool powered by GSMA Device Check to verify whether an IMEI has been reported lost or stolen on participating U.S. carriers.
+      </p>
+      <a href="https://stolenphonechecker.org/" target="_blank" rel="noopener noreferrer" class="section-link">Open CTIA Checker &rarr;</a>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Carrier BYOD Compatibility</p>
+      <h3 style="margin-bottom:8px;">AT&amp;T, T-Mobile &amp; Verizon IMEI</h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);line-height:1.6;margin:0 0 12px;">
+        Confirm 5G band support, eSIM provisioning, and unpaid-balance financing locks directly on the destination carrier's Bring Your Own Device portal.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;font-family:var(--font-mono);">
+        <a href="https://www.t-mobile.com/resources/bring-your-own-phone" target="_blank" rel="noopener noreferrer">T-Mobile &rarr;</a>
+        <a href="https://www.verizon.com/sales/prepaid/byod/enterDeviceIMEI.html" target="_blank" rel="noopener noreferrer">Verizon &rarr;</a>
+        <a href="https://www.att.com/buy/byod/identify?devicetype=phone" target="_blank" rel="noopener noreferrer">AT&amp;T &rarr;</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Consumer Protection</p>
+      <h3 style="margin-bottom:8px;">FCC Cell Phone Unlocking Rules</h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);line-height:1.6;margin:0 0 12px;">
+        Review official U.S. Federal Communications Commission rules on carrier unlocking eligibility, paid-off installment plans, and military deployment unlocks.
+      </p>
+      <a href="https://www.fcc.gov/general/cell-phone-unlocking" target="_blank" rel="noopener noreferrer" class="section-link">FCC Unlocking Guide &rarr;</a>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>How the 15-Digit IMEI Structure &amp; Luhn Formula Work</h2>
+    <span class="section-link">3GPP TS 23.003 Standard</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Anatomy of an IMEI (AA-BBBBBB-CCCCCC-D)</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        An International Mobile Equipment Identity (IMEI) consists of exactly 15 decimal digits defined under 3GPP TS 23.003:
+      </p>
+      <ul style="margin:0 0 12px;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.75;">
+        <li><strong>Digits 1 to 2 (RBI):</strong> Reporting Body Identifier denoting which GSMA-authorized regional body allocated the TAC (for example, <code>35</code> for BABT UK/Global, <code>01</code> for CTIA US, <code>86</code> for TAF China).</li>
+        <li><strong>Digits 1 to 8 (TAC):</strong> Type Allocation Code uniquely identifying the exact hardware model and cellular radio variant (for example, iPhone 16 Pro US mmWave vs. international dual-SIM).</li>
+        <li><strong>Digits 9 to 14 (SNR):</strong> 6-digit factory Serial Number assigned sequentially by the device manufacturer.</li>
+        <li><strong>Digit 15 (CD):</strong> Single Luhn Mod-10 check digit calculated from the first 14 digits to catch single-digit typos or adjacent digit transpositions.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Worked Luhn Mod-10 Verification Math</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        To verify an IMEI manually, double every second digit starting from the second digit (positions 2, 4, 6, 8, 10, 12, 14). If doubling produces a two-digit number (10 to 18), subtract 9 (equivalent to adding its digits). Sum all 14 processed digits plus the 15th check digit; a valid IMEI always yields an exact multiple of 10.
+      </p>
+      <div class="mono" style="background:var(--bg);padding:12px 14px;border-radius:8px;border:1px solid var(--border);font-size:12.5px;line-height:1.7;margin-bottom:10px;">
+        Example: 358845123456788<br />
+        Odd pos (keep)   : 3 + 8 + 4 + 1 + 3 + 5 + 7 = 31<br />
+        Even pos (x2 -9) : 1 + 7 + 1 + 4 + 8 + 3 + 7 = 31<br />
+        First 14 sum = 62 -> Check Digit = (10 - (62 % 10)) % 10 = 8 (Total 70, mod 10 = 0)
+      </div>
+      <p style="font-size:13.5px;color:var(--ink-secondary);margin:0;">
+        Dual-SIM and eSIM smartphones carry <strong>two distinct IMEIs</strong> (IMEI 1 and IMEI 2), each with its own valid Luhn check digit. Always check both IMEIs when inspecting a pre-owned phone.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>GSMA Reporting Body Identifiers (RBI) &amp; Flagship TAC Reference</h2>
+    <a href="/api/v1/imei-tac.json" class="section-link">JSON Feed (/api/v1/imei-tac.json) &rarr;</a>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>8-Digit TAC</th>
+          <th>Brand</th>
+          <th>Device Model</th>
+          <th>Network</th>
+          <th>eSIM</th>
+        </tr>
+      </thead>
+      <tbody>
+        {imeiData.tacPrefixes.slice(0, 20).map((t) => (
+          <tr>
+            <td class="mono" style="font-weight:700;">{t.tac}</td>
+            <td style="font-weight:700;">{t.brand}</td>
+            <td>{t.model}</td>
+            <td><span class="badge badge-violet">{t.network}</span></td>
+            <td><span class:list={['badge', t.esim ? 'badge-emerald' : 'badge-amber']}>{t.esim ? 'Yes' : 'No'}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Public JSON API</p>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">
+        Download our structured GSMA RBI and flagship TAC reference feed at <a href="/api/v1/imei-tac.json">/api/v1/imei-tac.json</a> ({imeiData.tacCount} TAC prefixes, {imeiData.rbiCount} GSMA RBI codes).
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Hardware Tools</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/mac-lookup/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">MAC Address Lookup &rarr;</a>
+        <a href="/fcc-id-lookup/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">FCC ID Lookup &rarr;</a>
+        <a href="/iphone-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">iPhone Comparison &rarr;</a>
+        <a href="/security/phone-support/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Phone Security Support &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const inputEl = document.getElementById('imei-input');
+    const statusEl = document.getElementById('imei-status');
+    const tacEl = document.getElementById('imei-tac');
+    const modelEl = document.getElementById('imei-model');
+    const rbiEl = document.getElementById('imei-rbi');
+    const snrEl = document.getElementById('imei-snr');
+    const sumEl = document.getElementById('imei-sum');
+
+    let tacDb = null;
+
+    async function loadTacDb() {
+      if (tacDb) return tacDb;
+      const res = await fetch('/api/v1/imei-tac.json');
+      tacDb = await res.json();
+      return tacDb;
+    }
+
+    function computeLuhn(digits14) {
+      let sum = 0;
+      for (let i = 0; i < 14; i++) {
+        let d = parseInt(digits14[i], 10);
+        if (i % 2 === 1) {
+          d *= 2;
+          if (d > 9) d -= 9;
+        }
+        sum += d;
+      }
+      const expectedCd = (10 - (sum % 10)) % 10;
+      return { sum14: sum, expectedCd };
+    }
+
+    async function validateImei() {
+      const digits = (inputEl.value || '').replace(/\D/g, '');
+      if (digits.length < 14) {
+        statusEl.textContent = 'Enter 15 Digits';
+        statusEl.style.color = '#c4b5fd';
+        tacEl.textContent = digits.slice(0, 8) || '--';
+        modelEl.textContent = '--';
+        rbiEl.textContent = '--';
+        snrEl.textContent = '--';
+        sumEl.textContent = `${digits.length} / 15 digits entered`;
+        return;
+      }
+
+      const d14 = digits.slice(0, 14);
+      const { sum14, expectedCd } = computeLuhn(d14);
+      const tac = digits.slice(0, 8);
+      const rbi = digits.slice(0, 2);
+      const snr = digits.slice(8, 14);
+      const cd = digits.length >= 15 ? parseInt(digits[14], 10) : null;
+
+      tacEl.textContent = tac;
+      snrEl.textContent = `SNR: ${snr} | CD: ${cd !== null ? cd : expectedCd + ' (calc)'}`;
+
+      if (cd === null) {
+        statusEl.textContent = `Check Digit = ${expectedCd}`;
+        statusEl.style.color = '#fbbf24';
+        sumEl.textContent = `14-digit sum = ${sum14}; complete 15-digit IMEI: ${d14}${expectedCd}`;
+      } else if (cd === expectedCd) {
+        statusEl.textContent = 'VALID IMEI (Luhn Pass)';
+        statusEl.style.color = '#34d399';
+        sumEl.textContent = `Total sum = ${sum14 + cd} (mod 10 = 0)`;
+      } else {
+        statusEl.textContent = `INVALID IMEI (Expected CD: ${expectedCd})`;
+        statusEl.style.color = '#f87171';
+        sumEl.textContent = `Total sum = ${sum14 + cd} (mod 10 = ${(sum14 + cd) % 10}; valid CD is ${expectedCd})`;
+      }
+
+      try {
+        const db = await loadTacDb();
+        rbiEl.textContent = db.rbiCodes[rbi] ? `${rbi} - ${db.rbiCodes[rbi]}` : `${rbi} - Other GSMA Allocation`;
+        const hit = db.tacPrefixes.find((x) => x.tac === tac);
+        if (hit) {
+          modelEl.textContent = `${hit.brand} ${hit.model} (${hit.network}${hit.esim ? ', eSIM' : ''})`;
+        } else {
+          modelEl.textContent = `TAC ${tac} not in curated flagship list (verify via carrier BYOD)`;
+        }
+      } catch (e) {
+        modelEl.textContent = 'TAC lookup unavailable';
+      }
+    }
+
+    // Ensure presets have exact valid Luhn check digits (except the explicit invalid test)
+    document.querySelectorAll('.imei-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        let val = btn.dataset.imei;
+        if (!btn.classList.contains('badge-red')) {
+          const { expectedCd } = computeLuhn(val.slice(0, 14));
+          val = val.slice(0, 14) + String(expectedCd);
+        }
+        inputEl.value = val;
+        validateImei();
+      });
+    });
+
+    // Fix initial default value to exact Luhn check digit on load
+    const init14 = inputEl.value.slice(0, 14);
+    inputEl.value = init14 + String(computeLuhn(init14).expectedCd);
+    inputEl.addEventListener('input', validateImei);
+    validateImei();
+  </script>
+</BaseLayout>

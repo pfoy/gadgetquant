@@ -20,6 +20,9 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'US CPSC Electronics & Battery Recall Tracker', url: '/recalls/', excerpt: 'Search indexed CPSC notices by product, brand or recall number and check the official source.' },
     { type: 'Tracker', title: 'Power Bank & Battery Pack Recall Finder', url: '/recalls/power-bank-recalls/', excerpt: 'Look up an exact model, brand or CPSC notice number. Compare US recalls, expansions and reannouncements by year.' },
     { type: 'Tracker', title: 'Consumer Tech & Silicon Giants SEC 10-K Scoreboard', url: '/companies/', excerpt: 'Audited annual revenue, net income, margins, and R&D spend across 12 tech hardware and silicon leaders.' },
+    { type: 'Lookup', title: 'MAC Address Lookup (IEEE OUI Vendor & Prefix Finder)', url: '/mac-lookup/', excerpt: 'Instant browser-side MAC address and IEEE OUI vendor lookup across 40,796 official IEEE MA-L prefixes, UAA/LAA bit flags, and IPv6 EUI-64.' },
+    { type: 'Lookup', title: 'IMEI Check, Luhn Validator & TAC Brand Decoder', url: '/imei-check/', excerpt: 'Validate 15-digit IMEI numbers with ISO/IEC 7812-1 Luhn math, decode 8-digit TAC smartphone models, GSMA RBI regions, and CTIA stolen-phone portals.' },
+    { type: 'Lookup', title: 'FCC ID Lookup, Grantee Code Parser & OET Filing Finder', url: '/fcc-id-lookup/', excerpt: 'Parse 3-character and 5-character FCC Grantee Codes and Product Codes across 60 major hardware manufacturers with direct FCC OET EAS search links.' },
     { type: 'Glossary', title: 'Consumer Hardware, Silicon & Security Spec Glossary', url: '/glossary/', excerpt: `Engineering reference covering ${GLOSSARY_TERMS.length} hardware specs: OLED vs. Mini-LED, PWM, LTPO, Thunderbolt 5, USB-PD 3.1 EPR, PCIe 5.0, ATX 3.1, Wi-Fi 7 MLO, and CISA KEV.` },
     ...hwData.companies.map((c) => ({
       type: 'Company 10-K',

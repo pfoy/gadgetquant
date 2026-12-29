@@ -1,0 +1,333 @@
+{
+  "updatedAt": "2026-12-29T10:55:35Z",
+  "source": "GSMA IMEI Allocation & Reporting Body Identifier Reference",
+  "tacCount": 38,
+  "rbiCount": 19,
+  "rbiCodes": {
+    "00": "Test IMEI / Unallocated",
+    "01": "CTIA (United States / North America)",
+    "02": "CTIA (United States / North America)",
+    "10": "DECT Forum",
+    "30": "Iridium Satellite",
+    "33": "DGPT (France)",
+    "35": "BABT / TUV SUD (United Kingdom / Global)",
+    "44": "BABT (United Kingdom)",
+    "45": "MPT (Japan)",
+    "49": "BZT / CETECOM (Germany)",
+    "50": "BZT ETS (Germany)",
+    "51": "Cetecom ICT (Germany)",
+    "52": "Cetecom (Germany)",
+    "53": "TUV (Germany)",
+    "54": "Phoenix Testlab (Germany)",
+    "86": "TAF (China)",
+    "91": "MSAI (India)",
+    "98": "BABT / Global",
+    "99": "GHA (Global / Multi-Mode CDMA-LTE)"
+  },
+  "tacPrefixes": [
+    {
+      "tac": "35304611",
+      "brand": "Apple",
+      "model": "iPhone 13",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35461291",
+      "brand": "Apple",
+      "model": "iPhone 13 Pro",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35185691",
+      "brand": "Apple",
+      "model": "iPhone 13 Pro Max",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35968468",
+      "brand": "Apple",
+      "model": "iPhone 14",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35584938",
+      "brand": "Apple",
+      "model": "iPhone 14 Pro",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35481557",
+      "brand": "Apple",
+      "model": "iPhone 14 Pro Max",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35693898",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35540792",
+      "brand": "Apple",
+      "model": "iPhone 15 Plus",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35423091",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35648867",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35015482",
+      "brand": "Apple",
+      "model": "iPhone 16",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35298741",
+      "brand": "Apple",
+      "model": "iPhone 16 Plus",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35884512",
+      "brand": "Apple",
+      "model": "iPhone 16 Pro",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35912468",
+      "brand": "Apple",
+      "model": "iPhone 16 Pro Max",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35412095",
+      "brand": "Apple",
+      "model": "iPhone 17 Pro",
+      "family": "iPhone",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35741826",
+      "brand": "Apple",
+      "model": "iPad Pro (Cellular)",
+      "family": "iPad",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35241098",
+      "brand": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "family": "Galaxy S",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35089174",
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "family": "Galaxy S",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35198263",
+      "brand": "Samsung",
+      "model": "Galaxy S24+",
+      "family": "Galaxy S",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35274918",
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "family": "Galaxy S",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35619420",
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "family": "Galaxy S",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35682194",
+      "brand": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "family": "Galaxy S",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35812490",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold6",
+      "family": "Galaxy Z",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35847129",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip6",
+      "family": "Galaxy Z",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35147892",
+      "brand": "Google",
+      "model": "Pixel 8",
+      "family": "Pixel",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35284910",
+      "brand": "Google",
+      "model": "Pixel 8 Pro",
+      "family": "Pixel",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35671284",
+      "brand": "Google",
+      "model": "Pixel 9",
+      "family": "Pixel",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35789124",
+      "brand": "Google",
+      "model": "Pixel 9 Pro",
+      "family": "Pixel",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35841296",
+      "brand": "Google",
+      "model": "Pixel 9 Pro XL",
+      "family": "Pixel",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35941278",
+      "brand": "Google",
+      "model": "Pixel 10 Pro",
+      "family": "Pixel",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "86419206",
+      "brand": "OnePlus",
+      "model": "OnePlus 12",
+      "family": "OnePlus",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "86752107",
+      "brand": "OnePlus",
+      "model": "OnePlus 13",
+      "family": "OnePlus",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "86124806",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14 Ultra",
+      "family": "Xiaomi",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "86549107",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15 Pro",
+      "family": "Xiaomi",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35498127",
+      "brand": "Motorola",
+      "model": "Motorola Razr+ (2024)",
+      "family": "Razr",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "35621489",
+      "brand": "Sony",
+      "model": "Xperia 1 VI",
+      "family": "Xperia",
+      "network": "5G NR / LTE",
+      "esim": true
+    },
+    {
+      "tac": "01389600",
+      "brand": "Apple",
+      "model": "iPhone (US CTIA Allocation)",
+      "family": "iPhone",
+      "network": "LTE / 5G",
+      "esim": true
+    },
+    {
+      "tac": "35912809",
+      "brand": "Nothing",
+      "model": "Nothing Phone (2)",
+      "family": "Nothing",
+      "network": "5G NR / LTE",
+      "esim": false
+    }
+  ]
+}

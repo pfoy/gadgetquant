@@ -1,0 +1,299 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ouiSummary from '../data/oui_summary.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = 'MAC Address Lookup (IEEE OUI Vendor & Prefix Finder)';
+const pageDesc = `Instant client-side MAC address and IEEE OUI vendor lookup powered by ${ouiSummary.totalPrefixes.toLocaleString()} official IEEE MA-L prefixes across ${ouiSummary.uniqueVendors.toLocaleString()} hardware manufacturers, with UAA/LAA bit decoding and IPv6 EUI-64 conversion.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'MAC Address Lookup', item: `${SITE_URL}/mac-lookup/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'GadgetQuant IEEE OUI MAC Address Vendor Lookup',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/mac-lookup/`,
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>MAC Address Lookup (IEEE OUI)</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Official IEEE Registration Authority MA-L Registry ({ouiSummary.totalPrefixes.toLocaleString()} Prefixes)</p>
+    <h1>MAC Address &amp; IEEE OUI Vendor Lookup</h1>
+    <p class="lead">
+      Identify the hardware manufacturer, registered address, and IEEE 802.3 bit flags (Unicast/Multicast and UAA/LAA randomization) for any MAC address or 24-bit OUI prefix. Runs locally in your browser against {ouiSummary.totalPrefixes.toLocaleString()} official IEEE MA-L records across {ouiSummary.uniqueVendors.toLocaleString()} organizations.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:32px;">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Enter MAC Address or OUI Prefix</h3>
+      <div class="field">
+        <label for="mac-input">MAC Address (Colon, Hyphen, Cisco Dot, or 6-12 Hex)</label>
+        <input
+          id="mac-input"
+          type="text"
+          value="00:03:93:1A:2B:3C"
+          placeholder="e.g. 00:03:93:1A:2B:3C, 00-1B-63, 0003.931A.2B3C"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+        <button type="button" class="badge badge-violet mac-preset" data-mac="00:03:93:1A:2B:3C" style="border:none;cursor:pointer;">Apple (00:03:93)</button>
+        <button type="button" class="badge badge-violet mac-preset" data-mac="00:00:0C:44:55:66" style="border:none;cursor:pointer;">Cisco (00:00:0C)</button>
+        <button type="button" class="badge badge-violet mac-preset" data-mac="00:02:B3:99:88:77" style="border:none;cursor:pointer;">Intel (00:02:B3)</button>
+        <button type="button" class="badge badge-violet mac-preset" data-mac="00:04:4B:12:34:56" style="border:none;cursor:pointer;">NVIDIA (00:04:4B)</button>
+        <button type="button" class="badge badge-violet mac-preset" data-mac="00:15:6D:AA:BB:CC" style="border:none;cursor:pointer;">Ubiquiti (00:15:6D)</button>
+        <button type="button" class="badge badge-amber mac-preset" data-mac="D2:7F:4A:11:22:33" style="border:none;cursor:pointer;">Private Wi-Fi (LAA)</button>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:14px 0 0;">
+        Privacy-first lookup: your MAC address never leaves your browser. Only the single-character hex shard (<code>/api/v1/oui/[0-f].json</code>) is fetched once and cached locally.
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Registered Hardware Vendor</div>
+      <div class="result-big" id="mac-vendor" style="font-size:1.55rem;">Loading IEEE OUI...</div>
+      <div class="result-row">
+        <span>24-Bit OUI Prefix</span>
+        <span id="mac-oui">00:03:93</span>
+      </div>
+      <div class="result-row">
+        <span>Registered Address</span>
+        <span id="mac-addr" style="text-align:right;max-width:65%;">Loading...</span>
+      </div>
+      <div class="result-row">
+        <span>Administration Type (Bit 1)</span>
+        <span id="mac-laa">Universally Administered (UAA)</span>
+      </div>
+      <div class="result-row">
+        <span>Transmission Scope (Bit 0)</span>
+        <span id="mac-ig">Unicast</span>
+      </div>
+      <div class="result-row">
+        <span>Canonical / Cisco / EUI-64</span>
+        <span id="mac-formats" style="text-align:right;font-size:12px;">00:03:93:1A:2B:3C</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:28px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Official IEEE OUI Prefixes</div>
+      <div class="kpi-value">{ouiSummary.totalPrefixes.toLocaleString()}</div>
+      <div class="kpi-sub">IEEE MA-L 24-bit blocks</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Unique Organizations</div>
+      <div class="kpi-value" style="color:var(--violet);">{ouiSummary.uniqueVendors.toLocaleString()}</div>
+      <div class="kpi-sub">Global hardware &amp; silicon OEMs</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">JSON API Shards</div>
+      <div class="kpi-value" style="color:var(--emerald);">{ouiSummary.shardCount} Shards</div>
+      <div class="kpi-sub"><code>/api/v1/oui/0.json</code>..<code>f.json</code></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Last Registry Sync</div>
+      <div class="kpi-value" style="font-size:1.18rem;">{ouiSummary.fetchedAt.slice(0, 10)}</div>
+      <div class="kpi-sub">standards-oui.ieee.org</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>How IEEE 802.3 MAC Addresses &amp; OUI Bits Work</h2>
+    <span class="section-link">48-Bit EUI-48 Specification</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">48-Bit MAC Structure (OUI + NIC)</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        Every Ethernet, Wi-Fi (IEEE 802.11), and Bluetooth network interface uses a 48-bit (6-byte) Media Access Control address written as 12 hexadecimal digits. The first 24 bits (first 3 octets, such as <code>00:03:93</code>) form the <strong>Organizationally Unique Identifier (OUI)</strong> assigned by the IEEE Registration Authority to a single manufacturer. The remaining 24 bits (last 3 octets) are assigned by that manufacturer to identify up to 16,777,216 individual network interfaces per OUI block.
+      </p>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Two control bits inside the very first octet govern network behavior: <strong>Bit 0 (I/G, Individual/Group)</strong> equals <code>0</code> for unicast frames and <code>1</code> for multicast/broadcast frames. <strong>Bit 1 (U/L, Universal/Local)</strong> equals <code>0</code> for factory burned-in IEEE OUIs and <code>1</code> for Locally Administered Addresses (LAA).
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Why Modern Phones Show "Locally Administered (LAA)"</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        If you inspect your home Wi-Fi router's DHCP client list and see an unknown MAC whose second hex character is <strong>2, 6, A, or E</strong> (for example, <code>D2:7F:4A:...</code> or <code>F6:11:9C:...</code>), that device is using a <strong>randomized Private Wi-Fi Address</strong>. Apple iOS, iPadOS, watchOS, Android 10+, and Windows 11 enable per-SSID MAC randomization by default to stop retail trackers from correlating devices across networks.
+      </p>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Because LAA prefixes have Bit 1 set to <code>1</code>, they are intentionally excluded from IEEE factory OUI assignments and will never match a hardware vendor. To identify the real manufacturer on a managed network, temporarily disable Private Wi-Fi Address for that SSID or inspect DHCP hostname / mDNS fingerprints.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Top 25 Organizations in the Official IEEE OUI Registry</h2>
+    <a href="/api/v1/oui-summary.json" class="section-link">JSON Feed (/api/v1/oui-summary.json) &rarr;</a>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Registered Organization</th>
+          <th class="num">Assigned OUI Blocks</th>
+          <th class="num">Addressable NICs</th>
+          <th>Sample OUI (Click to Test)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ouiSummary.topVendors.slice(0, 25).map((v, idx) => (
+          <tr>
+            <td class="num" style="color:var(--ink-muted);">{idx + 1}</td>
+            <td style="font-weight:700;">{v.vendor}</td>
+            <td class="num" style="font-weight:700;">{v.prefixCount.toLocaleString()}</td>
+            <td class="num" style="color:var(--ink-muted);">{((v.prefixCount * 16.777216) / 1000).toFixed(2)}B</td>
+            <td>
+              <button
+                type="button"
+                class="chip-pill mac-preset"
+                data-mac={`${v.sampleOui}:00:00:01`}
+                style="border:none;cursor:pointer;"
+              >
+                {v.sampleOui}
+              </button>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Primary Registry &amp; Public JSON API</p>
+      <p style="font-size:13.8px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Data synced directly from the official <a href={ouiSummary.sourceUrl} target="_blank" rel="noopener noreferrer">IEEE Registration Authority MA-L CSV</a>. Developers can query our static JSON shards directly at <code>/api/v1/oui/&#123;0-f&#125;.json</code> and summary metadata at <a href="/api/v1/oui-summary.json">/api/v1/oui-summary.json</a>.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">More Hardware Identifier Tools</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/imei-check/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">IMEI Validator &amp; TAC Lookup &rarr;</a>
+        <a href="/fcc-id-lookup/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">FCC ID &amp; Grantee Lookup &rarr;</a>
+        <a href="/security/cisco/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Cisco CISA KEV Hub &rarr;</a>
+        <a href="/security/fortinet/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Fortinet CISA KEV Hub &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const inputEl = document.getElementById('mac-input');
+    const vendorEl = document.getElementById('mac-vendor');
+    const ouiEl = document.getElementById('mac-oui');
+    const addrEl = document.getElementById('mac-addr');
+    const laaEl = document.getElementById('mac-laa');
+    const igEl = document.getElementById('mac-ig');
+    const fmtEl = document.getElementById('mac-formats');
+
+    const shardCache = {};
+
+    async function loadShard(hexChar) {
+      if (shardCache[hexChar]) return shardCache[hexChar];
+      const resp = await fetch(`/api/v1/oui/${hexChar}.json`);
+      if (!resp.ok) throw new Error('Shard fetch failed');
+      const data = await resp.json();
+      shardCache[hexChar] = data;
+      return data;
+    }
+
+    function toColon(hex) {
+      return hex.match(/.{1,2}/g).join(':');
+    }
+
+    function toEui64(hex12) {
+      const b0 = (parseInt(hex12.slice(0, 2), 16) ^ 0x02).toString(16).padStart(2, '0').toUpperCase();
+      const eui = b0 + hex12.slice(2, 6) + 'FFFE' + hex12.slice(6, 12);
+      return eui.match(/.{1,4}/g).join(':');
+    }
+
+    async function lookupMac() {
+      const raw = (inputEl.value || '').trim();
+      const clean = raw.replace(/[^0-9a-fA-F]/g, '').toUpperCase();
+
+      if (clean.length < 6) {
+        vendorEl.textContent = 'Enter at least 6 hex chars';
+        ouiEl.textContent = '--';
+        addrEl.textContent = 'Example: 00:03:93 or 00:03:93:1A:2B:3C';
+        laaEl.textContent = '--';
+        igEl.textContent = '--';
+        fmtEl.textContent = '--';
+        return;
+      }
+
+      const hex6 = clean.slice(0, 6);
+      const firstByte = parseInt(hex6.slice(0, 2), 16);
+      const isMulticast = (firstByte & 0x01) !== 0;
+      const isLocal = (firstByte & 0x02) !== 0;
+
+      ouiEl.textContent = toColon(hex6);
+      igEl.textContent = isMulticast ? 'Multicast / Broadcast (Bit 0 = 1)' : 'Unicast (Bit 0 = 0)';
+      laaEl.textContent = isLocal
+        ? 'Locally Administered / Randomized (LAA)'
+        : 'Universally Administered (IEEE UAA)';
+
+      if (clean.length >= 12) {
+        const h12 = clean.slice(0, 12);
+        const cisco = `${h12.slice(0, 4)}.${h12.slice(4, 8)}.${h12.slice(8, 12)}`;
+        fmtEl.textContent = `${toColon(h12)} | ${cisco} | EUI-64: ${toEui64(h12)}`;
+      } else {
+        fmtEl.textContent = `${toColon(hex6)} (24-bit OUI prefix only)`;
+      }
+
+      if (isLocal) {
+        vendorEl.textContent = 'Private / Randomized MAC (LAA)';
+        addrEl.textContent = 'Locally administered address (iOS/Android/Windows Wi-Fi privacy or VM virtual NIC); not assigned by IEEE.';
+        return;
+      }
+
+      vendorEl.textContent = 'Looking up IEEE OUI...';
+      try {
+        const shard = await loadShard(hex6[0].toLowerCase());
+        const hit = shard[hex6];
+        if (hit) {
+          vendorEl.textContent = hit[0];
+          addrEl.textContent = hit[1] || 'Address withheld (IEEE Private registration)';
+        } else {
+          vendorEl.textContent = 'Unassigned / MA-M or MA-S Block';
+          addrEl.textContent = 'Not found in IEEE 24-bit MA-L registry (may be unallocated or a smaller 28-bit MA-M / 36-bit MA-S prefix).';
+        }
+      } catch (err) {
+        vendorEl.textContent = 'Lookup temporarily unavailable';
+        addrEl.textContent = 'Could not load OUI shard.';
+      }
+    }
+
+    document.querySelectorAll('.mac-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        inputEl.value = btn.dataset.mac;
+        lookupMac();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    inputEl.addEventListener('input', lookupMac);
+    lookupMac();
+  </script>
+</BaseLayout>

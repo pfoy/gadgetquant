@@ -1,0 +1,379 @@
+{
+  "updatedAt": "2026-12-29T10:55:35Z",
+  "source": "FCC Office of Engineering and Technology (OET) Equipment Authorization System (EAS)",
+  "sourceUrl": "https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm",
+  "granteeCount": 60,
+  "grantees": [
+    {
+      "code": "BCG",
+      "company": "Apple Inc.",
+      "country": "United States",
+      "category": "Smartphones, Laptops, Wearables & Audio",
+      "companySlug": "aapl"
+    },
+    {
+      "code": "A3L",
+      "company": "Samsung Electronics Co., Ltd.",
+      "country": "South Korea",
+      "category": "Smartphones, Tablets, TVs & Wearables"
+    },
+    {
+      "code": "A4R",
+      "company": "Google LLC",
+      "country": "United States",
+      "category": "Pixel Phones, Nest Smart Home & Wi-Fi"
+    },
+    {
+      "code": "VOB",
+      "company": "NVIDIA Corporation",
+      "country": "United States",
+      "category": "GPUs, Shield TV & AI Compute Hardware",
+      "companySlug": "nvda"
+    },
+    {
+      "code": "PD9",
+      "company": "Intel Corporation",
+      "country": "United States",
+      "category": "Wi-Fi / Bluetooth Modules & Client Platforms",
+      "companySlug": "intc"
+    },
+    {
+      "code": "QDS",
+      "company": "Broadcom Inc.",
+      "country": "United States",
+      "category": "Wi-Fi 7 / Bluetooth SoCs & Networking Silicon"
+    },
+    {
+      "code": "J9C",
+      "company": "Qualcomm Incorporated",
+      "country": "United States",
+      "category": "5G Modems, Snapdragon RF & Wireless Modules",
+      "companySlug": "qcom"
+    },
+    {
+      "code": "E2K",
+      "company": "Dell Inc.",
+      "country": "United States",
+      "category": "Laptops, Workstations & Wireless Modules",
+      "companySlug": "dell"
+    },
+    {
+      "code": "B94",
+      "company": "HP Inc.",
+      "country": "United States",
+      "category": "Laptops, Printers & Wireless Peripherals",
+      "companySlug": "hpq"
+    },
+    {
+      "code": "IPH",
+      "company": "Garmin International, Inc.",
+      "country": "United States",
+      "category": "GPS Smartwatches, Marine & Avionics",
+      "companySlug": "grmn"
+    },
+    {
+      "code": "JNZ",
+      "company": "Logitech Far East Ltd.",
+      "country": "Switzerland / Taiwan",
+      "category": "Wireless Mice, Keyboards & Lightspeed Dongles",
+      "companySlug": "logi"
+    },
+    {
+      "code": "DZL",
+      "company": "Logitech Europe S.A.",
+      "country": "Switzerland",
+      "category": "PC Peripherals & Conferencing Hardware",
+      "companySlug": "logi"
+    },
+    {
+      "code": "SBV",
+      "company": "Sonos, Inc.",
+      "country": "United States",
+      "category": "Wi-Fi Smart Speakers, Soundbars & Headphones",
+      "companySlug": "sono"
+    },
+    {
+      "code": "CNF",
+      "company": "GoPro, Inc.",
+      "country": "United States",
+      "category": "HERO & MAX Action Cameras",
+      "companySlug": "gpro"
+    },
+    {
+      "code": "C3K",
+      "company": "Microsoft Corporation",
+      "country": "United States",
+      "category": "Surface PCs, Xbox Consoles & Controllers"
+    },
+    {
+      "code": "AK8",
+      "company": "Sony Corporation",
+      "country": "Japan",
+      "category": "PlayStation, WH-1000XM Audio, Cameras & Xperia"
+    },
+    {
+      "code": "A94",
+      "company": "Bose Corporation",
+      "country": "United States",
+      "category": "QuietComfort Headphones & Smart Speakers"
+    },
+    {
+      "code": "BKE",
+      "company": "Nintendo Co., Ltd.",
+      "country": "Japan",
+      "category": "Switch Consoles, Joy-Con & Pro Controllers"
+    },
+    {
+      "code": "2AES4",
+      "company": "Valve Corporation",
+      "country": "United States",
+      "category": "Steam Deck, VR Headsets & Controllers"
+    },
+    {
+      "code": "2AGOZ",
+      "company": "Meta Platforms Technologies, LLC",
+      "country": "United States",
+      "category": "Meta Quest VR & Smart Glasses"
+    },
+    {
+      "code": "2AOKB",
+      "company": "Anker Innovations Limited",
+      "country": "China",
+      "category": "Soundcore Audio, Eufy & Wireless Chargers"
+    },
+    {
+      "code": "2ABCB",
+      "company": "Raspberry Pi Ltd",
+      "country": "United Kingdom",
+      "category": "Single-Board Computers & Wireless Modules"
+    },
+    {
+      "code": "2AC7Z",
+      "company": "Espressif Systems (Shanghai) Co., Ltd.",
+      "country": "China",
+      "category": "ESP32 Wi-Fi / BLE IoT Microcontrollers"
+    },
+    {
+      "code": "LDK",
+      "company": "Cisco Systems, Inc.",
+      "country": "United States",
+      "category": "Enterprise Access Points, Switches & Routers"
+    },
+    {
+      "code": "TVE",
+      "company": "Fortinet, Inc.",
+      "country": "United States",
+      "category": "FortiGate Firewalls & FortiAP Wireless"
+    },
+    {
+      "code": "SWX",
+      "company": "Ubiquiti Inc.",
+      "country": "United States",
+      "category": "UniFi Access Points, Routers & Bridges"
+    },
+    {
+      "code": "PY3",
+      "company": "NETGEAR, Inc.",
+      "country": "United States",
+      "category": "Orbi Mesh, Nighthawk Wi-Fi 7 Routers & Switches"
+    },
+    {
+      "code": "TE7",
+      "company": "TP-Link Corporation Limited",
+      "country": "Singapore / China",
+      "category": "Deco Mesh, Archer Routers & Tapo Smart Home"
+    },
+    {
+      "code": "2AXJ4",
+      "company": "TP-Link Systems Inc.",
+      "country": "United States",
+      "category": "Wi-Fi 7 Routers, Switches & Smart Home"
+    },
+    {
+      "code": "MSQ",
+      "company": "ASUSTeK Computer Inc.",
+      "country": "Taiwan",
+      "category": "ROG Laptops, Motherboards & Wi-Fi Routers"
+    },
+    {
+      "code": "RAS",
+      "company": "MediaTek Inc.",
+      "country": "Taiwan",
+      "category": "Filogic Wi-Fi 7 & Dimensity Wireless Modules"
+    },
+    {
+      "code": "TX2",
+      "company": "Realtek Semiconductor Corp.",
+      "country": "Taiwan",
+      "category": "Wi-Fi / Bluetooth NICs & USB Adapters"
+    },
+    {
+      "code": "2ABZ2",
+      "company": "OnePlus Technology (Shenzhen) Co., Ltd.",
+      "country": "China",
+      "category": "OnePlus Smartphones, Tablets & Earbuds"
+    },
+    {
+      "code": "2AFZZ",
+      "company": "Xiaomi Communications Co., Ltd.",
+      "country": "China",
+      "category": "Xiaomi & Redmi Smartphones & Wearables"
+    },
+    {
+      "code": "2AB7K",
+      "company": "Nothing Technology Limited",
+      "country": "United Kingdom",
+      "category": "Nothing Phones & Ear Wireless Audio"
+    },
+    {
+      "code": "IHD",
+      "company": "Motorola Mobility LLC",
+      "country": "United States",
+      "category": "Razr & Edge Smartphones"
+    },
+    {
+      "code": "SS3",
+      "company": "SZ DJI Technology Co., Ltd.",
+      "country": "China",
+      "category": "Mavic / Air / Mini Drones & Gimbals"
+    },
+    {
+      "code": "2ANDR",
+      "company": "SZ DJI Osmo Technology Co., Ltd.",
+      "country": "China",
+      "category": "Osmo Action Cameras & Wireless Mics"
+    },
+    {
+      "code": "TC2",
+      "company": "Roku, Inc.",
+      "country": "United States",
+      "category": "Roku Streaming Sticks, TVs & Remotes"
+    },
+    {
+      "code": "2A487",
+      "company": "Amazon.com Services LLC",
+      "country": "United States",
+      "category": "Kindle, Echo, Fire TV & eero Mesh"
+    },
+    {
+      "code": "2AEUP",
+      "company": "Ring LLC",
+      "country": "United States",
+      "category": "Video Doorbells, Floodlight Cams & Alarm"
+    },
+    {
+      "code": "2AWHR",
+      "company": "Space Exploration Technologies Corp. (SpaceX)",
+      "country": "United States",
+      "category": "Starlink Satellite Terminals & Wi-Fi Routers"
+    },
+    {
+      "code": "RWO",
+      "company": "Razer Inc.",
+      "country": "United States / Singapore",
+      "category": "Gaming Mice, Keyboards, Headsets & Blade Laptops"
+    },
+    {
+      "code": "2AAFM",
+      "company": "Corsair Memory, Inc.",
+      "country": "United States",
+      "category": "Wireless Gaming Peripherals & Slipstream Dongles"
+    },
+    {
+      "code": "2A3B6",
+      "company": "Shenzhen Tuozhu Technology Co., Ltd. (Bambu Lab)",
+      "country": "China",
+      "category": "3D Printers & AMS Wireless Modules"
+    },
+    {
+      "code": "2AJOT",
+      "company": "Oura Health Oy",
+      "country": "Finland",
+      "category": "Oura Smart Rings (BLE Wearable Sensors)"
+    },
+    {
+      "code": "2A9U4",
+      "company": "Whoop, Inc.",
+      "country": "United States",
+      "category": "WHOOP Biometric Fitness Straps"
+    },
+    {
+      "code": "2AG6N",
+      "company": "Framework Computer Inc.",
+      "country": "United States",
+      "category": "Modular Framework Laptops"
+    },
+    {
+      "code": "2AM8P",
+      "company": "Eight Sleep, Inc.",
+      "country": "United States",
+      "category": "Pod Smart Mattress Hubs"
+    },
+    {
+      "code": "2AI6D",
+      "company": "Wyze Labs, Inc.",
+      "country": "United States",
+      "category": "Smart Cameras, Locks & Mesh Wi-Fi"
+    },
+    {
+      "code": "2A26P",
+      "company": "EssilorLuxottica / Ray-Ban Meta",
+      "country": "Italy / United States",
+      "category": "Smart Audio & Camera Glasses"
+    },
+    {
+      "code": "Z3B",
+      "company": "Bot Home Automation (Ring)",
+      "country": "United States",
+      "category": "Smart Doorbells & Security Sensors"
+    },
+    {
+      "code": "UID",
+      "company": "ARRIS Group, Inc. (CommScope)",
+      "country": "United States",
+      "category": "DOCSIS Cable Modems & Gateways"
+    },
+    {
+      "code": "G95",
+      "company": "Technicolor / Vantiva",
+      "country": "France",
+      "category": "ISP Fiber & Cable Gateways"
+    },
+    {
+      "code": "NKR",
+      "company": "Wistron NeWeb Corporation (WNC)",
+      "country": "Taiwan",
+      "category": "OEM Cellular & Wi-Fi Modules"
+    },
+    {
+      "code": "PPQ",
+      "company": "Lite-On Technology Corp.",
+      "country": "Taiwan",
+      "category": "OEM Laptop Wireless Cards"
+    },
+    {
+      "code": "2AD8U",
+      "company": "Nokia Solutions and Networks",
+      "country": "Finland",
+      "category": "5G RAN & Optical/Wireless Gateways"
+    },
+    {
+      "code": "QIS",
+      "company": "Huawei Technologies Co., Ltd.",
+      "country": "China",
+      "category": "Smartphones, Routers & Cellular Equipment"
+    },
+    {
+      "code": "XRA",
+      "company": "Lenovo (Beijing) Limited",
+      "country": "China",
+      "category": "ThinkPad, Yoga & Legion PCs"
+    },
+    {
+      "code": "HLZ",
+      "company": "Acer Incorporated",
+      "country": "Taiwan",
+      "category": "Swift, Predator & Nitro Laptops"
+    }
+  ]
+}

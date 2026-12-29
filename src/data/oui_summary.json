@@ -1,0 +1,161 @@
+{
+  "fetchedAt": "2026-12-29T10:55:35Z",
+  "source": "IEEE Registration Authority MA-L (OUI) Public Registry",
+  "sourceUrl": "https://standards-oui.ieee.org/oui/oui.csv",
+  "totalPrefixes": 40796,
+  "uniqueVendors": 20193,
+  "shardCount": 16,
+  "shardUrlTemplate": "/api/v1/oui/{firstHexChar}.json",
+  "topVendors": [
+    {
+      "vendor": "Apple, Inc.",
+      "prefixCount": 1593,
+      "sampleOui": "F0:EE:7A"
+    },
+    {
+      "vendor": "HUAWEI TECHNOLOGIES CO.,LTD",
+      "prefixCount": 1446,
+      "sampleOui": "E0:06:30"
+    },
+    {
+      "vendor": "Cisco Systems, Inc",
+      "prefixCount": 1269,
+      "sampleOui": "E8:0A:B9"
+    },
+    {
+      "vendor": "Samsung Electronics Co.,Ltd",
+      "prefixCount": 908,
+      "sampleOui": "64:1B:2F"
+    },
+    {
+      "vendor": "Huawei Device Co., Ltd.",
+      "prefixCount": 690,
+      "sampleOui": "70:66:B9"
+    },
+    {
+      "vendor": "Intel Corporate",
+      "prefixCount": 668,
+      "sampleOui": "E4:C7:67"
+    },
+    {
+      "vendor": "zte corporation",
+      "prefixCount": 511,
+      "sampleOui": "F0:1B:24"
+    },
+    {
+      "vendor": "IEEE Registration Authority",
+      "prefixCount": 447,
+      "sampleOui": "B8:4C:87"
+    },
+    {
+      "vendor": "Texas Instruments",
+      "prefixCount": 401,
+      "sampleOui": "40:F3:B0"
+    },
+    {
+      "vendor": "Espressif Inc.",
+      "prefixCount": 359,
+      "sampleOui": "D4:8A:FC"
+    },
+    {
+      "vendor": "Commscope",
+      "prefixCount": 345,
+      "sampleOui": "00:15:D1"
+    },
+    {
+      "vendor": "Xiaomi Communications Co Ltd",
+      "prefixCount": 247,
+      "sampleOui": "CC:EB:5E"
+    },
+    {
+      "vendor": "Juniper Networks",
+      "prefixCount": 224,
+      "sampleOui": "E4:F2:7C"
+    },
+    {
+      "vendor": "Sagemcom Broadband SAS",
+      "prefixCount": 223,
+      "sampleOui": "58:1D:D8"
+    },
+    {
+      "vendor": "Fiberhome Telecommunication Technologies Co.,LTD",
+      "prefixCount": 221,
+      "sampleOui": "78:46:5F"
+    },
+    {
+      "vendor": "Amazon Technologies Inc.",
+      "prefixCount": 207,
+      "sampleOui": "84:28:59"
+    },
+    {
+      "vendor": "GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD",
+      "prefixCount": 192,
+      "sampleOui": "E4:40:97"
+    },
+    {
+      "vendor": "Dell Inc.",
+      "prefixCount": 187,
+      "sampleOui": "D0:43:1E"
+    },
+    {
+      "vendor": "Hewlett Packard Enterprise",
+      "prefixCount": 184,
+      "sampleOui": "14:02:EC"
+    },
+    {
+      "vendor": "TP-LINK TECHNOLOGIES CO.,LTD.",
+      "prefixCount": 174,
+      "sampleOui": "34:F7:16"
+    },
+    {
+      "vendor": "vivo Mobile Communication Co., Ltd.",
+      "prefixCount": 170,
+      "sampleOui": "64:EC:65"
+    },
+    {
+      "vendor": "Silicon Laboratories",
+      "prefixCount": 170,
+      "sampleOui": "38:5C:FB"
+    },
+    {
+      "vendor": "Nokia",
+      "prefixCount": 160,
+      "sampleOui": "90:EC:E3"
+    },
+    {
+      "vendor": "Hewlett Packard",
+      "prefixCount": 150,
+      "sampleOui": "9C:7B:EF"
+    },
+    {
+      "vendor": "New H3C Technologies Co., Ltd",
+      "prefixCount": 146,
+      "sampleOui": "04:A9:59"
+    },
+    {
+      "vendor": "Motorola Mobility LLC, a Lenovo Company",
+      "prefixCount": 134,
+      "sampleOui": "50:16:F4"
+    },
+    {
+      "vendor": "Hon Hai Precision Ind. Co.,Ltd.",
+      "prefixCount": 129,
+      "sampleOui": "9C:30:5B"
+    },
+    {
+      "vendor": "eero inc.",
+      "prefixCount": 125,
+      "sampleOui": "08:F0:1E"
+    },
+    {
+      "vendor": "Google, Inc.",
+      "prefixCount": 116,
+      "sampleOui": "60:70:6C"
+    },
+    {
+      "vendor": "Microsoft Corporation",
+      "prefixCount": 109,
+      "sampleOui": "70:F8:AE"
+    }
+  ]
+}

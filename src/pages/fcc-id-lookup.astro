@@ -1,0 +1,302 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import fccData from '../data/fcc-grantees.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = 'FCC ID Lookup, Grantee Code Parser & OET Filing Finder';
+const pageDesc = `Instant FCC ID parser that splits 3-character and 5-character FCC OET Grantee Codes from Product Codes, identifies ${fccData.granteeCount} major hardware manufacturers, and generates direct official FCC OET Equipment Authorization System (EAS) filing links.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'FCC ID Lookup', item: `${SITE_URL}/fcc-id-lookup/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'GadgetQuant FCC ID Parser & OET Grantee Lookup',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/fcc-id-lookup/`,
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>FCC ID Lookup</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">47 CFR Part 2 &amp; Part 15 Equipment Authorization Parser</p>
+    <h1>FCC ID Lookup &amp; Grantee Code Parser</h1>
+    <p class="lead">
+      Enter any U.S. Federal Communications Commission (FCC) ID printed on a smartphone, router, laptop, drone, or wireless accessory to split the official Grantee Code and Product Code, identify the registered manufacturer, and open official FCC OET certification exhibits (internal photos, RF test reports, and SAR filings).
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:32px;">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Enter FCC ID</h3>
+      <div class="field">
+        <label for="fcc-input">FCC ID (3-char or 5-char Grantee Code + Product Code)</label>
+        <input
+          id="fcc-input"
+          type="text"
+          value="BCG-E8431A"
+          placeholder="e.g. BCG-E8431A, A3LSMS928U, 2AOKB-A3955, SWX-U7PRO"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+        <button type="button" class="badge badge-violet fcc-preset" data-fcc="BCG-E8431A" style="border:none;cursor:pointer;">Apple (BCG)</button>
+        <button type="button" class="badge badge-violet fcc-preset" data-fcc="A3LSMS928U" style="border:none;cursor:pointer;">Samsung (A3L)</button>
+        <button type="button" class="badge badge-violet fcc-preset" data-fcc="A4RGEC77" style="border:none;cursor:pointer;">Google (A4R)</button>
+        <button type="button" class="badge badge-violet fcc-preset" data-fcc="2AOKB-A3955" style="border:none;cursor:pointer;">Anker (2AOKB)</button>
+        <button type="button" class="badge badge-violet fcc-preset" data-fcc="SWX-U7PRO" style="border:none;cursor:pointer;">Ubiquiti (SWX)</button>
+        <button type="button" class="badge badge-violet fcc-preset" data-fcc="2AWHR-UTR231" style="border:none;cursor:pointer;">Starlink (2AWHR)</button>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin:14px 0 0;">
+        Under FCC rules, Grantee Codes starting with <code>2</code> or <code>3</code> (or newer numeric-leading blocks) are 5 characters long; legacy alphanumeric Grantee Codes are 3 characters long.
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Registered FCC Grantee</div>
+      <div class="result-big" id="fcc-company" style="font-size:1.5rem;">Apple Inc.</div>
+      <div class="result-row">
+        <span>Grantee Code</span>
+        <span id="fcc-grantee">BCG (3-char legacy)</span>
+      </div>
+      <div class="result-row">
+        <span>Product Code</span>
+        <span id="fcc-product">E8431A</span>
+      </div>
+      <div class="result-row">
+        <span>Primary Hardware Category</span>
+        <span id="fcc-cat" style="text-align:right;max-width:65%;">Smartphones, Laptops, Wearables &amp; Audio</span>
+      </div>
+      <div class="result-row">
+        <span>Official FCC OET Portal</span>
+        <span>
+          <a id="fcc-oet-link" href="https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm" target="_blank" rel="noopener noreferrer" style="color:#c4b5fd;">
+            Open FCC OET EAS Search &rarr;
+          </a>
+        </span>
+      </div>
+      <div class="result-row">
+        <span>GadgetQuant Company Profile</span>
+        <span id="fcc-profile-wrap">
+          <a id="fcc-profile-link" href="/companies/aapl/" style="color:#34d399;">View AAPL 10-K &rarr;</a>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>How FCC IDs Are Structured Under 47 CFR Part 2.925</h2>
+    <span class="section-link">Official FCC OET Specification</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">3-Character vs. 5-Character Grantee Codes</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        Any intentional RF radiator sold in the United States (Wi-Fi, Bluetooth, 5G/LTE, UWB, Zigbee, Thread, or satellite terminal) must receive an Equipment Authorization grant from the FCC Office of Engineering and Technology (OET) or an accredited Telecommunications Certification Body (TCB). Every FCC ID consists of two concatenated fields:
+      </p>
+      <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.75;">
+        <li><strong>Grantee Code (3 or 5 characters):</strong> Permanently assigned by the FCC to the applicant company. Legacy codes issued before 2013 are 3 characters (letters or digits, never starting with 0 or 1, e.g., <code>BCG</code> for Apple, <code>A3L</code> for Samsung). After exhausting 3-character combinations, the FCC introduced 5-character codes beginning with a digit such as <code>2</code> or <code>3</code> (e.g., <code>2AOKB</code> for Anker, <code>2ABCB</code> for Raspberry Pi).</li>
+        <li><strong>Product Code (1 to 14 characters):</strong> Chosen by the manufacturer (uppercase letters, digits, or hyphens) to identify the specific radio module or finished consumer product.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">What Engineers &amp; Buyers Find Inside FCC OET Filings</h3>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        Once you enter the parsed Grantee Code and Product Code into the official <a href="https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm" target="_blank" rel="noopener noreferrer">FCC OET EAS Generic Search</a>, public certification exhibits disclose primary engineering facts that marketing pages often omit:
+      </p>
+      <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.75;">
+        <li><strong>Exact RF Bands &amp; Wi-Fi 7 Channels:</strong> Confirmed 6 GHz 320 MHz support, UWB channels, and maximum conducted transmit power (dBm).</li>
+        <li><strong>SAR (Specific Absorption Rate) Reports:</strong> Measured head and body RF exposure values against the 1.6 W/kg U.S. limit.</li>
+        <li><strong>Internal &amp; External Teardown Photos:</strong> Released automatically once the manufacturer's 45-to-180-day Short-Term Confidentiality (STC) window expires.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Directory of {fccData.granteeCount} Major Hardware FCC Grantee Codes</h2>
+    <a href="/api/v1/fcc-grantees.json" class="section-link">JSON Feed (/api/v1/fcc-grantees.json) &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input id="fcc-filter" type="search" placeholder="Filter by grantee code (BCG, A3L, 2AOKB, SWX), company, or category..." />
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="fcc-table">
+      <thead>
+        <tr>
+          <th>Grantee Code</th>
+          <th>Registered Organization</th>
+          <th>Country</th>
+          <th>Primary Hardware Categories</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {fccData.grantees.map((g) => (
+          <tr data-text={`${g.code} ${g.company} ${g.country} ${g.category}`.toLowerCase()}>
+            <td><span class="chip-pill">{g.code}</span></td>
+            <td style="font-weight:700;">
+              {g.company}
+              {g.companySlug && (
+                <a href={`/companies/${g.companySlug}/`} style="margin-left:8px;font-size:12px;font-family:var(--font-mono);">
+                  [10-K]
+                </a>
+              )}
+            </td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{g.country}</td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{g.category}</td>
+            <td>
+              <button
+                type="button"
+                class="badge badge-violet fcc-preset"
+                data-fcc={`${g.code}-SAMPLE`}
+                style="border:none;cursor:pointer;"
+              >
+                Parse &rarr;
+              </button>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Official Regulatory Portal &amp; API</p>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">
+        Verify live certification grants on the <a href={fccData.sourceUrl} target="_blank" rel="noopener noreferrer">FCC OET Equipment Authorization System (EAS)</a>, or download our structured grantee feed at <a href="/api/v1/fcc-grantees.json">/api/v1/fcc-grantees.json</a>.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Related Hardware Identifier Tools</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/mac-lookup/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">MAC Address Lookup &rarr;</a>
+        <a href="/imei-check/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">IMEI Validator &amp; TAC &rarr;</a>
+        <a href="/recalls/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">CPSC Electronics Recalls &rarr;</a>
+        <a href="/companies/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">SEC 10-K Hardware Giants &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const inputEl = document.getElementById('fcc-input');
+    const compEl = document.getElementById('fcc-company');
+    const granteeEl = document.getElementById('fcc-grantee');
+    const prodEl = document.getElementById('fcc-product');
+    const catEl = document.getElementById('fcc-cat');
+    const oetLink = document.getElementById('fcc-oet-link');
+    const profWrap = document.getElementById('fcc-profile-wrap');
+
+    let fccDb = null;
+
+    async function loadFccDb() {
+      if (fccDb) return fccDb;
+      const res = await fetch('/api/v1/fcc-grantees.json');
+      fccDb = await res.json();
+      return fccDb;
+    }
+
+    function parseFccId(raw) {
+      const cleaned = raw.toUpperCase().replace(/[^A-Z0-9-]/g, '').trim();
+      if (!cleaned) return { grantee: '', product: '', type: '' };
+
+      // If hyphen separates grantee and product, honor explicit split when valid (3 or 5 chars)
+      const dashIdx = cleaned.indexOf('-');
+      if (dashIdx === 3 || dashIdx === 5) {
+        return {
+          grantee: cleaned.slice(0, dashIdx),
+          product: cleaned.slice(dashIdx + 1),
+          type: dashIdx === 5 ? '5-char modern' : '3-char legacy',
+        };
+      }
+
+      const compact = cleaned.replace(/-/g, '');
+      // Modern 5-char FCC grantee codes begin with a digit (typically 2 or 3, and up to 9)
+      const is5 = /^[2-9]/.test(compact) && compact.length >= 5;
+      const gLen = is5 ? 5 : 3;
+      return {
+        grantee: compact.slice(0, gLen),
+        product: compact.slice(gLen),
+        type: is5 ? '5-char modern' : '3-char legacy',
+      };
+    }
+
+    async function lookupFcc() {
+      const { grantee, product, type } = parseFccId(inputEl.value || '');
+      if (grantee.length < 3) {
+        compEl.textContent = 'Enter a valid FCC ID';
+        granteeEl.textContent = '--';
+        prodEl.textContent = '--';
+        catEl.textContent = 'Example: BCG-E8431A or 2AOKB-A3955';
+        return;
+      }
+
+      granteeEl.textContent = `${grantee} (${type})`;
+      prodEl.textContent = product || '(Grantee-only query)';
+      oetLink.href = `https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm?calledFromFrame=N&RequestTimeout=500&grantee_code=${encodeURIComponent(grantee)}&product_code=${encodeURIComponent(product)}`;
+
+      try {
+        const db = await loadFccDb();
+        const hit = db.grantees.find((g) => g.code === grantee);
+        if (hit) {
+          compEl.textContent = hit.company;
+          catEl.textContent = `${hit.category} (${hit.country})`;
+          if (hit.companySlug) {
+            profWrap.textContent = '';
+            const a = document.createElement('a');
+            a.href = '/companies/' + hit.companySlug + '/';
+            a.style.color = '#34d399';
+            a.textContent = 'View ' + hit.companySlug.toUpperCase() + ' 10-K Profile ->';
+            profWrap.appendChild(a);
+          } else {
+            profWrap.textContent = 'Not in 12-Co 10-K cohort yet';
+          }
+        } else {
+          compEl.textContent = `Grantee ${grantee} (Query FCC OET)`;
+          catEl.textContent = 'Not in curated top-60 directory; click FCC OET EAS link below for live federal record.';
+          profWrap.textContent = '--';
+        }
+      } catch (e) {
+        compEl.textContent = `Grantee ${grantee}`;
+      }
+    }
+
+    document.querySelectorAll('.fcc-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        inputEl.value = btn.dataset.fcc;
+        lookupFcc();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    const filterEl = document.getElementById('fcc-filter');
+    const rows = Array.from(document.querySelectorAll('#fcc-table tbody tr'));
+    filterEl.addEventListener('input', () => {
+      const q = (filterEl.value || '').trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      }
+    });
+
+    inputEl.addEventListener('input', lookupFcc);
+    lookupFcc();
+  </script>
+</BaseLayout>
