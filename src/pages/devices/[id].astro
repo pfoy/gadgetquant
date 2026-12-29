@@ -3,45 +3,378 @@ import DevicePlan from '../../components/DevicePlan.astro';
 import Charging from '../../components/Charging.astro';
 import Offer from '../../components/Offer.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import {devices} from '../../lib/devices.mjs';
-import {profileSpecs,profilePrices} from '../../lib/iphone.mjs';
-import {supportFor,sources} from '../../lib/support.mjs';
-export function getStaticPaths(){
-  return devices.map(d=>({params:{id:d.id},props:{d}}));
+import { devices as ownershipDevices } from '../../lib/devices.mjs';
+import { profileSpecs, profilePrices } from '../../lib/iphone.mjs';
+import { supportFor, sources } from '../../lib/support.mjs';
+import devicesDb from '../../data/devices.json';
+import kevData from '../../data/cisa_kev.json';
+import recallsData from '../../data/cpsc_recalls.json';
+import { SITE_URL } from '../../config';
+
+export function getStaticPaths() {
+  const legacyPaths = ownershipDevices.map((d: any) => ({
+    params: { id: d.id },
+    props: { mode: 'ownership' as const, d, spec: null },
+  }));
+  const specPaths = devicesDb.devices.map((spec) => ({
+    params: { id: spec.slug },
+    props: { mode: 'spec' as const, d: null, spec },
+  }));
+  return [...legacyPaths, ...specPaths];
 }
-const {d}=Astro.props;
-const policy=supportFor(d.id)!;
-const release=policy.releases[0];
-const specs=profileSpecs.find(p=>p.id===d.id);
-const price=profilePrices.find(p=>p.id===d.id);
-const code=d.model??d.sku;
+
+const { mode, d, spec } = Astro.props;
+
+// Ownership guide variables (gq-0001 .. gq-0008)
+const policy = mode === 'ownership' && d ? supportFor(d.id)! : null;
+const release = policy ? policy.releases[0] : null;
+const ownSpecs = mode === 'ownership' && d ? profileSpecs.find((p: any) => p.id === d.id) : null;
+const ownPrice = mode === 'ownership' && d ? profilePrices.find((p: any) => p.id === d.id) : null;
+const code = mode === 'ownership' && d ? (d.model ?? d.sku) : '';
+
+// Spec device variables (359 flagship devices)
+const byVendor = (kevData as any).byVendor || {};
+const vendorKev = spec ? byVendor[spec.brand] : null;
+const allRecalls = (recallsData as any).recalls || [];
+const brandRecalls = spec
+  ? allRecalls
+      .filter((r: any) => {
+        const blob = `${r.company || ''} ${r.title || ''} ${r.product || ''}`.toLowerCase();
+        return blob.includes(spec.brand.toLowerCase());
+      })
+      .slice(0, 5)
+  : [];
+
+const peerDevices = spec
+  ? devicesDb.devices
+      .filter((x) => x.slug !== spec.slug && x.category === spec.category)
+      .sort((a, b) => {
+        const aSame = a.brand === spec.brand ? 1 : 0;
+        const bSame = b.brand === spec.brand ? 1 : 0;
+        if (bSame !== aSame) return bSame - aSame;
+        return Math.abs(a.msrpUsd - spec.msrpUsd) - Math.abs(b.msrpUsd - spec.msrpUsd);
+      })
+      .slice(0, 6)
+  : [];
+
+const catItems = spec ? devicesDb.devices.filter((x) => x.category === spec.category) : [];
+const medianNum = (arr: number[]) => {
+  if (!arr.length) return 0;
+  const s = [...arr].sort((a, b) => a - b);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2);
+};
+const catMedianMsrp = spec ? medianNum(catItems.map((x) => x.msrpUsd)) : 0;
+const catMedianWeight = spec ? medianNum(catItems.map((x) => x.weightG)) : 0;
+const catMedianWatt = spec ? medianNum(catItems.filter((x) => x.usbCWatt > 0).map((x) => x.usbCWatt)) : 0;
+const catEsimShare = spec && catItems.length ? Math.round((catItems.filter((x) => x.esim).length / catItems.length) * 100) : 0;
+const tco3YrDaily = spec ? ((spec.msrpUsd * 0.72) / (3 * 365)).toFixed(2) : '0.00';
+const tco4YrDaily = spec ? ((spec.msrpUsd * 0.80) / (4 * 365)).toFixed(2) : '0.00';
+
+const specSchemas = spec
+  ? [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Devices', item: `${SITE_URL}/devices/` },
+          { '@type': 'ListItem', position: 3, name: spec.name, item: `${SITE_URL}/devices/${spec.slug}/` },
+        ],
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: spec.name,
+        brand: { '@type': 'Brand', name: spec.brand },
+        category: spec.category,
+        releaseDate: spec.releaseDate,
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'USD',
+          price: spec.msrpUsd,
+        },
+      },
+    ]
+  : undefined;
+
+const pageTitle =
+  mode === 'ownership' && d
+    ? `${d.name} ${code} ownership guide`
+    : `${spec!.name} Full Specs, Launch MSRP, Battery & Security Profile`;
+const pageDesc =
+  mode === 'ownership' && d
+    ? `Check ${d.name} ${code} US support evidence, charging equipment and repair costs before buying or upgrading.`
+    : `Complete ${spec!.name} specifications: released ${spec!.releaseDate} at $${spec!.msrpUsd} MSRP, ${spec!.chip}, ${spec!.ram} RAM, ${spec!.display}, ${spec!.battery} (${spec!.ratedHours}), ${spec!.weightG}g, ${spec!.usbCWatt}W USB-C, eSIM, and vendor security/recall telemetry.`;
 ---
-<BaseLayout title={d.name+' '+code+' ownership guide'} description={'Check '+d.name+' '+code+' US support evidence, charging equipment and repair costs before buying or upgrading.'}>
-  <header class="page-header">
-    <p class="eyebrow"><a href="/devices/">Device directory</a> / US / {d.maker}</p>
-    <h1>{d.name}</h1>
-    <p class="lead">{d.model?'Model':'Retail SKU'} <strong>{code}</strong> · {d.variant}</p>
-    <a href={d.source}>Verify the identifier</a> · Reviewed {d.checked}
-  </header>
-  {specs && <p>{specs.diagonal}″ full rectangle · {specs.width} × {specs.height} · up to {specs.playback} hours of video playback · <a href={specs.specs}>Apple specifications</a> {specs.port && <a href={'/iphone-comparison/#'+d.id}>Compare generations</a>}</p>}
-  {d.id==='gq-0004' && <p>6.3″ OLED · 1080 × 2400 · up to 90 Hz · <a href={d.source}>Google specifications</a></p>}
-  {d.id==='gq-0005' && <p>6.2″ FHD+ full rectangle · 6.0″ accounting for rounded corners · <a href="https://news.samsung.com/global/enter-the-new-era-of-mobile-ai-with-samsung-galaxy-s24-series">Samsung base model specifications</a></p>}
-  <nav aria-label="On this page"><a href="#support">Support</a> · <a href="#charging">Charging</a> · <a href="#plan">Repair or replace</a> · <a href="#buy">Buying costs</a></nav>
-  <section id="support">
-    <h2>How long could I keep it?</h2>
-    <p>{policy.promise} {policy.basis}</p>
-    <p><a href={sources[release.source]}>{release.version}</a> · {release.date} · {release.scope}</p>
-    <p>This release is an example. Check your installed version and carrier separately. <a href={'/security/phone-support/#'+d.id}>Policy sources and release history</a> · Reviewed {policy.checked}</p>
-  </section>
-  <Charging d={d}/>
-  <DevicePlan d={d}/>
-  <h2 id="buy">Before you buy</h2>
-  {price ? <p><a href={price.source}>Apple’s US announcement on {price.date}</a> listed a starting price of <strong>${price.amount}</strong> for a new {price.gb} GB {d.name}. {price.activation??'Activation terms unverified.'} Tax and bundle details are unknown. This historical figure cannot establish today’s used value. Reviewed {price.checked}.</p> : <p>No reviewed launch price for this variant. Use an actual seller quote.</p>}
-  <Offer d={d}/>
-  <p>Phone recalls are outside our model index. Check <a href="https://www.cpsc.gov/Recalls">CPSC</a> and the manufacturer for notices.</p>
-</BaseLayout>
+
+{mode === 'ownership' && d && policy && release ? (
+  <BaseLayout title={pageTitle} description={pageDesc}>
+    <header class="page-header">
+      <p class="eyebrow"><a href="/devices/">Device directory</a> / US / {d.maker}</p>
+      <h1>{d.name}</h1>
+      <p class="lead">{d.model ? 'Model' : 'Retail SKU'} <strong>{code}</strong> · {d.variant}</p>
+      <a href={d.source}>Verify the identifier</a> · Reviewed {d.checked}
+    </header>
+    {ownSpecs && (
+      <p>
+        {ownSpecs.diagonal}″ full rectangle · {ownSpecs.width} × {ownSpecs.height} · up to {ownSpecs.playback} hours of video playback ·{' '}
+        <a href={ownSpecs.specs}>Apple specifications</a>{' '}
+        {ownSpecs.port && <a href={'/iphone-comparison/#' + d.id}>Compare generations</a>}
+      </p>
+    )}
+    {d.id === 'gq-0004' && <p>6.3″ OLED · 1080 × 2400 · up to 90 Hz · <a href={d.source}>Google specifications</a></p>}
+    {d.id === 'gq-0005' && (
+      <p>
+        6.2″ FHD+ full rectangle · 6.0″ accounting for rounded corners ·{' '}
+        <a href="https://news.samsung.com/global/enter-the-new-era-of-mobile-ai-with-samsung-galaxy-s24-series">Samsung base model specifications</a>
+      </p>
+    )}
+    <nav aria-label="On this page">
+      <a href="#support">Support</a> · <a href="#charging">Charging</a> · <a href="#plan">Repair or replace</a> · <a href="#buy">Buying costs</a>
+    </nav>
+    <section id="support" class="own-sec">
+      <h2>How long could I keep it?</h2>
+      <p>{policy.promise} {policy.basis}</p>
+      <p><a href={sources[release.source]}>{release.version}</a> · {release.date} · {release.scope}</p>
+      <p>
+        This release is an example. Check your installed version and carrier separately.{' '}
+        <a href={'/security/phone-support/#' + d.id}>Policy sources and release history</a> · Reviewed {policy.checked}
+      </p>
+    </section>
+    <Charging d={d} />
+    <DevicePlan d={d} />
+    <h2 id="buy">Before you buy</h2>
+    {ownPrice ? (
+      <p>
+        <a href={ownPrice.source}>Apple’s US announcement on {ownPrice.date}</a> listed a starting price of <strong>${ownPrice.amount}</strong> for a new {ownPrice.gb} GB {d.name}.{' '}
+        {ownPrice.activation ?? 'Activation terms unverified.'} Tax and bundle details are unknown. This historical figure cannot establish today’s used value. Reviewed {ownPrice.checked}.
+      </p>
+    ) : (
+      <p>No reviewed launch price for this variant. Use an actual seller quote.</p>
+    )}
+    <Offer d={d} />
+    <p>Phone recalls are outside our model index. Check <a href="https://www.cpsc.gov/Recalls">CPSC</a> and the manufacturer for notices.</p>
+  </BaseLayout>
+) : spec ? (
+  <BaseLayout title={pageTitle} description={pageDesc} jsonLd={specSchemas}>
+    <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+      <a href="/devices/">Device Directory</a> / <span>{spec.category}</span> / <span>{spec.name}</span>
+    </div>
+
+    <div class="page-header">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="chip-pill">{spec.brand.toUpperCase()}</span>
+        <span class="badge badge-violet">{spec.category}</span>
+        <span class="badge badge-emerald">Released {spec.releaseDate}</span>
+        {spec.esim && <span class="badge badge-violet">eSIM Ready</span>}
+        <a href={`/compare/?a=${spec.slug}`} class="badge badge-amber" style="text-decoration:none;">
+          Compare Side-by-Side &rarr;
+        </a>
+      </div>
+      <h1>{spec.name} Specifications &amp; Hardware Profile</h1>
+      <p class="lead">
+        Launched {spec.releaseDate} at ${spec.msrpUsd.toLocaleString()} USD MSRP. Powered by {spec.chip} with {spec.ram} RAM, {spec.display}, {spec.battery} battery ({spec.ratedHours}), {spec.weightG}g chassis weight, and {spec.wifiBt} connectivity.
+      </p>
+    </div>
+
+    <div class="grid-4" style="margin-bottom:26px;">
+      <div class="kpi-card">
+        <div class="kpi-label">Launch MSRP</div>
+        <div class="kpi-value">${spec.msrpUsd.toLocaleString()}</div>
+        <div class="kpi-sub">Released {spec.releaseDate}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Chip / SoC</div>
+        <div class="kpi-value" style="font-size:1.1rem;line-height:1.25;color:var(--violet);">{spec.chip}</div>
+        <div class="kpi-sub">RAM: {spec.ram}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Battery &amp; Charging</div>
+        <div class="kpi-value" style="font-size:1.18rem;color:var(--emerald);">{spec.battery}</div>
+        <div class="kpi-sub">{spec.ratedHours} &middot; {spec.usbCWatt > 0 ? `${spec.usbCWatt}W USB-C` : 'Proprietary / Case'}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Weight &amp; Radio</div>
+        <div class="kpi-value" style="font-size:1.22rem;">{spec.weightG} g</div>
+        <div class="kpi-sub">{spec.esim ? 'eSIM Supported' : 'No eSIM'} &middot; {spec.wifiBt}</div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>Complete Hardware Specification Sheet</h2>
+      <a href={`/compare/?a=${spec.slug}`} class="section-link">Compare Against Any Device &rarr;</a>
+    </div>
+
+    <div class="table-wrap" style="margin-bottom:28px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Specification</th>
+            <th>{spec.name} Value</th>
+            <th>Engineering Context</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:700;">Release Date &amp; Launch MSRP</td>
+            <td class="mono">{spec.releaseDate} &middot; ${spec.msrpUsd.toLocaleString()} USD</td>
+            <td>Original US launch MSRP at release; check <a href="/calculators/device-tco/">Device TCO Calculator</a> for multi-year ownership cost.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">Processor / SoC</td>
+            <td style="font-weight:700;">{spec.chip}</td>
+            <td>Compare silicon performance in our <a href="/cpu-hierarchy/">CPU Hierarchy</a> and <a href="/gpu-hierarchy/">GPU Hierarchy</a>.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">Memory &amp; Storage Tiers</td>
+            <td class="mono">{spec.ram} RAM &middot; {spec.storage}</td>
+            <td>Check true binary GiB usable capacity in our <a href="/calculators/storage-bitrate/">Storage Calculator</a>.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">Display Panel &amp; Optics</td>
+            <td>{spec.display}</td>
+            <td>
+              {spec.refreshHz > 0 ? `${spec.refreshHz} Hz refresh rate` : 'Screenless / Audio form factor'}
+              {spec.peakNits > 0 ? `, up to ${spec.peakNits.toLocaleString()} nits peak brightness` : ''}.
+            </td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">Battery Capacity &amp; Endurance</td>
+            <td class="mono">{spec.battery} ({spec.ratedHours})</td>
+            <td>Model charge times and FAA 100 Wh carry-on rules in our <a href="/calculators/battery-charge-time/">Battery Wh Calculator</a>.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">USB-C Charging Wattage</td>
+            <td class="mono">{spec.usbCWatt > 0 ? `${spec.usbCWatt} W max wired` : 'Lightning / Proprietary'}</td>
+            <td>Pairs with USB-PD 3.0/3.1 GaN chargers; see <a href="/glossary/usb-pd-3-1-epr/">USB-PD 3.1 EPR Spec</a>.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">Weight</td>
+            <td class="mono">{spec.weightG} grams ({(spec.weightG / 453.592).toFixed(2)} lb)</td>
+            <td>Manufacturer published base configuration mass.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;">eSIM &amp; Wireless Radios</td>
+            <td class="mono">{spec.esim ? 'eSIM Supported' : 'No eSIM'} &middot; {spec.wifiBt}</td>
+            <td>Browse all <a href="/esim-phones/">eSIM-capable devices</a> or validate cellular <a href="/imei-check/">IMEI / TAC numbers</a>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-head">
+      <h2>Category Benchmark &amp; Ownership Economics ({catItems.length} {spec.category}s)</h2>
+      <a href="/calculators/device-tco/" class="section-link">Full TCO Calculator &rarr;</a>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:28px;">
+      <div class="card">
+        <p class="eyebrow">Category Median Comparison</p>
+        <h3 style="margin-bottom:8px;">How {spec.name} Stacks Up Against {catItems.length} {spec.category}s</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+          At <strong>${spec.msrpUsd.toLocaleString()}</strong> launch MSRP, the {spec.name} sits{' '}
+          {spec.msrpUsd >= catMedianMsrp
+            ? `$${(spec.msrpUsd - catMedianMsrp).toLocaleString()} above`
+            : `$${(catMedianMsrp - spec.msrpUsd).toLocaleString()} below`}{' '}
+          the GadgetQuant {spec.category.toLowerCase()} cohort median of <strong>${catMedianMsrp.toLocaleString()}</strong>. Its {spec.weightG}g chassis weight compares against a category median of {catMedianWeight}g, and its {spec.usbCWatt > 0 ? `${spec.usbCWatt}W wired USB-C input` : 'proprietary charging system'} compares to a {catMedianWatt}W category median. Across tracked {spec.category.toLowerCase()}s, {catEsimShare}% ship with integrated eSIM hardware.
+        </p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Depreciation &amp; Upgrade Horizon</p>
+        <h3 style="margin-bottom:8px;">Estimated Daily Ownership Cost (TCO)</h3>
+        <p style="font-size:14px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+          Assuming typical 28% residual trade-in value at Year 3 and 20% at Year 4, owning a ${spec.msrpUsd.toLocaleString()} {spec.name} averages roughly <strong>${tco3YrDaily}/day</strong> on a 3-year cycle versus <strong>${tco4YrDaily}/day</strong> on a 4-year hold. Check <a href="/release-dates/">our hardware launch calendar</a> to avoid buying immediately before a generational refresh, and validate pre-owned cellular units with our <a href="/imei-check/">IMEI Validator</a> or <a href="/fcc-id-lookup/">FCC ID Lookup</a>.
+        </p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>Vendor Security (CISA KEV), CPSC Recalls &amp; Financials</h2>
+      <span class="section-link">Live Federal &amp; SEC Telemetry</span>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:28px;">
+      <div class="card">
+        <p class="eyebrow">CISA KEV Security Posture ({spec.brand})</p>
+        <h3 style="margin-bottom:8px;">Exploited Vulnerability Telemetry</h3>
+        {vendorKev ? (
+          <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+            {spec.brand} currently has <strong>{vendorKev.totalCount}</strong> cataloged vulnerabilities in the federal CISA Known Exploited Vulnerabilities (KEV) database ({vendorKev.addedThisYear ?? vendorKev.added2026 ?? 0} added in the current year, {vendorKev.ransomwareCount} ransomware-linked). Always keep firmware and OS patches current.
+          </p>
+        ) : (
+          <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+            {spec.brand} is not among the top-10 vendors by total CISA KEV volume, though underlying OS (Android, Windows, Linux) and Wi-Fi/Bluetooth chipsets receive regular federal KEV advisories.
+          </p>
+        )}
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+          {spec.securitySlug ? (
+            <a href={`/security/${spec.securitySlug}/`} class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">
+              {spec.brand} CISA KEV Patch Hub &rarr;
+            </a>
+          ) : (
+            <a href="/security/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">
+              Full CISA KEV Catalog &rarr;
+            </a>
+          )}
+          {spec.companySlug && (
+            <a href={`/companies/${spec.companySlug}/`} class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">
+              {spec.brand} SEC 10-K Financials &rarr;
+            </a>
+          )}
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">US CPSC Recall Cross-Check ({spec.brand})</p>
+        <h3 style="margin-bottom:8px;">Indexed Consumer Safety Notices</h3>
+        {brandRecalls.length > 0 ? (
+          <ul style="margin:0 0 10px;padding-left:18px;font-size:13.5px;color:var(--ink-secondary);line-height:1.65;">
+            {brandRecalls.map((r: any) => (
+              <li style="margin-bottom:4px;">
+                <strong>{r.date}</strong>: {r.title}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p style="font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+            No matching {spec.brand} consumer electronics recalls appear in our recent CPSC snapshot. Always verify serial numbers and power accessories directly on <a href="/recalls/">our CPSC Recall Tracker</a>.
+          </p>
+        )}
+        <a href="/recalls/" class="section-link">Search All Indexed CPSC Recalls &rarr;</a>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>Compare {spec.name} Against Similar {spec.category}s</h2>
+      <a href="/compare/" class="section-link">Universal Side-by-Side Tool &rarr;</a>
+    </div>
+
+    <div class="grid-3">
+      {peerDevices.map((p) => (
+        <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <span class="badge badge-violet">{p.brand}</span>
+              <span class="mono" style="font-size:12px;font-weight:700;">${p.msrpUsd.toLocaleString()}</span>
+            </div>
+            <h3 style="font-size:1rem;margin:0 0 6px;">
+              <a href={`/devices/${p.slug}/`} style="color:var(--ink);">{p.name}</a>
+            </h3>
+            <p style="font-size:13px;color:var(--ink-secondary);margin:0;">
+              {p.chip} &middot; {p.display} &middot; {p.battery}
+            </p>
+          </div>
+          <div style="display:flex;gap:8px;padding-top:8px;border-top:1px solid var(--border);">
+            <a href={`/compare/?a=${spec.slug}&b=${p.slug}`} class="section-link">Compare vs. {spec.name.split(' ').slice(-2).join(' ')} &rarr;</a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </BaseLayout>
+) : null}
+
 <style>
-  section{margin:1.6rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid var(--border);border-radius:16px}
-  section h2{margin-top:0}
-  strong{overflow-wrap:anywhere}
+  .own-sec { margin: 1.6rem 0; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: 16px; }
+  .own-sec h2 { margin-top: 0; }
 </style>

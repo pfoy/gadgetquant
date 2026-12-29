@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import devicesDb from '../data/devices.json';
+import { SITE_URL } from '../config';
+
+const ipads = devicesDb.devices
+  .filter((d) => d.brand === 'Apple' && d.category === 'Tablet')
+  .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
+
+const pageTitle = `Apple iPad Comparison (${ipads.length} Models: Pro M5/M4 vs. Air M3 vs. mini vs. Base)`;
+const pageDesc = `Compare all ${ipads.length} recent Apple iPad models side by side across launch MSRP, Apple Silicon chip (M5, M4, M3, M2, A17 Pro, A16), Tandem OLED vs. IPS displays, refresh rate, battery Wh, weight, and Wi-Fi 7.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Compare Devices', item: `${SITE_URL}/compare/` },
+      { '@type': 'ListItem', position: 3, name: 'iPad Comparison', item: `${SITE_URL}/ipad-comparison/` },
+    ],
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/compare/">Compare Devices</a> / <span>iPad Lineup Comparison</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Apple Tablet Spec Matrix ({ipads.length} Models)</p>
+    <h1>Apple iPad Comparison: Pro (M5/M4) vs. Air (M3) vs. mini vs. Base</h1>
+    <p class="lead">
+      Every current and recent Apple iPad compared by launch date, starting MSRP, Apple Silicon chip, display panel (Tandem OLED 120Hz vs. 60Hz Liquid Retina IPS), battery Watt-hours, weight, and USB-C charging wattage.
+    </p>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>iPad Model</th>
+          <th>Released</th>
+          <th class="num">MSRP</th>
+          <th>Chip &amp; RAM</th>
+          <th>Display &amp; Hz</th>
+          <th class="num">Battery</th>
+          <th class="num">Weight</th>
+          <th>Compare</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ipads.map((d) => (
+          <tr>
+            <td style="font-weight:700;">
+              <a href={`/devices/${d.slug}/`} style="color:var(--ink);">{d.name}</a>
+            </td>
+            <td class="mono" style="font-size:12.5px;white-space:nowrap;">{d.releaseDate}</td>
+            <td class="num" style="font-weight:700;">${d.msrpUsd.toLocaleString()}</td>
+            <td>
+              <div style="font-weight:600;">{d.chip}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{d.ram} &middot; {d.storage}</div>
+            </td>
+            <td>
+              <div>{d.display}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{d.refreshHz} Hz &middot; {d.peakNits} nits</div>
+            </td>
+            <td class="num" style="white-space:nowrap;">{d.battery}</td>
+            <td class="num" style="white-space:nowrap;">{d.weightG} g</td>
+            <td>
+              <a href={`/compare/?a=${d.slug}&b=apple-ipad-air-11-inch-m3`} class="badge badge-violet" style="text-decoration:none;">Compare</a>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Display &amp; Silicon Tiers</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Tandem OLED 120Hz vs. 60Hz IPS Air</h2>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        The sharpest hardware divide in Apple's tablet lineup is screen technology. Both the 11-inch and 13-inch iPad Pro (M4 and M5) use dual-layer <strong>Tandem OLED</strong> displays delivering 1,000 nits sustained full-screen SDR/HDR brightness (1,600 nits HDR peak), true zero-nit blacks, and 10 to 120 Hz ProMotion. The iPad Air (M2/M3), iPad mini (A17 Pro), and base iPad (A16) remain on 60 Hz IPS LCD panels rated at 500 to 600 nits.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Buying Economics &amp; Portability</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Which iPad Offers the Best Multi-Year Value?</h2>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        For everyday media, notes, and students, the $349 <strong>iPad (11th Gen, A16)</strong> with 128 GB base storage delivers the lowest cost per day. For Apple Intelligence, desktop-class external monitor output, and M-series longevity, the $599 <strong>iPad Air 11-inch (M3)</strong> hits the sweet spot. Creators editing 4K ProRes video or demanding 120 Hz OLED contrast should step up to the M4 or M5 iPad Pro.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="eyebrow">More Apple &amp; Tablet Comparisons</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="/compare/?a=apple-ipad-pro-13-inch-m5&b=apple-ipad-air-13-inch-m3&c=apple-ipad-mini-a17-pro" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Compare Pro M5 vs. Air M3 vs. mini &rarr;</a>
+      <a href="/iphone-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">iPhone Comparison &rarr;</a>
+      <a href="/apple-watch-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Apple Watch Comparison &rarr;</a>
+      <a href="/release-dates/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Apple Release Dates &rarr;</a>
+      <a href="/companies/aapl/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Apple (AAPL) 10-K &rarr;</a>
+    </div>
+  </div>
+</BaseLayout>

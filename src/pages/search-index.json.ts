@@ -6,12 +6,19 @@ import hwData from '../data/hardware_companies.json';
 import kevData from '../data/cisa_kev.json';
 import { SECURITY_VENDORS } from '../data/security_vendors';
 import { GLOSSARY_TERMS } from '../data/glossary';
+import devicesDb from '../data/devices.json';
 
 export const GET: APIRoute = () => {
   const byVendor = (kevData as any).byVendor || {};
   const items = [
-    {type:'Directory',title:'Device directory',url:'/devices/',excerpt:'Find US phone models and battery codes in recall notices.'},
+    {type:'Directory',title:'Device directory',url:'/devices/',excerpt:'Find US phone models, battery codes in recall notices, and 359 flagship consumer tech device spec sheets.'},
     ...devices.map(d=>({type:'Device',title:d.name+' '+(d.model??d.sku),url:'/devices/'+d.id+'/',excerpt:d.maker+' · '+d.variant+' · US support, charging and repair decisions.'})),
+    ...devicesDb.devices.map(d=>({type:'Device Spec',title:d.name,url:'/devices/'+d.slug+'/',excerpt:`${d.brand} ${d.category} (${d.releaseDate}, $${d.msrpUsd}): ${d.chip}, ${d.display}, ${d.battery}.`})),
+    { type: 'Comparison', title: 'Universal Side-by-Side Device Spec Comparison Engine', url: '/compare/', excerpt: `Compare any 2 or 3 of ${devicesDb.count} smartphones, laptops, tablets, smartwatches, and headphones side by side.` },
+    { type: 'Comparison', title: 'Apple iPad Comparison (Pro M5/M4 vs. Air M3 vs. mini vs. Base)', url: '/ipad-comparison/', excerpt: 'Side-by-side comparison of every recent Apple iPad model across chip, Tandem OLED vs. IPS, battery Wh, and MSRP.' },
+    { type: 'Comparison', title: 'Apple Watch Comparison (Ultra 3 vs. Series 11 vs. Series 10 vs. SE)', url: '/apple-watch-comparison/', excerpt: 'Compare Apple Watch Ultra 3, Series 11, Series 10, and SE battery hours, display nits, weight, and 5G RedCap.' },
+    { type: 'Directory', title: `eSIM-Compatible Phones & Devices (${devicesDb.esimCount} Models)`, url: '/esim-phones/', excerpt: 'Filterable directory of verified eSIM smartphones, tablets, laptops, and smartwatches with travel eSIM lock guidance.' },
+    { type: 'Tracker', title: 'Apple, Samsung & Google Hardware Release Dates & Launch Cycles', url: '/release-dates/', excerpt: 'Historical launch calendar and annual refresh intervals across iPhone, MacBook, iPad, Galaxy S/Z, and Pixel.' },
     { type: 'Tracker', title: 'CISA Known Exploited Vulnerabilities (KEV) Tracker', url: '/security/', excerpt: `Live federal catalog of ${kevData.totalCount.toLocaleString()} actively exploited CVEs across Apple, Microsoft, Google, Cisco, and Fortinet.` },
     { type: 'Comparison', title: 'iPhone 14, 15 and 16 compared', url: '/iphone-comparison/', excerpt: 'Compare US connectors, storage, battery playback and support.' },
     { type: 'Tracker', title: 'Phone software support comparison', url: '/security/phone-support/', excerpt: 'Compare iPhone 11 through 16, Pixel 7 and Galaxy S24 security update windows and release history.' },

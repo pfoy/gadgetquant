@@ -1,0 +1,280 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import devicesDb from '../data/devices.json';
+import { SITE_URL } from '../config';
+
+const pageTitle = `Universal Device Spec Comparison Engine (${devicesDb.count} Flagship Devices)`;
+const pageDesc = `Compare any 2 or 3 of ${devicesDb.count} flagship smartphones, tablets, laptops, smartwatches, and headphones side by side across launch MSRP, chip/SoC, display Hz & nits, battery, weight, USB-C wattage, eSIM, and Wi-Fi/Bluetooth.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Compare Devices', item: `${SITE_URL}/compare/` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'GadgetQuant Universal Consumer Tech Side-by-Side Comparison Engine',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    url: `${SITE_URL}/compare/`,
+  },
+];
+
+const categories = ['Smartphone', 'Laptop', 'Tablet', 'Smartwatch', 'Headphones'];
+const grouped = categories.map((cat) => ({
+  cat,
+  items: devicesDb.devices.filter((d) => d.category === cat),
+}));
+
+const compactDb = Object.fromEntries(
+  devicesDb.devices.map((d) => [
+    d.slug,
+    {
+      n: d.name,
+      b: d.brand,
+      c: d.category,
+      r: d.releaseDate,
+      p: d.msrpUsd,
+      ch: d.chip,
+      rm: d.ram,
+      st: d.storage,
+      di: d.display,
+      hz: d.refreshHz,
+      nt: d.peakNits,
+      bt: d.battery,
+      hr: d.ratedHours,
+      wt: d.weightG,
+      uc: d.usbCWatt,
+      es: d.esim,
+      wb: d.wifiBt,
+    },
+  ])
+);
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/">GadgetQuant</a> / <span>Side-by-Side Device Comparison</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Universal Hardware Spec Matrix ({devicesDb.count} Devices)</p>
+    <h1>Side-by-Side Consumer Tech Comparison Engine</h1>
+    <p class="lead">
+      Compare up to three smartphones, laptops, tablets, smartwatches, or headphones head-to-head across launch MSRP, silicon SoC, RAM/storage, display panel/Hz/nits, battery capacity, weight, USB-C wattage, and wireless radios.
+    </p>
+  </div>
+
+  <div class="card" style="margin-bottom:24px;">
+    <div class="grid-3" style="margin-bottom:14px;">
+      <div class="field" style="margin-bottom:0;">
+        <label for="cmp-a">Device A</label>
+        <select id="cmp-a">
+          {grouped.map((g) => (
+            <optgroup label={`${g.cat}s (${g.items.length})`}>
+              {g.items.map((d) => (
+                <option value={d.slug} selected={d.slug === 'apple-iphone-17-pro-max'}>{d.name} (${d.msrpUsd})</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0;">
+        <label for="cmp-b">Device B</label>
+        <select id="cmp-b">
+          {grouped.map((g) => (
+            <optgroup label={`${g.cat}s (${g.items.length})`}>
+              {g.items.map((d) => (
+                <option value={d.slug} selected={d.slug === 'samsung-galaxy-s26-ultra'}>{d.name} (${d.msrpUsd})</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0;">
+        <label for="cmp-c">Device C (Optional)</label>
+        <select id="cmp-c">
+          <option value="">None (2-Way Compare)</option>
+          {grouped.map((g) => (
+            <optgroup label={`${g.cat}s (${g.items.length})`}>
+              {g.items.map((d) => (
+                <option value={d.slug} selected={d.slug === 'google-pixel-10-pro-xl'}>{d.name} (${d.msrpUsd})</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+      <span class="mono" style="font-size:11.5px;color:var(--ink-muted);margin-right:4px;">Popular Matchups:</span>
+      <button type="button" class="badge badge-violet cmp-preset" data-a="apple-iphone-17-pro-max" data-b="samsung-galaxy-s26-ultra" data-c="google-pixel-10-pro-xl" style="border:none;cursor:pointer;">iPhone 17 Pro Max vs. S26 Ultra vs. Pixel 10 Pro XL</button>
+      <button type="button" class="badge badge-violet cmp-preset" data-a="apple-macbook-air-13-inch-m5" data-b="lenovo-thinkpad-x1-carbon-gen-13-aura-edition" data-c="dell-xps-13-9350-lunar-lake" style="border:none;cursor:pointer;">MacBook Air M5 vs. X1 Carbon vs. XPS 13</button>
+      <button type="button" class="badge badge-violet cmp-preset" data-a="apple-ipad-pro-13-inch-m5" data-b="samsung-galaxy-tab-s10-ultra" data-c="microsoft-surface-pro-11-oled-x-elite" style="border:none;cursor:pointer;">iPad Pro M5 vs. Tab S10 Ultra vs. Surface Pro 11</button>
+      <button type="button" class="badge badge-violet cmp-preset" data-a="apple-watch-ultra-3" data-b="garmin-fenix-8-amoled-47mm" data-c="samsung-galaxy-watch-ultra" style="border:none;cursor:pointer;">Watch Ultra 3 vs. Fenix 8 vs. Galaxy Ultra</button>
+      <button type="button" class="badge badge-violet cmp-preset" data-a="sony-wh-1000xm6" data-b="apple-airpods-max-usb-c" data-c="bose-quietcomfort-ultra-headphones" style="border:none;cursor:pointer;">Sony XM6 vs. AirPods Max vs. Bose QC Ultra</button>
+    </div>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:30px;">
+    <table id="cmp-table">
+      <thead>
+        <tr>
+          <th style="width:20%;">Specification</th>
+          <th id="th-a">Device A</th>
+          <th id="th-b">Device B</th>
+          <th id="th-c">Device C</th>
+        </tr>
+      </thead>
+      <tbody id="cmp-body">
+        <tr><td colspan="4">Loading comparison matrix...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Dedicated Category Comparison Hubs</h2>
+    <a href="/api/v1/devices.json" class="section-link">JSON Feed (/api/v1/devices.json) &rarr;</a>
+  </div>
+
+  <div class="grid-3" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Apple Smartphones</p>
+      <h3 style="margin-bottom:8px;"><a href="/iphone-comparison/" style="color:var(--ink);">iPhone Generation Comparison</a></h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">Compare US connectors, storage tiers, battery playback, and support windows across iPhone generations.</p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Apple Tablets</p>
+      <h3 style="margin-bottom:8px;"><a href="/ipad-comparison/" style="color:var(--ink);">iPad Lineup Comparison</a></h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">iPad Pro M5/M4 Tandem OLED vs. iPad Air M3 vs. iPad mini A17 Pro vs. base iPad A16.</p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Apple Wearables</p>
+      <h3 style="margin-bottom:8px;"><a href="/apple-watch-comparison/" style="color:var(--ink);">Apple Watch Lineup Comparison</a></h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">Apple Watch Ultra 3 vs. Series 11 vs. Series 10 vs. SE (2nd Gen) battery, nits, and 5G RedCap.</p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Travel &amp; Dual-SIM</p>
+      <h3 style="margin-bottom:8px;"><a href="/esim-phones/" style="color:var(--ink);">eSIM-Capable Devices ({devicesDb.esimCount})</a></h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">Filter all {devicesDb.esimCount} verified eSIM smartphones, tablets, laptops, and smartwatches.</p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Launch Cadence</p>
+      <h3 style="margin-bottom:8px;"><a href="/release-dates/" style="color:var(--ink);">Apple &amp; Samsung Release Dates</a></h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">Historical launch calendar tracking iPhone, MacBook, iPad, Galaxy S, and Pixel refresh cycles.</p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Full Spec Catalog</p>
+      <h3 style="margin-bottom:8px;"><a href="/devices/" style="color:var(--ink);">All {devicesDb.count} Devices Directory</a></h3>
+      <p style="font-size:13.8px;color:var(--ink-secondary);margin:0;">Browse individual device pages with linked CISA KEV security telemetry and CPSC recall checks.</p>
+    </div>
+  </div>
+
+  <script id="cmp-db-json" type="application/json" set:html={JSON.stringify(compactDb)} />
+
+  <script is:inline>
+    const DB = JSON.parse(document.getElementById('cmp-db-json').textContent);
+    const selA = document.getElementById('cmp-a');
+    const selB = document.getElementById('cmp-b');
+    const selC = document.getElementById('cmp-c');
+    const thA = document.getElementById('th-a');
+    const thB = document.getElementById('th-b');
+    const thC = document.getElementById('th-c');
+    const tbody = document.getElementById('cmp-body');
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('a') && DB[params.get('a')]) selA.value = params.get('a');
+    if (params.get('b') && DB[params.get('b')]) selB.value = params.get('b');
+    if (params.has('c')) selC.value = DB[params.get('c')] ? params.get('c') : '';
+
+    function renderComparison() {
+      const aSlug = selA.value;
+      const bSlug = selB.value;
+      const cSlug = selC.value;
+      const a = DB[aSlug];
+      const b = DB[bSlug];
+      const c = cSlug ? DB[cSlug] : null;
+      if (!a || !b) return;
+
+      const setHeader = (th, slug, obj) => {
+        th.textContent = '';
+        if (!obj) {
+          th.style.display = 'none';
+          return;
+        }
+        th.style.display = '';
+        const link = document.createElement('a');
+        link.href = '/devices/' + slug + '/';
+        link.style.color = 'var(--ink)';
+        link.textContent = obj.n;
+        th.appendChild(link);
+      };
+
+      setHeader(thA, aSlug, a);
+      setHeader(thB, bSlug, b);
+      setHeader(thC, cSlug, c);
+
+      const cols = c ? [a, b, c] : [a, b];
+
+      const rows = [
+        { label: 'Brand & Category', vals: cols.map((x) => `${x.b} (${x.c})`) },
+        { label: 'Release Date', vals: cols.map((x) => x.r) },
+        { label: 'Launch MSRP', vals: cols.map((x) => `$${x.p.toLocaleString()} USD`), num: cols.map((x) => x.p), best: 'min' },
+        { label: 'Chip / SoC', vals: cols.map((x) => x.ch) },
+        { label: 'Memory (RAM)', vals: cols.map((x) => x.rm) },
+        { label: 'Storage Tiers', vals: cols.map((x) => x.st) },
+        { label: 'Display Panel', vals: cols.map((x) => x.di) },
+        { label: 'Refresh Rate', vals: cols.map((x) => (x.hz > 0 ? `${x.hz} Hz` : 'N/A')), num: cols.map((x) => x.hz), best: 'max' },
+        { label: 'Peak Brightness', vals: cols.map((x) => (x.nt > 0 ? `${x.nt.toLocaleString()} nits` : 'N/A')), num: cols.map((x) => x.nt), best: 'max' },
+        { label: 'Battery Capacity', vals: cols.map((x) => x.bt) },
+        { label: 'Rated Battery Life', vals: cols.map((x) => x.hr) },
+        { label: 'Weight', vals: cols.map((x) => `${x.wt} g`), num: cols.map((x) => x.wt), best: 'min' },
+        { label: 'USB-C Charging', vals: cols.map((x) => (x.uc > 0 ? `${x.uc} W` : 'Proprietary')), num: cols.map((x) => x.uc), best: 'max' },
+        { label: 'eSIM Support', vals: cols.map((x) => (x.es ? 'Yes (eSIM)' : 'No')) },
+        { label: 'Wi-Fi / Bluetooth', vals: cols.map((x) => x.wb) },
+      ];
+
+      tbody.textContent = '';
+      for (const r of rows) {
+        const tr = document.createElement('tr');
+        const tdLabel = document.createElement('td');
+        tdLabel.style.fontWeight = '700';
+        tdLabel.textContent = r.label;
+        tr.appendChild(tdLabel);
+
+        let winVal = null;
+        if (r.num && r.num.every((v) => v > 0) && new Set(r.num).size > 1) {
+          winVal = r.best === 'min' ? Math.min(...r.num) : Math.max(...r.num);
+        }
+
+        r.vals.forEach((val, idx) => {
+          const td = document.createElement('td');
+          td.textContent = val;
+          if (winVal !== null && r.num[idx] === winVal) {
+            td.style.color = 'var(--emerald)';
+            td.style.fontWeight = '700';
+          }
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      }
+    }
+
+    document.querySelectorAll('.cmp-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selA.value = btn.dataset.a;
+        selB.value = btn.dataset.b;
+        selC.value = btn.dataset.c || '';
+        renderComparison();
+      });
+    });
+
+    [selA, selB, selC].forEach((el) => el.addEventListener('change', renderComparison));
+    renderComparison();
+  </script>
+</BaseLayout>

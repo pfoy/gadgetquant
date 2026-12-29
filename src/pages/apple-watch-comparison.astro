@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import devicesDb from '../data/devices.json';
+import { SITE_URL } from '../config';
+
+const watches = devicesDb.devices
+  .filter((d) => d.brand === 'Apple' && d.category === 'Smartwatch')
+  .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
+
+const pageTitle = `Apple Watch Comparison (${watches.length} Models: Ultra 3 vs. Series 11 vs. Series 10 vs. SE)`;
+const pageDesc = `Compare all ${watches.length} Apple Watch generations side by side across launch MSRP, S11/S10/S9/S8 SiP chips, display nits, battery hours, chassis weight, 5G RedCap/LTE eSIM, and outdoor endurance.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Compare Devices', item: `${SITE_URL}/compare/` },
+      { '@type': 'ListItem', position: 3, name: 'Apple Watch Comparison', item: `${SITE_URL}/apple-watch-comparison/` },
+    ],
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/compare/">Compare Devices</a> / <span>Apple Watch Comparison</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Apple Wearable Spec Matrix ({watches.length} Models)</p>
+    <h1>Apple Watch Comparison: Ultra 3 vs. Series 11 vs. Series 10 vs. SE</h1>
+    <p class="lead">
+      Side-by-side comparison of every recent Apple Watch across launch MSRP, SiP processor, LTPO3 Wide-Angle OLED brightness (up to 3,000 nits), battery capacity, rated hours, weight, and cellular eSIM radios.
+    </p>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Apple Watch Model</th>
+          <th>Released</th>
+          <th class="num">MSRP</th>
+          <th>SiP &amp; Storage</th>
+          <th>Display &amp; Peak Nits</th>
+          <th>Battery &amp; Rated Life</th>
+          <th class="num">Weight</th>
+          <th>Compare</th>
+        </tr>
+      </thead>
+      <tbody>
+        {watches.map((d) => (
+          <tr>
+            <td style="font-weight:700;">
+              <a href={`/devices/${d.slug}/`} style="color:var(--ink);">{d.name}</a>
+            </td>
+            <td class="mono" style="font-size:12.5px;white-space:nowrap;">{d.releaseDate}</td>
+            <td class="num" style="font-weight:700;">${d.msrpUsd.toLocaleString()}</td>
+            <td>
+              <div style="font-weight:600;">{d.chip}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{d.storage} &middot; {d.wifiBt}</div>
+            </td>
+            <td>
+              <div>{d.display}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{d.peakNits.toLocaleString()} nits peak</div>
+            </td>
+            <td>
+              <div class="mono" style="font-size:12.5px;">{d.battery}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{d.ratedHours}</div>
+            </td>
+            <td class="num" style="white-space:nowrap;">{d.weightG} g</td>
+            <td>
+              <a href={`/compare/?a=${d.slug}&b=apple-watch-ultra-3`} class="badge badge-violet" style="text-decoration:none;">Compare</a>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <p class="eyebrow">Battery &amp; Display Trade-Offs</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Ultra 3 Endurance vs. Series 11 / 10 Slimness</h2>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        The <strong>Apple Watch Ultra 3</strong> (61 g titanium, 599 mAh cell) delivers up to 42 hours of normal wear (72 hours in Low Power Mode) and a 3,000-nit flat sapphire screen built for direct sunlight and dual-frequency L1+L5 GPS endurance. The <strong>Series 11</strong> and <strong>Series 10</strong> cut weight nearly in half (30 to 36 g aluminum) with LTPO3 Wide-Angle OLED panels that remain legible at oblique wrist angles while offering 18 to 24 hours of everyday runtime.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Cross-Platform Endurance Check</p>
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Apple Watch vs. Garmin Multi-Week Wearables</h2>
+      <p style="font-size:14.2px;color:var(--ink-secondary);line-height:1.7;">
+        Apple Watch excels at iOS integration, cellular voice/SMS via 5G RedCap or LTE eSIM, and FDA-cleared health features, but still requires charging every 1 to 2 days. Athletes who need 14 to 48 days between charges can compare Apple Watch Ultra 3 directly against Garmin Fenix 8 AMOLED/Solar and Enduro 3 in our universal comparison engine.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="eyebrow">Quick Comparison Links</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="/compare/?a=apple-watch-ultra-3&b=apple-watch-series-11-46mm&c=garmin-fenix-8-amoled-47mm" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Ultra 3 vs. Series 11 vs. Garmin Fenix 8 &rarr;</a>
+      <a href="/iphone-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">iPhone Comparison &rarr;</a>
+      <a href="/ipad-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">iPad Comparison &rarr;</a>
+      <a href="/esim-phones/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">All eSIM Devices &rarr;</a>
+    </div>
+  </div>
+</BaseLayout>

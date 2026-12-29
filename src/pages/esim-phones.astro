@@ -1,0 +1,159 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import devicesDb from '../data/devices.json';
+import { SITE_URL } from '../config';
+
+const esimDevices = devicesDb.devices.filter((d) => d.esim);
+const esimPhones = esimDevices.filter((d) => d.category === 'Smartphone');
+const brands = ['All', ...Array.from(new Set(esimDevices.map((d) => d.brand))).sort()];
+const cats = ['All', 'Smartphone', 'Tablet', 'Smartwatch', 'Laptop'];
+
+const pageTitle = `eSIM-Compatible Phones & Devices Directory (${esimDevices.length} Verified Models)`;
+const pageDesc = `Search and filter ${esimDevices.length} verified eSIM-compatible smartphones (${esimPhones.length} phones), tablets, smartwatches, and cellular laptops across Apple iPhone, Samsung Galaxy, Google Pixel, OnePlus, Motorola, Xiaomi, and Sony.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'eSIM Phones & Devices', item: `${SITE_URL}/esim-phones/` },
+    ],
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/devices/">Devices</a> / <span>eSIM-Compatible Phones &amp; Devices</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">GSMA Embedded SIM Hardware Directory ({esimDevices.length} Devices)</p>
+    <h1>eSIM-Compatible Phones, Tablets &amp; Wearables (2026)</h1>
+    <p class="lead">
+      Instant filterable directory of {esimPhones.length} eSIM smartphones plus {esimDevices.length - esimPhones.length} cellular tablets, smartwatches, and laptops. Verify eSIM support, Wi-Fi/Bluetooth radios, and battery endurance before traveling internationally or switching carriers.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total eSIM Devices</div>
+      <div class="kpi-value">{esimDevices.length}</div>
+      <div class="kpi-sub">Out of {devicesDb.count} tracked models</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">eSIM Smartphones</div>
+      <div class="kpi-value" style="color:var(--violet);">{esimPhones.length}</div>
+      <div class="kpi-sub">iPhone, Galaxy, Pixel, OnePlus+</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">US eSIM-Only iPhones</div>
+      <div class="kpi-value" style="color:var(--emerald);">iPhone 14 to 17</div>
+      <div class="kpi-sub">Dual active eSIM, no SIM tray</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Verify Used Phone IMEI</div>
+      <div class="kpi-value" style="font-size:1.15rem;"><a href="/imei-check/">IMEI Validator &rarr;</a></div>
+      <div class="kpi-sub">Check Luhn, TAC &amp; carrier unlock</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:20px;">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+      <input
+        id="esim-q"
+        type="search"
+        placeholder="Search eSIM devices (iPhone 16, Galaxy S25, Pixel 9, OnePlus 13, iPad Pro)..."
+        style="flex:1;min-width:240px;padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:14px;"
+      />
+      <select id="esim-cat" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        {cats.map((c) => <option value={c}>{c === 'All' ? 'All Categories' : `${c}s`}</option>)}
+      </select>
+      <select id="esim-brand" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        {brands.map((b) => <option value={b}>{b === 'All' ? 'All Brands' : b}</option>)}
+      </select>
+      <span id="esim-count" class="mono" style="font-size:12px;color:var(--ink-muted);">Showing {esimDevices.length}</span>
+    </div>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="esim-table">
+      <thead>
+        <tr>
+          <th>Device</th>
+          <th>Brand</th>
+          <th>Category</th>
+          <th>Released</th>
+          <th class="num">MSRP</th>
+          <th>Chip &amp; Battery</th>
+          <th>Radios</th>
+        </tr>
+      </thead>
+      <tbody>
+        {esimDevices.map((d) => (
+          <tr
+            data-cat={d.category}
+            data-brand={d.brand}
+            data-text={`${d.name} ${d.brand} ${d.category} ${d.chip} ${d.wifiBt}`.toLowerCase()}
+          >
+            <td style="font-weight:700;">
+              <a href={`/devices/${d.slug}/`} style="color:var(--ink);">{d.name}</a>
+            </td>
+            <td>{d.brand}</td>
+            <td><span class="badge badge-violet">{d.category}</span></td>
+            <td class="mono" style="font-size:12.5px;white-space:nowrap;">{d.releaseDate}</td>
+            <td class="num">${d.msrpUsd.toLocaleString()}</td>
+            <td style="font-size:13px;">{d.chip} &middot; {d.battery}</td>
+            <td class="mono" style="font-size:12px;">{d.wifiBt}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <p class="eyebrow">Travel &amp; Carrier Lock Note</p>
+      <h2 style="font-size:1.2rem;margin-bottom:8px;">Carrier-Locked Phones Block Travel eSIMs</h2>
+      <p style="font-size:14px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Even if a smartphone has eSIM hardware, a carrier-financed device locked to AT&amp;T, Verizon, or T-Mobile will reject third-party international travel eSIM profiles until the carrier unlocks it. Before traveling, verify Settings shows <strong>No SIM restrictions</strong> (iOS) and run both IMEI 1 and IMEI 2 through our <a href="/imei-check/">IMEI Validator</a>.
+      </p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Regional Variant Differences</p>
+      <h2 style="font-size:1.2rem;margin-bottom:8px;">Mainland China vs. Global Models</h2>
+      <p style="font-size:14px;color:var(--ink-secondary);line-height:1.7;margin:0;">
+        Mainland China retail variants of iPhones, Samsung Galaxy, and Xiaomi phones historically ship with dual physical nano-SIM trays and disabled eSIM modules. Always confirm your exact model number on our <a href="/devices/">Device Directory</a> or <a href="/fcc-id-lookup/">FCC ID Lookup</a> when buying imported hardware.
+      </p>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('esim-q');
+    const cEl = document.getElementById('esim-cat');
+    const bEl = document.getElementById('esim-brand');
+    const countEl = document.getElementById('esim-count');
+    const rows = Array.from(document.querySelectorAll('#esim-table tbody tr'));
+
+    function filterEsim() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const c = cEl.value;
+      const b = bEl.value;
+      let n = 0;
+      for (const r of rows) {
+        const ok =
+          (c === 'All' || r.dataset.cat === c) &&
+          (b === 'All' || r.dataset.brand === b) &&
+          (!q || (r.dataset.text || '').includes(q));
+        r.style.display = ok ? '' : 'none';
+        if (ok) n++;
+      }
+      countEl.textContent = `Showing ${n} of ${rows.length}`;
+    }
+
+    qEl.addEventListener('input', filterEsim);
+    cEl.addEventListener('change', filterEsim);
+    bEl.addEventListener('change', filterEsim);
+  </script>
+</BaseLayout>

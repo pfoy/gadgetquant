@@ -5,12 +5,19 @@ import { getAllNews, getAllGuides } from '../lib/content';
 import hwData from '../data/hardware_companies.json';
 import { SECURITY_VENDORS } from '../data/security_vendors';
 import { GLOSSARY_TERMS } from '../data/glossary';
+import devicesDb from '../data/devices.json';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
   const staticUrls = [
     '/devices/',
     ...devices.map(d=>'/devices/'+d.id+'/'),
+    ...devicesDb.devices.map(d=>'/devices/'+d.slug+'/'),
+    '/compare/',
+    '/ipad-comparison/',
+    '/apple-watch-comparison/',
+    '/esim-phones/',
+    '/release-dates/',
     '/',
     '/security/',
     '/iphone-comparison/',

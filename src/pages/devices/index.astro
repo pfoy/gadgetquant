@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {devices} from '../../lib/devices.mjs';
+import devicesDb from '../../data/devices.json';
 import {batteryIndex,speakerFamily,labelDetail,manufacturerGroup,ageLabel} from '../../lib/catalog.mjs';
 import {notices,asOf} from '../../data/power_bank_notices.json';
 const banks=batteryIndex(notices);
@@ -40,6 +41,44 @@ const banks=batteryIndex(notices);
     {b.rows.some(n=>n.label?.weeks) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check this pack’s notebook series and week code</a></p>}
     {b.rows.some(n=>n.label?.lots) && <p><a href={'/recalls/power-bank-recalls/#part-'+b.code}>Check this part’s lot and date codes</a></p>}
   </details>)}
+  <section style="margin-top:36px;">
+    <h2>Flagship Consumer Tech Spec Database ({devicesDb.count} Devices)</h2>
+    <p>Browse structured specs across {devicesDb.categoryCounts.Smartphone} smartphones, {devicesDb.categoryCounts.Laptop} laptops, {devicesDb.categoryCounts.Tablet} tablets, {devicesDb.categoryCounts.Smartwatch} smartwatches, and {devicesDb.categoryCounts.Headphones} headphones, or <a href="/compare/">compare up to 3 devices side by side</a> (<a href="/api/v1/devices.json">JSON API</a>).</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+      <a href="/compare/" class="badge badge-emerald" style="text-decoration:none;padding:6px 10px;">Universal Compare Engine &rarr;</a>
+      <a href="/iphone-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">iPhone Comparison &rarr;</a>
+      <a href="/ipad-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">iPad Comparison &rarr;</a>
+      <a href="/apple-watch-comparison/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Apple Watch Comparison &rarr;</a>
+      <a href="/esim-phones/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">eSIM Devices ({devicesDb.esimCount}) &rarr;</a>
+      <a href="/release-dates/" class="badge badge-violet" style="text-decoration:none;padding:6px 10px;">Release Dates &rarr;</a>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Device</th>
+            <th>Category</th>
+            <th>Released</th>
+            <th class="num">MSRP</th>
+            <th>Chip / SoC</th>
+            <th>Display &amp; Battery</th>
+          </tr>
+        </thead>
+        <tbody>
+          {devicesDb.devices.map((sd) => (
+            <tr>
+              <td style="font-weight:700;"><a href={`/devices/${sd.slug}/`} style="color:var(--ink);">{sd.name}</a></td>
+              <td><span class="badge badge-violet">{sd.category}</span></td>
+              <td class="mono" style="font-size:12px;white-space:nowrap;">{sd.releaseDate}</td>
+              <td class="num">${sd.msrpUsd.toLocaleString()}</td>
+              <td style="font-size:13px;">{sd.chip}</td>
+              <td style="font-size:13px;color:var(--ink-secondary);">{sd.display} &middot; {sd.battery}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
 </BaseLayout>
 <script>
   const query=document.querySelector<HTMLInputElement>('#lookup')!;

@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import devicesDb from '../data/devices.json';
+import { SITE_URL } from '../config';
+
+const trackedBrands = ['Apple', 'Samsung', 'Google'];
+const timeline = devicesDb.devices
+  .filter((d) => trackedBrands.includes(d.brand))
+  .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
+
+const pageTitle = 'Apple, Samsung & Google Hardware Release Dates & Launch Cycle Tracker';
+const pageDesc = `Historical product launch calendar tracking ${timeline.length} Apple iPhone/MacBook/iPad/Watch, Samsung Galaxy S/Z/Tab, and Google Pixel release dates, MSRP shifts, and annual upgrade cadence.`;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Release Dates', item: `${SITE_URL}/release-dates/` },
+    ],
+  },
+];
+
+const cycles = [
+  { family: 'Apple iPhone Flagships', window: 'Mid-September (Annual)', interval: '12 months', latest: 'iPhone 17 Series (2025-09-19)' },
+  { family: 'Apple Watch Flagships', window: 'Mid-September (Annual)', interval: '12 months (Ultra: 12-24 mo)', latest: 'Series 11 & Ultra 3 (2025-09-19)' },
+  { family: 'Apple MacBook Air', window: 'March (Annual)', interval: '12 months', latest: 'MacBook Air M5 (2026-03-11)' },
+  { family: 'Apple MacBook Pro', window: 'Oct-Nov or March', interval: '12 to 16 months', latest: 'MacBook Pro M5 Pro/Max (2026-03-11)' },
+  { family: 'Samsung Galaxy S Flagships', window: 'Late January / Early February', interval: '12 months', latest: 'Galaxy S26 Series (2026-02-06)' },
+  { family: 'Samsung Galaxy Z Foldables', window: 'Late July / Early August', interval: '12 months', latest: 'Galaxy Z Fold7 / Flip7 (2025-07-25)' },
+  { family: 'Google Pixel Flagships', window: 'Late August / October', interval: '12 months', latest: 'Pixel 10 Series (2025-08-28)' },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schemas}>
+  <div style="margin-bottom:14px;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">
+    <a href="/devices/">Devices</a> / <span>Hardware Release Dates &amp; Launch Cycles</span>
+  </div>
+
+  <div class="page-header">
+    <p class="eyebrow">Hardware Refresh Cadence ({timeline.length} Tracked Launches)</p>
+    <h1>Apple, Samsung &amp; Google Hardware Release Dates</h1>
+    <p class="lead">
+      Avoid buying flagship tech right before a generational refresh. Track exact historical launch dates, MSRP changes, and annual silicon cadence across Apple iPhone, MacBook, iPad, Watch, Samsung Galaxy S/Z, and Google Pixel.
+    </p>
+  </div>
+
+  <div class="section-head">
+    <h2>Annual Flagship Refresh Cadence Summary</h2>
+    <a href="/calculators/device-tco/" class="section-link">Model Upgrade Timing TCO &rarr;</a>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Product Line</th>
+          <th>Typical Launch Window</th>
+          <th>Refresh Interval</th>
+          <th>Latest Indexed Release</th>
+        </tr>
+      </thead>
+      <tbody>
+        {cycles.map((c) => (
+          <tr>
+            <td style="font-weight:700;">{c.family}</td>
+            <td>{c.window}</td>
+            <td class="mono">{c.interval}</td>
+            <td style="color:var(--violet);font-weight:600;">{c.latest}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Chronological Launch Archive ({timeline.length} Apple, Samsung &amp; Google Devices)</h2>
+    <a href="/compare/" class="section-link">Compare Generations Side-by-Side &rarr;</a>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+      <input
+        id="rel-q"
+        type="search"
+        placeholder="Filter timeline by model, chip, or year (2026, 2025, M5, S26, Pixel 10)..."
+        style="flex:1;min-width:240px;padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:14px;"
+      />
+      <select id="rel-brand" style="padding:9px 12px;border:1px solid var(--border-strong);border-radius:7px;font-size:13.5px;background:var(--surface);">
+        <option value="All">All Brands (Apple, Samsung, Google)</option>
+        <option value="Apple">Apple Only</option>
+        <option value="Samsung">Samsung Only</option>
+        <option value="Google">Google Only</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="rel-table">
+      <thead>
+        <tr>
+          <th>Release Date</th>
+          <th>Brand</th>
+          <th>Device Name</th>
+          <th>Category</th>
+          <th>Chip / SoC</th>
+          <th class="num">Launch MSRP</th>
+        </tr>
+      </thead>
+      <tbody>
+        {timeline.map((d) => (
+          <tr
+            data-brand={d.brand}
+            data-text={`${d.releaseDate} ${d.brand} ${d.name} ${d.category} ${d.chip}`.toLowerCase()}
+          >
+            <td class="mono" style="font-weight:700;white-space:nowrap;">{d.releaseDate}</td>
+            <td><span class="badge badge-violet">{d.brand}</span></td>
+            <td style="font-weight:700;">
+              <a href={`/devices/${d.slug}/`} style="color:var(--ink);">{d.name}</a>
+            </td>
+            <td>{d.category}</td>
+            <td style="font-size:13px;">{d.chip}</td>
+            <td class="num" style="font-weight:700;">${d.msrpUsd.toLocaleString()}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('rel-q');
+    const bEl = document.getElementById('rel-brand');
+    const rows = Array.from(document.querySelectorAll('#rel-table tbody tr'));
+
+    function filterRel() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const b = bEl.value;
+      for (const r of rows) {
+        const ok = (b === 'All' || r.dataset.brand === b) && (!q || (r.dataset.text || '').includes(q));
+        r.style.display = ok ? '' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', filterRel);
+    bEl.addEventListener('change', filterRel);
+  </script>
+</BaseLayout>
