@@ -1,5 +1,313 @@
 [
   {
+    "slug": "blackboard-confirms-sso-breach-behind-35-hour-global-lms-outage",
+    "title": "Blackboard Confirms SSO Breach After 35-Hour Global LMS Outage",
+    "category": "Device Security",
+    "publishedAt": "2026-12-29T00:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/blackboard-confirms-sso-breach-behind-35-hour-global-lms-outage.jpg",
+    "imageAlt": "Open silver laptop on a university lecture hall desk with a server cabinet in the background",
+    "excerpt": "Blackboard confirmed that unauthorized access through a single sign-on configuration flaw triggered its 35-hour global LMS shutdown on December 26. Most institutions are back online, though some must update SAML settings.",
+    "keyTakeaways": [
+      "Blackboard took its global LMS platform offline at 2:30 AM EST on December 26 after detecting unauthorized access via a single sign-on (SSO) configuration issue.",
+      "The company kept the service offline for roughly 35 hours to contain access, rotate potentially exposed credentials, and deploy security updates.",
+      "A limited number of customer institutions experienced unauthorized data access and were notified directly; Blackboard says it was not a platform-wide data breach.",
+      "Staged restoration began December 27 and pulled forward a SAML signed-assertion update originally scheduled for December 31."
+    ],
+    "body": [
+      "Blackboard has confirmed that a security breach involving unauthorized access through a single sign-on (SSO) configuration flaw forced the company to shut down its global Learning Management System (LMS) for roughly 35 hours starting at 2:30 AM EST on December 26, 2026. The outage cut off universities, instructors, and students across multiple regions during year-end study and exam windows while engineers isolated the platform.",
+      "In a community letter and status updates published on December 27 and December 28, Blackboard said unauthorized data access was confined to a limited number of customer LMS environments rather than the entire platform. The company stated that it has directly contacted every institution believed to be impacted and rotated credentials identified as potentially exposed.",
+      "To prevent further intrusion and harden authentication before bringing services back online, Blackboard engaged an independent cybersecurity forensics firm, strengthened system access controls, and increased monitoring through its third-party managed security provider. The company also accelerated a SAML signed-assertion security update that had originally been scheduled for December 31, bundling it into the restoration release.",
+      "Service restoration began on December 27 under a 24-to-36-hour staged rollout, starting with Stage and Test environments before moving to Production instances. By December 28, Blackboard reported on its status page that all LMS environments had been restored except for the small group of directly impacted customers still working through incident remediation.",
+      "IT administrators at universities and school districts experiencing login failures after restoration are advised to review Blackboard's SAML configuration instructions and update their identity provider settings immediately. Organizations tracking active authentication and remote-access threats can also monitor federal remediation deadlines on GadgetQuant's CISA KEV tracker."
+    ],
+    "sources": [
+      {
+        "label": "Blackboard: LMS Outage Updates and Community Letter",
+        "url": "https://www.blackboard.com/outage-updates"
+      },
+      {
+        "label": "Blackboard Inc. Official Status Page",
+        "url": "https://status.blackboard.com/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Blackboard LMS outage and restoration timeline",
+          "items": [
+            {
+              "date": "Dec 26, 2:30 AM EST",
+              "title": "Global LMS taken offline",
+              "detail": "Blackboard shuts down global SaaS LMS environments as a precaution after detecting unauthorized access via an SSO configuration issue."
+            },
+            {
+              "date": "Dec 26 to Dec 27",
+              "title": "35-hour containment and forensics",
+              "detail": "Engineers rotate potentially exposed credentials, harden sign-in controls, and test security patches with a third-party forensics firm."
+            },
+            {
+              "date": "Dec 27, 6:30 PM ET",
+              "title": "Staged restoration and SAML update",
+              "detail": "Stage and Test systems return first, followed by Production over 24 to 36 hours, pulling forward the Dec 31 SAML signed-assertion release."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Broad service restored",
+              "detail": "All environments return online except for the small number of directly impacted institutions still completing incident remediation."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "As we shared on our status page, we took Blackboard LMS down in response to our discovery of a security incident involving unauthorized access to a limited number of customer LMS environments via a configuration issue in single sign on.",
+          "attribution": "Blackboard",
+          "role": "Community outage update, December 27, 2026"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "asrock-unveils-12-intel-z990-motherboards-and-520hz-monitor-for-ces-2027",
+    "title": "ASRock Reveals 12 Intel Z990 LGA1954 Boards and 520Hz Display",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-29T00:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/asrock-unveils-12-intel-z990-motherboards-and-520hz-monitor-for-ces-2027.jpg",
+    "imageAlt": "Matte-black and aluminum desktop PC motherboard on a workbench showing its CPU socket and heatsinks",
+    "excerpt": "ASRock announced 12 Intel Z990 motherboards built for Intel's upcoming Core Ultra Series 4 LGA1954 platform ahead of CES 2027, alongside full LGA1954 AIO cooler support and a 520Hz triple-mode gaming monitor.",
+    "keyTakeaways": [
+      "ASRock unveiled 12 Intel Z990 motherboards spanning five Taichi flagships, two gaming models, two Challenger boards, two mainstream ATX boards, and a Mini-ITX option.",
+      "The Z990 Nova WiFi and Z990 Steel Legend WiFi relocate most high-speed M.2 SSD slots above the primary GPU slot to improve thermal performance.",
+      "ASRock confirmed its entire AIO liquid cooling lineup supports Intel's upcoming LGA1954 socket for Core Ultra Series 4 processors.",
+      "The CES 2027 display lineup adds the 32-inch Taichi TCO32USB Tandem WOLED (4K 240Hz / FHD 480Hz) and 27-inch Phantom Gaming PG27QSDH (up to 520Hz)."
+    ],
+    "body": [
+      "ASRock has formally unveiled its CES 2027 PC hardware lineup, headlined by 12 new Intel Z990 motherboards built for Intel's upcoming Core Ultra Series 4 desktop platform and LGA1954 socket. Announced on December 28 ahead of the Las Vegas show, the release covers extreme overclocking, workstation networking, mainstream gaming, and compact Mini-ITX builds.",
+      "At the top of the stack, the five-board Taichi series includes the Z990 Taichi OCF for extreme overclocking, the Z990 Taichi Creator with expanded networking for workstation and AI loads, and three flagship variants: Z990 Taichi, Z990 Taichi White, and Z990 Taichi Lite. In the gaming tier, both the Z990 Nova WiFi and Z990 Steel Legend WiFi shift most high-speed M.2 storage slots above the primary graphics card slot to reduce SSD heat soak from high-wattage GPUs.",
+      "Rounding out the motherboard roster are the single-color Z990 Challenger WiFi and Z990 Challenger WiFi White with oversized aluminum heatsinks, the mainstream Z990 Pro RS WiFi and Z990 Pro-A WiFi, and the budget-oriented Z990I WiFi Mini-ITX board. ASRock also confirmed that its entire AIO liquid cooling catalog, including the dual-pump Taichi AQUA 360 LCD, Asetek Emma V3 Gen10-based Taichi 360 HOLO, and 420 mm Rock 420 Digital, ships with mounting compatibility for Intel's LGA1954 socket.",
+      "On the display side, ASRock introduced its first 32-inch Taichi flagship monitor, the TCO32USB, using a fourth-generation Tandem WOLED panel rated up to 1,500 nits peak HDR brightness with Dual Mode switching between 4K at 240Hz and 1080p at 480Hz, 99.5% DCI-P3 coverage, factory Delta E under 2 calibration, 65W USB-C Power Delivery, and a built-in KVM switch. Competitive gamers also get the 27-inch IPS Phantom Gaming PG27QSDH, ASRock's first Triple Mode monitor supporting QHD at 275Hz, 1080p at 360Hz, and 720p at 520Hz.",
+      "ASRock did not publish retail pricing or exact on-shelf dates in its pre-CES release, as full Z990 board availability will align with Intel's Core Ultra Series 4 desktop launch schedule. Builders planning next-generation upgrades can factor GPU, CPU, and cooling budgets into GadgetQuant's PC hardware power and upgrade guides."
+    ],
+    "sources": [
+      {
+        "label": "ASRock CES 2027 Press Release (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027-302975127.html"
+      },
+      {
+        "label": "ASRock Official Newsroom",
+        "url": "https://www.asrock.com/news/index.asp?iD=5867"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ASRock CES 2027 Intel Z990 motherboards and flagship displays. Source: ASRock press release.",
+          "headers": [
+            "Lineup",
+            "Models",
+            "Standout Spec",
+            "Target Segment"
+          ],
+          "rows": [
+            [
+              "Taichi Z990",
+              "Taichi OCF, Creator, Taichi, White, Lite",
+              "LGA1954 flagship & AI networking",
+              "Overclocking / Workstation"
+            ],
+            [
+              "Gaming Z990",
+              "Z990 Nova WiFi, Steel Legend WiFi",
+              "M.2 slots relocated above GPU",
+              "Enthusiast Gaming"
+            ],
+            [
+              "Challenger & Mainstream",
+              "Challenger (2), Pro RS, Pro-A, Z990I",
+              "Large aluminum heatsinks; Mini-ITX",
+              "Mainstream / SFF"
+            ],
+            [
+              "Taichi TCO32USB",
+              "32-inch 4th-gen Tandem WOLED",
+              "4K 240Hz / FHD 480Hz, 1,500 nits",
+              "Flagship OLED Monitor"
+            ],
+            [
+              "PG27QSDH",
+              "27-inch IPS Triple Mode",
+              "QHD 275Hz / FHD 360Hz / HD 520Hz",
+              "Esports Monitor"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "deepmind-adds-cryptanalysis-guardrails-to-block-gemini-encryption-attacks",
+    "title": "DeepMind Adds Guardrails to Stop Gemini From Breaking Encryption",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-29T00:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/deepmind-adds-cryptanalysis-guardrails-to-block-gemini-encryption-attacks.jpg",
+    "imageAlt": "Brushed-steel hardware security module and fiber-optic cables in an enterprise server rack",
+    "excerpt": "Google DeepMind is updating its Prohibited Use Policy and deploying dedicated cryptanalysis safeguards on its frontier Gemini models to stop attackers from weakening internet encryption while keeping defensive PQC work open.",
+    "keyTakeaways": [
+      "Google DeepMind updated its Generative AI Prohibited Use Policy to explicitly ban using Gemini to reduce the security of widely used cryptography.",
+      "Technical cryptanalysis safeguards are rolling out on frontier Gemini models, starting with Carbon and Neon.",
+      "The move follows a December 2 joint advisory from the NSA, CISA, and ONCD warning that AI and quantum advances require faster post-quantum migration.",
+      "Defensive security reviews, post-quantum code porting, textbook cryptography study, and formal mathematical proof checks remain permitted."
+    ],
+    "body": [
+      "Google DeepMind has begun rolling out dedicated cryptanalysis safeguards across its latest frontier Gemini models to prevent them from being used to break or weaken widely deployed internet encryption. The technical guardrails accompany an explicit update to Google's Generative AI Prohibited Use Policy placing cryptographic attacks alongside cyberattacks and CBRN misuse.",
+      "In its announcement, DeepMind linked the rollout to a December 2, 2026 joint advisory from the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA), and the Office of the National Cyber Director (ONCD). That advisory warned that rapid advances in AI-assisted cryptanalysis and quantum computing are increasing pressure on existing encryption standards and urged faster migration to post-quantum cryptography (PQC).",
+      "DeepMind said the new safeguards are deploying first on its latest Gemini models, presently Carbon and Neon. The filters are designed to block three specific classes of misuse: breaking widely used cryptographic schemes, weakening the mathematical hardness assumptions behind modern cryptography, and reducing gaps between computational complexity classes in ways that undermine cryptographic security.",
+      "At the same time, DeepMind emphasized that legitimate security engineering and academic work will remain supported. Defenders can still use Gemini to migrate codebases to post-quantum algorithms, integrate cryptographic libraries, run security reviews, and harden software systems. Researchers and students retain access for textbook cryptography study and formal proof verification, including formal verification work on protocols such as Signal.",
+      "Because cryptanalysis is inherently dual-use, DeepMind acknowledged that the new guardrails can occasionally trigger false-positive refusals on benign defensive prompts and said it is actively tuning the filters. Developers preparing software and devices for post-quantum transitions can follow related platform deadlines across GadgetQuant's OS and security coverage."
+    ],
+    "sources": [
+      {
+        "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What Gemini's cryptanalysis safeguards block and preserve. Source: Google DeepMind.",
+          "headers": [
+            "Use Case",
+            "Policy Status",
+            "Covered Activities"
+          ],
+          "rows": [
+            [
+              "Offensive cryptanalysis",
+              "Blocked",
+              "Breaking widely used cryptographic schemes"
+            ],
+            [
+              "Hardness attacks",
+              "Blocked",
+              "Weakening cryptographic hardness or complexity gaps"
+            ],
+            [
+              "Defensive engineering",
+              "Allowed",
+              "Post-quantum migration, security reviews, crypto libraries"
+            ],
+            [
+              "Academic & formal math",
+              "Allowed",
+              "Textbook study and formal proof verification"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
+          "attribution": "Google DeepMind",
+          "role": "Dedicated cryptanalysis safeguards for Gemini"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "idc-forecasts-global-chip-revenue-hitting-2-9-trillion-in-2027",
+    "title": "IDC Projects $2.9 Trillion Chip Market in 2027 as Memory Doubles",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-29T00:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/idc-forecasts-global-chip-revenue-hitting-2-9-trillion-in-2027.jpg",
+    "imageAlt": "Patterned 300mm silicon wafer with geometric microchip dies inside a cleanroom carrier",
+    "excerpt": "IDC forecasts global semiconductor revenue surging 65% to a record $2.9 trillion in 2027 as memory revenue nearly doubles to $2.05 trillion, while high component costs push consumer electronics chip demand down 7%.",
+    "keyTakeaways": [
+      "IDC projects global semiconductor revenue will grow 65% year over year to a record $2.9 trillion in 2027.",
+      "Memory revenue is forecast to jump 97% to $2.05 trillion on tight HBM and DRAM supply, while non-memory revenue rises 19% to $851 billion.",
+      "Non-memory computing chips lead with 30% growth, whereas consumer electronics non-memory chip demand is projected to fall 7% under rising BOM costs.",
+      "Global pure-play foundry revenue is forecast to hit $303 billion (+27%), with TSMC's market share climbing to 77% as 3nm stays overloaded through 2028."
+    ],
+    "body": [
+      "Global semiconductor revenue is projected to climb 65% year over year to a record $2.9 trillion in 2027, according to International Data Corporation's (IDC) 2027 Global Semiconductor Industry Predictions. The surge is overwhelmingly driven by data center AI spending and soaring memory prices rather than consumer device upgrades.",
+      "IDC estimates the memory market will expand 97% in 2027 to $2.05 trillion as tight High Bandwidth Memory (HBM) and DRAM supply keeps pricing elevated. Non-memory semiconductor revenue is forecast to grow 19% to $851 billion, led by a 30% jump in computing chips and 27% growth in wired data center infrastructure such as switches and optical interconnects.",
+      "For everyday gadget buyers, the report flags a sharp split between cloud infrastructure and consumer hardware. Elevated memory, wafer fabrication, and packaging costs are inflating bills of materials (BOM), pressuring smartphone and PC makers into slower replacement cycles and spec downgrades. As a result, IDC expects consumer electronics non-memory chip demand to contract 7% in 2027.",
+      "At the manufacturing level, IDC projects the pure-play foundry market will grow 27% to $303 billion in 2027 as server chips overtake smartphones as the largest customer segment at 3nm and below. Fueled by NVIDIA Rubin and Google TPU orders, TSMC's 3nm lines are expected to remain overloaded through 2028 while 2nm ramps in Hsinchu and Kaohsiung, lifting TSMC's foundry market share to 77%.",
+      "Longer term, IDC expects wafer fabrication capacity to reorganize steadily through 2030 under export controls and domestic fab investments. Mainland China's global wafer capacity share is forecast to rise from 35% in 2026 to 41% by 2030, US capacity is projected to grow at a 10.4% compound annual rate, and South Korea's domestic capacity is forecast to decline at a -3.1% annual rate to a 7% share as Samsung shifts advanced-node investment toward its Taylor, Texas fab."
+    ],
+    "sources": [
+      {
+        "label": "IDC: 2027 Global Semiconductor Industry Predictions",
+        "url": "https://www.idc.com/resource-center/press-releases/idc-2027-global-semiconductor-trends-2/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "IDC 2027 global semiconductor market projections. Source: IDC.",
+          "headers": [
+            "Market Segment",
+            "2027 Forecast",
+            "YoY Growth"
+          ],
+          "rows": [
+            [
+              "Total Global Semiconductors",
+              "$2.90 trillion",
+              "+65%"
+            ],
+            [
+              "Memory (HBM & DRAM)",
+              "$2.05 trillion",
+              "+97%"
+            ],
+            [
+              "Non-Memory Semiconductors",
+              "$851 billion",
+              "+19%"
+            ],
+            [
+              "Pure-Play Foundry (TSMC 77% share)",
+              "$303 billion",
+              "+27%"
+            ],
+            [
+              "Non-Memory Computing Chips",
+              "Fastest segment",
+              "+30%"
+            ],
+            [
+              "Consumer Electronics Non-Memory",
+              "BOM cost pressure",
+              "-7%"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "In 2027, AI compute expansion formally enters its second phase. Agentic AI is lifting both volume and price for server CPUs, while chips that surround AI accelerators are setting off a crowding-out effect on mature process nodes and keeping utilization above 90%.",
+          "attribution": "Galen Zeng",
+          "role": "Senior Research Manager, IDC"
+        }
+      }
+    ]
+  },
+  {
     "slug": "cisa-confirms-sonicwall-movable-type-and-rocket-flaws-are-exploited",
     "title": "CISA Confirms SonicWall, Movable Type and Rocket Flaws Are Being Exploited",
     "category": "Device Security",
