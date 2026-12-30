@@ -1,5 +1,353 @@
 [
   {
+    "slug": "meta-recalls-five-smart-glasses-models-in-australia-over-burn-risk",
+    "title": "Meta Recalls Five Smart Glasses Models in Australia Over Burn Risk",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-30T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/meta-recalls-five-smart-glasses-models-in-australia-over-bur.jpg",
+    "imageAlt": "Assortment of dark-framed eyeglasses arranged on a display surface illustrating wearable eyewear hardware",
+    "excerpt": "Australia's ACCC issued recall PRA 2026/21113 for five own-brand Meta smart glasses models sold between June and November 2026 after sweat and moisture ingress caused overheating near the nose bridge and temples.",
+    "keyTakeaways": [
+      "ACCC recall notice PRA 2026/21113 covers five own-brand Meta smart glasses models: Adventurer, Fury, Starfire, Nova, and Capri.",
+      "Affected units carry a 14-character serial number starting with 6C9G and were sold in Australia between June 24 and November 17, 2026; Ray-Ban Meta and Oakley Meta glasses are excluded.",
+      "Sweat or moisture entering the sensor areas can trigger a short circuit and overheat the nose bridge and temple areas, creating a facial burn hazard.",
+      "Owners must install software version 130 or later via the Meta AI app, which adds an automatic thermal shutdown and red LED alert, and contact Meta Store Support for a free replacement or full refund if overheating occurs."
+    ],
+    "body": [
+      "Meta has issued an official product safety recall in Australia covering five of its own-brand smart glasses models after regulators warned that moisture ingress can cause the frames to overheat against the wearer's face. Published by the Australian Competition and Consumer Commission under recall notice PRA 2026/21113, the action applies to the Meta Adventurer, Fury, Starfire, Nova, and Capri models sold nationally and online between June 24 and November 17, 2026.",
+      "According to the ACCC notice, sweat or moisture can enter the sensor areas of affected frames and cause a short circuit, leading to overheating around the nose bridge and temples while worn. Affected units can be identified by a 14-character alphanumeric serial number beginning with 6C9G and were distributed through Meta.com, Harvey Norman, JB Hi-Fi, Officeworks, Amazon, Telstra, and Ingram Micro. Ray-Ban Meta and Oakley Meta smart glasses are explicitly excluded from the recall.",
+      "Rather than recalling every pair for immediate physical return first, Meta's primary remedy relies on a mandatory firmware update distributed through the Meta AI companion app. Updating the glasses to software version 130 or later introduces an automated thermal protection routine that shuts the glasses down and flashes a red LED warning if internal temperatures climb toward unsafe levels.",
+      "Regulators advise owners to remove the glasses immediately if they feel unusually warm during use, keep the device charged and connected until software version 130 finishes installing, and stop wearing any pair that continues to heat up. If the safety update triggers an automatic shutdown and the frames will not restart, or if overheating persists after updating, consumers can contact Meta Store Support for a free replacement pair or a full refund. Readers tracking wearable and lithium-ion thermal hazards can cross-check active consumer electronics notices on our live battery safety recall tracker."
+    ],
+    "sources": [
+      {
+        "label": "ACCC Product Safety Australia: Meta Glasses Recall (PRA 2026/21113)",
+        "url": "https://www.productsafety.gov.au/recalls/meta-glasses-adventurer-fury-starfire-nova-and-capri"
+      },
+      {
+        "label": "Meta Store Support",
+        "url": "https://www.meta.com/help/support"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "ACCC Recall PRA 2026/21113: Affected Meta Smart Glasses Details",
+          "headers": [
+            "Field",
+            "Recall Specification"
+          ],
+          "rows": [
+            [
+              "Affected Models",
+              "Adventurer, Fury, Starfire, Nova, Capri"
+            ],
+            [
+              "Excluded Models",
+              "Ray-Ban Meta and Oakley Meta"
+            ],
+            [
+              "Serial Prefix",
+              "6C9G (14-character alphanumeric)"
+            ],
+            [
+              "Australian Sale Window",
+              "June 24 to November 17, 2026"
+            ],
+            [
+              "Mandatory Software Fix",
+              "Firmware v130 or later (Meta AI app)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Meta Australia Smart Glasses Recall Timeline and Remedy Steps",
+          "items": [
+            {
+              "date": "Jun 24, 2026",
+              "title": "Affected retail sales open in Australia",
+              "detail": "Meta Adventurer, Fury, Starfire, Nova, and Capri units go on sale via Meta.com, JB Hi-Fi, Harvey Norman, Officeworks, Amazon, and Telstra."
+            },
+            {
+              "date": "Nov 17, 2026",
+              "title": "Affected sales window closes",
+              "detail": "End of the distribution period covered by ACCC recall notice PRA 2026/21113 for 6C9G-prefix serial numbers."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "ACCC publishes official burn-risk recall",
+              "detail": "Regulator warns of moisture-induced short circuits near the nose bridge and temples and directs owners to firmware v130."
+            },
+            {
+              "date": "Immediate",
+              "title": "Install v130 or claim refund/replacement",
+              "detail": "Update via the Meta AI app; if auto-shutdown triggers or overheating persists, request a free replacement or full refund from Meta Store Support."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_wide_range_of_eyeglasses_in_different_shapes.jpg"
+    }
+  },
+  {
+    "slug": "p7-iphone-malware-hides-control-servers-in-nike-and-facebook-logos",
+    "title": "P7 iPhone Malware Hides Control Servers Inside Nike and Facebook Logos",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/p7-iphone-malware-hides-control-servers-in-nike-and-facebook.jpg",
+    "imageAlt": "Modern iPhone resting on a flat surface representing iOS mobile devices targeted by web-delivered spyware",
+    "excerpt": "Threat researchers at iVerify uncovered an active iOS data-stealer campaign dubbed P7 that has infected thousands of iPhones across more than 90 countries by reading encrypted command-and-control server lists hidden inside 512x512 PNG brand logos.",
+    "keyTakeaways": [
+      "iVerify tracked thousands of infected iPhones across more than 90 countries and territories sending stolen passwords, crypto wallet data, and WeChat messages to P7 stealer servers in late December 2026.",
+      "Instead of hardcoding server addresses, P7 carries 25 encrypted cloud storage bucket addresses across AWS, Alibaba, and Tencent and extracts active C2 lists from the least significant RGB pixel bits of 512x512 PNG Nike, Facebook, and Telegram logos.",
+      "Amazon disabled all six AWS buckets after iVerify reported them on December 22, 2026, while 19 buckets hosted on Alibaba and Tencent remained online at publication.",
+      "iPhone owners should update immediately to iOS 27.3.1 or iOS 18.7.13 (or iOS 16.7.16 and iOS 15.8.8 on older devices), and defenders should search DNS logs back to June 19, 2026."
+    ],
+    "body": [
+      "An active mobile spyware campaign dubbed P7 has infected thousands of iPhones across more than 90 countries and territories by hiding its command-and-control server lists inside ordinary brand logo images hosted on major cloud storage platforms. Disclosed by iVerify threat intelligence researchers on December 29, 2026 following initial image decoding by Report URI, the stealer harvests saved passwords, cryptocurrency wallet credentials, and WeChat messages from compromised devices.",
+      "Unlike earlier versions of the malware that hardcoded server domains directly into the payload, P7 embeds 25 encrypted cloud bucket addresses across Amazon Web Services, Alibaba Cloud, and Tencent Cloud. At runtime, the malware picks a bucket at random, downloads a 512-by-512 pixel PNG carrying a Nike swoosh, Facebook logo, or Telegram icon, and reads the least significant bit of each red, green, and blue pixel channel to assemble the active C2 server list. Researchers decoded 36 distinct customer channels stored across those 25 buckets, allowing operators to rotate infrastructure globally simply by uploading a replacement PNG.",
+      "iVerify linked the delivery chain to a DarkSword-derived iOS exploit kit loaded by at least 107 live malicious sites as of December 22, primarily fake short-drama, video, and book pages. The same backend servers also collect stolen data from a companion stealer targeting older devices running iOS 13 through iOS 17, which iVerify attributes with high confidence to the Coruna exploit kit previously documented by Google in March 2026. Victims span Mexico, France, Germany, Ghana, Nigeria, Egypt, Madagascar, Sri Lanka, Vietnam, and the Philippines.",
+      "Following iVerify's December 22 notification, Amazon disabled all six buckets hosted on AWS, but 19 buckets on Alibaba and Tencent remained reachable at publication, letting infected handsets fall back automatically when one host fails. Because blocking rotating server IPs alone is ineffective, iVerify urges consumers to install iOS 27.3.1 or iOS 18.7.13 immediately, and iOS 16.7.16 or iOS 15.8.8 on older hardware that cannot upgrade further. Enterprise security teams should block the published bucket hostnames and audit DNS logs back to June 19, 2026 alongside active mobile threats tracked in our CISA KEV vulnerability monitor."
+    ],
+    "sources": [
+      {
+        "label": "iVerify Threat Intelligence: iPhone Stealer Hides Its Server List Inside Nike, Facebook and Telegram Logos (Dec 29, 2026)",
+        "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+      },
+      {
+        "label": "The Hacker News: Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos (Dec 30, 2026)",
+        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "P7 iOS Stealer Infrastructure and Required Patch Versions",
+          "headers": [
+            "Dimension",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Observed Reach",
+              "Thousands of iPhones, 90+ countries"
+            ],
+            [
+              "Cloud Storage Buckets",
+              "25 total (6 AWS disabled, 19 Alibaba/Tencent live)"
+            ],
+            [
+              "Steganography Carrier",
+              "512x512 PNG logos (Nike, Facebook, Telegram)"
+            ],
+            [
+              "Decoded Channels",
+              "36 channels across DarkSword and Coruna kits"
+            ],
+            [
+              "Required iOS Updates",
+              "iOS 27.3.1, 18.7.13, 16.7.16, or 15.8.8"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Earlier versions had the server address written into the code. The new version downloads a logo from public cloud storage and reads the current list of C2 servers from data hidden in its pixels.",
+          "attribution": "Austin Larsen",
+          "role": "Head of Threat Intelligence, iVerify"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: IPHONE 15, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpg"
+    }
+  },
+  {
+    "slug": "south-korea-allocates-33000-ai-gpus-for-2027-and-cuts-startup-fees-38-percent",
+    "title": "South Korea Allocates 33,000 AI GPUs for 2027 and Cuts Startup Fees 38%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-30T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/south-korea-allocates-33000-ai-gpus-for-2027-and-cuts-startu.jpg",
+    "imageAlt": "High-density data center server racks housing compute clusters for national AI GPU infrastructure",
+    "excerpt": "South Korea's Ministry of Science and ICT approved a 2027 plan to distribute 33,000 B200-equivalent GPUs, cut startup compute fees by roughly 38 percent, and back a $3.5 billion public-private frontier AI venture with 2,000 Nvidia Vera Rubin chips.",
+    "keyTakeaways": [
+      "South Korea's Ministry of Science and ICT approved a 2027 distribution of 33,000 GPUs (benchmarked to Nvidia B200 performance), roughly 3.7 times the 9,000 units allocated in 2026.",
+      "GPU rental fees for small and medium-sized enterprises and startups will drop by about 38 percent, while eligibility expands for the first time to include mid-sized companies.",
+      "A separate 4.65 trillion won ($3.5 billion) public-private frontier AI company targeted for July 2027 will receive 2,000 Nvidia Vera Rubin GPUs, equal in compute to 8,000 B200 chips.",
+      "The expansion feeds into Seoul's AI Highway roadmap to build a 50,000-GPU national AI data center by 2030."
+    ],
+    "body": [
+      "South Korea's Ministry of Science and ICT has approved a sweeping 2027 semiconductor compute plan to distribute 33,000 graphics processing units to domestic companies, startups, and researchers while cutting GPU usage fees for smaller firms by roughly 38 percent. Confirmed on December 30, 2026 at a ministerial meeting chaired by Deputy Prime Minister and Science Minister Bae Kyung-hoon, the 2027 pool represents roughly 3.7 times the 9,000-GPU capacity allocated in 2026.",
+      "The ministry stated that total GPU counts are normalized by compute performance using Nvidia's B200 accelerator as the baseline unit. Alongside the 38 percent fee cut for startups and small and medium-sized enterprises, the government is widening program eligibility to cover mid-sized Korean companies that previously had to compete for commercial cloud capacity at full market rates.",
+      "A centerpiece of the ministerial approval is a 4.65 trillion won ($3.5 billion) public-private joint venture slated to launch in July 2027 to train homegrown frontier AI models. Seoul plans to supply that venture with 2,000 of Nvidia's next-generation Vera Rubin GPUs, which officials calculated as equivalent in compute output to 8,000 B200 accelerators, aiming to match leading open-weight models in 2027 and build sovereign top-tier models over the medium term.",
+      "The 2027 allocation accelerates South Korea's broader AI Highway strategy, which targets a 50,000-GPU national AI data center by 2030 to insulate domestic chip designers, cloud operators, and industrial manufacturers from global accelerator bottlenecks. With hyperscalers like AWS raising commercial Nvidia B200 rental rates into early 2027, state-subsidized clusters give Korean hardware and software teams a direct cost buffer as sovereign compute competition intensifies across Asia."
+    ],
+    "sources": [
+      {
+        "label": "The Korea Times (Yonhap): Korea to distribute 33,000 GPUs next year to support AI development (Dec 30, 2026)",
+        "url": "https://www.koreatimes.co.kr/economy/20261230/korea-to-distribute-33000-gpus-next-year-to-support-ai-development"
+      },
+      {
+        "label": "Yonhap News Agency: S. Korea to distribute 33,000 GPUs next year to support AI development (Dec 30, 2026)",
+        "url": "https://en.yna.co.kr/view/AEN20261230004900320"
+      },
+      {
+        "label": "Korea JoongAng Daily: Korea to invest $3.5 billion in public-private frontier AI company (Dec 30, 2026)",
+        "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "South Korea 2027 National AI GPU Expansion Plan",
+          "headers": [
+            "Program Metric",
+            "2027 Approved Target"
+          ],
+          "rows": [
+            [
+              "Total Distributed Capacity",
+              "33,000 B200-equivalent GPUs (3.7x 2026)"
+            ],
+            [
+              "SME & Startup Fee Cut",
+              "About 38% reduction; mid-sized firms added"
+            ],
+            [
+              "Frontier AI Venture Funding",
+              "4.65 trillion won ($3.5 billion)"
+            ],
+            [
+              "Frontier AI Venture Silicon",
+              "2,000 Nvidia Vera Rubin (8,000 B200-eq.)"
+            ],
+            [
+              "2030 AI Highway Goal",
+              "50,000-GPU national AI data center"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "South Korea Sovereign GPU Infrastructure Timeline",
+          "items": [
+            {
+              "date": "2026",
+              "title": "Baseline 9,000-GPU allocation",
+              "detail": "Government distributes initial 9,000 B200-equivalent GPU pool to domestic researchers and startups."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Ministers approve 33,000-GPU 2027 plan",
+              "detail": "Ministry of Science and ICT signs off on 3.7x compute expansion, 38% SME fee cut, and 4.65 trillion won AI venture."
+            },
+            {
+              "date": "Jul 2027",
+              "title": "Public-private frontier AI company launch",
+              "detail": "Target debut for the $3.5 billion venture backed by 2,000 Nvidia Vera Rubin accelerators."
+            },
+            {
+              "date": "2030",
+              "title": "50,000-GPU national AI data center",
+              "detail": "Long-term AI Highway milestone to cement domestic sovereign compute capacity."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Rolf Brink, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asperitas_AIC24_Immersion_system.jpg"
+    }
+  },
+  {
+    "slug": "huawei-2026-revenue-tops-1-trillion-yuan-as-harmonyos-hits-100m-devices",
+    "title": "Huawei 2026 Revenue Tops 1 Trillion Yuan as HarmonyOS Hits 100M Devices",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-30T09:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/huawei-2026-revenue-tops-1-trillion-yuan-as-harmonyos-hits-1.jpg",
+    "imageAlt": "Huawei flagship retail store display showcasing consumer smartphones and connected hardware",
+    "excerpt": "Huawei Rotating Chairman Eric Xu announced in his 2027 New Year message that full-year 2026 sales are expected to exceed 1 trillion yuan ($150 billion) for the first time, alongside 100 million HarmonyOS devices and large-scale Ascend 950 AI chip deployments.",
+    "keyTakeaways": [
+      "Huawei expects full-year 2026 sales revenue to surpass 1 trillion yuan (approximately $150 billion) for the first time in company history, according to Rotating Chairman Eric Xu's December 30 New Year message.",
+      "Smartphones, tablets, and personal computers running Huawei's proprietary HarmonyOS have crossed 100 million active installations.",
+      "Huawei's Ascend 950 series AI processors have entered large-scale deployment at major internet companies and AI labs for both training and inference.",
+      "The company also helped telecom operators deploy 600,000 5G-Advanced base stations serving 180 million users while warning that advanced semiconductor equipment and materials will remain tightly constrained in 2027."
+    ],
+    "body": [
+      "Huawei expects its full-year 2026 sales revenue to surpass 1 trillion yuan, or roughly $150 billion, for the first time in the company's history, Rotating Chairman Eric Xu disclosed in his annual New Year message on December 30, 2026. The milestone sets an all-time revenue record for the Shenzhen hardware giant after years of US export controls forced it to rebuild its smartphone, processor, and operating-system supply chains largely from domestic sources.",
+      "Alongside the top-line figure, Xu reported that more than 100 million smartphones, tablets, and personal computers are now running Huawei's proprietary HarmonyOS. Reaching the 100-million-device threshold gives Huawei the installed base it has long cited as necessary to sustain an independent app ecosystem outside Android and Windows across its consumer hardware lineup.",
+      "On the data center side, Xu confirmed that Huawei's Ascend 950 series AI processors have moved into large-scale deployment across major Chinese internet platforms and AI model developers for both training and inference workloads. In telecom infrastructure, Huawei also helped carriers deploy 600,000 5G-Advanced (5G-A) base stations serving roughly 180 million users during 2026.",
+      "Despite the record sales, Xu cautioned employees that 2027 will test the company's execution as global competition for AI compute intensifies. He warned that geopolitical pressures will keep advanced semiconductor manufacturing processes, lithography equipment, and chipmaking materials tightly constrained, prompting Huawei to concentrate 2027 capital on AI factory systems, data center power supplies, high-speed networking, and supply-chain bottleneck relief."
+    ],
+    "sources": [
+      {
+        "label": "TechNode: Huawei expects annual revenue to surpass $150 billion for the first time (Dec 30, 2026)",
+        "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/"
+      },
+      {
+        "label": "Huawei Central: Huawei suggests record-breaking 2026 sales revenue as 5G phones return (Dec 30, 2026)",
+        "url": "https://www.huaweicentral.com/huawei-suggests-record-breaking-2026-sales-revenue-as-5g-phones-return/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Huawei 2026 Operating Milestones (Eric Xu New Year Message)",
+          "headers": [
+            "Business Line",
+            "2026 Disclosed Milestone"
+          ],
+          "rows": [
+            [
+              "Full-Year Sales Revenue",
+              "Over 1 trillion yuan (~$150B), company record"
+            ],
+            [
+              "HarmonyOS Installed Base",
+              "Over 100 million phones, tablets, and PCs"
+            ],
+            [
+              "AI Accelerators",
+              "Ascend 950 series in large-scale training/inference"
+            ],
+            [
+              "5G-Advanced Rollout",
+              "600,000 base stations serving 180 million users"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Bechology, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Huawei_xmage_z10_in_huawei_flagship_store_east_nanjing_road.jpg"
+    }
+  },
+  {
     "slug": "apache-software-foundation-breached-via-syncope-demo-cve-2026-149407",
     "title": "Apache Discloses Infrastructure Breach Linked to Syncope CVE-2026-149407",
     "category": "Device Security",
