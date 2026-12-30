@@ -1,5 +1,354 @@
 [
   {
+    "slug": "apache-software-foundation-breached-via-syncope-demo-cve-2026-149407",
+    "title": "Apache Discloses Infrastructure Breach Linked to Syncope CVE-2026-149407",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T06:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apache-software-foundation-breached-via-syncope-demo-cve-2026-149407.jpg",
+    "imageAlt": "Enterprise server room aisle with a rack-mounted server pulled forward on sliding rails showing amber and red status indicators and bundled blue Ethernet cables",
+    "excerpt": "The Apache Software Foundation disclosed an internal infrastructure intrusion traced to a public Apache Syncope demo instance and CVE-2026-149407, exposing internal backups and stored credentials while leaving project source code and releases unaffected.",
+    "keyTakeaways": [
+      "The Apache Software Foundation identified unauthorized access to internal systems, backups, and stored credentials on December 8, 2026, tracing entry to a publicly accessible Apache Syncope demo instance.",
+      "The demo supplied administrator credentials for testing, which combined with CVE-2026-149407 (CVSS 7.2) in the default ConnId CMD connector bundle to allow arbitrary OS command execution on the server.",
+      "Apache Syncope 3.0.0-M0 through 3.0.16, 4.0.0-M0 through 4.0.9, and 4.1.0-M0 through 4.1.4 are affected; administrators must upgrade to 4.1.5 or 4.2.0 and manually verify that the CMD connector JAR is deleted.",
+      "ASF took the demo offline, closed the intrusion paths, rotated potentially exposed credentials, and stated it does not believe any ASF project source code or releases were compromised."
+    ],
+    "body": [
+      "The Apache Software Foundation has disclosed an unauthorized intrusion into parts of its internal infrastructure, including internal systems, backups, and stored credentials. According to an official ASF Infrastructure security notice, engineers identified the breach on December 8, 2026 and traced the entry point to a publicly accessible Apache Syncope demo instance that provided visitors with administrator credentials for testing.",
+      "The intrusion hinged on a high-severity flaw now tracked as CVE-2026-149407, rated 7.2 on the CVSS v3.1 scale by CISA-ADP in the National Vulnerability Database. Affected versions of Apache Syncope shipped by default with the ConnId CMD connector bundle, which executes operating-system commands taken from a connector configuration. Because an administrator with connector entitlements could test a configuration without saving it, an attacker using the public demo login could run arbitrary commands with the privileges of the Syncope Core process and pivot into internal systems.",
+      "In its notice, the foundation said it has taken the Syncope demo offline, closed the access paths used during the intrusion, replaced credentials that may have been exposed, and notified affected projects and stakeholders. ASF emphasized that it does not believe any Apache project source code or software releases were affected, though the notice did not specify whether data was exfiltrated or identify the actor behind the intrusion.",
+      "For organizations running Apache Syncope internally, the project's security advisory confirms that three release branches are vulnerable: 3.0.0-M0 through 3.0.16, 4.0.0-M0 through 4.0.9, and 4.1.0-M0 through 4.1.4. The 3.0.x and 4.0.x branches do not receive standalone patches, requiring operators to migrate directly to Apache Syncope 4.1.5 or 4.2.0, which no longer bundle the ConnId CMD connector by default.",
+      "Upgrading alone is not sufficient if an existing deployment retains older bundle files on disk. The Syncope team instructs administrators on all versions to manually inspect their configured bundles directory, delete any remaining ConnId CMD connector JAR file, and restart all Syncope Core instances. Teams tracking active enterprise software exposures can monitor federal remediation deadlines alongside our live CISA KEV vulnerability tracker."
+    ],
+    "sources": [
+      {
+        "label": "Apache Infrastructure Blog: Apache Software Foundation Security Notice (Dec 21, 2026)",
+        "url": "https://infra.apache.org/blog/security-notice-2026.html"
+      },
+      {
+        "label": "Apache Syncope Security Advisories: CVE-2026-149407",
+        "url": "https://security.apache.org/projects/syncope/"
+      },
+      {
+        "label": "NVD: CVE-2026-149407 Detail (CVSS 7.2 HIGH)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149407"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Apache Software Foundation Syncope Breach Timeline (Dec 2026)",
+          "items": [
+            {
+              "date": "Dec 8, 2026",
+              "title": "Unauthorized internal infrastructure access detected",
+              "detail": "ASF Infrastructure identifies intrusion traced to the public Apache Syncope demo instance and its default ConnId CMD connector."
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "Apache Syncope 4.1.5 and 4.2.0 released",
+              "detail": "Fixed releases remove the ConnId CMD connector bundle from default distributions and patch accompanying Syncope flaws."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "ASF security notice and CVE-2026-149407 published",
+              "detail": "ASF discloses backup and credential exposure, confirms demo takedown and credential rotation, and NVD publishes CVE-2026-149407 (CVSS 7.2)."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Affected Apache Syncope Release Branches for CVE-2026-149407",
+          "headers": [
+            "Release Branch",
+            "Affected Versions",
+            "Required Fix"
+          ],
+          "rows": [
+            [
+              "3.0.x",
+              "3.0.0-M0 to 3.0.16",
+              "Upgrade to 4.1.5 or 4.2.0"
+            ],
+            [
+              "4.0.x",
+              "4.0.0-M0 to 4.0.9",
+              "Upgrade to 4.1.5 or 4.2.0"
+            ],
+            [
+              "4.1.x",
+              "4.1.0-M0 to 4.1.4",
+              "Upgrade to 4.1.5 or 4.2.0"
+            ],
+            [
+              "All versions",
+              "Bundles directory",
+              "Delete CMD JAR & restart Core"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "android-12-and-newer-get-quantum-resistant-encryption-in-january-2027",
+    "title": "Android 12 and Newer Get Quantum-Resistant TLS Encryption in January",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-30T06:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/android-12-and-newer-get-quantum-resistant-encryption-in-january-2027.jpg",
+    "imageAlt": "Matte-black smartphone resting on a dark slate desk beside an aluminum laptop edge under natural side window light",
+    "excerpt": "Google confirmed it will roll out hybrid post-quantum TLS 1.3 key exchange (X25519MLKEM768) to supported Android 12 and newer devices through January 2027 via Google Play system updates, requiring no OS upgrade or manual settings changes.",
+    "keyTakeaways": [
+      "Google is rolling out hybrid post-quantum key exchange (X25519MLKEM768) as the preferred TLS 1.3 mechanism on supported Android 12 and newer devices through January 2027.",
+      "Delivery via Google Play system updates extends quantum-resistant protection to Conscrypt-based APIs like HttpsURLConnection and default OkHttp clients without requiring an Android 18 upgrade.",
+      "Android is also reordering classical fallbacks to prefer P-384 ahead of X25519 and P-256, and will phase out trust in public CA root and intermediate certificates using ECDSA P-256.",
+      "Later in 2027, Google plans to add private ML-DSA trust anchors and a post-quantum trust store built on Merkle Tree Certificates (MTCs)."
+    ],
+    "body": [
+      "Google is bringing quantum-resistant network encryption to hundreds of millions of existing smartphones without waiting for Android 18. In a December 29 post on the Android Developers Blog, Android security engineers Bram Bonné, Sebastian Poreba, and Shuaibo Huang confirmed that supported devices running Android 12 and newer will receive hybrid post-quantum TLS 1.3 key exchange through January 2027 via Google Play system updates.",
+      "The upgrade establishes X25519MLKEM768 as Android's preferred TLS 1.3 key exchange mechanism, pairing conventional X25519 elliptic-curve cryptography with NIST-standardized ML-KEM-768 post-quantum key encapsulation. The goal is to block store-now, decrypt-later surveillance, where adversaries intercept encrypted messages, credentials, or financial traffic today and archive it until future quantum computers can break classical key exchanges.",
+      "While Chrome, WebView, HttpEngine, and Cronet already adopted ML-KEM between 2024 and 2025, the January 2027 Play system rollout extends the same default protection to Conscrypt-backed Android networking surfaces, including HttpsURLConnection and widely used embedded HTTP clients such as OkHttp in their default TLS configurations. Users do not need to toggle any setting, and protections activate automatically whenever an app connects to a server that supports the hybrid standard.",
+      "For servers that have not yet enabled post-quantum cryptography, Google is tightening classical fallback behavior as a safety net. Android is shifting its elliptic-curve preference order to favor P-384 ahead of X25519 and P-256, and will phase out trust in public Certificate Authority root and intermediate certificates signed with ECDSA P-256 shortly after Chrome completes the same transition, while continuing to accept P-256 leaf certificates.",
+      "Google also outlined its authentication roadmap for the rest of 2027, adding support for private ML-DSA trust anchors in early 2027 followed by a post-quantum trust store based on Merkle Tree Certificates later in the year. App developers are advised to verify that their servers, CDNs, and load balancers comply with RFC 9846 and properly handle larger, multi-packet TLS ClientHello handshakes so connections do not stall once the January rollout lands."
+    ],
+    "sources": [
+      {
+        "label": "Android Developers Blog: Securing Android's network connections for the quantum era (Dec 29, 2026)",
+        "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Android Post-Quantum Cryptography Rollout Schedule",
+          "items": [
+            {
+              "date": "2024 - 2025",
+              "title": "Browser and WebView stacks adopt ML-KEM",
+              "detail": "Chrome, WebView, HttpEngine, and Cronet make hybrid ML-KEM the preferred TLS 1.3 key exchange mechanism."
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Android 12+ Play System Update enables X25519MLKEM768",
+              "detail": "Conscrypt surfaces (HttpsURLConnection, default OkHttp) gain X25519MLKEM768 and P-384 classical fallback prioritization."
+            },
+            {
+              "date": "Early 2027",
+              "title": "Private ML-DSA anchors and ECDSA P-256 CA phase-out",
+              "detail": "Android adds private ML-DSA trust anchors and phases out trust in ECDSA P-256 public CA roots and intermediates after Chrome."
+            },
+            {
+              "date": "Later 2027",
+              "title": "Merkle Tree Certificates (MTC) trust store launches",
+              "detail": "Android introduces a post-quantum trust store built on Merkle Tree Certificates for quantum-resistant server authentication."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Android Network Stack Post-Quantum Upgrade Coverage",
+          "headers": [
+            "Android Surface",
+            "Key Exchange / Auth",
+            "Delivery Channel",
+            "Target Window"
+          ],
+          "rows": [
+            [
+              "Chrome, WebView, Cronet",
+              "X25519MLKEM768",
+              "App / browser updates",
+              "Completed 2024-2025"
+            ],
+            [
+              "Conscrypt / OkHttp default",
+              "X25519MLKEM768 + P-384",
+              "Google Play system update",
+              "January 2027"
+            ],
+            [
+              "Public CA roots/intermediates",
+              "Distrust ECDSA P-256",
+              "Mainline trust policy",
+              "Early 2027"
+            ],
+            [
+              "Post-quantum trust store",
+              "ML-DSA & Merkle Tree Certs",
+              "Platform & Mainline",
+              "Early to late 2027"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "oracle-borrows-15-7-billion-from-broadcom-for-openai-jalapeno-chips",
+    "title": "Oracle Arranges $15.7B Broadcom Loan to Buy OpenAI Jalapeño Chips",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-30T06:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/oracle-borrows-15-7-billion-from-broadcom-for-openai-jalapeno-chips.jpg",
+    "imageAlt": "Wide-angle view inside a hyperscale AI data center hall showing open liquid-cooled compute racks with copper manifolds, braided cooling hoses, and bundled fiber-optic cables",
+    "excerpt": "SEC filings from Oracle and Broadcom detail a matching $15.7 billion, 5.5% secured delayed-draw vendor financing facility that The Information and Reuters report will fund Oracle's purchases of OpenAI's custom Jalapeño AI inference chips.",
+    "keyTakeaways": [
+      "Matching December 2026 SEC filings from Oracle (Q2 FY2027 Form 10-Q) and Broadcom (FY2026 Form 10-K) disclose a $15.7 billion secured delayed-draw term loan facility.",
+      "The Information, cited by Reuters, identifies the unnamed counterparties as Oracle and Broadcom and reports the facility funds purchases of OpenAI's custom-designed Jalapeño AI inference chips.",
+      "Borrowings carry a fixed 5.50% annual interest rate, can be drawn in tranches from October 30, 2026 through March 29, 2029, and mature over five years in 20 equal quarterly installments.",
+      "Obligations are secured by first-priority liens on the financed AI racks, with $0 drawn as of November 2026."
+    ],
+    "body": [
+      "Oracle has lined up up to $15.7 billion in vendor financing from Broadcom to buy custom AI inference chips codeveloped by OpenAI and Broadcom, according to reporting by The Information cited by Reuters and corroborated by matching December SEC filings from both hardware and cloud companies. Under the structure, Oracle buys the custom Jalapeño chip racks outright and leases the resulting compute capacity back to OpenAI.",
+      "Neither company named the other in regulatory disclosures, with Oracle referring to a Supplier Credit Agreement in its Q2 FY2027 Form 10-Q filed December 15, 2026, and Broadcom describing a customer Loan Commitment in its FY2026 Form 10-K filed December 16, 2026. Both filings list identical terms: up to $15.7 billion in aggregate delayed-draw commitments specifically dedicated to data-center AI rack purchases.",
+      "According to Oracle's filing, tranches may be drawn through March 29, 2029, with Broadcom's 10-K confirming the draw window opened on October 30, 2026. Each funded tranche matures five years after its draw date and is repaid in 20 equal quarterly installments of principal and interest at a fixed annual rate of 5.50%. Amounts repaid cannot be reborrowed, though Oracle may prepay without penalty.",
+      "The credit line is strictly equipment-backed. Borrowings cannot exceed the purchase price of the acquired data-center hardware and related transaction costs, and the facility is secured by first-priority liens on the financed AI racks and any improvements. Both filings confirm that no funds had been drawn as of November 2026 ($0 outstanding as of Broadcom's November 1 fiscal year-end and Oracle's November 30 quarter-end).",
+      "Vendor financing at this scale underscores how hyperscalers and chipmakers are sharing capital intensity as custom inference silicon moves into production alongside Nvidia GPUs. For Broadcom, financing up to $15.7 billion of rack deployments locks in multi-year custom ASIC volume while keeping collateral tied directly to the installed hardware, and for Oracle it preserves balance-sheet flexibility while scaling dedicated AI infrastructure."
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: Oracle Corporation Q2 FY2027 Form 10-Q (filed Dec 15, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+      },
+      {
+        "label": "SEC EDGAR: Broadcom Inc. FY2026 Form 10-K (filed Dec 16, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Verified Terms of the $15.7B Supplier Credit Agreement (SEC Filings)",
+          "headers": [
+            "Facility Term",
+            "Disclosed Specification",
+            "Source Filing"
+          ],
+          "rows": [
+            [
+              "Aggregate Commitment",
+              "Up to $15.7 billion",
+              "Oracle 10-Q / Broadcom 10-K"
+            ],
+            [
+              "Interest Rate",
+              "5.50% fixed annual",
+              "Oracle Q2 FY2027 10-Q"
+            ],
+            [
+              "Drawdown Window",
+              "Oct 30, 2026 to Mar 29, 2029",
+              "Oracle 10-Q / Broadcom 10-K"
+            ],
+            [
+              "Repayment Schedule",
+              "5-year maturity, 20 quarterly payments",
+              "Oracle Q2 FY2027 10-Q"
+            ],
+            [
+              "Collateral",
+              "First-priority lien on AI racks",
+              "Oracle 10-Q / Broadcom 10-K"
+            ],
+            [
+              "Drawn Balance (Nov 2026)",
+              "$0 outstanding",
+              "Oracle 10-Q / Broadcom 10-K"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "intel-telemetry-tool-writes-11-5-gb-daily-to-windows-ssds",
+    "title": "Intel Telemetry Tool Writes 11.5 GB Daily to Windows PC SSDs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-30T06:25:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/intel-telemetry-tool-writes-11-5-gb-daily-to-windows-ssds.jpg",
+    "imageAlt": "Macro view of an exposed M.2 NVMe solid-state drive installed inside an open aluminum laptop chassis beside copper heat pipes and motherboard traces",
+    "excerpt": "Event Tracing for Windows measurements posted to Intel's support forum show the optional Intel Computing Improvement Program (esrv_svc.exe) rewriting its SQLite databases roughly 80 times a day, generating up to 11.5 GB of daily SSD writes.",
+    "keyTakeaways": [
+      "Open-source SSD monitoring developer alex8642 measured Intel Computing Improvement Program version 2.4.11261 writing 11.5 GB in 24 hours via esrv_svc.exe on a Windows 11 laptop.",
+      "The telemetry service rewrote a 96.9 MB SQLite database 82 times (7.98 GB) and a 45.4 MB file 62 times (2.81 GB) because small frequent commits flush full 4 KB pages repeatedly.",
+      "Batching the exact same telemetry rows once per minute reduced daily writes on an idle Windows 11 VM from 2,315 MB to 68 MB, a 97% cut.",
+      "Because Intel Computing Improvement Program is optional, Windows users can uninstall it in Settings > Apps > Installed apps without affecting core Intel drivers."
+    ],
+    "body": [
+      "Intel's optional Computing Improvement Program is generating up to 11.5 GB of unnecessary background disk writes per day on Windows 11 PCs, according to detailed Event Tracing for Windows measurements posted to the official Intel Community forum on December 28, 2026. The developer behind the open-source WearWarden SSD monitor tracked the telemetry process esrv_svc.exe (service ESRV_SVC_QUEENCREEK) in version 2.4.11261 across two separate 24-hour runs.",
+      "On a Framework Laptop 13 Pro running Windows 11 build 26300 with an Intel Core Ultra X7 358H and a 2 TB Crucial P3 NVMe drive, esrv_svc.exe wrote 11.5 GB in a single day of normal use. The bulk of the traffic hit two local SQLite databases stored under C:\\Windows\\System32\\config\\systemprofile\\AppData\\Local\\Intel\\SUR\\QUEENCREEK\\intermediate_data: a 96.9 MB database (w-000011.db) absorbed 7.98 GB of writes, or 82 times its own size, while a 45.4 MB file (w-000012.db) received at least 2.81 GB of writes, or 62 times its size.",
+      "A second 24-hour trace on a nearly idle, offline Windows 11 virtual machine exposed the root cause. Over one day, the telemetry service logged about 646,000 small rows into a 28.8 MB database using roughly 574,000 individual writes averaging 4 KB each, totaling 2.32 GB (80 times the final file size). Writing just a few rows per commit forces SQLite to repeatedly rewrite entire 4 KB database pages. When the tester replayed the exact same rows into the same schema batched once per minute, total writes dropped from 2,315 MB to 68 MB, a 97% reduction.",
+      "At 11.5 GB per day, the bug adds roughly 4.2 TB of host writes per year. On a modern consumer NVMe drive rated for 440 TBW to 600 TBW, that represents under 1% of rated endurance annually and will not kill a healthy drive overnight. Still, on smaller-capacity laptops or systems already running background logging utilities, it creates avoidable flash wear and steady background I/O activity.",
+      "Because the Intel Computing Improvement Program is an optional telemetry package often bundled with Intel Driver & Support Assistant or OEM software suites, Windows users can remove it safely without breaking graphics, chipset, or Wi-Fi drivers. Open Task Manager, add the I/O write bytes column on the Details tab to inspect esrv_svc.exe, then remove Intel Computing Improvement Program from Settings > Apps > Installed apps and restart your PC."
+    ],
+    "sources": [
+      {
+        "label": "Intel Community: Computing Improvement Program esrv_svc.exe database rewrite report (Dec 28, 2026)",
+        "url": "https://community.intel.com/t/computing-improvement-program-esrv-svc-exe-rewrites-its-databases-about-80-times-over-each-day/147201"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "24-Hour Disk Write Measurements for Intel CIP 2.4.11261 (esrv_svc.exe)",
+          "headers": [
+            "Test Environment",
+            "Database Size",
+            "24-Hour Writes",
+            "Rewrite Multiplier"
+          ],
+          "rows": [
+            [
+              "Framework Laptop 13 Pro (w-000011.db)",
+              "96.9 MB",
+              "7.98 GB",
+              "82x file size"
+            ],
+            [
+              "Framework Laptop 13 Pro (w-000012.db)",
+              "45.4 MB",
+              "2.81 GB",
+              "62x file size"
+            ],
+            [
+              "Laptop Total (esrv_svc.exe)",
+              "All CIP files",
+              "11.50 GB",
+              "~4.2 TB/year"
+            ],
+            [
+              "Idle Windows 11 VM (w-000000.db)",
+              "28.8 MB",
+              "2.32 GB",
+              "80x file size"
+            ],
+            [
+              "1-Minute Batched Replay (same rows)",
+              "28.8 MB",
+              "0.068 GB",
+              "97% write reduction"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "ansible-galaxy-zero-day-breach-exposes-31-api-and-62-github-tokens",
     "title": "Ansible Galaxy Zero-Day Ran 19 Days and Exposed 12 Admin Tokens",
     "category": "Device Security",
