@@ -1,5 +1,366 @@
 [
   {
+    "slug": "linux-confusedtcp-flaw-cve-2026-157840-crashes-dual-stack-servers",
+    "title": "Linux ConfusedTCP Flaw CVE-2026-157840 Crashes Dual-Stack Servers",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T15:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/linux-confusedtcp-flaw-cve-2026-157840-crashes-dual-stack-se.jpg",
+    "imageAlt": "Dark data center server rack with glowing green and amber Ethernet link LEDs and bundled Cat6 network patch cables",
+    "excerpt": "Security researcher Juan Agustin Niccolini disclosed ConfusedTCP (CVE-2026-157840), a 14-year Linux kernel TCP/IP type-confusion bug that lets unauthenticated attackers remotely crash dual-stack IPv4 and IPv6 hosts.",
+    "keyTakeaways": [
+      "ConfusedTCP (CVE-2026-157840, CWE-843) affects Linux kernels from v3.6 (September 2012) up to v7.4 on default dual-stack IPv4 and IPv6 configurations with an open TCP port.",
+      "Forged ICMPv4 fragmentation-needed errors referencing the kernel's 127.0.0.6 placeholder address trick IPv4 error handlers into attaching an IPv4 route object to an active IPv6 socket.",
+      "Red Hat rates the flaw Important (CVSS 7.5) for remote denial of service, while CVE.org lists a Critical CVSS 9.8 vector covering potential memory corruption and code execution.",
+      "Kernel patches landed in Linux 7.4 and stable backports 7.3.11 and 6.18.71; administrators who cannot reboot immediately can block forged 127.0.0.6 ICMPv4 packets with iptables."
+    ],
+    "body": [
+      "Linux servers running dual-stack IPv4 and IPv6 networking face a newly disclosed kernel type-confusion vulnerability dubbed ConfusedTCP and tracked as CVE-2026-157840. Disclosed by security researcher Juan Agustin Niccolini and documented in a Red Hat Product Security advisory, the bug allows an unauthenticated remote attacker to corrupt kernel memory without winning a race condition on standard hosting configurations.",
+      "The flaw stems from how the Linux TCP/IP stack handles IPv6 sockets that accept connections in mixed-protocol environments. When a server accepts an IPv6 connection, the kernel populates the socket's unused IPv4 address fields with the placeholder address 127.0.0.6. Before the patch, Linux IPv4 ICMP error routines failed to verify whether a matched socket actually spoke IPv4, allowing a remote attacker to forge an ICMPv4 fragmentation-needed packet quoting 127.0.0.6 and store an IPv4 route structure onto an IPv6 socket.",
+      "When the socket later transmits IPv6 traffic, the kernel reads past the smaller IPv4 structure as if it were an IPv6 route, dereferencing out-of-bounds memory as a pointer for per-CPU statistics updates. While the underlying defect dates back to April 2005 (Linux 2.6.12-rc2), Niccolini confirmed memory corruption became reachable in Linux v3.6 in September 2012. Red Hat assigns an Important severity rating (CVSS 3.1 vector AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H) for remote kernel panics, whereas CVE.org records a full-impact Critical CVSS 3.1 vector reflecting memory modification and lab-demonstrated code execution under disabled KASLR.",
+      "Linux kernel maintainers shipped the fix in Linux v7.4 on December 20, 2026 alongside stable backports in v7.3.11 and v6.18.71. System administrators running internet-facing Linux servers or containers with open TCP ports should apply distribution kernel updates promptly and reboot. Hosts that cannot immediately patch can drop forged external ICMPv4 destination-unreachable packets targeting 127.0.0.6 via iptables in each network namespace, or set net.ipv4.ip_no_pmtu_disc=2 if L2TP over UDP/IPv6 tunnels are in use, while monitoring our live exploited vulnerabilities tracker for active exploitation alerts."
+    ],
+    "sources": [
+      {
+        "label": "Juan Agustin Niccolini: ConfusedTCP Technical Disclosure and Mitigations",
+        "url": "https://agus.red/ConfusedTCP"
+      },
+      {
+        "label": "Red Hat Product Security: CVE-2026-157840 Advisory",
+        "url": "https://access.redhat.com/security/cve/cve-2026-157840"
+      },
+      {
+        "label": "Linux Kernel Stable Git: ConfusedTCP Fix Commit",
+        "url": "https://git.kernel.org/stable/c/10d1066aa67c856816581a4c474dc57db092078e"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ConfusedTCP (CVE-2026-157840) Technical Summary",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "CVE / Weakness",
+              "CVE-2026-157840 (CWE-843 Type Confusion)"
+            ],
+            [
+              "Affected Kernels",
+              "Linux v3.6 (Sept 2012) through pre-fix v7.4"
+            ],
+            [
+              "Patched Releases",
+              "Linux v7.4, v7.3.11, and v6.18.71"
+            ],
+            [
+              "Severity Ratings",
+              "Red Hat: Important (DoS) | CVE.org: Critical (9.8)"
+            ],
+            [
+              "Exposure Criteria",
+              "Dual-stack IPv4/IPv6 host with open TCP port"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "ConfusedTCP Lifecycle and Remediation Steps",
+          "items": [
+            {
+              "date": "2012-09-30",
+              "title": "Memory corruption reachable in Linux v3.6",
+              "detail": "Underlying 2005 socket-matching defect becomes exploitable for memory corruption via hash collision."
+            },
+            {
+              "date": "2026-12-20",
+              "title": "Upstream Linux v7.4 fix merged",
+              "detail": "Kernel maintainers ship socket family validation patch alongside stable backports 7.3.11 and 6.18.71."
+            },
+            {
+              "date": "Immediate",
+              "title": "Patch kernels or apply iptables filter",
+              "detail": "Install vendor kernel errata and reboot, or drop external ICMPv4 unreachable packets quoting 127.0.0.6 per namespace."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg"
+    }
+  },
+  {
+    "slug": "frore-airjet-mini-g3-doubles-fanless-laptop-cooling-to-10-watts",
+    "title": "Frore AirJet Mini G3 Doubles Fanless Laptop Cooling to 10 Watts",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-30T15:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/frore-airjet-mini-g3-doubles-fanless-laptop-cooling-to-10-wa.jpg",
+    "imageAlt": "Open ultra-thin brushed aluminum laptop chassis on an engineering workbench showing a sleek matte-black solid-state cooling module beside copper heat pipes",
+    "excerpt": "Ahead of CES 2027, Frore Systems unveiled the 2.75mm AirJet Mini G3 solid-state cooling chip rated for 10W heat removal at 24 dBA, alongside a 60W AirJet PAK 5C-G3 module for edge AI systems.",
+    "keyTakeaways": [
+      "Frore Systems AirJet Mini G3 removes 10W of heat inside the same 27 x 41.5 x 2.75 mm, 7-gram footprint as earlier chips, more than doubling original AirJet Mini capacity.",
+      "The solid-state membrane chip generates 2,000 Pascals of back pressure (over 10x a laptop fan) while running at 24 dBA and drawing at most 1.2W.",
+      "Frore also debuted the self-contained AirJet PAK 5C-G3 active heatsink, delivering 60W of sustained cooling at 32 dBA in an 11.2mm-thick module for compact Edge AI hardware.",
+      "First ultra-thin, fanless AI notebooks built with AirJet Mini G3 from major laptop OEMs and SoC vendors will be demonstrated at CES 2027 in Las Vegas from January 6 to 9."
+    ],
+    "body": [
+      "Frore Systems announced the AirJet Mini G3 on December 30 ahead of CES 2027, more than doubling the thermal dissipation of its original solid-state cooling chip without enlarging its 27 mm by 41.5 mm footprint. At 2.75 mm thin and 7 grams, each AirJet Mini G3 module removes 10 watts of heat at an 85-degree Celsius die temperature and 25-degree ambient temperature, giving ultra-thin fanless laptops enough thermal headroom to sustain on-device AI workloads without throttling.",
+      "Traditional ultraportable laptops force buyers to choose between spinning mechanical fans that generate noise and ingest dust, or passively cooled chassis that drop clock speeds after seconds of heavy compute. AirJet replaces fan blades with ultrasonic vibrating membranes that pull air through narrow slots at 2,000 Pascals of back pressure, more than ten times the static pressure of a conventional notebook fan. That pressure allows hardware makers to seal intake vents behind dustproof, water-resistant filters while keeping acoustic output at 24 dBA and power draw capped at 1.2 watts.",
+      "Alongside the notebook chip, Frore Systems introduced the AirJet PAK 5C-G3, a self-contained active heatsink measuring 112 mm by 68 mm by 11.2 mm that sustains 60 watts of cooling at 32 dBA for compact industrial and Edge AI computers. Frore is also bringing data center liquid-cooling hardware to Las Vegas, including multi-stage coldplates rated for 2,300-watt Nvidia Rubin accelerators and 770 W/cm2 hotspot densities.",
+      "Frore Systems said it will showcase the first wave of AirJet Mini G3 notebook designs from leading PC manufacturers and silicon vendors at the Venetian Expo during CES 2027 from January 6 through January 9. For laptop shoppers weighing thin-and-light machines for local AI tools, doubling solid-state cooling to 10 watts per chip means multi-chip arrays can cool 20-watt to 30-watt mobile processors in slim, dustproof chassis previously limited to passive heat spreaders."
+    ],
+    "sources": [
+      {
+        "label": "Frore Systems Media Room: AirJet Mini G3 Launch Announcement",
+        "url": "https://www.froresystems.com/media-room/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks"
+      },
+      {
+        "label": "PR Newswire: Frore Systems Unveils AirJet Mini G3 Ahead of CES 2027",
+        "url": "https://www.prnewswire.com/news-releases/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks-302976190.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Frore Systems CES 2027 Solid-State Cooling Lineup",
+          "headers": [
+            "Model",
+            "Heat Removal",
+            "Dimensions",
+            "Acoustics",
+            "Target Devices"
+          ],
+          "rows": [
+            [
+              "AirJet Mini G3",
+              "10 W (1.2 W max draw)",
+              "27 x 41.5 x 2.75 mm",
+              "24 dBA",
+              "Fanless AI laptops, tablets, SSDs"
+            ],
+            [
+              "AirJet PAK 5C-G3",
+              "60 W sustained",
+              "112 x 68 x 11.2 mm",
+              "32 dBA",
+              "Edge AI and compact industrial PCs"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "People want notebooks that are thin, light, silent, and yet run powerful AI. Until now, those goals have been irreconcilable.",
+          "attribution": "Seshu Madhavapeddy",
+          "role": "CEO and Founder, Frore Systems"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:HP_Pavilion_14-q030sg_-_motherboard-1160.jpg"
+    }
+  },
+  {
+    "slug": "charger-fire-aboard-united-flight-2496-burns-passenger-at-ohare",
+    "title": "Charger Fire Aboard United Flight 2496 Burns Passenger at O'Hare",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-30T15:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/charger-fire-aboard-united-flight-2496-burns-passenger-at-oh.jpg",
+    "imageAlt": "Commercial passenger jet parked at an airport terminal jetbridge at night on a rain-slicked tarmac under amber ramp lights",
+    "excerpt": "United Airlines Flight 2496 aborted takeoff at Chicago O'Hare on December 29 after a passenger's electronic charging device caught fire in the cabin, sending one traveler to the hospital with arm burns.",
+    "keyTakeaways": [
+      "United Airlines Flight 2496 (Boeing 737-800 bound for Toronto with 162 passengers and 6 crew) returned to the gate at Chicago O'Hare around 7:10 p.m. on December 29.",
+      "Cabin crew contained the burning personal electronic charging device inside a thermal containment bag and sealed it in a lavatory while pilots requested emergency responders.",
+      "One male passenger suffered arm burns handling the device and was transported to Resurrection Medical Center in fair condition; no other injuries were reported.",
+      "The cabin fire arrives days before stricter January 1, 2027 airline power bank rules take effect worldwide, reinforcing FAA rules keeping lithium packs out of checked luggage."
+    ],
+    "body": [
+      "A passenger suffered arm burns aboard United Airlines Flight 2496 at Chicago O'Hare International Airport on Tuesday evening, December 29, after a personal electronic charging device caught fire in the cabin while the Boeing 737-800 was preparing to depart for Toronto Pearson International Airport. Chicago police said the incident occurred around 7:10 p.m. local time and was classified as an accidental, non-criminal injury.",
+      "According to United Airlines and air traffic control audio reported by CNN and CBC News, the flight crew immediately aborted takeoff preparations, reported a cabin fire, and taxied back to the gate where Chicago police and paramedics met the aircraft. Flight attendants placed the smoking device inside a specialized fire containment bag and isolated it in a lavatory before all 162 passengers and six crew members deplaned normally.",
+      "Emergency responders transported the injured male passenger to Resurrection Medical Center in fair condition, and United Airlines arranged a replacement aircraft to carry the remaining travelers to Toronto. Neither the airline nor police publicly identified the brand or capacity of the charging device involved, though the rapid smoke and burn injury match thermal runaway behavior seen in damaged or defective lithium-ion battery packs.",
+      "The O'Hare incident underscores why aviation regulators and carriers are tightening cabin battery enforcement heading into 2027, with multiple international airlines introducing stricter January 1 bans on overhead-bin storage, in-flight charging, and power banks exceeding 100 watt-hours. Under existing U.S. Federal Aviation Administration PackSafe rules, all spare lithium-ion batteries and portable chargers must travel in carry-on bags where crew can reach them immediately with thermal containment kits rather than in cargo holds. Flyers unsure about their pack's watt-hour rating can check limits using GadgetQuant's battery safety and recall trackers before boarding."
+    ],
+    "sources": [
+      {
+        "label": "CBC News: Man Taken to Hospital After Electronic Charger Burns Him on United Flight",
+        "url": "https://www.cbc.ca/news/canada/toronto/united-flight-ohare-airport-electronic-charger-9.7476929"
+      },
+      {
+        "label": "CNN: United Flight Returns to Chicago O'Hare Gate After Cabin Device Fire",
+        "url": "https://www.cnn.com/2026/12/30/us/united-flight-chicago-cabin-fire-hnk"
+      },
+      {
+        "label": "FAA: Lithium Battery Air Incidents Database",
+        "url": "https://www.faa.gov/hazmat/resources/lithium_batteries/incidents"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United Airlines Flight 2496 Cabin Fire Incident Summary",
+          "headers": [
+            "Detail",
+            "Verified Fact"
+          ],
+          "rows": [
+            [
+              "Flight & Aircraft",
+              "United Flight 2496 (Boeing 737-800, ORD to YYZ)"
+            ],
+            [
+              "Date & Time",
+              "December 29, 2026, ~7:10 p.m. CST"
+            ],
+            [
+              "People Aboard",
+              "162 passengers and 6 crew members"
+            ],
+            [
+              "Ignition Source",
+              "Passenger personal electronic charging device"
+            ],
+            [
+              "Outcome",
+              "1 passenger hospitalized (fair condition); replacement jet"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Flight 2496 Response Sequence and 2027 Cabin Battery Rules",
+          "items": [
+            {
+              "date": "Dec 29, 7:10 PM",
+              "title": "Device ignites during taxi at Chicago O'Hare",
+              "detail": "Pilots abort takeoff and return to gate while crew seals the charger inside a fire containment bag in a lavatory."
+            },
+            {
+              "date": "Dec 29, Evening",
+              "title": "Passenger treated; 162 travelers rebooked",
+              "detail": "Chicago paramedics transport injured man to Resurrection Medical Center; United dispatches a replacement plane to Toronto."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Stricter airline power bank policies take effect",
+              "detail": "Carriers tighten bans on overhead-bin storage, in-flight charging, and packs above 100Wh across global routes."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: DReifGalaxyM31, CC BY 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:United_Airlines_aircraft_at_DIA_in_the_morning.JPG"
+    }
+  },
+  {
+    "slug": "stellantis-exits-indiana-battery-venture-in-812m-samsung-sdi-deal",
+    "title": "Stellantis Exits Indiana Battery Venture in $812M Samsung SDI Deal",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-30T15:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/stellantis-exits-indiana-battery-venture-in-812m-samsung-sdi.jpg",
+    "imageAlt": "Rows of metallic prismatic lithium-ion battery cells moving along an automated cleanroom assembly conveyor inside a modern battery factory",
+    "excerpt": "Stellantis agreed on December 30 to sell its 49% stake in Kokomo, Indiana battery joint venture StarPlus Energy to Samsung SDI for $812 million cash as the plant shifts toward stationary energy storage.",
+    "keyTakeaways": [
+      "Stellantis is selling its 49% stake in StarPlus Energy to partner Samsung SDI for $812 million in cash, giving Samsung SDI 100% ownership.",
+      "The Kokomo, Indiana venture originally targeted $6.3 billion in investment and 67 GWh of annual EV cell capacity, enough for roughly 670,000 electric vehicles.",
+      "In December 2026, the Kokomo factory began shipping stationary Energy Storage Systems (ESS) instead of solely EV packs amid slower U.S. EV adoption.",
+      "Expected to close in 2027 pending regulatory approval, the deal follows Stellantis's February 2026 22-billion-euro EV writedown and $100 exit from its Canadian LG battery venture."
+    ],
+    "body": [
+      "Stellantis agreed on December 30 to sell its 49% stake in StarPlus Energy, its U.S. lithium-ion battery joint venture in Kokomo, Indiana, to partner Samsung SDI for $812 million in cash. Disclosed in separate statements by both companies and reported by Reuters, the transaction lifts Samsung SDI's ownership from 51% to 100% and is scheduled to close in 2027 subject to regulatory approvals.",
+      "Founded in 2022 during the height of U.S. electric-vehicle factory expansion, StarPlus Energy originally planned more than $6.3 billion in capital spending across two Kokomo plants with a combined annual output of 67 gigawatt-hours, enough to power roughly 670,000 EVs per year. As U.S. EV demand cooled, the Kokomo site began shipping stationary Energy Storage Systems (ESS) this month, mirroring a broader pivot by South Korean cell manufacturers toward grid and data center battery storage.",
+      "For Stellantis, the $812 million cash infusion provides liquidity without issuing new equity after its shares fell roughly 70% in 2026. Chief Executive Antonio Filosa said the exit lets the automaker redirect capital toward powertrains matching current buyer demand, including hybrids and internal combustion engines. The agreement follows Stellantis's February 2026 decision to record more than 22 billion euros ($23.4 billion) in EV-related charges and sell its 49% stake in Canadian battery venture NextStar Energy to LG Energy Solution for $100.",
+      "Despite unwinding shared factory ownership, Stellantis and Samsung SDI said they will continue exploring future battery supply agreements and technical collaboration. For electronics and energy-storage buyers, Samsung SDI taking full control of a 67 GWh U.S. manufacturing footprint accelerates domestic production of prismatic cells for stationary grid storage and AI data center backup power at a time when automotive cell demand has softened."
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Euronext: Stellantis to Sell US Battery JV Stake to Samsung SDI for $812 Million",
+        "url": "https://live.euronext.com/en/financial-news/stellantis-sell-us-battery-jv-stake-samsung-sdi-812-million"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Stellantis 2026 North American Battery JV Exits",
+          "headers": [
+            "Joint Venture",
+            "Location",
+            "Partner",
+            "Stellantis Exit Terms"
+          ],
+          "rows": [
+            [
+              "NextStar Energy",
+              "Canada",
+              "LG Energy Solution",
+              "49% stake sold for $100 (Feb 2026)"
+            ],
+            [
+              "StarPlus Energy",
+              "Kokomo, Indiana",
+              "Samsung SDI",
+              "49% stake sold for $812M cash (Dec 30, 2026)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "StarPlus Energy Timeline and Strategic Pivot",
+          "items": [
+            {
+              "date": "2022",
+              "title": "Stellantis and Samsung SDI launch StarPlus Energy",
+              "detail": "Partners commit to over $6.3B across two Indiana factories targeting 67 GWh annual EV battery capacity."
+            },
+            {
+              "date": "Feb 2026",
+              "title": "Stellantis books EUR 22B ($23.4B) EV charges",
+              "detail": "Automaker scales back EV roadmap and exits Canadian NextStar Energy JV with LG Energy Solution."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "Kokomo plant starts ESS shipments; $812M sale signed",
+              "detail": "Facility begins shipping stationary energy storage units as Samsung SDI agrees to buy 100% control."
+            },
+            {
+              "date": "2027",
+              "title": "Expected transaction closing",
+              "detail": "Transfer of Stellantis's 49% stake closes pending customary and U.S. regulatory approvals."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Sig. Chiocciola, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Reid_Gardner_BESS.jpg"
+    }
+  },
+  {
     "slug": "sk-hynix-commits-6-9b-to-asml-duv-lithography-tools-through-2028",
     "title": "SK Hynix Commits $6.9B to ASML DUV Lithography Tools Through 2028",
     "category": "Silicon & Chips",
