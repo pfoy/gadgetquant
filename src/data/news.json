@@ -1,5 +1,132 @@
 [
   {
+    "slug": "cisa-flags-exploited-vmware-vcenter-trellix-hx-and-papercut-flaws",
+    "title": "CISA Flags Exploited VMware vCenter, Trellix HX and PaperCut Flaws",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T19:02:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cisa-flags-exploited-vmware-vcenter-trellix-hx-and-papercut-.jpg",
+    "imageAlt": "Rows of server racks with blue status lights in a dim server room, one rack lit red",
+    "excerpt": "CISA added eight actively exploited flaws to its Known Exploited Vulnerabilities list on December 30: three in Trellix's HX Console, one in Broadcom's VMware vCenter and four in PaperCut NG/MF. Federal agencies must fix most of them by January 2.",
+    "keyTakeaways": [
+      "CISA's December 30 update adds eight flaws that attackers are already using, bringing the Known Exploited Vulnerabilities list to 1,882 entries.",
+      "Three Trellix HX Console flaws affect version 10.0.5 and earlier; the worst, CVE-2026-13403, is rated a maximum 10 and lets an attacker run commands without logging in.",
+      "CVE-2026-149566 lets an attacker with vCenter admin rights run commands on the server; Broadcom fixed it in vCenter 9.1.2.0100 and 8.0 U3n.",
+      "The four PaperCut NG/MF flaws are fixed in 26.0.8 and 25.0.15, the emergency releases PaperCut shipped on December 29 after attacks on print servers."
+    ],
+    "body": [
+      "The US Cybersecurity and Infrastructure Security Agency (CISA) added eight vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on December 30, meaning it has evidence attackers are using them. The list now holds 1,882 entries. Federal civilian agencies must patch six of the new flaws by January 2 and the other two by January 13, and CISA urges every organization to treat the list as a patching priority.",
+      "## Trellix HX Console",
+      "Three flaws hit Trellix HX Console, the management server for Trellix's endpoint detection product, in version 10.0.5 and all earlier versions. CVE-2026-13403, rated 10 out of 10, exposes a PDF generation endpoint that an attacker can reach without logging in to run commands. CVE-2026-107105 (9.2) bypasses all authorization controls and lets an unauthenticated attacker upload arbitrary files into the security content update directory. CVE-2026-107101 (9.2) is an authentication bypass through host header injection that exposes protected information.",
+      "Because HX Console pushes content to every protected computer, a compromised console is a route onto all of them. Trellix published updates and an advisory for HX appliances; the CVE records date the flaws to December 14.",
+      "## VMware vCenter",
+      "CVE-2026-149566 is a command injection flaw in vCenter's sendmail workflow, rated 7.2. It needs an attacker who already has network access and administrative privileges, but then lets them run arbitrary commands on the server that manages a company's VMware virtual machines. Broadcom fixed it in vCenter 9.1.2.0100 and 8.0 U3n. vCenter 9.0, VMware Cloud Foundation 5.x and Telco Cloud versions need the remediation steps in Broadcom's advisory.",
+      "## PaperCut NG/MF",
+      "The four PaperCut flaws are part of the attack chain PaperCut disclosed when it shipped emergency versions 26.0.8 and 25.0.15 on December 29. They include CVE-2026-160619, a 9.2-rated deserialization bug in PaperCut MF device integrations, and CVE-2026-94182, a 9.3-rated weak authentication flaw in the XML-RPC system that can hand an attacker a valid token. CVE-2026-160616 and CVE-2026-160618, with January 13 deadlines, cover missing permission checks and an unchecked scan-to-folder path.",
+      "None of the eight is in consumer software, but all three products sit at the center of office networks. Anyone running them should install the fixed versions now and check for signs of compromise, as CISA's forensic triage requirements for these entries direct."
+    ],
+    "sources": [
+      {
+        "label": "CISA: Known Exploited Vulnerabilities catalog (JSON feed)",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      {
+        "label": "CVE.org: CVE-2026-13403 (Trellix HX Console)",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-13403"
+      },
+      {
+        "label": "CVE.org: CVE-2026-149566 (VMware vCenter)",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149566"
+      },
+      {
+        "label": "Broadcom: VMware vCenter security advisory 39937",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+      },
+      {
+        "label": "PaperCut: Security bulletin, December 29, 2026",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "label": "GadgetQuant: PaperCut 26.0.8 stops active print attacks",
+        "url": "https://gadgetquant.com/news/papercut-ng-mf-26-0-8-patches-exploited-cvss-9-2-rce-chain/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "The eight flaws CISA added on December 30, 2026",
+          "headers": [
+            "CVE",
+            "Product and flaw",
+            "Severity",
+            "Fixed in",
+            "Federal deadline"
+          ],
+          "rows": [
+            [
+              "CVE-2026-13403",
+              "Trellix HX Console: unauthenticated command execution via PDF endpoint",
+              "10 (CVSS 4.0)",
+              "Update past 10.0.5",
+              "Jan 2"
+            ],
+            [
+              "CVE-2026-107105",
+              "Trellix HX Console: authorization bypass, arbitrary file upload",
+              "9.2 (CVSS 4.0)",
+              "Update past 10.0.5",
+              "Jan 2"
+            ],
+            [
+              "CVE-2026-107101",
+              "Trellix HX Console: authentication bypass via host header",
+              "9.2 (CVSS 4.0)",
+              "Update past 10.0.5",
+              "Jan 2"
+            ],
+            [
+              "CVE-2026-149566",
+              "VMware vCenter: admin command injection in sendmail",
+              "7.2 (CVSS 3.1)",
+              "9.1.2.0100, 8.0 U3n",
+              "Jan 2"
+            ],
+            [
+              "CVE-2026-94182",
+              "PaperCut NG/MF: weak XML-RPC authentication",
+              "9.3 (CVSS 4.0)",
+              "26.0.8, 25.0.15",
+              "Jan 2"
+            ],
+            [
+              "CVE-2026-160619",
+              "PaperCut MF: deserialization of untrusted data",
+              "9.2 (CVSS 4.0)",
+              "26.0.8, 25.0.15",
+              "Jan 2"
+            ],
+            [
+              "CVE-2026-160616",
+              "PaperCut NG/MF: missing API permission checks",
+              "7.1 (CVSS 4.0)",
+              "26.0.8, 25.0.15",
+              "Jan 13"
+            ],
+            [
+              "CVE-2026-160618",
+              "PaperCut MF: unchecked scan-to-folder path",
+              "5.9 (CVSS 4.0)",
+              "26.0.8, 25.0.15",
+              "Jan 13"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "ladybird-releases-first-native-windows-alpha-2026-53-0-for-x64-pcs",
     "title": "Ladybird Releases First Native Windows Alpha 2026.53.0 for x64 PCs",
     "category": "OS & Software",
