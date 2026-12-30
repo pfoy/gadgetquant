@@ -1,5 +1,365 @@
 [
   {
+    "slug": "ladybird-releases-first-native-windows-alpha-2026-53-0-for-x64-pcs",
+    "title": "Ladybird Releases First Native Windows Alpha 2026.53.0 for x64 PCs",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-30T18:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ladybird-releases-first-native-windows-alpha-2026-53-0-for-x64-pcs.jpg",
+    "imageAlt": "Matte-black desktop monitor and aluminum keyboard on a sunlit wooden desk in a developer studio",
+    "excerpt": "The Ladybird Browser Initiative has released its first native Windows alpha build, version 2026.53.0, bringing its scratch-built web engine with Direct3D rendering and GPU video decoding to x64 Windows PCs.",
+    "keyTakeaways": [
+      "Ladybird 2026.53.0 is the project's first native Windows alpha, currently supporting 64-bit x64 PCs with built-in automatic updates.",
+      "The browser runs the same independent LibWeb and LibJS engine used on macOS and Linux, rather than Chromium, WebKit, or Gecko.",
+      "Windows integration includes Direct3D page rendering, hardware GPU video decoding, sandboxed web content, native spell checking, and OS media controls.",
+      "Project founder Andreas Kling explicitly warns that the Windows alpha is the youngest port and carries no security promises yet."
+    ],
+    "body": [
+      "The Ladybird Browser Initiative has shipped its first native Windows alpha build, starting with version 2026.53.0 on December 30, 2026. Previously limited to macOS and Linux testers, the independent non-profit browser moved Windows support up on its roadmap in response to sustained user demand.",
+      "Unlike nearly every alternative browser on Windows, Ladybird does not wrap Chromium, WebKit, or Gecko. The Windows release ships with the same custom-built engine used on macOS and Linux, paired with native Windows subsystems. Pages render through Direct3D, video decodes on the GPU, and web content executes inside a sandboxed process.",
+      "## Native Windows features and current limits",
+      "Build 2026.53.0 hooks into Windows spell checking and system media controls, and it includes a built-in updater that downloads and installs future rolling alpha builds automatically. For now, installers target x64 Windows PCs only, leaving Windows on Arm hardware unsupported in this initial release.",
+      "Because Windows is the youngest of Ladybird's three desktop targets, developers expect platform-specific bugs and broken sites that do not occur on macOS or Linux. To speed up triage across diverse PC hardware configurations, the browser includes an in-app broken-site reporter and an opt-in crash report viewer that lets testers inspect logs before submitting them.",
+      "## Not ready for daily banking or sensitive logins",
+      "Ladybird's team reiterated a clear warning for early adopters: the alpha release makes no security guarantees. Users testing 2026.53.0 should keep sensitive accounts and daily browsing in a hardened mainstream browser, and security researchers who discover sandbox escapes or memory bugs on Windows are encouraged to report them directly to the project."
+    ],
+    "sources": [
+      {
+        "label": "Ladybird Browser Initiative: Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/"
+      },
+      {
+        "label": "Ladybird Official Website and Downloads",
+        "url": "https://ladybird.org/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Ladybird Windows Alpha 2026.53.0 Specifications",
+          "headers": [
+            "Component",
+            "Windows Alpha Details"
+          ],
+          "rows": [
+            [
+              "Initial Release",
+              "Version 2026.53.0 (December 30, 2026)"
+            ],
+            [
+              "Architecture",
+              "Windows x64 PCs only (Arm64 not yet supported)"
+            ],
+            [
+              "Rendering & Media",
+              "Direct3D page rendering, GPU video decoding"
+            ],
+            [
+              "Security Model",
+              "Sandboxed web content; no alpha security guarantees"
+            ],
+            [
+              "OS Integration",
+              "Windows spell check, media controls, built-in updater"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "As before, we make no promises about security in the alpha. If you break into Ladybird on Windows, please tell us how so we can fix it.",
+          "attribution": "Andreas Kling",
+          "role": "Founder, Ladybird Browser Initiative"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "attackers-exploit-citrix-cve-2026-19490-to-grab-94-sessions-in-8-seconds",
+    "title": "Attackers Exploit Citrix CVE-2026-19490 to Grab 94 Sessions in 8 Seconds",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T18:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/attackers-exploit-citrix-cve-2026-19490-to-grab-94-sessions-in-8-seconds.jpg",
+    "imageAlt": "Rackmount enterprise network gateway appliances with glowing ethernet LEDs and fiber patch cables",
+    "excerpt": "An automated Christmas Eve attack scanned 9,337 Citrix NetScaler appliances across 69 countries for CVSS 9.3 authentication bypass flaw CVE-2026-19490, harvesting 94 valid session cookies in eight seconds.",
+    "keyTakeaways": [
+      "SOCRadar uncovered an exposed attacker directory showing a December 24, 2026 campaign that scanned 9,337 Citrix NetScaler endpoints across 69 countries.",
+      "Of 98 appliances that tested vulnerable to CVE-2026-19490 (CVSS v4.0 9.3), 94 returned valid session cookies inside an eight-second automated run.",
+      "Within 18 minutes (06:45 UTC to 07:03 UTC), the operator moved from initial scanning to deploying a root payload and saving a Russian-language report.",
+      "Admins must upgrade immediately to NetScaler 14.1-73.32, 13.1-63.21, 14.1-73.32 FIPS, or 13.1-37.277 FIPS/NDcPP and inspect configs for SAML and Gateway vservers."
+    ],
+    "body": [
+      "A high-speed automated exploitation campaign hit thousands of internet-facing Citrix NetScaler appliances on December 24, 2026, abusing a critical authentication bypass flaw patched four months earlier. Threat intelligence firm SOCRadar, whose findings were detailed on December 30, discovered an exposed working directory containing the operator's scan logs, exploit scripts, and a finished Russian-language intrusion report.",
+      "The attack targeted CVE-2026-19490, a CVSS v4.0 9.3 vulnerability (CWE-288) in NetScaler ADC and NetScaler Gateway documented in Cloud Software Group's Security Bulletin CTX696939. According to SOCRadar, the operator scanned 9,337 NetScaler endpoints across 69 countries. Ninety-eight appliances tested vulnerable, and 94 of them returned valid authenticated session cookies during a single eight-second execution window.",
+      "## Eighteen minutes from scan to root payload",
+      "Logs recovered from the operator's server show the first scan began at 06:45 UTC on December 24. By 07:03 UTC, just 18 minutes later, the script had probed every target, harvested active sessions from 94 gateways, initiated root payload deployment, and compiled a summary report. Most exposed devices sat in Germany, Taiwan, Hong Kong, Austria, France, Spain, Switzerland, South Korea, and the UAE.",
+      "Separate telemetry from threat intelligence firm Previdian confirmed broader in-the-wild exploitation, recording 67 attack attempts from 19 unique IP addresses routed through Brazil, Hong Kong, Panama, Russia, and the United States. Enterprise network teams can track related active perimeter exploitation in our GadgetQuant CISA KEV Security Tracker.",
+      "## Required NetScaler patches and configuration checks",
+      "Cloud Software Group urges administrators running NetScaler ADC or NetScaler Gateway configured as a Gateway (SSL VPN, ICA Proxy, CVPN, RDP Proxy) or AAA virtual server to upgrade immediately. Organizations on 14.1-43.56+ or 13.1-61.28+ are exposed when a SAML action is configured, while older 14.1 and 13.1 builds and 13.1 FIPS are vulnerable whenever Gateway or AAA virtual servers are active. Admins should audit running configurations for `add authentication samlAction`, `add authentication vserver`, or `add vpn vserver`, install the patched builds listed below, and terminate all existing active sessions after upgrading."
+    ],
+    "sources": [
+      {
+        "label": "Citrix Support: Security Bulletin CTX696939 (CVE-2026-19489 and CVE-2026-19490)",
+        "url": "https://support.citrix.com/external/article/CTX696939/netscaler-adc-and-netscaler-gateway-secu.html"
+      },
+      {
+        "label": "The Hacker News: Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "CVE-2026-19490 Patch and Exploitation Timeline",
+          "items": [
+            {
+              "date": "Aug 2026",
+              "title": "Citrix publishes CTX696939 patches",
+              "detail": "Cloud Software Group fixes CVSS v4.0 9.3 authentication bypass CVE-2026-19490 in NetScaler ADC and Gateway."
+            },
+            {
+              "date": "Dec 24, 06:45 UTC",
+              "title": "Mass scan hits 9,337 NetScaler gateways",
+              "detail": "Automated tooling probes endpoints across 69 countries, identifying 98 unpatched vulnerable appliances."
+            },
+            {
+              "date": "Dec 24, 8-sec run",
+              "title": "94 valid session cookies harvested",
+              "detail": "Exploit script extracts authenticated session tokens from 94 of the 98 vulnerable gateways in eight seconds."
+            },
+            {
+              "date": "Dec 24, 07:03 UTC",
+              "title": "Root payload staging completed",
+              "detail": "Operator begins planting root payloads and writes an automated Russian-language operation summary."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "SOCRadar findings publicly disclosed",
+              "detail": "Exposed attacker directory confirms automated mass exploitation alongside 67 Previdian sensor hits."
+            }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Fixed NetScaler ADC and Gateway Releases (CTX696939)",
+          "headers": [
+            "Product Branch",
+            "Minimum Patched Release",
+            "Pre-Condition Check"
+          ],
+          "rows": [
+            [
+              "NetScaler ADC / Gateway 14.1",
+              "14.1-73.32 and later",
+              "Gateway/AAA vserver (+ SAML on 14.1-43.56+)"
+            ],
+            [
+              "NetScaler ADC / Gateway 13.1",
+              "13.1-63.21 and later",
+              "Gateway/AAA vserver (+ SAML on 13.1-61.28+)"
+            ],
+            [
+              "NetScaler ADC 14.1-FIPS",
+              "14.1-73.32 FIPS and later",
+              "Gateway/AAA vserver (+ SAML on 14.1-66.68+)"
+            ],
+            [
+              "NetScaler ADC 13.1-FIPS / NDcPP",
+              "13.1-37.277 and later",
+              "Gateway or AAA vserver enabled"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "sony-brings-four-playstation-plus-games-including-yotei-legends-jan-5",
+    "title": "Sony Brings Four PlayStation Plus Games Including Yotei Legends Jan 5",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-30T18:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/sony-brings-four-playstation-plus-games-including-yotei-legends-jan-5.jpg",
+    "imageAlt": "White and black wireless gaming controller resting on a walnut coffee table in front of a living room TV",
+    "excerpt": "Sony announced four PlayStation Plus Monthly Games launching January 5 through February 1, 2027, headlined by standalone PS5 multiplayer title Ghost of Yotei Legends alongside Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2.",
+    "keyTakeaways": [
+      "All PlayStation Plus tiers (Essential, Extra, and Premium) can claim four monthly titles from Tuesday, January 5 through Monday, February 1, 2027.",
+      "Ghost of Yotei Legends (PS5) is a standalone online co-op mode featuring two-player Story arcs and four-player Incursions, and it does not include the base Ghost of Yotei campaign.",
+      "The rest of the January lineup adds Kena: Bridge of Spirits (PS5, PS4), Party Animals (PS5), and Tails of Iron 2: Whiskers of Winter (PS5, PS4).",
+      "Subscribers have until Monday, January 4 to claim December's three titles: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, and Amnesia: The Bunker."
+    ],
+    "body": [
+      "Sony Interactive Entertainment unveiled its January 2027 PlayStation Plus Monthly Games lineup on December 30, giving subscribers across Essential, Extra, and Premium tiers four titles instead of the usual three. All four games unlock on Tuesday, January 5, and remain claimable through Monday, February 1, 2027.",
+      "The headline addition is Ghost of Yotei Legends on PS5, an online cooperative multiplayer experience pitting players against supernatural, demonic versions of the Yotei Six. It ships with two-player Story mission arcs that build into four-player Incursions. Sony explicitly noted a key caveat on PlayStation Blog: the PlayStation Plus release is a standalone experience and does not include the full single-player Ghost of Yotei base game.",
+      "## Three additional PS5 and PS4 titles round out January",
+      "Alongside Ghost of Yotei Legends, subscribers receive Kena: Bridge of Spirits on both PS5 and PS4, a story-driven action-adventure built around spirit companions and fast-paced combat. PS5 owners also get physics-based multiplayer brawler Party Animals for local and online matches, while PS5 and PS4 players can claim Tails of Iron 2: Whiskers of Winter, an action-RPG sequel centered on parrying combat, gear crafting, and settlement upgrades.",
+      "## January 4 deadline for December's outgoing games",
+      "Before the new lineup rotates in, PlayStation Plus members have until Monday, January 4, 2027, to add December's monthly games to their library. That outgoing batch includes Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, and horror title Amnesia: The Bunker. Once claimed, monthly titles stay playable for as long as an active PlayStation Plus subscription is maintained."
+    ],
+    "sources": [
+      {
+        "label": "PlayStation.Blog: PlayStation Plus Monthly Games for January 2027",
+        "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "PlayStation Plus January 2027 Monthly Games Lineup",
+          "headers": [
+            "Title",
+            "Platforms",
+            "Genre / Key Note"
+          ],
+          "rows": [
+            [
+              "Ghost of Yotei Legends",
+              "PS5",
+              "Online co-op (standalone; base game not included)"
+            ],
+            [
+              "Kena: Bridge of Spirits",
+              "PS5, PS4",
+              "Single-player action-adventure"
+            ],
+            [
+              "Party Animals",
+              "PS5",
+              "Local and online physics party brawler"
+            ],
+            [
+              "Tails of Iron 2: Whiskers of Winter",
+              "PS5, PS4",
+              "Action-RPG with combat and settlement upgrades"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "PlayStation Plus Claim Deadlines",
+          "items": [
+            {
+              "date": "Jan 4, 2027",
+              "title": "Final day to claim December 2026 games",
+              "detail": "Last chance to add Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, and Amnesia: The Bunker."
+            },
+            {
+              "date": "Jan 5, 2027",
+              "title": "January 2027 four-game lineup goes live",
+              "detail": "Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2 unlock for all tiers."
+            },
+            {
+              "date": "Feb 1, 2027",
+              "title": "January claim window closes",
+              "detail": "Final day to add all four January titles to your PlayStation Plus library before February's rotation."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "beijing-drops-500-yuan-smartphone-and-pc-subsidies-starting-january-1",
+    "title": "Beijing Drops 500-Yuan Smartphone and PC Subsidies Starting January 1",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-30T18:26:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/beijing-drops-500-yuan-smartphone-and-pc-subsidies-starting-january-1.jpg",
+    "imageAlt": "Rows of unbranded smartphones and silver aluminum laptops displayed on a bright retail counter",
+    "excerpt": "China's NDRC and Ministry of Finance dropped smartphones, PCs, tablets, and smartwatches from the 2027 national trade-in program, ending the 15% consumer subsidy capped at 500 yuan ($75) on January 1.",
+    "keyTakeaways": [
+      "Joint 2027 trade-in guidelines issued by China's National Development and Reform Commission (NDRC) and Ministry of Finance remove smartphones, PCs, tablets, and smartwatches from nationwide subsidies starting January 1, 2027.",
+      "Active through 2025 and 2026, the previous consumer electronics program offered a 15% discount capped at 500 yuan (about US$75) on eligible devices priced under 6,000 yuan.",
+      "Central government funds for 2027 shift instead toward electric vehicles, elderly-friendly home renovations, and home cleaning robots, which retain a 15% subsidy capped at 500 yuan.",
+      "Analysts warn the cutoff removes a key demand cushion for China's contracting smartphone market just as rising memory chip costs pressure 2027 handset pricing."
+    ],
+    "body": [
+      "China is ending its nationwide consumer subsidy program for smartphones, personal computers, tablets, and smartwatches starting January 1, 2027. Under joint 2027 equipment-renewal and trade-in guidelines released by the National Development and Reform Commission (NDRC) and the Ministry of Finance on December 29, personal consumer gadgets have been removed from central government funding.",
+      "Throughout 2025 and 2026, the national trade-in scheme gave mainland shoppers a 15% discount capped at 500 yuan (roughly US$75) on eligible smartphones and digital devices priced below 6,000 yuan. As reported by the South China Morning Post on December 30, the incentive served as a critical demand cushion for domestic handset makers and retailers during a sluggish upgrade cycle.",
+      "## Where Beijing is redirecting 2027 trade-in funds",
+      "Rather than subsidizing general consumer electronics and traditional appliances such as televisions and refrigerators, Beijing's 2027 policy redirects central fiscal support toward new-energy vehicles, elderly-friendly home renovations, gas safety upgrades, and automated home cleaning robots. Cleaning robots inherit the 15% subsidy structure capped at 500 yuan per unit.",
+      "## Fresh margin squeeze for 2027 phone and PC makers",
+      "Removing the 500-yuan national rebate hits at an awkward moment for hardware brands competing in the world's largest smartphone market. With mobile DRAM and NAND contract prices climbing into 2027, manufacturers including Apple, Huawei, Xiaomi, and Vivo now face higher bill-of-materials costs without state-backed checkout discounts to absorb retail price increases. Individual municipalities such as Shenzhen may still deploy smaller local voucher campaigns, but brands will largely have to fund their own promotional discounts."
+    ],
+    "sources": [
+      {
+        "label": "South China Morning Post: China's smartphone market set to continue declining as US$75 subsidy cut",
+        "url": "https://www.scmp.com/tech/big-tech/article/3379825/chinas-smartphone-market-set-continue-declining-us75-subsidy-cut"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "China National Trade-In Subsidy Program: 2025-2026 vs. 2027",
+          "headers": [
+            "Category",
+            "2025-2026 National Policy",
+            "2027 National Policy"
+          ],
+          "rows": [
+            [
+              "Smartphones (<6,000 yuan)",
+              "15% off, capped at 500 yuan (~$75)",
+              "Dropped from national program"
+            ],
+            [
+              "PCs, Tablets, Smartwatches",
+              "Eligible under 3C digital scheme",
+              "Dropped from national program"
+            ],
+            [
+              "Home Cleaning Robots",
+              "Outside core 3C handset tier",
+              "15% off, capped at 500 yuan (~$75)"
+            ],
+            [
+              "New-Energy Vehicles (NEVs)",
+              "Supported under auto trade-in",
+              "Retained as 2027 fiscal priority"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "China Consumer Electronics Subsidy Timeline",
+          "items": [
+            {
+              "date": "2025 - 2026",
+              "title": "500-yuan national 3C gadget subsidy active",
+              "detail": "Buyers receive 15% off eligible phones, PCs, tablets, and watches under 6,000 yuan."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "NDRC and Ministry of Finance publish 2027 notice",
+              "detail": "Updated guidelines exclude smartphones, PCs, tablets, TVs, and refrigerators from central subsidies."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Nationwide gadget subsidy cutoff takes effect",
+              "detail": "Central funds shift to NEVs, home renovations, and cleaning robots; brands rely on private promos."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "ubiquiti-patches-unifi-os-login-bypass-on-dream-machines-and-gateways",
     "title": "Ubiquiti Patches UniFi OS Login Bypass on Dream Machines and Gateways",
     "category": "Device Security",
