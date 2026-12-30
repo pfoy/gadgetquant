@@ -1,5 +1,266 @@
 [
   {
+    "slug": "samsung-2027-odyssey-gaming-monitors-push-oled-to-720hz-at-ces-2027",
+    "title": "Six New Samsung Odyssey Monitors Push OLED Gaming Up to 720 Hz",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-30T00:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/samsung-2027-odyssey-gaming-monitors-push-oled-to-720hz-at-ces-2027.jpg",
+    "imageAlt": "Unbranded ultra-wide curved OLED gaming monitor resting on a dark matte wooden desk in a dimly lit modern concrete room, displaying colorful high-contrast light trails",
+    "excerpt": "Samsung unveiled six flagship 2027 Odyssey gaming monitors ahead of CES 2027, headlined by a 49-inch Penta Tandem QD-OLED hitting 720 Hz in Dual Mode, a 32-inch Triple Mode 4K OLED, and a 57-inch Dual UHD Neo G9.",
+    "keyTakeaways": [
+      "Samsung announced six headline 2027 Odyssey models for CES 2027, plus five 27-inch OLED G6 and G5 variants ranging from 180 Hz to 500 Hz.",
+      "The 49-inch Odyssey OLED G9 (49G95SJ) uses a fifth-generation Penta Tandem QD-OLED panel with 20% higher brightness and Dual Mode switching from Dual QHD at 360 Hz to Dual HD at 720 Hz.",
+      "The 32-inch Odyssey OLED G8 (32G80SJ) introduces Triple Mode (4K at 360 Hz, QHD at 520 Hz, or FHD at 680 Hz) alongside an RGB sub-pixel layout for sharper text.",
+      "The 57-inch Odyssey Neo G9 (G95NJ) adds Odyssey Clear Motion Pro backlight control and Dual Mode (Dual UHD at 240 Hz or Dual FHD at 360 Hz), while Samsung also teased a Razer collaboration on two 45-inch 1000R OLED G9 displays."
+    ],
+    "body": [
+      "Samsung Electronics announced its 2027 Odyssey gaming monitor lineup on December 29 ahead of CES 2027, unveiling six flagship displays that pair fifth-generation QD-OLED panels with multi-mode refresh-rate switching up to 720 Hz. The lineup spans 32-inch to 57-inch screen sizes and will be joined in 2027 by five additional 27-inch Odyssey OLED G6 and G5 models offering QHD resolution from 180 Hz to 500 Hz.",
+      "Leading the OLED tier is the 49-inch Odyssey OLED G9 (model 49G95SJ), which Samsung describes as the first 49-inch gaming monitor combining Dual QHD (5,120 x 1,440) resolution with a 360 Hz refresh rate and a 0.03 ms gray-to-gray response time. Built on a five-layer Penta Tandem QD-OLED structure that delivers 20% higher brightness than the four-layer G95SD predecessor, the 49G95SJ also supports Dual Mode to drop resolution to Dual HD (2,560 x 720) at up to 720 Hz for competitive play.",
+      "For desktop 4K players, the 32-inch Odyssey OLED G8 (32G80SJ) pairs the same fifth-generation Penta Tandem QD-OLED architecture with an RGB sub-pixel structure aimed at improving text clarity in productivity apps. Its Triple Mode lets users toggle between 4K at 360 Hz, QHD at 520 Hz, and FHD at 680 Hz. Samsung also introduced the 42-inch Odyssey OLED G7 (42G75SJ), the first 42-inch 16:9 curved 1000R 4K OLED gaming monitor, rated at 165 Hz with 0.03 ms response and built-in SOUND BY JBL speakers.",
+      "Rounding out the ultrawide showcase are the 57-inch Odyssey Neo G9 (G95NJ) and two 45-inch 1000R curved Odyssey OLED G9 models (45G95SJ at 5,120 x 2,160 WUHD and 45G93SJ at 3,440 x 1,440 WQHD) developed in collaboration with Razer. The Mini-LED 57-inch G95NJ introduces Odyssey Clear Motion Pro backlight control to cut motion blur while limiting brightness loss, and adds Dual Mode switching between Dual UHD (7,680 x 2,160) at 240 Hz and Dual FHD (3,840 x 1,080) at up to 360 Hz.",
+      "All six flagship displays will support AMD FreeSync Premium Pro, and the five OLED models will carry NVIDIA G-SYNC Compatible certification at launch. Samsung said regional availability, release windows, and retail pricing for the 2027 Odyssey family will be announced later. Buyers planning GPU upgrades to drive Dual UHD 240 Hz or 4K 360 Hz panels can compare frame-rate and display requirements using GadgetQuant's hardware guides."
+    ],
+    "sources": [
+      {
+        "label": "Samsung US Newsroom: Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027 (Dec 29, 2026)",
+        "url": "https://news.samsung.com/us/samsung-showcase-new-odyssey-gaming-monitor-lineup-ces-2027/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Samsung 2027 Flagship Odyssey Gaming Monitor Lineup (CES 2027)",
+          "headers": [
+            "Model",
+            "Size & Panel",
+            "Native Mode",
+            "Multi-Mode Max",
+            "Key Feature"
+          ],
+          "rows": [
+            [
+              "Odyssey Neo G9 (G95NJ)",
+              "57\" 32:9 Curved",
+              "Dual UHD 240 Hz",
+              "Dual FHD 360 Hz",
+              "Odyssey Clear Motion Pro"
+            ],
+            [
+              "Odyssey OLED G9 (49G95SJ)",
+              "49\" 32:9 QD-OLED",
+              "Dual QHD 360 Hz",
+              "Dual HD 720 Hz",
+              "Penta Tandem (+20% bright)"
+            ],
+            [
+              "Odyssey OLED G9 (45G95SJ)",
+              "45\" 1000R OLED",
+              "WUHD 5120x2160",
+              "CES 2027 TBA",
+              "Razer collaboration"
+            ],
+            [
+              "Odyssey OLED G9 (45G93SJ)",
+              "45\" 1000R OLED",
+              "WQHD 3440x1440",
+              "CES 2027 TBA",
+              "Razer collaboration"
+            ],
+            [
+              "Odyssey OLED G8 (32G80SJ)",
+              "32\" 4K QD-OLED",
+              "4K 360 Hz",
+              "QHD 520 / FHD 680 Hz",
+              "Triple Mode + RGB sub-pixel"
+            ],
+            [
+              "Odyssey OLED G7 (42G75SJ)",
+              "42\" 16:9 1000R OLED",
+              "4K 165 Hz",
+              "Single mode (0.03 ms)",
+              "SOUND BY JBL speakers"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "As the games people play and the spaces they play in continue to evolve, so do their expectations for monitors. With ultra-high refresh rates, exceptional picture quality, and a variety of screen sizes, our new Odyssey lineup allows more players to experience games in the way that suits them best.",
+          "attribution": "Hun Lee",
+          "role": "Executive Vice President, Visual Display Business, Samsung Electronics"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "qemu-vm-escape-flaw-cve-2026-137688-forces-vps-power-cycles",
+    "title": "QEMU Flaw CVE-2026-137688 Forces Full VPS Power Cycles to Patch",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T00:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/qemu-vm-escape-flaw-cve-2026-137688-forces-vps-power-cycles.jpg",
+    "imageAlt": "Close-up down a dark data center aisle showing black metal server racks with glowing amber and green LED status indicators and neatly bundled Ethernet patch cables",
+    "excerpt": "A high-severity use-after-free bug in QEMU's vhost-net data path (CVE-2026-137688, CVSS 8.2) allows guest-to-host VM escape, forcing cloud hosts like Contabo and netcup to power-cycle customer virtual servers because guest reboots do not load the patched hypervisor.",
+    "keyTakeaways": [
+      "CVE-2026-137688 (CVSS 3.1 score 8.2 High) is a use-after-free vulnerability in QEMU's vhost-net accelerated networking implementation for virtio-net devices.",
+      "Red Hat confirmed that exploitation resulting in code execution inside the QEMU host process has been demonstrated, and researcher Ozgun Kultekin achieved 22 of 22 host root escapes on Proxmox VE 9.2.",
+      "Rebooting from inside a virtual machine does not terminate the host QEMU process; administrators must stop and cold-start VMs or live-migrate them to a patched host node.",
+      "Proxmox VE shipped pve-qemu-kvm 11.1.3-5 (with 11.1.3-7 in testing for an OVMF/virtiofs boot fix), while Red Hat advises disabling vhost-net via virsh edit when immediate patching is not possible."
+    ],
+    "body": [
+      "Cloud hosting providers including Contabo and netcup are forcing emergency power cycles on customer virtual private servers to remediate CVE-2026-137688, a high-severity QEMU virtual machine escape flaw carrying a CVSS 3.1 base score of 8.2. Because the bug lives in the host hypervisor process rather than the guest operating system, running a standard reboot inside a virtual server leaves the vulnerable QEMU binary running in memory.",
+      "According to the NIST National Vulnerability Database and Red Hat's security advisory, CVE-2026-137688 is a use-after-free defect in QEMU's vhost-net implementation, the kernel-accelerated data path used by virtio-net virtual network interfaces. A privileged user inside a guest VM can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries containing a guest-chosen buffer index and length into freed QEMU heap memory.",
+      "Red Hat noted in its advisory that exploitation resulting in code execution inside the QEMU host process has been demonstrated. Security researcher Ozgun Kultekin of Wakefield, who reported the bug privately on November 25 ahead of its December 22 disclosure, documented full host root compromises in 22 of 22 lab runs on Proxmox VE 9.2, where QEMU runs as root without a seccomp sandbox, along with repeated successes on Debian 13 and Ubuntu 26.04. On Red Hat platforms, QEMU runs as an unprivileged user confined by SELinux, limiting post-escape impact unless chained with a separate libvirt bug.",
+      "Proxmox VE maintainers published a patched pve-qemu-kvm 11.1.3-5 package the day after disclosure, followed by test build 11.1.3-7 to address a boot regression affecting UEFI OVMF guests using virtiofs. For multi-tenant hosts that cannot immediately upgrade QEMU, Red Hat's mitigation guidance directs operators to shut down each guest VM completely, run virsh edit on the domain XML, and add <backend type='qemu'/> inside each virtio network interface to disable vhost-net.",
+      "VPS customers whose providers are rolling out forced stops and starts should verify that web servers, databases, and Docker containers are configured for automatic startup on boot. System administrators monitoring virtualization and Linux kernel threats can also check the GadgetQuant CISA KEV tracker for actively exploited enterprise flaws."
+    ],
+    "sources": [
+      {
+        "label": "Red Hat Security Advisory: CVE-2026-137688 (QEMU vhost-net Use-After-Free)",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-137688"
+      },
+      {
+        "label": "NIST National Vulnerability Database: CVE-2026-137688",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137688"
+      },
+      {
+        "label": "QEMU GitLab Issue Tracker: Issue #4940",
+        "url": "https://gitlab.com/qemu-project/qemu/-/issues/4940"
+      },
+      {
+        "label": "The Hacker News: QEMU VM Escape Flaw Forces VPS Power Cycles (Dec 29, 2026)",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-137688 Platform Status and Required Remediation",
+          "headers": [
+            "Platform",
+            "Current Patch / Exposure",
+            "Required Operator Action"
+          ],
+          "rows": [
+            [
+              "Proxmox VE 9.2",
+              "Fixed in pve-qemu-kvm 11.1.3-5",
+              "Update host + full VM stop/start"
+            ],
+            [
+              "Red Hat / RHEL",
+              "Important (CVSS 8.2, SELinux confined)",
+              "Patch or set backend type='qemu'"
+            ],
+            [
+              "Debian / Ubuntu",
+              "Vulnerable in unpatched QEMU builds",
+              "Apply QEMU update + cold-restart VMs"
+            ],
+            [
+              "Multi-Tenant VPS Hosts",
+              "Contabo & netcup rolling restarts",
+              "Confirm systemd/Docker auto-start"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "CVE-2026-137688 Disclosure and Remediation Timeline",
+          "items": [
+            {
+              "date": "Nov 25, 2026",
+              "title": "Private report submitted to QEMU",
+              "detail": "Wakefield researcher Ozgun Kultekin reports vhost-net use-after-free with lab root demos."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Public disclosure and NVD / Red Hat advisories",
+              "detail": "CVE-2026-137688 published with CVSS 3.1 score 8.2 and virsh vhost-net workaround."
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "Proxmox VE ships pve-qemu-kvm 11.1.3-5",
+              "detail": "Follow-up 11.1.3-7 pushed to test repo to resolve OVMF and virtiofs boot issues."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Cloud VPS hosts force rolling power cycles",
+              "detail": "Contabo and netcup warn customers that guest reboots do not reload patched host QEMU."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "google-removes-camera-coach-from-pixel-10-and-11-on-january-31",
+    "title": "Pixel 10 and 11 Lose Gemini Camera Coach Feature on January 31",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-30T00:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-removes-camera-coach-from-pixel-10-and-11-on-january-31.jpg",
+    "imageAlt": "Close-up of hands holding an unbranded matte-black smartphone horizontally in late-afternoon sunlight, framing a brick-townhouse city street on a clean edge-to-edge camera viewfinder",
+    "excerpt": "Google began emailing Pixel 10 and Pixel 11 owners on December 29 to give 30 days' notice that its Gemini-powered Camera Coach feature will shut down on January 31, 2027 due to limited usage.",
+    "keyTakeaways": [
+      "Google will permanently remove the Gemini-powered Camera Coach tool from the Pixel 10 and Pixel 11 series, including the Pixel 10a, on January 31, 2027.",
+      "Google began sending notification emails to affected Pixel owners on December 29, 2026, providing a 30-day transition window before automatic removal.",
+      "In a statement to 9to5Google, Google said Camera Coach saw limited use and discontinuing it allows the team to focus on core Pixel Camera features.",
+      "Existing photos and videos are unaffected, and general photography tips remain available in the My Pixel app and the Pixel Camera viewfinder help icon."
+    ],
+    "body": [
+      "Google is shutting down its Gemini-powered Camera Coach feature on the Pixel 10 and Pixel 11 smartphone lineups starting January 31, 2027. The company began sending email notices to affected device owners on December 29, giving users a 30-day transition window before the tool disappears automatically from the Pixel Camera app.",
+      "First introduced with the Pixel 10 series in 2025, Camera Coach used Gemini models to analyze a live preview frame triggered from the top-right corner of the Pixel Camera viewfinder. After snapping a preview, the assistant suggested framing adjustments, lighting tweaks, zoom levels, composition ideas, and camera modes intended to help owners build core photography habits.",
+      "In a statement shared with 9to5Google, Google said the feature \"saw limited use\" and explained that retiring it allows the camera team \"to focus on the many other Pixel Camera experiences people rely on.\" The cutoff applies across both the Pixel 10 family, including the Pixel 10a, and the newer Pixel 11 series.",
+      "Pixel owners do not need to take any action ahead of the January 31 deadline. Google confirmed that removing Camera Coach will not alter or delete any existing photos or videos stored on devices or in Google Photos. Users who still want built-in shooting guidance can continue accessing static photography tips inside the My Pixel app or by tapping the question-mark icon in the top-right corner of the Pixel Camera viewfinder."
+    ],
+    "sources": [
+      {
+        "label": "9to5Google: Google removing 'Camera Coach' from the Pixel 10 and 11 Camera (Dec 29, 2026)",
+        "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Pixel Camera Coach Sunset Schedule",
+          "items": [
+            {
+              "date": "2025",
+              "title": "Camera Coach debuts on Pixel 10",
+              "detail": "Gemini-powered viewfinder assistant launches with live framing, lighting, and zoom suggestions."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Google emails Pixel 10 and 11 owners",
+              "detail": "30-day transition notice sent; Google cites limited use to refocus on core Pixel Camera tools."
+            },
+            {
+              "date": "Jan 31, 2027",
+              "title": "Feature automatically removed",
+              "detail": "Camera Coach stops working across Pixel 10, Pixel 10a, and Pixel 11; existing media stays untouched."
+            },
+            {
+              "date": "Ongoing",
+              "title": "Built-in tips remain available",
+              "detail": "General photography guidance stays accessible via the My Pixel app and viewfinder help icon."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "asus-urges-retiring-239-laptop-models-over-cve-2026-137719",
     "title": "ASUS Urges Owners to Retire 239 Laptops Over Unpatched CVE-2026-137719",
     "category": "Device Security",
