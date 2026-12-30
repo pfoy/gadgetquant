@@ -1,5 +1,317 @@
 [
   {
+    "slug": "ansible-galaxy-zero-day-breach-exposes-31-api-and-62-github-tokens",
+    "title": "Ansible Galaxy Zero-Day Ran 19 Days and Exposed 12 Admin Tokens",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ansible-galaxy-zero-day-breach-exposes-31-api-and-62-github-tokens.jpg",
+    "imageAlt": "Rows of dark enterprise server racks with glowing green and blue status indicators inside a modern data center aisle",
+    "imageCredit": {
+      "text": "Photo: The National Archives (UK), CC BY 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3AA_view_of_the_server_room_at_The_National_Archives.jpg"
+    },
+    "excerpt": "Red Hat took Ansible Galaxy offline after Lava Security uncovered a December 7 zero-day RCE in the registry's import worker that went undetected for 19 days and leaked 31 API tokens, 62 GitHub OAuth tokens, and database credentials.",
+    "keyTakeaways": [
+      "An attacker exploited a zero-day remote code execution bug in Ansible Galaxy's ansible-doc import worker on December 7, uploading 6 collections across 14 versions in 16 minutes.",
+      "The breach went undetected for 19 days until Lava Security flagged the malicious uploads on December 26 and notified Red Hat, which took galaxy.ansible.com offline.",
+      "Public import error logs exposed 31 Galaxy API tokens (including 12 administrator tokens), 62 GitHub user OAuth tokens, the production database password, an AWS access key pair, and Django and Redis secrets.",
+      "Users who signed into Ansible Galaxy via GitHub should revoke the Ansible Galaxy OAuth app immediately, rotate publishing API tokens, and audit collections downloaded since December 7."
+    ],
+    "body": [
+      "Red Hat's public automation registry Ansible Galaxy remains offline after security researchers at Lava Security disclosed full technical details of a zero-day remote code execution breach that ran undetected for 19 days. According to Lava Security's December 29 report, an attacker exploited the production import worker on December 7 between 09:02 and 09:18 UTC, uploading six proof-of-concept collections across 14 versions named exfilpoc and exfilprobe through exfilprobe5.",
+      "The exploit abused how Galaxy's background import worker runs ansible-doc to extract module help text from newly uploaded collections. By placing Python code inside a collection's documentation fragment, the attacker triggered arbitrary code execution on Galaxy's production servers without any user installing the package or running a playbook. Because the import worker held production credentials without isolation and copied ansible-doc error output directly into public import logs, the stolen secrets appeared in plain view on Galaxy's own web interface.",
+      "Lava Security confirmed that the exposed logs contained 31 Galaxy API tokens, including 12 administrator tokens capable of publishing updates to any namespace on the registry. The dump also leaked 62 GitHub user OAuth tokens, the production database password covering 38,215 user accounts and 20,432 linked GitHub accounts, an AWS access key pair, Galaxy's GitHub OAuth client secret, the Django secret key, the Redis password, and password hashes for four administrators. Attempts by the attacker's scripts to create new AWS keys and assume additional cloud roles were denied.",
+      "Red Hat and Ansible Community leadership took galaxy.ansible.com offline on December 26 after receiving Lava Security's report, disabled ansible-doc on uploads in the public galaxy_ng repository on December 27, and publicly confirmed a security incident on December 28 alongside credential rotations and full session invalidations. Third-party audits of collections published during the exposure window have not reported confirmed tampering in widely used packages, but Lava warned that unsigned collections verified only against Galaxy cannot be trusted until compared against external Git sources.",
+      "Infrastructure teams that run self-hosted Galaxy NG or Red Hat Private Automation Hub instances should set run_ansible_doc = False in their importer configuration and rotate worker credentials until official patches land. Individual developers who logged into Ansible Galaxy with GitHub should revoke the Ansible Galaxy entry under GitHub's Authorized OAuth Apps settings, rotate any Galaxy publishing tokens, and monitor critical infrastructure vulnerabilities via the GadgetQuant CISA KEV tracker."
+    ],
+    "sources": [
+      {
+        "label": "Lava Security: Ansible Galaxy Registry Breach: Full Technical Details (Dec 29, 2026)",
+        "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      },
+      {
+        "label": "Ansible Community Forum: Galaxy.ansible.com currently down (Security Incident Notice)",
+        "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Ansible Galaxy Zero-Day Breach Timeline (Dec 2026)",
+          "items": [
+            {
+              "date": "Dec 7, 09:02 UTC",
+              "title": "Zero-day exploit begins on production import workers",
+              "detail": "Attacker uploads 6 collections across 14 versions (exfilpoc and exfilprobe to exfilprobe5) over 16 minutes, dumping environment and database secrets to public import logs."
+            },
+            {
+              "date": "Dec 26",
+              "title": "Lava Security discovers breach and notifies Red Hat",
+              "detail": "Automated scanning flags the December 7 uploads after 19 days; Ansible leadership takes galaxy.ansible.com offline."
+            },
+            {
+              "date": "Dec 27",
+              "title": "Red Hat disables ansible-doc for uploads in galaxy_ng",
+              "detail": "Deployment configuration updated in the public galaxy_ng repository to stop import workers from evaluating uploaded documentation fragments."
+            },
+            {
+              "date": "Dec 28-29",
+              "title": "Security incident confirmed and full analysis published",
+              "detail": "Ansible Community confirms credential rotations and session invalidations; Lava Security publishes full technical breakdown."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Verified Credentials and Database Scope Exposed in Ansible Galaxy Breach",
+          "headers": [
+            "Asset Category",
+            "Verified Count / Scope",
+            "Risk Level"
+          ],
+          "rows": [
+            [
+              "Galaxy API Tokens",
+              "31 total (12 admin)",
+              "Publish to any namespace"
+            ],
+            [
+              "GitHub User OAuth Tokens",
+              "62 user tokens",
+              "Email & org membership read"
+            ],
+            [
+              "Production Database",
+              "38,215 users / 6,686 tokens",
+              "20,432 linked GitHub accounts"
+            ],
+            [
+              "Infrastructure Secrets",
+              "AWS key, Django, Redis",
+              "4 admin password hashes"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "dutch-court-rules-apple-macos-malware-warning-on-rave-unlawful",
+    "title": "Dutch Court Orders Apple to Retract Unlawful Mac Malware Warning",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-30T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/dutch-court-rules-apple-macos-malware-warning-on-rave-unlawful.jpg",
+    "imageAlt": "An iPhone resting on the aluminum keyboard deck of an open MacBook Pro laptop in cool studio lighting",
+    "imageCredit": {
+      "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3AApple_iPhone_13_Pro_on_MacBook_Pro_01.jpg"
+    },
+    "excerpt": "The Amsterdam District Court ruled Apple's macOS Gatekeeper malware warning against co-viewing app Rave unlawful, forcing Apple to remove the block on December 22 and email a court-mandated correction to Dutch Mac users.",
+    "keyTakeaways": [
+      "In preliminary relief judgment C/13/793956 / KG ZA 26-824, the Amsterdam District Court ruled Apple acted unlawfully by telling Dutch Mac users that the Rave app contained malware.",
+      "Judge L. Voetelink noted Apple neither claimed nor substantiated that Rave posed any malware or hardware security risk, ordering Apple to remove the warning and email a formal correction.",
+      "Noncompliance carried penalty fines of EUR 10,000 per day up to EUR 500,000, plus EUR 2,690 in legal costs; Rave confirmed on December 29 that Apple removed the Mac warning on December 22 and sent the correction.",
+      "The court declined jurisdiction over Rave's App Store reinstatement and notarization claims, citing Apple's Irish exclusive forum clause under Section 14.10(d) of the Developer Program License Agreement."
+    ],
+    "body": [
+      "Apple has removed a macOS Gatekeeper malware warning targeting the co-viewing app Rave and emailed a court-ordered correction to Dutch Mac users after losing a preliminary injunction before the Amsterdam District Court. Rave disclosed Apple's compliance on December 29 alongside the full judgment in case C/13/793956 / KG ZA 26-824, marking a rare legal rebuke of Apple's ability to label third-party desktop software as malware outside the App Store.",
+      "The dispute began in August 2025 when Apple removed Rave from the iOS App Store after 10 years and 73 million iOS downloads, alleging guidelines violations and dishonest or fraudulent activity. On December 19, 2025, Apple terminated Rave's developer account, revoked its developer certificates, disabled Sign in with Apple and push notifications, and triggered a macOS Gatekeeper pop-up moving the Rave desktop app to the Trash with a notice stating the app was not opened because it contains malware.",
+      "In its December 4, 2026 ruling, preliminary relief judge L. Voetelink held that Apple's malware alert violated Article 6:162 of the Dutch Civil Code because Apple had neither claimed nor in any way substantiated that Rave actually contained malware or threatened Mac hardware. While Apple argued that Rave breached App Store content guidelines, the judge noted Apple supported its claim only with a handful of disputed anonymous reviews and that content moderation disputes do not establish malware.",
+      "The court ordered Apple Inc. and Apple Distribution International Ltd. to strip the malware notification from its systems and email a verbatim rectification to affected Dutch Mac users within two weeks of receiving Rave's user contact list, backed by penalties of EUR 10,000 per day up to EUR 500,000 and EUR 2,690 in proceedings costs. Rave confirmed Apple lifted the Mac warning on December 22 and delivered the corrective email.",
+      "The ruling leaves Rave's broader platform blockade unresolved. The Amsterdam judge ruled that Rave's Digital Markets Act and App Store reinstatement claims fall under the exclusive jurisdiction of Irish courts under Section 14.10(d) of Apple's Developer Program License Agreement. Rave said it remains locked out of the iOS App Store, leaving 11.4 million users who registered with Sign in with Apple unable to log in while separate complaints proceed in US federal court, Canada, and 10 other jurisdictions."
+    ],
+    "sources": [
+      {
+        "label": "Amsterdam District Court: Judgment in Preliminary Relief Proceedings C/13/793956 / KG ZA 26-824 (English Translation PDF)",
+        "url": "https://saverave.com/legal/amsterdam-ruling-2026-12-04-en.pdf"
+      },
+      {
+        "label": "Rave Inc.: Dutch Court Rules Apple's Malware Warning About Rave Unlawful (Dec 29, 2026 PDF)",
+        "url": "https://saverave.com/press/rave-press-release-2026-12-29-en.pdf"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Apple vs. Rave macOS Malware Warning Case Timeline",
+          "items": [
+            {
+              "date": "Aug 13, 2025",
+              "title": "Apple removes Rave from the iOS App Store",
+              "detail": "Pending Termination Notice sent after 10 years and 73 million iOS downloads."
+            },
+            {
+              "date": "Dec 19, 2025",
+              "title": "Developer account terminated and macOS warning deployed",
+              "detail": "Apple revokes certificates, disables Sign in with Apple for 11.4M users, and blocks Rave on macOS as malware."
+            },
+            {
+              "date": "Dec 4, 2026",
+              "title": "Amsterdam District Court rules malware alert unlawful",
+              "detail": "Court orders warning removal and user rectification emails under EUR 10,000/day penalty (capped at EUR 500,000)."
+            },
+            {
+              "date": "Dec 22-29, 2026",
+              "title": "Apple lifts Mac block and sends court-ordered email",
+              "detail": "Rave discloses compliance on Dec 29; iOS App Store ban remains under separate EU, US, and Canadian proceedings."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "In a judgment of 4 December 2026, the Amsterdam preliminary relief judge held that the notification that Apple has been sending to Dutch users of the Rave app since 19 December 2025 is unlawful. Apple has not made plausible that the Rave app is actually 'malware', or contains any security risk for the hardware on which it is installed.",
+          "attribution": "Amsterdam District Court",
+          "role": "Court-Ordered Rectification Text, Section 5.2 (Case C/13/793956 / KG ZA 26-824)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "google-2027-tpu-production-nears-nvidia-9-million-ai-gpu-volume",
+    "title": "Google 2027 TPU Output Nears Parity With Nvidia at 9 Million Chips",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-30T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-2027-tpu-production-nears-nvidia-9-million-ai-gpu-volume.jpg",
+    "imageAlt": "Close-up macro photograph of an iridescent silicon semiconductor wafer showing repeating microcircuit die patterns",
+    "imageCredit": {
+      "text": "Photo: Rob Bulmahn, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3A5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
+    },
+    "excerpt": "Supply-chain forecasts from UBS, JPMorgan, and analyst Ming-Chi Kuo project Google's 2027 TPU production reaching 8 million to 9.5 million units at TSMC, approaching parity with Nvidia's AI GPU volumes.",
+    "keyTakeaways": [
+      "Industry sources cited by Reuters and TrendForce indicate Google expects its 2027 TPU production volumes at contract foundries such as TSMC to roughly match Nvidia's AI GPU output.",
+      "UBS projects Google TPU packaging volumes reaching 9.0 million units in 2027, edging past its revised 8.8 million unit forecast for Nvidia AI GPUs.",
+      "JPMorgan estimates Google TPU shipments will more than double from 4.6 million units in 2026 to 9.5 million in 2027, narrowing the gap with Nvidia's projected 10.3 million GPUs.",
+      "Supply-chain analyst Ming-Chi Kuo forecasts 8 million to 9 million Google TPUs in 2027, expanding to 14 million to 15 million in 2028 and 16 million to 18 million in 2029 on OpenAI and Anthropic orders."
+    ],
+    "body": [
+      "Google's custom Tensor Processing Unit (TPU) manufacturing ramp is set to rival Nvidia's flagship AI GPU volumes in 2027, according to supply-chain reporting compiled by TrendForce and Reuters. Multiple industry sources told Reuters that Google expects its 2027 TPU production volumes at contract manufacturers including TSMC to roughly match Nvidia's AI GPU output, marking the closest manufacturing challenge to Nvidia's data-center dominance to date.",
+      "Independent semiconductor forecasts from Wall Street banks and supply-chain analysts now converge around the 9 million unit mark for 2027. UBS raised its 2027 Nvidia AI GPU production estimate from 8.2 million to 8.8 million units on stronger Rubin architecture demand, yet still projects Google's TPU packaging volume reaching 9.0 million units in 2027, slightly ahead of Nvidia on raw unit count.",
+      "JPMorgan's supply-chain model points to a similarly dramatic narrowing of the gap. The bank projects Google's TPU shipments more than doubling from 4.6 million units in 2026 to 9.5 million units in 2027, while Nvidia's AI GPU shipments climb at a steadier pace from 8.9 million units in 2026 to 10.3 million in 2027. Supply-chain analyst Ming-Chi Kuo estimated 8 million to 9 million TPUs in 2027, followed by 14 million to 15 million in 2028 and 16 million to 18 million in 2029.",
+      "According to Kuo's supply-chain assessment, Google's multi-year visibility through 2029 is anchored by major external compute commitments from OpenAI and Anthropic, stretching well past the late-2027 to mid-2028 order horizon typical for competing AI ASICs and GPUs. At the same time, Reuters reported that AI-assisted software tooling is lowering the engineering cost of porting workloads off Nvidia's proprietary CUDA stack onto Google TPUs and AMD accelerators.",
+      "For hardware buyers and workstation builders, the foundry surge carries direct downstream consequences. With Google, Nvidia, and AMD all competing for TSMC's advanced CoWoS packaging and high-bandwidth memory allocations through 2027, wafer and DRAM capacity remains heavily tilted toward data-center accelerators rather than consumer GPUs. Readers tracking silicon economics and memory supply constraints can follow GadgetQuant's chip and hardware trackers for updates."
+    ],
+    "sources": [
+      {
+        "label": "TrendForce: Google Closes In on NVIDIA, with 2027 TPU Production Reportedly to Match AI GPU Volumes (Dec 30, 2026)",
+        "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "2027 AI Accelerator Unit Volume Forecasts: Google TPU vs. Nvidia AI GPU",
+          "headers": [
+            "Forecast Source",
+            "Google TPU (2027)",
+            "Nvidia AI GPU (2027)",
+            "Key Outlook Note"
+          ],
+          "rows": [
+            [
+              "UBS",
+              "9.0M units",
+              "8.8M units",
+              "TPU packaging edges past Nvidia Rubin ramp"
+            ],
+            [
+              "JPMorgan",
+              "9.5M units",
+              "10.3M units",
+              "TPU more than doubles from 4.6M in 2026"
+            ],
+            [
+              "Ming-Chi Kuo",
+              "8.0M-9.0M units",
+              "N/A",
+              "Scales to 14M-15M (2028) & 16M-18M (2029)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "xbox-lunar-new-year-special-edition-controller-launches-january-26",
+    "title": "Microsoft Launches $79.99 Lunar New Year Xbox Controller Jan 26",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-30T03:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/xbox-lunar-new-year-special-edition-controller-launches-january-26.jpg",
+    "imageAlt": "Close-up of a translucent Xbox wireless game controller resting on a dark matte surface",
+    "imageCredit": {
+      "text": "Photo: Ahri Boy, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3AXbox_One_Controller_Clear.jpg"
+    },
+    "excerpt": "Microsoft unveiled the Xbox Wireless Controller Lunar New Year Special Edition at $79.99 MSRP, completing the four-part Breaker Series with a red-and-gold finish, metallic gold D-pad, and a January 26 launch date.",
+    "keyTakeaways": [
+      "Microsoft announced the Xbox Wireless Controller Lunar New Year Special Edition on December 29, priced at $79.99 USD MSRP.",
+      "The controller launches globally on January 26, 2027 across Xbox markets, with Microsoft Store pre-orders opening next week.",
+      "It is the fourth and final model in Xbox's Breaker Series, joining the Heart Breaker, Ice Breaker, and Storm Breaker editions.",
+      "Hardware details include a red finish with metallic gold flecks, a metallic gold hybrid D-pad, textured triggers and bumpers, and deep red knurled side grips."
+    ],
+    "body": [
+      "Microsoft announced the Xbox Wireless Controller Lunar New Year Special Edition on December 29, setting a January 26, 2027 global release date at $79.99 USD MSRP. The new gamepad serves as the fourth and final release in Xbox's Breaker Series lineup, closing out a four-part special-edition collection alongside the earlier Heart Breaker, Ice Breaker, and Storm Breaker controllers.",
+      "Designed around a red-and-gold Lunar New Year palette, the controller combines a vibrant red top case accented with metallic gold flecks and a shimmering metallic gold D-pad centerpiece. Microsoft paired the cosmetic finish with textured triggers and bumpers plus deep red knurled side grips intended to improve handling during extended sessions.",
+      "Microsoft confirmed the Lunar New Year Special Edition will be sold through local retailers and online across worldwide Xbox markets, with Microsoft Store pre-orders opening next week and free delivery offered directly through MS Store. At $79.99, the controller sits at Microsoft's standard special-edition pricing tier rather than the higher Elite Series 2 bracket.",
+      "Like other current-generation Xbox Wireless Controllers, the special edition works across Xbox Series X|S, Xbox One, Windows PCs, Android, and iOS devices via Xbox Wireless and Bluetooth. Players shopping for cross-platform peripherals or console accessories can compare controller features and hardware pricing in GadgetQuant's Devices & Gaming coverage."
+    ],
+    "sources": [
+      {
+        "label": "Xbox Wire: Introducing the Lunar New Year Special Edition Controller (Dec 29, 2026)",
+        "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Xbox Wireless Controller Lunar New Year Special Edition Specifications",
+          "headers": [
+            "Specification",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Retail Price (MSRP)",
+              "$79.99 USD"
+            ],
+            [
+              "Global Release Date",
+              "January 26, 2027 (MS Store pre-orders next week)"
+            ],
+            [
+              "Collection Lineup",
+              "4th and final Breaker Series (after Heart, Ice, Storm Breaker)"
+            ],
+            [
+              "Exterior & Grip",
+              "Red chassis with gold flecks, metallic gold D-pad, deep red knurled grips"
+            ],
+            [
+              "Trigger Controls",
+              "Textured triggers and bumpers"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "samsung-2027-odyssey-gaming-monitors-push-oled-to-720hz-at-ces-2027",
     "title": "Six New Samsung Odyssey Monitors Push OLED Gaming Up to 720 Hz",
     "category": "Devices & Gaming",
