@@ -1,5 +1,148 @@
 [
   {
+    "slug": "ubiquiti-patches-unifi-os-login-bypass-on-dream-machines-and-gateways",
+    "title": "Ubiquiti Patches UniFi OS Login Bypass on Dream Machines and Gateways",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T16:04:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ubiquiti-patches-unifi-os-login-bypass-on-dream-machines-and.jpg",
+    "imageAlt": "A white Ubiquiti UniFi Cloud Gateway Max console with a small status display on its front",
+    "excerpt": "Ubiquiti has fixed 10 flaws in UniFi OS, the software on its Dream Machine routers, Cloud Gateways, Cloud Keys and video recorders. The worst lets someone on the network skip the login under certain conditions. The fix is UniFi OS 6.1.13.",
+    "keyTakeaways": [
+      "CVE-2026-162357 (CVSS 9.0) lets an attacker who can reach a UniFi OS device over the network bypass authentication under certain conditions, with no account needed.",
+      "Two other critical flaws, CVE-2026-162355 and CVE-2026-162356 (CVSS 9.6 each), need a low-privilege account and can leak data used to change accounts in a linked external directory.",
+      "UniFi OS 6.1.13 fixes Dream Machines, Dream Routers, Cloud Gateways, Cloud Keys, Enterprise Firewalls and UniFi NVR and NAS units; Express 7 needs 5.2.18 and self-hosted UniFi OS Server needs 6.0.27.",
+      "Ubiquiti's records do not mark the flaws as exploited, and CISA has not added them to its exploited-flaws list, but admins should update now."
+    ],
+    "body": [
+      "Ubiquiti has released fixes for 10 security flaws in UniFi OS, the operating system that runs its Dream Machine routers, Cloud Gateways, Cloud Keys, video recorders and storage boxes. The flaws are listed in Ubiquiti's Security Advisory Bulletin 075, and their CVE records were published on December 30.",
+      "The most serious for home and small-office owners is CVE-2026-162357, rated 9.0 out of 10. Ubiquiti says an attacker with access to the network could, \"under certain conditions,\" exploit a session isolation flaw to bypass authentication and gain unauthorized access to the device. It does not need an account. Ubiquiti has not said what those conditions are.",
+      "## Two critical flaws need an account",
+      "Two flaws score higher, at 9.6 each, but both require an attacker who already has a low-privilege account. CVE-2026-162355 is a file name or path control bug and CVE-2026-162356 is a missing authorization check. Either can expose information that could be used to make unauthorized changes to user accounts in an external directory, the identity service some businesses connect to UniFi.",
+      "The other seven are rated medium to high. They include a local privilege escalation (CVE-2026-162358, 7.8), three missing authorization checks that let a low-privilege user change accounts, change Directory settings or run unauthorized restores, an authenticated SQL injection (CVE-2026-162363, 6.5) and a bug that lets a user keep privileges after they should have been revoked (CVE-2026-162364, 5.4).",
+      "One flaw, CVE-2026-162362 (6.7), lets someone who already has high-level local access keep it after a factory reset or firmware recovery. That matters for anyone buying a second-hand UniFi console, because a reset may not remove a previous owner's access on an unpatched unit.",
+      "## Which versions fix it",
+      "The CVE records published so far do not mark any of the 10 flaws as exploited, and CISA's Known Exploited Vulnerabilities list has not added them. That is not a reason to wait. CISA added three earlier UniFi OS flaws (CVE-2026-34908, CVE-2026-34909 and CVE-2026-34910) to that list in June after attackers used them, and UniFi consoles are often reachable from the internet for remote management.",
+      "Owners can check their version and install the update from the UniFi app or the console's web interface. Anyone who exposes the console's management page to the internet should limit that access until the update is installed.",
+      "Owners can check their version and install updates from the UniFi app or the console's web interface under Settings, Control Plane, Updates. Anyone who exposes the console's management page to the internet should limit that access until the update is installed."
+    ],
+    "sources": [
+      {
+        "label": "Ubiquiti: Security Advisory Bulletin 075",
+        "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      },
+      {
+        "label": "CVE.org: CVE-2026-162357",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162357"
+      },
+      {
+        "label": "CVE.org: CVE-2026-162355",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162355"
+      },
+      {
+        "label": "CVE.org: CVE-2026-162356",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-162356"
+      },
+      {
+        "label": "CISA: Known Exploited Vulnerabilities catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "Cyber Security News: Critical Ubiquiti UniFi OS flaw lets hackers bypass login",
+        "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Severity of the 10 UniFi OS flaws in Bulletin 075 (CVSS v3.1)",
+          "categories": [
+            "CVE-2026-162355",
+            "CVE-2026-162356",
+            "CVE-2026-162357 (login bypass)",
+            "CVE-2026-162358",
+            "CVE-2026-162359",
+            "CVE-2026-162360",
+            "CVE-2026-162361",
+            "CVE-2026-162362",
+            "CVE-2026-162363",
+            "CVE-2026-162364"
+          ],
+          "series": [
+            {
+              "name": "CVSS score",
+              "data": [
+                9.6,
+                9.6,
+                9.0,
+                7.8,
+                7.1,
+                7.1,
+                7.1,
+                6.7,
+                6.5,
+                5.4
+              ]
+            }
+          ],
+          "y_axis_format": "0.0",
+          "footnote": "Source: CVE records published by Ubiquiti, December 30, 2026"
+        }
+      },
+      {
+        "after": 7,
+        "table": {
+          "caption": "Fixed UniFi OS versions by product",
+          "headers": [
+            "Product",
+            "Update to"
+          ],
+          "rows": [
+            [
+              "Dream Machines and Dream Routers",
+              "6.1.13"
+            ],
+            [
+              "Cloud Gateways and Dream Wall",
+              "6.1.13"
+            ],
+            [
+              "Cloud Keys",
+              "6.1.13"
+            ],
+            [
+              "Enterprise Firewalls",
+              "6.1.13"
+            ],
+            [
+              "Network Video Recorders (incl. Enterprise)",
+              "6.1.13"
+            ],
+            [
+              "Network Attached Storage (incl. Enterprise)",
+              "6.1.13"
+            ],
+            [
+              "UniFi Express 7",
+              "5.2.18"
+            ],
+            [
+              "UniFi OS Server (self-hosted)",
+              "6.0.27"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: TaurusEmerald, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ubiquiti_UniFi_Cloud_Gateway_Max.jpg"
+    }
+  },
+  {
     "slug": "linux-confusedtcp-flaw-cve-2026-157840-crashes-dual-stack-servers",
     "title": "Linux ConfusedTCP Flaw CVE-2026-157840 Crashes Dual-Stack Servers",
     "category": "Device Security",
