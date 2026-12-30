@@ -1,5 +1,439 @@
 [
   {
+    "slug": "sk-hynix-commits-6-9b-to-asml-duv-lithography-tools-through-2028",
+    "title": "SK Hynix Commits $6.9B to ASML DUV Lithography Tools Through 2028",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-30T12:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/sk-hynix-commits-6-9b-to-asml-duv-lithography-tools-through-2028.jpg",
+    "imageAlt": "Patterned 300mm silicon wafer held by a robotic arm inside a dark semiconductor lithography scanner chamber",
+    "excerpt": "SK Hynix disclosed a 9.31 trillion won ($6.94 billion) order for ASML deep ultraviolet lithography scanners scheduled for sequential delivery through December 31, 2028 to supply its new Yongin memory campus.",
+    "keyTakeaways": [
+      "SK Hynix plans to acquire 6.53 billion euros (9.31 trillion won, or $6.94 billion) in ASML DUV lithography systems, installation, and modifications.",
+      "Deliveries and installment payments span two years through December 31, 2028 as each scanner arrives at SK Hynix production lines.",
+      "The order stacks on top of an $8 billion ASML EUV equipment commitment announced in March 2026 that runs through 2027.",
+      "New capacity will support SK Hynix's upcoming Yongin fab south of Seoul and early mass production of 8-layer, 32GB HBM4E memory."
+    ],
+    "body": [
+      "SK Hynix will spend 6.53 billion euros ($6.94 billion, or roughly 9.31 trillion won) over the next two years to buy deep ultraviolet (DUV) lithography scanners from Dutch equipment maker ASML, according to a December 30 regulatory disclosure reported by Reuters. The multi-year contract covers new lithography machines, installation, and operational modifications, with installment payments due sequentially as each tool is delivered through December 31, 2028.",
+      "The purchase locks in front-end wafer-printing capacity ahead of SK Hynix's new semiconductor factory opening in Yongin, south of Seoul, early next year. While extreme ultraviolet (EUV) systems handle the most critical layers of advanced DRAM and high-bandwidth memory, DUV immersion scanners remain essential workhorses across dozens of high-volume patterning steps. SK Hynix previously committed roughly $8 billion to ASML EUV equipment in March 2026 under a separate schedule running through 2027.",
+      "Expanding wafer fabrication capacity has become urgent as AI server builds absorb a growing share of global DRAM output and keep consumer PC and smartphone memory prices elevated. Earlier this week, SK Hynix confirmed it started early mass production of an eight-layer, 32GB HBM4E stack rated for 20% higher power efficiency, intensifying competition against Samsung Electronics and Micron Technology for Nvidia and hyperscaler accelerator orders.",
+      "Securing multi-year ASML delivery slots also insulates SK Hynix from tightening semiconductor equipment supply chains and pending U.S. export legislation, including the MATCH Act, which seeks to align allied toolmakers with stricter China export and servicing restrictions. For hardware buyers watching memory costs, heavy capital outlays by top DRAM suppliers signal that additional wafer output is on the way, though sequential deliveries through late 2028 mean tight supply will not ease overnight."
+    ],
+    "sources": [
+      {
+        "label": "Reuters via The Star: SK Hynix to Buy $6.9B in ASML DUV Tools",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/south-korea039s-sk-hynix-to-acquire-duv-scanners-from-asml-for-69-billion"
+      },
+      {
+        "label": "TradingView Market Brief: SK Hynix $6.9B ASML DUV Filing Summary",
+        "url": "https://www.tradingview.com/news/stocktwits:375423a57094b:0-sk-hynix-stock-rises-premarket-after-7b-asml-order/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "SK Hynix 2026 ASML Lithography Equipment Commitments",
+          "headers": [
+            "Order Window",
+            "Tool Type",
+            "Disclosed Value",
+            "Delivery Horizon"
+          ],
+          "rows": [
+            [
+              "March 2026",
+              "ASML EUV Scanners",
+              "~$8.0 billion",
+              "Through 2027"
+            ],
+            [
+              "Dec 30, 2026",
+              "ASML DUV Scanners",
+              "$6.94B (EUR 6.53B / KRW 9.31T)",
+              "Through Dec 31, 2028"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The decision is to secure the necessary production equipment in a timely manner in line with mid to long-term memory semiconductor demand.",
+          "attribution": "SK Hynix",
+          "role": "December 30, 2026 corporate statement via Reuters"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "signed-macos-rpg-stealer-mimics-chrome-updater-to-hijack-sessions",
+    "title": "Signed macOS RPG Stealer Mimics Chrome Updater to Hijack Sessions",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T12:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/signed-macos-rpg-stealer-mimics-chrome-updater-to-hijack-sessions.jpg",
+    "imageAlt": "Open brushed aluminum laptop on a dark wooden desk in a dimly lit office with an out-of-focus terminal glow on screen",
+    "excerpt": "Jamf Threat Labs uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access trojan disguised as Chrome.Updater that steals keychains, crypto wallets, and runs hidden browser sessions.",
+    "keyTakeaways": [
+      "Jamf Threat Labs detailed RPG Stealer on December 29, 2026, a two-stage macOS infostealer and RAT signed under DRASA STUDIO LTD (HFB2HC2T4J) as Chrome.Updater.",
+      "Victims are tricked into pasting a ClickFix-style curl -k command into Terminal, bypassing the macOS com.apple.quarantine flag so Gatekeeper never scans the 2.2 MB Mach-O loader.",
+      "An encrypted 1 MB payload unpacks an Objective-C agent that harvests browser cookies, saved passwords, login keychains, developer tokens, and crypto wallets while launching hidden HVNC Chrome or Firefox sessions.",
+      "Apple has revoked the abused Developer Team ID after Jamf's report; affected Mac owners must remove rogue LaunchAgents and revoke active web sessions, not just reset passwords."
+    ],
+    "body": [
+      "Mac users face a newly documented infostealer and remote access trojan named RPG Stealer that hides behind a valid Apple Developer ID signature and impersonates Google Chrome's updater, according to a December 29 report from Jamf Threat Labs. The malware is delivered through ClickFix-style social engineering prompts that instruct victims to paste a one-line curl command into macOS Terminal.",
+      "Because files downloaded via curl do not receive Apple's com.apple.quarantine extended attribute, the 2.2 MB universal Mach-O loader executes silently without triggering Gatekeeper checks, even though it lacks Apple's hardened runtime and notarization. Jamf researcher Thijs Xhaflaire found that the binary carried the signing identifier Chrome.Updater under the certificate of DRASA STUDIO LTD (Team ID HFB2HC2T4J), issued on December 7, 2026. Apple revoked that Developer ID after Jamf reported the abuse.",
+      "Once launched, the C-based loader decrypts an embedded 1 MB application bundle stored inside a custom __appzip section and establishes persistence through a LaunchAgent disguised as a native Apple service. The second-stage Objective-C agent then waits patiently for contextual cues before displaying a fake Full Disk Access prompt, harvesting browser profiles, saved passwords, login keychains, cloud developer keys, and cryptocurrency wallets such as Ledger Live and Trezor Suite.",
+      "Unlike basic stealers that only exfiltrate static files, RPG Stealer pairs data theft with an interactive shell, a SOCKS5 proxy, and Hidden VNC-style session hijacking that spins up invisible background Chrome or Firefox windows using the victim's own live cookies. Because stolen session tokens bypass password resets, anyone who ran a suspicious Terminal update command should audit ~/Library/LaunchAgents for unfamiliar entries, revoke active sessions across email, banking, and cloud accounts, and monitor Apple security advisories alongside our live exploited vulnerabilities tracker."
+    ],
+    "sources": [
+      {
+        "label": "Jamf Threat Labs: RPG Stealer Signed macOS Stealer and RAT Analysis",
+        "url": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/"
+      },
+      {
+        "label": "The Hacker News: New macOS RPG Stealer Poses as Chrome Update",
+        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "RPG Stealer Technical Indicators and Capabilities",
+          "headers": [
+            "Attribute",
+            "Observed Detail"
+          ],
+          "rows": [
+            [
+              "Signing Identity",
+              "Chrome.Updater / DRASA STUDIO LTD (HFB2HC2T4J)"
+            ],
+            [
+              "Loader Format",
+              "2.2 MB universal Mach-O with 1 MB __appzip payload"
+            ],
+            [
+              "Delivery Vector",
+              "ClickFix Terminal curl -k command (no quarantine flag)"
+            ],
+            [
+              "Targeted Data",
+              "Browser cookies, Keychain, crypto wallets, cloud keys"
+            ],
+            [
+              "Remote Control",
+              "Hidden HVNC browser sessions, interactive shell, SOCKS5"
+            ],
+            [
+              "Apple Action",
+              "Developer Team ID revoked following Jamf disclosure"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "RPG Stealer Timeline and Mac Remediation Steps",
+          "items": [
+            {
+              "date": "Dec 7, 2026",
+              "title": "Abused Developer ID certificate becomes valid",
+              "detail": "Certificate for DRASA STUDIO LTD (HFB2HC2T4J) is issued 11 days before first VirusTotal sighting."
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "Signed Chrome.Updater loader hits VirusTotal",
+              "detail": "Unnotarized 2.2 MB Mach-O loader without hardened runtime is flagged for analysis."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Jamf Threat Labs publishes full teardown",
+              "detail": "Researchers document __appzip unpacking, HVNC session hijacking, and confirm Apple revoked the Team ID."
+            },
+            {
+              "date": "Immediate",
+              "title": "Revoke live web sessions and audit LaunchAgents",
+              "detail": "Never paste Terminal curl commands from browser update pop-ups; revoke active sessions and rotate passwords if exposed."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "malaysia-airlines-bans-power-banks-over-100wh-starting-january-1",
+    "title": "Malaysia Airlines Bans Power Banks Over 100Wh Starting January 1",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-30T12:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/malaysia-airlines-bans-power-banks-over-100wh-starting-january-1.jpg",
+    "imageAlt": "Matte-black portable lithium-ion power bank and coiled USB-C cable inside an open carry-on backpack on an airplane window seat",
+    "excerpt": "Malaysia Airlines will prohibit all power banks rated above 100Wh starting January 1, 2027, ending its 100Wh to 160Wh approval exception and capping passengers at two cabin-only units.",
+    "keyTakeaways": [
+      "Effective January 1, 2027, Malaysia Airlines strictly bans all power banks rated above 100Wh, eliminating its prior 100Wh to 160Wh airline-approval allowance.",
+      "Passengers may carry at most two power banks rated up to 100Wh each without prior approval and must dispose of excess units before boarding.",
+      "Power banks remain banned from checked luggage and overhead bins; Economy flyers must stow them under the seat in front, while Business flyers must use seat storage compartments.",
+      "Charging phones from a power bank or recharging a power bank via in-seat USB or AC outlets is strictly prohibited throughout the flight."
+    ],
+    "body": [
+      "Malaysia Airlines will enforce a hard 100 watt-hour ceiling on portable power banks starting January 1, 2027, eliminating its previous exception that allowed high-capacity 100Wh to 160Wh packs with advance airline approval. Under the updated travel advisory aligned with revised International Air Transport Association (IATA) guidance, any power bank exceeding 100Wh is strictly prohibited on board.",
+      "Each passenger is limited to a maximum of two power banks rated up to 100Wh each, and travelers are responsible for safely disposing of any excess or oversized batteries before boarding. For buyers checking device labels at home, a typical 20,000mAh power bank at 3.7V nominal cell voltage equals roughly 74Wh and stays compliant, whereas 30,000mAh packs usually reach 111Wh and will be rejected at airport security or check-in.",
+      "The carrier is also reinforcing strict cabin stowage and in-flight usage bans designed to let cabin crews reach overheating lithium-ion cells within seconds. Power banks cannot travel in checked baggage and must not be placed in overhead compartments. Economy Class passengers must keep them in carry-on bags beneath the seat in front of them, while Business Suite and Business Class travelers must store them in designated in-seat compartments inside a separate protective pouch or insulated packaging.",
+      "Using a power bank to charge a smartphone, tablet, or laptop during the flight, as well as plugging a power bank into aircraft USB ports or AC outlets, remains completely prohibited. The policy change mirrors parallel January 1, 2027 IATA enforcement announced by Singapore Airlines and Scoot. Travelers unsure whether a laptop battery pack or portable charger meets the 100Wh threshold can check Watt-hour limits and active lithium-ion recalls on our battery safety hub before packing."
+    ],
+    "sources": [
+      {
+        "label": "Malaysia Airlines: Power Bank Flight Restrictions Advisory",
+        "url": "https://www.malaysiaairlines.com/my/en/mh-media-centre/important-for-you/power-bank-flight-restrictions.html"
+      },
+      {
+        "label": "Malaysia Airlines: Additional Baggage Restrictions",
+        "url": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/additional-restrictions.html"
+      },
+      {
+        "label": "SoyaCincau: Malaysia Airlines Bans Power Banks Above 100Wh From Jan 1, 2027",
+        "url": "https://soyacincau.com/2026/12/30/malaysia-airlines-power-bank-restriction-iata-2027/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Malaysia Airlines Power Bank Rules Starting January 1, 2027",
+          "headers": [
+            "Rule Category",
+            "Prior Policy",
+            "Effective Jan 1, 2027"
+          ],
+          "rows": [
+            [
+              "Max Capacity",
+              "Up to 160Wh with approval",
+              "100Wh hard cap (no exceptions)"
+            ],
+            [
+              "Max Quantity",
+              "2 units per passenger",
+              "2 units per passenger"
+            ],
+            [
+              "Luggage Placement",
+              "Carry-on only, no overhead bin",
+              "Under seat (Economy) / seat bin (Business)"
+            ],
+            [
+              "In-Flight Charging",
+              "Prohibited",
+              "Prohibited (both charging & recharging)"
+            ],
+            [
+              "Short-Circuit Safety",
+              "Separate pouch or insulated terminals",
+              "Separate pouch or insulated terminals"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Pre-Flight Power Bank Compliance Checklist",
+          "items": [
+            {
+              "date": "Before Packing",
+              "title": "Verify printed Wh label on every pack",
+              "detail": "Units over 100Wh (most 30,000mAh packs at ~111Wh) or lacking readable capacity markings face confiscation."
+            },
+            {
+              "date": "Check-In",
+              "title": "Keep at most two units in cabin baggage",
+              "detail": "Never place spare lithium-ion packs in checked bags; dispose of extra units prior to boarding."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Strict IATA 100Wh cap takes effect",
+              "detail": "Enforced across Malaysia Airlines, Singapore Airlines, and Scoot with zero in-flight use or overhead bin stowage."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "deepin-27-restores-fashion-mode-dock-with-treeland-wayland-support",
+    "title": "Deepin 27 Restores Fashion Mode Dock With Treeland Wayland Support",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-30T12:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/deepin-27-restores-fashion-mode-dock-with-treeland-wayland-support.jpg",
+    "imageAlt": "Frameless ultrawide desktop monitor showing a modern floating dock wallpaper with a mechanical keyboard on a minimalist oak desk",
+    "excerpt": "Deepin 27 ships with a redesigned three-section Fashion Mode floating dock, official Treeland Wayland compositor support, offline voice dictation, and dual 6.6 and 6.18 Linux kernels.",
+    "keyTakeaways": [
+      "Deepin 27 officially launched on December 30, 2026, restoring the community-requested Fashion Mode floating taskbar in a new three-section layout.",
+      "Treeland, Deepin's custom Wayland compositor built on wlroots and Qt Quick, reaches official availability with improved multi-monitor scaling, scrolling screenshots, and synchronized audio recording.",
+      "Local AI additions include offline English voice dictation, local screenshot text extraction, table-to-spreadsheet conversion, and a UOS AI assistant with cross-session memory.",
+      "The release pairs Linux 6.6 and 6.18 kernels with a Linux 7.3 preview kernel across x86_64, ARM64, Loong64, and RISC-V 64 architectures."
+    ],
+    "body": [
+      "The Deepin Technology Community released Deepin 27.0.0 on December 30, 2026, restoring its signature floating Fashion Mode dock while graduating its in-house Treeland Wayland compositor to official availability. The desktop Linux release addresses two of the biggest requests from longtime Deepin Desktop Environment users after earlier interface overhauls removed the classic floating taskbar.",
+      "The returning Fashion Mode dock splits widgets, pinned application icons, and the system tray into three distinct floating sections that dynamically expand or contract to fit active windows. Users can group frequently accessed applications and files directly on the dock, pin application groups straight from the Launcher, and customize dock height, screen edge, and auto-hide behavior without third-party extensions.",
+      "Under the display stack, Treeland marks a major architectural shift for Deepin. Built on wlroots and Qt Quick, the custom Wayland compositor improves multi-monitor scaling, cross-screen window placement, and touchpad gestures while natively supporting scrolling screenshots and screen recordings with synchronized audio. Under the hood, Deepin 27 offers dual Linux 6.6 and 6.18 kernels alongside a Linux 7.3 preview kernel across x86_64, ARM64, Loong64, and RISC-V 64 hardware.",
+      "Deepin 27 also expands local, privacy-preserving productivity tools alongside its UOS AI assistant. Once local models are downloaded from the App Store, Voice Input handles real-time English dictation with automatic punctuation completely offline, and the upgraded Screen Capture utility extracts text or converts captured tables into editable spreadsheets locally on the machine. The updated UOS AI sidebar adds an embedded browser, persistent preference memory, and reusable workflow skills."
+    ],
+    "sources": [
+      {
+        "label": "Deepin Technology Community: deepin 27.0.0 Release Note",
+        "url": "https://www.deepin.org/en/deepin-27-0-0-release/"
+      },
+      {
+        "label": "Linuxiac: Deepin 27 Released With Fashion Mode and Treeland Wayland",
+        "url": "https://linuxiac.com/deepin-27-released-with-the-return-of-fashion-mode/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Deepin 27.0.0 Core Architecture and Desktop Highlights",
+          "headers": [
+            "Subsystem",
+            "Deepin 27 Implementation"
+          ],
+          "rows": [
+            [
+              "Desktop Taskbar",
+              "Three-section Fashion Mode floating dock with app/file grouping"
+            ],
+            [
+              "Wayland Compositor",
+              "Official Treeland (wlroots + Qt Quick) with multi-monitor scaling"
+            ],
+            [
+              "Linux Kernels",
+              "Dual 6.6 and 6.18 kernels, plus Linux 7.3 preview"
+            ],
+            [
+              "CPU Architectures",
+              "x86_64, ARM64, Loong64, RISC-V 64"
+            ],
+            [
+              "Offline Utilities",
+              "Local English voice dictation, screenshot OCR, table extraction"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "virginia-homeowners-hit-vantage-data-centers-with-federal-rico-suit",
+    "title": "Virginia Homeowners Hit Vantage Data Centers With Federal RICO Suit",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-30T12:26:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/virginia-homeowners-hit-vantage-data-centers-with-federal-rico-suit.jpg",
+    "imageAlt": "Windowless precast concrete data center lined with industrial metal generator enclosures and vertical steel exhaust stacks at dusk near suburban rooftops",
+    "excerpt": "Sterling, Virginia residents filed a 59-page federal class action including a civil RICO claim against Vantage Data Centers over eight natural gas turbines running around the clock at its Ashburn II campus.",
+    "keyTakeaways": [
+      "Homeowners Chase Abel and Bobak Salehi filed Abel v. Vantage Data Centers on December 21, 2026 in the U.S. District Court for the Eastern District of Virginia on behalf of roughly 2,000 nearby homes.",
+      "The 59-page complaint targets eight natural gas turbines and over 40 diesel generators at Vantage's Glenn Drive (Ashburn II / VA2) campus in Sterling, Loudoun County.",
+      "Plaintiffs invoke federal civil RICO alongside fraud, negligence, and nuisance counts, alleging Vantage applied for state turbine permits 15 days before March 2023 county approval without disclosing the shift from grid power.",
+      "Vantage previously spent roughly $15 million on noise mitigation cutting sound by 6 to 8 decibels and says the turbines are an interim bridge until a Dominion Energy grid connection arrives around late 2028."
+    ],
+    "body": [
+      "Two Sterling, Virginia homeowners have escalated the backlash against off-grid AI and cloud infrastructure by filing a 59-page federal class-action lawsuit that accuses Vantage Data Centers of federal civil racketeering violations. Filed on December 21, 2026 in the U.S. District Court for the Eastern District of Virginia on behalf of an estimated 2,000 nearby residences, Abel v. Vantage Data Centers targets eight bus-sized natural gas turbines and more than 40 backup diesel generators operating at Vantage's Glenn Drive (Ashburn II / VA2) campus.",
+      "Named plaintiffs Chase Abel and Bobak Salehi, who live roughly 200 yards from the Loudoun County facility, argue that the around-the-clock gas turbines produce persistent industrial noise and exhaust pollution far beyond standard backup generator testing. Unlike routine emergency power, Vantage brought the eight gas turbines online in February 2025 as primary power after Dominion Energy grid interconnection delays pushed permanent utility delivery out to the end of 2028.",
+      "The complaint asserts seven causes of action, including private nuisance, public nuisance, negligence, local noise ordinance violations, fraud, and a federal civil RICO claim predicated on alleged mail and wire fraud. Plaintiffs allege Vantage repeatedly told Loudoun County officials and neighbors during 2022 and 2023 rezoning hearings that the campus would run on utility grid power, even though the company quietly submitted air permits to the Virginia Department of Environmental Quality for the eight turbines 15 days before the Board of Supervisors approved the project in March 2023.",
+      "Represented by The Miller Firm, Weitz & Luxenberg, and Turner Law Firm, the homeowners seek a jury trial, an injunction to halt the turbine nuisance, and compensatory, punitive, and treble damages under RICO. Vantage has maintained that the campus complies with environmental rules, noted that it already invested roughly $15 million in sound-mitigation upgrades that cut noise by 6 to 8 decibels, and reiterated that it plans to retire the on-site turbines once permanent grid power is connected. The case is a closely watched bellwether for hyperscale operators turning to behind-the-meter gas generation to bypass multi-year utility bottlenecks."
+    ],
+    "sources": [
+      {
+        "label": "SueDataCenters.org: Abel v. Vantage Data Centers Case Tracker",
+        "url": "https://suedatacenters.org/lawsuits/sterling-vantage-data-centers-turbine-noise-lawsuit"
+      },
+      {
+        "label": "Tom's Hardware: Residents Sue Vantage Data Centers Under Federal RICO Laws",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Abel v. Vantage Data Centers Federal Lawsuit Overview",
+          "headers": [
+            "Case Field",
+            "Verified Filing Detail"
+          ],
+          "rows": [
+            [
+              "Court & Filing Date",
+              "U.S. District Court, E.D. Va. (Dec 21, 2026)"
+            ],
+            [
+              "Facility at Issue",
+              "Vantage Glenn Drive (Ashburn II / VA2), Sterling, VA"
+            ],
+            [
+              "On-Site Generation",
+              "8 natural gas turbines + 40+ backup diesel generators"
+            ],
+            [
+              "Proposed Class Size",
+              "Approximately 2,000 nearby homes (~200 yards away)"
+            ],
+            [
+              "Key Legal Claims",
+              "Civil RICO, fraud, public/private nuisance, negligence"
+            ],
+            [
+              "Prior Mitigation",
+              "~$15 million spent; 6 to 8 dB reported noise reduction"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Ashburn II Campus Power and Litigation Timeline",
+          "items": [
+            {
+              "date": "Mar 2023",
+              "title": "Rezoning approval and state air permit clash",
+              "detail": "Complaint alleges Vantage applied to Virginia DEQ for eight gas turbine permits 15 days before Loudoun County approval."
+            },
+            {
+              "date": "Feb 2025",
+              "title": "Eight natural gas turbines enter continuous service",
+              "detail": "On-site turbines become primary campus power amid multi-year Dominion Energy grid connection delays."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "59-page federal RICO class action filed",
+              "detail": "Plaintiffs Chase Abel and Bobak Salehi seek an injunction plus compensatory, punitive, and RICO treble damages."
+            },
+            {
+              "date": "Late 2028",
+              "title": "Projected utility grid interconnection",
+              "detail": "Vantage says on-site gas power is interim and will be decommissioned once permanent Dominion grid delivery arrives."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "meta-recalls-five-smart-glasses-models-in-australia-over-burn-risk",
     "title": "Meta Recalls Five Smart Glasses Models in Australia Over Burn Risk",
     "category": "Battery Safety",
