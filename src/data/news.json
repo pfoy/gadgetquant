@@ -1,5 +1,403 @@
 [
   {
+    "slug": "q-hen-brings-android-15-to-original-playstation-portal-units",
+    "title": "Q-HEN Unlocks Native Android 15 on PlayStation Portal Firmware 7.3.0",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-30T21:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/q-hen-brings-android-15-to-original-playstation-portal-units.jpg",
+    "imageAlt": "White and black handheld gaming controller with central display resting beside a USB-C cable on a dark walnut workbench",
+    "excerpt": "Security researcher Andy Nguyen (TheFloW) has published Q-HEN on GitHub, unlocking original PlayStation Portal units on firmware 7.3.0 or earlier to boot a full Android 15 Generic System Image with DualSense haptics and Bluetooth.",
+    "keyTakeaways": [
+      "Q-HEN converts original PlayStation Portal models (CFI-Y1000, CFI-Y1001, CFI-Y1016) running firmware 7.3.0 or earlier into standalone Android 15 handhelds.",
+      "The release preserves full DualSense input, dual virtual touchpads, rumble, RGB lightbar controls, mic-mute LED sync, Bluetooth audio, and PlayStation Link.",
+      "Sony patched the underlying eMudhra MITM exploit in firmware 7.3.2 and the ABL bootloader unlock flaw in 8.0.0, and the newer 128 GB models are unsupported.",
+      "Installation requires an x86-64 Linux host, wipes existing user data, and leaves roughly 6.3 GB of usable space on the 16 GB eMMC chip."
+    ],
+    "body": [
+      "PlayStation security researcher Andy Nguyen, known online as TheFloW, has released Q-HEN on GitHub, allowing owners of original PlayStation Portal handhelds to replace Sony's locked remote-play software with a native Android 15 Generic System Image (GSI). The open-source project turns the 1080p 60 Hz streaming accessory into a general-purpose Android handheld capable of running local apps, retro emulators, and PC game-streaming clients.",
+      "Under the hood, the original PlayStation Portal runs a Qualcomm Snapdragon SG4150P eight-core processor paired with an Adreno 610 GPU, 4 GB of RAM, and 16 GB of eMMC storage. Once Q-HEN installs Android 15 on top of the Linux 5.15.74 kernel, users get approximately 6.3 GB of usable internal storage alongside a recovery menu accessible at boot by holding Volume Up.",
+      "## Full DualSense, Bluetooth, and PlayStation Link support",
+      "Unlike early proof-of-concept hacks that left controller hardware crippled, Q-HEN integrates the Portal's built-in ergonomics directly into Android 15. Supported hardware features include full DualSense gamepad mapping, dual virtual touchpads, vibration rumble, an RGB lightbar tile, and mic-mute LED synchronization. The port also unlocks standard Bluetooth for wireless headphones, controllers, keyboards, and mice while retaining native PlayStation Link audio support for PULSE Explore and PULSE Elite headsets.",
+      "## Strict firmware and hardware cutoffs",
+      "Compatibility is tightly constrained by both hardware revision and Sony's recent security patches. Q-HEN supports only original 16 GB PlayStation Portal units (model numbers CFI-Y1000, CFI-Y1001, and CFI-Y1016) running firmware 7.3.0 (released October 8, 2026) or earlier. Newer 128 GB hardware revisions (CFI-Y2100, CFI-Y2105, and CFIJ-18100) are not supported. According to the project README, Sony patched the eMudhra man-in-the-middle JavaScript execution bug in firmware 7.3.2 and closed the Android Bootloader (ABL) unlock vulnerability in firmware 8.0.0.",
+      "Installing Q-HEN requires an x86-64 Linux host equipped with Android SDK Build-Tools 34.0.0, ADB, and mitmproxy 12.3 or newer, and the flashing process completely erases existing device data. Nguyen stresses that Q-HEN is an independent personal project provided with no warranty, warning owners that modifying bootloader and system partitions carries permanent bricking risk."
+    ],
+    "sources": [
+      {
+        "label": "GitHub: TheOfficialFloW/Q-HEN (Android 15 for PlayStation Portal)",
+        "url": "https://github.com/TheOfficialFloW/Q-HEN"
+      },
+      {
+        "label": "CodeLinaro EDK2 ABL Commit 07665c08352d",
+        "url": "https://git.codelinaro.org/clo/la/abl/tianocore/edk2/-/commit/07665c08352d0051a627d5b42ae0ad1487f29afc"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Q-HEN PlayStation Portal Compatibility and Hardware Specs",
+          "headers": [
+            "Specification",
+            "Q-HEN Details"
+          ],
+          "rows": [
+            [
+              "Supported Models",
+              "Original 16 GB (CFI-Y1000, CFI-Y1001, CFI-Y1016)"
+            ],
+            [
+              "Unsupported Models",
+              "128 GB revisions (CFI-Y2100, CFI-Y2105, CFIJ-18100)"
+            ],
+            [
+              "Required Firmware",
+              "7.3.0 (Oct 8, 2026) or earlier"
+            ],
+            [
+              "Processor & Memory",
+              "Snapdragon SG4150P, Adreno 610, 4 GB RAM"
+            ],
+            [
+              "Storage & Display",
+              "16 GB eMMC (~6.3 GB usable), 1080p 60 Hz 500 nits"
+            ],
+            [
+              "Build / Flash Host",
+              "x86-64 Linux PC with ADB and mitmproxy 12.3+"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "PlayStation Portal Firmware and Patch Windows",
+          "items": [
+            {
+              "date": "Factory Units",
+              "title": "Firmware 1.0.0 and 5.1.0",
+              "detail": "Factory-sealed original PlayStation Portal units typically ship on 5.1.0 (or 1.0.0 on earliest batches), both eligible for Q-HEN."
+            },
+            {
+              "date": "Oct 8, 2026",
+              "title": "Firmware 7.3.0 (Final Vulnerable Build)",
+              "detail": "Latest system software version compatible with both the eMudhra MITM entry point and the ABL bootloader unlock."
+            },
+            {
+              "date": "Firmware 7.3.2",
+              "title": "eMudhra MITM Exploit Patched",
+              "detail": "Sony closed the untrusted JavaScript execution vector required by qhen_serve."
+            },
+            {
+              "date": "Firmware 8.0.0",
+              "title": "ABL Bootloader Unlock Patched",
+              "detail": "Sony integrated the EDK2 ABL fix (commit 07665c08352d), blocking bootloader unlocking."
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: ArlindoPereira, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:PlayStation_Portal_-_Case_open.jpg"
+    }
+  },
+  {
+    "slug": "fake-it-support-hackers-steal-43-8-gb-via-azcopy-in-80-minutes",
+    "title": "Fake IT Support Scammers Steal 43.8 GB via AzCopy in 80 Minutes",
+    "category": "Device Security",
+    "publishedAt": "2026-12-30T21:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/fake-it-support-hackers-steal-43-8-gb-via-azcopy-in-80-minut.jpg",
+    "imageAlt": "Office workstation with dual monitors showing a dark terminal and network transfer progress beside a wired support headset",
+    "excerpt": "Palo Alto Networks Unit 42 documented a fake IT support campaign that deployed SynkLoader Python backdoors and abused Microsoft AzCopy to upload 43.8 GB of sensitive files across 28 extensions to Azure storage in 80 minutes.",
+    "keyTakeaways": [
+      "Unit 42 tracked three confirmed intrusions at one organization and related staging activity at two others between November 20 and December 10, 2026.",
+      "Attackers posed as IT help desk staff over external chat and voice calls to run remote-support tools and drop SynkLoader (nn.py) via batch or MSI installers.",
+      "In a November 27 intrusion, operators used Microsoft's legitimate azcopy.exe utility to upload roughly 43.8 GB of corporate files to Azure in about 80 minutes.",
+      "The standardized exfiltration script targeted 28 file extensions modified since January 1, 2019, covering Outlook PSTs, Office files, QuickBooks ledgers, SQL backups, and AutoCAD drawings."
+    ],
+    "body": [
+      "Threat actors posing as corporate IT help desk staff used legitimate remote-support tools and Microsoft's AzCopy cloud transfer utility to steal roughly 43.8 GB of organizational data in about 80 minutes, according to a December 29 timely threat intelligence report from Palo Alto Networks Unit 42. Researcher Or Cohen tracked the social engineering campaign between November 20 and December 10, 2026, confirming three separate intrusions at one victim organization alongside staging and command-and-control lookups at two additional organizations.",
+      "Rather than relying on unpatched software flaws, the operators contacted employees through external chat channels and voice calls, walking victims through remote-support sessions and shell transfer commands. Once inside a Windows workstation, the campaign deployed variants of the SynkLoader backdoor (nn.py) through two distinct dropper tracks that both install a portable Python runtime into randomized nine-character folders under %LOCALAPPDATA%.",
+      "## Two SynkLoader delivery chains",
+      "In the November 20 intrusion, a shell command pulled a batch script named DefenderUpdate.bat from Azure blob storage into C:\\Users\\Public\\Downloads. That script unpacked portable Python, installed five packages (pythonnet, pywin32, pywinpty, websockets, and web3), wrote a command server hostname to ML.txt, and silently launched nn.py via pythonw.exe while creating randomized seven-character scheduled tasks for persistence.",
+      "In a December 10 intrusion, attackers shifted to a malicious Windows Installer package named wmbupd.msi (masquerading as FactAuth with custom action LaunchGUP) launched via msiexec.exe. Like the batch dropper, it unpacked portable Python with the web3 library and launched nn.py, while also querying a legitimate public Ethereum Sepolia testnet RPC endpoint to resolve backup infrastructure.",
+      "## Standardized 28-extension AzCopy exfiltration",
+      "During both the November 27 and December 10 intrusions, operators executed an identical Microsoft azcopy.exe copy command authenticated with container-scoped Azure access tokens. Passing the flags --include-after 2019-01-01T00:00:00Z, --recursive, and --overwrite=false, the command swept workstations for 28 high-value file extensions, including Outlook mailboxes (.pst), Office documents, SQL and SQLite database backups, six QuickBooks formats (.qbw through .qbx), and AutoCAD drawings (.dwg).",
+      "Unit 42 advises defenders and IT security teams to alert on pythonw.exe running nn.py or start.py from nine-character %LOCALAPPDATA% paths, unexpected pip installs of web3 or pywinpty on standard business PCs, MSI installs matching UpgradeCode {BD8D1EDE-0B01-44A4-83F7-00382729959B}, and azcopy.exe executed from user Downloads directories. Teams tracking active endpoint risks can also monitor federal patch deadlines in the GadgetQuant CISA KEV tracker."
+    ],
+    "sources": [
+      {
+        "label": "Palo Alto Networks Unit 42 Timely Threat Intel (GitHub, Dec 29, 2026)",
+        "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt"
+      },
+      {
+        "label": "BleepingComputer: Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Unit 42 Observed SynkLoader Intrusion Timeline",
+          "items": [
+            {
+              "date": "Nov 20, 2026",
+              "title": "Batch Dropper Intrusion (DefenderUpdate.bat)",
+              "detail": "Shell command pulls DefenderUpdate.bat from Azure storage, unpacks portable Python into a 9-character %LOCALAPPDATA% folder, and runs nn.py."
+            },
+            {
+              "date": "Nov 27, 2026",
+              "title": "43.8 GB AzCopy Cloud Exfiltration",
+              "detail": "Operators run azcopy.exe with a 28-extension filter for files modified since Jan 1, 2019, uploading 43.8 GB to Azure in about 80 minutes."
+            },
+            {
+              "date": "Dec 7-9, 2026",
+              "title": "Staging and C2 Lookups Across Additional Targets",
+              "detail": "Unit 42 observes staging and C2 hostnames queried from systems at two additional organizations."
+            },
+            {
+              "date": "Dec 10, 2026",
+              "title": "FactAuth MSI Dropper and Second AzCopy Sweep",
+              "detail": "Attackers install wmbupd.msi via msiexec.exe, query the Sepolia testnet RPC, and re-run the identical 28-extension AzCopy upload."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Unit 42 Publishes Indicators of Compromise",
+              "detail": "Palo Alto Networks releases SHA-256 hashes, MSI UpgradeCode, and exact Azure staging hostnames for defenders."
+            }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Key SynkLoader and AzCopy Detection Indicators (Unit 42)",
+          "headers": [
+            "Stage",
+            "Artifact / Tool",
+            "Primary Detection Signal"
+          ],
+          "rows": [
+            [
+              "Batch Dropper",
+              "DefenderUpdate.bat",
+              "SHA-256 0ae6de85...3703 in Public\\Downloads"
+            ],
+            [
+              "MSI Dropper",
+              "wmbupd.msi (FactAuth)",
+              "Custom action LaunchGUP; UpgradeCode {BD8D1EDE-...}"
+            ],
+            [
+              "Backdoor Execution",
+              "pythonw.exe -> nn.py",
+              "9-char %LOCALAPPDATA% folder + web3/pywinpty pip"
+            ],
+            [
+              "Cloud Exfiltration",
+              "azcopy.exe copy",
+              "28 extensions + --include-after 2019-01-01T00:00:00Z"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Mike Beltzner, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:312_Adelaide_Street_-_6th_floor_server_room_(5278379952).jpg"
+    }
+  },
+  {
+    "slug": "apple-details-18-plus-age-checks-and-wallet-id-rules-for-us-users",
+    "title": "Apple Details 18+ Age Checks and Wallet ID Rules for California and Texas",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-30T21:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-details-18-plus-age-checks-and-wallet-id-rules-for-us-.jpg",
+    "imageAlt": "Close-up of a frameless smartphone held over a wooden table beside a dark blue leather passport booklet",
+    "excerpt": "Apple published official Apple Account age-confirmation rules on December 29 covering California, Texas, and five countries, outlining how credit cards, ID scans, selfies, and Apple Wallet U.S. passport Digital IDs verify 18+ status.",
+    "keyTakeaways": [
+      "Apple's December 29 support documents detail mandatory 18+ adult confirmation rules for Apple Accounts in California, Texas, Australia, Brazil, Singapore, South Korea, and the UK.",
+      "Users who skip confirmation can still use their devices, but cannot download 18+ rated apps or turn off certain safety settings until verified.",
+      "A Digital ID in Apple Wallet created using a U.S. passport is accepted for adult verification regardless of state or region, while debit and gift cards are not supported.",
+      "Selfie-based age estimation is offered in California, Australia, Brazil, Singapore, and the UK, but is not listed as an option in Texas or South Korea."
+    ],
+    "body": [
+      "Apple published two official support documents on December 29, 2026 detailing how adult age confirmation now works across Apple Accounts in regions governed by new age-verification laws. The rules apply in two U.S. states, California and Texas, as well as Australia, Brazil, Singapore, South Korea, and the United Kingdom.",
+      "Under the guidelines, users in covered regions may be prompted to confirm they are 18 or older when creating a new Apple Account, updating device software, adjusting restricted safety settings, or attempting to download apps rated 18+. Apple notes that users who decline to verify can continue using their devices normally, but restricted downloads and safety-setting toggles remain locked until confirmation is completed once.",
+      "## How Apple Wallet Digital ID, credit cards, and ID scans work",
+      "For existing accounts, Apple first checks account signals such as tenure or whether a valid credit card is already on file. When manual confirmation is required, adults can submit a personal credit card (which does not need to be saved as a payment method), scan a passport, driver's license, or government-issued ID, or complete a selfie check where permitted. Apple explicitly notes that debit cards and gift cards are not accepted, and that scanned ID images are deleted after a brief verification and fraud-prevention window.",
+      "Crucially for U.S. residents, Apple confirmed that a Digital ID stored in Apple Wallet and created from a U.S. passport can be used to confirm adult status regardless of state, country, or region. Users can inspect their current verification state at any time by opening Settings (or System Settings on Mac), tapping their name, selecting Personal Information, and opening Age Confirmation. Some confirmation steps require an iPhone or iPad rather than a Mac, Apple Watch, Apple TV, or Apple Vision Pro.",
+      "## Stricter Child Account thresholds by region",
+      "Alongside adult checks, Apple updated its regional table for Child Accounts that require Family Sharing parental consent. While most U.S. states including California keep the Child Account threshold at under 13, both Texas and Brazil now classify accounts under 18 as requiring guardian oversight. Across Europe and Asia, the threshold sits at under 16 in 19 countries including Germany, the Netherlands, and Singapore, under 15 in France and four other nations, and under 14 in South Korea, Italy, Spain, and mainland China."
+    ],
+    "sources": [
+      {
+        "label": "Apple Support (HT215662 / 125662): If you're asked to confirm that you're an adult",
+        "url": "https://support.apple.com/en-us/125662"
+      },
+      {
+        "label": "Apple Support (125666): Region-specific rules for managing an Apple Account",
+        "url": "https://support.apple.com/en-us/125666"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Apple Account 18+ Adult Confirmation Methods (Dec 29, 2026)",
+          "headers": [
+            "Verification Method",
+            "What Apple Accepts",
+            "Regional / Device Notes"
+          ],
+          "rows": [
+            [
+              "Existing Account Signals",
+              "Account tenure and credit card on file",
+              "Checked automatically before prompting"
+            ],
+            [
+              "Credit Card",
+              "Personal credit card (optional to store)",
+              "Debit cards and gift cards not supported"
+            ],
+            [
+              "Apple Wallet Digital ID",
+              "Digital ID created with a U.S. passport",
+              "Accepted regardless of state or region"
+            ],
+            [
+              "Government ID Scan",
+              "Passport, driver's license, or state ID",
+              "Deleted after brief verification period"
+            ],
+            [
+              "Selfie Check",
+              "On-device facial age check",
+              "CA, AU, BR, SG, and UK only (not TX or KR)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Apple Child Account Age Thresholds by Region",
+          "headers": [
+            "Child Account Cutoff",
+            "Covered States, Countries, and Regions"
+          ],
+          "rows": [
+            [
+              "Under 18",
+              "United States (Texas), Brazil"
+            ],
+            [
+              "Under 16",
+              "Germany, Netherlands, Ireland, Poland, Singapore, and 14 others"
+            ],
+            [
+              "Under 15",
+              "France, Czechia, Greece, Peru, Slovenia"
+            ],
+            [
+              "Under 14",
+              "South Korea, Italy, Spain, China mainland, Austria, and 4 others"
+            ],
+            [
+              "Under 13",
+              "California, all other U.S. states, UK, Australia, and remaining regions"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Dennis Cortés cortes, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+    }
+  },
+  {
+    "slug": "innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-bandwidth",
+    "title": "Innosilicon Demos 32 TB/s DRAM-on-Logic Chip Matching 16 HBM4 Stacks",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-30T21:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-b.jpg",
+    "imageAlt": "Macro cleanroom photograph of a 3D-stacked semiconductor processor die mounted on a green organic substrate",
+    "excerpt": "Chinese chip IP firm Innosilicon showcased a shipping DRAM-on-Logic processor at TSMC's Europe OIP Workshop in Munich, claiming up to 32 TB/s of memory bandwidth via vertical hybrid bonding.",
+    "keyTakeaways": [
+      "Innosilicon displayed a large DRAM-on-Logic (DoL) processor at TSMC's Europe Open Innovation Platform (OIP) Ecosystem Workshop in Munich.",
+      "The company stated the chip is an actual shipping product rather than a lab demo, though it withheld the client name, process node, and end application.",
+      "At 32 TB/s of claimed bandwidth, the vertical hybrid-bonded design matches the throughput of roughly 16 stacks of HBM4 memory.",
+      "Stacking temperature-sensitive DRAM directly atop compute logic eliminates 2.5D interposer PHYs but raises major thermal and known-good-die testing hurdles."
+    ],
+    "body": [
+      "Chinese semiconductor IP and custom silicon designer Innosilicon has demonstrated what appears to be one of the industry's first commercial DRAM-on-Logic (DoL) processors at TSMC's Europe Open Innovation Platform (OIP) Ecosystem Workshop in Munich. According to on-site reporting from Tom's Hardware on December 30, 2026, Innosilicon told attendees that the large multi-die package on display is an actual shipping product rather than a concept prototype, though the company declined to reveal its customer, fabrication node, or workload.",
+      "The headline figure is a claimed memory bandwidth of up to 32 TB/s, matching the aggregate throughput of roughly 16 stacks of HBM4 memory. Instead of placing High Bandwidth Memory stacks side-by-side next to a GPU or AI accelerator on an expensive 2.5D silicon interposer, DRAM-on-Logic uses modern hybrid bonding to stack custom DRAM dies directly on top of the compute die.",
+      "## Breaking the 2.5D interposer bottleneck",
+      "Even at a conservative 2 GT/s transfer rate per pin, reaching 32 TB/s requires an extraordinarily wide memory interface that would be physically impractical to route across a traditional planar interposer. Vertical hybrid bonding solves the routing wall by creating hundreds of thousands of ultra-short direct connections between the compute logic and the memory layers stacked immediately above it, cutting latency and eliminating area-hungry physical layer (PHY) transceivers.",
+      "Innosilicon is not alone in chasing vertical memory integration. TSMC ecosystem partner Global Unichip Corp. (GUC) and Samsung Foundry have also developed DRAM-on-Logic architectures aimed at AI inference and high-throughput accelerators, mirroring recent academic efforts such as Tokyo researchers stacking 48 DRAM dies on edge for 336 GB of direct-attach GPU memory.",
+      "## Thermal and yield trade-offs remain steep",
+      "Despite the eye-catching bandwidth, placing temperature-sensitive DRAM directly between a high-wattage processor and its heat spreader introduces severe engineering constraints. JEDEC specifications impose strict upper operating temperature limits on DRAM cells before refresh rates climb and data retention degrades, making DoL far harder to cool on 1,000-watt-class datacenter GPUs than on lower-power custom ASICs. Pre-bond testing of custom DRAM dies is equally critical, because a single defective memory die bonded onto a large logic wafer can scrap the entire finished package."
+    ],
+    "sources": [
+      {
+        "label": "Tom's Hardware: China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth",
+        "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "DRAM-on-Logic (DoL) vs. Traditional 2.5D HBM Packaging",
+          "headers": [
+            "Design Factor",
+            "Innosilicon DRAM-on-Logic",
+            "Traditional 2.5D HBM4"
+          ],
+          "rows": [
+            [
+              "Claimed Bandwidth",
+              "Up to 32 TB/s",
+              "~2 TB/s per stack (16 stacks for 32 TB/s)"
+            ],
+            [
+              "Die Placement",
+              "DRAM stacked vertically atop logic die",
+              "HBM stacks placed beside logic on interposer"
+            ],
+            [
+              "Interconnect",
+              "Direct 3D hybrid bonding (no wide PHY)",
+              "Silicon interposer + HBM PHY transceivers"
+            ],
+            [
+              "Primary Hurdles",
+              "Thermal ceiling & known-good-die yield",
+              "Interposer reticle size & CoWoS capacity"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: DrHughManning, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg"
+    }
+  },
+  {
     "slug": "cisa-flags-exploited-vmware-vcenter-trellix-hx-and-papercut-flaws",
     "title": "CISA Flags Exploited VMware vCenter, Trellix HX and PaperCut Flaws",
     "category": "Device Security",
