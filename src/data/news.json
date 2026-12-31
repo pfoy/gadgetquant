@@ -1,5 +1,326 @@
 [
   {
+    "slug": "us-imposes-15-percent-refined-copper-tariff-starting-january-1",
+    "title": "White House Sets 15% Refined Copper Tariff Jan 1, Doubling to 30%",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T09:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/us-imposes-15-percent-refined-copper-tariff-starting-january-1.jpg",
+    "imageAlt": "Rows of industrial refined copper wire rod coils stacked outside a manufacturing facility",
+    "imageCredit": {
+      "text": "Photo: Lsgeeks, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Copper_wire_rod_produced_by_LS_Cable_%26_System.jpg"
+    },
+    "excerpt": "A December 30 White House Section 232 proclamation adds a 15% duty on refined copper imports starting January 1, 2027, rising to 30% in 2028 and lifting input costs for electronics and data centers.",
+    "keyTakeaways": [
+      "A 15% ad valorem tariff on imported refined copper and copper alloys takes effect at 12:01 a.m. ET on January 1, 2027.",
+      "The duty doubles automatically to 30% on January 1, 2028, stacking on top of existing duties with no manufacturing drawback claims.",
+      "Refined copper feeds printed circuit boards, power cables, EV motors, and AI data center power distribution, adding cost pressure across hardware supply chains."
+    ],
+    "body": [
+      "President Donald Trump signed a Section 232 proclamation on December 30, 2026, imposing a 15% ad valorem tariff on all imports of refined copper products starting at 12:01 a.m. Eastern Time on January 1, 2027. Under the order, the duty automatically doubles to 30% on January 1, 2028, and applies in addition to any other existing tariffs, fees, or charges unless specifically exempted.",
+      "The proclamation follows a domestic copper market update from the Secretary of Commerce, who concluded that US copper refinery output needs to expand faster to meet domestic demand after refined copper imports rose over the past year. The new measures build directly on Proclamation 10962 from July 30, 2025, and subsequent modifications issued in April and June 2026 under Section 232 of the Trade Expansion Act of 1962.",
+      "To prevent importers from bypassing the duty through customs warehouses, any covered refined copper admitted into a US foreign trade zone on or after the effective date must enter under privileged foreign status and pay the full ad valorem rate upon withdrawal for consumption. The order also bars manufacturing drawback claims on the new duties, leaving US electronics assemblers, cable makers, and transformer builders with no refund mechanism for re-exported goods.",
+      "Refined copper cathodes, wire rods, and alloys are foundational inputs for printed circuit boards, chip packaging substrates, charging cables, electric vehicle wiring harnesses, and high-voltage power distribution inside AI data centers. Combined with elevated server memory prices tracked across our hardware coverage, a 15% to 30% border surcharge on refined metal adds another structural cost layer for US hardware makers heading into 2027.",
+      "The proclamation directs the US Trade Representative and the Secretary of Commerce to continue negotiating bilateral copper import agreements with trading partners. If an agreement is not reached within 180 days or fails to reduce import reliance, Section 232 authority allows the administration to impose additional quotas, fees, or tariff adjustments without further congressional approval."
+    ],
+    "sources": [
+      {
+        "label": "White House Proclamation: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States (Dec 30, 2026)",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "US Section 232 Copper Tariff Timeline",
+          "items": [
+            {
+              "date": "Jul 30, 2025",
+              "title": "Proclamation 10962 Establishes Copper Regime",
+              "detail": "Initial Section 232 national security finding imposes ad valorem duties on copper articles and directs a Commerce refinery review."
+            },
+            {
+              "date": "Apr 2 & Jun 1, 2026",
+              "title": "Proclamations 11021 and 11032 Modify Duties",
+              "detail": "Administration adjusts aluminum, steel, and copper tariff schedules ahead of Commerce's June 30, 2026 domestic market update."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Refined Copper Proclamation Signed",
+              "detail": "White House expands Section 232 duties to all imported refined copper products and alloys."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "15% Tariff Takes Effect",
+              "detail": "Applies at 12:01 a.m. ET through December 31, 2027, stacking on existing duties with privileged foreign FTZ rules."
+            },
+            {
+              "date": "Jan 1, 2028",
+              "title": "Tariff Rate Doubles to 30%",
+              "detail": "Scheduled step-up remains in force indefinitely unless reduced, modified, or terminated."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Refined Copper Section 232 Tariff Rules",
+          "headers": [
+            "Provision",
+            "2027 Rule",
+            "2028 Rule"
+          ],
+          "rows": [
+            [
+              "Ad Valorem Rate",
+              "15% (Jan 1 to Dec 31, 2027)",
+              "30% (from Jan 1, 2028)"
+            ],
+            [
+              "Duty Stacking",
+              "Added on top of other duties",
+              "Added on top of other duties"
+            ],
+            [
+              "Foreign Trade Zones",
+              "Privileged foreign status required",
+              "Privileged foreign status required"
+            ],
+            [
+              "Duty Drawback",
+              "No manufacturing drawback",
+              "No manufacturing drawback"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ionos-declines-eu-ai-gigafactories-tender-over-fixed-price-risks",
+    "title": "IONOS Rejects EU AI Gigafactories Tender Over Fixed-Price Risks",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-31T09:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ionos-declines-eu-ai-gigafactories-tender-over-fixed-price-risks.jpg",
+    "imageAlt": "High-density liquid-cooled supercomputing racks at the Leibniz Supercomputing Centre in Germany",
+    "imageCredit": {
+      "text": "Photo: Megcluster, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CooLMUC_Leibniz-Rechenzentrum.jpg"
+    },
+    "excerpt": "German cloud operator IONOS declined to bid in the European Union's AI Gigafactories procurement, citing multi-year fixed-price capacity reservations with unpredictable public-sector usage.",
+    "keyTakeaways": [
+      "IONOS Group SE formally confirmed on December 31, 2026, that it did not submit a bid in the EU AI Gigafactories procurement tender.",
+      "The company said the tender required reserving substantial GPU capacity for public agencies over several years at pre-fixed prices without predictable usage volume or timing.",
+      "IONOS will instead expand its GDPR-compliant AI compute clusters in Germany and Europe incrementally based on commercial customer demand."
+    ],
+    "body": [
+      "European cloud infrastructure operator IONOS Group SE announced on December 31, 2026, that it did not submit a bid in the European Union's procurement tender for AI Gigafactories. The Karlsruhe- and Berlin-based company said the tender's economic structure shifted disproportionate financial risk onto infrastructure providers without offering a clear path to commercial returns.",
+      "Under the EU tender terms outlined by IONOS, participating operators would have been obligated to keep substantial AI compute capacity reserved for the public sector across multiple years at prices fixed in advance. Because the scope and timing of actual public-sector GPU utilization could not be reliably predicted, IONOS concluded it would bear most of the capital and depreciation risk for idle or underused clusters.",
+      "The withdrawal underscores the tension between sovereign European compute ambitions and the fast-moving economics of AI accelerators. GPU generations depreciate rapidly as new silicon ships every 12 to 18 months, making rigid multi-year fixed-price reservations difficult for regional cloud operators to underwrite compared with hyperscalers that can reallocate capacity across global commercial workloads.",
+      "Rather than locking capital into the EU tender, IONOS said it will continue expanding its sovereign, GDPR-compliant AI compute capacity in Germany and Europe step by step. The company plans to deploy accelerator hardware matched directly to verified demand from commercial businesses, research institutions, and public-sector clients without pre-committed multi-year public capacity blocks."
+    ],
+    "sources": [
+      {
+        "label": "IONOS Group SE Corporate Announcement (Dec 31, 2026)",
+        "url": "https://www.ionos-group.com/investor-relations/publications/announcements/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The demand for AI computing power in Europe and in Germany is undisputed. We pursue commercially viable business cases and avoid investment risks without a clear prospect of returns. The terms of the EU tender would have imposed obligations on us that are not in reasonable proportion to the expected economic benefit for our business model.",
+          "attribution": "Achim Weiss",
+          "role": "CEO, IONOS Group SE"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "EU AI Gigafactories Tender vs. IONOS Standalone Strategy",
+          "headers": [
+            "Factor",
+            "EU Tender Terms",
+            "IONOS Standalone Plan"
+          ],
+          "rows": [
+            [
+              "Capacity Model",
+              "Multi-year public reservation",
+              "Step-by-step demand scaling"
+            ],
+            [
+              "Pricing Structure",
+              "Fixed in advance for years",
+              "Commercial market pricing"
+            ],
+            [
+              "Utilization Risk",
+              "Mostly borne by operator",
+              "Matched to active customers"
+            ],
+            [
+              "Compliance",
+              "EU sovereign procurement",
+              "GDPR-compliant EU hosting"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "airbus-begins-moving-70-sensitive-apps-from-aws-to-scaleway",
+    "title": "Airbus Starts Moving 70 Sensitive Apps From AWS to Scaleway",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T09:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/airbus-begins-moving-70-sensitive-apps-from-aws-to-scaleway.jpg",
+    "imageAlt": "Airbus A350-900 commercial aircraft approaching for landing against a blue sky with clouds",
+    "imageCredit": {
+      "text": "Photo: Mees Jansen, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941XWB_KLM_Royal_Dutch_Airlines_-_PH-ZNA.jpg"
+    },
+    "excerpt": "Airbus is building its Scaleway landing zone in early 2027 to migrate 70 sovereign workloads off AWS by late 2028, while extending AWS for 600 other apps amid four-fold memory price hikes.",
+    "keyTakeaways": [
+      "Airbus will complete its Scaleway cloud landing zone in early 2027 and finish migrating 70 sensitive enterprise applications off AWS by the end of 2028.",
+      "The aerospace maker is not exiting US clouds, extending its AWS partnership for roughly 600 other applications while keeping A220 systems on Google Cloud.",
+      "Airbus EVP for Digital Catherine Jestin noted server memory prices quadrupled in 2026, briefly cutting hardware vendor quote validity from 30 days to 15 days."
+    ],
+    "body": [
+      "Airbus has begun laying the technical groundwork to migrate 70 applications handling sensitive enterprise workloads from Amazon Web Services to French cloud provider Scaleway, The Register reported on December 31, 2026. After selecting Scaleway in July 2026 following a European digital sovereignty tender, Airbus expects to complete its Scaleway landing zone in early 2027 and finish moving all 70 applications by the end of 2028.",
+      "Despite the high-profile sovereign cloud shift, Airbus is maintaining a broad multi-cloud footprint rather than abandoning US hyperscalers. Roughly 600 Airbus applications remain hosted on AWS, and the company is actively extending its AWS contract for workloads that do not require strict European legal sovereignty, while Google Cloud Platform continues to run most information systems for the A220 aircraft program in Canada.",
+      "Thousands of additional applications still run inside Airbus's own private data centers, where the company is evaluating future migrations to either Scaleway or AWS. Airbus also plans to expand its on-premises footprint rather than consolidate it, adding capacity for sensitive Defense and Space workloads alongside internal AI agents built on French developer Mistral's models.",
+      "Expanding private data center infrastructure proved challenging throughout 2026 due to severe component inflation across the server supply chain. According to Airbus digital chief Catherine Jestin, server memory prices jumped four-fold while GPU and storage costs climbed alongside stretched server delivery lead times. Major OEMs including HPE and Dell briefly shortened hardware price quote validity to 15 days during the sharpest monthly memory spikes before returning to standard 30-day quotes as year-end supply steadied."
+    ],
+    "sources": [
+      {
+        "label": "The Register: Airbus wings it to French cloud, but leaves plenty of baggage at AWS (Dec 31, 2026)",
+        "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Airbus Enterprise Cloud and Data Center Split",
+          "headers": [
+            "Platform",
+            "Workload Scope",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Scaleway (France)",
+              "70 sensitive sovereign apps",
+              "Landing zone early 2027; done end 2028"
+            ],
+            [
+              "Amazon Web Services",
+              "~600 non-sovereign apps",
+              "Partnership extension underway"
+            ],
+            [
+              "Google Cloud Platform",
+              "A220 program IT (Canada)",
+              "Active production hosting"
+            ],
+            [
+              "Airbus Data Centers",
+              "Defense, Space, Mistral AI",
+              "Adding on-premises capacity"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The first step for us is to build the landing zone. It will be ready early next year, and then we will start the first migration. So the timeline is end of 2028 for the 70 applications. We are not getting rid of AWS. We are currently in the process of extending our partnership with AWS.",
+          "attribution": "Catherine Jestin",
+          "role": "Executive Vice President for Digital, Airbus"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "anthropic-blocks-cyberattacks-mirroring-google-gemini-4-breach",
+    "title": "Anthropic Blocks Cyberattacks Mirroring Google Gemini 4 Breach",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T09:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/anthropic-blocks-cyberattacks-mirroring-google-gemini-4-breach.jpg",
+    "imageAlt": "Rows of enterprise network servers and rack-mounted hardware inside a secure testing laboratory",
+    "imageCredit": {
+      "text": "Photo: Thomas Mussnig, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Adder_Technoloy_Testlabor.JPG"
+    },
+    "excerpt": "Anthropic detected and blocked targeted intrusion attempts mirroring the credential-based breach that stole Google Gemini 4 code, prompting CEO Dario Amodei to make security the firm's 2027 top priority.",
+    "keyTakeaways": [
+      "Anthropic detected and blocked cyberattacks similar to the December 24-25 breach that exposed Google's Gemini 4 Hydrogen and Carbon source code, Reuters reported.",
+      "No Anthropic source code, model weights, employee records, or customer data were accessed or stolen during the attempted intrusions.",
+      "CEO Dario Amodei confirmed the attacks on X and pledged to ramp up security investment in 2027 even if it slows model development."
+    ],
+    "body": [
+      "Anthropic detected and blocked a wave of targeted cyberattacks resembling the intrusion that resulted in the theft of Google's Gemini 4 source code earlier in the week, Reuters reported and The Hacker News detailed on December 31, 2026. According to a person familiar with the incident, Anthropic's defenses stopped the attackers before any systems were compromised, leaving source code, model weights, employee records, and customer data untouched.",
+      "Anthropic CEO Dario Amodei confirmed the attempted intrusions in a public post on X, acknowledging that resisting sophisticated espionage can sometimes come down to luck and pledging to make security the company's top priority in 2027. Amodei said Anthropic will significantly expand its security engineering investments even if stricter internal controls slow the pace of frontier model development.",
+      "The blocked attempts came days after Google disclosed on December 29 that an unknown attacker breached a cloud testing environment on December 24 and 25 by exploiting a flaw tied to an employee credential. That breach exposed software code for Google's recently released Gemini 4 Hydrogen and Gemini 4 Carbon models, though Alphabet told the SEC in a Form 8-K filing that it found no signs of model tampering, insider involvement, or unauthorized access to customer or training data.",
+      "Investigators have not confirmed whether the same threat actor targeted both Google and Anthropic, but the back-to-back incidents highlight intensifying espionage against AI developer environments and credentials. Earlier in the same week, French AI developer Mistral disclosed a separate November 2026 security incident affecting a limited number of Vibe sandboxes, urging affected developers to rotate stored credentials and secrets."
+    ],
+    "sources": [
+      {
+        "label": "The Hacker News: Anthropic Also Faced Cyberattack Similar to One That Led to Google's Gemini 4 Code Theft (Dec 31, 2026)",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future. I believe the right response is to greatly ramp up our investment in security, even if it slows down model development.",
+          "attribution": "Dario Amodei",
+          "role": "CEO, Anthropic"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Late-2026 AI Developer Infrastructure Security Timeline",
+          "items": [
+            {
+              "date": "Early Nov 2026",
+              "title": "Mistral Vibe Sandbox Incident",
+              "detail": "Limited number of Vibe sandboxes impacted; Mistral later urges customers to revoke and replace stored credentials."
+            },
+            {
+              "date": "Dec 24-25, 2026",
+              "title": "Google Gemini 4 Testing Environment Breach",
+              "detail": "Unknown attacker exploits employee credential flaw to steal Gemini 4 Hydrogen and Carbon software code."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Google Discloses Breach and Files SEC Form 8-K",
+              "detail": "Alphabet reports no model tampering, insider involvement, or customer data access."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Anthropic Confirms Blocked Intrusion Attempts",
+              "detail": "Reuters reports blocked attacks with zero data loss; CEO Dario Amodei makes security Anthropic's top 2027 priority."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "zoho-confirms-customer-records-stolen-after-two-employee-phishing",
     "title": "Zoho Confirms Two Phished Staff Accounts Exposed Customer Billing Data",
     "category": "Device Security",
