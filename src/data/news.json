@@ -1,5 +1,344 @@
 [
   {
+    "slug": "37signals-exposes-76000-basecamp-and-hey-accounts-via-public-key",
+    "title": "37signals Exposes 76,000 Basecamp and HEY Accounts via Leaked Key",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/37signals-exposes-76000-basecamp-and-hey-accounts-via-public-key.jpg",
+    "imageAlt": "Rows of server racks inside a data center facility",
+    "imageCredit": {
+      "text": "Photo: Indrajit Das, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
+    },
+    "excerpt": "37signals disclosed on December 30 that an unauthorized party used an internal billing key accidentally published in public code for over a year to read account details for roughly 76,000 Basecamp, HEY, Fizzy, and legacy product customers.",
+    "keyTakeaways": [
+      "An internal 37signals billing and account key sat in public code for more than a year before an outsider used it on December 30, 2026.",
+      "About 76,000 accounts across Basecamp, HEY, Fizzy, and older 37signals products had owner names, emails, plans, and billing metadata exposed.",
+      "Passwords, full payment card numbers, and customer files or messages stored inside Basecamp and HEY were not accessed, and no account changes occurred.",
+      "Logs only go back roughly one month, so 37signals cannot rule out earlier access and urges customers to watch for targeted invoice phishing."
+    ],
+    "body": [
+      "37signals disclosed on December 30 that an unauthorized party accessed account and billing records for roughly 76,000 customers across Basecamp, HEY, Fizzy, and older company products after using an internal key that the company had mistakenly published in public code. In a public security notice posted the same day, the Chicago-based software maker took direct responsibility for the exposure and confirmed that it shut down and replaced the leaked credential within hours of detecting outside use.",
+      "According to 37signals, the exposed internal key had remained in public code for more than a year. While the company's access logs go back roughly one month and show no outside party using the credential prior to December 30, 37signals explicitly warned that it cannot inspect logs from earlier periods and therefore cannot rule out prior unauthorized reads before late November.",
+      "## What account and billing data was exposed",
+      "For every affected account, the unauthorized reader obtained the account owner's name, email address, account name, subscription plan, and the date the account was opened. Depending on the customer, the query also returned renewal dates, invoice dates and dollar amounts, last-used timestamps, storage usage totals, billing addresses, secondary invoice email addresses, custom invoice notes, and short internal notes maintained by 37signals staff. Partial payment card details, limited to the card brand, expiration date, and last four digits, were also visible for some accounts.",
+      "37signals emphasized that the leaked key did not grant access to passwords, full credit card numbers, or any customer content stored inside its applications, including Basecamp projects, files, and HEY emails. The company also found no evidence of unauthorized modifications to any customer account, meaning affected users do not need to rotate passwords or cancel payment cards solely because of the incident.",
+      "## How affected customers can verify exposure and stay safe",
+      "37signals is emailing affected account owners directly with subject lines such as 'Your Basecamp account details were exposed' and an itemized list of what was read for each account. Former HEY customers whose closed email addresses can no longer receive mail can write to privacy@37signals.com to verify whether their records were included. Because exposed invoice dates, renewal schedules, and billing amounts give attackers realistic pretext for spear-phishing and fraudulent payment requests, customers should verify any unexpected billing message directly inside their account portal and track ongoing enterprise disclosures on our Device Security hub."
+    ],
+    "sources": [
+      {
+        "label": "37signals Security Notice: Some of our customers' account details were exposed (Dec 30, 2026)",
+        "url": "https://37signals.com/notice/2026-12-30"
+      },
+      {
+        "label": "9to5Mac: Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+        "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "37signals Dec 30 Incident: Exposed vs. Protected Data Scope",
+          "headers": [
+            "Data Category",
+            "Status",
+            "Scope Details"
+          ],
+          "rows": [
+            [
+              "Account Identity",
+              "Exposed (All 76,000)",
+              "Owner name, email, account name, plan, open date"
+            ],
+            [
+              "Billing & Usage",
+              "Exposed (Some)",
+              "Renewal dates, invoice amounts, storage, billing address"
+            ],
+            [
+              "Payment Cards",
+              "Partial Only",
+              "Card brand, last 4 digits, expiration (not chargeable)"
+            ],
+            [
+              "Logins & Full Cards",
+              "Not Exposed",
+              "Passwords and full card numbers untouched"
+            ],
+            [
+              "App Content",
+              "Not Exposed",
+              "Basecamp files, messages, and HEY emails safe"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "On December 30, someone used one of our internal keys to read the details of about 76,000 accounts across Basecamp, HEY, Fizzy, and our older products. We had published that key in public code by mistake. This was our fault, and we're really sorry.",
+          "attribution": "37signals",
+          "role": "Official Security Notice, December 30, 2026"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "phone-charger-battery-fire-on-southwest-flight-4653-injures-two",
+    "title": "Phone Charger Battery Fire on Southwest Flight 4653 Injures Two",
+    "category": "Battery Safety",
+    "publishedAt": "2026-12-31T03:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/phone-charger-battery-fire-on-southwest-flight-4653-injures-two.jpg",
+    "imageAlt": "Interior passenger cabin and seating aisle of a commercial Boeing 737 aircraft",
+    "imageCredit": {
+      "text": "Photo: FASTILY, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Aircraft_Cabin_1_2019-11-28.jpg"
+    },
+    "excerpt": "Two people suffered minor injuries after a lithium-ion mobile phone charger caught fire aboard Southwest Airlines Flight 4653 from New Orleans shortly before landing in San Diego on December 29.",
+    "keyTakeaways": [
+      "A mobile phone charger powered by a lithium-ion battery ignited inside the cabin of Southwest Airlines Flight 4653 shortly before landing in San Diego on December 29.",
+      "Flight attendants and passengers contained the burning device inside an onboard fireproof thermal containment bag without diverting the flight.",
+      "The aircraft landed safely and passengers deplaned normally via the jet bridge, where EMS evaluated two people for minor injuries.",
+      "Southwest confirmed an investigation is underway as FAA PackSafe rules require all spare lithium batteries and power banks to stay in carry-on bags."
+    ],
+    "body": [
+      "Two people sustained minor injuries on Tuesday night, December 29, after a mobile phone charger containing a lithium-ion battery caught fire in the cabin of Southwest Airlines Flight 4653 shortly before landing at San Diego International Airport. The flight had departed from New Orleans and was on final approach when the portable charger ignited, prompting an immediate in-cabin response from crew members and nearby passengers.",
+      "According to a statement from Southwest Airlines reported by WBRZ, flight attendants and passengers quickly secured the burning charger inside an onboard fireproof thermal containment bag designed to isolate lithium-ion thermal runaway. Because the device was contained rapidly, the flight did not divert or require an emergency slide evacuation. The aircraft landed safely in San Diego and taxied to the gate, where passengers exited normally through the jet bridge into the terminal.",
+      "## Second U.S. cabin charger fire during year-end travel",
+      "Emergency medical services met Flight 4653 at the gate and evaluated two individuals for minor injuries, Southwest confirmed. The airline said an investigation into the exact device and cause of the ignition is underway. The San Diego incident marks the second high-profile U.S. commercial cabin charger fire in the final week of December, following a charging-device fire aboard United Airlines Flight 2496 at Chicago O'Hare that burned a passenger prior to takeoff.",
+      "## FAA carry-on rules and what flyers should check",
+      "Under Federal Aviation Administration (FAA) PackSafe regulations, spare lithium-ion batteries and portable power banks are strictly prohibited in checked luggage and must be carried in the cabin so crews can spot smoke early and isolate cells in thermal containment bags. Standard FAA limits allow lithium-ion power banks up to 100 watt-hours (Wh) without airline approval, with packs between 101 Wh and 160 Wh requiring carrier approval and capped at two spares per passenger. Travelers can check capacity limits with GadgetQuant's battery safety guides and avoid flying with swollen, crushed, or recalled chargers."
+    ],
+    "sources": [
+      {
+        "label": "WBRZ: 2 injured in lithium battery fire aboard San Diego-bound Southwest flight",
+        "url": "https://www.wbrz.com/news/2-injured-in-lithium-battery-fire-aboard-san-diego-bound-southwest-flight/"
+      },
+      {
+        "label": "FAA PackSafe: Lithium Batteries in Air Travel",
+        "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We appreciate the professionalism of our Flight Crew in responding to this event. Nothing is more important to Southwest than the Safety of our Customers and Employees.",
+          "attribution": "Southwest Airlines",
+          "role": "Official Statement on Flight 4653, December 30, 2026"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Southwest Flight 4653 Incident Summary and FAA Power Bank Limits",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Flight & Route",
+              "Southwest Flight 4653 (New Orleans to San Diego)"
+            ],
+            [
+              "Date & Phase",
+              "Dec 29, 2026, shortly before landing"
+            ],
+            [
+              "Device & Containment",
+              "Mobile phone charger; placed in fireproof bag"
+            ],
+            [
+              "Injuries & Deplaning",
+              "2 minor injuries (EMS evaluated); normal jet bridge exit"
+            ],
+            [
+              "FAA Carry-On Limit",
+              "Up to 100 Wh freely; 101-160 Wh max 2 with approval"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "china-ends-6-percent-battery-export-tax-rebates-starting-january-1",
+    "title": "China Ends 6% Lithium Battery Export Tax Rebates Starting Jan 1",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T03:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/china-ends-6-percent-battery-export-tax-rebates-starting-january-1.jpg",
+    "imageAlt": "Close-up photograph of a rechargeable 18V 5.0Ah lithium-ion battery pack",
+    "imageCredit": {
+      "text": "Photo: DKrieger, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2026-06-30_Batterien_034_2048_1.jpg"
+    },
+    "excerpt": "China's Ministry of Finance and State Taxation Administration abolish the remaining 6% VAT export tax rebate across 22 battery commodity codes on January 1, 2027, raising baseline export costs for lithium-ion cells, modules, and power packs.",
+    "keyTakeaways": [
+      "Effective January 1, 2027, China cuts the value-added tax (VAT) export rebate for listed battery products from 6% to 0% under Announcement No. 2 of 2026.",
+      "The abolition covers 22 Chinese customs commodity codes, including lithium-ion cells, battery packs, modules, nickel-metal hydride cells, and battery parts.",
+      "Rebate eligibility is tied strictly to the customs export declaration departure date, not the purchase order, contract, or factory dispatch date.",
+      "Eliminating the final 6% refund ends a multi-year phase-down from 13% and adds upward pricing pressure on global power banks, laptops, and energy storage hardware."
+    ],
+    "body": [
+      "China is eliminating its remaining 6% value-added tax (VAT) export rebate on lithium-ion batteries and related battery components starting January 1, 2027, completing a multi-stage rollback of export subsidies that directly underpins global consumer electronics and energy storage supply chains. The cutoff executes Announcement No. 2 of 2026, issued jointly by China's Ministry of Finance and the State Taxation Administration in January 2026.",
+      "The policy removes the final layer of export tax relief for 22 Chinese customs commodity (HS) codes listed in the regulation's battery appendix. Affected goods span primary cells, alkaline and silver oxide batteries, nickel-metal hydride cells, vanadium redox flow batteries, lithium-ion accumulators used in consumer electronics, laptops, portable power stations, and grid storage, as well as designated battery parts. Export consumption tax treatment remains unchanged.",
+      "## Why the customs departure date creates a year-end squeeze",
+      "Under the Ministry of Finance notice, the applicable VAT rebate rate is governed strictly by the official export date stamped on the Chinese customs declaration form, which reflects when the vessel or transport vehicle completes exit formalities. Purchase order dates, signed supply contracts, wire payments, and factory completion dates do not lock in the 2026 rate. Any battery cargo packed in December that rolls onto a January sailing automatically drops from a 6% tax refund to 0%.",
+      "## Cost pass-through for gadget and battery pack buyers",
+      "Before December 2024, Chinese battery exporters received a 13% VAT export rebate, which Beijing lowered to 9% through March 2026 and then to 6% from April 1 through December 31, 2026. Removing the last 6 percentage points treats exported cells and modules on par with domestic taxable sales, raising Free On Board (FOB) unit costs for Chinese cell and pack makers that supply global laptop, power bank, power tool, and portable battery brands. Buyers shopping for high-capacity packs and electronics in early 2027 face tighter supplier margins alongside ongoing memory and component cost inflation tracked on our Tech Economics desk."
+    ],
+    "sources": [
+      {
+        "label": "China Ministry of Finance & STA: Announcement No. 2 of 2026 on Adjusting Export Tax Rebate Policies for Photovoltaic and Other Products",
+        "url": "https://szs.mof.gov.cn/zhengcefabu/202601/t20260109_3981637.htm"
+      },
+      {
+        "label": "Berg Insights: China's battery export rebate ends on 1 January: why the departure date matters",
+        "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "China Battery Export VAT Rebate Phase-Out Schedule",
+          "items": [
+            {
+              "date": "Pre-Dec 2024",
+              "title": "13% Baseline Export VAT Rebate",
+              "detail": "Full historical VAT export refund applied to lithium-ion cells, packs, and battery modules."
+            },
+            {
+              "date": "Dec 1, 2024",
+              "title": "First Cut to 9% Rebate",
+              "detail": "Beijing lowers battery export VAT refunds from 13% to 9% to curb domestic overcapacity."
+            },
+            {
+              "date": "Apr 1, 2026",
+              "title": "Announcement No. 2 Cuts Rate to 6%",
+              "detail": "Solar PV export rebates drop to 0% immediately while 22 battery commodity codes step down from 9% to 6%."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Battery Export VAT Rebate Abolished (0%)",
+              "detail": "Remaining 6% refund ends for all shipments with customs export declaration dates on or after Jan 1, 2027."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Key Rules Under China MOF/STA Announcement No. 2 of 2026",
+          "headers": [
+            "Policy Rule",
+            "2027 Requirement"
+          ],
+          "rows": [
+            [
+              "Covered Scope",
+              "22 battery HS commodity codes (cells, packs, parts)"
+            ],
+            [
+              "Rebate Rate Change",
+              "6% (Apr-Dec 2026) to 0% (Jan 1, 2027 onward)"
+            ],
+            [
+              "Trigger Date",
+              "Customs declaration export exit date"
+            ],
+            [
+              "Consumption Tax",
+              "Existing export exemption/rebate rules unchanged"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "gmail-for-android-rolls-out-material-3-expressive-settings-redesign",
+    "title": "Gmail 2026.12.07 Rolls Out Six-Category Settings Redesign on Android",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T03:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/gmail-for-android-rolls-out-material-3-expressive-settings-redesign.jpg",
+    "imageAlt": "Row of modern Android smartphones displayed side by side",
+    "imageCredit": {
+      "text": "Photo: 可恩Ke En, CC BY 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_s24_series_2.jpg"
+    },
+    "excerpt": "Google has completed the wide rollout of its Material 3 Expressive Settings redesign in Gmail for Android version 2026.12.07.x, replacing the old General-plus-accounts list with six icon-labeled categories.",
+    "keyTakeaways": [
+      "Gmail for Android version 2026.12.07.x brings full availability of Google's Material 3 Expressive Settings layout, matching a parallel rollout on iOS.",
+      "The new menu replaces the legacy 'General settings' entry and flat account list with six rounded container groups led by icons.",
+      "The six categories organize preferences under Account, Notifications, Apps in Gmail, Inbox, Compose and reply, and General.",
+      "No existing Gmail settings were removed, while Google Docs, Drive, Keep, Sheets, Slides, and Tasks on Android have yet to receive the same settings revamp."
+    ],
+    "body": [
+      "Google has reached wide availability for a major Material 3 Expressive redesign of the Settings screen in Gmail for Android, arriving broadly with app version 2026.12.07.x and alongside a matching update on iOS. As documented by 9to5Google on December 30, the update replaces Gmail's long-standing top-level list that opened with 'General settings' followed by individual signed-in accounts, consolidating controls into a single card-based layout.",
+      "The redesigned screen uses Material 3 Expressive rounded containers for clearer visual separation and groups every preference into six icon-labeled sections: Account, Notifications, Apps in Gmail, Inbox, Compose and reply, and General. Each section surfaces the most frequently adjusted toggles without forcing users to dig through separate per-account submenus first.",
+      "## What moved inside the six new settings groups",
+      "Under Notifications, users now find email notification controls alongside ringing preferences for incoming calls. Apps in Gmail houses integrated Workspace toggles for Google Chat and Google Meet. The Inbox section consolidates AI Inbox, inbox type, inbox customizations, and general email preferences, while Compose and reply groups vacation responder, mobile signature, and writing assistance tools. App-wide options such as Theme, hiding bottom navigation on scroll, data usage, data privacy, and Help and feedback sit under General.",
+      "## Workspace rollout status across Android apps",
+      "Importantly, the revamp preserves existing functionality rather than removing legacy Gmail controls, making it a pure navigation overhaul as Google also prepares to retire Gmailify and web POP fetching in January 2027. Across Google's broader Android Workspace suite, Google Meet settings recently adopted the Material 3 Expressive container style and Google Chat already shipped with it, while Google Docs, Drive, Keep, Sheets, Slides, and Tasks still await the updated settings layout. Android users who do not yet see the six-category screen should update to Gmail 2026.12.07.x or newer via the Play Store and force-stop the app once to trigger the refreshed menu."
+    ],
+    "sources": [
+      {
+        "label": "9to5Google: Gmail for Android gets big M3 Expressive settings redesign (Dec 30, 2026)",
+        "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Gmail for Android (2026.12.07.x) Material 3 Expressive Settings Map",
+          "headers": [
+            "Category",
+            "Key Controls Grouped Inside"
+          ],
+          "rows": [
+            [
+              "Account",
+              "Signed-in account management and sync options"
+            ],
+            [
+              "Notifications",
+              "Email notifications, ringing for incoming calls"
+            ],
+            [
+              "Apps in Gmail",
+              "Google Chat and Google Meet integration toggles"
+            ],
+            [
+              "Inbox",
+              "AI Inbox, inbox type, customizations, email preferences"
+            ],
+            [
+              "Compose and reply",
+              "Vacation responder, mobile signature, writing assistance"
+            ],
+            [
+              "General",
+              "Theme, hide bottom nav on scroll, data usage, privacy"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "nsa-cisa-and-nist-flag-ecc-dsa-and-diffie-hellman-risks-from-ai",
     "title": "US Cyber Agencies Flag ECC, DSA and Diffie-Hellman Risks From AI",
     "category": "Device Security",
