@@ -1,5 +1,352 @@
 [
   {
+    "slug": "d0wnp0ur-ios-27-exploit-kit-targets-350-million-unpatched-iphones",
+    "title": "Hackers Test d0wnp0ur Safari Exploit Putting 350M iPhones at Risk",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T18:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/d0wnp0ur-ios-27-exploit-kit-targets-350-million-unpatched-iphones.jpg",
+    "imageAlt": "Close-up of an Apple iPhone camera module and rear glass housing",
+    "imageCredit": {
+      "text": "Photo: DavidMCEddy, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_14_Pro_cameras.jpg"
+    },
+    "excerpt": "Security firms Report URI and iVerify caught attackers revising a live Safari exploit kit dubbed d0wnp0ur at least 449 times in 55 hours, leaving roughly 350 million unpatched iPhones exposed to drive-by account hijacking.",
+    "keyTakeaways": [
+      "Researchers at Report URI and iVerify tracked an active iOS 27 exploit kit named d0wnp0ur targeting Safari via CVE-2026-132519 and CVE-2026-113897.",
+      "Attackers deployed the kit on live compromised websites roughly 14 hours after public exploit code appeared on December 27 and pushed at least 449 revisions over 55 hours.",
+      "iVerify estimates about 350 million active iPhones remain potentially exposed based on November Statcounter share before iOS 27.3 shipped.",
+      "Users should update immediately to iOS 27.3.1 or iPadOS 27.3.1 (minimum patched versions are iOS 27.3, iPadOS 27.3, and iPadOS 26.7.4 for older iPads)."
+    ],
+    "body": [
+      "An unidentified hacking group is rapidly iterating a live Safari exploit kit dubbed d0wnp0ur on compromised websites, putting an estimated 350 million unpatched iPhones at risk of drive-by session theft, security firms Report URI and iVerify disclosed on December 31 alongside reporting from Reuters. Simply visiting an infected webpage on a vulnerable device can allow the kit to read local files and attempt to steal login cookies without a download, tap, password, or two-factor authentication prompt.",
+      "According to Report URI, one of its automated crawlers posing as an iPhone running iOS 27 encountered the malicious script on December 28, roughly 14 hours after a security researcher published proof-of-concept exploit code for CVE-2026-132519 on December 27. Partnering with iVerify, the researchers polled the attackers' infrastructure every five minutes and then every two minutes, capturing at least 449 distinct code changes over 55 hours as the operators debugged the kit in real time against live web traffic.",
+      "Named d0wnp0ur as a nod to the sl0pra1n exploit it builds upon, the kit chains two recently patched Apple flaws: CVE-2026-132519 in Safari and CVE-2026-113897 to read files outside the browser sandbox. In lab testing on a virtual iPhone running iOS 27.0.1, iVerify confirmed the kit successfully exfiltrated a system file in 3 of 21 attempts and also reproduced file reads on a physical iPhone 17 Pro. Although the exploit remains unreliable today, researchers warned that the attackers' rapid iteration pace could quickly close that gap.",
+      "iVerify calculated the roughly 350 million exposed iPhone figure by applying Statcounter's November 2026 share for iOS 27.0 and 27.2 (35.7%) to Apple's base of more than one billion active iPhones, noting the true count is lower today as users install December updates. Apple patched both underlying vulnerabilities in iOS 27.3 and iPadOS 27.3, as well as iPadOS 26.7.4 for older tablets that cannot upgrade to version 27.",
+      "iPhone and iPad owners should open Settings, tap General, and select Software Update to install iOS 27.3.1 or iPadOS 27.3.1 immediately, or verify their browser version using the researchers' checker at d0wnp0ur.com. Defenders monitoring active zero-day and n-day browser threats can also track federal patch mandates in the GadgetQuant CISA KEV vulnerability tracker."
+    ],
+    "sources": [
+      {
+        "label": "iVerify: Attackers Build d0wnp0ur iOS 27 Exploit Kit (Dec 31, 2026)",
+        "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+      },
+      {
+        "label": "Report URI: Discovering d0wnp0ur: A New iOS 27 Exploit Kit in the Wild (Dec 31, 2026)",
+        "url": "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/"
+      },
+      {
+        "label": "Apple Support: About the security content of iOS 27.3 and iPadOS 27.3",
+        "url": "https://support.apple.com/en-us/150141"
+      },
+      {
+        "label": "Reuters: Hackers race to weaponize recently discovered iOS vulnerabilities (Dec 31, 2026)",
+        "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "d0wnp0ur exploit kit discovery and live-iteration timeline",
+          "items": [
+            {
+              "date": "Dec 27, 2026",
+              "title": "Public PoC published",
+              "detail": "Researcher releases working exploit code for Safari flaw CVE-2026-132519"
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Live deployment spotted (~14h later)",
+              "detail": "Report URI crawler posing as iOS 27 hits malicious domain serving d0wnp0ur"
+            },
+            {
+              "date": "Dec 28-30, 2026",
+              "title": "449+ live revisions recorded",
+              "detail": "Researchers poll kit every 2 to 5 minutes across 55 hours and notify Apple"
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Public disclosure and checker launch",
+              "detail": "iVerify and Report URI publish findings and d0wnp0ur.com version check"
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "d0wnp0ur exploited flaws and minimum safe Apple OS releases",
+          "headers": [
+            "Component / Platform",
+            "Tracked CVE / Detail",
+            "Minimum Safe Version",
+            "Recommended Release"
+          ],
+          "rows": [
+            [
+              "Safari / WebKit",
+              "CVE-2026-132519",
+              "iOS 27.3",
+              "iOS 27.3.1"
+            ],
+            [
+              "Sandbox File Read",
+              "CVE-2026-113897",
+              "iOS 27.3",
+              "iOS 27.3.1"
+            ],
+            [
+              "Modern iPads",
+              "iPadOS 27.x",
+              "iPadOS 27.3",
+              "iPadOS 27.3.1"
+            ],
+            [
+              "Older iPads (26.x)",
+              "Legacy branch",
+              "iPadOS 26.7.4",
+              "iPadOS 26.7.4+"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "afmf-linux-2-1-0-adds-3x-and-4x-frame-generation-for-amd-gpus",
+    "title": "Unofficial AMD Fluid Motion Frames for Linux Adds 3x and 4x Modes",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T18:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/afmf-linux-2-1-0-adds-3x-and-4x-frame-generation-for-amd-gpus.jpg",
+    "imageAlt": "Sapphire AMD Radeon RX 7900 XTX triple-fan desktop graphics card",
+    "imageCredit": {
+      "text": "Photo: Geni, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sapphire_AMD_Radeon_RX_7900_XTX.jpg"
+    },
+    "excerpt": "The open-source afmf-linux Vulkan layer v2.1.0 introduces 3x and 4x multi-frame generation for AMD Radeon GPUs on Linux, keeping overhead under 1 millisecond at 3440x1440 while relicensing to GPL-3.0-only.",
+    "keyTakeaways": [
+      "afmf-linux v2.1.0 adds an AFMF_MULTIPLIER environment variable supporting 2x, 3x, and 4x frame generation on Linux.",
+      "The implicit Vulkan layer works with native Vulkan titles and DirectX games via DXVK and VKD3D-Proton without kernel modules or Mesa patches.",
+      "Measured overhead on a Radeon RX 9070 XT at 3440x1440 stays below 1.00 ms per real frame even in 4x mode.",
+      "Starting with v2.1.0, the project switched from MIT to a GPL-3.0-only license while vendored AMD FidelityFX Optical Flow shaders remain MIT."
+    ],
+    "body": [
+      "Linux gamers running AMD graphics cards just gained multi-frame generation without waiting for an official driver port. The open-source afmf-linux project released version 2.1.0 on GitHub, adding 3x and 4x frame generation modes via a new AFMF_MULTIPLIER environment variable that inserts two or three interpolated frames between every pair of natively rendered game frames.",
+      "Implemented as an implicit Vulkan layer (VK_LAYER_AFMF), afmf-linux replicates AMD's Windows-only Fluid Motion Frames behavior in userspace using AMD's vendored FidelityFX Optical Flow shaders and a custom interpolation pass. Because it operates solely on the swapchain color buffer at present time, it requires no per-game integration, no root access, no custom kernel modules, and no Mesa RADV patches. That design lets it run across native Linux Vulkan games as well as Windows DirectX titles running through Steam Proton via DXVK and vkd3d-proton.",
+      "In v2.1.0, the optical flow analysis still runs only once per real rendered frame, while each extra generated frame adds one interpolation pass and an additional swapchain image to space out frame presentation evenly. If GPU load spikes, the built-in pacing governor drops extra generated frames one step at a time before falling back. On a Radeon RX 9070 XT running at 3440x1440 on Mesa 26.1.8 RADV, synthetic motion benchmarks reported by VideoCardz show total layer overhead climbing modestly from 0.74-0.77 ms at 2x to 0.84-0.86 ms at 3x and 0.96-1.00 ms at 4x.",
+      "The release also changes the project's licensing terms: afmf-linux v2.1.0 is now distributed under GPL-3.0-only, whereas earlier builds through v1.3.2 remain under the MIT license and the vendored AMD FidelityFX Optical Flow shaders retain AMD's MIT terms. PC gamers weighing Linux frame-generation options alongside desktop GPU upgrades can compare card performance and wattage in the GadgetQuant GPU efficiency guides."
+    ],
+    "sources": [
+      {
+        "label": "GitHub: serialexperimentslainnnn/afmf-linux v2.1.0 release notes (Dec 29, 2026)",
+        "url": "https://github.com/serialexperimentslainnnn/afmf-linux/releases/tag/v2.1.0"
+      },
+      {
+        "label": "GitHub: afmf-linux project documentation and README",
+        "url": "https://github.com/serialexperimentslainnnn/afmf-linux"
+      },
+      {
+        "label": "VideoCardz: Unofficial AMD Fluid Motion Frames for Linux adds 3x and 4x frame generation (Dec 31, 2026)",
+        "url": "https://videocardz.com/newz/unofficial-amd-fluid-motion-frames-for-linux-adds-3x-and-4x-frame-generation"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "afmf-linux v2.1.0 frame generation modes and RX 9070 XT overhead (3440x1440)",
+          "headers": [
+            "Mode",
+            "Env Setting",
+            "Generated Frames / Real",
+            "GPU Overhead (RX 9070 XT)"
+          ],
+          "rows": [
+            [
+              "2x Standard",
+              "AFMF_MULTIPLIER=2",
+              "1 generated",
+              "0.74 - 0.77 ms"
+            ],
+            [
+              "3x Multi-Frame",
+              "AFMF_MULTIPLIER=3",
+              "2 generated",
+              "0.84 - 0.86 ms"
+            ],
+            [
+              "4x Multi-Frame",
+              "AFMF_MULTIPLIER=4",
+              "3 generated",
+              "0.96 - 1.00 ms"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "open-source-ps2nt-firmware-boots-windows-nt-4-on-playstation-2",
+    "title": "Open-Source ps2nt Firmware Runs Windows NT 4.0 Natively on PS2",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-31T18:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/open-source-ps2nt-firmware-boots-windows-nt-4-on-playstation-2.jpg",
+    "imageAlt": "Sony PlayStation 2 Slim console with controller and memory card",
+    "imageCredit": {
+      "text": "Photo: Evan-Amos, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:PS2-Slim-Console-Set.jpg"
+    },
+    "excerpt": "Developer Ricardo Silva open-sourced ps2nt, a custom ARC firmware, instruction emulator, and HAL that installs and runs unmodified Windows NT 4.0 Workstation for MIPS on a real PlayStation 2 Slim.",
+    "keyTakeaways": [
+      "ps2nt boots and installs Microsoft Windows NT 4.0 Workstation for MIPS from an unmodified CD image on a real PlayStation 2 Slim (SCPH-90006, 32 MB RAM).",
+      "The stack pairs custom ARC firmware (ps2arc.elf), an R5900-to-R4000 instruction emulator (r59emu), and a custom HAL (halps2.dll) that patches about 50 kernel instruction words in memory.",
+      "Working features on real hardware include up to 480p video at 60 Hz, USB keyboards, mice, networking, sound, Word 6.0a, IE3, and MIPS-rebuilt DOOM and Quake at 31 fps.",
+      "Hardware 2D/3D acceleration, MIDI audio, the DVD drive, internal hard disk, and memory cards are not yet supported."
+    ],
+    "body": [
+      "An open-source hobby project called ps2nt now lets a real Sony PlayStation 2 install and run Microsoft Windows NT 4.0 Workstation for MIPS without modifying a single file on the original installation CD or installed disk image. Published on GitHub by developer Ricardo Silva (rgsilva) and highlighted by Tom's Hardware on December 31, the software has been verified on a physical PlayStation 2 Slim (model SCPH-90006) with 32,768 KB of RAM.",
+      "Running NT 4.0 on Sony's sixth-generation console requires bridging two fundamental hardware mismatches. First, Windows NT for MIPS expects a standard R4000 processor, whereas the PS2's Emotion Engine uses a customized R5900 core that omits LL/SC atomic instructions, 64-bit integer multiply and divide, and double-precision floating-point hardware. Second, the console lacks the Advanced RISC Computing (ARC) firmware that MIPS editions of Windows NT rely on to boot.",
+      "ps2nt fills those gaps with a four-part stack. A launcher binary (ps2arc.elf) loads USB, storage, network, sound, and ntbridge server modules onto the PS2's I/O processor, then stays resident as fake ARC firmware while its r59emu component traps and emulates missing R4000 instructions on the fly. A custom Hardware Abstraction Layer (halps2.dll) patches roughly 50 instruction words of the loaded Windows NT kernel in memory to adapt software interrupts, while thin drivers relay disk, input, and audio calls back to the I/O processor and copy software-rendered frames to the graphics synthesizer 60 times per second.",
+      "On real PS2 Slim hardware, ps2nt supports full desktop logon, shutdown, USB keyboards and mice through hubs, basic networking, sound, and video output up to 480p. The repository includes build instructions for MIPS ports of shareware DOOM, Quake, Duke Nukem 3D, and Wolfenstein 3D, with Quake's timedemo demo1 benchmark running at 31 frames per second at 320x200 (scaled to 640x400 without sound). Classic productivity apps like Microsoft Word 6.0a and Internet Explorer 3 also run, though 2D/3D hardware acceleration, MIDI music, the internal hard drive, DVD drive, memory cards, and real-time clock sync remain unsupported."
+    ],
+    "sources": [
+      {
+        "label": "GitHub: rgsilva/ps2nt repository and hardware status",
+        "url": "https://github.com/rgsilva/ps2nt"
+      },
+      {
+        "label": "GitHub: ps2nt technical architecture and measured console benchmarks",
+        "url": "https://github.com/rgsilva/ps2nt/blob/main/docs/README.md"
+      },
+      {
+        "label": "Tom's Hardware: Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware (Dec 31, 2026)",
+        "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "ps2nt measured performance on PlayStation 2 Slim (SCPH-90006)",
+          "headers": [
+            "Subsystem / Metric",
+            "Measured Result",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "USB 1.1 Flash Read",
+              "860 - 890 KB/s",
+              "FAT32 stick via IOP bridge"
+            ],
+            [
+              "USB 1.1 Flash Write",
+              "~750 KB/s",
+              "Disk driver filters FP instructions"
+            ],
+            [
+              "Emulated LL/SC Pair",
+              "~600 CPU cycles",
+              "Full r59emu trap path"
+            ],
+            [
+              "Double-Precision Add",
+              "~750 CPU cycles",
+              "SoftFloat 3e emulation"
+            ],
+            [
+              "60 Hz Frame Transfer",
+              "0.4 ms / 0.6 ms",
+              "256 colors / 65,536 colors"
+            ],
+            [
+              "Quake timedemo demo1",
+              "31 fps",
+              "320x200 shown as 640x400, no sound"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "michigan-court-halts-12-year-tax-break-for-43b-oracle-data-center",
+    "title": "Michigan Court Freezes 12-Year Tax Break for $43B Oracle AI Site",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T18:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/michigan-court-halts-12-year-tax-break-for-43b-oracle-data-center.jpg",
+    "imageAlt": "Rows of high-density enterprise server racks inside a modern data center",
+    "imageCredit": {
+      "text": "Photo: NOIRLab/NSF/AURA/T. Slovinský, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg"
+    },
+    "excerpt": "An Ingham County judge issued an emergency stay freezing a 12-year, 50% local property tax abatement for the $43 billion Oracle and OpenAI data center in Saline Township just two days before it took effect.",
+    "keyTakeaways": [
+      "Ingham County Circuit Court Judge Rosemarie E. Aquilina issued an emergency stay on December 29 halting Oracle America Cloud Services LLC's 12-year tax abatement.",
+      "The Michigan State Tax Commission had approved the exemption on December 15, cutting applicable local property taxes on qualifying buildings and equipment by 50% after construction.",
+      "Saline Township landowner Kathryn Haushalter appealed the abatement and filed a 26-page Washtenaw County lawsuit alleging Open Meetings Act and public-hearing violations.",
+      "The stay freezes the tax certificate scheduled for December 31 while the dispute returns to court in January, but does not halt physical construction."
+    ],
+    "body": [
+      "An Ingham County Circuit Court judge has temporarily frozen a 12-year property tax break for the $43 billion Oracle and OpenAI data center project under construction in Saline Township, Michigan, just two days before the exemption was scheduled to take effect on December 31. Judge Rosemarie E. Aquilina issued the emergency stay on December 29 in response to a motion from neighboring landowner Kathryn Haushalter, according to local reporting by The Sun Times News and Tom's Hardware.",
+      "The Michigan State Tax Commission had approved Oracle America Cloud Services LLC's Industrial Facilities Exemption Certificate on December 15. Once construction finishes, the certificate is structured to grant a 50% reduction in applicable local property tax rates on qualifying buildings and data center equipment for 12 years, though the land itself remains taxed at full rates.",
+      "Haushalter's challenge centers on how Saline Township created the underlying industrial development district required by state law before any tax abatement can be granted. A required public hearing originally scheduled for September 10, 2025 was tabled during a rezoning dispute, and trustees later voted 4-0 on October 15, 2025 to establish the district following a settlement with developer Related Digital. Haushalter's attorney Ellis Boal argues the statutory public hearing never occurred and that the October session functioned as a special meeting where an unlisted agenda item could not legally pass with one trustee absent.",
+      "Alongside the appeal before Judge Aquilina, Haushalter filed a separate 26-page, five-count lawsuit in Washtenaw County Circuit Court on December 29 naming the Saline Township Board of Trustees and Township Clerk Kelly Marion over alleged Michigan Open Meetings Act violations. The emergency stay does not permanently revoke the abatement or stop crews from building the campus, leaving the financial terms of one of the largest AI compute builds in the United States heading back to court in January."
+    ],
+    "sources": [
+      {
+        "label": "The Sun Times News: Judge Temporarily Halts Oracle's Saline Township Data Center Tax Break (Dec 30, 2026)",
+        "url": "https://thesuntimesnews.com/judge-temporarily-halts-oracles-saline-township-data-center-tax-break/"
+      },
+      {
+        "label": "Tom's Hardware: Oracle's $43 billion Michigan data center has 12-year tax break halted (Dec 31, 2026)",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Saline Township $43B Oracle data center tax-break dispute timeline",
+          "items": [
+            {
+              "date": "Sep 10, 2025",
+              "title": "District public hearing tabled",
+              "detail": "Saline Township trustees table scheduled hearing during rezoning dispute"
+            },
+            {
+              "date": "Oct 15, 2025",
+              "title": "4-0 vote creates industrial district",
+              "detail": "Trustees approve district after settlement with developer Related Digital"
+            },
+            {
+              "date": "Dec 15, 2026",
+              "title": "State Tax Commission approves abatement",
+              "detail": "Grants Oracle 50% local tax cut on buildings and equipment for 12 years"
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Emergency stay and lawsuit filed",
+              "detail": "Judge Rosemarie E. Aquilina freezes certificate; 26-page Washtenaw suit filed"
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Effective date halted pending January hearing",
+              "detail": "Exemption paused while site construction continues"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "judge-lets-california-ban-on-addictive-feeds-for-under-16s-start-jan-1",
     "title": "Judge Lets California Ban on Addictive Feeds for Under-16s Start Jan 1",
     "category": "OS & Software",
