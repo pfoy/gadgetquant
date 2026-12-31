@@ -1,5 +1,329 @@
 [
   {
+    "slug": "github-actions-control-plane-flaw-prompts-emergency-patch",
+    "title": "GitHub Patches Actions Control Plane Flaw After 4-Hour Runner Delays",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T15:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/github-actions-control-plane-flaw-prompts-emergency-patch.jpg",
+    "imageAlt": "Rack-mounted 1U network server hardware with patch cables in a server room",
+    "excerpt": "GitHub CTO Vladimir Fedorov confirmed an emergency backend patch for a GitHub Actions control plane flaw that could compromise CI/CD workflows, causing two four-hour runner disruptions on December 30.",
+    "keyTakeaways": [
+      "GitHub deployed an emergency fix for a security vulnerability in the GitHub Actions control plane that could have allowed attackers to compromise certain CI/CD workflows.",
+      "Containment and rollout triggered two separate four-hour Actions status incidents on December 30, delaying runner group updates and standard and self-hosted job starts until 00:19 UTC on December 31.",
+      "GitHub confirmed that the fix was applied entirely server-side and requires no customer action, local runner patches, or workflow configuration changes."
+    ],
+    "body": [
+      "GitHub rushed out an emergency backend patch after discovering a potential security vulnerability in the GitHub Actions control plane that could have let an attacker compromise software build and deployment workflows. Chief Technology Officer Vladimir Fedorov disclosed the incident on X, confirming that engineering teams took immediate containment steps that temporarily reduced Actions availability while the full fix rolled out.",
+      "According to GitHub's official status history, the emergency mitigation coincided with two four-hour service disruptions on December 30, 2026. The first incident delayed Actions runner group updates from 12:13 UTC to 16:21 UTC, followed by a second disruption from 20:05 UTC to 00:19 UTC on December 31 that caused run start delays across standard, larger, and self-hosted runners as job queues backed up across partitions.",
+      "Because GitHub Actions automates code builds, automated testing, and production deployments triggered by pull requests and merges, control plane flaws carry severe supply-chain risk for software teams and device firmware pipelines. GitHub has not yet disclosed technical specifics of the underlying bug or whether it observed exploitation in the wild, stating on its status page that a detailed root cause analysis will be published once available.",
+      "Crucially for developers and IT administrators, Fedorov emphasized that the vulnerability resided exclusively in GitHub's managed control plane infrastructure rather than in self-hosted runner binaries. Organizations running private build machines do not need to install client updates or rotate workflow definitions, though security teams tracking active software threats can cross-check ongoing federal patch deadlines in the GadgetQuant CISA KEV tracker."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Status: Run start delays for Actions runners (Dec 30-31, 2026)",
+        "url": "https://www.githubstatus.com/incidents/7tc25rmr251l"
+      },
+      {
+        "label": "GitHub Status: Delays in Actions runner group updates (Dec 30, 2026)",
+        "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d"
+      },
+      {
+        "label": "The Hacker News: GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows (Dec 31, 2026)",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "GitHub Actions Control Plane Incident Timeline (UTC)",
+          "items": [
+            {
+              "date": "Dec 30, 12:13 UTC",
+              "title": "Runner group update delays begin",
+              "detail": "GitHub opens incident 2cybvqg9d47d as Actions runner group setting updates stall."
+            },
+            {
+              "date": "Dec 30, 16:21 UTC",
+              "title": "First incident resolved after backfill",
+              "detail": "Backfill of runner group settings completes after 4 hours and 8 minutes."
+            },
+            {
+              "date": "Dec 30, 20:05 UTC",
+              "title": "Actions job start delays hit all runner tiers",
+              "detail": "Incident 7tc25rmr251l impacts standard, larger, and self-hosted runner queues during emergency fix deployment."
+            },
+            {
+              "date": "Dec 31, 00:19 UTC",
+              "title": "Full recovery confirmed",
+              "detail": "Remaining partition backlog clears after 4 hours and 14 minutes; root cause analysis promised."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows. We took immediate action to protect our customers, and while we tried to minimize the disruption, Actions experienced reduced availability while we deployed a full fix.",
+          "attribution": "Vladimir Fedorov",
+          "role": "Chief Technology Officer, GitHub (via X / The Hacker News)"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Khairil Yusof, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1U_server_and_peripherals.jpg"
+    }
+  },
+  {
+    "slug": "modder-unlocks-gtx-1650-tu106-to-2304-cuda-cores-with-usb-tool",
+    "title": "USB Boot Tool Unlocks Salvaged GTX 1650 Silicon to 2,304 CUDA Cores",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-31T15:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/modder-unlocks-gtx-1650-tu106-to-2304-cuda-cores-with-usb-tool.jpg",
+    "imageAlt": "Dual-fan NVIDIA Turing desktop graphics card showing cooling shroud and fans",
+    "excerpt": "A Linux enthusiast used the open-source nv-uefi-unlocker USB boot tool to revive disabled Turing silicon on a TU106-based GeForce GTX 1650, jumping from 896 to 2,304 CUDA cores and enabling DLSS and ray tracing.",
+    "keyTakeaways": [
+      "GitHub contributor ZuzeTt unlocked a rare TU106-based GeForce GTX 1650 (PCI ID 10de:1f0a) from 14 to 36 streaming multiprocessors using nv-uefi-unlocker v2.3.0-rc7.",
+      "Active CUDA cores jumped from 896 to 2,304, matching an RTX 2070 core count, while also reviving factory-disabled Tensor Cores and RT Cores for DLSS and hardware ray tracing.",
+      "In Cyberpunk 2077 at 1080p Medium, DLSS Balanced with the Transformer2 model jumped 3.54x from 20.19 FPS to 71.39 FPS, though the card remains capped by 4 GB VRAM and a 90 W power limit."
+    ],
+    "body": [
+      "A hardware enthusiast documenting results on GitHub has unlocked a budget NVIDIA GeForce GTX 1650 built on salvaged TU106 silicon, expanding its active compute hardware from 14 to 36 streaming multiprocessors without permanently flashing the card's VBIOS. Posted in issue #449 of the open-source physicsdolphin/nv-uefi-unlocker repository, the test revived all 11 disabled Texture Processing Clusters and brought active CUDA cores from 896 up to 2,304, matching the full core count of a GeForce RTX 2070.",
+      "Unlike standard GTX 1650 cards built on the smaller TU117 die, a subset of late-production GTX 1650 models (PCI device ID 10de:1f0a) shipped with cut-down TU106 processors originally designed for RTX 2060 and RTX 2070 cards. Using the v2.3.0-rc7 UEFI boot loader on a USB flash drive with gpc_unlock and tpc_unlock flags, the tester restored both the missing Graphics Processing Cluster and the card's dormant Tensor Cores and Ray Tracing Cores on Gentoo Linux running NVIDIA driver 620.85.02.",
+      "In built-in Cyberpunk 2077 benchmarks at 1080p Medium settings via Proton, the unlocked card jumped 39% in pure rasterization from 42.76 FPS to 59.28 FPS. Gains widened dramatically once the newly active Tensor Cores took over upscaling: DLSS Balanced with the legacy CNN model rose 1.91x from 44.72 FPS to 85.51 FPS, while DLSS Balanced using the heavier Transformer2 model surged 3.54x from 20.19 FPS to 71.39 FPS. Enabling Ray-Traced Lighting Medium with Transformer2 climbed 2.73x from 11.87 FPS to 32.41 FPS.",
+      "The contributor also verified that the UEFI loader works with Secure Boot enabled after signing BOOTX64.EFI with a local firmware key, and recorded a 4.09x speedup on a 6,000-step PyTorch training run once FP16 Tensor execution became available. Still, the project maintainer and tester caution that results depend entirely on whether disabled silicon blocks on a given card are physically defect-free, and the card's 4 GB VRAM buffer and 90 W VBIOS power cap prevent it from matching a true 8 GB RTX 2070 in memory-heavy games."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Issue #449: physicsdolphin/nv-uefi-unlocker GTX 1650 TU106 Unlock Report (Dec 30, 2026)",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449"
+      },
+      {
+        "label": "GitHub Evidence Archive: issue449-1f0a-tu106-gpc-tpc-1230",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/docs/evidence/issue449-1f0a-tu106-gpc-tpc-1230/README.md"
+      },
+      {
+        "label": "Wccftech: NVIDIA GeForce GTX 1650 Goes RTX With 2,304 CUDA Cores Unlocked (Dec 31, 2026)",
+        "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Stock vs. Unlocked GTX 1650 TU106 (10de:1f0a) Specs and Cyberpunk 2077 1080p Results",
+          "headers": [
+            "Metric / Benchmark Mode",
+            "Stock (14 SM)",
+            "Unlocked (36 SM)",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Active CUDA Cores / TPCs",
+              "896 / 7 TPC",
+              "2,304 / 18 TPC",
+              "2.57x cores"
+            ],
+            [
+              "DLSS Off, RT Off",
+              "42.76 FPS",
+              "59.28 FPS",
+              "1.39x"
+            ],
+            [
+              "DLSS Balanced (CNN), RT Off",
+              "44.72 FPS",
+              "85.51 FPS",
+              "1.91x"
+            ],
+            [
+              "DLSS Balanced (Transformer2), RT Off",
+              "20.19 FPS",
+              "71.39 FPS",
+              "3.54x"
+            ],
+            [
+              "DLSS Balanced (Transformer2), RT Med",
+              "11.87 FPS",
+              "32.41 FPS",
+              "2.73x"
+            ],
+            [
+              "Hardware Limits (VRAM / TDP)",
+              "4 GB / 90 W",
+              "4 GB / 90 W",
+              "Unchanged"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: ITEagle Europe - Sebastiaan Broekhoven, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gigabyte_RTX_2060_OC_6G_GV-N2060OC-6GD_rev._2.0_-_front_view.jpg"
+    }
+  },
+  {
+    "slug": "california-ab-566-browser-privacy-switch-takes-effect-january-1",
+    "title": "California Law Requires Native Privacy Opt-Out Switch in Browsers Jan 1",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T15:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/california-ab-566-browser-privacy-switch-takes-effect-january-1.jpg",
+    "imageAlt": "Open laptop computer on a desk representing desktop web browser software settings",
+    "excerpt": "California's Opt Me Out Act (AB 566) takes effect January 1, 2027, requiring desktop and mobile web browsers to offer an easy-to-find built-in switch that sends universal data opt-out signals to websites.",
+    "keyTakeaways": [
+      "California Assembly Bill 566 (the Opt Me Out Act) goes into effect on January 1, 2027, prohibiting covered businesses from offering web browsers without native opt-out preference signal controls.",
+      "Users must still manually turn the setting on because the statute requires browsers to provide an accessible toggle rather than enabling opt-out signals by default.",
+      "Once enabled, the browser automatically broadcasts an opt-out signal such as Global Privacy Control so websites subject to California privacy law must stop selling or sharing that visitor's personal data."
+    ],
+    "body": [
+      "Starting January 1, 2027, every major desktop and mobile web browser maintained by companies subject to California privacy thresholds must include a built-in, consumer-configurable privacy switch under California Assembly Bill 566, known as the California Opt Me Out Act. Sponsored by the California Privacy Protection Agency (CPPA) and authored by Assemblymember Josh Lowenthal, the law aims to replace site-by-site privacy banners with a single browser-level toggle.",
+      "Until now, Californians who wanted to exercise their right under the California Consumer Privacy Act (CCPA) to block the sale or sharing of personal data either had to click individual opt-out links on hundreds of websites or install niche privacy browsers and extensions that supported Global Privacy Control (GPC). AB 566 closes that gap by requiring mainstream browsers such as Chrome, Safari, Edge, and Firefox to expose a clear, easy-to-locate setting that automatically transmits an opt-out preference signal to every site a user visits.",
+      "Two practical caveats matter for everyday users on January 1. First, the law requires browsers to include and clearly explain the switch, but it does not require vendors to turn the signal on by default, meaning users still need to open their browser's privacy settings and flip the toggle once. Second, the mandate applies strictly to web browsers rather than standalone mobile apps or separate AI model training opt-outs, though browser makers are unlikely to ship separate builds exclusively for California residents, extending the control nationwide.",
+      "Under the statute, browser developers must publish plain-language disclosures explaining how the opt-out preference signal works and its intended effect, while receiving limited liability protection if a downstream website ignores the signal. Website operators and ad-tech platforms covered by the CCPA, however, remain legally obligated to honor incoming browser signals automatically starting January 1."
+    ],
+    "sources": [
+      {
+        "label": "California Privacy Protection Agency (CPPA): California Opt Me Out Act (AB 566) Announcement",
+        "url": "https://cppa.ca.gov/announcements/2025/20250911.html"
+      },
+      {
+        "label": "Engadget: Every browser has to add this privacy switch in 2027 (Dec 31, 2026)",
+        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "California Opt Me Out Act (AB 566) Requirements Starting January 1, 2027",
+          "headers": [
+            "Rule Element",
+            "Requirement Under AB 566"
+          ],
+          "rows": [
+            [
+              "Effective Date",
+              "January 1, 2027"
+            ],
+            [
+              "Covered Software",
+              "Desktop and mobile web browsers"
+            ],
+            [
+              "Default State",
+              "User-configurable (not forced on by default)"
+            ],
+            [
+              "Signal Sent",
+              "Automated Opt-Out Preference Signal (e.g., GPC)"
+            ],
+            [
+              "Website Obligation",
+              "CCPA-covered sites must honor signal automatically"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We thank the legislature for passing AB 566, a landmark bill that helps break the cycle of forcing Californians to endure a never-ending set of chores in order to exercise their individual privacy rights.",
+          "attribution": "Tom Kemp",
+          "role": "Executive Director, California Privacy Protection Agency (CPPA)"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: KK IN HK, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Laptop_computer.jpeg"
+    }
+  },
+  {
+    "slug": "second-payouts-begin-from-apple-95-million-siri-privacy-settlement",
+    "title": "Second Payouts Roll Out From Apple's $95 Million Siri Privacy Deal",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T15:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/second-payouts-begin-from-apple-95-million-siri-privacy-settlement.jpg",
+    "imageAlt": "Pair of Apple HomePod smart speakers sitting on a light wooden surface",
+    "excerpt": "Apple users who claimed and deposited their initial checks from the $95 million Lopez v. Apple Siri privacy settlement are now receiving automatic second-round payouts on a rolling basis.",
+    "keyTakeaways": [
+      "The administrator of the $95 million Lopez v. Apple Siri privacy settlement has begun issuing a second round of payouts on a rolling basis as of December 31, 2026.",
+      "Only class members who successfully received and deposited or cashed their initial January 2026 payout qualify for the secondary distribution, with no new claim form required.",
+      "Second-round deposits are appearing under the Lopez Voice Assistant label at smaller amounts, generally under $10, compared to the $8 to $40 first-round payments."
+    ],
+    "body": [
+      "Apple customers who previously filed valid claims in the $95 million Siri privacy class-action settlement, Lopez v. Apple, are now receiving a second wave of payouts. According to the official Lopez Voice Assistant Settlement portal and reports from 9to5Mac and MacRumors on December 31, 2026, the settlement administrator is distributing residual funds on a rolling basis directly to eligible class members.",
+      "Eligibility for the second payment is strictly limited to claimants who successfully cashed or deposited their original settlement disbursement earlier in 2026. No new claim form or verification step is needed, and users who missed the original July 2, 2025 filing deadline or never collected their first payment are not eligible for this follow-up distribution.",
+      "The initial round of payouts began arriving in January 2026 under bank and digital payment labels referencing Lopez Voice Assistant, typically paying between $8 and $40 depending on how many Siri-enabled devices a claimant registered (capped at five devices). Early recipient reports indicate the second-round payouts are significantly smaller, generally landing under $10 per claimant as leftover settlement funds are redistributed.",
+      "The $95 million Lopez v. Apple privacy case originated in 2019 over allegations that unintentional Siri activations recorded private user conversations without consent; Apple agreed to settle while denying any wrongdoing. Consumers should note that this payout is completely separate from Apple's $250 million Siri AI false-advertising settlement covering iPhone 15 Pro and iPhone 16 buyers, whose claim submission window closed on December 21, 2026."
+    ],
+    "sources": [
+      {
+        "label": "Official Settlement Portal: Lopez Voice Assistant Settlement",
+        "url": "https://lopezvoiceassistantsettlement.com/"
+      },
+      {
+        "label": "MacRumors: Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement (Dec 31, 2026)",
+        "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple $95M Siri Privacy Settlement (Lopez v. Apple) Payout Rounds",
+          "headers": [
+            "Detail",
+            "First Payout (Jan 2026)",
+            "Second Payout (Dec 2026)"
+          ],
+          "rows": [
+            [
+              "Total Settlement Fund",
+              "$95 million",
+              "Residual balance from $95M fund"
+            ],
+            [
+              "Typical Payout Range",
+              "$8 to $40 (by device count)",
+              "Under $10 (rolling distribution)"
+            ],
+            [
+              "Eligibility Rule",
+              "Valid claim filed by July 2, 2025",
+              "Must have deposited Round 1 payout"
+            ],
+            [
+              "Statement Label",
+              "Lopez Voice Assistant",
+              "Lopez Voice Asst / Voice Assistant"
+            ],
+            [
+              "Action Required",
+              "Claim form required",
+              "Automatic (no new form)"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_HomePods.jpg"
+    }
+  },
+  {
     "slug": "nvidia-vaapi-driver-ultra-direct-drops-cuda-for-zero-copy-linux-decoding",
     "title": "NVIDIA VA-API Ultra Direct Drops CUDA for Zero-Copy Linux Decoding",
     "category": "OS & Software",
