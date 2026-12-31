@@ -1,5 +1,312 @@
 [
   {
+    "slug": "zoho-confirms-customer-records-stolen-after-two-employee-phishing",
+    "title": "Zoho Confirms Two Phished Staff Accounts Exposed Customer Billing Data",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T06:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Security Desk",
+    "image": "/images/zoho-confirms-customer-records-stolen-after-two-employee-phi.jpg",
+    "imageAlt": "Enterprise server racks and network cabling in a corporate data center",
+    "excerpt": "Zoho disclosed that attackers compromised two employee work accounts via social engineering and copied customer contact, subscription, and invoice records.",
+    "keyTakeaways": [
+      "Two Zoho employees fell victim to a social engineering attack, and attackers used one account to copy internal customer records.",
+      "Exposed records include names, job titles, emails, phone numbers, company addresses, subscriptions, renewals, invoices, payments, contracts, and sales or support logs.",
+      "Zoho says customer application data, passwords, sign-in tokens, credit card numbers, and bank account numbers were not exposed.",
+      "Finance and IT teams should reject unsolicited bank-change or renewal payment requests and contact breach-notification@zohocorp.com if targeted."
+    ],
+    "body": [
+      "Zoho Corporation confirmed on December 30, 2026 that attackers stole customer contact and commercial billing records after compromising two employee work accounts through a social engineering attack. In an official security notice published by Peter Balaji on the Zoho Blog, the software vendor said intruders used one of the two hijacked accounts to copy information from an internal customer records system before Zoho cut off the unauthorized access.",
+      "According to Zoho's disclosure, the copied database records cover business contact details and commercial account histories rather than files stored inside customer workspaces. Potentially exposed fields include customer names, job titles, email addresses, phone numbers, company names and addresses, subscription and renewal details, invoices, payment records, contracts, and past sales or support interactions. Zoho emphasized that customer data stored inside Zoho applications, along with password hashes, authentication tokens, credit card numbers, and bank account numbers, remained unaffected.",
+      "Because attackers now hold real invoice amounts, contract dates, and support histories, Zoho warned organizations to brace for targeted business email compromise and renewal scams. Threat actors can cite genuine renewal dates or open support tickets to pressure accounts-payable staff into wiring funds to fraudulent bank accounts or switching payment methods.",
+      "Zoho said it has locked down both compromised staff accounts, is auditing for additional unusual activity, and is notifying affected customers directly as well as informing regulators where required. The company advised administrators to alert finance teams immediately, ignore any call or email requesting alternative payment rails, and remember that Zoho will never ask for passwords, one-time codes, backup codes, gift cards, or cryptocurrency. Customers with questions can reach Zoho at breach-notification@zohocorp.com or via its US toll-free line at +1 833 388 2005, and security teams can track broader enterprise credential threats on the GadgetQuant Vulnerability Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Zoho December 30, 2026 Security Notice: Exposed vs. Unaffected Data",
+          "headers": [
+            "Data Category",
+            "Status",
+            "Specific Fields Noted by Zoho"
+          ],
+          "rows": [
+            [
+              "Contact Details",
+              "May be exposed",
+              "Names, job titles, emails, phones, company addresses"
+            ],
+            [
+              "Commercial Records",
+              "May be exposed",
+              "Subscriptions, renewals, invoices, payments, contracts"
+            ],
+            [
+              "Interaction Logs",
+              "May be exposed",
+              "Sales and customer support interaction history"
+            ],
+            [
+              "Zoho App Data",
+              "Not exposed",
+              "Business files and records inside Zoho apps"
+            ],
+            [
+              "Credentials",
+              "Not exposed",
+              "Passwords, password hashes, sign-in tokens"
+            ],
+            [
+              "Payment Rails",
+              "Not exposed",
+              "Credit card numbers and bank account numbers"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Two Zoho employees fell victim to a social engineering attack, resulting in the compromise of their work accounts. One of those accounts was used to copy information from the system where we keep our customer records. We have completely shut off that access.",
+          "attribution": "Peter Balaji",
+          "role": "Zoho Security Notice, December 30, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zoho Blog: Security Notice (Dec 30, 2026)",
+        "url": "https://www.zoho.com/blog/general/security-notice.html"
+      },
+      {
+        "label": "The Hacker News: Zoho Confirms Customer Data Breach",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Indrajit Das, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
+    }
+  },
+  {
+    "slug": "china-produced-five-immersion-duv-chip-tools-in-2026-reuters-reports",
+    "title": "Reuters Reports China Built Five Immersion DUV Chip Tools in 2026",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-31T06:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Silicon Desk",
+    "image": "/images/china-produced-five-immersion-duv-chip-tools-in-2026-reuters.jpg",
+    "imageAlt": "ASML semiconductor lithography air freight shipping containers",
+    "excerpt": "Corporate filings reviewed by Reuters and estimates from SemiAnalysis show China built just five domestic immersion DUV lithography scanners in 2026.",
+    "keyTakeaways": [
+      "SemiAnalysis estimates China produced only five domestic immersion DUV lithography machines in 2026 amid optical and sensor bottlenecks.",
+      "Corporate records reviewed by Reuters show Chinese foundries including SMIC still rely heavily on ASML and Tokyo Electron gear and maintenance.",
+      "Analysts say early Chinese immersion DUV tools trail ASML scanners on wafer throughput and overlay accuracy.",
+      "Tightening US export rules targeting spare parts and tool servicing threaten chip yields at already installed Chinese fabs."
+    ],
+    "body": [
+      "Chinese semiconductor toolmakers produced only about five domestic immersion deep ultraviolet (DUV) lithography machines in 2026, according to SemiAnalysis research cited in a December 31 Reuters investigation by Eduardo Baptista. Corporate filings and procurement records reviewed by Reuters show that despite years of state-backed localization spending, China's leading chipmakers remain heavily dependent on foreign lithography gear, wafer-coating equipment, and overseas technical servicing.",
+      "Domestic lithography suppliers face persistent shortages of precision optical lenses, light sources, and image sensors needed to assemble high-volume immersion scanners. SemiAnalysis noted that the small initial batch of homegrown immersion DUV tools delivered for testing and qualification at Chinese foundries still trails ASML Holding's commercial systems significantly in both wafer throughput and nanometer-scale overlay alignment.",
+      "Procurement filings highlighted by Reuters show Chinese manufacturers continuing to buy foreign semiconductor gear, including wafer-coating machines from Japan's Tokyo Electron, while paying sharply higher maintenance and replacement bills to keep imported ASML immersion scanners operating. Domestic fabs such as SMIC and memory makers have relied on multi-patterning with existing imported DUV fleets to produce advanced logic and AI chips without access to extreme ultraviolet (EUV) scanners.",
+      "The supply gap arrives as Washington prepares stricter export controls under legislative measures such as the MATCH Act and broader Export Controls Modernization Act provisions that target not only new tool shipments, but also secondary resales, spare parts, and maintenance services. Restricting servicing on already installed lithography machines could depress usable wafer yields across Chinese fabs and widen the manufacturing gap with TSMC, Samsung, and Intel entering 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "China Domestic Immersion DUV Status vs. Imported Tool Reliance (2026)",
+          "headers": [
+            "Factor",
+            "2026 Status",
+            "Source Basis"
+          ],
+          "rows": [
+            [
+              "Domestic Immersion DUV Output",
+              "~5 machines built",
+              "SemiAnalysis via Reuters"
+            ],
+            [
+              "Throughput & Overlay Accuracy",
+              "Well behind ASML scanners",
+              "SemiAnalysis qualification notes"
+            ],
+            [
+              "Foreign Tool Dependencies",
+              "ASML DUV, Tokyo Electron coaters",
+              "Corporate filings via Reuters"
+            ],
+            [
+              "Primary Bottlenecks",
+              "Precision lenses, sensors, servicing",
+              "Reuters / SemiAnalysis"
+            ],
+            [
+              "Upcoming Policy Risk",
+              "Spare parts and maintenance curbs",
+              "US export-control legislation"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters: China Reliant on Foreign Chipmaking Gear as US Curbs Loom (Dec 31, 2026)",
+        "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:ASML_air_freight_containers_in_Tainan_May_2025_1.jpg"
+    }
+  },
+  {
+    "slug": "memory-chip-costs-cut-chinese-phone-share-to-19-percent-in-europe",
+    "title": "Memory Chip Costs Cut Chinese Phone Share to 19% in Europe and 12% in UK",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T06:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Markets Desk",
+    "image": "/images/memory-chip-costs-cut-chinese-phone-share-to-19-percent-in-e.jpg",
+    "imageAlt": "Xiaomi and Redmi retail smartphone storefront display",
+    "excerpt": "FDM CCS Insight data reported by the Financial Times shows Chinese smartphone brands lost six points in Europe and four points in the UK in 2026 as DRAM costs surged.",
+    "keyTakeaways": [
+      "Chinese smartphone makers dropped to 19% of the European market in 2026, down from 25% in 2025, according to FDM CCS Insight.",
+      "In the UK, Chinese brands fell from 16% market share in 2025 to 12% in 2026.",
+      "AI data-center demand drove DRAM and NAND shortages, squeezing margins hardest on budget handsets priced below 300 euros.",
+      "CCS Insight projected overall primary smartphone shipments to contract 12% to 15% in 2026 as higher component bills lifted average selling prices."
+    ],
+    "body": [
+      "Chinese smartphone manufacturers lost significant ground across Western Europe in 2026 as soaring memory chip prices eroded their advantage in budget handsets, according to FDM CCS Insight market data reported by the Financial Times on December 31. Chinese brands including Xiaomi and Oppo accounted for 19% of European smartphone sales in 2026, down six percentage points from 25% in 2025.",
+      "The contraction was similarly sharp in the United Kingdom, where Chinese manufacturers fell to 12% market share in 2026 from 16% a year earlier. Because memory suppliers prioritized high-bandwidth memory and server DRAM for AI data centers throughout 2026, mobile DRAM and NAND flash prices climbed steeply across the supply chain.",
+      "That component inflation hit entry-level and midrange devices priced under 300 euros disproportionately hard, where memory represents a far larger share of the bill of materials than on flagship models from Apple and Samsung. Unable to absorb the higher chip costs on thin hardware margins, budget-focused vendors faced steeper retail price increases or reduced promotional supply across European carriers and retailers.",
+      "CCS Insight's broader 2026 handset tracking linked the same memory crunch to rising smartphone average selling prices and an estimated 12% to 15% decline in primary market shipments for the year. For European buyers shopping in early 2027, the shift means fewer sub-300-euro phones with generous RAM configurations until mobile DRAM supply stabilizes."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Chinese Smartphone Brand Market Share: Europe vs. UK (2025-2026)",
+          "headers": [
+            "Region",
+            "2025 Share",
+            "2026 Share",
+            "YoY Change"
+          ],
+          "rows": [
+            [
+              "Europe",
+              "25%",
+              "19%",
+              "-6 percentage points"
+            ],
+            [
+              "United Kingdom",
+              "16%",
+              "12%",
+              "-4 percentage points"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Financial Times: Chinese Smartphone Share Drops in Europe and UK (Dec 31, 2026)",
+        "url": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Billingyin FlyingThree300, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_01.jpg"
+    }
+  },
+  {
+    "slug": "lg-and-hisense-add-cyan-leds-to-micro-rgb-tvs-ahead-of-ces-2027",
+    "title": "LG and Hisense Add Fourth Cyan LED to Micro RGB TVs Ahead of CES 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-31T06:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant Hardware Desk",
+    "image": "/images/lg-and-hisense-add-cyan-leds-to-micro-rgb-tvs-ahead-of-ces-2.jpg",
+    "imageAlt": "Consumer Electronics Show exhibition hall in Las Vegas",
+    "excerpt": "Ahead of CES 2027 in Las Vegas, LG and Hisense are both introducing four-primary RGBC display architectures that add cyan LEDs to expand BT.2020 color volume.",
+    "keyTakeaways": [
+      "LG's 116-inch Quad Color Micro RGB AI TV (MRGB99) adds cyan LEDs to red, green, and blue for up to 130% BT.2020 coverage and 180Hz VRR.",
+      "Hisense's Multi-Primary RGB MiniLED TV applies four-primary RGBC technology to both the backlight and the display panel itself.",
+      "Both TV makers are targeting richer blue-green sky and ocean tones while reducing color crosstalk compared with standard RGB Mini-LED sets.",
+      "LG and Hisense will hold CES 2027 press conferences on January 5 before show floor demos run January 6 through January 9 in Las Vegas."
+    ],
+    "body": [
+      "LG Electronics and Hisense are both moving beyond three-color red, green, and blue Mini-LED backlighting ahead of CES 2027 by adding a fourth cyan primary LED to their flagship televisions. Pre-show announcements and Engadget's December 30 CES 2027 TV roundup show the industry converging on four-primary RGBC architectures to widen color volume and eliminate color bleed in large-format LCD panels.",
+      "LG's flagship 116-inch Quad Color Micro RGB AI TV, model MRGB99, pairs its Ultra Density RGB Color Tech with a Quad Color Enhancer that adds cyan light sources alongside red, green, and blue LEDs. LG says the RGBC layout reaches up to 130% of the BT.2020 color gamut area while running on the Alpha 11 AI Processor 27 with variable refresh rate support up to 180Hz for gaming. LG plans to bring the same four-color system down to its more mainstream Micro RGB evo AI TV range as well.",
+      "Hisense is taking a parallel path with its Multi-Primary RGB MiniLED TV, which it calls its biggest jump in television color since the BT.2020 standard was published. In its official newsroom release, Hisense said it is extending the four-primary RGBC architecture into both the backlight that generates light and the display panel that forms the image, building on the Sky Blue-Cyan system it showed at CES 2026 and its RGBX panel debut at SID Display Week in May 2026.",
+      "Neither manufacturer has released retail pricing or regional shipping dates yet. Both companies are scheduled to detail full 2027 screen sizes, panel brightness specs, and launch timelines during their January 5 CES press conferences in Las Vegas ahead of public floor demonstrations from January 6 through January 9."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CES 2027 Four-Primary (RGBC) Flagship TV Preview",
+          "headers": [
+            "Brand & Model",
+            "Primary Tech",
+            "Headline Specs",
+            "CES Press Event"
+          ],
+          "rows": [
+            [
+              "LG Quad Color Micro RGB AI (MRGB99)",
+              "4-color RGBC backlight",
+              "116-inch, 130% BT.2020, 180Hz VRR, Alpha 11 AI 27",
+              "Jan 5, 2027"
+            ],
+            [
+              "Hisense Multi-Primary RGB MiniLED",
+              "4-color RGBC backlight + panel",
+              "Integrated RGBC stack for sky and ocean gradients",
+              "Jan 5, 2027 (3:00 PM PST)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "CES 2027 TV Showcase Timeline (Las Vegas)",
+          "items": [
+            {
+              "date": "Jan 5, 2027",
+              "title": "LG and Hisense CES 2027 Press Conferences",
+              "detail": "Full 2027 TV lineup specs, screen sizes, and Hisense's 3:00 p.m. PST presentation at LVCC Central Hall."
+            },
+            {
+              "date": "Jan 6-9, 2027",
+              "title": "CES 2027 Show Floor Demonstrations",
+              "detail": "Public hands-on demos of LG's 116-inch MRGB99 and Hisense's Multi-Primary RGB MiniLED TV at LVCC."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hisense Newsroom: Multi-Primary RGB MiniLED TV at CES 2027",
+        "url": "https://www.hisense.com/cn/en/company/newsroom/hisense-to-unveil-worlds-first-multi-primary-rgb-miniled-tv-at-ces-2027"
+      },
+      {
+        "label": "Engadget: The TVs From CES 2027 Announced So Far (Dec 30, 2026)",
+        "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Gb11111, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ces-consumer-electronics-show-las-vegas-greg-bulla.jpg"
+    }
+  },
+  {
     "slug": "super-micro-investor-suit-claims-nvidia-inspector-was-paid-off",
     "title": "Super Micro Investor Suit Claims Nvidia Inspector Was Paid Off",
     "category": "Silicon & Chips",
