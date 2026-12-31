@@ -1,5 +1,105 @@
 [
   {
+    "slug": "super-micro-investor-suit-claims-nvidia-inspector-was-paid-off",
+    "title": "Super Micro Investor Suit Claims Nvidia Inspector Was Paid Off",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-31T04:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "excerpt": "An amended shareholder complaint against Super Micro cites a former sales director who says an Nvidia employee inspecting Asia-Pacific data centers was paid off, as the $2.5 billion server diversion case heads toward trial.",
+    "keyTakeaways": [
+      "A former Super Micro sales director, identified only as FE-4, alleges in an amended investor complaint that an Nvidia employee assigned to inspect Asia-Pacific data centers \"was being paid off to make sure the inspections passed.\"",
+      "The complaint, filed Dec. 22 in San Francisco federal court, also alleges middlemen paid Super Micro staff about $50,000 to $100,000 in cash to get restricted servers smuggled into China.",
+      "The defendants are Super Micro, CEO Charles Liang, co-founder Yih-Shyan \"Wally\" Liaw and former CFO David Weigand. These are allegations; Super Micro has not yet answered them in court.",
+      "The suit builds on the DOJ's March 2026 indictment, which alleges about $2.5 billion of servers were bought through a Southeast Asian pass-through company in 2024 and 2025, with at least about $510 million diverted to China in a few weeks of 2025.",
+      "Nvidia declined to comment. Super Micro declined to comment on the suit and has said it is committed to complying with US export control laws."
+    ],
+    "body": [
+      "An Nvidia employee who inspected data centers in the Asia-Pacific region was paid to make sure those inspections passed, a former Super Micro Computer sales director alleges in an amended investor lawsuit, CBS News reported on Dec. 30. The claim is the first in the long-running Super Micro server diversion case to point at someone on Nvidia's side of the supply chain. It is an allegation from an anonymous witness in a civil complaint, and it has not been tested in court.",
+      "## What the complaint alleges",
+      "The amended complaint was filed on Dec. 22 in federal court in San Francisco by Super Micro shareholders. CBS names the Mississippi Public Employees' Retirement System, the Public School Teachers' Pension and Retirement Fund of Chicago and the Arkansas Teacher Retirement System among them. It accuses Super Micro of misleading investors and breaking securities laws, and names the company, CEO Charles Liang, co-founder Yih-Shyan \"Wally\" Liaw and former chief financial officer David Weigand as defendants. It seeks damages for people who bought Super Micro securities between February 2024 and June 2026.",
+      "Much of the new detail comes from former employees identified only by codes. The witness called FE-4, a former sales director, says Nvidia \"had an employee assigned to inspect data centers for the Asia-Pacific region, but this individual was being paid off to make sure the inspections passed.\" The complaint does not name that person, according to CBS, and does not say who paid them. FE-4 also says middlemen offered Super Micro employees cash of around $50,000 to $100,000 to get restricted servers to China, at commission rates higher than on ordinary deals, and that those sales \"had been happening for years.\"",
+      "A second former sales director alleges that Liang signed off on deals as small as $3,000 and that \"nothing left the Company without his signature,\" and calls the company's public statement that China made up less than 1% of its sales \"an absolute lie.\" Liang has not been charged with any crime and is not named in the criminal case.",
+      "## The criminal case behind it",
+      "The $2.5 billion figure comes from federal prosecutors, not the shareholders. In a March 19, 2026 release, the Justice Department said Liaw, Taiwan-based manager Ruei-Tsang \"Steven\" Chang and broker Ting-Wei \"Willy\" Sun conspired to divert US-assembled servers built with controlled Nvidia GPUs to China. At their direction, prosecutors say, a Southeast Asian company bought about $2.5 billion of servers in 2024 and 2025, and at least about $510 million of them were diverted to China between late April and mid-May 2025. The DOJ release does not name the server maker; the investor suit and CBS identify it as Super Micro.",
+      "The indictment alleges the group staged thousands of non-working dummy servers to fool the manufacturer's auditors and a Commerce Department inspection, and that surveillance cameras caught Sun and a broker using a hair dryer to move labels and serial-number stickers onto the fakes. Liaw has pleaded not guilty. Sun has pleaded guilty and is cooperating, and Chang is a fugitive. A superseding indictment on Dec. 8 added Chinese national Shuwei \"Sam\" Shao and tied the case to Singapore cloud firm Megaspeed, which Singapore charged on Dec. 28.",
+      "## Why it matters",
+      "Until now, the public case has described Nvidia as the maker of the chips and, in the Megaspeed probe, as a witness. The FE-4 claim suggests that on-site checks meant to catch diversion may have been compromised from inside, just as tighter US curbs on AI chip sales to China take effect on Jan. 1. It also lands as Super Micro's stock has fallen from a high of about $118 in March 2024 to about $21 when the charges were filed, according to the complaint; shares dropped 33% the day after Liaw's indictment was unsealed.",
+      "Nvidia declined to comment on the lawsuit. Super Micro has not filed an answer, declined to comment to CBS, and has said it is \"committed to complying with all applicable U.S. export control laws and preventing the unauthorized diversion of its products.\" Super Micro also denies any wrongdoing. The next steps are a response from the company in the civil case and Liaw's criminal trial in Manhattan."
+    ],
+    "sources": [
+      {
+        "label": "CBS News: Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says (Dec. 30, 2026)",
+        "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
+      },
+      {
+        "label": "US Justice Department: Three charged with conspiring to divert US AI technology to China (March 19, 2026)",
+        "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+      },
+      {
+        "label": "US Justice Department: Superseding indictment adds defendant (Dec. 8, 2026)",
+        "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      },
+      {
+        "label": "GadgetQuant: US indicts Megaspeed-linked exec in $2.5B Nvidia server case",
+        "url": "https://gadgetquant.com/news/us-indicts-megaspeed-linked-exec-shao-2-5-billion-nvidia-server-case/"
+      },
+      {
+        "label": "GadgetQuant: Singapore charges Megaspeed over 576 Nvidia servers",
+        "url": "https://gadgetquant.com/news/megaspeed-charged-in-singapore-over-576-nvidia-servers-worth-162m/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Nvidia had an employee assigned to inspect data centers for the Asia-Pacific region, but this individual was being paid off to make sure the inspections passed.",
+          "attribution": "FE-4, former Super Micro sales director",
+          "role": "Anonymous witness quoted in the amended investor complaint, as reported by CBS News"
+        }
+      },
+      {
+        "after": 7,
+        "agenda": {
+          "title": "How the Super Micro server case has unfolded",
+          "items": [
+            {
+              "date": "2024-2025",
+              "title": "About $2.5B of servers bought via pass-through firm",
+              "detail": "Prosecutors say at least about $510M went to China between late April and mid-May 2025"
+            },
+            {
+              "date": "Mar 19, 2026",
+              "title": "Indictment unsealed",
+              "detail": "Liaw, Chang and Sun charged with export control, smuggling and fraud conspiracies"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "title": "Superseding indictment",
+              "detail": "Adds Shuwei \"Sam\" Shao and ties the case to Megaspeed"
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Amended investor complaint",
+              "detail": "FE-4 alleges an Nvidia inspector was paid off"
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Singapore charges Megaspeed",
+              "detail": "Over 576 servers containing Nvidia chips"
+            }
+          ]
+        }
+      }
+    ],
+    "imageAlt": "Entrance of Supermicro's Green Computing Park building in San Jose, California, with the company logo above glass doors",
+    "image": "/images/super-micro-investor-suit-claims-nvidia-inspector-was-paid-o.jpg",
+    "imageCredit": {
+      "text": "Photo: SMCI, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Supermicro_Green_Computing_Park.jpg"
+    }
+  },
+  {
     "slug": "37signals-exposes-76000-basecamp-and-hey-accounts-via-public-key",
     "title": "37signals Exposes 76,000 Basecamp and HEY Accounts via Leaked Key",
     "category": "Device Security",
