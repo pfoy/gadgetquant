@@ -1,5 +1,85 @@
 [
   {
+    "slug": "judge-lets-california-ban-on-addictive-feeds-for-under-16s-start-jan-1",
+    "title": "Judge Lets California Ban on Addictive Feeds for Under-16s Start Jan 1",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T16:00:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "excerpt": "A federal judge in San Jose refused to block California's new law barring social platforms from giving users under 16 features like autoplay and history-based recommendation feeds, so it takes effect on Friday. Google says it will appeal.",
+    "keyTakeaways": [
+      "US District Judge Edward J. Davila of the Northern District of California rejected a request by Google, Meta and TikTok to block the law before it takes effect on Jan. 1.",
+      "The law, signed by Gov. Gavin Newsom on Sept. 10, bars social media platforms from offering users under 16 addictive features such as autoplay and algorithmic feeds based on their history and profile.",
+      "According to reports of the ruling, the judge found the companies unlikely to win on free speech or Section 230 grounds and said personalized feed algorithms are not protected expressive activity.",
+      "Google says it plans to appeal, so the fight moves to the Ninth Circuit while the law is in force."
+    ],
+    "body": [
+      "California's ban on giving under-16s addictive social media features will take effect on Friday, Jan. 1, after a federal judge refused to put it on hold. US District Judge Edward J. Davila in the Northern District of California rejected a request from Google, Meta and TikTok, which sued in early November to stop the law, Engadget reported on Dec. 31, citing The New York Times.",
+      "## What the law does",
+      "Gov. Gavin Newsom signed the law on Sept. 10 as part of a package of child online safety bills. His office says it \"prohibits social media companies from providing users under the age of 16 with addictive features such as autoplay and algorithmic feeds based on user history and profile.\" For teenagers in California, that targets the endless, personalized scroll on apps like YouTube, Instagram, Facebook and TikTok, rather than access to the apps themselves.",
+      "The same Sept. 10 package included a separate companion chatbot law for children, protections against targeted advertising to kids, and an age-verification signals bill. It builds on earlier California rules that already bar platforms from knowingly serving an addictive feed to a minor without parental consent.",
+      "## Why the judge said no",
+      "The companies argued the law violates their free speech rights and conflicts with Section 230 of the Communications Decency Act, which shields platforms from liability for content users post. The Electronic Frontier Foundation sided with them, calling the law \"a massive privacy and free speech nightmare.\"",
+      "According to the reports, Davila called the companies' arguments \"unpersuasive\" and found they were unlikely to succeed on either claim. He said personal feed algorithms are not a protected \"expressive activity,\" and rejected the argument that users under 16 have a constitutional right to receive personalized feeds.",
+      "## What happens next",
+      "Google told The New York Times it plans to appeal, saying parents \"know what's best for their families\" and that \"overly broad laws like this undermine the controls we offer them.\" An appeal would go to the Ninth Circuit, but unless a higher court steps in, platforms must comply from Jan. 1. Meta and TikTok have not said publicly whether they will appeal. The ruling lands alongside other California rules starting on New Year's Day, including the AB 566 browser opt-out signal and new parental age confirmation for kids' accounts on Apple devices."
+    ],
+    "sources": [
+      {
+        "label": "Engadget: Google, Meta and TikTok fail to block California social media law intended to protect kids (Dec. 31, 2026)",
+        "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
+      },
+      {
+        "label": "Office of Gov. Gavin Newsom: Governor Newsom signs the strongest child safety chatbot and social media laws in the nation (Sept. 10, 2026)",
+        "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
+      },
+      {
+        "label": "GadgetQuant: California AB 566 browser privacy switch takes effect January 1",
+        "url": "https://gadgetquant.com/news/california-ab-566-browser-privacy-switch-takes-effect-january-1/"
+      },
+      {
+        "label": "GadgetQuant: Apple will make parents confirm ages on new California kids accounts Jan 1",
+        "url": "https://gadgetquant.com/news/apple-will-make-parents-confirm-ages-on-new-california-kids-accounts-jan-1/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "How California's under-16 feed ban got here",
+          "items": [
+            {
+              "date": "Sep 10, 2026",
+              "title": "Newsom signs the law",
+              "detail": "Bans autoplay and history-based algorithmic feeds for users under 16"
+            },
+            {
+              "date": "Early Nov 2026",
+              "title": "Google, Meta and TikTok sue",
+              "detail": "Claim free speech and Section 230 violations"
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Judge Davila denies the bid",
+              "detail": "Finds the companies unlikely to succeed"
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Law takes effect",
+              "detail": "Google says it will appeal"
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/judge-lets-california-ban-on-addictive-feeds-for-under-16s-s.jpg",
+    "imageCredit": {
+      "text": "Photo: Dllu, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Blue_hour_front_view_of_California_State_Capitol_dllu_2018.jpg"
+    },
+    "imageAlt": "California State Capitol in Sacramento lit up at blue hour"
+  },
+  {
     "slug": "github-actions-control-plane-flaw-prompts-emergency-patch",
     "title": "GitHub Patches Actions Control Plane Flaw After 4-Hour Runner Delays",
     "category": "Device Security",
