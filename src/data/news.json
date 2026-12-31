@@ -1,5 +1,384 @@
 [
   {
+    "slug": "nsa-cisa-and-nist-flag-ecc-dsa-and-diffie-hellman-risks-from-ai",
+    "title": "US Cyber Agencies Flag ECC, DSA and Diffie-Hellman Risks From AI",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T00:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nsa-cisa-and-nist-flag-ecc-dsa-and-diffie-hellman-risks-from-ai.jpg",
+    "imageAlt": "Exterior of the National Security Agency headquarters building at Fort Meade under a clear blue sky",
+    "imageCredit": {
+      "text": "Photo: thisisbossi, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2010_02_18_-_6278_-_Ft_Meade_-_NSA_(4388382171).jpg"
+    },
+    "excerpt": "Five U.S. security agencies, including the NSA, CISA, and NIST, named DSA, deprecated Diffie-Hellman groups, and non-P-384/P-521 elliptic curve keys such as P-256 and Ed25519 for accelerated post-quantum replacement after AI labs disclosed mathematical findings.",
+    "keyTakeaways": [
+      "ODNI, ONCD, NSA, CISA, and NIST issued a December 30 follow-up statement naming four legacy cryptographic families for accelerated retirement.",
+      "DSA, deprecated Diffie-Hellman groups (including IKE groups 22, 23, and 24), and elliptic curve pairing-based cryptography are flagged as the most vulnerable for immediate mitigation.",
+      "Prime-field elliptic curves outside P-384 and P-521, including widely deployed ECDSA P-256, ECDH P-256, and Ed25519, must transition quickly toward NIST post-quantum standards.",
+      "Google Chrome will stop trusting website certificates chaining to ECDSA P-256 certificate authorities starting March 15, 2027."
+    ],
+    "body": [
+      "Five U.S. federal agencies warned on December 30 that mathematical discoveries disclosed by frontier AI labs put several widely deployed public-key encryption algorithms at elevated risk, urging organizations to accelerate their move to post-quantum cryptography. The joint follow-up statement from the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and the National Institute of Standards and Technology (NIST) expands on an earlier December 2 advisory by naming the specific algorithm families that must be phased out first.",
+      "According to the agencies, AI labs including Anthropic and OpenAI independently shared novel findings affecting the mathematical foundations of certain traditional public-key systems while testing unreleased frontier models. While federal officials emphasized that the discoveries do not create an immediate, widespread public collapse and reported no active exploitation, the agencies designated DSA, deprecated Diffie-Hellman groups such as IKE groups 22, 23, and 24, and elliptic curve pairing-based cryptography as the most vulnerable mechanisms requiring immediate mitigation.",
+      "## Broad impact on TLS certificates and SSH keys",
+      "The directive with the widest footprint for everyday devices, websites, and developer infrastructure targets prime-field elliptic curves outside NIST's P-384 and P-521 parameters. That scope covers ECDH P-256, ECDSA P-256, and Ed25519, which underpin modern HTTPS web certificates, software code signing, and SSH remote logins. Notably, the December 30 statement did not name RSA among the newly highlighted targets, and both OpenAI and Anthropic stated that NIST's standardized post-quantum algorithms remain unaffected by their findings.",
+      "Browser vendors are already enforcing hard cutoffs on legacy certificate chains. Google announced that beginning March 15, 2027, Chrome will block website certificates if any certificate authority in the chain uses an ECDSA P-256 key rooted in the Chrome Root Store. Google noted that P-256 certificate authorities backed roughly 25% of unexpired TLS certificates trusted by Chrome as of December 2, though more than 99% of those certificates were already scheduled to expire before the March deadline.",
+      "## What device owners and administrators should do next",
+      "System administrators and firmware maintainers should audit internet-facing TLS endpoints, VPN IKE configurations, SSH host keys, and code-signing roots to locate DSA, legacy Diffie-Hellman groups, and 256-bit elliptic curves. Where immediate migration to NIST post-quantum standards such as ML-KEM and ML-DSA is not yet supported by client hardware, federal guidance recommends deploying hybrid TLS 1.3 key exchanges or temporarily stepping up to approved P-384 and P-521 curves while keeping operating systems and browsers patched through our Device Security coverage."
+    ],
+    "sources": [
+      {
+        "label": "CISA Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      },
+      {
+        "label": "NSA Press Release: USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+      },
+      {
+        "label": "BleepingComputer: NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Cryptographic Algorithms Flagged in the Dec 30 U.S. Joint Statement",
+          "headers": [
+            "Algorithm Family",
+            "Examples Affected",
+            "Urgency",
+            "Recommended Path"
+          ],
+          "rows": [
+            [
+              "DSA",
+              "Digital Signature Algorithm",
+              "Immediate",
+              "Retire; move to ML-DSA"
+            ],
+            [
+              "Deprecated Diffie-Hellman",
+              "IKE groups 22, 23, 24",
+              "Immediate",
+              "Replace with ML-KEM / hybrid"
+            ],
+            [
+              "Elliptic Curve Pairing",
+              "Pairing-based protocols",
+              "Immediate",
+              "Migrate to NIST PQC"
+            ],
+            [
+              "Non-P-384/P-521 ECC",
+              "P-256 (ECDSA/ECDH), Ed25519",
+              "Accelerated",
+              "Hybrid PQC or P-384/P-521"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "U.S. Post-Quantum Transition and Browser Enforcement Timeline",
+          "items": [
+            {
+              "date": "June 2026",
+              "title": "Executive Order 14412 Signed",
+              "detail": "Directs federal agencies to accelerate post-quantum cryptography readiness across U.S. government infrastructure."
+            },
+            {
+              "date": "Dec 2, 2026",
+              "title": "Initial ONCD, NSA, and CISA Joint Statement",
+              "detail": "Agencies disclose frontier AI cryptographic findings and NSA issues advisory PP-26-4956 for National Security Systems."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Five-Agency Follow-Up Names Target Algorithms",
+              "detail": "ODNI, ONCD, NSA, CISA, and NIST flag DSA, deprecated DH groups, pairing-based ECC, and curves outside P-384/P-521."
+            },
+            {
+              "date": "Mar 15, 2027",
+              "title": "Chrome Blocks ECDSA P-256 Certificate Authorities",
+              "detail": "Google Chrome stops trusting public websites chaining to any ECDSA P-256 CA in the Chrome Root Store."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "eu-dma-browser-choice-screens-add-8-million-firefox-users",
+    "title": "Europe's DMA Browser Choice Screens Add 8 Million Firefox Users",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T00:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/eu-dma-browser-choice-screens-add-8-million-firefox-users.jpg",
+    "imageAlt": "Row of European Union flags flying in front of the European Commission Berlaymont headquarters in Brussels",
+    "imageCredit": {
+      "text": "Photo: Superbass, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2022-05-12-Berlaymont_building-8831.jpg"
+    },
+    "excerpt": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that European Union Digital Markets Act browser choice screens have delivered more than 8 million new Firefox users, lifting Firefox to a 5% browser share in Europe versus 3% in the United States.",
+    "keyTakeaways": [
+      "Mozilla CEO Anthony Enzor-DeMeo confirmed Firefox has gained more than 8 million users directly from EU Digital Markets Act (DMA) browser choice screens.",
+      "Firefox now holds a 5% share of the European browser market compared with 3% in the United States, where mobile choice screens are not mandated.",
+      "Apple displays the EU choice screen on iOS 17.4+ and iPadOS 18.2+ when users first open Safari, listing up to 11 eligible browsers per country.",
+      "Mozilla noted that users acquired through regulatory choice screens retain at five times the rate of typical organic downloads."
+    ],
+    "body": [
+      "European Union browser choice screens mandated under the Digital Markets Act (DMA) have brought Mozilla more than 8 million new Firefox users, CEO Anthony Enzor-DeMeo revealed in an interview with Fortune. The gain illustrates how removing default-app lock-in on iOS and Android can measurably shift consumer browser adoption away from preinstalled gatekeeper defaults such as Apple Safari and Google Chrome.",
+      "Under the DMA, designated mobile gatekeepers must prompt users in EU member states to select a default web browser rather than silently routing links through first-party software. On iPhone and iPad devices running iOS 17.4 or iPadOS 18.2 and later, Apple displays a country-specific choice screen the first time a user opens Safari, presenting up to 11 of the most-downloaded eligible browsers in that country from the prior year.",
+      "## Europe leads U.S. adoption as desktop friction persists",
+      "That mandated visibility has created a clear regional gap in Firefox usage. According to the Fortune report, Firefox holds a 5% share of the browser market across Europe compared with 3% in the United States, where no comparable federal choice-screen requirement exists. Mozilla also highlighted that users who actively pick Firefox from a choice screen show five times higher retention than users who install the browser through ordinary organic downloads.",
+      "The mobile gains contrast sharply with desktop operating systems, where DMA-style choice screens do not govern upgrade flows. Enzor-DeMeo noted that Firefox shed roughly 1 million users during Windows 10-to-11 upgrades as Microsoft surfaced default-browser prompts favoring Edge, even as Mozilla's global monthly active user base climbed toward 205 million.",
+      "For iPhone, iPad, and Android owners inside the EU, switching default browsers no longer requires digging through system settings menus, and browsers selected on the choice screen automatically replace Safari or Chrome in the dock or home screen. Readers outside Europe can still manually change their default browser inside iOS Settings under Apps or Android Settings under Default Apps."
+    ],
+    "sources": [
+      {
+        "label": "Fortune: Mozilla CEO Anthony Enzor-DeMeo Interview on Firefox and DMA",
+        "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+      },
+      {
+        "label": "9to5Mac: Mozilla says Europe's DMA helped Firefox gain 8 million users",
+        "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Firefox EU Digital Markets Act Impact Snapshot",
+          "headers": [
+            "Metric",
+            "Reported Figure"
+          ],
+          "rows": [
+            [
+              "Users Added via EU DMA",
+              "8 million+"
+            ],
+            [
+              "Firefox EU Browser Share",
+              "5%"
+            ],
+            [
+              "Firefox US Browser Share",
+              "3%"
+            ],
+            [
+              "Choice Screen Retention",
+              "5x organic downloads"
+            ],
+            [
+              "iOS / iPadOS Trigger",
+              "iOS 17.4+ / iPadOS 18.2+ (up to 11 browsers)"
+            ],
+            [
+              "Windows 10-to-11 Upgrade Loss",
+              "~1 million users"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "When you are given the option to remove the Big Tech monopoly, suddenly things shift.",
+          "attribution": "Anthony Enzor-DeMeo",
+          "role": "CEO, Mozilla (via Fortune)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "nouveau-and-nvk-open-source-drivers-hit-60-percent-of-nvidia-speed",
+    "title": "Open-Source Nouveau and NVK Drivers Hit 60% of Nvidia Linux Speed",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-31T00:27:00Z",
+    "readTime": 3,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nouveau-and-nvk-open-source-drivers-hit-60-percent-of-nvidia-speed.jpg",
+    "imageAlt": "Open multi-GPU Linux workstation chassis displaying Nvidia graphics cards and cooling fans",
+    "imageCredit": {
+      "text": "Photo: BiomedNMR, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:GPUopen.JPG"
+    },
+    "excerpt": "Year-end Linux 7.4 and Mesa 26.3.2 testing by Phoronix shows the upstream open-source Nouveau kernel driver paired with Mesa NVK now reaches roughly 61% of Nvidia's R620 driver speed on an RTX 4080 and 59% on an RTX 5080.",
+    "keyTakeaways": [
+      "Phoronix's end-of-2026 Linux benchmarks place the open-source Nouveau + Mesa NVK + Zink stack at roughly 60% of Nvidia's proprietary R620 driver performance.",
+      "Geometric mean results reached approximately 61% of proprietary speed on the Ada Lovelace GeForce RTX 4080 and 59% on the Blackwell GeForce RTX 5080.",
+      "Testing paired Linux Kernel 7.4 and Mesa 26.3.2 against Nvidia's official 620.73.04 driver using its open kernel module.",
+      "Heavy Vulkan games such as Cyberpunk 2077 still trail at 40% to 50% of official driver frame rates, and hardware ray tracing remains incomplete."
+    ],
+    "body": [
+      "The upstream open-source Linux graphics stack for Nvidia GPUs closed 2026 at roughly 60% of the performance of Nvidia's official proprietary driver, according to year-end benchmarks published by Phoronix. Testing Linux Kernel 7.4 with Mesa 26.3.2 (combining the Nouveau DRM kernel driver, the Mesa NVK Vulkan driver, and Zink for OpenGL translation) against Nvidia's R620 driver release 620.73.04 showed steady progress across both Ada Lovelace and Blackwell desktop cards.",
+      "Across the full suite of Linux gaming and graphics workloads, the open-source stack delivered a geometric mean of about 61% of Nvidia's official driver performance on a GeForce RTX 4080 and roughly 59% on a GeForce RTX 5080. While still well behind Nvidia's tuned user-space Vulkan and OpenGL binaries, the result marks a major leap in out-of-the-box usability made possible by Nvidia's GPU System Processor (GSP) firmware architecture, which lets upstream drivers initialize modern clocks without reverse-engineering signed power tables.",
+      "## Where NVK still falls short in 2026",
+      "Performance varied sharply by workload complexity. Most tested titles landed between 50% and 70% of Nvidia's official driver frame rates, with lighter or older OpenGL and Vulkan titles scaling closer to parity. Demanding modern Vulkan games such as Cyberpunk 2077 remained more heavily bottlenecked, averaging roughly 40% to 50% of proprietary performance.",
+      "Feature parity also remains unfinished. Hardware-accelerated ray tracing on NVK is not yet complete across all tested configurations, preventing certain ray-traced benchmark paths from running on the open-source stack. Meanwhile, the Rust-based Nova kernel driver in development by Red Hat and Nvidia engineers remains in early hardware bring-up and is not yet ready for end-user gaming benchmarks.",
+      "## Practical takeaway for Linux GPU buyers",
+      "For Linux desktop users who want immediate boot-time display support on RTX 40 and RTX 50 cards without installing out-of-tree packages, Nouveau plus NVK in Linux 7.4 and Mesa 26.3.2 now provides a stable fallback. However, gamers and workstation builders aiming to extract full RTX 4080 or RTX 5080 frame rates and ray-tracing support should still install Nvidia's official R620 driver with its open kernel module."
+    ],
+    "sources": [
+      {
+        "label": "Phoronix: Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+        "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "EOY 2026 Linux Nvidia Open-Source vs. Proprietary Driver Stack",
+          "headers": [
+            "Benchmark Dimension",
+            "Open-Source Stack",
+            "Nvidia Official Stack"
+          ],
+          "rows": [
+            [
+              "Software Stack",
+              "Linux 7.4 + Mesa 26.3.2 (Nouveau/NVK/Zink)",
+              "Nvidia R620 (620.73.04) open kernel module"
+            ],
+            [
+              "RTX 4080 (Ada Lovelace)",
+              "~61% of proprietary geomean",
+              "100% baseline"
+            ],
+            [
+              "RTX 5080 (Blackwell)",
+              "~59% of proprietary geomean",
+              "100% baseline"
+            ],
+            [
+              "Heavy Vulkan (Cyberpunk 2077)",
+              "~40% to 50% of proprietary",
+              "Full performance"
+            ],
+            [
+              "Hardware Ray Tracing",
+              "Incomplete parity",
+              "Full support"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "brazil-law-15616-sets-2-percent-to-10-percent-local-streaming-quotas",
+    "title": "Brazil Law 15,616 Sets 2% to 10% Local Quotas for Apple TV by 2032",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T00:27:00Z",
+    "readTime": 4,
+    "author": "GadgetQuant News Desk",
+    "image": "/images/brazil-law-15616-sets-2-percent-to-10-percent-local-streaming-quotas.jpg",
+    "imageAlt": "Wide view of the Praca dos Tres Poderes and Palacio do Planalto government headquarters in Brasilia, Brazil",
+    "imageCredit": {
+      "text": "Photo: Joehawkins, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Pra%C3%A7a_dos_Tr%C3%AAs_Poderes_em_Bras%C3%ADlia.JPG"
+    },
+    "excerpt": "Brazil enacted Law 15,616 on December 29, requiring Apple TV and rival video-on-demand platforms to reserve 2% of local catalogs for Brazilian titles by December 2027, rising to 10% by 2032 alongside a new revenue levy up to 3%.",
+    "keyTakeaways": [
+      "President Luiz Inacio Lula da Silva signed Law 15,616 on December 29, 2026, regulating video-on-demand services operating in Brazil regardless of corporate headquarters.",
+      "Streaming catalogs must include at least 2% qualifying Brazilian content starting in December 2027, escalating by 1.6 percentage points annually to reach 10% in 2032.",
+      "At least 50% of the mandated local catalog share must come from independent Brazilian producers, backed by mandatory homepage, search, and recommendation prominence.",
+      "A new CONDECINE audiovisual levy taxes eligible Brazilian streaming revenue at progressive rates up to 3%, with up to 60% offsettable via independent local licensing spend."
+    ],
+    "body": [
+      "Brazilian President Luiz Inacio Lula da Silva signed Law 15,616 on December 29, establishing mandatory local content quotas, interface prominence rules, and a new revenue levy for foreign and domestic video-on-demand platforms serving Brazilian subscribers. The statute applies to streaming providers including Apple TV, Netflix, and Disney+ regardless of where their corporate headquarters or servers are located, giving platforms one year to prepare before compliance begins in December 2027.",
+      "Under the law published in Brazil's official federal registry, streaming services must dedicate at least 2% of their Brazilian catalogs to qualifying national productions starting in late December 2027. That floor increases by 1.6 percentage points every year until it reaches a permanent 10% minimum in 2032. At least half of the required Brazilian catalog share must consist of independent local productions rather than studio-owned titles.",
+      "## Interface discoverability and up to 3% CONDECINE tax",
+      "Law 15,616 also regulates how apps surface content on smart TVs, set-top boxes, and mobile devices. Platforms overseen by Brazil's national cinema agency ANCINE must provide dedicated Brazilian content shelves and enhanced visibility in search results, algorithmic recommendations, and homepage placement so local works are not buried inside global catalogs.",
+      "On the financial side, the legislation creates a new video-on-demand tier for CONDECINE, Brazil's audiovisual industry development contribution. Eligible streaming revenue generated in Brazil faces progressive levy rates topping out at 3%, though platforms can offset up to 60% of their tax bill by funding or licensing qualifying independent Brazilian productions.",
+      "## High stakes for Apple TV's second-largest market",
+      "The mandate lands directly on Apple's fastest-growing streaming territory. Earlier in 2026, Apple Senior Vice President of Services Eddy Cue told Folha de S. Paulo that Brazil had become Apple TV's second-largest and fastest-growing subscriber market, even though Apple had not yet released locally funded Brazilian originals. With Law 15,616 now enacted, Apple and competing streaming services must either expand local licensing and original slates across 2027 or absorb higher CONDECINE tax expenses in one of Latin America's largest subscription markets."
+    ],
+    "sources": [
+      {
+        "label": "Presidencia da Republica (Brazil): Law No. 15,616 of December 29, 2026",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm"
+      },
+      {
+        "label": "9to5Mac: Apple TV to face new Brazilian content requirements starting in 2027",
+        "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Brazil Law 15,616 Streaming Platform Obligations",
+          "headers": [
+            "Requirement",
+            "Mandated Rule"
+          ],
+          "rows": [
+            [
+              "Initial Catalog Quota",
+              "2% Brazilian works (Dec 2027)"
+            ],
+            [
+              "Annual Escalation",
+              "+1.6 percentage points per year"
+            ],
+            [
+              "Final Catalog Quota",
+              "10% Brazilian works (2032)"
+            ],
+            [
+              "Independent Share",
+              "At least 50% of required quota"
+            ],
+            [
+              "CONDECINE Revenue Levy",
+              "Progressive rates up to 3%"
+            ],
+            [
+              "Local Investment Offset",
+              "Up to 60% of CONDECINE owed"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Brazil Law 15,616 Implementation Schedule",
+          "items": [
+            {
+              "date": "Dec 29, 2026",
+              "title": "Law 15,616 Enacted",
+              "detail": "President Luiz Inacio Lula da Silva signs the video-on-demand framework into law under ANCINE oversight."
+            },
+            {
+              "date": "Dec 2027",
+              "title": "2% Catalog Floor and Discoverability Begin",
+              "detail": "Streaming apps must meet the 2% local catalog minimum, surface Brazilian shelves, and begin CONDECINE compliance."
+            },
+            {
+              "date": "2028 to 2031",
+              "title": "Annual 1.6-Point Quota Step-Ups",
+              "detail": "Required local catalog minimums rise each year from 3.6% in 2028 through 8.4% in 2031."
+            },
+            {
+              "date": "2032",
+              "title": "10% Permanent Local Quota Reached",
+              "detail": "Full 10% Brazilian catalog threshold takes effect, with at least half reserved for independent producers."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "q-hen-brings-android-15-to-original-playstation-portal-units",
     "title": "Q-HEN Unlocks Native Android 15 on PlayStation Portal Firmware 7.3.0",
     "category": "Devices & Gaming",
