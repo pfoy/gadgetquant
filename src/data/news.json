@@ -1,5 +1,373 @@
 [
   {
+    "slug": "nvidia-vaapi-driver-ultra-direct-drops-cuda-for-zero-copy-linux-decoding",
+    "title": "NVIDIA VA-API Ultra Direct Drops CUDA for Zero-Copy Linux Decoding",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T12:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nvidia-vaapi-driver-ultra-direct-drops-cuda-for-zero-copy-li.jpg",
+    "imageAlt": "Close-up of a discrete NVIDIA GeForce graphics card showing its circuit board and cooling assembly",
+    "excerpt": "The open-source nvidia-vaapi-driver UD-v0.0.1.alpha release bypasses CUDA, CUVID, and VDPAU to talk directly to NVIDIA Linux kernel modules, enabling zero-copy DMA-BUF decoding and Firefox sandbox support.",
+    "keyTakeaways": [
+      "Developer elFarto released nvidia-vaapi-driver UD-v0.0.1.alpha on December 30, 2026, replacing NVDEC and CUDA wrappers with direct calls to NVIDIA Linux kernel modules.",
+      "Zero-copy DMA-BUF decoding eliminates two frame copies per video frame, cutting VRAM overhead during 4K playback and multi-surface allocations.",
+      "Linux users can now run hardware video decoding inside Firefox's RDD sandbox without disabling browser security or installing CUDA, with Optimus multi-GPU support included."
+    ],
+    "body": [
+      "The maintainer behind the popular open-source nvidia-vaapi-driver project, known on GitHub as elFarto, released V0.0.1.alpha Ultra Direct Edition on December 30, 2026, completely removing CUDA, CUVID, and VDPAU library dependencies for hardware video decoding on Linux. Instead of translating VA-API calls through NVIDIA's proprietary NVDEC user-space libraries, the rewritten backend communicates directly with the NVIDIA kernel driver.",
+      "For Linux desktop users running GeForce GPUs, the architectural shift solves several long-standing browser and memory bottlenecks. Because the driver now decodes directly into DMA-BUF compatible memory where hardware and applications permit, it eliminates two memory copies per frame required by the previous NVDEC path, reducing VRAM pressure on 4K streams and apps that pre-allocate 32 decode surfaces.",
+      "The Ultra Direct Edition also restores full compatibility with Mozilla Firefox's Remote Data Decoder (RDD) sandbox, meaning users no longer have to weaken browser sandboxing to get GPU-accelerated playback. In addition, the new backend adds Optimus and multi-GPU support, allowing a system to decode video on an NVIDIA discrete card and display it on an Intel integrated GPU or a second NVIDIA GPU, with AMD display handoff expected to work once tested.",
+      "According to the release notes, elFarto built the new implementation from scratch by reverse engineering NVIDIA's VDPAU and NVDEC libraries with AI assistance. Because the driver relies on internal NVIDIA kernel interfaces that can change across releases, the maintainer emphasized that UD-v0.0.1.alpha is an early alpha and advised daily users to keep the previous stable driver on hand while submitting hardware traces via the built-in compatibility test suite.",
+      "Early testing has already covered NVIDIA's 470, 580, and 620 Linux driver branches with surprisingly few interface differences across generations. Hardware validation so far spans the GeForce GTX 760, GTX 1060, RTX 5070, and Intel HD 4600 hybrid setups, though older Fermi and Maxwell cards still have significant gaps ahead of broader testing."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Release: elFarto/nvidia-vaapi-driver UD-v0.0.1.alpha (Dec 30, 2026)",
+        "url": "https://github.com/elFarto/nvidia-vaapi-driver/releases/tag/UD-v0.0.1.alpha"
+      },
+      {
+        "label": "Phoronix: NVIDIA VA-API Driver Ultra Direct Edition Brings Zero-Copy Decoding, No CUDA (Dec 31, 2026)",
+        "url": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "nvidia-vaapi-driver Legacy NVDEC vs. Ultra Direct Edition",
+          "headers": [
+            "Capability",
+            "Previous NVDEC Backend",
+            "Ultra Direct (UD-v0.0.1.alpha)"
+          ],
+          "rows": [
+            [
+              "Driver Interface",
+              "NVDEC / CUVID / CUDA libraries",
+              "Direct NVIDIA kernel driver calls"
+            ],
+            [
+              "Frame Memory Path",
+              "Two copies per decoded frame",
+              "Zero-copy DMA-BUF decode"
+            ],
+            [
+              "Firefox RDD Sandbox",
+              "Required disabling RDD sandbox",
+              "Runs inside active RDD sandbox"
+            ],
+            [
+              "Optimus / Multi-GPU",
+              "Limited cross-GPU display",
+              "NVIDIA decode to Intel/NVIDIA display"
+            ],
+            [
+              "Tested Driver Branches",
+              "Standard proprietary stack",
+              "470, 580, and 620 Linux series"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Where the hardware and application allow it, we can now decode directly into DMA-BUF compatible memory, eliminating the two copies per frame required by the previous implementation.",
+          "attribution": "elFarto",
+          "role": "Maintainer, nvidia-vaapi-driver (UD-v0.0.1.alpha release notes)"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Henry Mühlpfordt, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:NVidia_GeForce_6600GT_AGP_with_GPU_2009-01-27.jpg"
+    }
+  },
+  {
+    "slug": "spacex-files-fcc-plan-for-605-satellite-lunarlink-moon-network",
+    "title": "SpaceX Files FCC Plan for 605-Satellite Lunarlink Moon Internet",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-31T12:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/spacex-files-fcc-plan-for-605-satellite-lunarlink-moon-netwo.jpg",
+    "imageAlt": "Lunar orbiter spacecraft positioned above the sunlit cratered surface of the Moon",
+    "excerpt": "SpaceX submitted FCC application SAT-LOA-20261228-00510 for Lunarlink, a 605-satellite lunar and cislunar constellation linking Moon missions back to Earth's Starlink network via optical lasers.",
+    "keyTakeaways": [
+      "SpaceX filed FCC application SAT-LOA-20261228-00510 to deploy 605 satellites: 288 in circular lunar orbits and 317 across cislunar space.",
+      "Lunarlink will use optical laser links to connect to Earth's Starlink constellation, paired with S-, Ku-, and Ka-band radio links for telemetry and user access.",
+      "SpaceX plans to launch the 5-year-lifespan satellites on Starship and dispose of defunct lunar orbiters via controlled impacts on designated lunar zones."
+    ],
+    "body": [
+      "SpaceX has filed a formal application with the US Federal Communications Commission, docket SAT-LOA-20261228-00510, seeking authorization to build and operate Lunarlink, a 605-satellite communications constellation designed to deliver high-speed internet and navigation support for Moon missions and lunar surface infrastructure.",
+      "According to the filing, the network splits into two distinct layers: 288 satellites placed in circular orbits around the Moon to cover the lunar surface, and 317 relay satellites distributed across cislunar space between Earth and the Moon to keep transit spacecraft continuously connected. The system is intended to serve both government exploration programs and commercial lunar operators.",
+      "Rather than relying exclusively on deep-space ground dishes on Earth, Lunarlink is designed to backhaul traffic through optical laser links directly into SpaceX's existing Earth-orbiting Starlink constellation. In its FCC submission, SpaceX requested radio frequency authorization covering S- and Ka-band telemetry, tracking, and control (TT&C) through Earth stations, plus Ku- and Ka-band links for in-orbit TT&C and user connectivity, while arguing that optical inter-satellite links fall outside FCC radio jurisdiction.",
+      "SpaceX plans to deploy the Lunarlink hardware aboard its reusable Starship launch system, which recently completed a test flight recovering both stages. Because the Moon lacks an atmosphere capable of burning up decommissioned spacecraft, SpaceX's orbital debris mitigation plan specifies a five-year operational lifespan for circular lunar orbiters, after which retired units will be deorbited into designated impact areas on the lunar surface.",
+      "The Lunarlink filing expands SpaceX's broader orbital communications roadmap following prior FCC approvals for space-based relay and compute initiatives. If authorized, Lunarlink would give future lunar rovers, landers, and crewed habitats continuous broadband and timing links modeled on Starlink's Earth-orbit architecture."
+    ],
+    "sources": [
+      {
+        "label": "FCC ICFS Application Summary: SAT-LOA-20261228-00510 (Space Exploration Holdings, LLC)",
+        "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261228-00510"
+      },
+      {
+        "label": "Tom's Hardware: SpaceX Reveals 605-Satellite Lunarlink Constellation (Dec 31, 2026)",
+        "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SpaceX Lunarlink FCC Filing Specifications (SAT-LOA-20261228-00510)",
+          "headers": [
+            "Parameter",
+            "Proposed Specification"
+          ],
+          "rows": [
+            [
+              "Total Constellation",
+              "605 satellites"
+            ],
+            [
+              "Lunar Orbit Layer",
+              "288 satellites in circular lunar orbits"
+            ],
+            [
+              "Cislunar Relay Layer",
+              "317 satellites between Earth and Moon"
+            ],
+            [
+              "Backhaul & RF Spectrum",
+              "Optical links to Starlink; S-, Ku-, Ka-band RF"
+            ],
+            [
+              "Launch Vehicle & Lifespan",
+              "Starship reusable rocket; 5-year service life"
+            ],
+            [
+              "End-of-Life Disposal",
+              "Controlled impact on designated lunar zones"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Building on the technologies used by Starlink to connect millions of people on Earth, Lunarlink will provide the communications backbone between the Earth and the Moon and enable high-speed connectivity anywhere on the lunar surface and in cislunar space.",
+          "attribution": "SpaceX",
+          "role": "Official Lunarlink announcement (Dec 29, 2026)"
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: NASA Goddard Photo and Video, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:LRO_is_%22Captured%22_by_the_Moon_(3654069170).jpg"
+    }
+  },
+  {
+    "slug": "trendforce-shows-ddr4-and-ddr5-spot-prices-slip-as-mlc-nand-falls",
+    "title": "TrendForce Data Shows DDR4 Spot Falling 1.8% as 128Gb NAND Drops 8%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2026-12-31T12:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/trendforce-shows-ddr4-and-ddr5-spot-prices-slip-as-mlc-nand-.jpg",
+    "imageAlt": "Pair of DDR4 desktop memory modules arranged on a flat surface",
+    "excerpt": "TrendForce's December 31 memory pricing update shows DDR4 16Gb spot chips down 1.82% and DDR5 16Gb down 1.38%, while PC SO-DIMM contract prices hold flat and 128Gb MLC NAND drops 7.97%.",
+    "keyTakeaways": [
+      "TrendForce's December 31, 2026 spot update shows DDR4 16Gb (2Gx8) 3200 falling 1.82% to $60.625 and DDR5 16Gb (2Gx8) 4800/5600 slipping 1.38% to $47.729.",
+      "PC DRAM SO-DIMM contract benchmarks held flat at 0.00% change, with DDR5 8GB at $165, DDR4 8GB at $170, and DDR4 16GB at $310.",
+      "NAND Flash contract prices fell across all MLC densities, led by a 7.97% drop in 128Gb MLC to $28.17 and a 5.86% decline in 256Gb TLC wafers."
+    ],
+    "body": [
+      "Spot memory prices closed out 2026 on a softer note across both DDR4 and DDR5 chips, according to TrendForce's December 31, 2026 DRAM price tracker. Benchmark DDR4 16Gb (2Gx8) 3200 chips fell 1.82% to a session average of $60.625, while mainstream DDR5 16Gb (2Gx8) 4800/5600 chips slipped 1.38% to $47.729, signaling cooling short-term spot demand after months of tight PC and server memory supply.",
+      "Smaller DDR4 densities followed the same downward trajectory on the spot market. DDR4 16Gb eTT dropped 0.88% to $9.838, DDR4 8Gb 3200 eased 0.53% to $37.40, and DDR4 8Gb eTT fell 0.73% to $4.10. Meanwhile, PC laptop module contract benchmarks held completely flat at 0.00% change, with DDR5 8GB SO-DIMMs steady at $165.00, DDR4 8GB SO-DIMMs at $170.00, and DDR4 16GB SO-DIMMs at $310.00.",
+      "Flash storage benchmarks show steeper downward pressure in TrendForce's latest NAND contract and wafer tables. Average contract prices for 128Gb 16Gx8 MLC NAND fell 7.97% to $28.17 (with the session low down 9.24% to $27.50), while 64Gb MLC dropped 6.71% to $21.95 and 32Gb MLC declined 4.11% to $17.46.",
+      "TLC wafer spot pricing also weakened, with 256Gb TLC wafers dropping 5.86% to $10.893 and 512Gb TLC wafers edging down 1.48% to $9.236. The divergence between flat-to-softer PC memory modules and falling NAND contract tiers mirrors broader consumer hardware inventory adjustments heading into the first quarter of 2027.",
+      "For PC builders and electronics buyers tracking component bills of materials after a volatile 2026 memory rally, stabilizing SO-DIMM contracts and falling NAND contract prices suggest retail SSD costs may soften earlier in 2027 than high-capacity DDR5 kits, even as AI server demand continues to absorb advanced wafer capacity."
+    ],
+    "sources": [
+      {
+        "label": "TrendForce DRAM Price Trends (Updated Dec 31, 2026)",
+        "url": "https://www.trendforce.com/price/dram/dram_contract"
+      },
+      {
+        "label": "TrendForce NAND Flash Price Trends",
+        "url": "https://www.trendforce.com/price/flash/flash_contract"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TrendForce Late-December 2026 DRAM and NAND Price Snapshot",
+          "headers": [
+            "Memory Benchmark",
+            "Market Type",
+            "Session / Avg Price",
+            "Change"
+          ],
+          "rows": [
+            [
+              "DDR4 16Gb (2Gx8) 3200",
+              "DRAM Spot",
+              "$60.625",
+              "-1.82%"
+            ],
+            [
+              "DDR5 16Gb (2Gx8) 4800/5600",
+              "DRAM Spot",
+              "$47.729",
+              "-1.38%"
+            ],
+            [
+              "DDR4 8Gb (1Gx8) 3200",
+              "DRAM Spot",
+              "$37.40",
+              "-0.53%"
+            ],
+            [
+              "DDR5 8GB SO-DIMM",
+              "DRAM Contract",
+              "$165.00",
+              "0.00%"
+            ],
+            [
+              "DDR4 16GB SO-DIMM",
+              "DRAM Contract",
+              "$310.00",
+              "0.00%"
+            ],
+            [
+              "NAND 128Gb 16Gx8 MLC",
+              "NAND Contract",
+              "$28.17",
+              "-7.97%"
+            ],
+            [
+              "NAND 64Gb 8Gx8 MLC",
+              "NAND Contract",
+              "$21.95",
+              "-6.71%"
+            ],
+            [
+              "256Gb TLC Wafer",
+              "NAND Wafer Spot",
+              "$10.893",
+              "-5.86%"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Bretwa, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2*8Go_DDR4_Corsair_-_2018-05-08.jpg"
+    }
+  },
+  {
+    "slug": "brazil-enacts-streaming-law-setting-local-quotas-and-3-percent-levy",
+    "title": "Brazil Enacts 10% Local Streaming Quota and 3% Tax Hitting Apple TV",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T12:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/brazil-enacts-streaming-law-setting-local-quotas-and-3-perce.jpg",
+    "imageAlt": "Apple TV streaming media set-top box hardware on a flat surface",
+    "excerpt": "President Lula signed Brazil's video-on-demand law on December 29, 2026, requiring streaming platforms to reach a 10% Brazilian catalog by 2032 and pay up to 3% of local gross revenue.",
+    "keyTakeaways": [
+      "Brazil's video-on-demand law takes effect on December 29, 2027 with a 2% Brazilian catalog floor, rising 1.6 percentage points annually to 10% in 2032.",
+      "Platforms earning R$96 million (~$17 million) or more in Brazil face a 3% gross revenue levy including ads, with up to 60% offsettable via independent Brazilian licensing.",
+      "The law directly hits Apple TV in its second-largest subscriber market, where Apple has yet to release a Brazilian original series or film."
+    ],
+    "body": [
+      "Brazilian President Luiz Inacio Lula da Silva signed the country's video-on-demand regulation into law on December 29, 2026, imposing binding local-content catalog quotas, homepage prominence mandates, and a tiered gross revenue levy on streaming platforms including Apple TV. The law carries direct operational weight for Apple, whose services chief Eddy Cue previously confirmed that Brazil is Apple TV's second-largest market by subscriber count despite the service not yet releasing a Brazilian original.",
+      "Starting December 29, 2027, every covered on-demand streaming catalog in Brazil must consist of at least 2% Brazilian shows and films. That minimum increases by 1.6 percentage points each year until reaching 10% in 2032, and at least half of the required local catalog must come from independent Brazilian producers. Brazil's national film agency, Ancine, still has to finalize the exact title-counting rules.",
+      "Under the text signed by Lula, quietly hosting Brazilian titles in the back of a library will not satisfy compliance. Platforms must actively surface Brazilian movies and series across search results, algorithmic recommendations, dedicated sections, and the main home screen shown to viewers in Brazil. Lula also vetoed a congressional carve-out that would have exempted services with more than 700 Brazilian titles, a loophole Brazil's Culture Ministry said 15 of the 20 platforms it reviewed would have cleared, though Congress can still vote on those vetoes.",
+      "Alongside catalog quotas, the legislation introduces a progressive tax on Brazilian gross revenue, including advertising income. Services generating R$96 million (about $17 million) or more per year in Brazil will pay 3%, platforms earning between R$4.8 million and R$96 million will pay 1.5%, and smaller operators below R$4.8 million are exempt. Companies can offset up to 60% of their levy by licensing independent Brazilian productions.",
+      "While the statute does not explicitly force Apple TV or rival platforms to finance original productions from scratch, the combination of a 10% catalog floor and a 60% tax-credit offset creates strong financial pressure to license or commission Brazilian content ahead of the December 2027 enforcement date."
+    ],
+    "sources": [
+      {
+        "label": "ANCINE (Gov.br): Lei que regula o video sob demanda no Brasil e sancionada",
+        "url": "https://www.gov.br/ancine/pt-br/assuntos/noticias/lei-que-regula-o-video-sob-demanda-no-brasil-e-sancionada"
+      },
+      {
+        "label": "Folha de S. Paulo: Lula sanciona PL do streaming com vetos a brechas na cota de conteudo nacional (Dec 29, 2026)",
+        "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/lula-sanciona-pl-do-streaming-com-vetos-a-brechas-na-cota-de-conteudo-nacional.shtml"
+      },
+      {
+        "label": "MacRumors: Apple TV's Second-Largest Market Gets New Local-Content Rules (Dec 31, 2026)",
+        "url": "https://www.macrumors.com/2026/12/31/apple-tv-new-local-content-rules/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Brazil Streaming Catalog Quota Schedule",
+          "items": [
+            {
+              "date": "Dec 29, 2026",
+              "title": "President Lula Signs Streaming Law",
+              "detail": "Law enacted with vetoes removing the 700-title exemption loophole; Ancine tasked with counting rules."
+            },
+            {
+              "date": "Dec 29, 2027",
+              "title": "2% Local Catalog Floor Begins",
+              "detail": "Platforms must host at least 2% Brazilian titles and surface them in search, home pages, and recommendations."
+            },
+            {
+              "date": "2028 to 2031",
+              "title": "Annual 1.6 Percentage Point Step-Ups",
+              "detail": "Required Brazilian catalog share rises steadily each year toward the full cap."
+            },
+            {
+              "date": "2032",
+              "title": "10% Local Content Mandate Reached",
+              "detail": "At least 50% of the required Brazilian catalog must come from independent local producers."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Brazil Streaming Gross Revenue Levy Tiers",
+          "headers": [
+            "Annual Brazil Gross Revenue",
+            "Levy Rate",
+            "Offset Allowance"
+          ],
+          "rows": [
+            [
+              "Under R$4.8 million",
+              "0.0%",
+              "Exempt"
+            ],
+            [
+              "R$4.8M to R$96M",
+              "1.5%",
+              "Up to 60% via independent licensing"
+            ],
+            [
+              "R$96M (~$17M) and above",
+              "3.0%",
+              "Up to 60% via independent licensing"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: Maurizio Pesce from Milan, Italia, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Tv_(12478148855).jpg"
+    }
+  },
+  {
     "slug": "us-imposes-15-percent-refined-copper-tariff-starting-january-1",
     "title": "White House Sets 15% Refined Copper Tariff Jan 1, Doubling to 30%",
     "category": "Tech Economics",
