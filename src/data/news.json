@@ -1,5 +1,307 @@
 [
   {
+    "slug": "virginia-declares-45-day-state-of-emergency-over-ai-cyberattacks",
+    "title": "Virginia Declares 45-Day State of Emergency Over AI Cyberattacks",
+    "category": "Device Security",
+    "publishedAt": "2026-12-31T21:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/virginia-declares-45-day-state-of-emergency-over-ai-cyberattacks.jpg",
+    "imageAlt": "Network switches mounted in a server rack with illuminated status LEDs",
+    "imageCredit": {
+      "text": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg"
+    },
+    "excerpt": "Virginia Governor Abigail Spanberger signed Executive Order 27 authorizing $12 million in emergency funding and activating the Virginia National Guard after holiday cyberattacks hit state social services and wildlife portals.",
+    "keyTakeaways": [
+      "Executive Order 27 declares a 45-day state of emergency across Virginia, unlocking up to $12 million in emergency funds and activating the Virginia National Guard for cyber defense.",
+      "State agencies can bypass standard procurement rules to acquire security tools and services quickly, and must report all cyber incidents to the Commonwealth's Cyber Center.",
+      "Attacks on December 24 and 25 struck the Virginia Department of Social Services (CommonHelp and VCMS) and third-party vendor Brandt Information Services, which hosts Go Outdoors Virginia.",
+      "Virginia becomes at least the fifth US state in December 2026 to declare a cyber emergency over AI-accelerated attacks, following Maryland, Missouri, Kansas, and Wyoming."
+    ],
+    "body": [
+      "Virginia Governor Abigail Spanberger signed Executive Order 27 on December 31, declaring a 45-day state of emergency in response to escalating cyberattacks targeting state agencies and critical public services. The order authorizes up to $12 million in emergency response funding and activates members of the Virginia National Guard to State Active Duty to assist with cybersecurity operations across the Commonwealth.",
+      "According to the governor's office and Executive Order 27, the emergency follows a wave of recent intrusions against Virginia infrastructure, including prior attacks on unemployment systems and a .NET-related intrusion affecting eight systems across four state agencies and an external vendor. Between December 24 and December 25, additional cyberattacks hit the Virginia Department of Social Services, disrupting applications including CommonHelp and the Virginia Case Management System, alongside an incident at third-party vendor Brandt Information Services, which hosts the Virginia Department of Wildlife Resources' Go Outdoors Virginia portal.",
+      "State officials directly cited the rapid advancement of artificial intelligence as a force multiplier behind the surge, noting in the December 31 release that global incident-response providers have recorded a 3,000 percent jump in emergency response calls since December 1, 2026. Under the 45-day declaration, Virginia agencies can waive certain state regulations, bypass normal procurement procedures to rapidly contract cybersecurity technology and incident responders, and request mutual aid from other states. All state agencies are also required to funnel cyber incident and threat reports through the Commonwealth's Cyber Center.",
+      "Virginia is at least the fifth US state in December 2026 to issue a cyber-related state of emergency amid automated, AI-assisted attack campaigns, joining Maryland, Missouri, Kansas, and Wyoming. Residents using Virginia state portals such as CommonHelp or Go Outdoors Virginia should watch for official agency notices regarding service restorations or account resets, and enable multi-factor authentication on government and financial accounts.",
+      "IT administrators and public-sector defenders tracking active enterprise exploitation campaigns can monitor federal remediation deadlines in the GadgetQuant CISA KEV vulnerability tracker."
+    ],
+    "sources": [
+      {
+        "label": "Office of the Governor of Virginia: Executive Order 27 (PDF, Dec 31, 2026)",
+        "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+      },
+      {
+        "label": "Office of Governor Abigail Spanberger: State of Emergency News Release (Dec 31, 2026)",
+        "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      },
+      {
+        "label": "BleepingComputer: Virginia declares state of emergency over escalating AI cyberattacks (Dec 31, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Virginia AI cyberattack emergency timeline",
+          "items": [
+            {
+              "date": "Dec 1, 2026",
+              "title": "Global incident-response calls surge 3,000%",
+              "detail": "Virginia's release cites a sharp spike in global emergency cyber response demand driven by automated AI attacks"
+            },
+            {
+              "date": "Dec 24-25, 2026",
+              "title": "Holiday attacks hit VDSS and Wildlife vendor",
+              "detail": "Incidents impact CommonHelp, Virginia Case Management System, and Brandt Information Services (Go Outdoors Virginia)"
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Governor Spanberger signs Executive Order 27",
+              "detail": "Unlocks $12M in emergency funds, activates Virginia National Guard, and waives procurement rules for 45 days"
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "This declaration ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services.",
+          "attribution": "Abigail Spanberger",
+          "role": "Governor of Virginia"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "sony-sues-us-government-in-trade-court-for-full-ieepa-tariff-refunds",
+    "title": "Sony Sues US Government for Full Hardware Tariff Refunds With Interest",
+    "category": "Devices & Gaming",
+    "publishedAt": "2026-12-31T21:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/sony-sues-us-government-in-trade-court-for-full-ieepa-tariff-refunds.jpg",
+    "imageAlt": "Aerial view of intermodal cargo containers and cranes at the Port of Miami container terminal",
+    "imageCredit": {
+      "text": "Photo: James R. Tourtellotte, U.S. Customs and Border Protection, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg"
+    },
+    "excerpt": "Sony Interactive Entertainment and sister divisions sued the US government and Customs and Border Protection in the Court of International Trade on December 28 to compel full repayment of struck-down emergency import duties.",
+    "keyTakeaways": [
+      "Sony Interactive Entertainment LLC and affiliated Sony divisions filed suit in the US Court of International Trade on December 28 against the US government and Customs and Border Protection.",
+      "The complaint seeks full repayment with interest of import duties paid under emergency tariffs that the US Supreme Court struck down earlier in 2026.",
+      "Sony raised US PlayStation 5 prices by $50 in August 2025 citing economic pressures, and has stated tariff refunds will not be passed back to console buyers.",
+      "The trade court filing arrives days after a federal judge dismissed a PlayStation consumer class action seeking a share of Sony's estimated $508 million tariff refund."
+    ],
+    "body": [
+      "Sony Interactive Entertainment LLC and affiliated US divisions filed a lawsuit against the federal government in the United States Court of International Trade on December 28, 2026, demanding the prompt and full return of import duties paid under emergency tariffs struck down earlier this year. The complaint, docketed as Sony Interactive Entertainment LLC et al v. United States of America et al (No. 1:2026cv06156), names the United States, U.S. Customs and Border Protection (CBP), and CBP Commissioner Rodney S. Scott as defendants, as reported by IGN and Kotaku.",
+      "The dispute stems from emergency import tariffs enacted under the International Emergency Economic Powers Act (IEEPA) in 2025, under which CBP collected roughly $166 billion in duties and deposits across US importers. After the US Supreme Court ruled those emergency tariffs unconstitutional in early 2026, federal agencies began a slow refund process. In its court filing, Sony argued that the government has not yet repaid all duties owed and warned that officials could attempt to restrict payouts based on technical criteria such as entry date, liquidation status, or protest status.",
+      "Sony is seeking a court order guaranteeing full repayment of every IEEPA duty it paid as an importer of record, plus accrued interest. The console maker is not the first gaming company to challenge the administration in trade court over the 2025 tariff rollout: Nintendo filed a similar legal action in March 2026 after the duties disrupted its US Switch 2 preorder schedule.",
+      "For PlayStation buyers, the lawsuit underscores a sharp divide between corporate duty recoveries and retail console pricing. Sony raised the US retail price of the PlayStation 5 by $50 in August 2025, citing a challenging economic environment. On December 19, 2026, a federal judge dismissed a consumer class-action lawsuit attempting to force Sony to share its anticipated $508 million tariff refund windfall with console buyers, ruling that customers who purchased hardware at advertised retail prices have no legal claim to corporate tariff repayments.",
+      "Console shoppers weighing hardware purchases amid shifting import costs and memory pricing can compare lifetime platform and accessory costs using GadgetQuant's hardware value calculators."
+    ],
+    "sources": [
+      {
+        "label": "IGN: Sony Sues US Government to Get Full Tariff Refund Back (Dec 31, 2026)",
+        "url": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Sony US tariff and PlayStation pricing timeline",
+          "items": [
+            {
+              "date": "Aug 2025",
+              "title": "Sony raises US PlayStation 5 price by $50",
+              "detail": "Company cites challenging economic environment following US emergency import tariffs"
+            },
+            {
+              "date": "Early 2026",
+              "title": "Supreme Court strikes down IEEPA tariffs",
+              "detail": "Ruling invalidates emergency duties totaling roughly $166B collected by US Customs"
+            },
+            {
+              "date": "Dec 19, 2026",
+              "title": "Judge dismisses PS5 consumer class action",
+              "detail": "Federal court rules console buyers have no legal claim to Sony's estimated $508M tariff refunds"
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Sony sues US government in Trade Court",
+              "detail": "Complaint demands full IEEPA tariff repayment with interest without liquidation or entry-date limits"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "free-second-seat-tool-lets-two-players-share-one-windows-11-gaming-pc",
+    "title": "Free Second Seat Tool Lets Two Players Share One Windows 11 Gaming PC",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T21:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/free-second-seat-tool-lets-two-players-share-one-windows-11-gaming-pc.jpg",
+    "imageAlt": "Compact mechanical gaming keyboard with illuminated RGB keys on a desk",
+    "imageCredit": {
+      "text": "Photo: FASTILY, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Corsair_K65_1_2017-01-01.jpg"
+    },
+    "excerpt": "An open-source Windows 11 utility called Second Seat lets two users run independent desktops and games simultaneously on a single GPU using native Windows child sessions, shared GPU textures, and 38 ms piped audio.",
+    "keyTakeaways": [
+      "Second Seat (github.com/cziberpv/second-seat) is a free, open-source ~1,700-line Windows 11 utility enabling two simultaneous gaming seats on one PC with a single GPU.",
+      "It uses Windows' built-in Child Sessions API (WTSEnableChildSessions) without patching termsrv.dll or installing custom third-party display drivers.",
+      "In developer testing on a Ryzen 7 3700X and 250 W RTX 3080 Ti, two World of Warcraft clients ran for 2 hours 20 minutes with a 87 fps median at 1440p on the second seat.",
+      "Requires Windows 11 Build 26300.9974 or newer (with KB5132061) to sign in a separate user account; unsigned binaries and kernel anti-cheat compatibility remain key caveats."
+    ],
+    "body": [
+      "A free, open-source utility called Second Seat now lets two people game or work independently on a single Windows 11 PC using just one graphics card, without paying for commercial multiseat software or patching protected system files. Published on GitHub by developer cziberpv and highlighted by Windows Central on December 31, the roughly 1,700-line project combines native Windows components to give a second user their own monitor, keyboard, mouse, audio output, and Windows account.",
+      "Unlike older multiseat hacks that modify termsrv.dll or rely on sluggish virtual display drivers, Second Seat uses Windows' native Child Sessions feature (WTSEnableChildSessions), which has existed since Windows 8. Because a local Remote Desktop connection is fast enough for login and input but too slow for 3D gaming and sound, the tool routes video and audio around RDP: Desktop Duplication captures the child session's frames into a shared keyed-mutex GPU texture displayed in a borderless window on the second monitor so frames never leave the graphics card, while WASAPI loopback streams audio over a named pipe in 10 ms chunks at roughly 38 ms latency instead of RDP's typical 300 ms.",
+      "To isolate controls without triggering injected-input flags, Second Seat binds the second user's mouse and keyboard to Windows' built-in umpass.inf passthrough driver and reads their raw HID reports directly, preserving relative mouse movement for 3D camera control at a measured 0.4 ms median latency. In December 2026 benchmarks on a Ryzen 7 3700X and an RTX 3080 Ti power-limited to 250 W, the developer ran two World of Warcraft clients simultaneously for 2 hours and 20 minutes, holding a median 87 fps (59 fps 5% low) at 2560x1440 on the second monitor, and a median 101 fps in Factorio over an hour.",
+      "The project documents several hard limits for PC owners considering a trial. Windows allows only one active child session per machine, so Second Seat supports at most two users, and signing in a second account requires Windows 11 Build 26300.9974 or later (after update KB5132061; earlier Build 26300.9457 dropped cross-user logons with error 0x80070005). Gamepads and precision touchpads are not passed through, Bluetooth peripherals remain experimental, and games can detect the remote session flag (SM_REMOTESESSION), meaning titles with kernel-level anti-cheat remain untested and could block or flag multi-session play.",
+      "Because the initial release binaries are unsigned, Windows SmartScreen and Defender may flag the installer unless users compile from source on GitHub. PC builders sizing a single GPU and power supply for dual-monitor or shared-rig gaming can estimate total system draw with the GadgetQuant PSU wattage calculator."
+    ],
+    "sources": [
+      {
+        "label": "GitHub: cziberpv/second-seat Repository and Benchmarks (Dec 2026)",
+        "url": "https://github.com/cziberpv/second-seat"
+      },
+      {
+        "label": "GitHub: cziberpv/second-seat Technical Findings (FINDINGS.md)",
+        "url": "https://github.com/cziberpv/second-seat/blob/main/FINDINGS.md"
+      },
+      {
+        "label": "Windows Central: Second Seat lets two people share one Windows gaming PC (Dec 31, 2026)",
+        "url": "https://www.windowscentral.com/gaming/pc-gaming/windows-11-second-seat-gaming-tool"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Second Seat architecture and measured performance (Ryzen 7 3700X + RTX 3080 Ti)",
+          "headers": [
+            "Subsystem / Benchmark",
+            "Mechanism / Measured Result",
+            "Key Requirement or Note"
+          ],
+          "rows": [
+            [
+              "Session layer",
+              "WTSEnableChildSessions + FreeRDP",
+              "No termsrv.dll patch; max 2 seats"
+            ],
+            [
+              "Video path",
+              "Desktop Duplication shared GPU texture",
+              "Frames stay on single GPU"
+            ],
+            [
+              "WoW 1440p (2 clients)",
+              "87 fps median / 59 fps 5% low",
+              "2h 20m run, 0 disconnects"
+            ],
+            [
+              "Factorio (2nd seat)",
+              "101 fps median",
+              "1-hour test run"
+            ],
+            [
+              "HID input / Audio",
+              "0.4 ms input / 38 ms WASAPI pipe",
+              "umpass.inf driver; ~300 ms via RDP"
+            ],
+            [
+              "Minimum OS build",
+              "Windows 11 26300.9974+ (KB5132061)",
+              "2nd account requires password"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "us-enacts-15-year-ban-on-chinese-connected-vehicles-and-auto-software",
+    "title": "US Enacts 15-Year Ban on Chinese Connected Vehicles and Auto Software",
+    "category": "Tech Economics",
+    "publishedAt": "2026-12-31T21:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/us-enacts-15-year-ban-on-chinese-connected-vehicles-and-auto-software.jpg",
+    "imageAlt": "Black BYD Atto 3 electric crossover vehicle driving on a city street",
+    "imageCredit": {
+      "text": "Photo: S5A-0043, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Private_BYD_Atto_3_SD7710S_2024-07-21.jpg"
+    },
+    "excerpt": "President Donald Trump signed H.R. 8730, the Connected Vehicle Security Act of 2026, into law on December 30, barring Chinese-linked connected cars, EVs, and core vehicle software from the US market for at least 15 years.",
+    "keyTakeaways": [
+      "President Trump signed H.R. 8730, the Connected Vehicle Security Act of 2026, on December 30 after it passed the House 405-7 and cleared the Senate unanimously.",
+      "The statute prohibits importing, manufacturing, or selling connected motor vehicles and associated hardware or software controlled by or originating in China, Russia, Iran, or North Korea.",
+      "The core ban runs for at least 15 years and can be extended by the Commerce Department in five-year increments following national security reviews.",
+      "Enforcement falls under the Commerce Department's Bureau of Industry and Security (BIS), with phased hardware supply-chain windows for automakers."
+    ],
+    "body": [
+      "President Donald Trump signed H.R. 8730, the Connected Vehicle Security Act of 2026, into law on December 30, 2026, locking in a 15-year federal ban on Chinese-linked connected vehicles and core automotive software in the United States. The White House confirmed the signing in a December briefing statement covering seven newly enacted congressional bills, following overwhelming bipartisan passage in both chambers.",
+      "Led in the House by Select Committee on China Chairman John Moolenaar (R-MI) and Rep. Debbie Dingell (D-MI), H.R. 8730 prohibits the importation, manufacture, sale, or introduction into US interstate commerce of connected motor vehicles, as well as related connectivity hardware and software, controlled by or originating in designated foreign adversaries including China, Russia, Iran, and North Korea. The 15-year statutory restriction extends into the early 2040s, and authorizes the Secretary of Commerce to renew the prohibition in five-year increments following national security reviews.",
+      "Lawmakers framed the measure around two twin priorities: blocking foreign adversaries from harvesting geolocation, camera, and driver data or remotely disabling internet-connected cars on US roads, and shielding domestic automakers from lower-cost Chinese electric vehicles. Enforcement will be administered by the Commerce Department's Bureau of Industry and Security (BIS), with steep civil penalties for violations and phased compliance windows for automotive hardware supply chains and minority foreign-ownership thresholds.",
+      "The enactment effectively closes the US consumer market to Chinese EV makers such as BYD and Xiaomi for the foreseeable future, even as those brands expand aggressively across Europe, Southeast Asia, and Latin America. Beijing's Ministry of Foreign Affairs condemned the legislation as economic protectionism and an overextension of national security rules, signaling ongoing friction across global automotive semiconductor and battery supply chains.",
+      "Consumers and analysts tracking how tariffs, export controls, and domestic manufacturing mandates reshape hardware and EV economics can follow quarterly filings and margin shifts in GadgetQuant's tech economics coverage."
+    ],
+    "sources": [
+      {
+        "label": "The White House: President Trump Signed 7 Congressional Bills Into Law (Dec 30, 2026)",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      },
+      {
+        "label": "House Select Committee on China: President Trump Signs Ban on Chinese Vehicles (Dec 30, 2026)",
+        "url": "https://chinaselectcommittee.house.gov/media/press-releases/president-trump-drives-american-national-security-forward-signs-ban-on-chinese-vehicles"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Connected Vehicle Security Act (H.R. 8730) enactment timeline",
+          "items": [
+            {
+              "date": "May 11, 2026",
+              "title": "Bipartisan bill introduced in House",
+              "detail": "Reps. John Moolenaar (R-MI) and Debbie Dingell (D-MI) introduce H.R. 8730"
+            },
+            {
+              "date": "Dec 9, 2026",
+              "title": "Initial House passage",
+              "detail": "Legislation clears the House of Representatives and advances to the Senate"
+            },
+            {
+              "date": "Dec 16-17, 2026",
+              "title": "Unanimous Senate vote and 405-7 House concurrence",
+              "detail": "Senate passes amended text by unanimous consent; House approves final version 405-7"
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Signed into federal law",
+              "detail": "President Trump signs H.R. 8730, enacting a 15-year ban extendable in 5-year increments"
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "This new law stops China from attacking our auto industry and it defends America's national security, consumer data, and the future of American manufacturing.",
+          "attribution": "Rep. John Moolenaar",
+          "role": "Chairman, House Select Committee on China"
+        }
+      }
+    ]
+  },
+  {
     "slug": "d0wnp0ur-ios-27-exploit-kit-targets-350-million-unpatched-iphones",
     "title": "Hackers Test d0wnp0ur Safari Exploit Putting 350M iPhones at Risk",
     "category": "Device Security",
