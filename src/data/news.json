@@ -1,5 +1,141 @@
 [
   {
+    "slug": "grok-5-beta-beats-rivals-on-spacex-tests-trails-claude-on-overall-index",
+    "title": "Grok 5 Beta Beats Rivals on SpaceX Tests, Trails Claude on Overall Index",
+    "category": "OS & Software",
+    "publishedAt": "2026-12-31T22:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/grok-5-beta-beats-rivals-on-spacex-tests-trails-claude-on-ov.jpg",
+    "imageAlt": "Grok 5's computer-generated render of a Starship booster's 33 engines firing at dusk",
+    "imageCredit": {
+      "text": "Image: SpaceX Super Intelligence (rendered by Grok 5)",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    "excerpt": "SpaceX Super Intelligence opened a Grok 5 beta with half-price API access. Its own chart shows Grok 5 leading on Tesla and SpaceX engineering tests but behind Claude Opus 5.6 and GPT-6.3 Astra on the Artificial Analysis index.",
+    "keyTakeaways": [
+      "Grok 5 launched in beta on Dec. 31. Developers apply to join, and API prices are 50% off with higher usage limits during the beta.",
+      "On the Artificial Analysis Intelligence Index, SpaceX's own chart puts Grok 5 at 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61) and just ahead of Gemini 4 Neon (59).",
+      "Grok 5 leads on Tesla's firmware benchmark and SpaceX's rocket-guidance tests, and SpaceX says it often costs less than half as much per task as rival models."
+    ],
+    "body": [
+      "SpaceX Super Intelligence, the AI business that was xAI (its old x.ai address now redirects to the new site), launched Grok 5 in beta on Dec. 31. It calls the model its new frontier model for coding, engineering and knowledge work. Access is by application for now. During the beta, API prices are cut by 50% and usage limits are substantially higher for developers who agree to share feedback.",
+      "The headline claim is narrow. SpaceX says Grok 5 \"exceeds all publicly available models\" on real-world SpaceX and Tesla engineering benchmarks. Its own comparison chart tells a more mixed story on broader tests.",
+      "## Where Grok 5 leads and where it trails",
+      "On version 5.1.1 of the Artificial Analysis Intelligence Index, a composite of independent evaluations, SpaceX lists Grok 5 Beta at 60. That puts it behind Anthropic's Claude Opus 5.6 at 65 and OpenAI's GPT-6.3 Astra at 61, just ahead of Google's Gemini 4 Neon at 59, and far above its predecessor Grok 4.7 at 34. Grok 5 also trails Claude Opus 5.6 on Terminal-Bench 4.1 (67.7% vs. 73.7%) and on the HLE-Diamond reasoning test (60.2% vs. 75.9%).",
+      "Grok 5 does best on tests built around SpaceX and Tesla work. It scored 85.3% on TeslaBench, which asks a model to do the job of a Tesla engineer working on embedded vehicle and Optimus robot software, ahead of every rival listed. On a SpaceX suite of rocket guidance, navigation and control problems, it scored 94.8%, against 33.1% for Grok 4.7. On the CodeBench 4.1 coding test it is level with GPT-6.3 Astra, at 67.5% versus 67.7%. All of these figures come from the company and have not been independently reproduced.",
+      "## Price is the pitch",
+      "SpaceX leans hardest on cost. On CodeBench 4.1, it puts Grok 5's cost per task at $4.27, against $15.62 for Claude Opus 5.6. On Artificial Analysis's Briefcase test of professional knowledge work, Grok 5 costs $7.93 per task, compared with $17.58 for GPT-6.3 Astra and $22.29 for Claude Opus 5.6. Those prices come before the beta's 50% discount.",
+      "Inside the company's Grok Bot agent, Grok 5 is about 25% to 40% faster per turn than before, and the first reply arrives about 60% sooner. SpaceX says user satisfaction is on par with other frontier models rather than ahead of them.",
+      "## How it was built",
+      "Grok 5 is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens. It is the first model on the company's new C++ training stack, and it was trained on 220,000 Nvidia GPUs in 11 days, using Nvidia's GB300 NVL72 rack systems. SpaceX says its next model is already in training.",
+      "The launch post also shows demos the model built, including a playable rebuild of more than 45,000 Manhattan buildings, a browser racing game set in San Francisco, and the Starship engine render used as this story's cover.",
+      "## Why it matters",
+      "For developers, the beta is a cheap way to test a model that may be strongest on embedded, firmware and engineering code. For everyone else, the scores show Grok 5 has closed most of the gap with the leaders but has not passed Claude or GPT on broad tests. Independent results from Artificial Analysis and other benchmark groups will show whether the company's numbers hold up. Grok 5 arrives two weeks after reports that SpaceX is designing its own AI chip with Broadcom: /news/spacex-designing-ai-chip-with-broadcom-made-by-tsmc-by-mid-2028/"
+    ],
+    "sources": [
+      {
+        "label": "SpaceX Super Intelligence: Introducing Grok 5",
+        "url": "https://spacexsi.com/news/grok-5"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Selected scores from SpaceX's Grok 5 launch chart (company-reported, highest reasoning settings)",
+          "headers": [
+            "Benchmark",
+            "Grok 5 Beta",
+            "Claude Opus 5.6",
+            "GPT-6.3 Astra",
+            "Gemini 4 Neon"
+          ],
+          "rows": [
+            [
+              "Artificial Analysis Intelligence Index v5.1.1",
+              "60",
+              "65",
+              "61",
+              "59"
+            ],
+            [
+              "CodeBench 4.1 (coding)",
+              "67.5%",
+              "63.9%",
+              "67.7%",
+              "65.4%"
+            ],
+            [
+              "TeslaBench (vehicle firmware)",
+              "85.3%",
+              "82.7%",
+              "82.0%",
+              "81.0%"
+            ],
+            [
+              "Terminal-Bench 4.1",
+              "67.7%",
+              "73.7%",
+              "66.2%",
+              "65.2%"
+            ],
+            [
+              "HLE-Diamond (reasoning)",
+              "60.2%",
+              "75.9%",
+              "73.9%",
+              "71.3%"
+            ],
+            [
+              "APEX-Agents (knowledge work)",
+              "84.0%",
+              "n/a",
+              "79.9%",
+              "82.9%"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "chart": {
+          "type": "hbar",
+          "title": "Cost per task on Artificial Analysis Briefcase (US dollars)",
+          "categories": [
+            "Claude Fable 5.2",
+            "Claude Opus 5.6",
+            "GPT-6.3 Astra",
+            "Grok 5 Beta"
+          ],
+          "series": [
+            {
+              "name": "Cost per task",
+              "data": [
+                59.95,
+                22.29,
+                17.58,
+                7.93
+              ]
+            }
+          ],
+          "y_axis_format": "$",
+          "footnote": "Source: SpaceX Super Intelligence, Grok 5 launch post, Dec. 31, 2026. Before the 50% beta discount."
+        }
+      },
+      {
+        "after": 10,
+        "figure": {
+          "alt": "Grok 5's computer-generated rebuild of a museum hall with dinosaur skeletons beneath a coffered ceiling",
+          "caption": "An interior from Grok 5's playable rebuild of more than 45,000 Manhattan buildings, one of the launch demos.",
+          "source": "SpaceX Super Intelligence",
+          "sourceUrl": "https://spacexsi.com/news/grok-5",
+          "src": "/images/news/fig/grok-5-beta-beats-rivals-on-spacex-tests-trails-claude-on-ov-1.jpg"
+        }
+      }
+    ]
+  },
+  {
     "slug": "virginia-declares-45-day-state-of-emergency-over-ai-cyberattacks",
     "title": "Virginia Declares 45-Day State of Emergency Over AI Cyberattacks",
     "category": "Device Security",
