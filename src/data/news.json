@@ -1,5 +1,81 @@
 [
   {
+    "slug": "free-librecodec-pack-adds-hevc-heic-and-av1-playback-to-windows-own-apps",
+    "title": "Free LibreCodec Pack Adds HEVC, HEIC and AV1 Playback to Windows' Own Apps",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T16:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/free-librecodec-pack-adds-hevc-heic-and-av1-playback-to-wind.jpg",
+    "imageAlt": "Dark grey laptop on a wooden living-room table playing a video of a mountain lake at sunrise",
+    "excerpt": "LibreCodec, a new MIT-licensed codec pack, plugs FFmpeg and other open-source decoders into Windows so Media Player, Photos and Explorer can open HEVC, HEIC, AV1 and hundreds of other formats. It is unsigned and now updates itself daily.",
+    "keyTakeaways": [
+      "LibreCodec hooks FFmpeg, dav1d and libjxl into Windows Media Foundation and the Windows Imaging Component, so Windows 11's Media Player, Photos, Explorer thumbnails and Firefox can open formats Windows lacks.",
+      "Its developer says Windows 11's media engine plays 3,875 of 3,912 files from FFmpeg's sample collection with version 0.15.0, against 985 without it.",
+      "The installer is not code-signed yet, and since 0.15.0 it checks GitHub daily and installs new versions with system rights unless you turn that off."
+    ],
+    "body": [
+      "Opening an iPhone's HEIC photo or an HEVC video on a Windows PC often ends with an error or a prompt to buy Microsoft's HEVC Video Extensions from the Store. LibreCodec, a free open-source pack that appeared on GitHub in late December, aims to remove that step. It teaches Windows 10 and 11 to open HEVC, HEIC, AV1, JPEG XL, ProRes, Dolby Digital, DTS and hundreds of older formats in the apps that are already installed.",
+      "LibreCodec is not a player. It wraps FFmpeg, the dav1d AV1 decoder, libjxl and several smaller libraries as Windows Media Foundation and Windows Imaging Component decoders, the system interfaces Windows apps use to read audio, video and images. Once it is installed, Windows 11's Media Player, Photos, File Explorer thumbnails, Firefox and other apps that rely on Windows can open those files. The project says it only takes over a file when Windows would otherwise fail, and that uninstalling it leaves nothing behind.",
+      "Its developer, who publishes as tiadiff, released version 0.15.0 on Dec. 29 under the MIT license. The main download had been fetched about 1,600 times by Jan. 1, according to GitHub's release counter. Tom's Hardware reported on the project on Jan. 1.",
+      "## How much more it opens",
+      "The project tested Windows 11's media engine against 3,912 video and audio files from FFmpeg's sample collection, many of them files users sent to FFmpeg's developers because something was wrong with them. Windows alone played 985. With LibreCodec 0.14.0 it played 3,094, and with 0.15.0 it played 3,875. The developer says almost all of the rest are damaged, copy-protected or not media at all.",
+      "For pictures, the project says only seven of 466 HEIC and AVIF test images, all deliberately broken, stayed closed. HEVC, AV1, VP9, MPEG-2, VC-1 and H.264 are decoded on the graphics card when it supports them and on the processor otherwise. LibreCodec needs 64-bit Windows 11, or Windows 10 version 1809 or later, on an Intel or AMD processor; Arm PCs are not supported.",
+      "## What you are trusting",
+      "The installer is not code-signed yet, so Windows warns before running it, and Smart App Control blocks it outright where it is turned on. Each release is built by GitHub Actions from the tagged source code, and GitHub attestations let users verify that with the gh attestation verify command. The project says Microsoft Defender scans every version before it is published.",
+      "Version 0.15.0 also added silent automatic updates. Once a day a scheduled task running with system rights checks the project's latest GitHub release, verifies its SHA-256 checksum and installs it without prompts. The project's own architecture notes are blunt about the trade-off: whoever can publish a release in that repository can run a program on every PC with LibreCodec installed, and the checksums only prove a download is complete. Users can switch updates off with lcctl update --automatic off, and businesses can install with --no-updates. A tampered release of a different tool caused exactly this kind of exposure on New Year's Day, as /news/projectdiscovery-says-its-own-ai-red-team-pushed-a-stealer-into-nuclei/",
+      "Installation takes a downloaded ZIP and install.cmd, a one-line PowerShell script or the Scoop package manager. Apps with their own decoders, such as VLC and most browsers, do not need it. Dedicated players are still better for subtitle styling and chapter navigation."
+    ],
+    "sources": [
+      {
+        "label": "LibreCodec on GitHub (README and installation)",
+        "url": "https://github.com/tiadiff/librecodecs-HEVC_HEIC_AV1_MPEG2_DTS"
+      },
+      {
+        "label": "LibreCodec 0.15.0 release notes",
+        "url": "https://github.com/tiadiff/librecodecs-HEVC_HEIC_AV1_MPEG2_DTS/releases/tag/v0.15.0"
+      },
+      {
+        "label": "LibreCodec architecture notes: updates",
+        "url": "https://github.com/tiadiff/librecodecs-HEVC_HEIC_AV1_MPEG2_DTS/blob/main/docs/architecture.md#updates"
+      },
+      {
+        "label": "LibreCodec code signing policy",
+        "url": "https://github.com/tiadiff/librecodecs-HEVC_HEIC_AV1_MPEG2_DTS/blob/main/docs/code-signing.md"
+      },
+      {
+        "label": "Tom's Hardware: LibreCodec adds free native Windows support for HEVC and AV1",
+        "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "Files from FFmpeg's 3,912-file sample collection played by Windows 11's media engine",
+          "categories": [
+            "LibreCodec 0.15.0",
+            "LibreCodec 0.14.0",
+            "Windows alone"
+          ],
+          "series": [
+            {
+              "name": "Files played",
+              "data": [
+                3875,
+                3094,
+                985
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Developer-reported test of 3,912 FFmpeg sample files. Source: LibreCodec 0.15.0 release notes."
+        }
+      }
+    ]
+  },
+  {
     "slug": "oregon-hb-4144-lithium-battery-trash-ban-takes-effect-with-500-fine",
     "title": "Oregon Bans Lithium Batteries in Household Trash With $500 Fine",
     "category": "Battery Safety",
