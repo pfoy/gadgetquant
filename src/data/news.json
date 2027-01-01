@@ -1,5 +1,332 @@
 [
   {
+    "slug": "zapier-breach-exposes-customer-records-and-hardcoded-zap-api-keys",
+    "title": "Zapier Breach Exposes Customer Records and Hardcoded Zap API Keys",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T12:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/zapier-breach-exposes-customer-records-and-hardcoded-zap-api-keys.jpg",
+    "imageAlt": "Rows of enterprise server racks and network cabling inside a data center",
+    "imageCredit": {
+      "text": "Photo: Indrajit Das, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
+    },
+    "excerpt": "Zapier disclosed that an attacker used a compromised employee account to query its internal Looker analytics tool between March 30 and July 27, 2026, exposing customer metadata and plain-text API keys hardcoded into Zap steps.",
+    "keyTakeaways": [
+      "An unauthorized third party accessed Zapier's internal Looker analytics platform via a compromised team member account between March 30 and July 27, 2026.",
+      "Queried datasets included customer names, email addresses, password hashes, a subset of customer support tickets, and Zap workflow configuration data.",
+      "Zapier warns customers to treat any API keys, bearer tokens, authorization headers, or passwords pasted directly into Webhooks, Code by Zapier, or URLs as exposed.",
+      "Credentials stored inside Zapier's encrypted standard App Connections showed no evidence of exposure, and Zapier released a credential cleanup tool to help users audit workflows."
+    ],
+    "body": [
+      "Zapier disclosed a nearly four-month security breach on December 31, 2026, confirming that an unauthorized third party used a compromised employee account to access Looker, the company's internal analytics tool. Between March 30 and July 27, 2026, the intruder leveraged the account's existing permissions to query customer records and Zap workflow configuration data before Zapier detected the activity, suspended the account, and revoked active sessions.",
+      "According to Zapier's December 31 security bulletin, the unauthorized queries reached customer names, email addresses, hashed passwords, and a subset of customer support ticket contents. Zapier stated that its forensic investigation found no evidence that the attacker logged directly into individual customer accounts or captured live data payloads processed during active Zap runs.",
+      "The sharpest operational risk hits users and developers who pasted secrets directly into workflow configurations rather than using Zapier's encrypted credential vault. Any API keys, bearer tokens, authorization headers, or passwords entered in plain text inside Webhooks steps, Code by Zapier steps (including the StoreClient utility), or custom URLs were stored as part of Zap configuration data. Because Zapier cannot confirm which individual values were retained, the company advises treating all hardcoded step credentials as exposed.",
+      "By contrast, Zapier reported no evidence of exposure for credentials managed through its standard App Connections, including official app integrations, API by Zapier, and private apps. Those secrets live in an encrypted credential store designed to remain unreadable outside authorized workflow execution, meaning users do not need to rotate standard App Connection tokens unless the identical key was also pasted manually into a Zap step.",
+      "Zapier said it has enforced single sign-on and multi-factor authentication without exceptions across its internal analytics tools and launched a dedicated credential cleanup tool to help organizations locate hardcoded secrets across active, paused, and deleted workflows. Teams relying on automated cloud integrations should audit their Zaps immediately, rotate any exposed third-party keys at the source provider, and monitor GadgetQuant's Device Security coverage for related SaaS credential advisories."
+    ],
+    "sources": [
+      {
+        "label": "Zapier Security Bulletin (Dec 31, 2026): Unauthorized access to internal analytics tool",
+        "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Zapier Looker Breach and Disclosure Timeline",
+          "items": [
+            {
+              "date": "Mar 30, 2026",
+              "title": "Unauthorized Looker access begins",
+              "detail": "Attacker uses a compromised Zapier employee account to query customer records and Zap configuration data."
+            },
+            {
+              "date": "Jul 27, 2026",
+              "title": "Unauthorized query window ends",
+              "detail": "End of the four-month window identified by Zapier's forensic review; compromised access disabled and sessions revoked."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Public bulletin and cleanup tool released",
+              "detail": "At 2:15 PM PT, Zapier publishes its security bulletin, notifies affected organizations, and ships its credential cleanup tool."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Zapier Incident Exposure Scope by Data Category (Dec 31, 2026 Bulletin)",
+          "headers": [
+            "Data Category",
+            "Exposure Status",
+            "Recommended Action"
+          ],
+          "rows": [
+            [
+              "Plain-text keys in Webhooks / Code steps",
+              "Potentially exposed",
+              "Rotate immediately at provider"
+            ],
+            [
+              "Standard App Connections & Private Apps",
+              "No evidence of exposure",
+              "No rotation unless also hardcoded"
+            ],
+            [
+              "Names, emails, password hashes, tickets",
+              "Unauthorized queries confirmed",
+              "Watch for direct Zapier notice"
+            ],
+            [
+              "Live Zap execution payloads & logins",
+              "No evidence of exposure",
+              "Continue standard MFA hygiene"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "windows-11-january-2027-update-blocks-external-refs-usb-drives",
+    "title": "Microsoft Blocks External ReFS USB Drives in Windows 11 January Update",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T12:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/windows-11-january-2027-update-blocks-external-refs-usb-drives.jpg",
+    "imageAlt": "USB hubs and external cables connected to multiple storage devices",
+    "imageCredit": {
+      "text": "Photo: User:Mattes, Public domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:4_USB_hubs_connected_to_several_devices.JPG"
+    },
+    "excerpt": "Microsoft's January 2027 Windows security update moves Resilient File System hardening into default enforcement mode, blocking unsupported external USB drives formatted with ReFS unless admins set an explicit policy override.",
+    "keyTakeaways": [
+      "Starting with the January 2027 Windows security update, Microsoft enables default blocking for Resilient File System (ReFS) volumes on removable or externally attached media.",
+      "The rollout completes a phased hardening schedule documented in Microsoft KB5130741 that began with Event ID 524 audit logging on October 13, 2026.",
+      "Blocking prevents Windows from mounting external ReFS USB drives, portable SSDs, or SD cards without erasing data on the disk.",
+      "IT administrators and power users can check System logs for ReFS Event ID 524 and configure RefsRemovableDeviceMountPolicy via Group Policy or the Registry."
+    ],
+    "body": [
+      "Windows 11 and Windows Server users who rely on external USB drives or portable SSDs formatted with the Resilient File System (ReFS) face a hard cutoff with Microsoft's January 2027 security updates. Under Microsoft support advisory KB5130741, the January release transitions ReFS removable-media hardening from audit-only logging into default enforcement mode, preventing unsupported external ReFS volumes from mounting automatically.",
+      "Microsoft notes that running ReFS on removable media such as USB disks has never been a supported Windows configuration. The hardening rollout applies across supported Windows 10, Windows 11 (versions 22H2 through 26H1), and Windows Server releases from Server 2012 ESU through Server 2025. While blocking stops the operating system from mounting the volume, it does not delete or reformat files stored on the drive.",
+      "The enforcement phase follows a three-month audit window introduced on October 13, 2026. During auditing, Windows mounted external ReFS disks normally while logging a System Warning under source ReFS and Event ID 524 once per affected volume per boot, tracking up to 32 external volumes per boot. Microsoft explicitly warned administrators not to treat that 32-volume audit cap as an enforcement boundary, because blocking applies to every qualifying external ReFS volume once enforcement is active.",
+      "Organizations and developers who still depend on external ReFS workflows can override the default block using the RefsRemovableDeviceMountPolicy DWORD setting. When configured under Group Policy (HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Policies) or the local Registry (HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Control\\FileSystem), a value of 0 disables the restriction, 1 restores audit-only mode, and 2 enforces blocking. Group Policy settings take precedence over local FileSystem registry entries.",
+      "Before installing the January 2027 Patch Tuesday updates, users should run Get-WinEvent against the System log for Event ID 524 to spot any affected backup drives or portable project disks. Long-term, Microsoft recommends migrating external storage to supported formats such as NTFS or exFAT, or moving ReFS workloads onto internal Dev Drives and fixed storage arrays."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Support (KB5130741): Hardening changes for ReFS volumes on removable media",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/10/hardening-changes-for-refs-volumes-on-removable-media"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Microsoft ReFS Removable-Media Hardening Rollout (KB5130741)",
+          "items": [
+            {
+              "date": "Oct 13, 2026",
+              "title": "Audit phase enabled by default",
+              "detail": "Windows security updates log System Warning Event ID 524 for external ReFS volumes (up to 32 per boot) without blocking mounts."
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Enforcement phase enabled by default",
+              "detail": "Security updates block external ReFS USB and removable volumes from mounting unless overridden via RefsRemovableDeviceMountPolicy."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "RefsRemovableDeviceMountPolicy DWORD Configuration Values",
+          "headers": [
+            "DWORD Value",
+            "Mode",
+            "Mount Behavior",
+            "Precedence"
+          ],
+          "rows": [
+            [
+              "0",
+              "Off",
+              "Mounts allowed; no Event ID 524",
+              "Group Policy overrides Registry"
+            ],
+            [
+              "1",
+              "Audit",
+              "Mounts allowed; logs Event ID 524",
+              "Oct 2026 default"
+            ],
+            [
+              "2",
+              "Block",
+              "Blocks external ReFS mounts",
+              "Jan 2027 default"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "esds-sharon-ai-launch-8208-nvidia-hgx-b300-gpu-cluster-in-sydney",
+    "title": "ESDS and Sharon AI Activate 8,208 Nvidia HGX B300 GPUs in Sydney",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T12:25:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/esds-sharon-ai-launch-8208-nvidia-hgx-b300-gpu-cluster-in-sydney.jpg",
+    "imageAlt": "Rows of high-density AI supercomputer GPU server racks inside a data center hall",
+    "imageCredit": {
+      "text": "Photo: Erik And30, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Berzelius_AI.jpg"
+    },
+    "excerpt": "ESDS Software Solution filed a January 1, 2027 BSE disclosure confirming commercial go-live for its Sydney AI factory with Sharon AI, bringing 8,208 Nvidia HGX B300 accelerators online in Australia.",
+    "keyTakeaways": [
+      "ESDS Software Solution Limited confirmed on January 1, 2027 that its subsidiary and Australian operator Sharon AI signed the commissioning certificate for their Sydney AI factory.",
+      "The bare-metal cluster houses 8,208 Nvidia HGX B300 GPUs, split into 8,064 production accelerators and 144 dedicated spares.",
+      "Hardware is deployed inside Sharon AI's facility at Greensquare DC, Data Hall 2, in Norwest, Sydney, New South Wales.",
+      "Commercial operations and service go-live started January 1, 2027 under the infrastructure agreement originally signed March 31, 2026."
+    ],
+    "body": [
+      "ESDS Software Solution Limited announced on January 1, 2027 that its 8,208-GPU Nvidia HGX B300 cluster in Sydney has entered commercial operations. In a Regulation 30 regulatory filing with the BSE and National Stock Exchange of India (Ref. No. ESDS / 2026-27 / 34), the Indian cloud provider confirmed that its subsidiary and Australian neocloud partner Sharon AI signed a formal commissioning certificate verifying that the cluster was installed, tested, and accepted.",
+      "Referred to in the exchange filing as the Sydney AI factory, the deployment is hosted at Sharon AI's Greensquare DC facility inside Data Hall 2 in Norwest, Sydney, New South Wales. Under the agreement dated March 31, 2026, ESDS is availing bare-metal GPU compute, high-speed storage, and associated data center infrastructure with both service start and commercial go-live officially recorded as January 1, 2027.",
+      "The filing breaks down the accelerator fleet into 8,064 production Nvidia HGX B300 GPUs backed by 144 spare units to maintain uptime across large-scale training and inference jobs. Setting aside roughly 1.75 percent of the cluster as hot or ready spares reflects the operational reality of multi-thousand-GPU Blackwell Ultra deployments, where individual node failures can stall synchronous model training runs.",
+      "Bringing more than 8,000 HGX B300 accelerators online on the first day of 2027 underscores how rapidly regional cloud operators outside the US hyperscalers are scaling sovereign and cross-border Blackwell Ultra capacity across Asia-Pacific. Readers tracking enterprise GPU infrastructure and chip supply shifts can follow related silicon deployments in GadgetQuant's Silicon & Chips desk."
+    ],
+    "sources": [
+      {
+        "label": "ESDS Software Solution Limited BSE Regulation 30 Filing (Ref. ESDS/2026-27/34, Jan 1, 2027)",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/83551c4b-5de9-4db8-97e6-a3b04fc11706.pdf"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Sydney AI Factory Commissioning Details (BSE Filing Ref. ESDS/2026-27/34)",
+          "headers": [
+            "Parameter",
+            "Disclosed Specification"
+          ],
+          "rows": [
+            [
+              "Facility Operator & Site",
+              "Sharon AI, Greensquare DC, Data Hall 2, Norwest, Sydney"
+            ],
+            [
+              "GPU Accelerators",
+              "8,208 Nvidia HGX B300 (8,064 production, 144 spare)"
+            ],
+            [
+              "Service Scope",
+              "Bare-metal GPU compute, storage, and infrastructure"
+            ],
+            [
+              "Underlying Agreement",
+              "Signed March 31, 2026 (per Sep 1, 2026 Prospectus)"
+            ],
+            [
+              "Service Go-Live Date",
+              "January 1, 2027 (commissioning certificate signed)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "lg-unveils-onspire-ai-vehicle-platform-with-nvidia-qualcomm-google",
+    "title": "LG Unveils Onspire Vehicle Platform With Nvidia, Qualcomm, and Google",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T12:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/lg-unveils-onspire-ai-vehicle-platform-with-nvidia-qualcomm-google.jpg",
+    "imageAlt": "Electric vehicle head-up display projecting driving information onto the windshield",
+    "imageCredit": {
+      "text": "Photo: Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_iX_head-up_display_CRI_12_2021_2735.jpg"
+    },
+    "excerpt": "Ahead of CES 2027, LG Electronics introduced LG Onspire, an AI-native automotive platform uniting Nvidia Hyperion, Qualcomm single-SoC cockpit-ADAS compute, and Google Gemini App Function under one master vehicle agent.",
+    "keyTakeaways": [
+      "LG Electronics unveiled LG Onspire on December 31, 2026 ahead of CES 2027 as an umbrella platform for AI-Defined Vehicles (AIDVs).",
+      "The architecture links five core areas: Occupant Intelligence, Compute Core, Connectivity Hub, Cognitive Display, and AI & Software Solutions.",
+      "LG is pairing its vehicle software with Nvidia Hyperion for ADAS and HPC, Qualcomm silicon for single-SoC IVI plus ADAS, and Google Gemini App Function for in-cabin AI agents.",
+      "LG's software-defined antenna telematics hub has been validated on T-Mobile US's 5G Standalone network, while display demos include wide hover HUDs and morphing panels."
+    ],
+    "body": [
+      "LG Electronics unveiled LG Onspire on December 31, 2026 ahead of CES 2027, introducing a unified hardware-and-software umbrella for what its Vehicle Solution Company calls AI-Defined Vehicles (AIDVs). Rather than selling automakers standalone infotainment screens, telematics modules, and driver-assistance software, LG is packaging five vehicle domains into one coordinated architecture led by a central master AI agent.",
+      "To accelerate automaker adoption and cut integration risk, LG expanded partnerships with three major silicon and software vendors. With Nvidia, LG is combining its in-vehicle software stack with the Nvidia Hyperion compute and sensor platform for advanced driver-assistance systems (ADAS) and high-performance computing (HPC). With Qualcomm Technologies, LG will demonstrate an HPC unit running both in-vehicle infotainment (IVI) and ADAS on a single system-on-chip. With Google, LG is integrating Google Gemini's App Function technology into its in-cabin AI agent stack.",
+      "On the hardware side, LG Onspire ties together five pillars: Occupant Intelligence (driver monitoring and smart overhead consoles), Compute Core (unified IVI and ADAS compute), Connectivity Hub (smart telematics with software-defined antenna technology validated on T-Mobile US's 5G Standalone network), Cognitive Display (wide hover head-up displays and morphing screens), and AI & Software Solutions anchored by the LG Automotive Content Platform.",
+      "At CES 2027, LG will run private demonstrations for invited automakers showing how the master agent coordinates those five systems automatically. In one sample scenario, the platform pulls traffic, schedule, and friends' locations over 5G, reroutes around congestion, displays simplified navigation on the hover HUD while moving, switches to richer media once parked, guides autonomous parking next to friends, and arms vehicle security mode when the driver walks away.",
+      "The launch highlights how CES 2027 is pushing automotive cockpits beyond bolted-on voice assistants toward tightly coupled single-chip compute and contextual displays. Buyers and industry watchers can track related CES 2027 display and hardware announcements on GadgetQuant's Devices & Gaming desk."
+    ],
+    "sources": [
+      {
+        "label": "LG Electronics Press Release (Dec 31, 2026): LG Electronics to Unveil LG Onspire at CES 2027",
+        "url": "https://www.lgcorp.com/main/media/release/30951"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "With LG Onspire, we are taking an important step toward a future where intelligence is not simply a feature of the vehicle, but the foundation of the entire mobility experience.",
+          "attribution": "Eun Seok-hyun",
+          "role": "President, LG Vehicle Solution Company"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "LG Onspire Five Core Mobility Solution Areas (CES 2027)",
+          "headers": [
+            "Solution Area",
+            "Key Hardware & Software",
+            "Partner / Validation"
+          ],
+          "rows": [
+            [
+              "Occupant Intelligence",
+              "Driver monitoring, smart overhead console",
+              "LG Vehicle Solution sensing"
+            ],
+            [
+              "Compute Core",
+              "Unified IVI + ADAS HPC",
+              "Nvidia Hyperion, Qualcomm single-SoC"
+            ],
+            [
+              "Connectivity Hub",
+              "Smart telematics, software-defined antenna",
+              "Validated on T-Mobile US 5G SA"
+            ],
+            [
+              "Cognitive Display",
+              "Wide hover HUD, LG morph display",
+              "Context-adaptive in-cabin UI"
+            ],
+            [
+              "AI & Software Solutions",
+              "Master AI agent, LG Automotive Content Platform",
+              "Google Gemini App Function"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "windfall-driver-lets-an-m4-mac-mini-run-nvidia-and-amd-graphics-cards",
     "title": "Windfall Driver Lets an M4 Mac Mini Run Nvidia and AMD Graphics Cards",
     "category": "Silicon & Chips",
