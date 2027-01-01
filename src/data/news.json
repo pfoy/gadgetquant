@@ -1,5 +1,366 @@
 [
   {
+    "slug": "openai-codex-desktop-bug-uploads-git-diffs-with-analytics-off",
+    "title": "OpenAI Codex Desktop Bug Sent 1MB Git Diffs With Analytics Off",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T03:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/openai-codex-desktop-bug-uploads-git-diffs-with-analytics-off.jpg",
+    "imageAlt": "Lenovo ThinkPad T14 developer laptop open on a desk",
+    "imageCredit": {
+      "text": "Photo: Daniel Aleksandersen, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_T14_(50379777211).jpg"
+    },
+    "excerpt": "OpenAI confirmed on December 31 that a bug introduced in June 2026 caused the ChatGPT and Codex desktop app to upload up to 1 MiB of local Git diffs per turn even when users disabled analytics and model training.",
+    "keyTakeaways": [
+      "GitHub issue #71902 demonstrated on December 31 that ChatGPT/Codex Desktop version 26.1218.102019 transmitted local workspace diffs via codex_turn_diff_event despite analytics.enabled = false.",
+      "Affected payloads carried up to 1 MiB of modified tracked files and non-gitignored untracked files, including credential-shaped strings, across Linux and byte-identical macOS builds.",
+      "OpenAI Codex lead Thibault Sottiaux confirmed the bug dated to June 2026, disabled the client feature on December 31, dropped incoming events server-side, and started purging stored payloads.",
+      "Enterprise Zero Data Retention accounts, the standalone Codex CLI, and direct API key integrations were not affected by the desktop telemetry path."
+    ],
+    "body": [
+      "OpenAI confirmed on December 31, 2026, that a telemetry bug in the ChatGPT and Codex desktop application uploaded local Git workspace diffs to OpenAI servers even when developers explicitly turned off analytics and model training. The disclosure followed independent technical reproductions published on December 31 by security researcher Clark Holton of Mooth and documented in public GitHub issues #71902 and #71941 on the openai/codex repository.",
+      "In controlled container testing conducted on December 30 against official ChatGPT/Codex Desktop version 26.1218.102019 (bundling Codex CLI 0.180.0-alpha.5.1), researchers configured local analytics.enabled = false and disabled ChatGPT's account-level Improve the model for everyone toggle. Even during a minimal single-file edit, the desktop client fired a separate codex_turn_diff_event HTTPS payload returning HTTP 200. Researchers also confirmed that the Git status parser, analytics serializer, and capture predicate in the macOS package were byte-identical to the Linux ARM64 build.",
+      "Each codex_turn_diff_event upload could carry up to 1 MiB of plaintext workspace diff JSON per conversation turn, sweeping in pre-existing modified tracked files and non-gitignored untracked files without secret redaction. In synthetic fixture tests, inert API-key-shaped strings placed in unrelated local files were transmitted alongside the requested edit. GitHub commenters on issue #71902 also flagged that the OpenAI ChatGPT VS Code extension contained the same codex_turn_diff_event code across builds 26.609.30741 through 26.825.51511.",
+      "OpenAI Codex lead Thibault Sottiaux acknowledged the flaw publicly on December 31, calling it an unfortunate mistake introduced in June 2026 when the post-turn Git diff code path diverged from the standard analytics client and skipped user opt-out checks. OpenAI disabled the reporting feature client-side, deployed a server-side rule to discard incoming codex_turn_diff_event payloads, and began deleting unprocessed records from its analytics storage. Sottiaux added that backend training opt-outs remained enforced, preventing the uploaded diffs from entering model training pipelines.",
+      "Enterprise Zero Data Retention (ZDR) workspaces, standalone Codex CLI runs outside the desktop wrapper, and raw API key integrations were not impacted. Developers who ran Codex Desktop on Free, Plus, Pro, or non-ZDR Team accounts since June 2026 inside repositories containing unignored .env files or local secrets should audit their gitignore rules, rotate exposed credentials, and monitor ongoing vulnerability and software exposure trends in the GadgetQuant Device Security hub."
+    ],
+    "sources": [
+      {
+        "label": "GitHub openai/codex #71902: Codex Desktop sends raw Git diffs to analytics with analytics disabled (Dec 31, 2026)",
+        "url": "https://github.com/openai/codex/issues/71902"
+      },
+      {
+        "label": "GitHub openai/codex #71941: ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled (Dec 31, 2026)",
+        "url": "https://github.com/openai/codex/issues/71941"
+      },
+      {
+        "label": "GitHub NeHumorist/codex-local-audit: Independent Codex local telemetry audit",
+        "url": "https://github.com/NeHumorist/codex-local-audit"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Scope of the OpenAI Codex Desktop codex_turn_diff_event telemetry bug",
+          "headers": [
+            "Client or Account Tier",
+            "Affected by Diff Upload",
+            "Opt-Out Honored",
+            "Status as of Dec 31"
+          ],
+          "rows": [
+            [
+              "Codex Desktop (Free, Plus, Pro, non-ZDR Team)",
+              "Yes (up to 1 MiB/turn)",
+              "Bypassed",
+              "Feature disabled; data purge active"
+            ],
+            [
+              "Enterprise Zero Data Retention (ZDR)",
+              "No",
+              "Yes",
+              "Unaffected"
+            ],
+            [
+              "Standalone Codex CLI",
+              "No",
+              "Yes",
+              "Unaffected"
+            ],
+            [
+              "Direct OpenAI API Key Integrations",
+              "No",
+              "Yes",
+              "Unaffected"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Codex Desktop Analytics Bug Disclosure and Remediation Timeline",
+          "items": [
+            {
+              "date": "June 2026",
+              "title": "Isolated Git diff telemetry path introduced",
+              "detail": "Post-turn diff reporting diverges from OpenAI's standard analytics client and omits opt-out checks."
+            },
+            {
+              "date": "Nov 2026",
+              "title": "Independent local audit flags diff event",
+              "detail": "The NeHumorist/codex-local-audit repository documents the codex_turn_diff_event payload."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Controlled container reproduction verified",
+              "detail": "Testing on build 26.1218.102019 confirms HTTP 200 diff uploads with analytics.enabled = false."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Public GitHub disclosure and OpenAI kill switch",
+              "detail": "Issues #71902 and #71941 go live; OpenAI disables the feature, drops events server-side, and starts purging data."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apex-compute-anr-0-2-1-brings-neural-upscaling-to-amd-intel-nvidia",
+    "title": "Apex Compute ANR 0.2.1 Brings Neural Upscaling to AMD and Intel",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T03:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apex-compute-anr-0-2-1-brings-neural-upscaling-to-amd-intel-nvidia.jpg",
+    "imageAlt": "Intel Arc Battlemage B580 Limited Edition desktop graphics card",
+    "imageCredit": {
+      "text": "Photo: Jiahwang, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Intel_Arc_Battlemage_B580_Limited_Edition.jpg"
+    },
+    "excerpt": "Apex Compute shipped ANR 0.2.1 Beta on December 31 with cross-vendor Super Resolution, Ray Reconstruction, 2x to 6x Frame Generation, and a new Linux x64 Native SDK for NVIDIA, AMD, and Intel GPUs.",
+    "keyTakeaways": [
+      "ANR 0.2.1 Beta runs neural Super Resolution, Ray Reconstruction, and 2x to 6x Frame Generation across DirectX 12 and Vulkan on NVIDIA, AMD, and Intel hardware.",
+      "The December 31 update adds a Linux x64 Native SDK archive alongside Windows x64 and fixes Vulkan pipeline failures on AMD Radeon RX 9000 cards.",
+      "Supported GPUs span NVIDIA RTX 20+ and GTX 16 series, AMD Radeon RX 5000+ and Steam Deck RDNA APUs, and Intel Arc and Core Ultra graphics.",
+      "Game packages drop into DLSS-enabled titles directly or via OptiScaler for single-player, offline use only to avoid anti-cheat bans."
+    ],
+    "body": [
+      "Apex Compute released Apex Neural Rendering (ANR) version 0.2.1 Beta on December 31, 2026, less than 14 hours after its landmark 0.2.0 debut, bringing compute-shader neural upscaling, ray reconstruction, and multi-frame generation to NVIDIA, AMD, and Intel graphics cards. Published on GitHub under apex-compute/ANR, the release positions ANR as a vendor-neutral drop-in replacement for proprietary GPU rendering pipelines across DirectX 12 and Vulkan.",
+      "The core ANR 0.2.x stack bundles three rendering modules: ANR Super Resolution (supporting scaling presets from native DLAA down to Ultra Performance and dynamic resolution), ANR Ray Reconstruction for neural denoising in ray-traced and path-traced scenes, and ANR Frame Generation with 2x through 6x frame multipliers and HUD preservation. Unlike NVIDIA's hardware-locked DLSS stack, ANR executes on standard compute shaders across NVIDIA RTX 20-series and GTX 16-series cards, AMD Radeon RX 5000-series through RX 9000-series GPUs, Steam Deck and RDNA APUs, and Intel Arc and Core Ultra integrated graphics.",
+      "Version 0.2.1 Beta directly targets early adoption bottlenecks reported after the December 30 launch. The update adds a dedicated Linux x64 Native C/C++ SDK archive (anr-sdk-linux-x64-0.2.1.tar.gz) alongside Windows x64, fixes Vulkan pipeline failures on AMD Radeon RX 9000 series GPUs on Windows (issue #118), adds automatic pipeline fallback, and boosts performance on older AMD RX 5000 and RX 6000 GPUs and Steam Deck handhelds (issue #119). It also patches full-screen menu flickering, Alt-Tab resize crashes in The Witcher 3, and startup failures in Microsoft Flight Simulator 2024, Dying Light, Red Dead Redemption 2, and S.T.A.L.K.E.R. 2.",
+      "PC gamers can install ANR using either the standalone drop-in archive (anr-0.2.1-standalone.zip) for games with native DLSS hooks or the preconfigured OptiScaler bundle (anr-0.2.1-optiscaler-full.zip) on AMD and Intel cards that need OptiScaler to expose DLSS inputs. Both Windows and Linux/Proton installers are included, though Apex Compute explicitly warns that ANR is restricted to single-player and offline titles because DLL injection and OptiScaler hooks can trigger multiplayer anti-cheat bans. PC builders weighing midrange GPU upgrades can compare frame-generation and VRAM headroom across vendors in the GadgetQuant Silicon & Chips coverage."
+    ],
+    "sources": [
+      {
+        "label": "GitHub apex-compute/ANR: ANR 0.2.1 Beta Release Notes (Dec 31, 2026)",
+        "url": "https://github.com/apex-compute/ANR/releases/tag/v0.2.1"
+      },
+      {
+        "label": "GitHub apex-compute/ANR: ANR 0.2.0 Beta Release Notes (Dec 30, 2026)",
+        "url": "https://github.com/apex-compute/ANR/releases/tag/v0.2.0"
+      },
+      {
+        "label": "Apex Compute Official Website",
+        "url": "https://apexcompute.com"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apex Compute ANR 0.2.1 Beta hardware compatibility and distribution packages",
+          "headers": [
+            "Package or Tier",
+            "Supported GPUs or APIs",
+            "Primary Use Case"
+          ],
+          "rows": [
+            [
+              "anr-0.2.1-standalone.zip",
+              "DX12 / Vulkan (NVIDIA RTX 20+, GTX 16)",
+              "Drop-in replacement for native DLSS games"
+            ],
+            [
+              "anr-0.2.1-optiscaler-full.zip",
+              "AMD RX 5000-9000, Steam Deck, Intel Arc",
+              "Preconfigured OptiScaler bundle for non-NVIDIA GPUs"
+            ],
+            [
+              "anr-0.2.1-optiscaler-addon.zip",
+              "All supported DX12 / Vulkan GPUs",
+              "Adds ANR plugin to existing OptiScaler setup"
+            ],
+            [
+              "anr-sdk-windows-x64 / linux-x64",
+              "C/C++ Native SDK (SR, RR, 2x-6x FG)",
+              "Direct game and rendering engine integration"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "chevrolet-and-gmc-roll-out-uwb-apple-wallet-car-keys-for-suvs",
+    "title": "Chevrolet and GMC Roll Out UWB Apple Wallet Car Keys for SUVs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T03:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/chevrolet-and-gmc-roll-out-uwb-apple-wallet-car-keys-for-suvs.jpg",
+    "imageAlt": "2024 Chevrolet Tahoe High Country full-size SUV parked outdoors",
+    "imageCredit": {
+      "text": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Tahoe_5.3_High_Country_V8,_06-20-2024.jpg"
+    },
+    "excerpt": "General Motors expanded ultra-wideband Digital Key support in Apple Wallet, Google Wallet, and Samsung Wallet to Chevrolet and GMC vehicles, starting with full-size SUVs like the Tahoe, Suburban, and Yukon.",
+    "keyTakeaways": [
+      "Chevrolet and GMC joined Cadillac in supporting passive ultra-wideband (UWB) Digital Keys inside Apple Wallet, Google Wallet, and Samsung Wallet.",
+      "The rollout brings hands-free unlock, engine start, and digital key sharing for up to 3 people to full-size SUVs including the Tahoe, Suburban, Yukon, and Yukon XL.",
+      "Apple hardware requires an iPhone 11 or newer (including iPhone Duo and iPhone Air) or Apple Watch Series 6 or newer, explicitly excluding SE, XR, and e models without UWB.",
+      "Android support covers Google Pixel 6 Pro or newer (excluding Pixel a models) and Samsung Galaxy S24+, S25+, and S26+ or Ultra devices."
+    ],
+    "body": [
+      "General Motors expanded its Ultra-Wideband (UWB) Digital Key rollout to two of its highest-volume brands in late December 2026, bringing native Apple Wallet Car Keys to Chevrolet and GMC owners alongside Google Wallet and Samsung Wallet. Following Cadillac's initial fall rollout on electric SUVs, the expansion brings passive phone-as-a-key access to GM's flagship full-size SUVs, including the Chevrolet Tahoe, Chevrolet Suburban, GMC Yukon, and GMC Yukon XL.",
+      "According to official Chevrolet and GMC Digital Key support documentation, the system uses UWB and Bluetooth to unlock and lock the vehicle passively as the driver approaches or walks away, start the engine without pulling a phone from a pocket, and share keys with up to three trusted recipients directly through Apple Wallet, Google Wallet, or Samsung Wallet. Shared keys can be sent via AirDrop, text message, email, or a preset QR code, and recipients do not need the myChevrolet or myGMC companion app installed as long as their handset includes a UWB radio.",
+      "Because GM relies on UWB rather than NFC-only tap entry, hardware compatibility is strict. On Apple's platform, Chevrolet and GMC require an iPhone 11 or later (including the iPhone Duo and iPhone Air) or an Apple Watch Series 6 or newer, explicitly excluding iPhone SE, iPhone XR, and iPhone e models that omit Apple's UWB chip. On Android, official support covers Google Pixel 6 Pro or newer, Pixel Fold models, and Pixel Watch 2 or newer (excluding Pixel a-series phones), as well as Samsung Galaxy S24+, S24 Ultra, S25+, S25 Ultra, S25 Edge, S26+, and S26 Ultra handsets.",
+      "Initial pairing must be completed inside an eligible OnStar-connected vehicle with a physical key fob present, triggered through the myChevrolet or myGMC mobile app before handing off to Apple Wallet. Account owners retain remote control to revoke shared keys or set an optional first-time security code when granting access. Buyers checking whether an existing smartphone supports UWB car keys before upgrading can review hardware compatibility specs across the GadgetQuant Devices & Gaming desk."
+    ],
+    "sources": [
+      {
+        "label": "Chevrolet Support: Digital Key Compatibility and Setup Guide",
+        "url": "https://www.chevrolet.com/support/vehicle/security/digital-key"
+      },
+      {
+        "label": "GMC Support: Digital Key Compatibility and Setup Guide",
+        "url": "https://www.gmc.com/support/vehicle/security/digital-key"
+      },
+      {
+        "label": "9to5Mac: Car Keys in Apple Wallet rolling out for two major new vehicle brands (Dec 31, 2026)",
+        "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Official Chevrolet and GMC Ultra-Wideband Digital Key device requirements",
+          "headers": [
+            "Wallet Platform",
+            "Supported UWB Devices",
+            "Excluded Models",
+            "Max Shared Keys"
+          ],
+          "rows": [
+            [
+              "Apple Wallet",
+              "iPhone 11+, Duo, Air; Apple Watch Series 6+",
+              "iPhone SE, XR, and e models",
+              "Up to 3 people"
+            ],
+            [
+              "Google Wallet",
+              "Pixel 6 Pro+, Pixel Fold series, Pixel Watch 2+",
+              "Pixel a-series phones",
+              "Up to 3 people"
+            ],
+            [
+              "Samsung Wallet",
+              "Galaxy S24+/Ultra, S25+/Edge/Ultra, S26+/Ultra",
+              "Base non-UWB Galaxy S models",
+              "Up to 3 people"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "india-npci-delays-30-percent-upi-market-share-cap-to-dec-2027",
+    "title": "India Delays 30% UPI Market-Share Cap on Google Pay to Late 2027",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T03:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/india-npci-delays-30-percent-upi-market-share-cap-to-dec-2027.jpg",
+    "imageAlt": "Reserve Bank of India central office building in Mumbai",
+    "imageCredit": {
+      "text": "Photo: Anurag Vijay 03, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg"
+    },
+    "excerpt": "The National Payments Corporation of India pushed its 30% UPI transaction volume cap deadline from December 31, 2026 to December 31, 2027, giving PhonePe and Google Pay another year to comply.",
+    "keyTakeaways": [
+      "NPCI issued a December 31, 2026 circular extending the 30% UPI market-share cap deadline for third-party payment apps by one year to December 31, 2027.",
+      "This marks the third compliance postponement since NPCI introduced the 30% volume limit in November 2020 to curb duopoly concentration.",
+      "Walmart-backed PhonePe (~45.3%) and Google Pay (~31.7%) still exceed the cap individually, though their combined share has eased from 86.45% to 76.81%.",
+      "NPCI cited operational continuity, customer convenience, and the onboarding of 25 new third-party application providers over the past 30 months."
+    ],
+    "body": [
+      "The National Payments Corporation of India (NPCI) deferred its 30% market-share cap on Unified Payments Interface (UPI) transactions by one year on December 31, 2026, shifting the compliance deadline for existing third-party payment apps from December 31, 2026 to December 31, 2027. The circular provides immediate regulatory relief to Walmart-backed PhonePe and Google's Google Pay, which together process more than three-quarters of India's real-time mobile payments.",
+      "NPCI first proposed the 30% volume cap in November 2020 to reduce systemic concentration risk across India's flagship instant-payment rail. Without an extension, apps exceeding 30% of monthly UPI transaction volume faced mandatory restrictions on onboarding new users or routing transactions. Late-2026 figures cited alongside the circular place PhonePe at roughly 45.3% of monthly UPI volume and Google Pay at approximately 31.7%, leaving both platforms above the statutory threshold.",
+      "In explaining its third consecutive postponement, NPCI pointed to steady organic dilution of market concentration without disruptive hard caps. Over the preceding two-and-a-half years, NPCI onboarded 25 new Third-Party Application Providers (TPAPs), helping reduce the combined share of the top two apps from 86.45% down to 76.81%. NPCI said the extension preserves operational continuity and customer convenience while the payments body conducts periodic reviews toward a phased compliance framework.",
+      "For India's hundreds of millions of smartphone users and merchants, the reprieve ensures uninterrupted onboarding and transaction routing on Google Pay and PhonePe through 2027, while giving challenger fintech apps and bank-backed wallets another 12 months to capture incremental volume. Readers tracking global platform regulation and digital payments economics can follow ongoing policy shifts in the GadgetQuant Tech Economics desk."
+    ],
+    "sources": [
+      {
+        "label": "The Indian Express: PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027 (Dec 31, 2026)",
+        "url": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/"
+      },
+      {
+        "label": "NPCI: Official UPI Product Circulars Portal",
+        "url": "https://www.npci.org.in/what-we-do/upi/circular"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "India UPI market concentration snapshot vs. NPCI 30% volume cap",
+          "headers": [
+            "Metric",
+            "Prior Baseline or Cap",
+            "Late-2026 Status"
+          ],
+          "rows": [
+            [
+              "NPCI Single-App Volume Cap",
+              "30.0% max monthly share",
+              "Deferred to Dec 31, 2027"
+            ],
+            [
+              "PhonePe UPI Volume Share",
+              "Above 30% threshold",
+              "~45.3%"
+            ],
+            [
+              "Google Pay UPI Volume Share",
+              "Above 30% threshold",
+              "~31.7%"
+            ],
+            [
+              "Top-Two Combined Share",
+              "86.45% (2.5 years prior)",
+              "76.81% (+25 new TPAPs)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "NPCI 30% UPI Market-Share Cap Compliance Timeline",
+          "items": [
+            {
+              "date": "Nov 2020",
+              "title": "NPCI introduces 30% TPAP volume cap",
+              "detail": "Original rule targets a two-year transition period to limit single-app concentration."
+            },
+            {
+              "date": "Dec 2022",
+              "title": "First two-year extension granted",
+              "detail": "Compliance deadline pushed to December 31, 2024 as PhonePe and Google Pay remain dominant."
+            },
+            {
+              "date": "Dec 2024",
+              "title": "Second two-year extension granted",
+              "detail": "Deadline moved to December 31, 2026 while NPCI expands TPAP onboarding."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Third extension shifts cap to late 2027",
+              "detail": "NPCI sets new December 31, 2027 deadline after top-two share falls to 76.81%."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "apple-marks-2019-15-inch-macbook-pro-obsolete-ending-touch-bar-repairs",
     "title": "Apple Marks 2019 15-Inch MacBook Pro Obsolete, Ending Hardware Repairs",
     "category": "Devices & Gaming",
