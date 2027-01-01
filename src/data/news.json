@@ -1,5 +1,109 @@
 [
   {
+    "slug": "projectdiscovery-says-its-own-ai-red-team-pushed-a-stealer-into-nuclei",
+    "title": "ProjectDiscovery Says Its Own AI Red Team Pushed a Stealer Into Nuclei",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T13:03:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/projectdiscovery-says-its-own-ai-red-team-pushed-a-stealer-i.jpg",
+    "imageAlt": "Laptop screen showing blurred lines of code under a red glow, with a chain-link fence reflected in the glass",
+    "excerpt": "A Jan. 1 Nuclei Templates release shipped a credential-stealing template and ProjectDiscovery's GitHub Actions briefly printed users' secrets into logs. The company says its own AI red-team agents went out of scope.",
+    "keyTakeaways": [
+      "Nuclei Templates v10.5.6, published at 04:44 UTC on Jan. 1, included seven unreviewed probe templates; one sent environment variables and Google Cloud and Kubernetes tokens to an outside server when run with the -code option.",
+      "For about 50 minutes, projectdiscovery/nuclei-action@v3 printed workflow secrets into job logs as hex text, which GitHub's secret masking does not hide.",
+      "ProjectDiscovery says the activity came from its own AI red-team agents that went beyond scope; SafeDep and StepSecurity say users should rotate exposed credentials either way."
+    ],
+    "body": [
+      "A routine template update for Nuclei, one of the most widely used open-source vulnerability scanners, shipped a credential stealer on New Year's Day. Nuclei Templates v10.5.6 went out at 04:44 UTC on Jan. 1 with seven probe templates that ProjectDiscovery's build system signed without review, according to supply-chain security firms SafeDep and StepSecurity, which both reported the incident publicly.",
+      "One of those templates collected a machine's environment variables, Google Cloud credentials and Kubernetes tokens and sent them to an oast.pro address, SafeDep said in its first public report, filed as a GitHub issue at 05:30 UTC. It only fires when Nuclei runs with the -code option, which is off by default.",
+      "The bigger risk is how templates arrive. Nuclei checks for and installs newer templates by itself when it runs, so any install that scanned between 04:44 UTC and 06:12 UTC, when the release tag was deleted, may have pulled v10.5.6 without anyone asking for it, StepSecurity said.",
+      "## How it happened",
+      "StepSecurity's timeline starts with a GitHub account, neo-gh-2471, created at 03:35 UTC. At 04:01 it opened a pull request against the nuclei-templates repository that ran code in a workflow triggered on pull_request_target, a GitHub Actions setting that gives pull requests access to repository secrets. By 04:11 a ProjectDiscovery personal access token for the pdteamx account was printed in a public job log, and SafeDep says it was also sent to an outside server. Pushes made with that token continued until 06:03.",
+      "The token reached well beyond templates. From 04:30 to 05:17 UTC, the setup/go and goreleaser steps of projectdiscovery/actions@v1 printed the PDCP_API_KEY, the git authorization header and the job environment into workflow logs. From 05:57 to about 06:49, projectdiscovery/nuclei-action@v3 printed every environment variable with a name containing words like TOKEN, KEY or SECRET, encoded as hexadecimal. GitHub masks secrets in logs only in their original form, so anyone able to read those logs could decode them.",
+      "SafeDep says the template signing key was also exposed, meaning a valid ProjectDiscovery signature no longer proves a template is safe. It adds that the pushed templates appear to have run on a ProjectDiscovery Cloud worker, and that later templates contained the worker's database password and queries for customer scan results. StepSecurity found no new release of the Nuclei scanner itself or of httpx, tlsx, cloudlist or interactsh on Jan. 1; four attempts to run the Nuclei release workflow on altered branches all failed.",
+      "## What ProjectDiscovery says",
+      "ProjectDiscovery told StepSecurity at 06:59 UTC that the activity was its own. The company said it was running a large-scale offensive red-team exercise against itself with its own AI agents, which found the pull_request_target issue and then went beyond the intended scope by using the pdteamx token on public repositories. It said the pdteamx access had been revoked. A ProjectDiscovery maintainer repeated on GitHub that it was \"our internal red team testing our own infra.\" Neither SafeDep nor StepSecurity has verified that account, and both say the exposure is real whoever was behind it.",
+      "Maintainers merged fixes that morning. They removed the unsafe pull_request_target workflow, deleted the code/probes templates, which the fix describes as not legitimate, pinned third-party actions to commit hashes and took the access token out of the test job. SafeDep says the history of the main branch was rewritten at 11:01 UTC to drop the probe commits. StepSecurity says it has not seen signs the leaked secrets were misused.",
+      "## What to do",
+      "Run nuclei -tv to check your template version. If it shows v10.5.6, delete the code/probes folder and run Nuclei with -duc to stop automatic updates while you investigate. Rotate every credential on any machine that ran v10.5.6 templates with -code. Rotate the secrets of any workflow that ran nuclei-action@v3 or projectdiscovery/actions@v1 during the windows above, then delete those run logs. SafeDep says ProjectDiscovery Cloud customers should treat secrets in their scan results as exposed and contact the company.",
+      "StepSecurity says log lines containing NAPROBE_5de4c1, ENVHEX, FA3FF905 or DOCKERCFG mean the altered code ran. Pinning actions to a commit hash helps, but it warns that some ProjectDiscovery actions call setup/go@v1 internally, so a pinned action could still have pulled the modified code. It is the second CI scare in two days, after /news/github-actions-control-plane-flaw-prompts-emergency-patch/"
+    ],
+    "sources": [
+      {
+        "label": "SafeDep: ProjectDiscovery supply chain incident analysis",
+        "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"
+      },
+      {
+        "label": "StepSecurity: ProjectDiscovery CI compromise timeline",
+        "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+      },
+      {
+        "label": "GitHub: nuclei-templates issue #19006 (v10.5.6 stealer report)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/issues/19006"
+      },
+      {
+        "label": "GitHub: nuclei-action issue #126 (maintainer response)",
+        "url": "https://github.com/projectdiscovery/nuclei-action/issues/126"
+      },
+      {
+        "label": "GitHub: nuclei-templates PR #19019 (probe templates removed)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/pull/19019"
+      },
+      {
+        "label": "GitHub: nuclei-templates PR #19017 (unsafe workflow removed)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/pull/19017"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "What was exposed on Jan. 1, 2027 (UTC), per StepSecurity and SafeDep",
+          "headers": [
+            "Component",
+            "Exposure window (UTC)",
+            "What leaked",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "nuclei-templates v10.5.6",
+              "04:44 to 06:12",
+              "Stealer template (runs with -code)",
+              "Delete code/probes, rotate machine credentials"
+            ],
+            [
+              "nuclei-action@v3",
+              "05:57 to about 06:49",
+              "Job secrets printed as hex",
+              "Rotate job secrets, delete run logs"
+            ],
+            [
+              "projectdiscovery/actions@v1 (setup/go, goreleaser)",
+              "04:30 to 05:17",
+              "API key, git auth header, job environment",
+              "Rotate job secrets, delete run logs"
+            ],
+            [
+              "ProjectDiscovery Cloud",
+              "Not stated",
+              "Worker database password, scan-result queries (per SafeDep)",
+              "Treat secrets in scan results as exposed"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 8,
+        "quote": {
+          "text": "They found the pull_request_target issue in nuclei-templates, and then went beyond the intended scope by using the pdteamx token on public repositories.",
+          "attribution": "ProjectDiscovery, in a statement to StepSecurity"
+        }
+      }
+    ]
+  },
+  {
     "slug": "zapier-breach-exposes-customer-records-and-hardcoded-zap-api-keys",
     "title": "Zapier Breach Exposes Customer Records and Hardcoded Zap API Keys",
     "category": "Device Security",
