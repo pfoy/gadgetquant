@@ -1,5 +1,311 @@
 [
   {
+    "slug": "fcc-authorizes-starcloud-88000-satellite-orbital-ai-data-center",
+    "title": "FCC Approves Starcloud Plan for 88,000 Orbital AI Data Center Satellites",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/fcc-authorizes-starcloud-88000-satellite-orbital-ai-data-center.jpg",
+    "imageAlt": "Spacecraft hardware inside the Space Station Processing Facility at Kennedy Space Center",
+    "imageCredit": {
+      "text": "Photo: Graham Grable, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:ISS_Processing_Facility_(27848781804).jpg"
+    },
+    "excerpt": "The FCC Space Bureau issued Order DA-26-1400 on December 31, 2026, authorizing Nvidia-backed Starcloud to deploy up to 88,000 low-Earth-orbit satellites as an orbital AI data center by December 30, 2040.",
+    "keyTakeaways": [
+      "FCC Space Bureau Order DA-26-1400 (ICFS File No. SAT-LOA-20260202-00073) authorizes Starcloud to operate up to 88,000 satellites across five sun-synchronous orbital shells at 600 km to 850 km altitudes.",
+      "Under the license milestones, Starcloud must begin deploying and operating space stations by December 30, 2033, and complete the full 88,000-satellite constellation by December 30, 2040.",
+      "Payload traffic relies on optical laser inter-satellite links, while backup telemetry, tracking, and command operations use Ka-band waivers at 18.8-19.3 GHz downlink and 28.6-29.1 GHz uplink.",
+      "Starcloud becomes the second orbital AI data center authorized by the FCC, following SpaceX's late-November 2026 approval for up to 1 million Starmind orbital computing satellites."
+    ],
+    "body": [
+      "The Federal Communications Commission granted its second authorization for a space-based AI data center on December 31, 2026, approving Nvidia-backed startup Starcloud to deploy and operate up to 88,000 satellites in low Earth orbit. Issued by the FCC Space Bureau as Order DA-26-1400 under ICFS File No. SAT-LOA-20260202-00073, the license clears a five-shell sun-synchronous constellation designed to run distributed AI compute infrastructure off-planet.",
+      "According to the FCC authorization and coverage from Engadget and Bloomberg, Starcloud plans to place its orbital compute nodes at altitudes between 600 km and 850 km to maximize continuous solar power generation. Routine data movement between nodes will rely on optical laser inter-satellite links, while the FCC granted frequency allocation waivers for backup and emergency telemetry, tracking, and command operations in the 18.8 to 19.3 GHz space-to-Earth and 28.6 to 29.1 GHz Earth-to-space Ka-bands.",
+      "The authorization sets hard regulatory deployment milestones. Starcloud must begin launching and operating its orbital space stations by December 30, 2033, and complete the full 88,000-satellite buildout by December 30, 2040. The order arrives roughly five weeks after the FCC issued its first orbital AI data center approval in late November 2026 to SpaceX for the Starmind constellation, which covers up to 1 million satellites with an initial deployment deadline of November 25, 2033.",
+      "Proponents of orbital data centers pitch sun-synchronous solar power as a way to scale AI training and inference without drawing terrestrial grid electricity or municipal cooling water. Hardware engineers and astronomers, however, warn that vacuum environments make heat rejection difficult without oversized radiator panels, and that adding tens of thousands of large compute satellites raises orbital debris, collision-avoidance, and light-pollution risks.",
+      "For chipmakers and infrastructure investors tracking capital intensity across AI data centers, the FCC approvals highlight how aggressively compute operators are exploring non-terrestrial power envelopes alongside hyperscale terrestrial builds. Readers can compare capital spending and R&D intensity across major silicon suppliers in the GadgetQuant Tech Economics tracker."
+    ],
+    "sources": [
+      {
+        "label": "FCC Space Bureau Order DA-26-1400: FCC Authorizes Starcloud Data Centers in Space (Dec 31, 2026)",
+        "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+      },
+      {
+        "label": "Engadget: FCC grants second approval for an orbital AI data center (Dec 31, 2026)",
+        "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+      },
+      {
+        "label": "Bloomberg: Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers (Dec 31, 2026)",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "FCC Orbital AI Data Center Authorization Milestones",
+          "items": [
+            {
+              "date": "Nov 2026",
+              "title": "SpaceX Starmind approved",
+              "detail": "FCC grants first orbital AI data center license for up to 1,000,000 satellites."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Starcloud Order DA-26-1400 issued",
+              "detail": "FCC Space Bureau authorizes up to 88,000 satellites across five 600-850 km sun-synchronous shells."
+            },
+            {
+              "date": "Nov 25, 2033",
+              "title": "SpaceX Starmind initial deadline",
+              "detail": "First Starmind orbital compute satellites required to be in place."
+            },
+            {
+              "date": "Dec 30, 2033",
+              "title": "Starcloud initial deployment deadline",
+              "detail": "Starcloud must begin deploying and operating authorized space stations."
+            },
+            {
+              "date": "Dec 30, 2040",
+              "title": "Starcloud full constellation deadline",
+              "detail": "Final cutoff to complete deployment of all 88,000 approved satellites."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "By authorizing a second set of data centers in space, we act today to advance America's leadership in space and super intelligence.",
+          "attribution": "Brendan Carr",
+          "role": "Chairman, Federal Communications Commission"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "anthropic-cto-apologizes-for-claude-privacy-lapses-orders-audits",
+    "title": "Anthropic CTO Apologizes for Two Claude Privacy Lapses and Orders Audits",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/anthropic-cto-apologizes-for-claude-privacy-lapses-orders-audits.jpg",
+    "imageAlt": "Rows of enterprise server racks inside a secured data center room",
+    "imageCredit": {
+      "text": "Photo: Indrajit Das, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
+    },
+    "excerpt": "Anthropic CTO Rahul Patil apologized on December 31 for two Claude privacy incidents involving Sift data sharing and an undisclosed Claude Desktop fingerprinting test, ordering full vendor and telemetry audits.",
+    "keyTakeaways": [
+      "Anthropic CTO Rahul Patil posted a public apology via @anthropicai on December 31, acknowledging the company was too slow to inform users directly about two separate privacy incidents.",
+      "The first incident unintentionally sent Claude chat titles, project titles, and page URLs to third-party anti-fraud vendor Sift between June 2024 and December 2026 across web and desktop clients.",
+      "The second incident involved an internal Claude Desktop anti-fraud test codenamed Umber Finch that ran from December 15 to December 27, 2026, collecting hardware identifiers on under 10% of accounts.",
+      "Patil committed to auditing all third-party vendors and internal data-collection pipelines, removing unnecessary telemetry, publishing formal privacy operating principles, and expanding privacy engineering staff."
+    ],
+    "body": [
+      "Anthropic Chief Technology Officer and Head of Engineering Rahul Patil issued a public apology on December 31, 2026, after two separate privacy lapses in Claude's web and desktop clients drew scrutiny from security researchers and users. Writing from the official @anthropicai account on X, Patil acknowledged that internal engineering reviews uncovered mistakes in Anthropic's anti-fraud systems and conceded the company was too slow to communicate directly with affected customers.",
+      "The first incident stemmed from an integration with third-party fraud-detection vendor Sift that ran from June 2024 through December 2026. According to Anthropic's disclosures and reporting from Business Insider and Reuters, the pipeline unintentionally transmitted user chat titles, project titles, limited location metadata, and page URLs that could occasionally contain verbatim prompt text. Anthropic stated that Sift did not use the transmitted data for AI model training and began deleting the records.",
+      "The second incident centered on an undisclosed anti-fraud and device-fingerprinting test inside Claude Desktop, internally codenamed Umber Finch, which ran between December 15 and December 27, 2026. While Anthropic said the test affected fewer than 10% of accounts and did not read chat contents or typed text, researchers documented that the desktop build gathered deeper hardware identifiers, system configurations, and security settings than necessary, triggering a proposed class-action filing.",
+      "To address both failures, Patil outlined a four-part remediation plan: a comprehensive audit of every third-party vendor integration with public reporting of findings, an internal data-collection audit to strip out unnecessary telemetry, publication of formal user-privacy operating principles, and additional staffing and infrastructure investment dedicated to privacy engineering.",
+      "The apology caps a rocky week for desktop AI client telemetry, arriving hours after OpenAI confirmed a separate bug in ChatGPT and Codex Desktop that uploaded up to 1 MiB of local Git diffs despite opt-out settings. Developers running local AI clients on machines with sensitive repositories should review desktop app permissions, audit outbound network telemetry, and track ongoing exposure disclosures in the GadgetQuant Device Security hub."
+    ],
+    "sources": [
+      {
+        "label": "Anthropic (@anthropicai) on X: Statement from CTO Rahul Patil on privacy incidents and audits (Dec 31, 2026)",
+        "url": "https://x.com/anthropicai/status/2138823724597948788"
+      },
+      {
+        "label": "Techmeme: Anthropic's Rahul Patil apologizes for two privacy incidents and lists audit measures (Dec 31, 2026)",
+        "url": "https://www.techmeme.com/261231/p27#a261231p27"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/anthropicai/status/2138823724597948788",
+          "caption": "Anthropic CTO Rahul Patil's December 31, 2026 statement apologizing for the two Claude privacy incidents and outlining vendor and data-collection audits."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Two Claude Privacy Incidents Addressed in Anthropic's December 31 Audit Plan",
+          "headers": [
+            "Incident",
+            "Active Window",
+            "Data Exposed or Collected",
+            "Remediation Status"
+          ],
+          "rows": [
+            [
+              "Sift anti-fraud integration",
+              "Jun 2024 - Dec 2026",
+              "Chat titles, project titles, page URLs, limited location",
+              "Vendor deletion underway; full vendor audit"
+            ],
+            [
+              "Umber Finch desktop test",
+              "Dec 15 - Dec 27, 2026",
+              "Hardware IDs, system config, security settings (<10% users)",
+              "Test halted; data-collection audit ordered"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "msi-launches-katana-18-hx-gaming-laptop-with-300hz-display",
+    "title": "MSI Launches 18-Inch Katana 18 HX Gaming Laptop With 3.2K 300Hz Panel",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/msi-launches-katana-18-hx-gaming-laptop-with-300hz-display.jpg",
+    "imageAlt": "Matte-black MSI gaming laptop open on a wooden tabletop",
+    "imageCredit": {
+      "text": "Photo: Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:MSI_GS75_Stealth_on_the_table_20221224.jpg"
+    },
+    "excerpt": "MSI expanded its mid-range Katana lineup with the 18-inch Katana 18 HX (A14WX), pairing Intel 14th Gen Core HX CPUs and Nvidia RTX 5050 to RTX 5070 laptop GPUs with an optional 3.2K 300Hz IPS-level display.",
+    "keyTakeaways": [
+      "The MSI Katana 18 HX (A14WX) brings an 18-inch chassis (402 x 279 x 24.95 mm, 2.55 kg) to MSI's mainstream Katana gaming line with three IPS-level panel options up to 3.2K (3200 x 1800) at 300Hz.",
+      "Graphics options span Nvidia's GeForce RTX 5050, RTX 5060, and RTX 5070 Laptop GPUs with 8GB GDDR7 VRAM and up to 115W TGP via Dynamic Boost.",
+      "Compute is handled by 14th Gen Intel Core HX processors up to the Core i9-14900HX, paired with dual DDR5-5600 SO-DIMM slots supporting up to 96GB RAM and dual M.2 slots (one PCIe Gen4, one PCIe Gen5).",
+      "Power and I/O include an 80 Wh 4-cell battery, a 250W adapter supporting 180W combined OverBoost, 2.5GbE LAN, Wi-Fi 6E, HDMI 2.1, and two USB-C 3.2 Gen 2 ports with DisplayPort and Power Delivery 3.0."
+    ],
+    "body": [
+      "MSI has expanded its mainstream Katana gaming laptop series into the 18-inch class with the global unveiling of the Katana 18 HX (A14WX). Positioned below MSI's flagship Titan and Raider systems, the new chassis pairs Intel's 14th Gen Core HX processors and Nvidia GeForce RTX 50-series laptop graphics with a headline 3.2K 300Hz display option typically reserved for pricier desktop replacements.",
+      "According to MSI's product specifications and launch coverage from Notebookcheck and YugaTech, buyers can configure the Katana 18 HX with three 18-inch IPS-level screens: an entry 1920 x 1200 (FHD+) 144Hz panel covering 100% sRGB, a mid-tier 2560 x 1600 (QHD+) 240Hz panel rated for 100% DCI-P3, and a top-tier 3200 x 1800 (3.2K) 300Hz panel also covering 100% DCI-P3. The chassis measures 402 x 279 x 24.95 mm and weighs approximately 2.55 kg.",
+      "Inside, the A14WX series runs on Intel's HM770 chipset with CPU options scaling from the Core i7-14650HX up to the Core i9-14900HX. Graphics configurations cover the Nvidia GeForce RTX 5050, RTX 5060, and RTX 5070 Laptop GPUs, each carrying 8GB of GDDR7 memory and rated for up to 115W maximum graphics power with Dynamic Boost. Under MSI OverBoost, the Cooler Boost dual-fan thermal assembly with phase-change thermal compound supports up to 180W of combined CPU and GPU power from the bundled 250W adapter.",
+      "Upgradeability remains a practical highlight for an 18-inch mid-range machine. The motherboard includes two DDR5-5600 SO-DIMM slots supporting up to 96GB of memory alongside two M.2 NVMe storage slots, one wired for PCIe Gen4 and one supporting PCIe Gen5. Port selection covers HDMI 2.1 (8K 60Hz or 4K 120Hz), two USB-C 3.2 Gen 2 ports with DisplayPort and Power Delivery 3.0, three USB-A 3.2 Gen 1 ports, a 2.5GbE RJ45 jack, Wi-Fi 6E, Bluetooth 5.4, and an 80 Wh 4-cell battery.",
+      "MSI has not yet published broad regional retail pricing for every 3.2K 300Hz configuration, though early partner listings show base Core i7 and RTX 5070 144Hz builds targeting the mid-range 18-inch tier ahead of CES 2027. Buyers weighing 8GB VRAM limits at 3.2K resolution versus 1440p gaming performance can compare mobile GPU efficiency and display trade-offs using GadgetQuant's hardware guides."
+    ],
+    "sources": [
+      {
+        "label": "MSI Official Product Page: Katana 18 HX A14WX Overview and Specifications",
+        "url": "https://www.msi.com/Laptop/Katana-18-HX-A14WX/Overview"
+      },
+      {
+        "label": "YugaTech: MSI launches 18-inch Katana gaming laptop with 300Hz display (Jan 1, 2027)",
+        "url": "https://www.yugatech.com/news/msi-launches-18-inch-katana-gaming-laptop-with-300hz-display/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "MSI Katana 18 HX (A14WX) Display Tiers and Core Hardware Specs",
+          "headers": [
+            "Component",
+            "Entry Configuration",
+            "Mid-Tier Configuration",
+            "Top Configuration"
+          ],
+          "rows": [
+            [
+              "18-Inch Display",
+              "FHD+ (1920x1200) 144Hz, 100% sRGB",
+              "QHD+ (2560x1600) 240Hz, 100% DCI-P3",
+              "3.2K (3200x1800) 300Hz, 100% DCI-P3"
+            ],
+            [
+              "Processor (CPU)",
+              "Intel Core i7-14650HX",
+              "Intel Core i7-14650HX",
+              "Up to Intel Core i9-14900HX"
+            ],
+            [
+              "Laptop GPU",
+              "RTX 5050 8GB GDDR7 (115W)",
+              "RTX 5060 8GB GDDR7 (115W)",
+              "RTX 5070 8GB GDDR7 (115W)"
+            ],
+            [
+              "Memory & Storage",
+              "2x DDR5-5600 (up to 96GB)",
+              "1x PCIe Gen4 + 1x PCIe Gen5 M.2",
+              "80 Wh battery, 250W PSU, 2.55 kg"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "gamenative-1-4-3-restores-rockstar-games-adds-epic-anti-cheat-on-android",
+    "title": "GameNative 1.4.3 Restores Rockstar PC Games and Epic Anti-Cheat on Android",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T06:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/gamenative-1-4-3-restores-rockstar-games-adds-epic-anti-cheat-on-android.jpg",
+    "imageAlt": "Handheld gaming console resting on a dark surface showing analog thumbsticks and buttons",
+    "imageCredit": {
+      "text": "Photo: TomasVial, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Anbernic_RG40XX.jpg"
+    },
+    "excerpt": "Open-source Android PC-gaming layer GameNative v1.4.3 ships Proton 11.0-3 defaults, fixes Rockstar titles broken by Social Club 2.4.0.319, and enables Epic Anti-Cheat mode on stock Android phones.",
+    "keyTakeaways": [
+      "GameNative v1.4.3, released December 31, 2026 on GitHub (utkarshdalal/GameNative), switches new containers to Proton 11.0-3, DXVK 3.2.1, VKD3D 3.2, and Turnip v27.0.0-R4 by default.",
+      "The update restores Rockstar PC titles including GTA IV, GTA V, and Red Dead Redemption 2 after Rockstar's Social Club 2.4.0.319 launcher update broke launches.",
+      "Anti-Cheat mode now starts on unrooted stock Android phones and covers Rocket League plus 26 additional Epic Games titles including Fall Guys, Dead by Daylight, and The Division 2.",
+      "Additional fixes bring Android 18 container launches, rootless NeuralScale NPU upscaling on AYN Odin 3 and Retroid RP6 handhelds, and D3D12 restoration on Mali r54 drivers."
+    ],
+    "body": [
+      "The open-source GameNative project released version 1.4.3 on December 31, 2026, delivering a major compatibility update for running Windows PC games locally on Android phones, gaming handhelds, and Quest headsets. Published on GitHub as standard (gamenative-v1.4.3.apk) and legacy XR builds, the release upgrades default graphics translation layers while resolving launcher and anti-cheat blockers that hit popular multiplayer and single-player titles.",
+      "New containers created in GameNative v1.4.3 now default to Proton 11.0-3 alongside DXVK 3.2.1, VKD3D 3.2, and Turnip v27.0.0-R4. According to the official GitHub release notes, the Proton 11.0-3 upgrade directly resolves launch and runtime issues across The Last of Us Part I, The Last of Us Part II Remastered, RimWorld 1.7, Brawlhalla, South Park: The Fractured But Whole, and Final Fantasy XII The Zodiac Age, while the updated graphics stack fixes Unity video playback on Proton 11.",
+      "A key fix restores compatibility for Rockstar Games titles, including Grand Theft Auto IV, Grand Theft Auto V, and Red Dead Redemption 2, which had stopped launching after Rockstar's Social Club 2.4.0.319 update. Developers also refactored launcher handling so future Rockstar launcher updates will no longer require a full GameNative app release to keep working.",
+      "On the multiplayer front, GameNative v1.4.3 expands Anti-Cheat mode for Epic Games Store titles and enables Anti-Cheat mode to boot on stock, unrooted Android phones while eliminating startup stalls in heavily multithreaded games. Rocket League is confirmed working, and the bundled configuration enables Anti-Cheat mode for 26 additional Epic titles, including Fall Guys, Dead by Daylight, ARK: Survival Evolved, Far Cry 5, For Honor, Watch Dogs 2, and Tom Clancy's The Division 2.",
+      "Hardware and OS compatibility also widened across Qualcomm, ARM Mali, and newer Android builds. The update fixes container startup on Android 18, restores D3D12 titles on Mali r54 drivers and Android 17, adds Qualcomm DX11 driver support in Gamescope with HDR fixes on Android 17, and unlocks rootless NeuralScale NPU upscaling on AYN Odin 3, Retroid RP Nova, and Retroid RP6 handhelds. A new Newer components button lets users upgrade existing containers to the latest Proton, FEX, and Box64 builds in one tap."
+    ],
+    "sources": [
+      {
+        "label": "GitHub utkarshdalal/GameNative: Release v1.4.3 changelog and APK builds (Dec 31, 2026)",
+        "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Major Runtime Defaults and Compatibility Fixes in GameNative v1.4.3",
+          "headers": [
+            "Subsystem",
+            "Version or Scope",
+            "Key User Impact"
+          ],
+          "rows": [
+            [
+              "Default Runtime Stack",
+              "Proton 11.0-3, DXVK 3.2.1, VKD3D 3.2",
+              "Fixes TLOU Part I/II, RimWorld 1.7, Unity video"
+            ],
+            [
+              "Rockstar Launcher",
+              "Social Club 2.4.0.319+ fix",
+              "Restores GTA IV, GTA V, Red Dead Redemption 2"
+            ],
+            [
+              "Epic Anti-Cheat Mode",
+              "Stock Android; Rocket League + 26 titles",
+              "No root needed; fixes multi-thread startup stalls"
+            ],
+            [
+              "GPU & OS Support",
+              "Turnip v27.0.0-R4, Mali r54, Android 18",
+              "Restores Mali D3D12; adds Odin 3/RP6 NPU NeuralScale"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "openai-codex-desktop-bug-uploads-git-diffs-with-analytics-off",
     "title": "OpenAI Codex Desktop Bug Sent 1MB Git Diffs With Analytics Off",
     "category": "Device Security",
