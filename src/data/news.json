@@ -1,5 +1,384 @@
 [
   {
+    "slug": "oregon-hb-4144-lithium-battery-trash-ban-takes-effect-with-500-fine",
+    "title": "Oregon Bans Lithium Batteries in Household Trash With $500 Fine",
+    "category": "Battery Safety",
+    "publishedAt": "2027-01-01T15:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/oregon-hb-4144-lithium-battery-trash-ban-takes-effect-with-500-fine.jpg",
+    "imageAlt": "Rechargeable battery pack inspected for safe disposal and recycling",
+    "imageCredit": {
+      "text": "Photo: Lklundin, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1PN51-2_Battery_(4_of_5).jpg"
+    },
+    "excerpt": "Oregon House Bill 4144 took effect January 1, 2027, prohibiting loose or removable portable lithium-ion batteries in household trash with civil penalties up to $500 per battery.",
+    "keyTakeaways": [
+      "Oregon House Bill 4144 (Chapter 119, 2026 Oregon Laws) took effect January 1, 2027, banning loose and easily removable batteries up to 25 pounds from household trash.",
+      "Violators face civil penalties of up to $500 per violation, with each improperly discarded battery counted separately.",
+      "Producer Responsibility Organizations must submit statewide recycling plans to Oregon DEQ by September 1, 2028 and launch free drop-off sites by July 1, 2029."
+    ],
+    "body": [
+      "Oregon residents can no longer legally throw loose or easily removable lithium-ion and portable batteries into household garbage or curbside recycling bins as of January 1, 2027. House Bill 4144, enacted as Chapter 119 of the 2026 Oregon Laws and signed by Governor Tina Kotek on April 7, 2026, carries civil penalties of up to $500 per violation, with each discarded battery counted as a separate offense.",
+      "The statute targets the surge in thermal runaway fires sparked when crushed rechargeable packs ignite inside garbage trucks, transfer stations, and material recovery facilities. The disposal prohibition covers single-use and rechargeable portable and midsize batteries weighing up to 25 pounds, including removable lithium-ion packs from power tools, cameras, cordless vacuums, laptops, and e-bikes.",
+      "Several battery categories remain exempt from the household trash ban under HB 4144. Built-in batteries that are not designed to be easily removed by consumers, electric vehicle traction packs, stationary grid storage systems, heavy lead-acid automotive batteries, and designated medical device batteries fall outside the municipal bin restriction.",
+      "While the disposal ban and penalty authority took effect on January 1, 2027, the producer-funded statewide collection network will roll out over the next two and a half years under Oregon Department of Environmental Quality oversight. Battery manufacturers selling into Oregon must join a Producer Responsibility Organization, submit operational plans by September 1, 2028, and open a free statewide drop-off network by July 1, 2029 that places 95% of residents within 15 miles of a collection site.",
+      "Until the producer-funded network launches, Oregon county solid-waste agencies advise residents to tape battery terminals and take dead or swollen packs to county hazardous-waste transfer stations or participating retail drop-off bins. Oregon joins North Carolina, whose landfill and incineration ban on lithium-ion batteries and battery-embedded electronics took effect December 1, 2026 with $100 to $500 fines, and readers can track ongoing lithium-ion recall hazards on GadgetQuant's battery safety desk."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Oregon HB 4144 Battery Disposal Ban and Recycling Rollout",
+          "items": [
+            {
+              "date": "Apr 7, 2026",
+              "title": "House Bill 4144 signed into law",
+              "detail": "Enacted as Chapter 119, 2026 Oregon Laws to curb lithium-ion fires in waste trucks and sorting plants."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Household trash ban takes effect",
+              "detail": "Knowingly discarding loose or removable portable/midsize batteries up to 25 lb carries up to $500 per violation."
+            },
+            {
+              "date": "Sep 1, 2028",
+              "title": "Producer recycling plans due to Oregon DEQ",
+              "detail": "Battery Producer Responsibility Organizations (PROs) must submit formal statewide collection plans."
+            },
+            {
+              "date": "Jul 1, 2029",
+              "title": "Free statewide drop-off network launches",
+              "detail": "Manufacturer-funded sites must place at least 95% of Oregon residents within 15 miles of a collection point."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Oregon HB 4144 Scope: Covered vs. Exempt Batteries",
+          "headers": [
+            "Category",
+            "Weight / Form",
+            "Status Under HB 4144"
+          ],
+          "rows": [
+            [
+              "Loose or removable lithium-ion packs",
+              "Up to 25 lb (tools, e-bikes, cameras)",
+              "Banned from trash (up to $500 fine)"
+            ],
+            [
+              "Single-use portable cells",
+              "AA, AAA, coin, button cells",
+              "Banned from trash"
+            ],
+            [
+              "Non-removable embedded batteries",
+              "Sealed phones, earbuds, toys",
+              "Exempt from HB 4144 bin ban"
+            ],
+            [
+              "EV, lead-acid, and medical batteries",
+              "Over 25 lb or regulated classes",
+              "Exempt (covered by separate rules)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oregon Department of Environmental Quality: Recycling Programs",
+        "url": "https://www.oregon.gov/deq/recycling/Pages/default.aspx"
+      },
+      {
+        "label": "Deschutes County Solid Waste: Oregon Battery Disposal Ban (HB 4144)",
+        "url": "https://www.deschutescounty.gov/solidwaste/page/oregon-battery-disposal-ban"
+      },
+      {
+        "label": "Oregon Legislature: HB 4144 (2026 Regular Session)",
+        "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4144"
+      }
+    ]
+  },
+  {
+    "slug": "google-tpus-hit-25-percent-of-ai-compute-as-nvidia-holds-63-percent",
+    "title": "Google TPUs Hit 25% of Global AI Compute While Nvidia Holds 63%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T15:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-tpus-hit-25-percent-of-ai-compute-as-nvidia-holds-63-percent.jpg",
+    "imageAlt": "Rows of server racks inside a Google hyperscale data center",
+    "imageCredit": {
+      "text": "Photo: Lambtron, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Google_data_center.jpg"
+    },
+    "excerpt": "Epoch AI's December 31, 2026 dataset estimates Google's custom TPUs captured 25% of global AI compute capacity shipped in Q2 2026, trailing Nvidia's 63% share.",
+    "keyTakeaways": [
+      "Epoch AI estimates Google's custom TPUs accounted for 25% of global AI compute capacity sold or shipped in Q2 2026, measured in H100-equivalents (H100e).",
+      "Nvidia remained the dominant AI chip designer at 63% share, while Amazon (5%), AMD (4%), Huawei (3%), and Cambricon (<1%) split the remainder.",
+      "Total quarterly AI compute capacity added across all designers has grown roughly 2.5x per year since 2024, meaning smaller percentage shares still reflect rising absolute volumes."
+    ],
+    "body": [
+      "Google's custom Tensor Processing Units reached 25% of all global AI computing capacity sold or shipped in the second quarter of 2026, making Google the clear runner-up to Nvidia in data-center silicon. According to an updated AI chip market share dataset published by nonprofit research group Epoch AI on December 31, 2026, Nvidia held 63% of Q2 2026 compute capacity, while every other designer remained in single digits.",
+      "Epoch AI calculates each designer's share using H100-equivalents (H100e), a standardized unit equal to the theoretical dense 8-bit (FP8) compute throughput of one Nvidia H100 GPU. Measuring by compute capacity rather than raw unit counts allows direct comparisons between differently sized accelerators across vendors. Behind Nvidia (63%) and Google (25%), Amazon's Trainium and Inferentia chips accounted for 5%, AMD's Instinct accelerators held 4%, Huawei's Ascend line captured 3%, and Cambricon registered under 1%.",
+      "The research group notes that shares track the chip designer rather than the foundry, since TSMC fabricates the vast majority of leading-edge AI accelerators for Nvidia, Google, AMD, and Amazon alike. Epoch AI also cautions that a shrinking percentage share does not mean declining absolute shipments: total quarterly AI compute capacity added across all designers has expanded by roughly 2.5x per year since 2024.",
+      "The mid-2026 compute share milestone helps explain why custom silicon is reshaping wafer and high-bandwidth memory allocation heading into 2027. While Nvidia continues to dominate merchant GPU deployments across cloud providers and enterprise clusters, Google's internal Gemini workloads and expanding cloud TPU deployments have established custom ASICs as a quarter of global AI compute supply, with direct knock-on effects for HBM supply and consumer hardware pricing tracked across GadgetQuant's silicon coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Q2 2026 Global AI Chip Compute Share by Designer (% of H100-Equivalents)",
+          "categories": [
+            "Nvidia",
+            "Google (TPU)",
+            "Amazon",
+            "AMD",
+            "Huawei"
+          ],
+          "series": [
+            {
+              "name": "Q2 2026 Share (%)",
+              "data": [
+                63,
+                25,
+                5,
+                4,
+                3
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Share of AI computing power sold or shipped in Q2 2026, measured in H100-equivalents (dense FP8 ops/sec). Cambricon held <1%. Source: Epoch AI (updated Dec. 31, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Epoch AI: AI Chip Market Share by Designer (Updated Dec. 31, 2026)",
+        "url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer"
+      },
+      {
+        "label": "Epoch AI: AI Chip Sales Dataset Methodology",
+        "url": "https://epoch.ai/data/ai-chip-sales-documentation/methodology"
+      },
+      {
+        "label": "Tom's Hardware: Google's TPUs Emerge as Nvidia's Chief Rival in AI Compute",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
+      }
+    ]
+  },
+  {
+    "slug": "cpuid-hwmonitor-1-69-adds-intel-nova-lake-npu-and-rtx-50-telemetry",
+    "title": "CPUID HWMonitor 1.69 Adds Intel Nova Lake NPU and RTX 50 Telemetry",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T15:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cpuid-hwmonitor-1-69-adds-intel-nova-lake-npu-and-rtx-50-telemetry.jpg",
+    "imageAlt": "Close-up of a liquid-cooled GPU hardware blade with power delivery and sensors",
+    "imageCredit": {
+      "text": "Photo: Steve Jurvetson, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_(54685994424).jpg"
+    },
+    "excerpt": "CPUID's HWMonitor 1.69 for Windows adds preliminary Intel Nova Lake and Razor Lake support, live NPU TOPs telemetry, and granular RTX 50 series power-rail and SM utilization sensors.",
+    "keyTakeaways": [
+      "HWMonitor 1.69 adds preliminary support for Intel Nova Lake and Razor Lake CPUs alongside NPU clock speed and TOPs telemetry on Arrow Lake and Nova Lake.",
+      "NVIDIA GeForce RTX 50 series monitoring expands with detailed power rails, GPU Core VRM efficiency, and per-unit Stream Multiprocessor utilization (Tensor, integer, FP16/32/64).",
+      "The Windows utility also upgrades AMD Radeon RX 9000 and Intel Arc B580 telemetry, adds Radeon AI PRO R9700 support, and fixes negative-value graph bugs."
+    ],
+    "body": [
+      "CPUID has released HWMonitor 1.69 for Windows x86 and x64 systems, introducing preliminary processor support for Intel's upcoming Nova Lake and Razor Lake architectures alongside deep power and compute telemetry for NVIDIA GeForce RTX 50 series graphics cards. The free monitoring utility is available immediately as both a standard installer and a portable ZIP package directly from CPUID.",
+      "For NVIDIA RTX 5000-series desktop and workstation owners, version 1.69 exposes significantly more granular hardware sensors than prior releases. Users can now inspect individual GPU power rails, GPU Core VRM efficiency readouts, and detailed Stream Multiprocessor (SM) utilization split across Tensor cores, integer units, and FP16, FP32, and FP64 floating-point pipelines. Those metrics help PC builders and overclockers diagnose power-delivery bottlenecks and verify whether local AI workloads are saturating Tensor hardware.",
+      "On the processor side, CPUID added live NPU clock speed and TOPs (trillions of operations per second) readouts for Intel Arrow Lake and Nova Lake chips, plus specific recognition for the Intel Core Ultra 7 260K. AMD desktop and workstation hardware also receives broad coverage, including the Ryzen 7 8695G and 8695F, Ryzen 5 8495G, 8495GE, and 8395F, Ryzen 3 8295GE (Zen 4 Phoenix), the AMD Radeon AI PRO R9700, expanded Radeon RX 9000 metrics, and safer AMD Platform Management Framework (PMF) telemetry via the AMD SDK.",
+      "Rounding out the release, HWMonitor 1.69 improves telemetry for Intel Arc B580 graphics cards and the MSI Claw 8 Ex AI+ handheld, adds support for the Thermal Grizzly WireView Pro II Noctua Edition inline power monitor, fixes a bug that produced negative values in sensor graphs, and ships new green and red interface themes. PC builders checking real-world load wattage can pair the new power-rail sensors with GadgetQuant's PSU wattage calculator when sizing upgrades."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CPUID HWMonitor 1.69 Key Hardware and Telemetry Additions",
+          "headers": [
+            "Vendor / Platform",
+            "Supported Hardware",
+            "New Telemetry & Features"
+          ],
+          "rows": [
+            [
+              "Intel",
+              "Nova Lake, Razor Lake, Core Ultra 7 260K, Arc B580",
+              "Preliminary CPU support; Arrow/Nova Lake NPU clock & TOPs; Arc B580 sensors"
+            ],
+            [
+              "NVIDIA",
+              "GeForce RTX 5000 (RTX 50) series",
+              "Detailed power rails, GPU Core VRM efficiency, SM usage (Tensor/INT/FP16-64)"
+            ],
+            [
+              "AMD",
+              "Radeon RX 9000, AI PRO R9700, Ryzen 8695G-8295GE",
+              "New RX 9000 metrics; safer AMD PMF SDK telemetry; Zen 4 Phoenix SKUs"
+            ],
+            [
+              "Systems & Tools",
+              "MSI Claw 8 Ex AI+, WireView Pro II Noctua Ed.",
+              "Handheld & inline power telemetry; negative graph bug fix; green/red themes"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPUID Official HWMonitor 1.69 Release Notes and Downloads",
+        "url": "https://www.cpuid.com/softwares/hwmonitor.html"
+      }
+    ]
+  },
+  {
+    "slug": "chinese-ev-brands-capture-20-1-percent-of-norway-record-2026-market",
+    "title": "Chinese EV Brands Capture 20.1% of Norway's Record 2026 Car Market",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T15:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/chinese-ev-brands-capture-20-1-percent-of-norway-record-2026-market.jpg",
+    "imageAlt": "Electric vehicle charging station in Norway during winter",
+    "imageCredit": {
+      "text": "Photo: Daniel Mietchen, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_station_in_Utne.jpg"
+    },
+    "excerpt": "Official OFV data published January 1, 2027 shows Norway registered a record 191,842 passenger cars in 2026 at 98.2% EV share, with Chinese brands jumping 56% to 20.1% of the market.",
+    "keyTakeaways": [
+      "Norway registered an all-time record 191,842 new passenger cars in 2026 (+6.8% YoY), with battery-electric vehicles reaching 98.2% share (188,478 EVs) and 99.2% in December.",
+      "Chinese automakers surged 56% to 38,526 registrations, lifting their share from 13.8% in 2025 to 20.1% in 2026 as BYD and XPeng both entered Norway's top 10 brands.",
+      "Tesla remained Norway's top-selling marque with 30,572 registrations, while December hit a record 40,252 cars ahead of Norway's January 1, 2027 EV VAT threshold change."
+    ],
+    "body": [
+      "Chinese automakers captured 20.1% of all new passenger cars registered in Norway in 2026, up sharply from 13.8% in 2025, as Europe's most advanced electric-vehicle market posted its highest annual sales volume in history. Official 2026 registration data published January 1, 2027 by the Norwegian Road Federation (OFV) shows 191,842 new passenger cars hit Norwegian roads last year, up 6.8% from 2025 and the first time the country crossed 180,000 units.",
+      "Battery-electric vehicles accounted for 98.2% of all new passenger cars in 2026, totaling 188,478 EVs compared with 95.9% in 2025. Electric share climbed to 99.2% in December alone, when buyers rushed to beat Norway's January 1, 2027 value-added tax threshold adjustment, driving an all-time monthly record of 40,252 registrations. Commercial fleets crossed a parallel milestone as electric vans reached a majority for the first time at 57.0% of 25,936 new vans.",
+      "Chinese brands led the competitive shift, growing volume 56% year over year to 38,526 cars so that one in five new Norwegian passenger cars came from a Chinese marque. BYD and XPeng topped the Chinese lineup and both finished among Norway's ten largest brands overall, with XPeng nearly doubling its 2025 volume. Because Norway is outside the European Union and has not imposed the EU's extra countervailing tariffs on China-built EVs, aggressive pricing and rapid model availability helped Chinese makers gain ground despite ongoing Western scrutiny over connected-car data security.",
+      "Tesla held the overall number-one brand spot in Norway with 30,572 registrations, while Toyota nearly doubled its sales and joined BYD, XPeng, Kia, Zeekr, Smart, Changan, and Cupra in setting all-time Norwegian brand records. OFV chief executive Geir Inge Stokke noted that 29 brands surpassed 1,000 registrations in 2026 versus 25 in 2025, warning that established automakers can no longer take market share for granted as competition intensifies heading into 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Norway 2026 New Vehicle Registrations (OFV Official Annual Data)",
+          "headers": [
+            "Metric",
+            "2026 Result",
+            "Comparison / Context"
+          ],
+          "rows": [
+            [
+              "Total new passenger cars",
+              "191,842",
+              "+6.8% vs. 2025 (all-time record)"
+            ],
+            [
+              "Battery-electric car share",
+              "98.2% (188,478 EVs)",
+              "Up from 95.9% in 2025; 99.2% in Dec."
+            ],
+            [
+              "Chinese automaker share",
+              "20.1% (38,526 cars)",
+              "Up 56% YoY from 13.8% in 2025"
+            ],
+            [
+              "December 2026 registrations",
+              "40,252",
+              "All-time monthly record (prev. 39,495)"
+            ],
+            [
+              "Electric van share",
+              "57.0% (14,787 vans)",
+              "First-ever EV majority in 25,936 vans"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "OFV (Norwegian Road Federation): 2026 Annual Car Registration Report (Jan. 1, 2027)",
+        "url": "https://ofv.no/aktuelt/fra-brastopp-til-rekordrush-2026-ble-tidenes-bilar"
+      }
+    ]
+  },
+  {
+    "slug": "apple-carplay-ultra-ends-2026-with-aston-martin-still-its-only-brand",
+    "title": "Apple CarPlay Ultra Ends 2026 With Aston Martin Still Its Only Brand",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T15:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-carplay-ultra-ends-2026-with-aston-martin-still-its-only-brand.jpg",
+    "imageAlt": "Aston Martin DB12 sports car, the sole production vehicle line shipping with Apple CarPlay Ultra",
+    "imageCredit": {
+      "text": "Photo: Chanokchon, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Aston_Martin_DB12_(TH).jpg"
+    },
+    "excerpt": "More than 19 months after its May 2025 debut on Aston Martin models, Apple's next-generation CarPlay Ultra closed all of 2026 without adding a single new automaker.",
+    "keyTakeaways": [
+      "Apple CarPlay Ultra finished 2026 with zero additional automakers shipping the platform, leaving Aston Martin as its sole production partner heading into 2027.",
+      "When Apple launched CarPlay Ultra on May 15, 2025, it named Hyundai, Kia, and Genesis as committed future partners, but none delivered a shipping model in 2026.",
+      "Major automakers including BMW, Mercedes-Benz, Renault, and Volvo have resisted ceding instrument-cluster UI and vehicle data control to Apple."
+    ],
+    "body": [
+      "Apple's next-generation CarPlay Ultra infotainment platform closed out the entirety of 2026 without adding a single new automaker, leaving Aston Martin as the only brand shipping the software more than 19 months after its commercial debut. As MacRumors noted on January 1, 2027, every production vehicle currently offering CarPlay Ultra remains a six-figure Aston Martin model such as the DBX, DB12, and Vanquish.",
+      "Apple officially launched CarPlay Ultra on May 15, 2025, positioning it as a deep multi-screen upgrade over standard CarPlay that takes over the digital instrument cluster, speedometer and tachometer gauges, climate controls, and vehicle settings while running on an iPhone 12 or newer. At launch, Apple said Hyundai, Kia, and Genesis were actively working to bring CarPlay Ultra to their lineups, raising expectations that mainstream models would arrive during 2026.",
+      "None of those brands shipped a CarPlay Ultra vehicle before the end of 2026, and neither Apple nor Hyundai Motor Group has published firm model names or software-update dates for 2027. Standard CarPlay remains widely available across mass-market cars, but the Ultra tier requires deep automaker engineering integration, custom gauge themes, and shared vehicle-bus telemetry.",
+      "Automaker reluctance has centered on software revenue, brand identity, and in-cabin data ownership. Several major manufacturers, including BMW, Mercedes-Benz, Renault, and Volvo, have publicly declined or stepped back from CarPlay Ultra in favor of their own proprietary or Android Automotive-based cockpit stacks. Heading into CES 2027 next week, rival automotive platforms from LG, Qualcomm, Google, and NVIDIA are vying for those same multi-display dashboards while Apple still awaits its first high-volume CarPlay Ultra launch."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Apple CarPlay Ultra Rollout Timeline (2022 to 2027)",
+          "items": [
+            {
+              "date": "Jun 2022",
+              "title": "Next-generation CarPlay previewed at WWDC",
+              "detail": "Apple unveils multi-display instrument cluster integration and lists over a dozen initial automaker logos."
+            },
+            {
+              "date": "May 15, 2025",
+              "title": "CarPlay Ultra launches exclusively on Aston Martin",
+              "detail": "Rolls out on new U.S. and Canadian Aston Martin orders; Apple names Hyundai, Kia, and Genesis as upcoming partners."
+            },
+            {
+              "date": "2026",
+              "title": "Zero additional automakers ship CarPlay Ultra",
+              "detail": "No Hyundai, Kia, Genesis, or rival mass-market vehicles launch with the platform during the calendar year."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Aston Martin enters 2027 as sole shipping brand",
+              "detail": "Mainstream availability remains unscheduled as major European automakers prioritize in-house cockpit OS stacks."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple Newsroom: CarPlay Ultra Begins Rolling Out (May 15, 2025)",
+        "url": "https://www.apple.com/newsroom/2025/05/carplay-ultra-the-next-generation-of-carplay-begins-rolling-out-today/"
+      },
+      {
+        "label": "MacRumors: CarPlay Ultra's Rollout Stalled Completely in 2026 (Jan. 1, 2027)",
+        "url": "https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/"
+      }
+    ]
+  },
+  {
     "slug": "projectdiscovery-says-its-own-ai-red-team-pushed-a-stealer-into-nuclei",
     "title": "ProjectDiscovery Says Its Own AI Red Team Pushed a Stealer Into Nuclei",
     "category": "Device Security",
