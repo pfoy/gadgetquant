@@ -1,5 +1,144 @@
 [
   {
+    "slug": "google-raises-us-pixel-11-prices-by-up-to-350-four-months-after-launch",
+    "title": "Google Raises US Pixel 11 Prices by Up to $350 Four Months After Launch",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T19:02:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-raises-us-pixel-11-prices-by-up-to-350-four-months-af.jpg",
+    "imageAlt": "Row of smartphones on white display stands with blank price cards on a wooden store counter",
+    "excerpt": "Google has quietly raised US list prices on nine of 11 Pixel 11 configurations, with the Pixel 11 Pro now starting at $1,199 and 1TB models up as much as $350. The UK, EU and India saw increases too.",
+    "keyTakeaways": [
+      "The Pixel 11 Pro now starts at $1,199 on the US Google Store, up from $1,099, and its 1TB version rose $350 to $1,799.",
+      "Every Pixel 11 Pro Fold configuration went up, to $1,999 for 256GB and $2,599 for 1TB; only the base 256GB Pixel 11 and Pixel 11 Pro XL kept their launch prices.",
+      "Google has not announced the change, but a Google devices executive said in July that Pixel prices would be adjusted to memory costs, including on phones already on sale."
+    ],
+    "body": [
+      "Google has raised the price of most Pixel 11 phones in the US, four months after they went on sale in August. The US Google Store now lists the Pixel 11 Pro from $1,199, up from its $1,099 launch price, and the Pixel 11 Pro Fold from $1,999, up from $1,899. Droid Life and GSMArena spotted the new prices on Jan. 1, and Droid Life said they had changed over the previous 24 hours.",
+      "Storage upgrades took the biggest hits. The 1TB Pixel 11 Pro and 1TB Pixel 11 Pro Fold each went up $350, to $1,799 and $2,599. The 1TB Pixel 11 Pro XL rose $250 to $1,899, and 512GB versions across the range rose $80 to $180. Nine of 11 US configurations now cost more.",
+      "Two models were spared: the 256GB Pixel 11 stays at $899 and the 256GB Pixel 11 Pro XL at $1,299. That leaves the entry Pixel 11 Pro only $100 below the Pro XL, down from $200 at launch.",
+      "## Not just the US",
+      "GSMArena reports matching increases in the UK, the EU and India. In the UK the 1TB Pixel 11 Pro went from £1,429 to £1,829; in the EU it went from €1,589 to €1,899, and even the base 256GB Pixel 11 rose there, from €999 to €1,099. Indian list prices rose by ₹10,000 to ₹15,000, though a Google Store discount running until Jan. 31 keeps 256GB models at their old effective price for now. GSMArena says Japan and Singapore also saw increases.",
+      "Google has not explained the change on its store pages, and Droid Life says it does not expect an announcement. GSMArena ties the move to comments from Google devices vice president Shakil Barkat in July, who said memory costs had surged and that Pixel prices would be adjusted to match supply, including on phones already on sale. The larger jumps on 512GB and 1TB models fit that explanation, since those versions carry the most flash memory.",
+      "## What it means for buyers",
+      "Google discounted the Pixel 11 line heavily through December, with the Pixel 11 Pro XL $350 to $400 off for weeks, according to Droid Life. Retailers have not all followed yet: Droid Life said Amazon prices were starting to change but had not moved on every model. Deals below list price may still appear, but the starting point is now higher.",
+      "The rise follows the India-only increase we reported on Dec. 25, when US prices had not changed; that story now carries an update. It also comes as memory makers steer production toward AI data centers, which has pushed up prices for phone storage and RAM. See /news/pixel-11-512gb-prices-jump-165-starting-january-1-amid-memory-crunch/"
+    ],
+    "sources": [
+      {
+        "label": "Google Store US: Pixel 11 Pro",
+        "url": "https://store.google.com/us/product/pixel_11_pro?hl=en-US"
+      },
+      {
+        "label": "Google Store US: Pixel 11 Pro Fold",
+        "url": "https://store.google.com/us/product/pixel_11_pro_fold?hl=en-US"
+      },
+      {
+        "label": "Droid Life: Google Adds Massive Price Increases to Pixel 11 Pro Series",
+        "url": "https://www.droid-life.com/2027/01/01/google-adds-massive-price-increases-to-pixel-11-pro-series/"
+      },
+      {
+        "label": "GSMArena: Google Pixel 11 series prices go up across the board",
+        "url": "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Pixel 11 US list prices before and after the January 2027 increase",
+          "headers": [
+            "Model",
+            "Storage",
+            "Launch price",
+            "New price",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Pixel 11",
+              "256GB",
+              "$899",
+              "$899",
+              "$0"
+            ],
+            [
+              "Pixel 11",
+              "512GB",
+              "$1,019",
+              "$1,099",
+              "+$80"
+            ],
+            [
+              "Pixel 11 Pro",
+              "256GB",
+              "$1,099",
+              "$1,199",
+              "+$100"
+            ],
+            [
+              "Pixel 11 Pro",
+              "512GB",
+              "$1,219",
+              "$1,399",
+              "+$180"
+            ],
+            [
+              "Pixel 11 Pro",
+              "1TB",
+              "$1,449",
+              "$1,799",
+              "+$350"
+            ],
+            [
+              "Pixel 11 Pro XL",
+              "256GB",
+              "$1,299",
+              "$1,299",
+              "$0"
+            ],
+            [
+              "Pixel 11 Pro XL",
+              "512GB",
+              "$1,419",
+              "$1,499",
+              "+$80"
+            ],
+            [
+              "Pixel 11 Pro XL",
+              "1TB",
+              "$1,649",
+              "$1,899",
+              "+$250"
+            ],
+            [
+              "Pixel 11 Pro Fold",
+              "256GB",
+              "$1,899",
+              "$1,999",
+              "+$100"
+            ],
+            [
+              "Pixel 11 Pro Fold",
+              "512GB",
+              "$2,019",
+              "$2,199",
+              "+$180"
+            ],
+            [
+              "Pixel 11 Pro Fold",
+              "1TB",
+              "$2,249",
+              "$2,599",
+              "+$350"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "plaud-aws-storage-breach-exposes-user-recordings-and-transcripts",
     "title": "Plaud Confirms AWS Storage Breach Exposed User Recordings and Transcripts",
     "category": "Device Security",
@@ -17949,7 +18088,9 @@
       "The steepest increases land directly on high-capacity storage configurations. While 256GB Pixel 11 variants are set to rise by Rs 10,000, or roughly $110, 512GB configurations take a sharper Rs 15,000 jump, equal to about $165. Under the revised price sheet, the standard Pixel 11 512GB climbs from Rs 104,999 to Rs 119,999, and the flagship Pixel 11 Pro XL 512GB moves up to Rs 164,999.",
       "Mid-cycle MSRP hikes on flagship handsets are uncommon in consumer electronics, where street prices normally trend downward after launch. The widening gap between 256GB and 512GB pricing points squarely to surging mobile NAND flash and LPDDR memory contract costs.",
       "Major memory manufacturers have aggressively reallocated wafer starts toward high-bandwidth memory (HBM) and enterprise DDR5 for AI data centers, leaving smartphone OEMs bidding over tight mobile flash supply. Google executives had previously acknowledged that component cost inflation could force dynamic hardware pricing adjustments across its portfolio.",
-      "Although US shoppers avoided this immediate January 1 mid-cycle revision and benefited from late-December holiday promotions, the India price sheet illustrates how quickly AI-driven silicon bottlenecks are feeding straight into consumer storage upgrade tiers."
+      "Although US shoppers avoided this immediate January 1 mid-cycle revision and benefited from late-December holiday promotions, the India price sheet illustrates how quickly AI-driven silicon bottlenecks are feeding straight into consumer storage upgrade tiers.",
+      "## Update, Jan. 1, 2027",
+      "Google has since raised US prices as well. The Pixel 11 Pro now starts at $1,199 on the US Google Store, up $100, and 1TB models rose as much as $350; the UK and EU saw increases too. Full details: /news/google-raises-us-pixel-11-prices-by-up-to-350-four-months-after-launch/"
     ],
     "exhibits": [
       {
@@ -17989,6 +18130,10 @@
       {
         "label": "Notebookcheck: Google Confirms Pixel 11 Price Increase Amid Component Pressures",
         "url": "https://www.notebookcheck.net/Google-confirms-Pixel-11-price-increase-hints-at-higher-price-for-Pixel-10a.1351242.0.html"
+      },
+      {
+        "label": "Google Store US: Pixel 11 Pro",
+        "url": "https://store.google.com/us/product/pixel_11_pro?hl=en-US"
       }
     ]
   },
