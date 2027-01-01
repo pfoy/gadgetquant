@@ -1,5 +1,395 @@
 [
   {
+    "slug": "plaud-aws-storage-breach-exposes-user-recordings-and-transcripts",
+    "title": "Plaud Confirms AWS Storage Breach Exposed User Recordings and Transcripts",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/plaud-aws-storage-breach-exposes-user-recordings-and-transcripts.jpg",
+    "imageAlt": "Server storage racks inside a data center facility",
+    "imageCredit": {
+      "text": "Photo: Mike Beltzner, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:312_Adelaide_Street_-_6th_floor_server_room_(5278379952).jpg"
+    },
+    "excerpt": "AI voice-recorder maker Plaud confirmed on January 1, 2027 that unauthorized access to its AWS cloud storage exposed audio recordings, transcriptions, and AI summaries from a subset of customer workspaces.",
+    "keyTakeaways": [
+      "Plaud detected unauthorized activity in a limited portion of its AWS cloud storage on December 15, 2026 and confirmed customer file exposure on December 31.",
+      "Accessed workspace files include voice recordings, transcriptions, and AI-generated summaries, with the exact scope varying by user.",
+      "Plaud says its physical recording devices were not compromised and that independent security investigators confirmed the AWS access has been remediated."
+    ],
+    "body": [
+      "AI note-taking hardware maker Plaud disclosed a cloud storage breach on January 1, 2027 after confirming that an unauthorized party accessed customer audio recordings, transcriptions, and AI-generated summaries. In an official security notice updated December 31, 2026, the company said the exposure affects a subset of customer workspaces hosted on Amazon Web Services.",
+      "According to Plaud's timeline, engineers first detected potential unauthorized activity in a limited portion of its AWS cloud storage on December 15, 2026. The company said it immediately cut off the unauthorized access, notified law enforcement, and brought in independent cybersecurity investigators to audit the environment and harden storage controls.",
+      "On December 31, 2026, investigators concluded that specific files inside a subset of customer workspaces had been accessed during the intrusion. Plaud has not disclosed how many users or workspaces were affected, noting only that the exposed records vary by individual and that it has seen no evidence of misuse so far.",
+      "Plaud emphasized that its physical recording hardware, including the Plaud Note lineup, remains secure and that global operations continued without disruption. Users are receiving direct emails stating whether their workspace was identified in the breach, and account holders can sign in at security.plaud.ai/notice for status details, though the portal does not yet list individual affected filenames.",
+      "Affected owners should check both their primary inbox and spam folders for Plaud's status email, enable two-step verification on their Plaud or single-sign-on accounts, and audit whether sensitive meeting audio needs to stay synced in cloud storage. Readers tracking active cloud and hardware disclosures can follow ongoing advisories on GadgetQuant's device security desk."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Plaud AWS Cloud Storage Breach Timeline",
+          "items": [
+            {
+              "date": "Dec 15, 2026",
+              "title": "Unauthorized AWS storage activity detected",
+              "detail": "Plaud shuts down the unauthorized access, alerts law enforcement, and engages independent cybersecurity investigators."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Customer workspace exposure confirmed",
+              "detail": "Investigation determines that voice recordings, transcriptions, and AI summaries from a subset of workspaces were accessed."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Public notice and customer emails roll out",
+              "detail": "Plaud directs users to security.plaud.ai/notice and begins emailing users to confirm whether their accounts were affected."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Plaud Cybersecurity Incident Scope and Status",
+          "headers": [
+            "Area",
+            "Reported Status",
+            "User Action"
+          ],
+          "rows": [
+            [
+              "AWS Cloud Storage",
+              "Limited portion accessed; remediated",
+              "Review and prune sensitive cloud files"
+            ],
+            [
+              "Workspace Data",
+              "Recordings, transcripts, AI summaries",
+              "Check inbox for Plaud impact email"
+            ],
+            [
+              "Physical Recorders",
+              "Not affected; normal operation",
+              "Enable 2FA on Plaud and SSO logins"
+            ],
+            [
+              "File-Level Lookup",
+              "Not yet shown in portal",
+              "Monitor security.plaud.ai/notice"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Plaud Cybersecurity Incident Notice",
+        "url": "https://security.plaud.ai/notice"
+      },
+      {
+        "label": "Engadget: Plaud recordings, transcriptions and AI summaries accessed in breach",
+        "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+      },
+      {
+        "label": "9to5Google: Plaud says data breach compromised user recordings and AI transcripts",
+        "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
+      }
+    ]
+  },
+  {
+    "slug": "msi-launches-599-pro-max-oled-271upjw12-inkjet-printed-oled-monitor",
+    "title": "MSI Launches $599 27-Inch 4K Inkjet-Printed OLED Monitor With RGB Stripe",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/msi-launches-599-pro-max-oled-271upjw12-inkjet-printed-oled-monitor.jpg",
+    "imageAlt": "Close-up of a vibrant RGB OLED display panel showing sharp color transitions",
+    "imageCredit": {
+      "text": "Photo: KK IN HK, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:OLED_display.jpg"
+    },
+    "excerpt": "MSI has priced the PRO MAX OLED 271UPJW12 at $599 in the US, introducing the first commercial 27-inch 4K 120Hz inkjet-printed OLED desktop monitor with a TCL CSOT True RGB Stripe panel.",
+    "keyTakeaways": [
+      "The MSI PRO MAX OLED 271UPJW12 launches at $599 on MSI's US store as the first 27-inch 4K 120Hz inkjet-printed OLED desktop monitor.",
+      "Its TCL CSOT panel uses a True RGB Stripe subpixel layout at 164 PPI to eliminate the text fringing common on conventional WOLED and QD-OLED monitors.",
+      "Key specs include 99.1% DCI-P3 coverage, factory-calibrated Delta E under 2, VESA DisplayHDR True Black 500, 1,000-nit HDR peak brightness, and 3H anti-glare coating."
+    ],
+    "body": [
+      "MSI has officially launched the PRO MAX OLED 271UPJW12 at $599 on its US store, bringing inkjet-printed OLED manufacturing to mainstream 4K desktop monitors for the first time. Built around a 27-inch panel supplied by TCL CSOT, the display breaks the long-standing desktop OLED duopoly held by evaporation-based LG WOLED and Samsung QD-OLED panels.",
+      "For productivity buyers, the headline change is the panel's True RGB Stripe subpixel layout at 3840 x 2160 resolution (164 pixels per inch). Conventional desktop OLED monitors rely on triangular or RWBG subpixel arrangements that often produce colored fringes around sharp fonts in code editors, spreadsheets, and documents. Matching the vertical RGB stripe layout of standard LCDs removes that compromise while retaining OLED contrast.",
+      "The monitor runs at a 120Hz refresh rate with a 0.1ms gray-to-gray response time, positioning it primarily for creative work, office workflows, and casual gaming rather than esports. Color accuracy specs include 99.1% DCI-P3 gamut coverage, factory calibration to Delta E under 2, VESA DisplayHDR True Black 500 certification, and up to 1,000 nits of peak HDR brightness.",
+      "MSI pairs the new panel with an upgraded 3H anti-glare surface coating rated for 2.5x better scratch resistance than older 2H films. To manage burn-in without interrupting active work, the display also debuts MSI OLED Auto Care with real-time Data Counting Compensation (DCC), which tracks pixel usage continuously in the background.",
+      "At $599, the 271UPJW12 undercuts most 27-inch 4K OLED monitors by several hundred dollars while testing whether inkjet printing can scale lower-cost, higher-yield OLED panels across desktop sizes in 2027. Buyers comparing display specs and upgrade costs can check GadgetQuant's hardware coverage for upcoming CES 2027 monitor launches."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "MSI PRO MAX OLED 271UPJW12 Official Specifications",
+          "headers": [
+            "Specification",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "US Launch Price",
+              "$599 (MSI US Store)"
+            ],
+            [
+              "Panel Type",
+              "27-inch TCL CSOT Inkjet-Printed OLED"
+            ],
+            [
+              "Subpixel Layout",
+              "True RGB Stripe (164 PPI)"
+            ],
+            [
+              "Resolution & Refresh",
+              "3840 x 2160 (4K UHD) at 120Hz"
+            ],
+            [
+              "Response Time",
+              "0.1ms (GtG)"
+            ],
+            [
+              "Color & HDR",
+              "99.1% DCI-P3, Delta E < 2, DisplayHDR True Black 500"
+            ],
+            [
+              "Peak HDR Brightness",
+              "1,000 nits"
+            ],
+            [
+              "Coating & Protection",
+              "3H anti-glare; MSI OLED Auto Care (DCC)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "MSI PRO MAX OLED 271UPJW12 Product Overview",
+        "url": "https://www.msi.com/Business-Productivity-Monitor/PRO-MAX-OLED-271UPJW12/Overview"
+      },
+      {
+        "label": "MSI US Store: PRO MAX OLED 271UPJW12",
+        "url": "https://us-store.msi.com/Monitors/Monitors/PRO-MAX-OLED-271UPJW12"
+      },
+      {
+        "label": "Wccftech: MSI PRO MAX OLED 271UPJW12 officially priced at $599",
+        "url": "https://wccftech.com/msi-launches-pro-max-oled-271upjw12-at-599/"
+      }
+    ]
+  },
+  {
+    "slug": "amd-extends-am4-socket-support-into-2027-for-budget-pcs",
+    "title": "AMD Extends 10-Year-Old AM4 Socket Support Into 2027 for Budget PCs",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/amd-extends-am4-socket-support-into-2027-for-budget-pcs.jpg",
+    "imageAlt": "Close-up macro view of an AMD Socket AM4 motherboard CPU socket",
+    "imageCredit": {
+      "text": "Photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Socket_AM4_(1).jpg"
+    },
+    "excerpt": "In a January 1, 2027 industry survey with AKIBA PC Hotline, AMD pledged to continue supporting the decade-old AM4 socket through 2027 and expand its entry-level CPU lineup as DDR5 platform costs stay elevated.",
+    "keyTakeaways": [
+      "AMD confirmed in AKIBA PC Hotline's January 1, 2027 manufacturer survey that it will extend AM4 socket support throughout 2027 while expanding low-end CPU options.",
+      "Elevated DDR5 memory and motherboard costs continue to keep DDR4-based AM4 systems attractive for budget builders and upgraders.",
+      "AMD highlighted the Zen 3 Ryzen 5 5500F for value AM4 builds alongside the Ryzen 5 7500F for buyers stepping onto AM5."
+    ],
+    "body": [
+      "AMD is keeping its decade-old AM4 desktop socket alive for another year. In a January 1, 2027 New Year manufacturer survey published by Japan's AKIBA PC Hotline, AMD stated that it will continue extending support for AM4 sockets and expanding its low-end processor offerings throughout 2027.",
+      "The decision reflects persistent price pressure in the PC component market. With DDR5 memory and AM5 motherboard costs remaining high after tight memory supply across 2026, budget builders and existing desktop owners have continued turning to DDR4-based AM4 hardware to avoid full platform rebuilds.",
+      "AMD backed up AM4 demand throughout 2026 with steady Zen 3 shipments across the Ryzen 5000 lineup, including value parts such as the Ryzen 5 5500F built on Vermeer silicon with reduced L3 cache. While AMD did not announce a specific new AM4 SKU in the survey, the company emphasized that it will keep proposing affordable options across gaming, creative, and local AI workloads.",
+      "At the same time, AMD positioned the Ryzen 5 7500F as the entry point for gamers willing to move to AM5, noting that AM5 buyers gain a multi-year upgrade path extending beyond 2029. Running both sockets in parallel lets AMD defend entry-level desktop volume without forcing price-sensitive shoppers into pricier DDR5 kits.",
+      "For existing AM4 motherboard owners, the pledge extends one of the longest support cycles in desktop PC history past the 10-year mark since AM4's 2016 debut. Builders weighing a drop-in Zen 3 upgrade against a full AM5 rebuild can track CPU and memory trends on GadgetQuant's silicon desk."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "AMD 2027 Desktop Socket Strategy: AM4 vs. AM5",
+          "headers": [
+            "Platform",
+            "Memory",
+            "Highlighted Entry CPU",
+            "2027 Role"
+          ],
+          "rows": [
+            [
+              "Socket AM4 (2016)",
+              "DDR4",
+              "Ryzen 5 5500F (Zen 3)",
+              "Budget builds and low-cost upgrades"
+            ],
+            [
+              "Socket AM5 (2022)",
+              "DDR5",
+              "Ryzen 5 7500F (Zen 4)",
+              "Mainstream and long-term upgrade path"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AKIBA PC Hotline: 2027 PC Hardware Manufacturer Survey (AMD)",
+        "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/2168426.html"
+      },
+      {
+        "label": "Wccftech: AMD pledges to continue AM4 support in 2027",
+        "url": "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/"
+      }
+    ]
+  },
+  {
+    "slug": "byd-nearly-doubles-brazil-market-share-to-8-4-percent-in-2026",
+    "title": "BYD Nearly Doubles Brazil Market Share to 8.4% With 243,972 Sales in 2026",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T18:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/byd-nearly-doubles-brazil-market-share-to-8-4-percent-in-2026.jpg",
+    "imageAlt": "BYD Seagull compact electric hatchback, sold in Brazil as the BYD Dolphin Mini",
+    "imageCredit": {
+      "text": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2025_BYD_Seagull_EV_in_Sprout_Green,_front_left.jpg"
+    },
+    "excerpt": "BYD closed 2026 as Brazil's fourth-largest automaker with 243,972 vehicle registrations, nearly doubling its market share to 8.4% as the electric Dolphin Mini topped retail car sales.",
+    "keyTakeaways": [
+      "BYD recorded 243,972 vehicle registrations in Brazil in 2026, raising its market share from 4.6% to 8.4% and overtaking Hyundai, Toyota, and Renault.",
+      "BYD accounted for 131,161 additional registrations, or 30.2% of Brazil's total 433,784-unit passenger and light commercial vehicle growth in 2026.",
+      "The BYD Dolphin Mini led Brazilian retail car sales with 66,985 units as BYD seeks permits to double annual capacity at its Bahia plant to 600,000 vehicles."
+    ],
+    "body": [
+      "Chinese electric automaker BYD finished 2026 as Brazil's fourth-largest automaker by registrations, nearly doubling its market share to 8.4% from 4.6% a year earlier, Reuters reported on January 1, 2027. The company logged 243,972 vehicle registrations across the year, trailing only Fiat, Volkswagen, and General Motors while moving ahead of Hyundai, Toyota, and Renault.",
+      "The surge made BYD the single biggest driver of expansion in Latin America's largest auto market. Total passenger car and light commercial vehicle registrations in Brazil reached roughly 2.9 million in 2026, up 433,784 units from 2025. BYD alone contributed 131,161 of those incremental registrations, accounting for 30.2% of the entire market's annual growth.",
+      "Compact electric pricing powered the breakthrough. BYD's Dolphin Mini (sold as the Seagull in China) led Brazil's retail car segment with 66,985 units registered in 2026, becoming the first all-electric model to top a retail category long dominated by internal combustion hatchbacks.",
+      "BYD enters 2027 with more than 451,000 vehicles operating on Brazilian roads and is scaling local manufacturing to lock in its cost advantage. At its industrial complex in Camacari, Bahia, the company is expanding local supplier integration and pursuing regulatory approvals to double annual production capacity to 600,000 vehicles, backing an internal target of becoming Brazil's top-selling auto brand by 2030.",
+      "Brazil's rapid EV adoption mirrors parallel gains for Chinese electric brands in Europe, where Chinese automakers captured 20.1% of Norway's 2026 car market. Readers can follow EV manufacturing, battery supply, and consumer tech economics on GadgetQuant's tech economics desk."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "BYD 2026 Brazil Market Performance Summary",
+          "headers": [
+            "Metric",
+            "2026 Figure",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Total Registrations",
+              "243,972 units",
+              "Ranked #4 behind Fiat, VW, GM"
+            ],
+            [
+              "Brazil Market Share",
+              "8.4%",
+              "Up from 4.6% in 2025"
+            ],
+            [
+              "Share of Market Growth",
+              "30.2%",
+              "131,161 of 433,784 added units"
+            ],
+            [
+              "Top Retail Model",
+              "Dolphin Mini (66,985)",
+              "First EV to lead Brazil retail sales"
+            ],
+            [
+              "Bahia Plant Target",
+              "600,000 units/year",
+              "Permits sought to double capacity"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters: BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+        "url": "https://www.reuters.com/business/autos-transport/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/"
+      }
+    ]
+  },
+  {
+    "slug": "kagi-launches-native-ios-search-app-with-voice-and-ai-filters",
+    "title": "Kagi Ships Native iPhone Search App With Voice, Widgets, and AI Filters",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T18:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/kagi-launches-native-ios-search-app-with-voice-and-ai-filters.jpg",
+    "imageAlt": "Four Apple iPhone smartphones arranged side by side showing edge-to-edge displays",
+    "imageCredit": {
+      "text": "Photo: Ka Kit Pang, Public Domain, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpeg"
+    },
+    "excerpt": "Kagi has released version 1.0 of its official native Kagi Search app for iPhone and iPad, bringing voice search, image search, Home and Lock Screen widgets, and anti-AI-slop filters to iOS 18 and newer.",
+    "keyTakeaways": [
+      "Kagi launched version 1.0 of its dedicated Kagi Search app for iPhone and iPad on December 30, 2026, joining its existing Android app.",
+      "The native iOS release adds voice search, image search, and customizable Home Screen and Lock Screen widgets outside the Safari extension workflow.",
+      "Subscribers get Kagi's ad-free search rankings, domain personalization controls, and anti-AI-slop content filters on devices running iOS 18 or later."
+    ],
+    "body": [
+      "Subscription search provider Kagi has released version 1.0 of its official native Kagi Search app for iPhone and iPad, giving iOS subscribers a dedicated alternative to browser extensions. Announced in Kagi's December 30, 2026 search changelog, the release brings parity with the company's existing Android app.",
+      "Previously, iPhone and iPad users had to route queries through the Kagi for Safari extension or switch to Kagi's Orion mobile browser. The standalone iOS app integrates directly into iOS with native voice search, image search, and customizable Home Screen and Lock Screen widgets for faster one-tap queries.",
+      "Inside the app, subscribers retain Kagi's ad-free index, domain up-ranking and blocking controls, and its recently expanded anti-AI-slop filters designed to suppress low-effort synthetic pages. The app requires iOS 18 or later and ties directly into an existing Kagi account.",
+      "Kagi also split its product changelogs in December so Kagi Search updates now publish separately from Kagi Assistant, Translate, News, and the Orion browser. For iPhone users looking to cut sponsored links and synthetic clutter from mobile search without abandoning Safari, the native app removes the last major friction point on iOS."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Kagi Search iOS 1.0 Release Overview",
+          "headers": [
+            "Feature",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Version & Release",
+              "1.0 (announced Dec 30, 2026)"
+            ],
+            [
+              "Supported Devices",
+              "iPhone and iPad (iOS 18 or later)"
+            ],
+            [
+              "Input Modes",
+              "Text, native voice search, and image search"
+            ],
+            [
+              "System Integration",
+              "Home Screen and Lock Screen widgets"
+            ],
+            [
+              "Search Controls",
+              "Ad-free results, domain rules, anti-AI-slop filters"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kagi Search Changelog: Introducing Kagi Search app iOS (1.0)",
+        "url": "https://kagi.com/changelog"
+      }
+    ]
+  },
+  {
     "slug": "free-librecodec-pack-adds-hevc-heic-and-av1-playback-to-windows-own-apps",
     "title": "Free LibreCodec Pack Adds HEVC, HEIC and AV1 Playback to Windows' Own Apps",
     "category": "OS & Software",
