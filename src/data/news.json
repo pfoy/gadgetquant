@@ -1,5 +1,314 @@
 [
   {
+    "slug": "apple-marks-2019-15-inch-macbook-pro-obsolete-ending-touch-bar-repairs",
+    "title": "Apple Marks 2019 15-Inch MacBook Pro Obsolete, Ending Hardware Repairs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-marks-2019-15-inch-macbook-pro-obsolete-ending-touch-bar-repairs.jpg",
+    "imageAlt": "Space Gray 15-inch MacBook Pro with Touch Bar open on a white table",
+    "imageCredit": {
+      "text": "Photo: MichalPL, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_15_inch_(2017)_Touch_Bar.jpg"
+    },
+    "excerpt": "Apple moved the 2019 15-inch MacBook Pro to its worldwide obsolete products list on December 31, ending official hardware repairs for every 15-inch Touch Bar MacBook Pro except for battery-only service.",
+    "keyTakeaways": [
+      "Apple reclassified the 2019 15-inch MacBook Pro from vintage to obsolete on December 31, 2026, ending all standard Apple Store and authorized hardware repairs.",
+      "Every 15-inch MacBook Pro equipped with a Touch Bar (2016, 2017, 2018, and 2019 models) is now officially obsolete worldwide.",
+      "Mac laptops remain eligible for battery-only repairs for up to 10 years after Apple last distributed them for sale, subject to parts availability.",
+      "Owners still relying on 2019 15-inch models face rising third-party repair costs for logic boards, displays, and butterfly keyboards."
+    ],
+    "body": [
+      "Apple updated its worldwide vintage and obsolete products list on December 31, 2026, moving the 2019 15-inch MacBook Pro into the obsolete category. The reclassification ends standard hardware repairs and replacement parts ordering through Apple Stores and Apple Authorized Service Providers for the final 15-inch MacBook Pro to ship with a Touch Bar.",
+      "Under Apple's published service policy (Support Document 102772), products become vintage once more than five years and fewer than seven years have passed since Apple last distributed them for sale, and transition to obsolete after more than seven years. Apple discontinued the 2019 15-inch MacBook Pro in November 2019 when it introduced the 16-inch MacBook Pro with a scissor-switch Magic Keyboard. With the 2016, 2017, and 2018 15-inch models already retired, every 15-inch Touch Bar MacBook Pro is now obsolete.",
+      "One narrow service path remains open. Apple's support policy specifies that Mac laptops may still qualify for an extended battery-only repair period for up to 10 years from the date the model was last distributed for sale, subject to replacement battery availability. For owners of the 2019 15-inch MacBook Pro, that means Apple can still service a degraded battery through roughly late 2029 if packs remain in stock, while failures affecting the display, logic board, Thunderbolt ports, or butterfly keyboard will no longer be repaired by Apple.",
+      "The milestone marks the hardware-service close of Apple's Intel-era 15-inch Touch Bar lineup, which spanned four annual generations from late 2016 through 2019. Owners who plan to keep a 2019 15-inch MacBook Pro running should back up critical data regularly and compare third-party repair quotes against the cost of migrating to an Apple Silicon laptop.",
+      "Readers weighing whether a battery replacement is worth the expense on an aging laptop can estimate remaining cycle life and replacement value using the GadgetQuant battery lifespan calculator."
+    ],
+    "sources": [
+      {
+        "label": "Apple Support: Obtaining service for your Apple product after an expired warranty (102772)",
+        "url": "https://support.apple.com/en-us/102772"
+      },
+      {
+        "label": "9to5Mac: Every 15-inch MacBook Pro with a Touch Bar is now obsolete (Dec 31, 2026)",
+        "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Apple hardware service tiers for 15-inch Touch Bar MacBook Pro models",
+          "headers": [
+            "Status Tier",
+            "Time Since Last Sale",
+            "Standard Hardware Parts",
+            "Battery-Only Service"
+          ],
+          "rows": [
+            [
+              "Active",
+              "0 to 5 years",
+              "Supported",
+              "Supported"
+            ],
+            [
+              "Vintage",
+              "5 to 7 years",
+              "Subject to parts",
+              "Supported"
+            ],
+            [
+              "Obsolete (2016-2019 15\" TB)",
+              "Over 7 years",
+              "Discontinued",
+              "Up to 10 years (if in stock)"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "supermicro-lawsuit-alleges-bribes-in-2-5-billion-nvidia-gpu-smuggling",
+    "title": "Supermicro Lawsuit Alleges $100K Bribes in $2.5B Nvidia Chip Smuggling",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/supermicro-lawsuit-alleges-bribes-in-2-5-billion-nvidia-gpu-smuggling.jpg",
+    "imageAlt": "Rows of enterprise rackmount server chassis inside a data center",
+    "imageCredit": {
+      "text": "Photo: Victorgrigas, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_14.jpg"
+    },
+    "excerpt": "An amended federal shareholder lawsuit in San Francisco cites former Supermicro sales directors alleging middlemen offered up to $100,000 in cash bribes and paid off an Nvidia inspector to route $2.5 billion in AI servers to China.",
+    "keyTakeaways": [
+      "An amended investor class-action complaint filed in federal court in San Francisco cites an anonymous former Supermicro sales director identified as FE-4.",
+      "The filing alleges middlemen offered Supermicro staff $50,000 to $100,000 in cash to route restricted Nvidia AI servers to China via Taiwan and Japan.",
+      "Whistleblower FE-4 further claims an Nvidia employee assigned to inspect Asia-Pacific data centers was paid off to ensure audits passed.",
+      "Supermicro co-founder Yih-Shyan 'Wally' Liaw and two others were criminally charged by the Justice Department in March 2026; CEO Charles Liang has not been accused of any crime."
+    ],
+    "body": [
+      "An amended shareholder class-action lawsuit filed in federal court in San Francisco brings detailed whistleblower allegations into the $2.5 billion Nvidia AI server smuggling scandal surrounding Super Micro Computer. Reported by CBS News on December 30, the revised complaint cites former Supermicro sales directors who claim illicit shipments to China continued for years with cash bribes paid to both server-maker staff and an Nvidia inspector.",
+      "According to the court filing, a former Supermicro sales director identified anonymously as FE-4 alleged that intermediaries offered company employees $50,000 to $100,000 in cash incentives to secure restricted Nvidia servers and divert them past US export controls. The complaint describes a transshipment route in which Nvidia sold advanced AI chips to Supermicro, which then shipped servers to Taiwan or Japan to be repackaged for Chinese buyers. Whistleblower FE-4 also claimed that an Nvidia employee assigned to inspect data centers in the Asia-Pacific region was paid off so that compliance inspections would pass.",
+      "The civil securities lawsuit expands on a March 2026 Justice Department criminal case that charged Supermicro co-founder Yih-Shyan 'Wally' Liaw, Taiwan-based manager Ruei-Tsang 'Steven' Chang, and broker Ting-Wei 'Willy' Sun with conspiring to smuggle roughly $2.5 billion worth of servers to China. Federal prosecutors previously alleged the group used falsified paperwork and even softened serial-number stickers with hairdryers to move them onto dummy servers during audits. A second former sales director cited in the amended civil complaint claimed Supermicro CEO Charles Liang signed off on deals as small as $3,000, though Liang was not named in the DOJ criminal indictment and has not been accused of any crime.",
+      "Supermicro has not yet filed a formal response to the amended complaint and declined to comment to CBS News. The company has previously stated that it fired employees following an internal investigation and cooperated with US and Taiwanese authorities, while maintaining that senior management had no knowledge of the smuggling scheme. Nvidia has not been named as a defendant in the criminal case, though the new Asia-Pacific inspector allegation places fresh scrutiny on hardware end-user verification across the AI server supply chain.",
+      "For enterprise hardware buyers and investors tracking AI server manufacturers, the GadgetQuant hardware company financials tracker monitors annual revenue, net income, and R&D spending across major silicon and server vendors."
+    ],
+    "sources": [
+      {
+        "label": "CBS News: Smugglers 'paid off' Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims (Dec 30, 2026)",
+        "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
+      },
+      {
+        "label": "Tom's Hardware: Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme (Dec 31, 2026)",
+        "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Supermicro $2.5B AI server smuggling case timeline",
+          "items": [
+            {
+              "date": "March 2026",
+              "title": "DOJ brings criminal smuggling charges",
+              "detail": "Federal prosecutors charge Supermicro co-founder Yih-Shyan 'Wally' Liaw, manager Ruei-Tsang 'Steven' Chang, and broker Ting-Wei 'Willy' Sun over $2.5B in diverted Nvidia servers"
+            },
+            {
+              "date": "Dec 2026",
+              "title": "Amended shareholder complaint filed in San Francisco",
+              "detail": "Investor lawsuit cites whistleblower FE-4 alleging $50,000 to $100,000 cash bribes to staff and payoffs to an Nvidia Asia-Pacific data-center inspector"
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "CBS News reports whistleblower allegations",
+              "detail": "Supermicro declines comment and has not yet filed its court answer; CEO Charles Liang is not charged in the DOJ case"
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Nvidia had an employee assigned to inspect data centers for the Asia-Pacific region, but this individual was being paid off to make sure the inspections passed.",
+          "attribution": "Former Supermicro sales director (FE-4)",
+          "role": "Amended federal shareholder complaint, via CBS News"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "datadog-confirms-leaked-employee-login-exposed-partner-api-keys",
+    "title": "Datadog Confirms Leaked Employee Login Exposed Partner Network API Keys",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/datadog-confirms-leaked-employee-login-exposed-partner-api-keys.jpg",
+    "imageAlt": "Rows of white perforated server racks inside an enterprise data center",
+    "imageCredit": {
+      "text": "Photo: PiDatacenters, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg"
+    },
+    "excerpt": "Datadog confirmed on December 31 that leaked employee credentials allowed an intruder to use a stored application key and view partner API keys, organization settings, and contact emails across a small number of Datadog Partner Network accounts.",
+    "keyTakeaways": [
+      "Datadog confirmed to Reuters that leaked employee credentials led to unauthorized access affecting a small number of Datadog Partner Network accounts.",
+      "The intruder used an application key stored inside a Datadog system to view affected partners' API keys, organization settings, and user names and email addresses.",
+      "Datadog cut off the unauthorized access, blocked the attacker's IP addresses, and said it found no evidence of changes made to any accounts.",
+      "Resellers and integration partners on Datadog should rotate exposed API and application keys and audit telemetry ingestion logs."
+    ],
+    "body": [
+      "Cloud observability and security vendor Datadog confirmed on December 31, 2026, that leaked employee credentials enabled an unauthorized third party to access a small number of accounts tied to the Datadog Partner Network. The company confirmed the incident to Reuters following initial reporting by The Information that Datadog had sent a security notice to at least one partner on December 30.",
+      "According to details reported by Reuters and SiliconANGLE, the intruder leveraged the compromised employee credentials to reach an internal Datadog system containing a stored application key. Using that key, the attacker accessed partner-account data belonging to resellers and integration partners, including API keys, organization settings, and user contact details such as names and email addresses.",
+      "On the Datadog platform, API keys authenticate the flow of metrics, logs, and telemetry into an organization's account, while application keys paired with an API key grant broader programmatic access to account data and configuration settings. Exposure of active API keys can allow unauthorized telemetry injection or downstream probing if keys are not rotated promptly.",
+      "Datadog stated that it terminated the unauthorized access, blocked the IP addresses associated with the intrusion, and notified the small number of impacted partners. The company reported no evidence that the intruder modified any account configurations, and said its broader customer base and core backend infrastructure were not impacted. Partners who receive a Datadog notice should immediately rotate API keys and application keys, review audit trails for unfamiliar IP addresses, and enforce phishing-resistant multi-factor authentication.",
+      "Security teams monitoring active enterprise software vulnerabilities alongside credential-based intrusions can check current federal remediation mandates in the GadgetQuant CISA KEV vulnerability tracker."
+    ],
+    "sources": [
+      {
+        "label": "SiliconANGLE: Datadog confirms leaked employee credentials gave hackers access to partner accounts (Dec 31, 2026)",
+        "url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Datadog Partner Network incident scope and remediation",
+          "headers": [
+            "Category",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Initial Vector",
+              "Leaked Datadog employee credentials"
+            ],
+            [
+              "Pivot Mechanism",
+              "Stored application key inside a Datadog system"
+            ],
+            [
+              "Exposed Partner Data",
+              "API keys, org settings, user names and emails"
+            ],
+            [
+              "Account Modifications",
+              "None observed by Datadog"
+            ],
+            [
+              "Containment",
+              "Access cut off, attacker IPs blocked, partners notified"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We notified a small number of partners of an issue affecting some accounts related to the Datadog Partner Network as a result of the leak of an employee's credentials.",
+          "attribution": "Datadog",
+          "role": "Official company statement to Reuters, Dec 31, 2026"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "php-8-2-ends-security-support-after-final-8-2-37-release",
+    "title": "PHP 8.2 Ends Upstream Security Updates After Final 8.2.37 Release",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T00:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/php-8-2-ends-security-support-after-final-8-2-37-release.jpg",
+    "imageAlt": "Rackmount web servers with blue status LEDs inside a hosting data center",
+    "imageCredit": {
+      "text": "Photo: Victorgrigas, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_10.jpg"
+    },
+    "excerpt": "Upstream security support for PHP 8.2 officially ended at midnight on December 31, 2026, following final release 8.2.37, while PHP 8.4 transitioned from active support to security-fixes-only through 2028.",
+    "keyTakeaways": [
+      "PHP 8.2 reached official end of life at midnight on December 31, 2026, with PHP 8.2.37 serving as its final upstream release.",
+      "The PHP project no longer issues security patches or bug fixes for PHP 8.2, exposing unupgraded web servers to future vulnerabilities.",
+      "On the same date, PHP 8.4 exited active bug-fix support and entered its security-fixes-only phase through December 31, 2028.",
+      "Site operators should upgrade directly to PHP 8.3 (security support to Dec 31, 2027), PHP 8.4, PHP 8.5, or PHP 8.6 (released Nov 19, 2026)."
+    ],
+    "body": [
+      "Upstream security support for PHP 8.2 officially expired at midnight on December 31, 2026, according to the PHP project's supported-versions schedule. PHP 8.2.37 is now listed on php.net as the branch's final release, meaning newly discovered vulnerabilities in the runtime will no longer receive official patches from PHP maintainers.",
+      "PHP's four-year release lifecycle provides two years of active bug and security support followed by two years of critical security fixes only. PHP 8.2 originally entered security-only maintenance at the end of 2024 and has now moved to the unsupported end-of-life list alongside PHP 8.1, which expired on December 31, 2025. At the same midnight cutoff, PHP 8.4 transitioned out of active support and into security-fixes-only maintenance through December 31, 2028.",
+      "Four branches remain officially supported on php.net entering 2027: PHP 8.3 receives security fixes until December 31, 2027; PHP 8.4 receives security fixes until December 31, 2028; PHP 8.5 remains in active support until December 31, 2027 and security support until December 31, 2029; and PHP 8.6, released November 19, 2026, carries active support until December 31, 2028 and security support through December 31, 2030.",
+      "Web hosts, WordPress and Laravel site owners, and Linux administrators still running PHP 8.2 should audit their runtime version immediately. While some enterprise Linux distributions and commercial hosting panels offer backported security patches for older PHP branches, relying on upstream-unsupported runtimes increases exposure whenever critical web-facing CVEs drop. Teams planning a migration should test plugins and extensions on PHP 8.4 or 8.5 in staging to avoid another forced upgrade within 12 months.",
+      "Developers and sysadmins tracking actively exploited server-side vulnerabilities can monitor live federal patch deadlines in the GadgetQuant CISA KEV vulnerability tracker."
+    ],
+    "sources": [
+      {
+        "label": "PHP.net: Currently Supported Versions",
+        "url": "https://www.php.net/supported-versions.php"
+      },
+      {
+        "label": "PHP.net: Unsupported Branches (EOL)",
+        "url": "https://www.php.net/eol.php"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Official PHP branch support schedule as of January 1, 2027",
+          "headers": [
+            "Branch",
+            "Initial Release",
+            "Active Support Until",
+            "Security Support Until",
+            "Status"
+          ],
+          "rows": [
+            [
+              "PHP 8.2",
+              "Dec 2022",
+              "Dec 31, 2024",
+              "Dec 31, 2026 (8.2.37)",
+              "End of life"
+            ],
+            [
+              "PHP 8.3",
+              "Nov 23, 2023",
+              "Dec 31, 2025",
+              "Dec 31, 2027",
+              "Security fixes only"
+            ],
+            [
+              "PHP 8.4",
+              "Nov 21, 2024",
+              "Dec 31, 2026",
+              "Dec 31, 2028",
+              "Security fixes only"
+            ],
+            [
+              "PHP 8.5",
+              "Nov 20, 2025",
+              "Dec 31, 2027",
+              "Dec 31, 2029",
+              "Active support"
+            ],
+            [
+              "PHP 8.6",
+              "Nov 19, 2026",
+              "Dec 31, 2028",
+              "Dec 31, 2030",
+              "Active support"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "grok-5-beta-beats-rivals-on-spacex-tests-trails-claude-on-overall-index",
     "title": "Grok 5 Beta Beats Rivals on SpaceX Tests, Trails Claude on Overall Index",
     "category": "OS & Software",
