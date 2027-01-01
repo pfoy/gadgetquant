@@ -1,5 +1,306 @@
 [
   {
+    "slug": "samsung-phases-out-p-die-ddr5-memory-final-shipments-march-2027",
+    "title": "Samsung Phases Out P-Die DDR5 Memory With Final Shipments in March 2027",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T21:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/samsung-phases-out-p-die-ddr5-memory-final-shipments-march-2027.jpg",
+    "imageAlt": "Close-up of DDR5 memory connectors and hardware modules on display",
+    "imageCredit": {
+      "text": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Amphenol_DDR5%2C_PCIe%2C_and_CAMM_connectors_at_Computex_2025.jpg"
+    },
+    "excerpt": "Samsung is retiring its older P-Die DDR5 memory modules in 16GB, 32GB, and 64GB capacities, with final shipments scheduled for March 2027 as customers migrate to newer Q-Die DDR5 modules.",
+    "keyTakeaways": [
+      "An Apacer product notice reported by Wccftech states Samsung is ending its P-Die DDR5 16GB, 32GB, and 64GB modules, covering both 1024x16 and 2048x8 chip organizations.",
+      "The last-time-buy deadline for affected P-Die modules passed on September 30, 2026, with final sample and production shipments slated to wrap up in March 2027.",
+      "OEMs and industrial buyers are transitioning to Samsung's newer Q-Die DDR5 modules just as Yonhap reports 16GB PC DDR5 contract prices dipped 9.8% in January."
+    ],
+    "body": [
+      "Samsung is phasing out its older P-Die DDR5 memory modules across desktop, laptop, and server configurations, with final shipments set for March 2027, according to an Apacer customer notice reported by Wccftech on January 1. The transition affects 16GB, 32GB, and 64GB P-Die modules, which are being superseded by Samsung's newer Q-Die DDR5 memory lines.",
+      "According to the Apacer memo, the end-of-life schedule covers both 1024x16 and 2048x8 DDR5 die organizations used to build standard DIMM sticks for desktops and servers as well as compact SODIMM modules for laptops. The x8 layout provides 8 bits of data width per chip and places eight chips per 64-bit rank for higher-capacity modules, while x16 chips use 16 bits per chip for lower-cost, lower-chip-count designs.",
+      "Customers had until September 30, 2026 to submit final orders for P-Die parts under the Apacer notice, and final shipments are scheduled to conclude in March 2027. Industrial and enterprise system builders that require strict bill-of-materials validation are being directed to qualify Samsung's replacement 16GB, 32GB, and 64GB Q-Die DDR5 modules ahead of that cutoff.",
+      "## What the die shift means for PC memory prices",
+      "Memory die revisions are routine as DRAM makers refine lithography yields and trim per-gigabit manufacturing costs, but the P-Die retirement arrives at a turning point for the DDR5 market. After months of sharp price increases driven by AI data center demand, South Korean news agency Yonhap reported that 16GB PC DDR5 prices fell 9.8% in January compared with December, marking the first monthly decline in nine months.",
+      "For DIY PC builders and laptop buyers, the switch from P-Die to Q-Die is mostly invisible at retail because motherboard and memory kit makers revalidate modules under the same JEDEC speed bins. However, enterprise buyers and workstation integrators running mixed memory populations should verify Q-Die part numbers before March 2027 to avoid compatibility snags when replacing failed sticks."
+    ],
+    "sources": [
+      {
+        "label": "Wccftech: Samsung Phasing Out P-Die DDR5 Memory With Final Shipments in March 2027",
+        "url": "https://wccftech.com/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favor-of-newer-q-die-modules-with-final-shipments-set-for-march-2027-per-apacer-memo/"
+      },
+      {
+        "label": "Samsung Semiconductor: DDR5 DRAM Product Overview",
+        "url": "https://semiconductor.samsung.com/dram/ddr/ddr5/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Samsung P-Die to Q-Die DDR5 transition schedule (per Apacer notice)",
+          "headers": [
+            "Milestone / Spec",
+            "Retiring P-Die DDR5",
+            "Replacement Q-Die DDR5"
+          ],
+          "rows": [
+            [
+              "Module Capacities",
+              "16GB, 32GB, 64GB",
+              "16GB, 32GB, 64GB"
+            ],
+            [
+              "Chip Organizations",
+              "1024x16 and 2048x8",
+              "Q-Die DDR5 DIMM / SODIMM"
+            ],
+            [
+              "Last-Time-Buy Date",
+              "September 30, 2026",
+              "Active production"
+            ],
+            [
+              "Final Shipments",
+              "March 2027",
+              "Ongoing fulfillment"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "arch-linux-2027-01-01-iso-ships-with-linux-kernel-7-3-11",
+    "title": "Arch Linux 2027.01.01 ISO Ships With Linux Kernel 7.3.11 in 1.2GB",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-01T21:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/arch-linux-2027-01-01-iso-ships-with-linux-kernel-7-3-11.jpg",
+    "imageAlt": "Developer computer workstation displaying code and terminal windows",
+    "imageCredit": {
+      "text": "Photo: Bsmalley, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Programmer%27s_Workstation.JPG"
+    },
+    "excerpt": "Arch Linux has published its first monthly installation image of 2027, bundling Linux kernel 7.3.11 and refreshed core packages into a 1.2GB x86_64 ISO for fresh installs.",
+    "keyTakeaways": [
+      "Arch Linux 2027.01.01 was generated on January 1, 2027 at 10:40 UTC and ships with Linux kernel 7.3.11, up from 7.3.6 in the December 2026 image.",
+      "The x86_64 installation image measures 1.2GB and is signed with PGP fingerprint 0x54449A5C alongside published SHA256 and BLAKE2b checksums.",
+      "Existing Arch Linux installations do not need the new ISO and receive the same kernel and package updates through pacman -Syu."
+    ],
+    "body": [
+      "Arch Linux has released its first installation snapshot of the new year, publishing the 2027.01.01 ISO image on January 1 with Linux kernel 7.3.11 built in. According to the official Arch Linux release engineering page, the x86_64 image was built at 10:40 UTC and weighs in at 1.2GB across direct HTTP mirrors, BitTorrent, and magnet downloads.",
+      "Moving from Linux kernel 7.3.6 in the December 1, 2026 release to kernel 7.3.11 brings five point releases of hardware fixes, security patches, and driver updates directly into the live boot environment. That matters most for users setting up Arch Linux on recent laptops, Wi-Fi chipsets, or discrete GPUs where older live kernels can fail to initialize networking or display output during installation.",
+      "Because Arch Linux follows a rolling-release model, the monthly ISO serves strictly as a fresh-install and system-rescue image rather than a versioned upgrade milestone. Systems already running Arch Linux pull the exact same kernel 7.3.11, updated archinstall tooling, and January core repository packages by running pacman -Syu from a terminal.",
+      "## Verification checksums and install guidance",
+      "Arch Linux publishes cryptographic verification files alongside every monthly build so users can confirm mirror integrity before flashing a USB drive. The 2027.01.01 release carries PGP signing fingerprint 0x54449A5C and an official SHA256 digest starting with 547b948ae235907e, verifiable with either Sequoia (sq verify) or GnuPG (gpg --verify).",
+      "Users planning a clean install on modern x86_64 desktops or laptops can boot the 1.2GB image and launch the bundled archinstall guided script to partition drives, select desktop environments, and configure networking without manually typing every chroot command."
+    ],
+    "sources": [
+      {
+        "label": "Arch Linux Release Engineering: Release 2027.01.01",
+        "url": "https://archlinux.org/releng/releases/2027.01.01/"
+      },
+      {
+        "label": "Arch Linux Official Download Page",
+        "url": "https://archlinux.org/download/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Arch Linux 2027.01.01 ISO compared with December 2026 release",
+          "headers": [
+            "Attribute",
+            "2026.12.01 ISO",
+            "2027.01.01 ISO"
+          ],
+          "rows": [
+            [
+              "Release Date",
+              "December 1, 2026",
+              "January 1, 2027"
+            ],
+            [
+              "Included Kernel",
+              "Linux 7.3.6",
+              "Linux 7.3.11"
+            ],
+            [
+              "ISO File Size",
+              "1.2 GB",
+              "1.2 GB"
+            ],
+            [
+              "Architecture",
+              "x86_64",
+              "x86_64"
+            ],
+            [
+              "Existing Users",
+              "pacman -Syu",
+              "pacman -Syu"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "connecticut-north-carolina-target-2027-apple-wallet-iphone-ids",
+    "title": "Connecticut and North Carolina Target 2027 for Apple Wallet iPhone IDs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T21:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/connecticut-north-carolina-target-2027-apple-wallet-iphone-ids.jpg",
+    "imageAlt": "Row of iPhone smartphones on display stands inside an Apple Store",
+    "imageCredit": {
+      "text": "Photo: Kyu3a, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IPhone_16_series_in_Apple_Store_Nagoya_Sakae.jpg"
+    },
+    "excerpt": "Apple Wallet driver's licenses are now live in 16 US states plus Puerto Rico, with North Carolina targeting spring 2027 and Connecticut aiming for native Wallet support by August 2027.",
+    "keyTakeaways": [
+      "Sixteen US states plus Puerto Rico currently support driver's licenses and state IDs in Apple Wallet on iPhone and Apple Watch, accepted at over 250 TSA airport checkpoints.",
+      "Connecticut launched a standalone mobile ID app in November 2026 and Governor Ned Lamont's office set a target of August 2027 for Apple Wallet, Google Wallet, and Samsung Wallet integration.",
+      "North Carolina missed its December 2026 mobile ID target and now estimates spring 2027 availability, while Utah, Kentucky, and Mississippi remain in Apple's pipeline."
+    ],
+    "body": [
+      "Apple's digital driver's license rollout enters 2027 with 16 US states live and at least two more states targeting native Apple Wallet support this year. According to state announcements and a January 1 roundup by MacRumors, North Carolina is now aiming for a spring 2027 mobile ID launch after missing its December 2026 target, while Connecticut aims to add Apple Wallet integration by August 2027.",
+      "Connecticut first announced plans to support Apple Wallet IDs back in 2021, then launched its own standalone Connecticut Mobile ID app in November 2026. In a May 2026 State Bond Commission release, Governor Ned Lamont's administration confirmed it is funding wallet interoperability so residents can add credentials directly to Apple Wallet, Google Wallet, and Samsung Wallet by August 2027.",
+      "The 16 states already supporting Apple Wallet IDs are Arizona, Arkansas, California, Colorado, Georgia, Hawaii, Illinois, Iowa, Maryland, Montana, New Mexico, North Dakota, Ohio, Oklahoma, Virginia, and West Virginia. Puerto Rico is also supported, and Apple separately supports Japan's My Number Card outside the United States. Apple has also been preparing backend support for Utah, while Kentucky and Mississippi remain on its previously announced list of committed states.",
+      "## Where Apple Wallet IDs work today and what they cannot replace",
+      "Once added through the Wallet app on an iPhone or Apple Watch, residents can tap their device on an identity reader at select Transportation Security Administration (TSA) checkpoints across more than 250 US airports for domestic travel, as well as participating businesses and apps that verify age or identity. Users review which fields are requested and authenticate with Face ID or Touch ID without handing over their unlocked phone.",
+      "Despite the expanding state map, digital IDs still do not replace physical plastic cards for every situation. Apple and participating states note that Apple Wallet IDs are generally not accepted by law enforcement during traffic stops, meaning drivers are still legally required to carry their physical license in the car."
+    ],
+    "sources": [
+      {
+        "label": "Connecticut Governor's Office: Mobile ID Launch Announcement (Nov 2026)",
+        "url": "https://portal.ct.gov/governor/news/press-releases/2026/11-2026/governor-lamont-and-connecticut-dmv-announce-launch-of-mobile-id"
+      },
+      {
+        "label": "Connecticut Governor's Office: State Bond Commission Digital Wallet Target (May 2026)",
+        "url": "https://portal.ct.gov/governor/news/press-releases/2026/05-2026/governor-lamont-and-the-state-bond-commission-approve-investments"
+      },
+      {
+        "label": "Apple Support: Present Your Driver's License From Apple Wallet",
+        "url": "https://support.apple.com/en-us/118237"
+      },
+      {
+        "label": "MacRumors: Apple Wallet Driver's Licenses Coming to US States in 2027",
+        "url": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Apple Wallet US Driver's License Rollout Schedule",
+          "items": [
+            {
+              "date": "Live Now",
+              "title": "16 US states and Puerto Rico active",
+              "detail": "AZ, AR, CA, CO, GA, HI, IL, IA, MD, MT, NM, ND, OH, OK, VA, and WV supported at 250+ TSA airport checkpoints."
+            },
+            {
+              "date": "Spring 2027",
+              "title": "North Carolina mobile ID launch target",
+              "detail": "Rescheduled from December 2026, with Apple Wallet support expected during 2027."
+            },
+            {
+              "date": "By August 2027",
+              "title": "Connecticut native wallet integration",
+              "detail": "Follows the November 2026 standalone Connecticut Mobile ID app; covers Apple, Google, and Samsung Wallet."
+            },
+            {
+              "date": "Pending",
+              "title": "Utah, Kentucky, and Mississippi in pipeline",
+              "detail": "Backend preparation spotted for Utah; Kentucky and Mississippi remain committed without firm launch dates."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "lenovo-motorola-midea-post-22-to-66-percent-fy26-india-growth",
+    "title": "Lenovo, Motorola, and Midea Post 22% to 66% FY26 Revenue Gains in India",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T21:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/lenovo-motorola-midea-post-22-to-66-percent-fy26-india-growth.jpg",
+    "imageAlt": "Three Lenovo ThinkPad laptops arranged on a dark surface",
+    "imageCredit": {
+      "text": "Photo: ChrisRebb, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:3_ThinkPads_laptops_show_casing_the_logo.jpg"
+    },
+    "excerpt": "Indian Registrar of Companies filings for FY26 show Lenovo, Motorola, Haier, and Midea grew local revenue 22% to 66%, sharply outpacing 1% to 2% growth at non-Chinese rivals.",
+    "keyTakeaways": [
+      "Registrar of Companies (RoC) filings reported by The Economic Times show Midea India grew FY26 revenue 66% to Rs 1,317 crore, while Lenovo India rose 36% to Rs 18,294 crore.",
+      "Motorola India posted 22% growth to Rs 17,657 crore and Haier India also grew 22% to Rs 9,930 crore during the fiscal year.",
+      "The four brands far outpaced India's broader market, where smartphone shipments grew 1%, home appliances grew 5% to 7%, and legacy rivals LG, Samsung, and Whirlpool logged 1% to 2% sales growth."
+    ],
+    "body": [
+      "Major Chinese-backed PC, smartphone, and appliance makers posted sharp revenue gains in India in FY26 even as overall consumer electronics demand slowed, according to Registrar of Companies (RoC) regulatory filings reported by The Economic Times. Four major brands, Midea, Lenovo, Motorola, and Haier, recorded annual revenue growth between 22% and 66%.",
+      "Lenovo India led the group in total revenue among the four, climbing 36% year over year to Rs 18,294 crore. Its smartphone sister brand Motorola India grew 22% to Rs 17,657 crore, reflecting sustained momentum in mid-range handsets despite a nearly flat broader Indian smartphone market.",
+      "In home appliances, Midea India posted the steepest percentage jump at 66%, reaching Rs 1,317 crore in FY26 revenue. Haier India expanded 22% to Rs 9,930 crore during the fiscal year, operating as a wholly owned subsidiary of its Chinese parent prior to its joint venture transition with the Bharti Group and Warburg Pincus consortium.",
+      "## Sharp divergence from legacy hardware rivals",
+      "The RoC filings highlight a widening performance gap across India's consumer tech sector. Overall Indian smartphone shipments grew just 1% during the period, home appliances rose 5% to 7%, and laptop shipments increased about 12%. Established non-Chinese competitors including Samsung India, LG India, and Whirlpool India recorded much slower local sales growth of roughly 1% to 2%, though Samsung and LG retain larger overall revenue bases in the country.",
+      "The figures underscore how localized product lineups, aggressive retail pricing, and expanded domestic distribution have allowed Chinese-owned hardware groups to gain share in one of the world's largest device markets even amid tighter cross-border investment scrutiny and rising component costs."
+    ],
+    "sources": [
+      {
+        "label": "The Economic Times: Chinese Electronics Brands Defy India Slowdown With Up to 66% FY26 Growth",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/chinese-electronics-brands-defy-indias-electronics-market-slowdown-with-up-to-66-revenue-growth/articleshow/137180271.cms"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "FY26 India revenue and YoY growth from Registrar of Companies filings",
+          "headers": [
+            "Brand (India Entity)",
+            "Primary Category",
+            "FY26 Revenue (INR)",
+            "YoY Growth"
+          ],
+          "rows": [
+            [
+              "Midea India",
+              "Home Appliances",
+              "Rs 1,317 crore",
+              "+66%"
+            ],
+            [
+              "Lenovo India",
+              "PCs & Devices",
+              "Rs 18,294 crore",
+              "+36%"
+            ],
+            [
+              "Motorola India",
+              "Smartphones",
+              "Rs 17,657 crore",
+              "+22%"
+            ],
+            [
+              "Haier India",
+              "Home Appliances",
+              "Rs 9,930 crore",
+              "+22%"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "google-raises-us-pixel-11-prices-by-up-to-350-four-months-after-launch",
     "title": "Google Raises US Pixel 11 Prices by Up to $350 Four Months After Launch",
     "category": "Devices & Gaming",
