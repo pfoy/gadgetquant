@@ -1,5 +1,90 @@
 [
   {
+    "slug": "windfall-driver-lets-an-m4-mac-mini-run-nvidia-and-amd-graphics-cards",
+    "title": "Windfall Driver Lets an M4 Mac Mini Run Nvidia and AMD Graphics Cards",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T10:00:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "excerpt": "Jeff Geerling's open-source Windfall driver now runs AMD and Nvidia graphics cards on Apple Silicon Macs over Thunderbolt. An RTX PRO 6000 lifted a base M4 Mac mini close to M5 Ultra scores, but setup means switching off a key macOS protection.",
+    "keyTakeaways": [
+      "Windfall, an open-source Metal driver, now works on any Mac running macOS 27 or later with Thunderbolt 4 or 5, using an eGPU dock and a separate power supply.",
+      "In Geekbench 7 Metal, an Nvidia RTX PRO 6000 Max-Q on a base M4 Mac mini scored 357,621, against 363,052 for an M5 Ultra Mac Studio and 55,821 for the mini's own GPU.",
+      "Installing it requires disabling System Integrity Protection, and Geerling advises against doing that outside development and testing."
+    ],
+    "body": [
+      "Apple Silicon Macs have never supported external graphics cards. An open-source driver now makes them work. On Dec. 31, developer and YouTuber Jeff Geerling said his Windfall driver runs AMD and Nvidia graphics cards on Macs over Thunderbolt, with full desktop output, Metal graphics and compute, and hardware video encoding.",
+      "Windfall began as a driver for macOS on non-Apple Arm hardware, which Geerling used last week to run AMD cards on a Raspberry Pi 5 and a 128-core Ampere workstation (/news/arm-hackintosh-gains-custom-metal-driver-for-amd-rdna-3-pcie-gpus/). The new release extends it to any Mac running macOS 27 or later with Thunderbolt 4 or 5. So far he has validated a base M4 Mac mini and an M4 MacBook Air.",
+      "## What works",
+      "Geerling tested AMD cards from the Polaris generation up to the RDNA 4 Radeon RX 9070 XT, and Nvidia's RTX 3060, RTX 3080 Ti, RTX A2000, RTX A4000 and RTX PRO 6000 Max-Q. The card sits in a USB4 PCIe dock (he used a $187 JMT ADT-UT3G) with its own power supply, and it can be hot-plugged on a Mac. Features include multiple displays and mirroring, sound over HDMI and DisplayPort, ray tracing in apps such as Blender, Godot and vkQuake, and pooling an eGPU's memory with the Mac's GPU to run large AI models.",
+      "## How fast it is",
+      "With the $13,000-class RTX PRO 6000 Max-Q attached, a base M4 Mac mini scored 357,621 in Geekbench 7 Metal, well past an M3 Ultra Mac Studio's 247,422 and close to an M5 Ultra's 363,052. The mini's own GPU scored 55,821. An AMD RX 9070 XT reached 240,687 on the same mini. On the MacBook Air, the RTX PRO 6000 rendered a Blender scene slightly faster than an M5 Ultra, Geerling said.",
+      "For AI, he ran the 33GB Qwen3 Next 80B model split across an RX 9070 XT and the M4 mini's GPU, and it ran twice as fast as on the mini alone using its CPU and GPU. The Thunderbolt link is the bottleneck elsewhere. It carries about 3GB per second, so video decoding still favours the Mac's built-in GPU, and Apple's Ultra chips win many of his other benchmarks.",
+      "## The catch",
+      "Windfall requires disabling System Integrity Protection, a core macOS security feature, and Geerling says he would not recommend that on any Mac outside development or testing. Setup is, in his words, convoluted. Most apps also assume a Mac has one GPU, so he patched and recompiled open-source apps such as llama.cpp and Blender to use the eGPU. Intel graphics cards are not supported yet.",
+      "## Why it matters",
+      "Thunderbolt eGPUs were a popular upgrade for Intel Macs, and the move to Apple Silicon ended them. Windfall is a hobby project, not an Apple-supported path, but it shows a cheap Mac mini can borrow desktop-class graphics and AI memory from a PC graphics card. The code is on GitHub under the GPL-3.0 license, and Geerling has published all of his benchmark data."
+    ],
+    "sources": [
+      {
+        "label": "Jeff Geerling: Windfall, AMD and Nvidia GPU driver for Apple Silicon",
+        "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/"
+      },
+      {
+        "label": "Windfall on GitHub (compatibility and install notes)",
+        "url": "https://github.com/geerlingguy/windfall"
+      },
+      {
+        "label": "Windfall benchmark results",
+        "url": "https://windfall.jeffgeerling.com/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "chart": {
+          "type": "hbar",
+          "title": "Geekbench 7 Metal score: eGPUs on an M4 Mac mini vs Apple chips",
+          "categories": [
+            "M5 Ultra (built-in GPU)",
+            "RTX PRO 6000 Max-Q on M4 mini",
+            "M3 Ultra (built-in GPU)",
+            "RX 9070 XT on M4 mini",
+            "PRO W7700 on M4 mini",
+            "RX 6700 XT on M4 mini",
+            "RTX 3060 on M4 mini",
+            "RTX A2000 on M4 mini",
+            "M4 mini (built-in GPU)"
+          ],
+          "series": [
+            {
+              "name": "Geekbench 7 Metal",
+              "data": [
+                363052,
+                357621,
+                247422,
+                240687,
+                157198,
+                137433,
+                88869,
+                77418,
+                55821
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Jeff Geerling, Windfall benchmarks (github.com/geerlingguy/windfall), Dec. 31, 2026. Higher is better; M3 Ultra is an average."
+        }
+      }
+    ],
+    "image": "/images/windfall-driver-lets-an-m4-mac-mini-run-nvidia-and-amd-graph.jpg",
+    "imageCredit": {
+      "text": "Photo: AzureSaturn, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mac_mini_(M4,_2024)_-_Backside.jpg"
+    },
+    "imageAlt": "Back of an M4 Mac mini showing its power, Ethernet, HDMI and three Thunderbolt ports"
+  },
+  {
     "slug": "foxit-admin-console-breach-exposes-microsoft-entra-app-secrets",
     "title": "Foxit Confirms Admin Console Breach Exposing Microsoft Entra App Secrets",
     "category": "Device Security",
