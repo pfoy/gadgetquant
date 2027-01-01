@@ -1,5 +1,375 @@
 [
   {
+    "slug": "foxit-admin-console-breach-exposes-microsoft-entra-app-secrets",
+    "title": "Foxit Confirms Admin Console Breach Exposing Microsoft Entra App Secrets",
+    "category": "Device Security",
+    "publishedAt": "2027-01-01T09:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/foxit-admin-console-breach-exposes-microsoft-entra-app-secrets.jpg",
+    "imageAlt": "Rows of enterprise server racks inside a data center aisle",
+    "imageCredit": {
+      "text": "Photo: SimonWaldherr, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg"
+    },
+    "excerpt": "Foxit disclosed a cross-tenant Admin Console vulnerability that exposed SAML SSO settings and Microsoft Entra ID directory-sync client secrets, triggering 591 automated sign-ins across 100 enterprise tenants.",
+    "keyTakeaways": [
+      "Attackers exploited a cross-tenant authorization vulnerability in the Foxit Admin Console to read customer integration settings, SAML SSO configurations, and Microsoft Entra ID directory-sync client secrets.",
+      "Foxit traced initial reconnaissance to November 24, 2026, detected unusual Admin Console activity on December 29 at 14:52 PT, and deployed an emergency hotfix on December 30 at 16:00 PT.",
+      "Huntress observed 591 automated sign-ins across 100 enterprise tenants in 16 minutes on December 31 (07:18 to 07:34 UTC) from IP 149.88.98.71 using python-requests/2.34.2, with 237 successful logins across 400 attempts.",
+      "Because the server-side hotfix does not revoke already-exposed secrets, administrators must delete Foxit Entra app client secrets, pause directory sync, and audit Microsoft Graph and Azure logs immediately."
+    ],
+    "body": [
+      "Foxit confirmed a coordinated cyberattack against its cloud infrastructure on December 31, 2026, disclosing that threat actors exploited a cross-tenant authorization vulnerability inside the Foxit Admin Console. According to Foxit's security advisory, the flaw allowed unauthorized parties to cross tenant boundaries and read customer integration settings, including SAML single sign-on configurations and Microsoft Entra ID client secrets used for directory synchronization.",
+      "While Foxit shipped an emergency hotfix on December 30 at 16:00 Pacific Time, the patch only closed the Admin Console flaw and did not invalidate previously exposed customer credentials. Security firm Huntress reported observing widespread automated exploitation on December 31 between 07:18 and 07:34 UTC, logging 591 sign-ins across 100 distinct customer tenants from IP address 149.88.98.71 with the user agent python-requests/2.34.2. Across its monitored fleet, Huntress recorded 237 successful logins out of 400 attempts.",
+      "Huntress detailed a two-pass automated campaign. In the first pass from 07:18 to 07:26 UTC, the script issued one Microsoft Graph token request per tenant to test whether each stolen client secret worked. In the second pass from 07:27 to 07:34 UTC, working credentials were immediately used to request tokens for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning, and Exchange Online.",
+      "Foxit's incident timeline traces initial unauthorized reconnaissance back to November 24, 2026, with unusual Admin Console activity first detected on December 29 at 14:52 PT. On December 31, Foxit blocked known malicious IP addresses and began direct customer notifications, noting that its investigation into affected tenants and potential additional data exposure remains ongoing.",
+      "Enterprise IT teams using Foxit PDF cloud licensing should immediately open the Microsoft Entra admin center, locate the Foxit directory-sync app registration under App registrations, and delete all active and legacy client secrets. Deleting the secret halts directory synchronization without breaking SAML SSO sign-ins unless the enterprise application itself is disabled. Administrators should keep directory sync paused until Foxit gives an all-clear, preserve audit logs before retention expires, and review our GadgetQuant Device Security tracker for related enterprise identity advisories."
+    ],
+    "sources": [
+      {
+        "label": "Foxit Security Advisories & Updates (Dec 31, 2026)",
+        "url": "https://www.foxit.com/support/security-advisories/"
+      },
+      {
+        "label": "The Hacker News: Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets (Jan 1, 2027)",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Foxit Admin Console Breach Timeline",
+          "items": [
+            {
+              "date": "Nov 24, 2026",
+              "title": "Initial reconnaissance",
+              "detail": "Earliest unauthorized activity linked by Foxit investigators to the incident."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Anomalous activity detected (14:52 PT)",
+              "detail": "Foxit detects unusual access inside the Foxit Admin Console."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Emergency hotfix deployed (16:00 PT)",
+              "detail": "Foxit patches the cross-tenant authorization flaw; existing customer secrets remain active."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Automated Entra spray (07:18-07:34 UTC)",
+              "detail": "IP 149.88.98.71 logs 591 sign-ins across 100 tenants, testing Graph then Azure/Exchange tokens."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "IP blocks and customer advisory",
+              "detail": "Foxit blocks known attacker IPs and urges Entra admins to revoke secrets and pause sync."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Required Microsoft Entra ID Remediation Checklist",
+          "headers": [
+            "Step",
+            "Entra Admin Center Location",
+            "Action Required"
+          ],
+          "rows": [
+            [
+              "1. Revoke secrets",
+              "App registrations -> Certificates & secrets",
+              "Delete active and legacy Foxit sync secrets"
+            ],
+            [
+              "2. Pause sync",
+              "Foxit Admin Console directory sync",
+              "Keep paused until Foxit confirms safe reconnect"
+            ],
+            [
+              "3. Hunt IOC",
+              "Entra Sign-in & Service Principal logs",
+              "Filter for IP 149.88.98.71 on Dec 31, 2026"
+            ],
+            [
+              "4. Audit scope",
+              "API permissions & Azure role assignments",
+              "Check User.Read.All, mail, or Azure roles"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "south-korea-2026-chip-exports-jump-208-percent-to-534-billion",
+    "title": "South Korea 2026 Chip Exports Jump 208% to $534.2B in Record $1.19T Year",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-01T09:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/south-korea-2026-chip-exports-jump-208-percent-to-534-billion.jpg",
+    "imageAlt": "Close-up of iridescent silicon semiconductor wafer dies under cleanroom lighting",
+    "imageCredit": {
+      "text": "Photo: Rob Bulmahn, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:5C2A5960R_%E2%80%93_Silicon_Wafer_20200519.jpg"
+    },
+    "excerpt": "South Korea's Ministry of Trade, Industry and Resources reported on January 1, 2027, that 2026 exports jumped 68.2% to $1.1931 trillion, with semiconductors more than tripling to $534.2 billion.",
+    "keyTakeaways": [
+      "Full-year 2026 South Korean exports rose 68.2% year over year to a record $1.1931 trillion, making South Korea the fourth nation to cross $1 trillion in annual outbound shipments.",
+      "Semiconductor exports surged 208.1% to $534.2 billion, accounting for 44.8% of all South Korean exports and roughly 74.6% of total annual export growth.",
+      "Computer exports, led by enterprise solid-state drives for AI servers, jumped 357.7% to $62.9 billion, while December 2026 chip shipments alone topped $74 billion.",
+      "Annual imports rose 24.7% to $788.3 billion, leaving South Korea with a record $404.8 billion full-year trade surplus."
+    ],
+    "body": [
+      "South Korea's annual merchandise exports crossed the $1 trillion threshold for the first time in 2026, propelled by an extraordinary surge in AI memory and storage shipments. Preliminary full-year trade figures released on January 1, 2027, by the Ministry of Trade, Industry and Resources (MOTIR) show total exports climbing 68.2% year over year to $1.1931 trillion, placing South Korea alongside the United States, China, and Germany as the fourth country to surpass $1 trillion in annual exports.",
+      "Semiconductors drove almost the entire expansion. Full-year chip exports rose 208.1% to $534.2 billion, representing 44.8% of every export dollar leaving the country and roughly 74.6% of total export growth. Tight supply and sharply higher fixed contract prices for high-bandwidth memory (HBM) and server DDR5 lifted shipments through the end of the year, with December 2026 overall exports jumping 103.3% to $141.3 billion and monthly semiconductor shipments alone exceeding $74 billion.",
+      "AI data center buildouts also reshaped adjacent hardware categories. Computer exports jumped 357.7% to a record $62.9 billion on surging enterprise SSD demand. By contrast, traditional manufacturing lagged the silicon boom, with automobile exports edging down 1.3% to $71.1 billion for the year.",
+      "With annual imports increasing 24.7% to $788.3 billion, South Korea closed 2026 with a record trade surplus of $404.8 billion and extended its streak of monthly export growth to 19 consecutive months. The trade print underscores how heavily global AI server spending is concentrating revenue at South Korean memory suppliers Samsung Electronics and SK Hynix.",
+      "For consumer PC, smartphone, and workstation buyers, the same HBM and server DRAM pricing power fueling South Korea's $534.2 billion chip export tally is keeping retail memory and flagship device component costs elevated entering 2027. Readers can track how memory pricing flows into hardware margins and R&D budgets in the GadgetQuant Tech Economics dashboard."
+    ],
+    "sources": [
+      {
+        "label": "Republic of Korea Ministry of Trade, Industry and Resources (MOTIR) Official Portal (Jan 1, 2027)",
+        "url": "https://english.motir.go.kr/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "South Korea 2026 Full-Year Trade & Tech Export Breakdown (MOTIR)",
+          "headers": [
+            "Category",
+            "2026 Value",
+            "YoY Change",
+            "Key Driver"
+          ],
+          "rows": [
+            [
+              "Total Exports",
+              "$1,193.1B",
+              "+68.2%",
+              "First $1T+ annual export year"
+            ],
+            [
+              "Semiconductors",
+              "$534.2B",
+              "+208.1%",
+              "44.8% of total exports; HBM & DRAM"
+            ],
+            [
+              "Computers (incl. SSDs)",
+              "$62.9B",
+              "+357.7%",
+              "Enterprise AI server SSD demand"
+            ],
+            [
+              "Automobiles",
+              "$71.1B",
+              "-1.3%",
+              "Soft non-IT manufacturing demand"
+            ],
+            [
+              "Total Imports",
+              "$788.3B",
+              "+24.7%",
+              "Semiconductor equipment & inputs"
+            ],
+            [
+              "Trade Surplus",
+              "$404.8B",
+              "Record",
+              "19th straight month of export growth"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "gigabyte-unveils-seven-ces-2027-monitors-up-to-750hz-oled",
+    "title": "Gigabyte Unveils Seven CES 2027 Monitors Led by 680Hz and 750Hz OLEDs",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-01T09:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/gigabyte-unveils-seven-ces-2027-monitors-up-to-750hz-oled.jpg",
+    "imageAlt": "Gigabyte AORUS gaming hardware showcase booth with neon lighting",
+    "imageCredit": {
+      "text": "Photo: Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Aorus_booth_20231216.jpg"
+    },
+    "excerpt": "Ahead of CES 2027, Gigabyte announced six OLED monitors and one triple-mode IPS display, led by the 31.5-inch AORUS FO32U36MP (4K 360Hz / 1080p 680Hz) and 27-inch 750Hz QD-OLED models.",
+    "keyTakeaways": [
+      "Gigabyte unveiled seven gaming monitors for CES 2027: six OLED panels spanning 24.5 inches to 31.5 inches plus one 27-inch triple-mode IPS LCD (M27U16M).",
+      "The flagship 31.5-inch AORUS FO32U36MP uses Samsung Display's 5th-gen Penta Tandem QD-OLED panel with an RGB stripe sub-pixel layout, 1,800 nits peak HDR, DisplayPort 2.1 (UHBR20), and triple-mode switching (4K 360Hz / 1440p 520Hz / 1080p 680Hz).",
+      "Two 27-inch 1440p QD-OLED monitors (AORUS FO27Q40MP and MO27Q40) debut RGB stripe sub-pixels at 27 inches with triple-mode switching up to 750Hz at 720p, while the MO27Q54GP Tandem WOLED pairs 1440p 540Hz / 720p 720Hz with a glossy coating that cuts reflections by 70%.",
+      "Three models (AORUS FO32U24MP, MO27Q40, and M27U16M) are slated to ship in Q1 2027, while pricing and release windows for the remaining four displays have not yet been announced."
+    ],
+    "body": [
+      "Gigabyte unveiled a seven-monitor gaming lineup ahead of CES 2027 on December 31, 2026, introducing six OLED displays and one IPS LCD built around multi-resolution refresh-rate switching. Leading the showcase is the 31.5-inch AORUS FO32U36MP, which pairs Samsung Display's 5th-generation Penta Tandem QD-OLED panel with a native 4K (3840 x 2160) 360Hz refresh rate and triple-mode downscaling to 1440p at 520Hz or 1080p at 680Hz.",
+      "Both the flagship FO32U36MP and its Q1 2027 sibling, the AORUS FO32U24MP (4K 240Hz / 1440p 360Hz / 1080p 480Hz), adopt an RGB stripe sub-pixel layout designed to eliminate color fringing on desktop text. Both 31.5-inch displays carry VESA DisplayHDR True Black 600 certification, 1,800 nits peak brightness, Gigabyte's ObsidianShield anti-reflective film, full-bandwidth DisplayPort 2.1 (UHBR20), HDMI 2.1 with eARC, a KVM switch, and 45W USB-C power delivery.",
+      "In the 27-inch class, Gigabyte announced the AORUS FO27Q40MP and MO27Q40, bringing the 5th-gen RGB stripe QD-OLED panel to 1440p at 400Hz native, with triple-mode options for 1080p at 520Hz and 720p at 750Hz. The AORUS FO27Q40MP includes DisplayPort 2.1 (UHBR20) and HDMI 2.1 with eARC, whereas the Q1 2027 MO27Q40 steps down to DisplayPort 1.4 and standard HDMI 2.1.",
+      "Gigabyte also expanded its LG Display Tandem WOLED range with two esports-focused models. The 27-inch MO27Q54GP runs 1440p at 540Hz (or 720p at 720Hz) with 1,700 nits peak brightness, DisplayPort 2.1 (UHBR20), and an updated RealBlack Glossy 2.0 coating that cuts reflections by 70%. Alongside it sits the GO25F54G, Gigabyte's first 24.5-inch OLED monitor, delivering 1080p at 540Hz and True Black 600 certification.",
+      "Rounding out the announcement is the lone non-OLED entry, the 27-inch M27U16M IPS LCD, which offers triple-mode switching across 4K 165Hz, 1440p 240Hz, and 1080p 480Hz with motion blur reduction and a Q1 2027 release target. Buyers upgrading to DisplayPort 2.1 (UHBR20) 4K 360Hz monitors should verify GPU output support and cable bandwidth requirements before purchase."
+    ],
+    "sources": [
+      {
+        "label": "TFTCentral: Gigabyte Announce Their New Monitor Line-up for CES 2027 (Dec 31, 2026)",
+        "url": "https://tftcentral.co.uk/news/gigabyte-announce-their-new-monitor-line-up-for-ces-2027"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Gigabyte CES 2027 Gaming Monitor Lineup",
+          "headers": [
+            "Model",
+            "Size & Panel",
+            "Refresh Modes",
+            "Peak HDR / Ports",
+            "Release"
+          ],
+          "rows": [
+            [
+              "AORUS FO32U36MP",
+              "31.5\" QD-OLED",
+              "4K 360 / 1440p 520 / 1080p 680Hz",
+              "1,800 nits, DP 2.1b",
+              "TBA"
+            ],
+            [
+              "AORUS FO32U24MP",
+              "31.5\" QD-OLED",
+              "4K 240 / 1440p 360 / 1080p 480Hz",
+              "1,800 nits, DP 2.1b",
+              "Q1 2027"
+            ],
+            [
+              "AORUS FO27Q40MP",
+              "27\" QD-OLED",
+              "1440p 400 / 1080p 520 / 720p 750Hz",
+              "1,800 nits, DP 2.1b",
+              "TBA"
+            ],
+            [
+              "MO27Q40",
+              "27\" QD-OLED",
+              "1440p 400 / 1080p 520 / 720p 750Hz",
+              "1,800 nits, DP 1.4",
+              "Q1 2027"
+            ],
+            [
+              "MO27Q54GP",
+              "27\" WOLED",
+              "1440p 540Hz / 720p 720Hz",
+              "1,700 nits, DP 2.1b",
+              "TBA"
+            ],
+            [
+              "GO25F54G",
+              "24.5\" WOLED",
+              "1080p 540Hz",
+              "1,700 nits, TB 600",
+              "TBA"
+            ],
+            [
+              "M27U16M",
+              "27\" IPS LCD",
+              "4K 165 / 1440p 240 / 1080p 480Hz",
+              "500 nits, MBR",
+              "Q1 2027"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "aoostar-nex-s-mini-pc-packs-192gb-ram-and-amd-ryzen-ai-max-495",
+    "title": "Aoostar NEX S Mini PC Packs 192GB RAM and 16-Core AMD Chip for $6,000",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-01T09:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/aoostar-nex-s-mini-pc-packs-192gb-ram-and-amd-ryzen-ai-max-495.jpg",
+    "imageAlt": "Close-up photograph of an AMD Ryzen mobile processor silicon die on a circuit board",
+    "imageCredit": {
+      "text": "Photo: Jawad.N.N, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzen_5700U.jpg"
+    },
+    "excerpt": "Aoostar opened China pre-orders for the 2.5-liter NEX S mini PC with an AMD Ryzen AI Max+ 495 processor, 192GB of unified RAM, and a 2TB SSD at CNY 39,999 (about $6,000), undercutting rivals by 15% to 23%.",
+    "keyTakeaways": [
+      "Aoostar opened pre-orders on JD.com in China for the NEX S mini PC at CNY 39,999 (about $6,000), pairing a 16-core/32-thread AMD Ryzen AI Max+ 495 APU with 192GB of unified RAM and a 2TB PCIe 4.0 SSD.",
+      "The NEX S undercuts three competing 192GB Ryzen AI Max+ Pro 495 mini PCs launched in late 2026 by 15% to 23%, including the TOPC TXA2 ($6,900), GMKtec EVO-X5 Pro ($7,050), and Beelink GTR9 Pro 495 ($7,350).",
+      "Housed in a 2.5-liter aluminum chassis (195 x 150 x 85 mm, 2 kg), the system uses three fans and three heat pipes, provides three M.2 2280 PCIe 4.0 x4 slots, and includes 10GbE, 2.5GbE, Wi-Fi 7, HDMI 2.1, and DisplayPort 2.1.",
+      "Aoostar has not announced international availability or a shipping date yet, though buyers can benchmark unified-memory local AI value against older 64GB Ryzen AI Max+ 395 models selling for $1,999."
+    ],
+    "body": [
+      "Aoostar opened pre-orders in China on January 1, 2027, for the NEX S, a 2.5-liter workstation mini PC pairing AMD's 16-core Ryzen AI Max+ 495 processor with 192GB of unified RAM and a 2TB SSD. Listed on JD.com at CNY 39,999 (roughly $6,000) according to IT Home and Notebookcheck, the NEX S enters the local-AI desktop market 15% to 23% below rival 192GB mini PCs that launched in late 2026.",
+      "Part of the price gap stems from silicon tiering. While the competing TOPC TXA2 (CNY 45,999, ~$6,900), GMKtec EVO-X5 Pro (CNY 46,999, ~$7,050), and Beelink GTR9 Pro 495 (CNY 48,999, ~$7,350) use the enterprise-managed Ryzen AI Max+ Pro 495, the Aoostar NEX S uses the non-Pro Ryzen AI Max+ 495. The non-Pro chip retains the same 16 cores, 32 threads, and 5.2 GHz boost clock while omitting commercial manageability features.",
+      "Physically, the NEX S measures 195 x 150 x 85 mm (7.7 x 5.9 x 3.3 inches) and weighs about 2 kg (4.4 lb) without its external power brick. Cooling is handled by a three-fan, three-heat-pipe thermal assembly inside an aluminum enclosure, while storage expands across three internal M.2 2280 slots wired for PCIe 4.0 x4 SSDs.",
+      "Connectivity trims a few high-end workstation specs compared with the more expensive GMKtec EVO-X5 Pro, which offers dual 10GbE and dual 80 Gbps USB-C ports. The NEX S provides two 40 Gbps USB-C ports (one front, one rear), three 10 Gbps USB-A ports, one USB 2.0 port, HDMI 2.1, DisplayPort 2.1, one 10 Gbps Ethernet port, one 2.5 Gbps Ethernet port, and Wi-Fi 7.",
+      "Neither IT Home nor Aoostar has published an exact shipping date or international retail listing as of January 1. For developers running 100B+ parameter local models who need massive unified memory pools without multi-GPU workstation towers, the NEX S sets a lower floor for 192GB AMD Gorgon Halo desktops, though import duties will narrow the savings for buyers outside China."
+    ],
+    "sources": [
+      {
+        "label": "Notebookcheck: Mini PC with 192 GB RAM and 16-core AMD CPU launches at lower price than GMKtec and Beelink rivals (Jan 1, 2027)",
+        "url": "https://www.notebookcheck.net/Mini-PC-with-192-GB-RAM-and-16-core-AMD-CPU-launches-at-lower-price-than-GMKtec-and-Beelink-rivals.1493448.0.html"
+      },
+      {
+        "label": "Aoostar Official Store",
+        "url": "https://aoostar.com/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "192GB / 2TB AMD Ryzen AI Max+ 495 Mini PC China Launch Prices",
+          "headers": [
+            "Model",
+            "Processor",
+            "China Launch Price",
+            "Approx. USD"
+          ],
+          "rows": [
+            [
+              "Aoostar NEX S",
+              "Ryzen AI Max+ 495",
+              "CNY 39,999",
+              "~$6,000"
+            ],
+            [
+              "TOPC TXA2",
+              "Ryzen AI Max+ Pro 495",
+              "CNY 45,999",
+              "~$6,900"
+            ],
+            [
+              "GMKtec EVO-X5 Pro",
+              "Ryzen AI Max+ Pro 495",
+              "CNY 46,999",
+              "~$7,050"
+            ],
+            [
+              "Beelink GTR9 Pro 495",
+              "Ryzen AI Max+ Pro 495",
+              "CNY 48,999",
+              "~$7,350"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "fcc-authorizes-starcloud-88000-satellite-orbital-ai-data-center",
     "title": "FCC Approves Starcloud Plan for 88,000 Orbital AI Data Center Satellites",
     "category": "Tech Economics",
