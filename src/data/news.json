@@ -1,5 +1,347 @@
 [
   {
+    "slug": "pc-dram-rally-halts-as-ddr5-falls-9-8-percent-and-nand-drops-21-percent",
+    "title": "PC DRAM Rally Halts as DDR5 Falls 9.8% and NAND Flash Drops 20.8%",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-02T09:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/pc-dram-rally-halts-as-ddr5-falls-9-8-percent-and-nand-drops-21-percent.jpg",
+    "imageAlt": "Front and back views of an SK hynix 16GB DDR5-5600 desktop UDIMM memory module",
+    "imageCredit": {
+      "text": "Photo: ITEagle Europe - Sebastiaan Broekhoven, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:SK_hynix_16GB_DDR5-5600_UDIMM_HMCG78AGBUA084N_BA.jpg"
+    },
+    "excerpt": "DRAMeXchange data shows DDR4 8Gb contract prices froze at $28 in December while DDR5 16Gb chips fell 9.8% to $46 and 128Gb MLC NAND dropped 20.8% since October.",
+    "keyTakeaways": [
+      "General-purpose DDR4 8Gb PC DRAM fixed contract prices stayed flat at $28 in December 2026 (0% month over month), halting an eight-month rally that began in April 2026.",
+      "DDR5 16Gb chip prices supplied to memory module makers dropped 9.8% in a single month from $51 to $46, snapping an upward streak dating back to Q2 2025.",
+      "General-purpose 128Gb MLC NAND flash fell 13.9% in December to $24.25, down 20.8% from October's $30.61, as PC OEM DRAM inventories swelled from 7-10 weeks to 12-15 weeks."
+    ],
+    "body": [
+      "The eight-month price surge in general-purpose PC memory stalled in December 2026, while newer DDR5 chips and NAND flash turned sharply lower as slowing laptop shipments left PC makers sitting on elevated stockpiles. According to December 31 figures from DRAMeXchange and TrendForce reported by The Chosun Ilbo, the average fixed transaction price for mainstream DDR4 8Gb PC DRAM held flat at $28 in December, recording 0% month-on-month growth after decelerating from 5.8% in October and 1.8% in November.",
+      "DDR5 memory chips reversed course even more abruptly. The price of DDR5 16Gb chips supplied by memory manufacturers such as Samsung Electronics and SK hynix to module makers fell 9.8% in a single month, dropping from $51 to $46. That decline broke a steady upward pricing run that had persisted since the second quarter of 2025, driven by module houses trimming new orders as spot-market prices weakened.",
+      "## NAND Flash Returns to April 2026 Levels",
+      "Storage chips used in memory cards, USB drives, and entry-level solid-state drives experienced a steeper pullback. DRAMeXchange put the December average fixed transaction price for general-purpose 128Gb MLC NAND flash at $24.25, down 13.9% from November and down 20.8% from October's $30.61 peak. TrendForce attributed the two-month drop to network equipment vendors cutting purchases to work through existing stock and buyers pivoting toward lower-cost alternatives.",
+      "## PC Maker Inventories Climb to 15 Weeks",
+      "Sustained component inflation has begun to dampen end-market PC demand. TrendForce reported that DRAM inventories held by PC manufacturers rose from 7 to 10 weeks of supply at the start of Q4 2026 to 12 to 15 weeks by December due to sluggish notebook shipments. Several PC makers, server vendors, and memory module companies also released previously accumulated speculative inventory back into the market, prompting TrendForce to cut its Q1 2027 PC DRAM contract price forecast from a 3% to 8% quarterly increase down to 0% to 5%. PC builders planning RAM or SSD upgrades in early 2027 can model total system costs with GadgetQuant's hardware calculators before locking in memory kits."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "December 2026 Memory & Storage Fixed Contract Prices (DRAMeXchange / TrendForce)",
+          "headers": [
+            "Product",
+            "Dec 2026 Price",
+            "Recent Change",
+            "Market Signal"
+          ],
+          "rows": [
+            [
+              "DDR4 8Gb PC DRAM",
+              "$28.00",
+              "0.0% MoM",
+              "Halts 8-month rally"
+            ],
+            [
+              "DDR5 16Gb Chip",
+              "$46.00",
+              "-9.8% MoM (from $51)",
+              "Ends streak since Q2 2025"
+            ],
+            [
+              "128Gb MLC NAND Flash",
+              "$24.25",
+              "-13.9% MoM / -20.8% vs Oct",
+              "Back to April 2026 levels"
+            ],
+            [
+              "PC OEM DRAM Inventory",
+              "12 to 15 weeks",
+              "Up from 7-10 wks (early Q4)",
+              "Sluggish laptop shipments"
+            ],
+            [
+              "Q1 2027 PC DRAM Forecast",
+              "0% to +5% QoQ",
+              "Cut from +3% to +8% QoQ",
+              "TrendForce downward revision"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Chosun Ilbo (citing DRAMeXchange & TrendForce): PC DRAM Prices Stop Rising After Nine Months as NAND Falls 21%",
+        "url": "https://www.chosun.com/english/industry-en/2027/01/01/XDTJW2KKUVAOLNGEXVLC6UVTWQ/"
+      },
+      {
+        "label": "TrendForce Press Center: Diverging Memory Market Outlook in 2027",
+        "url": "https://www.trendforce.com/presscenter/news/20260730-13158.html"
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-adds-optional-post-quantum-secure-boot-to-windows-11-27h2",
+    "title": "Microsoft Makes Post-Quantum Secure Boot Optional in Windows 11 27H2",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-02T09:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/microsoft-adds-optional-post-quantum-secure-boot-to-windows-11-27h2.jpg",
+    "imageAlt": "Microsoft Surface Windows PCs arranged on a retail display table",
+    "imageCredit": {
+      "text": "Photo: Donald Trung, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Microsoft_Surfaces_on_display_inside_of_a_NoRRaD.nl_shop,_Groningen_(2018).jpg"
+    },
+    "excerpt": "Microsoft Learn documentation outlines a staged rollout for post-quantum UEFI Secure Boot: optional and off by default in the 2027 Windows update, then default in 2028.",
+    "keyTakeaways": [
+      "Microsoft's official firmware roadmap treats the 2027 Windows feature update (27H2) as an optional readiness milestone with Post-Quantum Cryptography (PQC) Secure Boot turned off by default.",
+      "Default enablement of PQC Secure Boot on qualifying new Windows PCs is targeted for the Windows 2028 release cycle.",
+      "Hardware makers implementing PQC Secure Boot must support UEFI 2.12, composite ML-KEM/ML-DSA signatures, multi-signed EFI images, the EFI Cryptographic Indicator Table (ECIT), and expanded NVRAM storage."
+    ],
+    "body": [
+      "Microsoft has published official hardware and firmware requirements detailing how it will bring Post-Quantum Cryptography (PQC) to UEFI Secure Boot on Windows PCs. Under the staged transition schedule posted on Microsoft Learn, the annual Windows feature update planned for 2027 will introduce PQC Secure Boot strictly as an optional OEM configuration that remains disabled by default, giving motherboard and firmware makers a readiness window before default enforcement arrives in 2028.",
+      "Existing Windows 11 users will not be forced onto new hardware to install the 2027 update. Microsoft already exposes standardized quantum-resistant algorithms, including ML-KEM and ML-DSA, through Windows cryptographic APIs, but moving PQC into the pre-OS Secure Boot chain requires deeper firmware changes because quantum-resistant certificates and signatures are significantly larger than classical RSA and ECC keys.",
+      "## What Firmware Vendors Must Implement",
+      "According to Microsoft's guidance, PCs that opt into PQC Secure Boot must implement capabilities slated for the upcoming UEFI 2.12 specification, which is currently tracked in the TianoCore PQC Code First backlog ahead of final publication. Platforms need classical and PQC composite signature validation, support for EFI binaries carrying multiple independent signatures, To-Be-Signed (TBS) certificate-hash representations, PQC-authenticated Secure Boot variable updates, and additional flash NVRAM capacity to store larger trust materials.",
+      "Firmware must also expose its quantum-resistant capabilities directly to Windows through the EFI Cryptographic Indicator Table (ECIT), rather than forcing the operating system to guess readiness from a firmware version string. Microsoft plans to validate OEM implementations through Windows Hardware Lab Kit (HLK) coverage during the 2027 cycle before making PQC Secure Boot the default trust path on qualifying new systems in 2028."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Microsoft Windows PQC UEFI Secure Boot Rollout Schedule",
+          "items": [
+            {
+              "date": "2026-2027",
+              "title": "UEFI 2.12 Specification & TianoCore Backlog",
+              "detail": "OEMs and firmware vendors align on proposed UEFI 2.12 composite signature, ECIT, and NVRAM extensions."
+            },
+            {
+              "date": "2027 Update (27H2)",
+              "title": "Optional Readiness Milestone (Off by Default)",
+              "detail": "OEMs can ship PQC-capable firmware with composite trust anchors and HLK validation while existing PCs remain unaffected."
+            },
+            {
+              "date": "2028 Release Cycle",
+              "title": "Default Enablement on Qualifying New PCs",
+              "detail": "Microsoft targets the 2028 Windows release to make PQC Secure Boot the default boot trust path on new hardware."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Core Firmware Requirements for Windows PQC Secure Boot",
+          "headers": [
+            "Capability",
+            "Role in Boot Chain",
+            "Status"
+          ],
+          "rows": [
+            [
+              "UEFI 2.12",
+              "Base firmware specification for PQC extensions",
+              "In TianoCore Code First"
+            ],
+            [
+              "Composite Signatures",
+              "Combines classical and PQC validation",
+              "Required for transition"
+            ],
+            [
+              "Multi-Signed EFI Images",
+              "Verifies multiple independent image signatures",
+              "Required for OEM opt-in"
+            ],
+            [
+              "ECIT Table",
+              "Declares firmware PQC readiness to Windows",
+              "Mandatory discovery path"
+            ],
+            [
+              "Expanded NVRAM",
+              "Stores larger PQC certificates and variables",
+              "Required on new platforms"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Learn: PQC Requirements for UEFI Secure Boot on Windows Devices",
+        "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices?view=windows-11"
+      }
+    ]
+  },
+  {
+    "slug": "germany-launches-d-you-digital-id-app-and-clears-11-galaxy-s-phones",
+    "title": "Germany Launches d-you Digital ID App and Clears 11 Galaxy S Models",
+    "category": "Device Security",
+    "publishedAt": "2027-01-02T09:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/germany-launches-d-you-digital-id-app-and-clears-11-galaxy-s-phones.jpg",
+    "imageAlt": "Lineup of Samsung Galaxy S24 series smartphones displayed upright on stands",
+    "imageCredit": {
+      "text": "Photo: Ke En, CC BY 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_s24_series_2.jpg"
+    },
+    "excerpt": "Germany's federal d-you digital ID wallet went live on January 2, 2027 after quietly dropping 11 Samsung Galaxy S21, S22, and S24 models from its unsupported list.",
+    "keyTakeaways": [
+      "Germany's official d-you digital identity wallet launched on January 2, 2027 for iOS and Android as a free, voluntary companion to physical ID cards.",
+      "Just before launch, the project's official FAQ removed 11 Samsung Galaxy S phones, including all Galaxy S21 and S22 models plus the S23 FE, S24, S24+, and S24 FE.",
+      "Android phones still require Android 14 or newer, working NFC, developer mode disabled, and a security patch level no older than seven months per technical documentation."
+    ],
+    "body": [
+      "Germany's official digital identity wallet, d-you, launched on January 2, 2027 on the Apple App Store and Google Play after a last-minute revision to its device compatibility list removed 11 Samsung Galaxy S smartphones from its blocklist. When checked on December 29, the official FAQ explicitly listed every Galaxy S21 and Galaxy S22 model alongside the Galaxy S23 FE, S24, S24+, and S24 FE as unsupported; by launch day, all Galaxy S models had been deleted from the blocked roster.",
+      "Removal from the blocklist does not automatically guarantee smooth operation on every older handset. As Notebookcheck noted in reviewing the launch FAQ and project technical documentation, d-you enforces strict Android platform security checks: phones must run Android 14 or later, include working NFC hardware, keep developer mode switched off, and run an Android security patch no older than seven months.",
+      "## Older Galaxy S21 and Midrange Models Still Face Hurdles",
+      "Because the Galaxy S21, S21+, and S21 Ultra have aged off Samsung's active security update schedule, their patch levels will likely fail the seven-month freshness check even though they no longer appear on the written blocklist. The Galaxy S22 lineup still receives quarterly updates, though Samsung's commitment for that series ends in late January 2027, whereas the Galaxy S24 series carries seven years of software updates. Meanwhile, midrange Samsung models including the Galaxy A34, A35, A54, A55, and A56 remain on the blocked list alongside the Xiaomi 11T, Xiaomi 12T, and several Redmi, Poco, and Cubot handsets.",
+      "## How Readers Can Check Compatibility Before Setup",
+      "Samsung owners in Germany can check their patch level under Settings, About phone, and Software information to confirm a July 2026 or newer security patch before installing d-you. Setup also requires a German national ID card or electronic residence permit with its six-digit PIN. Using d-you remains voluntary, bank account opening is not yet supported at launch, and users on unsupported phones can continue authenticating online with the government's existing AusweisApp."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Germany d-you App Android Requirements & Device Status (January 2, 2027)",
+          "headers": [
+            "Category",
+            "Devices / Requirement",
+            "Launch Day Status"
+          ],
+          "rows": [
+            [
+              "Removed From Blocklist",
+              "Galaxy S21, S22, S23 FE, S24, S24+, S24 FE (11 models)",
+              "Cleared from FAQ, not guaranteed"
+            ],
+            [
+              "Still Blocked",
+              "Galaxy A34, A35, A54, A55, A56; Xiaomi 11T, 12T",
+              "Unsupported at launch"
+            ],
+            [
+              "OS & Hardware",
+              "Android 14+, working NFC, Developer Mode off",
+              "Mandatory to run app"
+            ],
+            [
+              "Security Patch Rule",
+              "Patch level within 7 months (July 2026 or newer)",
+              "Per technical documentation"
+            ],
+            [
+              "Fallback Option",
+              "Physical ID card + German AusweisApp",
+              "Fully supported"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "d-you Official Federal Portal (Germany)",
+        "url": "https://d-you.gov.de"
+      },
+      {
+        "label": "Notebookcheck: Germany's d-you app is out: Galaxy S22 and S24 off the block list",
+        "url": "https://www.notebookcheck.net/Germany-s-d-you-app-is-out-Galaxy-S22-and-S24-off-the-block-list.1494382.0.html"
+      }
+    ]
+  },
+  {
+    "slug": "gmktec-evo-x2-plus-ships-in-japan-at-3940-with-128gb-unified-ram",
+    "title": "GMKtec EVO-X2 Plus Ships in Japan at $3,940 With 128GB Unified RAM",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-02T09:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/gmktec-evo-x2-plus-ships-in-japan-at-3940-with-128gb-unified-ram.jpg",
+    "imageAlt": "AMD Ryzen processor box alongside DDR5 memory modules and a 2TB NVMe SSD on a wooden workbench",
+    "imageCredit": {
+      "text": "Photo: Blake Patterson, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ryzen_update_to_gaming_PC_-_52625467376.jpg"
+    },
+    "excerpt": "GMKtec has put the Ryzen AI Max+ 495 EVO-X2 Plus mini PC on sale in Japan for 639,999 yen (~$3,940) ahead of its January 5 CES 2027 debut, with up to 96GB GPU VRAM.",
+    "keyTakeaways": [
+      "The GMKtec EVO-X2 Plus is in stock in Japan at 639,999 yen (about $3,940), discounted from a 752,949 yen (~$4,630) list price for the 128GB RAM and 2TB SSD model.",
+      "Powered by AMD's 16-core Ryzen AI Max+ 495 (up to 5.2 GHz) and Radeon 8065S (40 CUs), the mini PC lets users allocate up to 96GB of its soldered 128GB LPDDR5X-8533 memory to the GPU.",
+      "European Amazon listings price a smaller 1TB SSD configuration at 5,129.96 euros (~$5,440) with late-February delivery, while US store pricing remains unannounced."
+    ],
+    "body": [
+      "GMKtec has begun selling its flagship EVO-X2 Plus compact workstation in Japan ahead of its official January 5 CES 2027 launch. Listed as in stock for immediate shipment through GMKtec's Japanese online store, the 128GB RAM and 2TB PCIe 4.0 SSD configuration sells for 639,999 yen (about $3,940), down from a 752,949 yen (~$4,630) list price, according to Notebookcheck.",
+      "The system upgrades last year's EVO-X2 with AMD's 16-core, 32-thread Ryzen AI Max+ 495 processor, nudging peak CPU boost clocks from 5.1 GHz to 5.2 GHz, XDNA 2 NPU throughput from 50 TOPS to 55 TOPS, and soldered LPDDR5X memory speed from 8,000 MT/s to 8,533 MT/s. Graphics move from the 40-compute-unit Radeon 8060S to the 40-CU Radeon 8065S, while the chassis retains the same 192 x 186 x 77 mm footprint, 1.65 kg weight, triple-fan cooler, and selectable 54W, 85W, and 120W power profiles.",
+      "## Built for Local AI With 96GB Allocatable VRAM",
+      "Because the 128GB LPDDR5X pool is soldered and non-upgradeable, GMKtec positions the EVO-X2 Plus directly at developers running large local language models. Up to 96GB of unified memory can be dedicated to the integrated GPU as VRAM. For storage and I/O, the system includes two M.2 2280 PCIe 4.0 x4 slots, dual USB4 ports (one front, one rear), HDMI 2.1, DisplayPort 1.4, 2.5 Gbps Ethernet, an SD card reader, Wi-Fi 7, and Windows 11 Pro preinstalled.",
+      "## Steep Regional Price Gap Ahead of CES 2027",
+      "In Japan, the EVO-X2 Plus carries roughly a 10% premium over the older Ryzen AI Max+ 395 EVO-X2 (583,000 yen, or about $3,590, for 128GB/2TB). European buyers face a far steeper markup: Amazon listings in Germany, Italy, and Spain price a 128GB/1TB version at 5,129.96 euros (~$5,440), roughly $1,500 more than Japan's 2TB unit, with shipping estimated for late February. GMKtec's US storefront had not yet listed the Plus variant as of December 31, keeping the older 128GB/2TB EVO-X2 at $3,649.99."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "GMKtec EVO-X2 Plus vs. EVO-X2 Specifications & Launch Pricing",
+          "headers": [
+            "Spec / Market",
+            "EVO-X2 (2025)",
+            "EVO-X2 Plus (2027)"
+          ],
+          "rows": [
+            [
+              "Processor",
+              "Ryzen AI Max+ 395 (16C, 5.1 GHz)",
+              "Ryzen AI Max+ 495 (16C, 5.2 GHz)"
+            ],
+            [
+              "Integrated GPU",
+              "Radeon 8060S (40 CUs)",
+              "Radeon 8065S (40 CUs)"
+            ],
+            [
+              "NPU / Memory Speed",
+              "50 TOPS / LPDDR5X-8000",
+              "55 TOPS / LPDDR5X-8533 (128GB)"
+            ],
+            [
+              "Max GPU VRAM Split",
+              "Up to 96GB unified",
+              "Up to 96GB unified"
+            ],
+            [
+              "Power Modes / Cooling",
+              "54W / 85W / 120W, 3 fans",
+              "54W / 85W / 120W, 3 fans"
+            ],
+            [
+              "Japan Price (128GB/2TB)",
+              "583,000 yen (~$3,590)",
+              "639,999 yen (~$3,940)"
+            ],
+            [
+              "Europe Price (128GB/1TB)",
+              "N/A",
+              "5,129.96 euros (~$5,440)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Notebookcheck: New GMKtec mini PC with 128 GB RAM and 16-core AMD CPU goes on sale before CES 2027",
+        "url": "https://www.notebookcheck.net/New-GMKtec-mini-PC-with-128-GB-RAM-and-16-core-AMD-CPU-goes-on-sale-before-CES-2027.1493080.0.html"
+      }
+    ]
+  },
+  {
     "slug": "rtx-3060-retakes-steam-top-gpu-spot-as-rtx-5070-drops-to-3-69-percent",
     "title": "RTX 3060 Retakes Steam's Top GPU Spot as RTX 5070 Drops to 3.69%",
     "category": "Silicon & Chips",
