@@ -1,5 +1,357 @@
 [
   {
+    "slug": "nvd-rates-sql-server-rce-bug-cve-2026-133386-critical-cvss-9-8",
+    "title": "NVD Rates SQL Server RCE Flaw CVE-2026-133386 Critical at CVSS 9.8",
+    "category": "Device Security",
+    "publishedAt": "2027-01-02T12:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nvd-rates-sql-server-rce-bug-cve-2026-133386-critical-cvss-9-8.jpg",
+    "imageAlt": "Close-up of an enterprise data center server rack with illuminated status LEDs and fiber-optic patch cables",
+    "excerpt": "NIST's National Vulnerability Database completed its analysis of Microsoft SQL Server heap overflow CVE-2026-133386 on December 31, assigning a 9.8 Critical score over Microsoft's 7.5 High.",
+    "keyTakeaways": [
+      "NVD finalized its analysis of CVE-2026-133386 on December 31, 2026 with a CVSS 3.1 base score of 9.8 Critical (AV:N/AC:L/PR:N/UI:N), diverging sharply from Microsoft MSRC's 7.5 High rating.",
+      "The flaw stems from a heap-based buffer overflow (CWE-122) and integer overflow (CWE-190) that lets an unauthenticated attacker execute code over the network.",
+      "Supported x64 builds of Microsoft SQL Server 2017, 2019, 2022 (including Integration Services), and 2025 are affected and require December 8, 2026 GDR or Cumulative Update security packages."
+    ],
+    "body": [
+      "The National Vulnerability Database (NVD) has elevated Microsoft SQL Server vulnerability CVE-2026-133386 to a 9.8 Critical severity rating, creating a stark 2.3-point gap above Microsoft's own 7.5 High assessment. NVD completed its primary analysis on December 31, 2026, scoring the heap-based buffer overflow as an unauthenticated, low-complexity network remote code execution vector requiring zero user interaction.",
+      "Microsoft originally disclosed and patched CVE-2026-133386 during its December 8, 2026 security update release, classifying the bug under both CWE-122 (heap-based buffer overflow) and CWE-190 (integer overflow or wraparound). Unlike NIST's analysts, Microsoft's Security Response Center (MSRC) assigned high attack complexity and required user interaction in its secondary CVSS 3.1 vector (AV:N/AC:H/PR:N/UI:R), producing a 7.5 High score and an exploitability subscore of 1.6 compared to NVD's 3.9.",
+      "## Affected SQL Server Editions and Patch Packages",
+      "According to NVD's official Common Platform Enumeration (CPE) inventory, the flaw spans four generations of Microsoft's relational database platform on x64 hardware: SQL Server 2017, SQL Server 2019, SQL Server 2022 (including SQL Server 2022 Integration Services), and SQL Server 2025. Both General Distribution Release (GDR) and Cumulative Update (CU) servicing branches require dedicated December 2026 security packages rather than earlier routine CUs.",
+      "## CISA SSVC Context and Remediation Steps",
+      "CISA's Stakeholder-Specific Vulnerability Categorization (SSVC) record for CVE-2026-133386, logged on December 8, 2026, lists technical impact as total while noting no confirmed active exploitation and non-automatable status at the time of assessment. Even without active KEV listing, database administrators running network-exposed or hybrid-cloud SQL Server instances should verify build numbers immediately and apply the matching KB security update for their branch. Organizations tracking federal patch deadlines across enterprise infrastructure can cross-check active exploited flaws in GadgetQuant's live CISA KEV security tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-133386 Severity Split and Affected SQL Server Patch Matrix",
+          "headers": [
+            "Branch / Assessor",
+            "CVSS / Scope",
+            "Key Vector or KB Package",
+            "Status"
+          ],
+          "rows": [
+            [
+              "NIST NVD (Primary)",
+              "9.8 Critical",
+              "AV:N/AC:L/PR:N/UI:N",
+              "Analyzed Dec 31, 2026"
+            ],
+            [
+              "Microsoft MSRC",
+              "7.5 High",
+              "AV:N/AC:H/PR:N/UI:R",
+              "Patched Dec 8, 2026"
+            ],
+            [
+              "SQL Server 2025",
+              "x64 CU / GDR",
+              "KB5133577 (CU11) / KB5136058",
+              "Update available"
+            ],
+            [
+              "SQL Server 2022 + SSIS",
+              "x64 CU / GDR",
+              "KB5133578 (CU28) / KB5136059",
+              "Update available"
+            ],
+            [
+              "SQL Server 2019",
+              "x64 CU / GDR",
+              "KB5136060 (CU32) / KB5136061",
+              "Update available"
+            ],
+            [
+              "SQL Server 2017",
+              "x64 CU",
+              "KB5136063 (CU31 branch)",
+              "Update available"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "CVE-2026-133386 Disclosure and Scoring Timeline",
+          "items": [
+            {
+              "date": "2026-12-08",
+              "title": "Microsoft MSRC publishes advisory and December patches",
+              "detail": "MSRC discloses CVE-2026-133386 (CWE-122 / CWE-190) at CVSS 7.5 High and ships GDR and CU packages for SQL Server 2017 through 2025."
+            },
+            {
+              "date": "2026-12-08",
+              "title": "CISA logs SSVC v2.0.3 evaluation",
+              "detail": "CISA Coordinator records technical impact as total, with exploitation set to none and automatable set to no."
+            },
+            {
+              "date": "2026-12-31",
+              "title": "NIST NVD finalizes 9.8 Critical primary score",
+              "detail": "NVD moves CVE-2026-133386 to Analyzed status, removing high-complexity and user-interaction mitigations to assign 9.8 Critical."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST National Vulnerability Database: CVE-2026-133386 Detail (Analyzed Dec 31, 2026)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133386"
+      },
+      {
+        "label": "Microsoft Security Response Center (MSRC): CVE-2026-133386 SQL Server Remote Code Execution Vulnerability",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133386"
+      }
+    ]
+  },
+  {
+    "slug": "felix86-27-01-cuts-risc-v-game-stutter-93-percent-with-shared-cache",
+    "title": "felix86 27.01 Cuts RISC-V Game Frame Spikes 93% With Shared Cache",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-02T12:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/felix86-27-01-cuts-risc-v-game-stutter-93-percent-with-shared-cache.jpg",
+    "imageAlt": "Angled close-up of a single-board computer motherboard with aluminum heatsink and PCIe graphics card on an anti-static workbench",
+    "excerpt": "The open-source felix86 27.01 x86-64 emulator for Linux RISC-V introduces a segmented shared code cache that slashes 100ms+ frame spikes by 93% and cuts compiled RAM usage nearly in half.",
+    "keyTakeaways": [
+      "felix86 27.01, released January 1, 2027, adds an experimental shared code cache (FELIX86_SHARED_CODE_CACHE=1) that cuts frames longer than 100ms in Assassin's Creed Origins from 27 down to 2 (a 93% drop).",
+      "In the same test, 1% low frame rates climbed from 7.5 to 13.8 FPS, game boot time dropped by 21 seconds, and compiled code memory fell 45% from 498 MB to 275 MB.",
+      "Over the past 12 months since version 26.01, felix86 doubled average performance and reached up to 83% of native RISC-V speed in 7-Zip decompression while passing 200 confirmed working games."
+    ],
+    "body": [
+      "The open-source felix86 project has released version 27.01 for running x86 and x86-64 Linux and Windows games on RISC-V hardware, headlined by an experimental shared code cache that dramatically smooths out frame pacing. Previously, every emulated thread maintained its own private JIT translation cache, forcing duplicate compilations and severe hitches whenever a cache filled and flushed all at once.",
+      "In the project's January 1, 2027 release benchmarks, enabling the new shared cache via FELIX86_SHARED_CODE_CACHE=1 cut the number of frames exceeding 100 milliseconds in Assassin's Creed Origins from 27 down to 2, a 93% reduction. Slowest single-frame time dropped from 366 ms to 130 ms, 1% low frame rates nearly doubled from 7.5 to 13.8 FPS, startup time improved by 21 seconds, and JIT code memory usage shrank from 498 MB to 275 MB.",
+      "## Segmented Ring Reclamation and Multi-Game Gains",
+      "To avoid stop-the-world stalls on RISC-V processors, felix86 27.01 splits the shared code cache into 1 MiB segments arranged in a ring and uses quiescent-state-based reclamation to retire and clear one segment at a time. The developers also worked around RISC-V's lack of a single-instruction far jump by routing external superblock links through per-segment trampolines. Similar stutter and memory improvements appeared in The Witcher 3 (100ms+ frames down from 14 to 1; code memory down from 310 MB to 114 MB) and Wolfenstein II (slowest frame down from 540 ms to 223 ms; code memory cut from 246 MB to 80 MB).",
+      "## 200 Working Games and 2x Year-Over-Year Speedup",
+      "Beyond the shared cache, felix86 27.01 adds workarounds for Ubisoft Connect's runtime patching, enables Steam Big Picture mode with Vulkan, Wayland, and GLX thunks, and introduces a FELIX86_ONLY_STORE_TSO option for SpacemiT K3 systems where full total store ordering emulation carries heavy overhead. Comparing version 27.01 against 26.01 from a year earlier, the emulator roughly doubled performance across CPU benchmarks, hitting 83% of native speed in 7-Zip decompression (2,591 vs 3,117 MIPS) and 76% of native speed in CoreMark as its compatibility list passed 200 confirmed working titles."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "felix86 27.01 Private vs Shared Code Cache Game Benchmarks (felix86.com)",
+          "headers": [
+            "Game Title",
+            "1% Low FPS",
+            "Slowest Frame",
+            ">100ms Frames",
+            "Code RAM"
+          ],
+          "rows": [
+            [
+              "Assassin's Creed Origins",
+              "7.5 -> 13.8",
+              "366 ms -> 130 ms",
+              "27 -> 2 (-93%)",
+              "498 -> 275 MB"
+            ],
+            [
+              "The Witcher 3",
+              "10.6 -> 13.4",
+              "148 ms -> 135 ms",
+              "14 -> 1 (-93%)",
+              "310 -> 114 MB"
+            ],
+            [
+              "Wolfenstein II",
+              "10.0 -> 12.7",
+              "540 ms -> 223 ms",
+              "10 -> 5 (-50%)",
+              "246 -> 80 MB"
+            ],
+            [
+              "Ghost of Tsushima",
+              "4.6 -> 5.2",
+              "946 ms -> 240 ms",
+              "330 -> 429",
+              "356 -> 96 MB"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "embed": {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ephd_LEjlQ4",
+          "caption": "Official felix86 27.01 gameplay showcase running x86-64 titles on Linux RISC-V hardware."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "felix86 Official Blog: felix86 27.01 Release Notes and Benchmarks (Jan 1, 2027)",
+        "url": "https://felix86.com/felix86-27-01/"
+      },
+      {
+        "label": "GitHub: felix86-emu/felix86 Release Tag 27.01",
+        "url": "https://github.com/felix86-emu/felix86/releases/tag/27.01"
+      }
+    ]
+  },
+  {
+    "slug": "intel-patents-mic-driven-coil-whine-fix-adding-30-minutes-battery",
+    "title": "Intel Patents Mic-Driven Coil Whine Fix Adding 30 Minutes of Battery",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-02T12:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/intel-patents-mic-driven-coil-whine-fix-adding-30-minutes-battery.jpg",
+    "imageAlt": "Macro close-up of an opened aluminum laptop underside showing motherboard inductors, voltage regulator components, and copper heat pipes",
+    "excerpt": "Intel's newly published USPTO patent US 2026/0424197 A1 pairs dual laptop microphones with dynamic VRM tuning to cut 6.3 kHz coil whine by 4 dB while saving up to 200 mW of power.",
+    "keyTakeaways": [
+      "USPTO publication US 2026/0424197 A1, filed in June 2025 and published December 31, 2026, outlines a closed-loop system using two internal laptop microphones to detect audible coil whine.",
+      "Test data in the filing shows a 4 dB reduction at 6.3 kHz (from 14 dB down to 10 dB) during a USB transfer using a 50 ms hysteresis setting.",
+      "Replacing permanent BIOS anti-whine limits with conditional dynamic tuning saves up to 200 mW, netting an estimated 9 to 30 extra minutes of battery life against a 3.3 mW mic draw."
+    ],
+    "body": [
+      "Intel has published a U.S. patent application detailing an active, microphone-driven method for suppressing electrical coil whine in laptops without forcing the always-on power penalties of traditional BIOS workarounds. Filed in June 2025 and published by the USPTO on December 31, 2026 as US 2026/0424197 A1, the system operates in a closed feedback loop conceptually similar to active noise cancellation in headphones, dynamically adjusting voltage regulation only when audible whine appears.",
+      "Coil whine occurs when voltage regulator module (VRM) inductors and ceramic capacitors vibrate under rapid CPU and GPU load transitions, dropping from normal switching frequencies in the hundreds of kilohertz into the human audible spectrum. Today, laptop makers often blunt that noise with static firmware rules that permanently restrict voltage slew rates, slowing transient response and keeping power rails elevated longer than necessary.",
+      "## Dual-Microphone Filtering and VRM Feedback",
+      "Intel's design places one reference microphone in the display lid to sample ambient room noise and a second microphone inside the chassis near the cooling fan and power delivery circuitry. A machine-learning audio processor subtracts ambient sound and strips out predictable fan harmonics using real-time fan RPM and blade count data, isolating the high-pitched electrical whine. Once the isolated tone crosses an audible threshold, the controller dynamically adjusts voltage slew rate and hysteresis delays across performance cores, efficiency cores, and the integrated GPU until the whine drops below audible levels.",
+      "## Measured Noise Drop and Battery Runtime Gains",
+      "According to test data cited in the filing and reported by Tom's Hardware, applying a 50-millisecond hysteresis during a USB transfer lowered mid- to high-frequency noise by 4 dB at 6.3 kHz, dropping output from 14 dB to 10 dB. Because the digital microphone monitoring circuitry draws roughly 3.3 mW while avoiding static BIOS power waste of up to 200 mW, Intel estimates the conditional approach can add 9 to 30 minutes of battery runtime depending on workload. As a published patent application, the technique is not yet confirmed for shipping Core Ultra laptops, though readers evaluating notebook longevity can track real-world battery wear using GadgetQuant's battery health calculators."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Intel US 2026/0424197 A1 Coil Whine Mitigation Specs and Measured Impact",
+          "headers": [
+            "Parameter",
+            "Static BIOS Fix",
+            "Intel Mic-Driven Loop",
+            "Measured Delta"
+          ],
+          "rows": [
+            [
+              "6.3 kHz Whine (USB Transfer)",
+              "14 dB baseline",
+              "10 dB (50 ms hysteresis)",
+              "-4 dB noise drop"
+            ],
+            [
+              "Tuning Behavior",
+              "Always-on limit",
+              "Dynamic on audible whine",
+              "Targeted P/E-core + GPU"
+            ],
+            [
+              "Monitoring Overhead",
+              "None",
+              "~3.3 mW per digital mic",
+              "Minimal sensor draw"
+            ],
+            [
+              "Power Consumption",
+              "Elevated rails",
+              "Saves up to 200 mW",
+              "+9 to 30 min battery"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "USPTO Patent Application Publication US 2026/0424197 A1 (Published Dec 31, 2026)",
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260424197"
+      },
+      {
+        "label": "Tom's Hardware: Intel Patents New Way to Reduce Coil Whine in Laptops Like ANC Headphones (Jan 2, 2027)",
+        "url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-spends-58-1b-on-equity-stakes-95-cents-per-buyback-dollar",
+    "title": "Nvidia Spends $58.1B on Equity Stakes, 95 Cents per Buyback Dollar",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-02T12:26:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/nvidia-spends-58-1b-on-equity-stakes-95-cents-per-buyback-dollar.jpg",
+    "imageAlt": "Modern glass corporate campus courtyard transitioning into a silicon wafer fabrication cleanroom corridor in morning sunlight",
+    "excerpt": "NVIDIA's Q3 FY27 SEC Form 10-Q shows equity security purchases surged 1,073% year over year to $58.10 billion in the nine months ended October 25, 2026, nearly matching its $61.17 billion in buybacks.",
+    "keyTakeaways": [
+      "Per NVIDIA's Q3 FY27 Form 10-Q filed with the SEC, purchases of equity securities jumped from $4.95 billion in 9M FY26 to $58.10 billion in the nine months ended October 25, 2026.",
+      "Against $61.17 billion in common stock repurchases over the same nine-month window, NVIDIA spent 95.0 cents acquiring external equity stakes for every $1.00 spent on buybacks, up from 13.7 cents a year earlier.",
+      "Operating cash flow climbed 84.4% year over year to $122.68 billion, funding $58.10 billion in equity stakes, $61.17 billion in buybacks, $12.32 billion in dividends, and $8.86 billion in capital expenditures."
+    ],
+    "body": [
+      "NVIDIA dramatically reshaped how it deploys its semiconductor cash windfall in fiscal 2027, spending nearly as much buying equity stakes in outside companies as it did repurchasing its own shares. According to NVIDIA's Form 10-Q for the quarterly period ended October 25, 2026 (filed with the SEC on December 9, 2026), cash outflows for purchases of equity securities hit $58,100 million during the first nine months of fiscal 2027, an elevenfold jump from $4,952 million in the prior-year period.",
+      "Over the exact same nine-month span, payments related to repurchases of common stock totaled $61,166 million, up 68.6% from $36,271 million in the first nine months of fiscal 2026. That shift pushed NVIDIA's ratio of equity stake purchases to share buybacks to 95.0 cents per buyback dollar, up sharply from just 13.7 cents per buyback dollar a year earlier.",
+      "## Operating Cash Flow Funds an Ecosystem Buildout",
+      "The surge in external equity deployments was underwritten by $122,675 million in nine-month operating cash flow, up 84.4% from $66,530 million in the year-ago period. Alongside the $58.10 billion in equity security purchases, NVIDIA recorded $9,493 million in proceeds from sales of equity securities (versus $72 million a year earlier) and $8,308 million in upward fair-value adjustments on non-marketable equity holdings.",
+      "## Capital Allocation Beyond Share Repurchases",
+      "Other cash outlays scaled rapidly in parallel. NVIDIA paid $12,316 million in dividends during the nine months ended October 25, 2026, compared with $732 million in the prior-year period, while capital expenditures on property, equipment, and intangible assets rose 86.1% to $8,856 million and net cash acquisitions reached $3,031 million. For hardware buyers and enterprise IT planners watching GPU supply chains, the filing underscores how aggressively NVIDIA is recycling data-center chip profits directly back into cloud, AI infrastructure, and supply-chain partners rather than holding idle cash."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "NVIDIA 9-Month Capital Allocation: FY27 vs FY26 (SEC Form 10-Q, $ Millions)",
+          "headers": [
+            "Cash Flow Item",
+            "9M FY26 (Oct 2025)",
+            "9M FY27 (Oct 2026)",
+            "YoY Change"
+          ],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "$66,530M",
+              "$122,675M",
+              "+84.4%"
+            ],
+            [
+              "Purchases of Equity Securities",
+              "$4,952M",
+              "$58,100M",
+              "+1,073.3%"
+            ],
+            [
+              "Common Stock Repurchases",
+              "$36,271M",
+              "$61,166M",
+              "+68.6%"
+            ],
+            [
+              "Equity Stakes per $1 Buyback",
+              "$0.14",
+              "$0.95",
+              "+$0.81"
+            ],
+            [
+              "Dividends Paid",
+              "$732M",
+              "$12,316M",
+              "+1,582.5%"
+            ],
+            [
+              "Property & Equipment CapEx",
+              "$4,758M",
+              "$8,856M",
+              "+86.1%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: NVIDIA Corporation Form 10-Q for the Quarterly Period Ended October 25, 2026 (Filed Dec 9, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      }
+    ]
+  },
+  {
     "slug": "pc-dram-rally-halts-as-ddr5-falls-9-8-percent-and-nand-drops-21-percent",
     "title": "PC DRAM Rally Halts as DDR5 Falls 9.8% and NAND Flash Drops 20.8%",
     "category": "Tech Economics",
