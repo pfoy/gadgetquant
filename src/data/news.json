@@ -1,5 +1,334 @@
 [
   {
+    "slug": "almalinux-resets-bug-tracker-passwords-after-mantisbt-zero-day-breach",
+    "title": "AlmaLinux Resets Bug Tracker Passwords After MantisBT Zero-Day Breach",
+    "category": "Device Security",
+    "publishedAt": "2027-01-02T15:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/almalinux-resets-bug-tracker-passwords-after-mantisbt-zero-day-breach.jpg",
+    "imageAlt": "Enterprise data center server rack aisle with glowing amber and blue status LEDs on network switches and bundled patch cables",
+    "excerpt": "AlmaLinux randomized central accounts.almalinux.org passwords for every user who ever logged into its public bug tracker after attackers exploited a suspected MantisBT zero-day.",
+    "keyTakeaways": [
+      "AlmaLinux randomized accounts.almalinux.org passwords for all users who ever signed in to bugs.almalinux.org and emailed affected contributors.",
+      "Anthropic's security team alerted AlmaLinux with evidence of the intrusion and a systematic attempt to pivot to additional infrastructure.",
+      "The project privately reported a suspected MantisBT zero-day to maintainers and is withholding technical details and CVE tracking until a patch ships.",
+      "No AlmaLinux OS releases, distributed packages, or git repositories show signs of compromise, and users who never logged into the tracker need take no action."
+    ],
+    "body": [
+      "The AlmaLinux OS Foundation has invalidated and randomized central account passwords on accounts.almalinux.org for every user who has ever logged in to its public bug tracker, after attackers compromised bugs.almalinux.org using what the project believes is an unpatched zero-day vulnerability in MantisBT. Anyone who previously filed or commented on a bug report must reset their password before signing back in to AlmaLinux infrastructure.",
+      "## How the intrusion was detected",
+      "According to the official incident notice published on status.almalinux.org, AI research firm Anthropic contacted AlmaLinux's security group with evidence that the public bug tracker server had been compromised. AlmaLinux said Anthropic's analysis included detailed evidence of a systematic attempt to compromise additional project infrastructure from the bug tracker host.",
+      "As a precaution, AlmaLinux blocked public traffic to four core services while auditing each host: bugs.almalinux.org, git.almalinux.org, build.almalinux.org, and openqa.almalinux.org. Forensic review across the build system, git server, accounts system, and surrounding hosts found no evidence that attackers moved laterally beyond the bug tracker server or altered any AlmaLinux OS packages.",
+      "## Suspected MantisBT zero-day still unpatched",
+      "AlmaLinux confirmed that it privately disclosed the underlying MantisBT vulnerability to the issue tracker's maintainers. Because the project believes the flaw had not previously been reported and has no public fix or CVE identifier yet, AlmaLinux is withholding technical details of the exploit path until maintainers ship a patch.",
+      "## What users and administrators should do",
+      "AlmaLinux emphasized that the incident is confined to its project infrastructure and does not affect AlmaLinux OS installations or distributed software packages. Contributors who previously logged in to bugs.almalinux.org should check their email for the project's notice and complete a password reset at accounts.almalinux.org, while reusing unique credentials if that password was shared elsewhere. Organizations running self-hosted MantisBT instances should monitor MantisBT's GitHub security advisories for an upcoming 2.x release and review GadgetQuant's Device Security tracker for active exploitation alerts."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "AlmaLinux Infrastructure Status After Bug Tracker Breach",
+          "headers": [
+            "System",
+            "Audit Result",
+            "Current Status",
+            "Next Step"
+          ],
+          "rows": [
+            [
+              "bugs.almalinux.org",
+              "Compromised host",
+              "Offline",
+              "Full rebuild planned next week"
+            ],
+            [
+              "git.almalinux.org",
+              "Cleared",
+              "Online",
+              "Restored after forensic review"
+            ],
+            [
+              "build.almalinux.org",
+              "Cleared",
+              "Offline",
+              "Patching known vectors; review Monday"
+            ],
+            [
+              "openqa.almalinux.org",
+              "Appears clear",
+              "Offline",
+              "Remains offline until next week"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Our analysis still limits the access and impact of this compromise to only the bugs.almalinux.org system. While there was no indication that any user account on the bugs.almalinux.org server was compromised in any way, we did decide to randomize the accounts.almalinux.org password for all accounts that had logged in to bugs.almalinux.org.",
+          "attribution": "AlmaLinux Security Group",
+          "role": "Official Incident Notice (status.almalinux.org)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AlmaLinux Status: Systems offline for investigation (Incident 3e179f55-579c-4ff1-88aa-f2ade2ab038d)",
+        "url": "https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d"
+      },
+      {
+        "label": "MantisBT Security Advisories on GitHub",
+        "url": "https://github.com/mantisbt/mantisbt/security/advisories"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-unveils-49-inch-360hz-odyssey-oled-g9-with-720hz-dual-mode",
+    "title": "Samsung Unveils 49-Inch 360Hz Odyssey OLED G9 With 720Hz Dual Mode",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-02T15:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/samsung-unveils-49-inch-360hz-odyssey-oled-g9-with-720hz-dual-mode.jpg",
+    "imageAlt": "Curved 49-inch super-ultrawide OLED gaming monitor on a dark minimalist desk displaying a vivid high-contrast sunset scene",
+    "excerpt": "Samsung's 2027 Odyssey OLED G9 (49G95SJ) pairs a 5,120 x 1,440 Dual QHD panel at 360Hz with a 720Hz Dual Mode and a fifth-generation Penta Tandem QD-OLED stack.",
+    "keyTakeaways": [
+      "The Odyssey OLED G9 (49G95SJ) is the first 49-inch OLED gaming monitor combining Dual QHD (5,120 x 1,440) resolution with a 360Hz refresh rate and 0.03ms GtG response time.",
+      "Dual Mode drops resolution to Dual HD (2,560 x 720) to double the refresh rate to 720Hz for competitive shooters.",
+      "A fifth-generation five-layer Penta Tandem QD-OLED panel boosts brightness by 20% over the four-layer G95SD predecessor and adopts an RGB Stripe sub-pixel layout.",
+      "Samsung is showcasing the 49G95SJ at CES 2027 alongside the Triple Mode 32-inch Odyssey OLED G8 (32G80SJ) and the 57-inch Mini-LED Odyssey Neo G9 (G95NJ)."
+    ],
+    "body": [
+      "Samsung Electronics has unveiled its 2027 Odyssey gaming monitor lineup ahead of CES 2027, led by the Odyssey OLED G9 (model 49G95SJ), the first 49-inch OLED display to combine Dual QHD (5,120 x 1,440) resolution with a 360Hz refresh rate. The 32:9 super-ultrawide monitor also introduces a Dual Mode toggle that lowers resolution to Dual HD (2,560 x 720) to unlock 720Hz output for esports titles.",
+      "## Fifth-generation Penta Tandem QD-OLED",
+      "Under the glass, the 49G95SJ moves to a fifth-generation Quantum Dot OLED panel built with Samsung's Penta Tandem five-layer organic light-emitting structure. According to Samsung's announcement, the extra emitting layer delivers a 20% brightness increase compared with the previous four-layer Odyssey OLED G9 (G95SD), while keeping a 0.03ms gray-to-gray response time and full AMD FreeSync Premium Pro and NVIDIA G-SYNC Compatible support.",
+      "Samsung also transitions the panel to an RGB Stripe sub-pixel layout rather than the triangular sub-pixel arrangement found on earlier QD-OLED monitors. That layout change directly addresses color fringing around small desktop fonts, making a 49-inch super-ultrawide more practical for mixed productivity and gaming desks.",
+      "## Broader CES 2027 Odyssey refresh",
+      "Alongside the 49-inch flagship, Samsung is debuting the 32-inch Odyssey OLED G8 (model 32G80SJ), which pairs the same fifth-generation Penta Tandem QD-OLED stack and glare-free coating with a Triple Mode switcher supporting 4K at 360Hz, QHD at 520Hz, and Full HD at 680Hz. For buyers who prefer Mini-LED brightness over OLED contrast, the 57-inch Odyssey Neo G9 (model G95NJ) adds Dual Mode switching between Dual UHD at 240Hz and Dual Full HD at 360Hz.",
+      "## What buyers should watch at CES 2027",
+      "Samsung has not yet disclosed retail pricing or regional shipping dates for the 49G95SJ, 32G80SJ, or G95NJ ahead of its CES 2027 floor showcase. Driving 5,120 x 1,440 at 360Hz uncompressed or with Display Stream Compression demands modern DisplayPort 2.1 or HDMI 2.1 graphics cards, so upgraders should verify GPU output bandwidth and desk depth before pre-ordering when retail listings open in early 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "Samsung 2027 Odyssey Flagship Gaming Monitor Lineup",
+          "headers": [
+            "Model",
+            "Size & Panel",
+            "Native Mode",
+            "High-Speed Mode",
+            "Key Upgrade"
+          ],
+          "rows": [
+            [
+              "Odyssey OLED G9 (49G95SJ)",
+              "49-in 5th-gen QD-OLED",
+              "5,120 x 1,440 @ 360Hz",
+              "2,560 x 720 @ 720Hz",
+              "Penta Tandem (+20% brightness), RGB Stripe"
+            ],
+            [
+              "Odyssey OLED G8 (32G80SJ)",
+              "32-in 5th-gen QD-OLED",
+              "4K @ 360Hz",
+              "QHD 520Hz / FHD 680Hz",
+              "Triple Mode switcher, Glare-Free"
+            ],
+            [
+              "Odyssey Neo G9 (G95NJ)",
+              "57-in Mini-LED",
+              "Dual UHD @ 240Hz",
+              "Dual FHD @ 360Hz",
+              "Odyssey Clear Motion Pro"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Samsung Global Newsroom: Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+        "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
+      }
+    ]
+  },
+  {
+    "slug": "mold-3-2-linker-adds-windows-arm64-mingw-w64-and-macos-arm64e-support",
+    "title": "Mold 3.2 Linker Adds Windows ARM64, MinGW-w64, and macOS arm64e Support",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-02T15:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/mold-3-2-linker-adds-windows-arm64-mingw-w64-and-macos-arm64e-support.jpg",
+    "imageAlt": "Software engineer workstation desk with an aluminum laptop beside a compact dark desktop tower and mechanical keyboard",
+    "excerpt": "Rui Ueyama shipped mold 3.2.0 on January 2, expanding the high-speed linker to Windows ARM64 and 32-bit x86, experimental MinGW-w64 with GCC LTO, macOS arm64e, and MIPS.",
+    "keyTakeaways": [
+      "mold 3.2.0 adds Windows ARM64 and 32-bit x86 program linking to mold-link.exe alongside the x86-64 support introduced in v3.1.0.",
+      "Experimental MinGW-w64 support lets Windows GCC and G++ toolchains invoke ld.mold.exe via -fuse-ld=mold, including GCC Link-Time Optimization (LTO).",
+      "macOS developers gain arm64e linking with Apple pointer authentication ABI support via -arch arm64e in Clang.",
+      "The release also adds MIPS (O32, N32, and N64 in big- and little-endian) and big-endian PowerPC64 ELFv2 targets."
+    ],
+    "body": [
+      "High-speed linker project mold released version 3.2.0 on January 2, 2027, rapidly expanding cross-platform architecture coverage just nine days after mold 3.1.0 introduced initial beta support for Windows and macOS. The update brings Windows ARM64, 32-bit x86, experimental MinGW-w64, macOS arm64e, and MIPS targets to developers looking to cut build-time bottlenecks.",
+      "## Windows ARM64 and MinGW-w64 expansion",
+      "On Windows, mold-link.exe now links native and cross-compiled binaries for ARM64 and 32-bit x86 in addition to the x86-64 target that debuted in v3.1.0. For open-source Windows builds that rely on GNU toolchains rather than MSVC, mold 3.2.0 adds experimental MinGW-w64 support: placing ld.mold.exe on PATH and passing -fuse-ld=mold to GCC or G++ enables mold, with GCC Link-Time Optimization (LTO) supported out of the box.",
+      "The broader Windows coverage builds directly on the speed gains benchmarked in mold 3.1.0, where the project reported linking Chromium 4x to 5x faster than LLVM's lld-link and linking Godot 4.5x faster than Microsoft's link.exe.",
+      "## macOS arm64e, MIPS, and PowerPC64 targets",
+      "On Apple silicon, mold 3.2.0 adds linking support for macOS arm64e binaries, Apple's ARM64 ABI extension with hardware pointer authentication, invoked by passing -arch arm64e to Clang. In earlier v3.1.0 benchmarks, mold linked Chromium on macOS 1.7x faster than Apple's default ld.",
+      "Beyond desktop operating systems, version 3.2.0 adds full MIPS linking across the O32, N32, and N64 ABIs in both big-endian and little-endian byte orders, plus big-endian PowerPC64 support for Linux distributions using the ELFv2 ABI.",
+      "## How developers can upgrade",
+      "Prebuilt binaries and source archives for mold 3.2.0 are available immediately on GitHub under the rui314/mold repository. Because MinGW-w64 support is marked experimental and Windows/macOS linking remains in beta following its December 24 debut, teams adopting mold for production CI pipelines should validate release binaries alongside their existing lld or MSVC linkers before switching default builds."
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "New Platform and Architecture Targets in mold 3.2.0",
+          "headers": [
+            "Target Platform",
+            "Tool or Flag",
+            "ABI / Toolchain Notes"
+          ],
+          "rows": [
+            [
+              "Windows ARM64 & x86 (32-bit)",
+              "mold-link.exe",
+              "Joins x86-64 COFF support from v3.1.0"
+            ],
+            [
+              "Windows MinGW-w64",
+              "ld.mold.exe (-fuse-ld=mold)",
+              "Experimental; supports GCC, G++, and GCC LTO"
+            ],
+            [
+              "macOS arm64e",
+              "clang -arch arm64e",
+              "Apple ARM64 ABI with pointer authentication"
+            ],
+            [
+              "MIPS (ELF)",
+              "mold / ld.mold",
+              "O32, N32, and N64 ABIs (big & little-endian)"
+            ],
+            [
+              "PowerPC64 (BE)",
+              "mold / ld.mold",
+              "Big-endian ELFv2 ABI support"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub: rui314/mold Release v3.2.0 (January 2, 2027)",
+        "url": "https://github.com/rui314/mold/releases/tag/v3.2.0"
+      },
+      {
+        "label": "GitHub: rui314/mold Release v3.1.0 (macOS & Windows beta benchmarks)",
+        "url": "https://github.com/rui314/mold/releases/tag/v3.1.0"
+      }
+    ]
+  },
+  {
+    "slug": "tesla-delivers-511037-vehicles-in-q4-2026-and-20-7-gwh-of-storage",
+    "title": "Tesla Delivers 511,037 Vehicles in Q4 2026 and 20.7 GWh of Storage",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-02T15:25:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/tesla-delivers-511037-vehicles-in-q4-2026-and-20-7-gwh-of-storage.jpg",
+    "imageAlt": "Rows of white and silver electric sedans at a sunlit delivery lot with white stationary grid battery storage enclosures in the background",
+    "excerpt": "Tesla topped 500,000 quarterly vehicle deliveries for the first time in Q4 2026, reaching 1,835,718 full-year deliveries and 56.7 GWh of stationary battery storage deployments.",
+    "keyTakeaways": [
+      "Tesla delivered 511,037 vehicles in Q4 2026, surpassing 500,000 in a single quarter for the first time and beating the 481,871 company-compiled analyst consensus.",
+      "Full-year 2026 deliveries reached a record 1,835,718 vehicles (up from 1.64 million in 2025) on 1,830,990 vehicles produced.",
+      "Model 3 and Model Y accounted for 503,307 Q4 deliveries (98.5% of total), while Other Models including Cybertruck, Semi, and Cybercab totaled 7,730.",
+      "Energy storage deployments hit a quarterly record of 20.7 GWh in Q4 2026, bringing full-year stationary battery deployments to 56.7 GWh."
+    ],
+    "body": [
+      "Tesla reported 511,037 global vehicle deliveries in the fourth quarter of 2026 on January 2, 2027, crossing the half-million quarterly threshold for the first time in company history. The Q4 surge pushed full-year 2026 deliveries to a record 1,835,718 vehicles, reversing two consecutive years of annual delivery declines and topping the 1.64 million units delivered in 2025.",
+      "## Model 3 and Model Y carry 98.5% of volume",
+      "According to Tesla's Q4 and Full-Year 2026 Production, Deliveries & Deployments report on ir.tesla.com, the automaker produced 506,455 vehicles in the quarter and delivered 511,037, outpacing the 481,871 average estimate from Tesla's company-compiled analyst survey and improving on 486,532 deliveries in Q3 2026 and 418,227 in Q4 2025.",
+      "Volume remained overwhelmingly concentrated in Tesla's mass-market lineup: Model 3 sedans and Model Y crossovers accounted for 495,976 units produced and 503,307 delivered in Q4, or 98.5% of total deliveries. Tesla's Other Models category, which includes Cybertruck, Semi, and initial Cybercab deployments after the retirement of Model S and Model X lines in Fremont, accounted for 10,479 units produced and 7,730 delivered.",
+      "## Stationary battery storage hits 20.7 GWh in Q4",
+      "Alongside automotive volume, Tesla's energy division posted its strongest quarter on record, deploying 20.7 GWh of stationary battery storage products in Q4 2026 and 56.7 GWh across the full year. Utility-scale Megapack installations and Powerwall residential packs have become a growing counterweight to automotive margin pressure as grid operators and AI data centers compete for lithium-iron-phosphate battery capacity.",
+      "## What to watch in full Q4 earnings",
+      "Production and delivery totals do not disclose average selling prices, automotive gross margins, or regulatory credit revenue. Investors and hardware supply-chain watchers will get full financial detail when Tesla publishes its Q4 2026 earnings release and 10-K filing later this month, alongside updates on Cybertruck production wind-down plans and 2027 battery cell capital spending."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Tesla Q4 2026 and Full-Year 2026 Production, Deliveries & Storage",
+          "headers": [
+            "Metric",
+            "Q4 2026",
+            "Full Year 2026",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Model 3/Y Production",
+              "495,976",
+              "N/A (annual total below)",
+              "Core mass-market lines"
+            ],
+            [
+              "Model 3/Y Deliveries",
+              "503,307",
+              "N/A (annual total below)",
+              "98.5% of Q4 vehicle volume"
+            ],
+            [
+              "Other Models Production",
+              "10,479",
+              "N/A (annual total below)",
+              "Cybertruck, Semi, Cybercab"
+            ],
+            [
+              "Other Models Deliveries",
+              "7,730",
+              "N/A (annual total below)",
+              "1.5% of Q4 vehicle volume"
+            ],
+            [
+              "Total Vehicle Production",
+              "506,455",
+              "1,830,990",
+              "Annual record"
+            ],
+            [
+              "Total Vehicle Deliveries",
+              "511,037",
+              "1,835,718",
+              "First 500k+ quarter; vs 1.64M in 2025"
+            ],
+            [
+              "Energy Storage Deployed",
+              "20.7 GWh",
+              "56.7 GWh",
+              "Quarterly & annual record"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tesla Investor Relations: Fourth Quarter 2026 Production, Deliveries & Deployments",
+        "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments"
+      },
+      {
+        "label": "CNBC: Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+        "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
+      }
+    ]
+  },
+  {
     "slug": "loongson-says-its-homegrown-3b6600-cpu-matches-intel-and-amd-7nm-chips",
     "title": "Loongson Says Its Homegrown 3B6600 CPU Matches Intel and AMD 7nm Chips",
     "category": "Silicon & Chips",
