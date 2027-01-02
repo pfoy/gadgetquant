@@ -1,5 +1,83 @@
 [
   {
+    "slug": "loongson-says-its-homegrown-3b6600-cpu-matches-intel-and-amd-7nm-chips",
+    "title": "Loongson Says Its Homegrown 3B6600 CPU Matches Intel and AMD 7nm Chips",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-02T13:01:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/loongson-says-its-homegrown-3b6600-cpu-matches-intel-and-amd.jpg",
+    "imageAlt": "Loongson's earlier LS3A5000 processor mounted on a motherboard",
+    "excerpt": "Loongson chairman Hu Weiwu says the 3B6600, taped out on a Chinese 1X-nanometer process, will match x86 chips built at 7nm or better. The company has not published a benchmark or launch date.",
+    "keyTakeaways": [
+      "Loongson chairman Hu Weiwu says the 3B6600 desktop CPU, made on a Chinese \"1X nm\" process, will match mainstream Intel and AMD x86 chips built at 7nm or more advanced nodes.",
+      "The chip taped out in the first half of 2026; Loongson has given no launch date, price, core count, clock speed or named rival chips, and no benchmark results.",
+      "Loongson's revenue rose 26% to 635 million yuan in 2025 after falling from 1.2 billion yuan in 2021 to 504 million yuan in 2024, with gross margin up from 31% to 47%.",
+      "Loongson chips are sold mainly into Chinese government and industry systems, so few PC buyers outside China will see a 3B6600 machine soon."
+    ],
+    "body": [
+      "Loongson Technology chairman Hu Weiwu says the company's next desktop processor, the 3B6600, will match the performance of mainstream x86 chips from Intel and AMD built on 7nm or more advanced processes, even though it is made on a Chinese \"1X-nanometer\" process, meaning somewhere in the 10nm to 19nm class. The claim comes from a speech marking Loongson's 25th anniversary that the company has published on its website, and it is drawing attention this week because it comes with no benchmark numbers.",
+      "## What Loongson claims",
+      "According to Hu, the 3B6600 was taped out in the first half of 2026 on a \"highly self-reliant\" 1X nm process, and its measured performance will reach that of mainstream x86 CPUs made at 7nm or better. Tape-out is the point at which a finished design goes to manufacturing; it is not a product launch. Loongson has not given a launch date, price, core count or clock speed, and it has not named the Intel and AMD chips it is comparing against.",
+      "Hu presented the chip as part of a longer goal: a computing platform independent of both x86 and Arm, built on Loongson's own LoongArch instruction set, with no foreign technology licences or supply chain.",
+      "## Why the claim needs proof",
+      "Loongson has not published any benchmark for the 3B6600. The most recent figure Hu gives is for the 3A6000 desktop chip released in 2023, which he says scored more than 50 on the SPEC CPU2006 integer test, a result he calls mainstream-market level at the time. Until Loongson publishes results for the new chip or ships hardware that reviewers can test, the 7nm comparison remains the company's own claim, and \"1X nm\" describes a range rather than a specific process.",
+      "## Sales are recovering",
+      "The speech also gives unusual detail on Loongson's finances. Revenue fell from 1.2 billion yuan in 2021 to 504 million yuan in 2024, which Hu blames on chips that were not competitive enough for the open market and relied on government-policy demand. In 2025, revenue rose 26% to 635 million yuan and gross profit rose 91% to 299 million yuan, lifting gross margin from 31% to 47%.",
+      "Hu credits cheaper, faster chips, including the 3A6000 desktop, 3C6000 server and 3B6000M and 2K3000 embedded parts, along with binary translation that runs x86 Linux and Windows apps on LoongArch. Debian's ports page now lists loong64, its LoongArch port, for the Debian 14 testing release.",
+      "## What it means for buyers",
+      "Loongson chips are sold mainly in China, into government, energy, transport, manufacturing and education systems, as part of the country's push to replace foreign technology. Hu says Loongson is now moving into open and overseas markets, but few PC buyers outside China are likely to see a 3B6600 machine soon. The claim joins other bold performance numbers from Chinese chipmakers, such as /news/moore-threads-claims-50x-ray-tracing-on-lushan-gpu/, as China also expands its own chipmaking tools, covered in /news/china-produced-five-immersion-duv-chip-tools-in-2026-reuters-reports/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "The Loongson 3B6600, which has already been taped out, can use a 1X nm process to reach the performance of Intel and AMD products made at 7nm or more advanced processes.",
+          "attribution": "Hu Weiwu",
+          "role": "Chairman, Loongson Technology (25th anniversary speech, translated from Chinese)"
+        }
+      },
+      {
+        "after": 7,
+        "chart": {
+          "type": "hbar",
+          "title": "Loongson annual revenue (million yuan)",
+          "categories": [
+            "2021",
+            "2024",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                1200,
+                504,
+                635
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: Hu Weiwu, Loongson 25th anniversary speech. 2022 and 2023 figures not given; 2021 stated as about 1.2 billion yuan."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Loongson Technology: Hu Weiwu, \"Several crises and turning points in Loongson's development\" (25th anniversary speech, in Chinese)",
+        "url": "https://www.loongson.cn/news/show?id=870"
+      },
+      {
+        "label": "Debian: Ports list (loong64 LoongArch port, Debian 14 testing)",
+        "url": "https://www.debian.org/ports/"
+      }
+    ],
+    "imageCredit": {
+      "text": "Photo: 玛丽亚·庞巴迪, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ls3a5000.jpg"
+    }
+  },
+  {
     "slug": "nvd-rates-sql-server-rce-bug-cve-2026-133386-critical-cvss-9-8",
     "title": "NVD Rates SQL Server RCE Flaw CVE-2026-133386 Critical at CVSS 9.8",
     "category": "Device Security",
