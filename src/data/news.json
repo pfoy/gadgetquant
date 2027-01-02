@@ -1,5 +1,378 @@
 [
   {
+    "slug": "rtx-3060-retakes-steam-top-gpu-spot-as-rtx-5070-drops-to-3-69-percent",
+    "title": "RTX 3060 Retakes Steam's Top GPU Spot as RTX 5070 Drops to 3.69%",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-02T06:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/rtx-3060-retakes-steam-top-gpu-spot-as-rtx-5070-drops-to-3-69-percent.jpg",
+    "imageAlt": "Two NVIDIA GeForce RTX desktop graphics cards placed side by side showing multi-fan cooling shrouds",
+    "imageCredit": {
+      "text": "Photo: Benlisquare, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Size_comparison_between_RTX_3090_and_RTX_4090.jpg"
+    },
+    "excerpt": "Valve's December 2026 Steam Hardware Survey puts the GeForce RTX 3060 back at #1 with 3.72% share as the newer RTX 5070 slips 0.22 points to 3.69%.",
+    "keyTakeaways": [
+      "The NVIDIA GeForce RTX 3060 reclaimed the #1 GPU spot on Steam in December 2026 at 3.72% (-0.02% month over month), edging past the RTX 5070 at 3.69% (-0.22%).",
+      "NVIDIA's midrange Blackwell cards continued to climb below the top five, with the desktop RTX 5060 rising to 3.25% (+0.05%) and the RTX 5060 Ti reaching 2.82% (+0.08%).",
+      "System memory shifted slightly back toward 16 GB at 41.71% (+0.32%) while 32 GB rigs dipped 0.55 percentage points to 36.83%."
+    ],
+    "body": [
+      "NVIDIA's five-year-old GeForce RTX 3060 has reclaimed the top spot in Valve's December 2026 Steam Hardware and Software Survey, holding 3.72% of all surveyed PCs after slipping just 0.02 percentage points from November. The GeForce RTX 5070, which briefly held the lead in November at 3.91%, fell 0.22 percentage points to 3.69%, dropping back to second place.",
+      "The reversal highlights how sticky mainstream 12 GB graphics cards remain during a period of elevated memory and GPU street prices. Behind the top two cards, the desktop GeForce RTX 4060 held third place at 3.43% (-0.01%), tied with the RTX 4060 Laptop GPU at 3.43% (-0.18%), while the entry-level RTX 3050 stayed fifth at 3.27% (+0.01%).",
+      "## Blackwell Adoption Shifts Toward 60-Class Cards",
+      "Even as the RTX 5070 pulled back from its September spike of 6.15% and November reading of 3.91%, lower-priced Blackwell desktop cards posted steady month-over-month gains. The GeForce RTX 5060 rose 0.05 points to 3.25% in sixth place, and the RTX 5060 Ti climbed 0.08 points to 2.82% in seventh. Meanwhile, the RTX 5060 Laptop GPU dipped 0.13 points to 2.57%.",
+      "## RAM Split Reflects Budget PC Pressure",
+      "Elsewhere in Valve's December 2026 snapshot, 16 GB of system memory remained the most common PC configuration at 41.71% (+0.32%), widening its gap over 32 GB systems, which declined 0.55 points to 36.83%. Builders weighing a GPU or memory upgrade in early 2027 can compare real-world power draw and total system costs using the GadgetQuant PC build and power calculators before paying inflated DRAM premiums."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Steam Hardware Survey Top 8 GPUs (December 2026)",
+          "headers": [
+            "Graphics Card",
+            "Oct 2026",
+            "Nov 2026",
+            "Dec 2026",
+            "MoM Change"
+          ],
+          "rows": [
+            [
+              "NVIDIA GeForce RTX 3060",
+              "3.78%",
+              "3.74%",
+              "3.72%",
+              "-0.02%"
+            ],
+            [
+              "NVIDIA GeForce RTX 5070",
+              "3.78%",
+              "3.91%",
+              "3.69%",
+              "-0.22%"
+            ],
+            [
+              "NVIDIA GeForce RTX 4060",
+              "3.51%",
+              "3.44%",
+              "3.43%",
+              "-0.01%"
+            ],
+            [
+              "NVIDIA GeForce RTX 4060 Laptop",
+              "3.60%",
+              "3.61%",
+              "3.43%",
+              "-0.18%"
+            ],
+            [
+              "NVIDIA GeForce RTX 3050",
+              "3.25%",
+              "3.26%",
+              "3.27%",
+              "+0.01%"
+            ],
+            [
+              "NVIDIA GeForce RTX 5060",
+              "3.15%",
+              "3.20%",
+              "3.25%",
+              "+0.05%"
+            ],
+            [
+              "NVIDIA GeForce RTX 5060 Ti",
+              "2.70%",
+              "2.74%",
+              "2.82%",
+              "+0.08%"
+            ],
+            [
+              "NVIDIA GeForce RTX 5060 Laptop",
+              "2.68%",
+              "2.70%",
+              "2.57%",
+              "-0.13%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve: Steam Hardware & Software Survey (Video Cards, December 2026)",
+        "url": "https://store.steampowered.com/hwsurvey/videocard/"
+      },
+      {
+        "label": "Valve: Steam Hardware & Software Survey Overview",
+        "url": "https://store.steampowered.com/hwsurvey/"
+      }
+    ]
+  },
+  {
+    "slug": "cert-in-flags-53-adobe-flaws-led-by-cvss-9-9-cve-2026-121278",
+    "title": "CERT-In Flags 53 Adobe Flaws Led by CVSS 9.9 Bug CVE-2026-121278",
+    "category": "Device Security",
+    "publishedAt": "2027-01-02T06:27:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/cert-in-flags-53-adobe-flaws-led-by-cvss-9-9-cve-2026-121278.jpg",
+    "imageAlt": "Dual-monitor desktop workstation displaying software development and image editing interfaces on a studio desk",
+    "imageCredit": {
+      "text": "Photo: Farzad Nazifi euwars, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Coding_workstation_(Unsplash).jpg"
+    },
+    "excerpt": "India's CERT-In issued critical advisory CIVN-2026-0635 covering 53 Adobe vulnerabilities across Photoshop 28.0, AEM 6.5, and the DNG SDK, urging immediate patches.",
+    "keyTakeaways": [
+      "CERT-In advisory CIVN-2026-0635 consolidates 53 CVEs across Adobe Experience Manager (APSB26-199), AEM Forms (APSB26-240), Photoshop (APSB26-200), and the DNG SDK (APSB26-193).",
+      "The most severe flaw, CVE-2026-121278 (CVSS 9.9 Critical), is a path traversal bug in Adobe Experience Manager 6.5 SP26 and earlier that allows arbitrary code execution.",
+      "Desktop users must update to Photoshop 28.1 (2027 branch) or 27.11.2 (2026 branch) via Creative Cloud to close two CVSS 7.8 memory-corruption bugs."
+    ],
+    "body": [
+      "India's national cybersecurity agency CERT-In has issued a critical security alert (CIVN-2026-0635) urging organizations and desktop users to patch 53 vulnerabilities across Adobe Experience Manager, Adobe Photoshop, and the Adobe DNG Software Development Kit. The consolidated warning follows Adobe's December 22, 2026 security bulletins and arrives alongside a separate high-severity CERT-In notice covering SMB protocol signing.",
+      "At the top of the Adobe batch is CVE-2026-121278, a CVSS 9.9 critical path traversal vulnerability in Adobe Experience Manager (APSB26-199). According to the National Vulnerability Database, the flaw affects AEM 6.5 Service Pack 26 and earlier as well as AEM 6.5 LTS Service Pack 3 and earlier, allowing a low-privileged attacker to achieve arbitrary code execution. Enterprise administrators must apply Adobe's GRANITE-77606 hotfix or corresponding service pack update.",
+      "## What Desktop Photoshop and Raw Photo Users Must Update",
+      "On consumer and creative workstations running Windows or macOS, Adobe Security Bulletin APSB26-200 patches two high-severity arbitrary code execution flaws in Photoshop Desktop: CVE-2026-140227 (out-of-bounds write, CVSS 7.8) and CVE-2026-140228 (stack-based buffer overflow, CVSS 7.8). Both vulnerabilities can be triggered when a user opens a specially crafted file. Users on Photoshop 2027 must update from 28.0 or earlier to version 28.1, while Photoshop 2026 users must move from 27.11.1 or earlier to version 27.11.2 through the Creative Cloud desktop app.",
+      "## DNG SDK Fixes Affect Third-Party Imaging Tools",
+      "Developers and vendors shipping camera raw-processing pipelines should also check Adobe bulletin APSB26-193 for the Adobe DNG SDK. That release patches multiple CVSS 5.5 out-of-bounds read and use-after-free memory disclosure bugs, including CVE-2026-140219, in DNG SDK 1.7.1 build 2768 and earlier, with fixes shipped in build 2835. Security teams tracking active software patch exposure can cross-reference federal exploitation status on GadgetQuant's live CISA KEV tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CERT-In CIVN-2026-0635: Key Affected Adobe Products and Fixed Builds",
+          "headers": [
+            "Adobe Product",
+            "Bulletin",
+            "Lead CVE",
+            "CVSS 3.1",
+            "Fixed Version"
+          ],
+          "rows": [
+            [
+              "Experience Manager (AEM)",
+              "APSB26-199",
+              "CVE-2026-121278",
+              "9.9 (Critical)",
+              "GRANITE-77606 hotfix"
+            ],
+            [
+              "Photoshop 2027 (Win/Mac)",
+              "APSB26-200",
+              "CVE-2026-140227",
+              "7.8 (High)",
+              "Photoshop 28.1"
+            ],
+            [
+              "Photoshop 2026 (Win/Mac)",
+              "APSB26-200",
+              "CVE-2026-140228",
+              "7.8 (High)",
+              "Photoshop 27.11.2"
+            ],
+            [
+              "Adobe DNG SDK",
+              "APSB26-193",
+              "CVE-2026-140219",
+              "5.5 (Medium)",
+              "1.7.1 build 2835"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Adobe 53-CVE Patch and CERT-In Advisory Timeline",
+          "items": [
+            {
+              "date": "Dec 22, 2026",
+              "title": "Adobe publishes APSB26-199, APSB26-200, APSB26-240, and APSB26-193",
+              "detail": "Ships patches for AEM path traversal RCE (CVSS 9.9), Photoshop 28.1/27.11.2 RCE bugs, and DNG SDK build 2835."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "CERT-In issues critical advisory CIVN-2026-0635",
+              "detail": "Consolidates 53 Adobe CVEs across enterprise AEM servers and creative desktop apps with a Critical severity rating."
+            },
+            {
+              "date": "Jan 2, 2027",
+              "title": "Immediate update guidance amplified across enterprise and desktop teams",
+              "detail": "Administrators advised to update Creative Cloud desktop installs and apply AEM hotfixes before workweeks resume."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NVD: CVE-2026-121278 (Adobe Experience Manager Path Traversal, CVSS 9.9)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121278"
+      },
+      {
+        "label": "NVD: CVE-2026-140227 (Adobe Photoshop Out-of-Bounds Write, CVSS 7.8)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140227"
+      },
+      {
+        "label": "NVD: CVE-2026-140228 (Adobe Photoshop Stack Buffer Overflow, CVSS 7.8)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140228"
+      },
+      {
+        "label": "Adobe Security Bulletin APSB26-200 (Photoshop)",
+        "url": "https://www.adobe.com/trust/security/products/photoshop/apsb26-200.html"
+      },
+      {
+        "label": "Adobe Security Bulletin APSB26-199 (Experience Manager)",
+        "url": "https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html"
+      },
+      {
+        "label": "Adobe Security Bulletin APSB26-193 (DNG SDK)",
+        "url": "https://www.adobe.com/trust/security/products/dng-sdk/apsb26-193.html"
+      }
+    ]
+  },
+  {
+    "slug": "ios-27-brings-gymkit-treadmill-tracking-to-iphone-and-airpods-pro-3",
+    "title": "iOS 27 Brings GymKit Treadmill Tracking to iPhone and AirPods Pro 3",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-02T06:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/ios-27-brings-gymkit-treadmill-tracking-to-iphone-and-airpods-pro-3.jpg",
+    "imageAlt": "Commercial Life Fitness gym treadmill console display showing workout program controls in a fitness center",
+    "imageCredit": {
+      "text": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Treadmill_display_in_fitness_center_features_functional_training_program_settings_and_workout_statistics_for_gym_users.jpg"
+    },
+    "excerpt": "Apple's iOS 27 expands GymKit beyond Apple Watch, letting users tap an iPhone to compatible treadmills while AirPods Pro 3 stream live heart-rate data.",
+    "keyTakeaways": [
+      "iOS 27 lets iPhone owners tap compatible GymKit treadmills via NFC to start Indoor Walk or Indoor Run sessions without wearing an Apple Watch.",
+      "AirPods Pro 3 supply live heart-rate telemetry to the treadmill while the machine sends exact belt distance, incline, pace, and calories back to the iPhone Fitness app.",
+      "Workout data is stored privately on the iPhone and automatically cleared from the gym equipment once the session ends."
+    ],
+    "body": [
+      "Apple's iOS 27 removes one of the last hardware locks around GymKit cardio tracking, allowing iPhone and AirPods Pro 3 owners to pair directly with compatible commercial gym treadmills without an Apple Watch. Hands-on testing published by 9to5Mac on January 1 shows the workflow mirrors the Apple Watch tap-to-pair flow using the iPhone's NFC reader.",
+      "To start a session, users hold their iPhone near the GymKit NFC pad on a supported treadmill, choose Indoor Walk or Indoor Run, and press start on the machine. During the workout, AirPods Pro 3 act as the live optical heart-rate sensor while still playing audio, streaming pulse data to the treadmill console without requiring a chest strap or gripping the machine's metal handlebar contacts.",
+      "## Two-Way Telemetry Without Leaving Data on the Machine",
+      "In return, the treadmill feeds exact belt distance, pace, incline grade, and calorie calculations directly into Apple's native Fitness app on the iPhone. Because an iPhone or pair of earbuds cannot accurately measure treadmill incline or belt speed on their own, the two-way GymKit handshake closes the biggest accuracy gap for non-Watch users. Once the workout ends, the session stays on the user's iPhone and is wiped from the gym machine.",
+      "## A Practical Backup for Watch Owners and a Lower Entry Bar",
+      "Apple has gradually decoupled its Fitness app from the Apple Watch since opening Fitness+ to iPhone-only subscribers and adding built-in heart-rate sensors to AirPods Pro 3 ($249 list). For daily Apple Watch wearers, iOS 27 GymKit on iPhone serves as a reliable fallback when a watch is charging or left at home, while giving AirPods Pro 3 buyers accurate indoor cardio tracking without purchasing a second wearable."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How iOS 27 GymKit Splits Workout Tracking Across Three Devices",
+          "headers": [
+            "Hardware",
+            "Role in Session",
+            "Telemetry Provided",
+            "Watch Needed?"
+          ],
+          "rows": [
+            [
+              "iPhone (iOS 27)",
+              "NFC pairing and workout hub",
+              "Logs session to Fitness app",
+              "No"
+            ],
+            [
+              "AirPods Pro 3",
+              "Wearable biometric sensor",
+              "Live heart rate and audio",
+              "No"
+            ],
+            [
+              "GymKit Treadmill",
+              "Cardio machine sensor source",
+              "Belt distance, pace, incline, calories",
+              "No"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "9to5Mac: Hands-On With iOS 27 GymKit on iPhone and AirPods Pro 3",
+        "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/"
+      }
+    ]
+  },
+  {
+    "slug": "steam-on-linux-ends-2026-at-4-40-percent-share-as-windows-falls",
+    "title": "Steam on Linux Ends 2026 at 4.40% Share as Windows Falls to 93.20%",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-02T06:27:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/steam-on-linux-ends-2026-at-4-40-percent-share-as-windows-falls.jpg",
+    "imageAlt": "Valve Steam Deck handheld gaming PC connected to a portable Linux desktop monitor and compact mechanical keyboard",
+    "imageCredit": {
+      "text": "Photo: Daisuke Murase, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:4K_Linux_desktop_on_Steam_Deck.jpg"
+    },
+    "excerpt": "Valve's December 2026 Steam Hardware Survey shows Linux climbing 0.22 points to 4.40% market share, led by SteamOS at 22.38%, while Windows drops 0.37 points to 93.20%.",
+    "keyTakeaways": [
+      "Linux finished December 2026 at 4.40% of all Steam users, up 0.22 percentage points from November's 4.18% and well above its 3.58% level in December 2025.",
+      "Windows slipped 0.37 percentage points month over month to 93.20%, even as Windows 11 64-bit edged up 0.07 points to 73.24%.",
+      "Valve's SteamOS 64-bit remained the top Linux distribution on Steam at 22.38% (+0.72% month over month), while macOS rose 0.15 points to 2.40%."
+    ],
+    "body": [
+      "Linux closed out 2026 with 4.40% of active Steam gamers, according to Valve's official December 2026 Steam Hardware and Software Survey. The 0.22 percentage point monthly gain lifted Linux back up from November's 4.18% reading and extended a full-year climb from 3.58% in December 2025.",
+      "At the same time, Microsoft Windows dipped 0.37 percentage points to 93.20% overall share. Within the Windows segment, Windows 11 64-bit continued to consolidate its lead at 73.24% (+0.07%), while older Windows 10 systems continued their post-end-of-support decline. Apple's macOS gained 0.15 points in December to finish the year at 2.40%.",
+      "## SteamOS Leads a Broadening Linux Gaming Base",
+      "On Valve's dedicated Linux platform breakdown, SteamOS 64-bit led all distributions with 22.38% of Linux Steam installs, adding 0.72 percentage points in December as holiday handheld hardware came online. Desktop-focused gaming distributions such as Arch Linux, CachyOS, Fedora, and Linux Mint account for the bulk of the remaining share, underscoring that Linux growth on Steam is no longer limited to Valve's own handhelds.",
+      "## What the 4.40% Floor Means for PC Gamers in 2027",
+      "Although Linux sits below its March 2026 peak of 5.3%, holding comfortably above 4% through year-end makes it nearly twice the size of macOS on Steam. Combined with continued Proton compatibility improvements and fresh open-source graphics driver releases, the December survey gives PC builders another reason to verify Linux driver support alongside Windows 11 license costs when planning a 2027 gaming rig."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Steam Hardware Survey OS Share (December 2026)",
+          "headers": [
+            "Operating System",
+            "Dec 2026 Share",
+            "MoM Change",
+            "Leading Segment"
+          ],
+          "rows": [
+            [
+              "Windows",
+              "93.20%",
+              "-0.37%",
+              "Windows 11 64-bit (73.24%)"
+            ],
+            [
+              "Linux",
+              "4.40%",
+              "+0.22%",
+              "SteamOS 64-bit (22.38% of Linux)"
+            ],
+            [
+              "macOS (OSX)",
+              "2.40%",
+              "+0.15%",
+              "Apple Silicon & Intel Macs"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Valve: Steam Hardware & Software Survey (December 2026)",
+        "url": "https://store.steampowered.com/hwsurvey/"
+      },
+      {
+        "label": "Valve: Steam Hardware & Software Survey (Linux Platform Breakdown)",
+        "url": "https://store.steampowered.com/hwsurvey/?platform=linux"
+      }
+    ]
+  },
+  {
     "slug": "fevm-fnph1-panther-lake-mini-pc-lists-globally-at-1599-with-oculink",
     "title": "FEVM Lists 20mm Panther Lake Mini PC Globally at $1,599 With OCuLink",
     "category": "Silicon & Chips",
