@@ -1,5 +1,383 @@
 [
   {
+    "slug": "us-dot-phmsa-ends-phone-numbers-on-lithium-battery-shipping-marks",
+    "title": "US DOT Ends Phone Numbers on Lithium Battery Labels Under 49 CFR 173.185",
+    "category": "Battery Safety",
+    "publishedAt": "2027-01-02T00:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/us-dot-phmsa-ends-phone-numbers-on-lithium-battery-shipping-marks.jpg",
+    "imageAlt": "Two cylindrical lithium-ion 18650 and 21700 battery cells resting in yellow holders",
+    "imageCredit": {
+      "text": "Photo: Sevenethics, CC0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:18650_and_21700_lithium_ion_battery_cell.jpg"
+    },
+    "excerpt": "Effective January 1, 2027, US DOT PHMSA rules under 49 CFR 173.185 no longer allow legacy lithium battery shipping marks displaying a telephone number, requiring updated UN-number-only labels.",
+    "keyTakeaways": [
+      "The transitional grace period under 49 CFR 173.185(c)(3)(ii) and PHMSA Final Rule HM-215Q expired on December 31, 2026.",
+      "Starting January 1, 2027, packages shipping UN3090, UN3091, UN3480, or UN3481 lithium cells or batteries must use the revised mark without a telephone number.",
+      "Standard marks must measure at least 100 mm by 100 mm with a 5 mm red hatched border, or 100 mm by 70 mm on packages too small for the full-size square."
+    ],
+    "body": [
+      "The multi-year transition period allowing shippers to include a telephone number on US lithium battery handling marks ended on December 31, 2026, making the updated label format mandatory on January 1, 2027 under 49 CFR 173.185(c)(3). Electronics sellers, repair shops, and manufacturers shipping lithium-ion or lithium-metal batteries by air, ground, or ocean now face carrier rejection if parcels still carry legacy phone-number stickers.",
+      "The change stems from the Pipeline and Hazardous Materials Safety Administration (PHMSA) Final Rule HM-215Q (Document 2024-06956), published April 10, 2024 to harmonize US Hazardous Materials Regulations with international UN, ICAO, and IMDG shipping standards. Under the revised text in 49 CFR 173.185(c)(3)(ii), legacy marks conforming to the May 9, 2024 rule were permitted only through December 31, 2026 so warehouses could exhaust older pre-printed label stock.",
+      "Under the current requirement, the lithium battery mark must display black symbols and lettering on a white or contrasting background framed by a red hatched border at least 5 mm wide. The label must measure at least 100 mm by 100 mm (3.9 by 3.9 inches), or 100 mm by 70 mm (3.9 by 2.8 inches) when a package is too small for the standard square, and it must sit unfolded on a single face of the parcel.",
+      "## Which UN codes and devices are affected",
+      "The rule covers four core consumer-electronics shipping classifications: UN3480 for standalone lithium-ion cells and batteries, UN3481 for lithium-ion batteries packed with or installed inside laptops, phones, and power tools, UN3090 for standalone lithium-metal batteries, and UN3091 for lithium-metal batteries packed with or contained in equipment. If a single shipment combines batteries from multiple classifications, all applicable UN numbers must appear on one or more marks.",
+      "When labeled boxes are consolidated into an outer overpack, the updated mark must remain clearly visible or be reproduced on the outside alongside the word OVERPACK in letters at least 12 mm high. Small businesses and independent electronics refurbishers returning warranty devices or shipping replacement packs should audit remaining label rolls immediately and track active US battery safety recalls on GadgetQuant."
+    ],
+    "sources": [
+      {
+        "label": "eCFR: 49 CFR 173.185 Lithium Cells and Batteries",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+      },
+      {
+        "label": "Federal Register: PHMSA Final Rule HM-215Q (2024-06956)",
+        "url": "https://www.federalregister.gov/documents/2024/04/10/2024-06956/hazardous-materials-harmonization-with-international-standards"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "PHMSA HM-215Q Lithium Battery Mark Transition Timeline",
+          "items": [
+            {
+              "date": "Apr 10, 2024",
+              "title": "PHMSA publishes Final Rule HM-215Q",
+              "detail": "Harmonizes 49 CFR 173.185 with ICAO and IMDG by removing the telephone number from the lithium battery mark."
+            },
+            {
+              "date": "May 10, 2024",
+              "title": "Revised mark enters US regulatory code",
+              "detail": "Shippers may begin using the UN-number-only mark while legacy stock remains valid during the transition window."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Legacy phone-number mark grace period expires",
+              "detail": "Final day allowed under 49 CFR 173.185(c)(3)(ii) to affix older pre-May 2024 labels."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Mandatory enforcement begins",
+              "detail": "Only updated lithium battery marks without a telephone number are compliant for US transport."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "49 CFR 173.185(c)(3) Lithium Battery Mark Specifications (Effective Jan 1, 2027)",
+          "headers": [
+            "UN Code",
+            "Battery Category",
+            "Min. Dimensions",
+            "Phone Number"
+          ],
+          "rows": [
+            [
+              "UN3480",
+              "Standalone lithium-ion cells/batteries",
+              "100x100 mm (100x70 mm small)",
+              "Prohibited"
+            ],
+            [
+              "UN3481",
+              "Lithium-ion packed with or in equipment",
+              "100x100 mm (100x70 mm small)",
+              "Prohibited"
+            ],
+            [
+              "UN3090",
+              "Standalone lithium-metal cells/batteries",
+              "100x100 mm (100x70 mm small)",
+              "Prohibited"
+            ],
+            [
+              "UN3091",
+              "Lithium-metal packed with or in equipment",
+              "100x100 mm (100x70 mm small)",
+              "Prohibited"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "apple-schedules-january-2027-refurbishment-closures-at-three-stores",
+    "title": "Apple Sets Multi-Month Remodel Closures at Three Stores in January 2027",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-02T00:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/apple-schedules-january-2027-refurbishment-closures-at-three-stores.jpg",
+    "imageAlt": "Exterior glass facade and storefront of an Apple retail store",
+    "imageCredit": {
+      "text": "Photo: Farragutful, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Apple_Bethesda_Row.jpg"
+    },
+    "excerpt": "Apple is temporarily closing its King of Prussia, Manchester Arndale, and Southdale retail stores across January 2027 for multi-month refurbishments, shifting Genius Bar repairs and pickups.",
+    "keyTakeaways": [
+      "Apple King of Prussia near Philadelphia closes for refurbishment at 9:00 p.m. on Saturday, January 9, 2027, remaining shut starting January 10.",
+      "Apple Manchester Arndale in the UK closes starting January 17, followed by Apple Southdale in Edina, Minnesota starting January 24.",
+      "Customers needing Genius Bar hardware repairs, Apple Vision Pro demos, or in-store order pickups will be routed to nearby Apple Stores during the multi-month remodels."
+    ],
+    "body": [
+      "Apple is temporarily shutting three major retail locations in the United States and the United Kingdom during January 2027 for multi-month refurbishments, according to official Apple retail listings and a January 1 report from MacRumors. The closures begin with Apple King of Prussia in the Philadelphia area on January 10, followed by Apple Manchester Arndale in England on January 17 and Apple Southdale in the Minneapolis area on January 24.",
+      "On its official storefront page for King of Prussia Mall (160 N. Gulph Road, King of Prussia, PA), Apple posted a notice stating that the store will close for refurbishment at 9:00 p.m. on Saturday, January 9. Apple has not published exact reopening dates for any of the three locations, though similar store overhauls typically last several months as Apple updates interior layouts, Genius Bar seating, and dedicated online order pickup counters.",
+      "The staggered January schedule hits three high-traffic regional malls right after the holiday return window. Shoppers who purchased Macs, iPhones, or iPads in late December still have a narrow window before each store closes to complete in-person exchanges, trade-ins, or warranty diagnostics at their nearest counter.",
+      "## What affected Apple customers should do",
+      "Once each store closes, Apple Support appointments, out-of-warranty battery replacements, and in-store online order pickups will shift to neighboring Apple retail stores or Apple Authorized Service Providers. Customers with active repair work orders or hardware waiting for pickup should check their confirmation emails or the Apple Support app before traveling to any of the three malls.",
+      "Mail-in repair options through Apple Support remain unaffected across all three metro areas, and online store orders can still be shipped directly to home addresses or redirected to alternate pickup locations while refurbishment work is underway."
+    ],
+    "sources": [
+      {
+        "label": "Apple Retail: Apple King of Prussia Store Notice",
+        "url": "https://www.apple.com/retail/kingofprussia/"
+      },
+      {
+        "label": "Apple Retail: Apple Manchester Arndale (UK)",
+        "url": "https://www.apple.com/uk/retail/manchesterarndale/"
+      },
+      {
+        "label": "Apple Retail: Apple Southdale (Edina, MN)",
+        "url": "https://www.apple.com/retail/southdale/"
+      },
+      {
+        "label": "MacRumors: Three Apple Stores Temporarily Closing Later This Month",
+        "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "January 2027 Apple Store Refurbishment Closure Dates",
+          "items": [
+            {
+              "date": "Jan 9, 9:00 PM",
+              "title": "Apple King of Prussia closes (Philadelphia area, PA)",
+              "detail": "Official store page confirms closure at 9:00 p.m. Saturday, January 9; closed for refurbishment starting January 10."
+            },
+            {
+              "date": "Jan 17, 2027",
+              "title": "Apple Manchester Arndale closes (Manchester, UK)",
+              "detail": "Scheduled multi-month renovation at New Cannon Street Mall, Arndale Centre."
+            },
+            {
+              "date": "Jan 24, 2027",
+              "title": "Apple Southdale closes (Edina, MN)",
+              "detail": "Scheduled multi-month renovation at Southdale Center in the Minneapolis metro area."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Affected Apple Retail Locations and Addresses",
+          "headers": [
+            "Store",
+            "Metro Area",
+            "Closed From",
+            "Address"
+          ],
+          "rows": [
+            [
+              "Apple King of Prussia",
+              "Philadelphia, PA",
+              "Jan 10, 2027",
+              "160 N. Gulph Rd, King of Prussia, PA"
+            ],
+            [
+              "Apple Manchester Arndale",
+              "Manchester, UK",
+              "Jan 17, 2027",
+              "New Cannon St Mall, Manchester M4 3AJ"
+            ],
+            [
+              "Apple Southdale",
+              "Minneapolis, MN",
+              "Jan 24, 2027",
+              "1560 Southdale Center, Edina, MN"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "strapi-5-plugin-flaws-cve-2027-26760-expose-admin-routes-without-auth",
+    "title": "Critical CVSS 9.3 Flaw CVE-2027-26760 Exposes Strapi 5 Admin Routes",
+    "category": "Device Security",
+    "publishedAt": "2027-01-02T00:29:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/strapi-5-plugin-flaws-cve-2027-26760-expose-admin-routes-without-auth.jpg",
+    "imageAlt": "Rows of enterprise server racks inside a data center server room",
+    "imageCredit": {
+      "text": "Photo: The National Archives (UK), CC BY 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg"
+    },
+    "excerpt": "Two newly disclosed vulnerabilities in the drag-drop-content-types-strapi5 plugin, led by CVSS 9.3 flaw CVE-2027-26760, allow unauthenticated access to admin routes and private field leaks.",
+    "keyTakeaways": [
+      "CVE-2027-26760 (CVSS 9.3) affects drag-drop-content-types-strapi5 versions prior to 1.1.1 due to admin routes registered with authentication disabled.",
+      "Unauthenticated remote attackers can hit the sort-index and batch-update endpoints to access or modify arbitrary content types on exposed Strapi 5 instances.",
+      "Companion flaw CVE-2027-26761 (CVSS 7.1, fixed in version 1.1.2) lets authenticated admin users query private fields via unchecked findMany() filters."
+    ],
+    "body": [
+      "The National Vulnerability Database published two high-impact advisories on January 1, 2027 targeting the popular drag-drop-content-types-strapi5 plugin for Strapi 5 headless CMS deployments. The more severe bug, tracked as CVE-2027-26760 with a Critical CVSS 9.3 score, stems from a missing authentication check that leaves admin routes accessible over the network without credentials.",
+      "According to the NVD record and upstream GitHub security commits, versions of drag-drop-content-types-strapi5 prior to 1.1.1 registered the plugin sort-index and batch-update routes in server/src/routes/dragdrop.ts with authentication disabled. Any unauthenticated attacker able to reach a Strapi 5 backend could send direct requests to those endpoints to access or alter arbitrary content types.",
+      "A second vulnerability published in the same disclosure batch, CVE-2027-26761 (CVSS 7.1, tracked on GitHub as GHSA-469j-2wcw-wrpc), affects all plugin versions prior to 1.1.2. That flaw allows authenticated admin panel users who hold read permission on a single sortable content type to pass unchecked filters into findMany() inside sortIndex() and extract private fields.",
+      "## How Strapi 5 administrators should patch now",
+      "Maintainers addressed the missing route authentication in commit 70c8f7c (released in version 1.1.1) and closed the filter-based authorization bypass in commit d89ae4c (released in version 1.1.2). Because upgrading directly to 1.1.2 resolves both CVE-2027-26760 and CVE-2027-26761 at once, teams running Strapi 5 should update the package immediately and rebuild their production bundles.",
+      "Security teams should also review web server and reverse-proxy logs for unexpected unauthenticated POST or PUT requests targeting drag-drop sort-index or batch-update paths prior to patching. Organizations tracking active software risks can cross-check federal exploitation alerts in the GadgetQuant CISA KEV tracker."
+    ],
+    "sources": [
+      {
+        "label": "NVD: CVE-2027-26760 Detail (CVSS 9.3)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760"
+      },
+      {
+        "label": "NVD: CVE-2027-26761 Detail (CVSS 7.1)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26761"
+      },
+      {
+        "label": "GitHub Advisory GHSA-469j-2wcw-wrpc (drag-drop-content-types-strapi5)",
+        "url": "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/security/advisories/GHSA-469j-2wcw-wrpc"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Strapi 5 Plugin Vulnerabilities Disclosed January 1, 2027 (NVD)",
+          "headers": [
+            "CVE ID",
+            "CVSS",
+            "Affected",
+            "Fixed In",
+            "Flaw Type"
+          ],
+          "rows": [
+            [
+              "CVE-2027-26760",
+              "9.3",
+              "< 1.1.1",
+              "1.1.1 / 1.1.2",
+              "Missing auth on admin routes"
+            ],
+            [
+              "CVE-2027-26761",
+              "7.1",
+              "< 1.1.2",
+              "1.1.2",
+              "Authorization bypass in findMany()"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "china-81-article-draft-ai-law-adds-retaliation-for-foreign-tech-curbs",
+    "title": "China Publishes 81-Article Draft AI Law With Foreign Export Retaliation",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-02T00:29:00Z",
+    "readTime": "4 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/china-81-article-draft-ai-law-adds-retaliation-for-foreign-tech-curbs.jpg",
+    "imageAlt": "Exterior view of the Great Hall of the People in Beijing, seat of the National People's Congress",
+    "imageCredit": {
+      "text": "Photo: Dan Lundberg, CC BY-SA 2.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:20160503_China_5685_crop_Beijing_sRGB_(29912202911).jpg"
+    },
+    "excerpt": "China's National People's Congress has opened public consultation through January 29, 2027 on an 81-article draft Artificial Intelligence Law featuring Article 71 countermeasures against foreign tech curbs.",
+    "keyTakeaways": [
+      "The NPC Standing Committee published the full six-chapter, 81-article draft Artificial Intelligence Law on December 31, 2026 after its December 28 first reading, with public comments open through January 29, 2027.",
+      "Article 71 authorizes Beijing to restrict or block foreign AI technologies from countries imposing discriminatory export controls or sanctions on China's AI and hardware sectors.",
+      "Article 52 targets extreme risks such as autonomous cyberattacks and loss of control, backed by fines up to 10 million yuan (.4 million) and forced system shutdown authority."
+    ],
+    "body": [
+      "China is moving to codify sweeping national rules over artificial intelligence and cross-border tech retaliation after the Standing Committee of the National People's Congress (NPC) published its first comprehensive draft Artificial Intelligence Law for public comment. The six-chapter, 81-article bill received its first legislative reading on December 28, 2026 and was released in full on December 31, opening a public consultation window that runs through January 29, 2027.",
+      "For global chipmakers, cloud providers, and hardware vendors, the most consequential clause sits in Article 71. That provision establishes a statutory basis for Beijing to take retaliatory countermeasures, including restricting or blocking foreign AI technologies, against any country or region that enforces discriminatory export controls, trade restrictions, or sanctions targeting China's AI industry.",
+      "The timing places China's proposed statute directly across the table from Washington's newly enacted Export Controls Modernization Act (S. 6088), which tightened US curbs on advanced AI accelerators and semiconductor manufacturing equipment entering 2027. Together, the two legal frameworks signal a more rigid compliance wall for multinational hardware and cloud firms selling into both markets.",
+      "## Extreme-risk guardrails and shutdown authority",
+      "Domestically, Article 52 of the draft introduces dedicated controls for extreme systemic risks, explicitly citing loss of human control, autonomous cyberattacks, human manipulation, and chemical or biological threats. Providers of critical AI systems that underpin multiple industries must pass pre-launch safety evaluations, appoint dedicated safety officers, and maintain emergency kill-switch procedures.",
+      "While monetary penalties for non-compliant critical systems cap at 10 million yuan (roughly .4 million), the draft gives Chinese regulators broad operational power to suspend services or order the complete shutdown and destruction of violating systems. Because national laws in China typically undergo three NPC readings before enactment, final revisions and an official effective date are expected later in 2027."
+    ],
+    "sources": [
+      {
+        "label": "National People's Congress (NPC): Draft Artificial Intelligence Law Text (PDF)",
+        "url": "http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf"
+      },
+      {
+        "label": "Tom's Hardware: China Releases Full AI Law Draft Enabling Retaliation Against Foreign Restrictions",
+        "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "China Draft Artificial Intelligence Law Legislative Schedule",
+          "items": [
+            {
+              "date": "Dec 28, 2026",
+              "title": "First reading before NPC Standing Committee",
+              "detail": "Lawmakers review the initial six-chapter, 81-article national AI bill."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Full draft published for public comment",
+              "detail": "NPC releases full text including Article 52 risk controls and Article 71 retaliation powers."
+            },
+            {
+              "date": "Jan 29, 2027",
+              "title": "Public consultation period closes",
+              "detail": "Deadline for domestic and international stakeholders to submit feedback on the draft."
+            },
+            {
+              "date": "Later 2027",
+              "title": "Second and third legislative readings",
+              "detail": "Expected revisions, final enactment vote, and confirmation of effective date."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Key Provisions in China's 81-Article Draft Artificial Intelligence Law",
+          "headers": [
+            "Provision",
+            "Target Scope",
+            "Enforcement / Penalty"
+          ],
+          "rows": [
+            [
+              "Article 71",
+              "Foreign states imposing AI/chip curbs",
+              "Countermeasures and technology blocks"
+            ],
+            [
+              "Article 52",
+              "Extreme-risk and autonomous cyber threats",
+              "Pre-launch audits and kill-switch mandates"
+            ],
+            [
+              "Critical AI Rules",
+              "Foundational multi-industry AI providers",
+              "Up to 10M yuan (.4M) fine or shutdown"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "samsung-phases-out-p-die-ddr5-memory-final-shipments-march-2027",
     "title": "Samsung Phases Out P-Die DDR5 Memory With Final Shipments in March 2027",
     "category": "Silicon & Chips",
