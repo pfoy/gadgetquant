@@ -1,5 +1,454 @@
 [
   {
+    "slug": "fevm-fnph1-panther-lake-mini-pc-lists-globally-at-1599-with-oculink",
+    "title": "FEVM Lists 20mm Panther Lake Mini PC Globally at $1,599 With OCuLink",
+    "category": "Silicon & Chips",
+    "publishedAt": "2027-01-02T03:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/fevm-fnph1-panther-lake-mini-pc-lists-globally-at-1599-with-oculink.jpg",
+    "imageAlt": "Compact mini PC desktop computers resting side by side on a workstation surface",
+    "imageCredit": {
+      "text": "Photo: Антон Пищулин, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3A2_Intel_NUC.jpg"
+    },
+    "excerpt": "FEVM's 20 mm aluminum FNPH1 mini PC is now listed internationally at $1,599 to $2,699, packing Intel's 16-core Core Ultra X7 358H Panther Lake processor, up to 64 GB LPDDR5X-9600, 10GbE, and OCuLink.",
+    "keyTakeaways": [
+      "International retailer MinixPC listed seven FEVM FNPH1 configurations from $1,599 (32 GB RAM, no SSD) up to $2,699 (64 GB RAM, 4 TB SSD), roughly 43% above its 7,499 yuan ($1,118) China base price.",
+      "The 0.4-liter aluminum chassis measures 175 x 120 x 20 mm and weighs 456 g while housing Intel's 16-core Core Ultra X7 358H (4.8 GHz boost) and 12-Xe-core Arc B390 integrated graphics.",
+      "Connectivity includes three M.2 2280 slots (two free when the OCuLink eGPU adapter is installed), 10GbE and 2.5GbE Ethernet, dual USB4, HDMI 2.1, DisplayPort 2.1, Wi-Fi 7, and Bluetooth 5.4."
+    ],
+    "body": [
+      "International buyers can now see full retail pricing for one of the first ultra-slim Intel Panther Lake mini PCs, as MinixPC listed seven configurations of the FEVM FNPH1 starting at $1,599 for a 32 GB bare-storage model and scaling to $2,699 for 64 GB of RAM with a 4 TB SSD. The listing follows the system's domestic debut in China at 7,499 yuan (roughly $1,118), putting the international base price about 43% higher than local Chinese retail.",
+      "At 175 x 120 x 20 mm (6.89 x 4.72 x 0.79 inches) and 456 grams (1.01 lb), the dual-fan aluminum FNPH1 occupies roughly 0.4 liters, making it thinner than competing compact systems like the Khadas Mind Pro. Inside, FEVM pairs Intel's 16-core Core Ultra X7 358H processor (reaching a 4.8 GHz maximum boost clock) with integrated 12-Xe-core Intel Arc B390 graphics and soldered LPDDR5X memory running at 8533 MT/s on 32 GB units or 9600 MT/s on 64 GB tiers.",
+      "## Faster memory and open OCuLink expansion",
+      "Memory speed is a notable differentiator for integrated graphics and local AI workloads: the FNPH1's 64 GB LPDDR5X-9600 configuration outpaces the 32 GB LPDDR5X-7467 memory used in competing Panther Lake mini PCs such as the Minisforum M2 Pro. Storage and external GPU expansion rely on three internal M.2 2280 slots, with two remaining open for NVMe SSDs when the OCuLink adapter is installed, avoiding proprietary docking connectors.",
+      "Port selection is unusually dense for a 20 mm enclosure, combining 10GbE and 2.5GbE wired Ethernet, Wi-Fi 7, Bluetooth 5.4, two USB4 ports, three USB Type-A ports, HDMI 2.1, DisplayPort 2.1, and a 3.5 mm audio jack. MinixPC has not yet confirmed an exact international shipping date, and buyers weighing compact high-memory systems can compare total watt-hour and workstation costs on GadgetQuant before pre-ordering."
+    ],
+    "sources": [
+      {
+        "label": "Notebookcheck: FEVM FNPH1 Panther Lake Mini PC International Listing (MinixPC)",
+        "url": "https://www.notebookcheck.net/New-ultra-slim-mini-PC-with-16-core-Panther-Lake-CPU-up-to-64-GB-RAM-and-OCuLink-listed-internationally.1492918.0.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FEVM FNPH1 International Configurations and Pricing (MinixPC)",
+          "headers": [
+            "RAM (Soldered)",
+            "SSD Storage",
+            "International Price",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "32 GB LPDDR5X-8533",
+              "None",
+              "$1,599",
+              "China base: 7,499 yuan (~$1,118)"
+            ],
+            [
+              "32 GB LPDDR5X-8533",
+              "1 TB NVMe",
+              "$1,699",
+              "2 free M.2 slots w/ OCuLink"
+            ],
+            [
+              "32 GB LPDDR5X-8533",
+              "2 TB NVMe",
+              "$1,799",
+              "Core Ultra X7 358H + Arc B390"
+            ],
+            [
+              "64 GB LPDDR5X-9600",
+              "None",
+              "$2,099",
+              "Faster 9600 MT/s memory tier"
+            ],
+            [
+              "64 GB LPDDR5X-9600",
+              "1 TB NVMe",
+              "$2,299",
+              "10GbE + 2.5GbE + Wi-Fi 7"
+            ],
+            [
+              "64 GB LPDDR5X-9600",
+              "2 TB NVMe",
+              "$2,399",
+              "$200 below Khadas Mind Pro"
+            ],
+            [
+              "64 GB LPDDR5X-9600",
+              "4 TB NVMe",
+              "$2,699",
+              "Top factory storage tier"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "fake-android-vpn-exploits-cve-2026-43284-for-root-access-check-patch",
+    "title": "Fake Android VPN Exploits Kernel Flaw CVE-2026-43284 for Root Access",
+    "category": "Device Security",
+    "publishedAt": "2027-01-02T03:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/fake-android-vpn-exploits-cve-2026-43284-for-root-access-check-patch.jpg",
+    "imageAlt": "User holding an Android smartphone displaying mobile interface elements",
+    "imageCredit": {
+      "text": "Photo: Francisclarke, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALow-vision-user-android-mobile-phone.jpg"
+    },
+    "excerpt": "A sideloaded Android app posing as a VPN exploits Linux kernel flaw CVE-2026-43284 (CVSS 8.8) for full root access; phones on patch levels before November 5, 2026 remain exposed.",
+    "keyTakeaways": [
+      "Kaspersky researchers warned that a malicious sideloaded Android VPN APK exploits CVE-2026-43284 (CVSS 8.8 High) to gain root shell privileges and steal cryptocurrency wallet keys.",
+      "Tracked as Android Bug A-510777270, the upstream Linux kernel xfrm ESP flaw was patched in Google's 2026-11-05 Android security patch level.",
+      "Android owners should verify in Settings > About Phone > Android Version > Android Security Update that their device is on November 5, 2026 or newer and avoid sideloaded VPN APKs."
+    ],
+    "body": [
+      "Android owners running security patch levels older than November 5, 2026 face full device takeover if tricked into sideloading a fake VPN app that exploits Linux kernel vulnerability CVE-2026-43284, a High-severity elevation-of-privilege flaw rated CVSS 8.8 by the National Vulnerability Database. Distributed through phishing sites outside Google Play, the malicious APK leverages the kernel bug to obtain a root shell and harvest screen contents, SMS messages, camera and microphone feeds, and cryptocurrency wallet private keys.",
+      "According to the NVD record published May 8, 2026, CVE-2026-43284 originates in the upstream Linux kernel's xfrm ESP networking code, where in-place decryption can improperly modify shared socket buffer (skb) fragments marked with SKBFL_SHARED_FRAG after MSG_SPLICE_PAGES operations. Security researchers have nicknamed the primitive Dirty Frag because local code can corrupt kernel memory to escalate from an unprivileged app sandbox to root.",
+      "## How to check if your Android phone is protected",
+      "Google addressed the flaw under Android Bug ID A-510777270 in the November 2026 Android Security Bulletin as part of the 2026-11-05 security patch level. Any Android smartphone or tablet displaying a security update date of November 5, 2026 or later includes the upstream kernel patch that blocks this privilege-escalation chain.",
+      "Users can verify their status under Settings, About Phone, Android Version, and Android Security Update. Because the campaign relies on sideloading outside the Play Store, security teams recommend installing VPN software only from official stores with Google Play Protect active, and monitoring active mobile vulnerabilities in GadgetQuant's Device Security tracker."
+    ],
+    "sources": [
+      {
+        "label": "NVD: CVE-2026-43284 Detail (CVSS 8.8 High)",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43284"
+      },
+      {
+        "label": "Android Open Source Project: November 2026 Security Bulletin (A-510777270)",
+        "url": "https://source.android.com/docs/security/bulletin/2026/2026-11-01"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CVE-2026-43284 Technical and Patch Profile",
+          "headers": [
+            "Attribute",
+            "Verified Value"
+          ],
+          "rows": [
+            [
+              "CVE Identifier",
+              "CVE-2026-43284"
+            ],
+            [
+              "CVSS 3.1 Base Score",
+              "8.8 (High)"
+            ],
+            [
+              "Android Bug ID",
+              "A-510777270"
+            ],
+            [
+              "Affected Component",
+              "Upstream Linux Kernel (xfrm ESP)"
+            ],
+            [
+              "Vulnerability Type",
+              "Elevation of Privilege (EoP)"
+            ],
+            [
+              "Minimum Safe Patch Level",
+              "2026-11-05 (Nov 5, 2026)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "CVE-2026-43284 Disclosure and Android Patch Timeline",
+          "items": [
+            {
+              "date": "May 8, 2026",
+              "title": "NVD publishes CVE-2026-43284",
+              "detail": "Upstream Linux kernel xfrm ESP shared skb fragment bug disclosed with CVSS 8.8 High score."
+            },
+            {
+              "date": "Nov 5, 2026",
+              "title": "Google ships Android fix (A-510777270)",
+              "detail": "Included in the 2026-11-05 Android Security Bulletin patch level for supported devices."
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Active fake Android VPN exploitation flagged",
+              "detail": "Sideloaded APK abuses unpatched phones for root shell access and crypto wallet theft."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "skyblivion-sets-march-20-2027-pc-launch-for-free-oblivion-remake",
+    "title": "Skyblivion Sets March 20, 2027 PC Launch for Free Oblivion Remake",
+    "category": "Devices & Gaming",
+    "publishedAt": "2027-01-02T03:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/skyblivion-sets-march-20-2027-pc-launch-for-free-oblivion-remake.jpg",
+    "imageAlt": "Custom desktop gaming PC interior showing motherboard, graphics card, and memory modules",
+    "imageCredit": {
+      "text": "Photo: Porsche 911GT2, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3A2011PC%28AMD_Phenom_X4_955_and_GeForce_GTX460_and_12GiB_DDR3SDRAM_with_ASUS_MotherBoard%29.JPG"
+    },
+    "excerpt": "The TESRenewal volunteer team locked in March 20, 2027 for Skyblivion's free PC release on Oblivion's 21st anniversary, requiring Steam or GOG copies of Skyrim Special Edition and Oblivion GOTY Deluxe.",
+    "keyTakeaways": [
+      "TESRenewal officially scheduled Skyblivion for March 20, 2027, aligning with the 21st anniversary of The Elder Scrolls IV: Oblivion after delaying past its earlier 2025 target for polish.",
+      "The total-conversion mod is completely free and accepts no donations or crowdfunding, but PC players must own both Skyrim Special Edition and Oblivion GOTY Deluxe on Steam or GOG.",
+      "Launch day delivers the full base Oblivion world, quests, redesigned dungeons, and Oblivion realms, while Knights of the Nine and Shivering Isles expansions will follow post-release."
+    ],
+    "body": [
+      "After more than a decade of volunteer development, the TESRenewal modding group has locked in March 20, 2027 as the official PC release date for Skyblivion, its ground-up remake of The Elder Scrolls IV: Oblivion inside the Skyrim Special Edition engine. The date coincides with the 21st anniversary of Oblivion's original March 20, 2006 debut and follows the team's decision to move past its earlier 2025 target for additional polish.",
+      "On its official website and FAQ, the Skyblivion team confirmed that both the base mod and future expansions will remain completely free, with zero donations or crowdfunding accepted. Because Skyblivion operates as a total-conversion mod rather than a standalone game, players must own legal PC copies of both The Elder Scrolls V: Skyrim Special Edition and The Elder Scrolls IV: Oblivion Game of the Year Edition Deluxe on either Steam or GOG.",
+      "## What ships on March 20 and what comes later",
+      "The March 20 launch covers all base Oblivion weapons, armor, quests, NPCs, cities, redesigned dungeons, Oblivion realms, and the overhauled Cyrodiil exterior worldspace. Work on Oblivion's major expansions, including Knights of the Nine, Shivering Isles, and smaller DLC packs, will begin after the base release.",
+      "Addressing Bethesda's own official Oblivion remaster, the Skyblivion developers noted in their FAQ that Bethesda has remained supportive of the volunteer project and that community feedback on the official remaster has helped inform final adjustments. PC gamers preparing storage or GPU upgrades ahead of the March 20 launch can benchmark hardware requirements and upgrade budgets using GadgetQuant's PC hardware trackers."
+    ],
+    "sources": [
+      {
+        "label": "Skyblivion Official Website (TESRenewal)",
+        "url": "https://skyblivion.com/"
+      },
+      {
+        "label": "Skyblivion Official FAQ: Release Date, Requirements, and Scope",
+        "url": "https://skyblivion.com/faq/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Skyblivion Official PC Launch Requirements and Scope",
+          "headers": [
+            "Category",
+            "Official Specification"
+          ],
+          "rows": [
+            [
+              "Release Date",
+              "March 20, 2027 (Oblivion 21st anniversary)"
+            ],
+            [
+              "Mod Price",
+              "Free (no donations or crowdfunding)"
+            ],
+            [
+              "Required Games",
+              "Skyrim Special Edition + Oblivion GOTY Deluxe"
+            ],
+            [
+              "Supported Stores",
+              "Steam or GOG (Windows PC)"
+            ],
+            [
+              "Launch Content",
+              "Full base Oblivion quests, world, redesigned dungeons"
+            ],
+            [
+              "Post-Launch DLC",
+              "Knights of the Nine, Shivering Isles, smaller DLC"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Skyblivion Release Roadmap",
+          "items": [
+            {
+              "date": "Mar 20, 2006",
+              "title": "Original Oblivion launches",
+              "detail": "Bethesda releases The Elder Scrolls IV: Oblivion."
+            },
+            {
+              "date": "2025 Target",
+              "title": "TESRenewal delays for extra polish",
+              "detail": "Volunteer team extends schedule to finish dungeons, quests, and worldspace."
+            },
+            {
+              "date": "Mar 20, 2027",
+              "title": "Skyblivion 1.0 PC launch",
+              "detail": "Free release of base Oblivion remake on Steam/GOG Skyrim Special Edition."
+            },
+            {
+              "date": "Post-Launch",
+              "title": "Expansion development begins",
+              "detail": "Knights of the Nine and Shivering Isles queued as free post-release updates."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "snap-agrees-to-350m-multistate-settlement-with-90-minute-teen-limits",
+    "title": "Snap Agrees to $350M Multistate Deal With 90-Minute Daily Teen Limits",
+    "category": "Tech Economics",
+    "publishedAt": "2027-01-02T03:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/snap-agrees-to-350m-multistate-settlement-with-90-minute-teen-limits.jpg",
+    "imageAlt": "North Carolina State Capitol exterior in Raleigh where Attorney General Jeff Jackson announced the multistate settlement",
+    "imageCredit": {
+      "text": "Photo: Farragutful, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3A2015_North_Carolina_State_Capitol.JPG"
+    },
+    "excerpt": "Snap reached a $350 million multistate settlement with US attorneys general (scaling up to $500 million) requiring default private teen accounts, 90-minute daily limits, and automated nudity blurring.",
+    "keyTakeaways": [
+      "Snap agreed to pay $350 million to a bipartisan coalition of US attorneys general, a total that can rise to $500 million if additional eligible states join, including $16 million for North Carolina.",
+      "Teen accounts (ages 13 to 17) must become private by default, face tighter limits on adult contact, and trigger parent alerts when a teen friends an adult on a linked account.",
+      "Mandatory product changes add a default 90-minute daily time limit, overnight and school-hour parental blocking, automated nudity blurring with a one-minute stop window, and 24-hour emergency law enforcement support."
+    ],
+    "body": [
+      "Snap Inc. has agreed to pay $350 million to a bipartisan coalition of US state attorneys general to resolve allegations that Snapchat was designed to be addictive to minors and failed to protect children from online predators, according to an announcement from North Carolina Attorney General Jeff Jackson. The total financial payout could climb to $500 million if additional states join the agreement, with North Carolina alone slated to receive $16 million.",
+      "Beyond the financial penalty, the settlement forces substantial product-level changes across Snapchat's mobile apps for teen users aged 13 to 17. All teen accounts must be set to private by default, adults will face stricter barriers when searching for or contacting minors, and parents using linked family accounts will receive a notification whenever their teen becomes friends with an adult user.",
+      "## Automated nudity safeguards and 90-minute daily caps",
+      "Under the terms detailed by Jackson's office and reported by Engadget, Snapchat must automatically blur images sent to or received by teens that may contain nudity. When a photo is flagged, the teen receives at least a one-minute window to stop it before anyone can view it, while parents gain the option to block flagged photos entirely from being sent or received.",
+      "To address youth screen-time and addiction claims, Snap is also required to implement a default 90-minute daily usage limit for teen accounts alongside parental controls to block app access overnight or during school hours, plus 24-hour emergency assistance for law enforcement investigating crimes involving minors. Investors and families can track major consumer-tech regulatory costs and platform shifts across GadgetQuant's Tech Economics desk."
+    ],
+    "sources": [
+      {
+        "label": "North Carolina Department of Justice: AG Jeff Jackson Reaches Multistate Settlement With Snapchat",
+        "url": "https://ncdoj.gov/attorney-general-jeff-jackson-reaches-settlement-with-snapchat-to-protect-children-from-online-predators-up-to-500-million-for-states/"
+      },
+      {
+        "label": "Engadget: Snap's $350 Million Settlement Includes Increased Protections From Online Predators",
+        "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Snap Multistate Settlement Financial Scope and Product Mandates",
+          "headers": [
+            "Provision",
+            "Agreed Term"
+          ],
+          "rows": [
+            [
+              "Initial Multistate Payout",
+              "$350 million"
+            ],
+            [
+              "Maximum Potential Payout",
+              "Up to $500 million (if more states join)"
+            ],
+            [
+              "North Carolina Allocation",
+              "$16 million"
+            ],
+            [
+              "Teen Account Privacy",
+              "Private by default (ages 13 to 17)"
+            ],
+            [
+              "Daily Usage Cap",
+              "90-minute default limit + night/school blocks"
+            ],
+            [
+              "Nudity Safeguard",
+              "Auto-blur + 1-min recall + full parent block"
+            ],
+            [
+              "Law Enforcement Support",
+              "24-hour emergency assistance for minor cases"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "google-antigravity-resets-gemini-quotas-for-2027-after-318-releases",
+    "title": "Antigravity Resets Gemini Quotas for 2027 After 318 Releases in 2026",
+    "category": "OS & Software",
+    "publishedAt": "2027-01-02T03:26:00Z",
+    "readTime": "3 min read",
+    "author": "GadgetQuant News Desk",
+    "image": "/images/google-antigravity-resets-gemini-quotas-for-2027-after-318-releases.jpg",
+    "imageAlt": "Software developer workstation with multi-monitor code editor and keyboard",
+    "imageCredit": {
+      "text": "Photo: Bsmalley, CC BY-SA 3.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3AA_Programmer%27s_Workstation.JPG"
+    },
+    "excerpt": "Google rolled out a New Year's Day Gemini quota reset across Antigravity following a 2026 recap detailing 318 updates across 45 weeks, 11 model launches, and over 1 million Android app downloads.",
+    "keyTakeaways": [
+      "Google issued a January 1, 2027 Gemini quota reset for Antigravity users, its second holiday reset in nine days following Christmas Eve.",
+      "Google's 2026 Antigravity recap tallied 318 total releases across 45 weeks, led by 125 CLI updates, 68 IDE extension releases, and 64 App drops.",
+      "Google's Varun Mohan confirmed over 1 million mobile app installs and teased faster remote and mobile workflow updates in 2027."
+    ],
+    "body": [
+      "Google kicked off January 1, 2027 by issuing a fresh Gemini quota reset across its Antigravity developer platform, giving desktop, CLI, and mobile users renewed capacity barely a week after a similar Christmas Eve reset. Alongside the reset, Google's Varun Mohan told users that 2026's rapid update pace would make 2027 look even faster, signaling continued expansion across remote and mobile coding workflows.",
+      "The New Year reset follows Google's year-end 2026 recap for Antigravity, which logged 318 distinct releases across 45 weeks and 11 model launches. September stood out as the platform's busiest stretch with seven major drops, reflecting Google's shift toward shipping smaller, continuous updates across its developer toolchain.",
+      "## CLI led 2026 updates while mobile crossed 1 million installs",
+      "Breaking down the 318 releases shows heavy investment in command-line and editor integration: the Antigravity CLI received 125 updates, outpacing 68 IDE extension releases, 64 Antigravity App updates, 27 Antigravity IDE builds, and 22 SDK revisions. Meanwhile, the newer Antigravity mobile app has surpassed 1 million downloads on the Google Play Store.",
+      "Mohan noted that Google has rapidly improved the remote and mobile experience and hinted at additional mobile upgrades arriving soon. Developers comparing local versus cloud AI coding setups can track OS toolchain updates and memory requirements across GadgetQuant's OS & Software desk."
+    ],
+    "sources": [
+      {
+        "label": "9to5Google: Google Antigravity Kicks Off 2027 With Gemini Quota Reset",
+        "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Google Antigravity 2026 Release Breakdown (45 Weeks)",
+          "headers": [
+            "Component",
+            "2026 Releases",
+            "Share of 318 Updates"
+          ],
+          "rows": [
+            [
+              "Antigravity CLI",
+              "125",
+              "39.3%"
+            ],
+            [
+              "IDE Extension",
+              "68",
+              "21.4%"
+            ],
+            [
+              "Antigravity App",
+              "64",
+              "20.1%"
+            ],
+            [
+              "Antigravity IDE",
+              "27",
+              "8.5%"
+            ],
+            [
+              "Antigravity SDK",
+              "22",
+              "6.9%"
+            ],
+            [
+              "Other / Model Launches",
+              "11 models",
+              "Paired across 45 weeks"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "us-dot-phmsa-ends-phone-numbers-on-lithium-battery-shipping-marks",
     "title": "US DOT Ends Phone Numbers on Lithium Battery Labels Under 49 CFR 173.185",
     "category": "Battery Safety",
